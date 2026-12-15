@@ -1,0 +1,10457 @@
+{
+ "topic": "epigenetics",
+ "prompts": [
+  {
+   "id": "epigenetics-01",
+   "text": "Name a histone family, type or variant found in humans",
+   "difficulty": "easy",
+   "family": "histones",
+   "note": "Macro-H2A carries a whole extra folded domain, which makes it about three times the size of an ordinary H2A.",
+   "sources": [
+    "UniProt search of human histone-family entries, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(family:histone)&format=tsv",
+    "Wikipedia: Histone variants, https://en.wikipedia.org/wiki/Histone_variants"
+   ],
+   "answers": [
+    {
+     "answer": "Histone H3",
+     "tier": "well",
+     "aliases": [
+      "H3"
+     ]
+    },
+    {
+     "answer": "Histone H4",
+     "tier": "well",
+     "aliases": [
+      "H4"
+     ]
+    },
+    {
+     "answer": "Histone H2A",
+     "tier": "high",
+     "aliases": [
+      "H2A"
+     ]
+    },
+    {
+     "answer": "Histone H2B",
+     "tier": "high",
+     "aliases": [
+      "H2B"
+     ]
+    },
+    {
+     "answer": "Histone H1",
+     "tier": "high",
+     "aliases": [
+      "H1",
+      "linker histone"
+     ]
+    },
+    {
+     "answer": "H2A.Z",
+     "tier": "mid",
+     "aliases": [
+      "H2AZ",
+      "H2A.Z.1",
+      "H2A.Z.2",
+      "H2A.V",
+      "H2AV",
+      "H2AFZ"
+     ]
+    },
+    {
+     "answer": "H2A.X",
+     "tier": "mid",
+     "aliases": [
+      "H2AX",
+      "gamma-H2AX",
+      "gamma H2A.X",
+      "H2AFX"
+     ]
+    },
+    {
+     "answer": "H3.3",
+     "tier": "mid",
+     "aliases": [
+      "H3F3A",
+      "H3-3A",
+      "histone H3.3"
+     ]
+    },
+    {
+     "answer": "CENP-A",
+     "tier": "mid",
+     "aliases": [
+      "CENPA",
+      "centromere protein A",
+      "centromeric H3",
+      "cenH3"
+     ]
+    },
+    {
+     "answer": "H3.1",
+     "tier": "mid",
+     "aliases": [
+      "histone H3.1"
+     ]
+    },
+    {
+     "answer": "MacroH2A",
+     "tier": "mid",
+     "aliases": [
+      "macro-H2A",
+      "mH2A",
+      "macroH2A1",
+      "macroH2A2",
+      "macroH2A.1",
+      "macroH2A.2",
+      "H2AFY"
+     ]
+    },
+    {
+     "answer": "H3.2",
+     "tier": "low",
+     "aliases": [
+      "histone H3.2"
+     ]
+    },
+    {
+     "answer": "H1.0",
+     "tier": "low",
+     "aliases": [
+      "H1F0",
+      "H1-0",
+      "H1 zero",
+      "H1 degree"
+     ]
+    },
+    {
+     "answer": "H1.1",
+     "tier": "low",
+     "aliases": [
+      "histone H1.1"
+     ]
+    },
+    {
+     "answer": "H1.2",
+     "tier": "low",
+     "aliases": [
+      "histone H1.2"
+     ]
+    },
+    {
+     "answer": "H1.3",
+     "tier": "low",
+     "aliases": [
+      "histone H1.3"
+     ]
+    },
+    {
+     "answer": "H1.4",
+     "tier": "low",
+     "aliases": [
+      "histone H1.4",
+      "HIST1H1E"
+     ]
+    },
+    {
+     "answer": "H1.5",
+     "tier": "low",
+     "aliases": [
+      "histone H1.5"
+     ]
+    },
+    {
+     "answer": "H1.6",
+     "tier": "low",
+     "aliases": [
+      "H1t",
+      "testis H1",
+      "H1-6"
+     ]
+    },
+    {
+     "answer": "H1.7",
+     "tier": "low",
+     "aliases": [
+      "H1T2",
+      "H1FNT"
+     ]
+    },
+    {
+     "answer": "H1.8",
+     "tier": "low",
+     "aliases": [
+      "H1oo",
+      "H1foo",
+      "oocyte H1"
+     ]
+    },
+    {
+     "answer": "H1.10",
+     "tier": "low",
+     "aliases": [
+      "H1x",
+      "H1FX"
+     ]
+    },
+    {
+     "answer": "TH2B",
+     "tier": "low",
+     "aliases": [
+      "TSH2B",
+      "testis H2B",
+      "testis-specific H2B",
+      "H2BC1",
+      "H2B1A"
+     ]
+    },
+    {
+     "answer": "TH2A",
+     "tier": "low",
+     "aliases": [
+      "testis H2A",
+      "H2AC1"
+     ]
+    },
+    {
+     "answer": "H2B.W",
+     "tier": "low",
+     "aliases": [
+      "H2BFWT",
+      "H2BW1"
+     ]
+    },
+    {
+     "answer": "H3.4",
+     "tier": "low",
+     "aliases": [
+      "H3t",
+      "H3.1t",
+      "testis H3"
+     ]
+    },
+    {
+     "answer": "H2A.J",
+     "tier": "low",
+     "aliases": [
+      "H2AJ",
+      "H2AFJ"
+     ]
+    },
+    {
+     "answer": "H2A.B",
+     "tier": "off",
+     "aliases": [
+      "H2A.Bbd",
+      "H2ABbd",
+      "H2A Barr body deficient"
+     ]
+    },
+    {
+     "answer": "H3.Y",
+     "tier": "off",
+     "aliases": [
+      "H3Y"
+     ]
+    },
+    {
+     "answer": "H3.5",
+     "tier": "off",
+     "aliases": [
+      "H3.3C",
+      "H3F3C"
+     ]
+    },
+    {
+     "answer": "HILS1",
+     "tier": "off",
+     "aliases": [
+      "H1.9",
+      "spermatid H1"
+     ]
+    },
+    {
+     "answer": "H2B.E",
+     "tier": "off",
+     "aliases": [
+      "H2BE",
+      "H2BC21",
+      "H2B type 2-E"
+     ]
+    },
+    {
+     "answer": "H2A.P",
+     "tier": "off",
+     "aliases": [
+      "H2AP",
+      "HYPM"
+     ]
+    }
+   ],
+   "reject": [
+    "H5",
+    "histone H5",
+    "protamine",
+    "H2AK",
+    "H2BK",
+    "H3K",
+    "H4K"
+   ]
+  },
+  {
+   "id": "epigenetics-02",
+   "text": "Name a chemical modification found on histones (the process or the group attached)",
+   "difficulty": "easy",
+   "family": "histone-mod-types",
+   "note": "Histone acetylation and methylation were reported together in 1964, by a team at the Rockefeller Institute.",
+   "sources": [
+    "UniProt modified-residue annotations for human H3.1, https://rest.uniprot.org/uniprotkb/P68431.txt",
+    "UniProt modified-residue annotations for human H4, https://rest.uniprot.org/uniprotkb/P62805.txt",
+    "PubMed searches for rarer histone marks (ufmylation, palmitoylation, glutathionylation, histaminylation), https://pubmed.ncbi.nlm.nih.gov/?term=histone+histaminylation",
+    "General knowledge: Allfrey, Faulkner and Mirsky 1964, taught as the start of the histone acetylation field"
+   ],
+   "answers": [
+    {
+     "answer": "Acetylation",
+     "tier": "well",
+     "aliases": [
+      "acetyl",
+      "acetyl group",
+      "lysine acetylation",
+      "acetyllysine",
+      "ac"
+     ]
+    },
+    {
+     "answer": "Methylation",
+     "tier": "well",
+     "aliases": [
+      "methyl",
+      "methyl group",
+      "lysine methylation",
+      "arginine methylation",
+      "trimethylation",
+      "dimethylation",
+      "monomethylation",
+      "methyllysine",
+      "me3"
+     ]
+    },
+    {
+     "answer": "Phosphorylation",
+     "tier": "high",
+     "aliases": [
+      "phosphate",
+      "phospho",
+      "phosphate group",
+      "serine phosphorylation"
+     ]
+    },
+    {
+     "answer": "Ubiquitination",
+     "tier": "high",
+     "aliases": [
+      "ubiquitylation",
+      "ubiquitin",
+      "monoubiquitination",
+      "ub"
+     ]
+    },
+    {
+     "answer": "SUMOylation",
+     "tier": "mid",
+     "aliases": [
+      "SUMO"
+     ]
+    },
+    {
+     "answer": "Crotonylation",
+     "tier": "mid",
+     "aliases": [
+      "crotonyl"
+     ]
+    },
+    {
+     "answer": "Lactylation",
+     "tier": "mid",
+     "aliases": [
+      "lactyl",
+      "lactoylation",
+      "lactate"
+     ]
+    },
+    {
+     "answer": "ADP-ribosylation",
+     "tier": "mid",
+     "aliases": [
+      "ADP-ribose",
+      "PARylation",
+      "poly(ADP-ribose)",
+      "poly ADP ribosylation",
+      "MARylation",
+      "mono ADP ribosylation"
+     ]
+    },
+    {
+     "answer": "Citrullination",
+     "tier": "mid",
+     "aliases": [
+      "citrulline",
+      "deimination"
+     ]
+    },
+    {
+     "answer": "Butyrylation",
+     "tier": "mid",
+     "aliases": [
+      "butyryl"
+     ]
+    },
+    {
+     "answer": "Propionylation",
+     "tier": "mid",
+     "aliases": [
+      "propionyl"
+     ]
+    },
+    {
+     "answer": "Succinylation",
+     "tier": "mid",
+     "aliases": [
+      "succinyl"
+     ]
+    },
+    {
+     "answer": "Serotonylation",
+     "tier": "mid",
+     "aliases": [
+      "serotonin"
+     ]
+    },
+    {
+     "answer": "O-GlcNAcylation",
+     "tier": "mid",
+     "aliases": [
+      "GlcNAc",
+      "O-GlcNAc",
+      "GlcNAcylation",
+      "glycosylation"
+     ]
+    },
+    {
+     "answer": "Malonylation",
+     "tier": "low",
+     "aliases": [
+      "malonyl"
+     ]
+    },
+    {
+     "answer": "Beta-hydroxybutyrylation",
+     "tier": "low",
+     "aliases": [
+      "bhb",
+      "Kbhb",
+      "beta-hydroxybutyryl",
+      "hydroxybutyrylation",
+      "3-hydroxybutyrylation"
+     ]
+    },
+    {
+     "answer": "2-Hydroxyisobutyrylation",
+     "tier": "low",
+     "aliases": [
+      "hib",
+      "Khib",
+      "2-hydroxyisobutyryl"
+     ]
+    },
+    {
+     "answer": "Glutarylation",
+     "tier": "low",
+     "aliases": [
+      "glutaryl"
+     ]
+    },
+    {
+     "answer": "Dopaminylation",
+     "tier": "low",
+     "aliases": [
+      "dopamine"
+     ]
+    },
+    {
+     "answer": "Formylation",
+     "tier": "low",
+     "aliases": [
+      "formyl"
+     ]
+    },
+    {
+     "answer": "Benzoylation",
+     "tier": "low",
+     "aliases": [
+      "benzoyl"
+     ]
+    },
+    {
+     "answer": "Hydroxylation",
+     "tier": "low",
+     "aliases": [
+      "hydroxyl",
+      "hydroxylysine"
+     ]
+    },
+    {
+     "answer": "Proline isomerization",
+     "tier": "low",
+     "aliases": [
+      "prolyl isomerization",
+      "isomerization",
+      "cis-trans isomerization"
+     ]
+    },
+    {
+     "answer": "Glycation",
+     "tier": "low",
+     "aliases": [
+      "methylglyoxal",
+      "MGO glycation",
+      "advanced glycation"
+     ]
+    },
+    {
+     "answer": "Glutathionylation",
+     "tier": "low",
+     "aliases": [
+      "glutathione",
+      "S-glutathionylation"
+     ]
+    },
+    {
+     "answer": "Palmitoylation",
+     "tier": "low",
+     "aliases": [
+      "palmitoyl",
+      "lipidation",
+      "S-palmitoylation",
+      "O-palmitoylation"
+     ]
+    },
+    {
+     "answer": "Biotinylation",
+     "tier": "low",
+     "aliases": [
+      "biotin"
+     ]
+    },
+    {
+     "answer": "Oxidation",
+     "tier": "low",
+     "aliases": [
+      "carbonylation",
+      "oxidised",
+      "oxidized"
+     ]
+    },
+    {
+     "answer": "Proteolytic clipping",
+     "tier": "low",
+     "aliases": [
+      "clipping",
+      "tail clipping",
+      "proteolysis",
+      "cleavage",
+      "histone clipping"
+     ]
+    },
+    {
+     "answer": "Deamidation",
+     "tier": "low",
+     "aliases": [
+      "deamidated"
+     ]
+    },
+    {
+     "answer": "Histaminylation",
+     "tier": "off",
+     "aliases": [
+      "histamine"
+     ]
+    },
+    {
+     "answer": "Methacrylation",
+     "tier": "off",
+     "aliases": [
+      "methacrylylation",
+      "methacryl"
+     ]
+    },
+    {
+     "answer": "Isonicotinylation",
+     "tier": "off",
+     "aliases": [
+      "isonicotinyl"
+     ]
+    },
+    {
+     "answer": "UFMylation",
+     "tier": "off",
+     "aliases": [
+      "UFM1"
+     ]
+    },
+    {
+     "answer": "NEDDylation",
+     "tier": "off",
+     "aliases": [
+      "NEDD8"
+     ]
+    },
+    {
+     "answer": "ISGylation",
+     "tier": "off",
+     "aliases": [
+      "ISG15"
+     ]
+    },
+    {
+     "answer": "Allysine formation",
+     "tier": "off",
+     "aliases": [
+      "allysine",
+      "oxidative deamination"
+     ]
+    },
+    {
+     "answer": "Acetyl-methyllysine",
+     "tier": "off",
+     "aliases": [
+      "Kacme",
+      "acetylmethylation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epigenetics-03",
+   "text": "Name an amino acid found in the first 40 residues of human histone H3 (initiator methionine removed)",
+   "difficulty": "easy",
+   "family": "h3-tail",
+   "note": "The sequence ARKS appears twice, around K9 and around K27, so antibodies against one mark can be fooled by the other.",
+   "sources": [
+    "UniProt sequence of human histone H3.1, https://rest.uniprot.org/uniprotkb/P68431.fasta"
+   ],
+   "answers": [
+    {
+     "answer": "Lysine",
+     "tier": "well",
+     "aliases": [
+      "Lys",
+      "K"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "high",
+     "aliases": [
+      "Arg",
+      "R"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "high",
+     "aliases": [
+      "Ser",
+      "S"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "high",
+     "aliases": [
+      "Thr",
+      "T"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "mid",
+     "aliases": [
+      "Ala",
+      "A"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "mid",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "mid",
+     "aliases": [
+      "Gln",
+      "Q"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "low",
+     "aliases": [
+      "Pro",
+      "P"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "low",
+     "aliases": [
+      "Leu",
+      "L"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "off",
+     "aliases": [
+      "Val",
+      "V"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "off",
+     "aliases": [
+      "His",
+      "H"
+     ]
+    }
+   ],
+   "reject": [
+    "methionine",
+    "glutamic acid",
+    "glutamate"
+   ]
+  },
+  {
+   "id": "epigenetics-04",
+   "text": "Name an organism, other than humans, studied in epigenetics or chromatin research",
+   "difficulty": "easy",
+   "family": "epigenetics-organisms",
+   "note": "Larvae fed royal jelly become queen bees, and knocking down the DNA methyltransferase Dnmt3 pushes larvae the same way.",
+   "sources": [
+    "Wikipedia: Epigenetics, https://en.wikipedia.org/wiki/Epigenetics",
+    "Epigenetic Mechanisms in Apis mellifera (Dnmt3 knockdown), https://pmc.ncbi.nlm.nih.gov/articles/PMC12293781/",
+    "General knowledge: model systems taught in epigenetics courses"
+   ],
+   "answers": [
+    {
+     "answer": "Mouse",
+     "tier": "well",
+     "aliases": [
+      "mice",
+      "Mus musculus",
+      "agouti mouse",
+      "agouti mice",
+      "lab mouse"
+     ]
+    },
+    {
+     "answer": "Fruit fly",
+     "tier": "well",
+     "aliases": [
+      "Drosophila",
+      "Drosophila melanogaster",
+      "fly",
+      "flies"
+     ]
+    },
+    {
+     "answer": "Budding yeast",
+     "tier": "high",
+     "aliases": [
+      "yeast",
+      "Saccharomyces cerevisiae",
+      "S. cerevisiae",
+      "bakers yeast",
+      "brewers yeast"
+     ]
+    },
+    {
+     "answer": "Worm",
+     "tier": "high",
+     "aliases": [
+      "C. elegans",
+      "Caenorhabditis elegans",
+      "nematode",
+      "roundworm"
+     ]
+    },
+    {
+     "answer": "Arabidopsis",
+     "tier": "high",
+     "aliases": [
+      "Arabidopsis thaliana",
+      "thale cress"
+     ]
+    },
+    {
+     "answer": "Honeybee",
+     "tier": "high",
+     "aliases": [
+      "bee",
+      "bees",
+      "Apis mellifera",
+      "honey bee"
+     ]
+    },
+    {
+     "answer": "Rat",
+     "tier": "high",
+     "aliases": [
+      "rats",
+      "Rattus norvegicus"
+     ]
+    },
+    {
+     "answer": "Fission yeast",
+     "tier": "mid",
+     "aliases": [
+      "Schizosaccharomyces pombe",
+      "S. pombe",
+      "pombe"
+     ]
+    },
+    {
+     "answer": "Zebrafish",
+     "tier": "mid",
+     "aliases": [
+      "Danio rerio"
+     ]
+    },
+    {
+     "answer": "Maize",
+     "tier": "mid",
+     "aliases": [
+      "corn",
+      "Zea mays"
+     ]
+    },
+    {
+     "answer": "Xenopus",
+     "tier": "mid",
+     "aliases": [
+      "frog",
+      "Xenopus laevis",
+      "African clawed frog",
+      "clawed frog"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "mid",
+     "aliases": [
+      "calico cat",
+      "tortoiseshell cat",
+      "cats",
+      "Felis catus"
+     ]
+    },
+    {
+     "answer": "Tetrahymena",
+     "tier": "mid",
+     "aliases": [
+      "Tetrahymena thermophila",
+      "ciliate"
+     ]
+    },
+    {
+     "answer": "Ant",
+     "tier": "mid",
+     "aliases": [
+      "ants",
+      "carpenter ant",
+      "Camponotus floridanus",
+      "Harpegnathos",
+      "jumping ant"
+     ]
+    },
+    {
+     "answer": "Chicken",
+     "tier": "mid",
+     "aliases": [
+      "Gallus gallus",
+      "chick",
+      "hen"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "mid",
+     "aliases": [
+      "cattle",
+      "calf",
+      "Bos taurus",
+      "bovine"
+     ]
+    },
+    {
+     "answer": "Neurospora",
+     "tier": "mid",
+     "aliases": [
+      "Neurospora crassa",
+      "bread mold"
+     ]
+    },
+    {
+     "answer": "Rhesus macaque",
+     "tier": "mid",
+     "aliases": [
+      "monkey",
+      "macaque",
+      "rhesus monkey",
+      "Macaca mulatta"
+     ]
+    },
+    {
+     "answer": "E. coli",
+     "tier": "mid",
+     "aliases": [
+      "Escherichia coli",
+      "bacteria",
+      "bacterium"
+     ]
+    },
+    {
+     "answer": "Pig",
+     "tier": "low",
+     "aliases": [
+      "Sus scrofa",
+      "swine"
+     ]
+    },
+    {
+     "answer": "Sheep",
+     "tier": "low",
+     "aliases": [
+      "lamb",
+      "Ovis aries",
+      "callipyge sheep",
+      "Dolly"
+     ]
+    },
+    {
+     "answer": "Dog",
+     "tier": "low",
+     "aliases": [
+      "dogs",
+      "Canis familiaris"
+     ]
+    },
+    {
+     "answer": "Rabbit",
+     "tier": "low",
+     "aliases": [
+      "Oryctolagus cuniculus"
+     ]
+    },
+    {
+     "answer": "Horse",
+     "tier": "low",
+     "aliases": [
+      "Equus caballus",
+      "mule",
+      "donkey",
+      "hinny"
+     ]
+    },
+    {
+     "answer": "Naked mole rat",
+     "tier": "low",
+     "aliases": [
+      "naked mole-rat",
+      "Heterocephalus glaber"
+     ]
+    },
+    {
+     "answer": "Rice",
+     "tier": "low",
+     "aliases": [
+      "Oryza sativa"
+     ]
+    },
+    {
+     "answer": "Tomato",
+     "tier": "low",
+     "aliases": [
+      "Solanum lycopersicum"
+     ]
+    },
+    {
+     "answer": "Petunia",
+     "tier": "low"
+    },
+    {
+     "answer": "Wheat",
+     "tier": "low",
+     "aliases": [
+      "Triticum aestivum"
+     ]
+    },
+    {
+     "answer": "Plasmodium",
+     "tier": "low",
+     "aliases": [
+      "Plasmodium falciparum",
+      "malaria parasite"
+     ]
+    },
+    {
+     "answer": "Trypanosome",
+     "tier": "low",
+     "aliases": [
+      "Trypanosoma brucei",
+      "Trypanosoma",
+      "T. brucei"
+     ]
+    },
+    {
+     "answer": "Turtle",
+     "tier": "low",
+     "aliases": [
+      "red-eared slider",
+      "sea turtle",
+      "Trachemys scripta",
+      "tortoise"
+     ]
+    },
+    {
+     "answer": "Planarian",
+     "tier": "low",
+     "aliases": [
+      "flatworm",
+      "Schmidtea mediterranea"
+     ]
+    },
+    {
+     "answer": "Chimpanzee",
+     "tier": "low",
+     "aliases": [
+      "chimp",
+      "Pan troglodytes",
+      "ape",
+      "gorilla",
+      "bonobo"
+     ]
+    },
+    {
+     "answer": "Opossum",
+     "tier": "low",
+     "aliases": [
+      "marsupial",
+      "wallaby",
+      "kangaroo",
+      "Monodelphis domestica"
+     ]
+    },
+    {
+     "answer": "Locust",
+     "tier": "low",
+     "aliases": [
+      "migratory locust",
+      "desert locust"
+     ]
+    },
+    {
+     "answer": "Aphid",
+     "tier": "low",
+     "aliases": [
+      "pea aphid"
+     ]
+    },
+    {
+     "answer": "Water flea",
+     "tier": "low",
+     "aliases": [
+      "Daphnia"
+     ]
+    },
+    {
+     "answer": "Bat",
+     "tier": "low",
+     "aliases": [
+      "bats"
+     ]
+    },
+    {
+     "answer": "Whale",
+     "tier": "low",
+     "aliases": [
+      "bowhead whale",
+      "humpback whale"
+     ]
+    },
+    {
+     "answer": "Wasp",
+     "tier": "low",
+     "aliases": [
+      "Nasonia",
+      "jewel wasp"
+     ]
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "low",
+     "aliases": [
+      "Strongylocentrotus purpuratus"
+     ]
+    },
+    {
+     "answer": "Salmon",
+     "tier": "low",
+     "aliases": [
+      "trout",
+      "sea bass",
+      "fish",
+      "medaka"
+     ]
+    },
+    {
+     "answer": "Killifish",
+     "tier": "low",
+     "aliases": [
+      "Nothobranchius furzeri"
+     ]
+    },
+    {
+     "answer": "Moss",
+     "tier": "low",
+     "aliases": [
+      "Physcomitrella",
+      "Physcomitrium patens"
+     ]
+    },
+    {
+     "answer": "Elephant",
+     "tier": "low"
+    },
+    {
+     "answer": "Hamster",
+     "tier": "low",
+     "aliases": [
+      "Syrian hamster"
+     ]
+    },
+    {
+     "answer": "Prairie vole",
+     "tier": "low",
+     "aliases": [
+      "vole"
+     ]
+    },
+    {
+     "answer": "Potato",
+     "tier": "low"
+    },
+    {
+     "answer": "Cotton",
+     "tier": "low"
+    },
+    {
+     "answer": "Tobacco",
+     "tier": "low",
+     "aliases": [
+      "Nicotiana"
+     ]
+    },
+    {
+     "answer": "Toadflax",
+     "tier": "off",
+     "aliases": [
+      "Linaria vulgaris",
+      "peloric toadflax"
+     ]
+    },
+    {
+     "answer": "Marbled crayfish",
+     "tier": "off",
+     "aliases": [
+      "marmorkrebs",
+      "crayfish"
+     ]
+    },
+    {
+     "answer": "Paramecium",
+     "tier": "off",
+     "aliases": [
+      "Paramecium tetraurelia"
+     ]
+    },
+    {
+     "answer": "Oxytricha",
+     "tier": "off",
+     "aliases": [
+      "Oxytricha trifallax"
+     ]
+    },
+    {
+     "answer": "Dandelion",
+     "tier": "off",
+     "aliases": [
+      "Taraxacum officinale"
+     ]
+    },
+    {
+     "answer": "Oil palm",
+     "tier": "off",
+     "aliases": [
+      "Elaeis guineensis"
+     ]
+    },
+    {
+     "answer": "Axolotl",
+     "tier": "off",
+     "aliases": [
+      "salamander"
+     ]
+    },
+    {
+     "answer": "Ciona",
+     "tier": "off",
+     "aliases": [
+      "sea squirt",
+      "tunicate"
+     ]
+    },
+    {
+     "answer": "Liverwort",
+     "tier": "off",
+     "aliases": [
+      "Marchantia",
+      "Marchantia polymorpha"
+     ]
+    },
+    {
+     "answer": "Octopus",
+     "tier": "off",
+     "aliases": [
+      "squid",
+      "cephalopod"
+     ]
+    },
+    {
+     "answer": "Snapdragon",
+     "tier": "off",
+     "aliases": [
+      "Antirrhinum"
+     ]
+    },
+    {
+     "answer": "Platypus",
+     "tier": "off",
+     "aliases": [
+      "echidna"
+     ]
+    },
+    {
+     "answer": "Mealybug",
+     "tier": "off",
+     "aliases": [
+      "scale insect",
+      "Planococcus citri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epigenetics-05",
+   "text": "Name an exposure, habit or life experience that has been linked to DNA methylation changes in people",
+   "difficulty": "easy",
+   "family": "methylation-exposures",
+   "note": "Smoking lowers methylation at the AHRR gene so reliably that a blood test of that one site can separate smokers from never-smokers.",
+   "sources": [
+    "DNA methylation signatures as biomarkers of prior environmental exposures (tables), https://pmc.ncbi.nlm.nih.gov/articles/PMC6481677/",
+    "Epigenetic clocks in the pediatric population (exposure table), https://pmc.ncbi.nlm.nih.gov/articles/PMC8710336/",
+    "PubMed search on AHRR cg05575921 and smoking, https://pubmed.ncbi.nlm.nih.gov/?term=AHRR+cg05575921+smoking",
+    "PubMed searches for each rarer exposure, e.g. https://pubmed.ncbi.nlm.nih.gov/?term=spaceflight+DNA+methylation"
+   ],
+   "answers": [
+    {
+     "answer": "Smoking",
+     "tier": "well",
+     "aliases": [
+      "tobacco",
+      "cigarettes",
+      "cigarette smoke",
+      "nicotine",
+      "smoking cigarettes",
+      "tobacco smoke",
+      "smoking during pregnancy"
+     ]
+    },
+    {
+     "answer": "Diet",
+     "tier": "well",
+     "aliases": [
+      "nutrition",
+      "food",
+      "high-fat diet",
+      "eating",
+      "maternal diet",
+      "overeating"
+     ]
+    },
+    {
+     "answer": "Stress",
+     "tier": "well",
+     "aliases": [
+      "chronic stress",
+      "psychological stress",
+      "anxiety"
+     ]
+    },
+    {
+     "answer": "Alcohol",
+     "tier": "high",
+     "aliases": [
+      "drinking",
+      "alcohol use",
+      "drinking alcohol",
+      "ethanol"
+     ]
+    },
+    {
+     "answer": "Famine",
+     "tier": "high",
+     "aliases": [
+      "starvation",
+      "Dutch Hunger Winter",
+      "hunger",
+      "malnutrition",
+      "prenatal famine"
+     ]
+    },
+    {
+     "answer": "Exercise",
+     "tier": "high",
+     "aliases": [
+      "physical activity",
+      "working out",
+      "sport",
+      "training"
+     ]
+    },
+    {
+     "answer": "Childhood trauma",
+     "tier": "high",
+     "aliases": [
+      "trauma",
+      "childhood abuse",
+      "abuse",
+      "maltreatment",
+      "early life adversity",
+      "adverse childhood experiences",
+      "early life stress",
+      "neglect",
+      "PTSD"
+     ]
+    },
+    {
+     "answer": "Air pollution",
+     "tier": "high",
+     "aliases": [
+      "pollution",
+      "particulate matter",
+      "PM2.5",
+      "nitrogen dioxide",
+      "smog",
+      "diesel exhaust",
+      "traffic exhaust"
+     ]
+    },
+    {
+     "answer": "Aging",
+     "tier": "high",
+     "aliases": [
+      "ageing",
+      "getting older",
+      "age"
+     ]
+    },
+    {
+     "answer": "Lead",
+     "tier": "mid",
+     "aliases": [
+      "lead exposure",
+      "lead poisoning"
+     ]
+    },
+    {
+     "answer": "Arsenic",
+     "tier": "mid",
+     "aliases": [
+      "arsenic in water"
+     ]
+    },
+    {
+     "answer": "Bisphenol A",
+     "tier": "mid",
+     "aliases": [
+      "BPA",
+      "plastics",
+      "bisphenols"
+     ]
+    },
+    {
+     "answer": "Sunlight",
+     "tier": "mid",
+     "aliases": [
+      "UV",
+      "UV radiation",
+      "sun exposure",
+      "ultraviolet light",
+      "tanning"
+     ]
+    },
+    {
+     "answer": "Sleep loss",
+     "tier": "mid",
+     "aliases": [
+      "sleep deprivation",
+      "poor sleep",
+      "lack of sleep",
+      "sleep",
+      "insomnia"
+     ]
+    },
+    {
+     "answer": "Weight gain",
+     "tier": "mid",
+     "aliases": [
+      "obesity",
+      "overweight",
+      "body weight",
+      "BMI"
+     ]
+    },
+    {
+     "answer": "Pregnancy",
+     "tier": "mid",
+     "aliases": [
+      "being pregnant",
+      "childbirth",
+      "parity"
+     ]
+    },
+    {
+     "answer": "Viral infection",
+     "tier": "mid",
+     "aliases": [
+      "infection",
+      "virus",
+      "HIV",
+      "COVID-19",
+      "SARS-CoV-2",
+      "Epstein-Barr virus",
+      "hepatitis"
+     ]
+    },
+    {
+     "answer": "Folate intake",
+     "tier": "mid",
+     "aliases": [
+      "folic acid",
+      "folate",
+      "vitamins",
+      "folic acid supplements",
+      "vitamin B12"
+     ]
+    },
+    {
+     "answer": "Cannabis",
+     "tier": "mid",
+     "aliases": [
+      "marijuana",
+      "weed",
+      "THC"
+     ]
+    },
+    {
+     "answer": "Pesticides",
+     "tier": "mid",
+     "aliases": [
+      "DDT",
+      "insecticides",
+      "herbicides",
+      "glyphosate"
+     ]
+    },
+    {
+     "answer": "Fasting",
+     "tier": "mid",
+     "aliases": [
+      "calorie restriction",
+      "caloric restriction",
+      "dieting"
+     ]
+    },
+    {
+     "answer": "Chemotherapy",
+     "tier": "mid",
+     "aliases": [
+      "cancer treatment",
+      "cancer drugs"
+     ]
+    },
+    {
+     "answer": "Radiation",
+     "tier": "mid",
+     "aliases": [
+      "ionizing radiation",
+      "X-rays",
+      "radiotherapy"
+     ]
+    },
+    {
+     "answer": "Coffee",
+     "tier": "mid",
+     "aliases": [
+      "caffeine",
+      "drinking coffee"
+     ]
+    },
+    {
+     "answer": "Poverty",
+     "tier": "low",
+     "aliases": [
+      "low income",
+      "socioeconomic status",
+      "low socioeconomic status",
+      "deprivation"
+     ]
+    },
+    {
+     "answer": "Shift work",
+     "tier": "low",
+     "aliases": [
+      "night shifts",
+      "night shift work",
+      "jet lag"
+     ]
+    },
+    {
+     "answer": "Mercury",
+     "tier": "low",
+     "aliases": [
+      "methylmercury"
+     ]
+    },
+    {
+     "answer": "Cadmium",
+     "tier": "low",
+     "aliases": [
+      "heavy metals"
+     ]
+    },
+    {
+     "answer": "Phthalates",
+     "tier": "low"
+    },
+    {
+     "answer": "PFAS",
+     "tier": "low",
+     "aliases": [
+      "forever chemicals",
+      "PFOA",
+      "PFOS"
+     ]
+    },
+    {
+     "answer": "Cocaine",
+     "tier": "low",
+     "aliases": [
+      "cocaine use"
+     ]
+    },
+    {
+     "answer": "Opioids",
+     "tier": "low",
+     "aliases": [
+      "heroin",
+      "opioid use",
+      "methadone",
+      "morphine"
+     ]
+    },
+    {
+     "answer": "Benzene",
+     "tier": "low"
+    },
+    {
+     "answer": "Combat",
+     "tier": "low",
+     "aliases": [
+      "war",
+      "military service",
+      "genocide",
+      "Holocaust",
+      "war trauma",
+      "deployment"
+     ]
+    },
+    {
+     "answer": "Racism",
+     "tier": "low",
+     "aliases": [
+      "discrimination",
+      "racial discrimination"
+     ]
+    },
+    {
+     "answer": "Violence",
+     "tier": "low",
+     "aliases": [
+      "community violence",
+      "neighborhood violence",
+      "intimate partner violence"
+     ]
+    },
+    {
+     "answer": "Breastfeeding",
+     "tier": "low",
+     "aliases": [
+      "breast feeding",
+      "being breastfed"
+     ]
+    },
+    {
+     "answer": "Tea",
+     "tier": "low",
+     "aliases": [
+      "drinking tea",
+      "green tea"
+     ]
+    },
+    {
+     "answer": "High altitude",
+     "tier": "low",
+     "aliases": [
+      "altitude",
+      "hypoxia",
+      "living at high altitude"
+     ]
+    },
+    {
+     "answer": "Weight-loss surgery",
+     "tier": "low",
+     "aliases": [
+      "bariatric surgery",
+      "gastric bypass"
+     ]
+    },
+    {
+     "answer": "Premature birth",
+     "tier": "low",
+     "aliases": [
+      "preterm birth",
+      "being born early"
+     ]
+    },
+    {
+     "answer": "Helicobacter pylori infection",
+     "tier": "low",
+     "aliases": [
+      "H. pylori",
+      "Helicobacter pylori",
+      "bacterial infection"
+     ]
+    },
+    {
+     "answer": "Asbestos",
+     "tier": "low",
+     "aliases": [
+      "silica dust",
+      "silica"
+     ]
+    },
+    {
+     "answer": "Hormone therapy",
+     "tier": "low",
+     "aliases": [
+      "menopause",
+      "gender-affirming hormones",
+      "oral contraceptives",
+      "the pill"
+     ]
+    },
+    {
+     "answer": "Air travel to space",
+     "tier": "low",
+     "aliases": [
+      "spaceflight",
+      "space travel",
+      "going to space",
+      "living on the space station"
+     ]
+    },
+    {
+     "answer": "Vaping",
+     "tier": "low",
+     "aliases": [
+      "e-cigarettes"
+     ]
+    },
+    {
+     "answer": "Dioxin",
+     "tier": "low",
+     "aliases": [
+      "Agent Orange",
+      "PCBs",
+      "polychlorinated biphenyls"
+     ]
+    },
+    {
+     "answer": "Bereavement",
+     "tier": "low",
+     "aliases": [
+      "loneliness",
+      "social isolation",
+      "grief",
+      "divorce"
+     ]
+    },
+    {
+     "answer": "Heat",
+     "tier": "low",
+     "aliases": [
+      "heat waves",
+      "hot weather",
+      "cold",
+      "temperature"
+     ]
+    },
+    {
+     "answer": "Aflatoxin",
+     "tier": "low",
+     "aliases": [
+      "mycotoxins"
+     ]
+    },
+    {
+     "answer": "Meditation",
+     "tier": "off",
+     "aliases": [
+      "yoga",
+      "mindfulness",
+      "tai chi"
+     ]
+    },
+    {
+     "answer": "Season of conception",
+     "tier": "off",
+     "aliases": [
+      "birth season",
+      "season of birth",
+      "month of birth"
+     ]
+    },
+    {
+     "answer": "IVF",
+     "tier": "off",
+     "aliases": [
+      "in vitro fertilization",
+      "assisted reproduction",
+      "ICSI"
+     ]
+    },
+    {
+     "answer": "Caesarean birth",
+     "tier": "off",
+     "aliases": [
+      "C-section",
+      "cesarean section",
+      "caesarean section"
+     ]
+    },
+    {
+     "answer": "Green space",
+     "tier": "off",
+     "aliases": [
+      "living near parks",
+      "greenness",
+      "nature"
+     ]
+    },
+    {
+     "answer": "Head injury",
+     "tier": "off",
+     "aliases": [
+      "concussion",
+      "traumatic brain injury",
+      "contact sports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epigenetics-06",
+   "text": "Name a word that a letter stands for in any of these: HDAC, DNMT, PRMT, BET, ChIP, ATAC-seq, CpG",
+   "difficulty": "easy",
+   "family": "epigenetics-acronyms",
+   "note": "The p in CpG is the phosphate that joins the two bases along one strand; it is there to avoid confusion with a C:G base pair.",
+   "sources": [
+    "General knowledge: standard expansions of these abbreviations, taught in molecular biology and epigenetics courses"
+   ],
+   "answers": [
+    {
+     "answer": "Histone",
+     "tier": "well",
+     "aliases": [
+      "histones"
+     ]
+    },
+    {
+     "answer": "DNA",
+     "tier": "well",
+     "aliases": [
+      "deoxyribonucleic acid"
+     ]
+    },
+    {
+     "answer": "Chromatin",
+     "tier": "well"
+    },
+    {
+     "answer": "Deacetylase",
+     "tier": "high",
+     "aliases": [
+      "histone deacetylase",
+      "deacetylation",
+      "acetyl"
+     ]
+    },
+    {
+     "answer": "Methyltransferase",
+     "tier": "high",
+     "aliases": [
+      "DNA methyltransferase",
+      "methyl",
+      "transferase"
+     ]
+    },
+    {
+     "answer": "Protein",
+     "tier": "high"
+    },
+    {
+     "answer": "Cytosine",
+     "tier": "high"
+    },
+    {
+     "answer": "Guanine",
+     "tier": "high",
+     "aliases": [
+      "guanosine"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "mid",
+     "aliases": [
+      "protein arginine methyltransferase"
+     ]
+    },
+    {
+     "answer": "Immunoprecipitation",
+     "tier": "mid",
+     "aliases": [
+      "chromatin immunoprecipitation"
+     ]
+    },
+    {
+     "answer": "Bromodomain",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sequencing",
+     "tier": "mid",
+     "aliases": [
+      "seq",
+      "sequence"
+     ]
+    },
+    {
+     "answer": "Phosphate",
+     "tier": "mid",
+     "aliases": [
+      "phosphodiester"
+     ]
+    },
+    {
+     "answer": "Assay",
+     "tier": "low"
+    },
+    {
+     "answer": "Transposase",
+     "tier": "low",
+     "aliases": [
+      "transposase-accessible"
+     ]
+    },
+    {
+     "answer": "Accessible",
+     "tier": "low",
+     "aliases": [
+      "accessibility"
+     ]
+    },
+    {
+     "answer": "Extra-terminal",
+     "tier": "off",
+     "aliases": [
+      "extraterminal",
+      "extra terminal domain",
+      "bromodomain and extra-terminal"
+     ]
+    },
+    {
+     "answer": "Deoxycytidine",
+     "tier": "off",
+     "aliases": [
+      "cytidine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epigenetics-07",
+   "text": "Name a term for a structure, state or level of DNA packaging inside a eukaryotic nucleus",
+   "difficulty": "easy",
+   "family": "chromatin-architecture",
+   "note": "About 2 meters of DNA fits into a human nucleus that is only several micrometers across.",
+   "sources": [
+    "Wikipedia: Chromatin, https://en.wikipedia.org/wiki/Chromatin",
+    "Wikipedia: Heterochromatin, https://en.wikipedia.org/wiki/Heterochromatin",
+    "General knowledge: levels of chromatin organization in molecular biology textbooks"
+   ],
+   "answers": [
+    {
+     "answer": "Nucleosome",
+     "tier": "well",
+     "aliases": [
+      "nucleosomes",
+      "core particle"
+     ]
+    },
+    {
+     "answer": "Chromosome",
+     "tier": "well",
+     "aliases": [
+      "chromosomes",
+      "metaphase chromosome",
+      "mitotic chromosome",
+      "condensed chromosome"
+     ]
+    },
+    {
+     "answer": "Chromatin",
+     "tier": "high",
+     "aliases": [
+      "chromatin fiber"
+     ]
+    },
+    {
+     "answer": "Heterochromatin",
+     "tier": "high",
+     "aliases": [
+      "closed chromatin",
+      "condensed chromatin",
+      "silent chromatin"
+     ]
+    },
+    {
+     "answer": "Euchromatin",
+     "tier": "high",
+     "aliases": [
+      "open chromatin",
+      "accessible chromatin",
+      "active chromatin"
+     ]
+    },
+    {
+     "answer": "Beads on a string",
+     "tier": "mid",
+     "aliases": [
+      "11 nm fiber",
+      "10 nm fiber",
+      "beads-on-a-string"
+     ]
+    },
+    {
+     "answer": "30-nm fiber",
+     "tier": "mid",
+     "aliases": [
+      "30 nm fibre",
+      "30 nanometer fiber",
+      "solenoid",
+      "zigzag fiber"
+     ]
+    },
+    {
+     "answer": "Topologically associating domain",
+     "tier": "mid",
+     "aliases": [
+      "TAD",
+      "TADs",
+      "topological domain"
+     ]
+    },
+    {
+     "answer": "Chromatin loop",
+     "tier": "mid",
+     "aliases": [
+      "loop",
+      "DNA loop",
+      "loops",
+      "loop domain",
+      "cohesin loop"
+     ]
+    },
+    {
+     "answer": "Chromatid",
+     "tier": "mid",
+     "aliases": [
+      "sister chromatid",
+      "sister chromatids"
+     ]
+    },
+    {
+     "answer": "Barr body",
+     "tier": "mid",
+     "aliases": [
+      "inactive X",
+      "inactive X chromosome",
+      "Xi"
+     ]
+    },
+    {
+     "answer": "Histone octamer",
+     "tier": "mid",
+     "aliases": [
+      "octamer",
+      "histone core"
+     ]
+    },
+    {
+     "answer": "Supercoil",
+     "tier": "mid",
+     "aliases": [
+      "supercoiling",
+      "supercoiled DNA",
+      "superhelix",
+      "plectoneme"
+     ]
+    },
+    {
+     "answer": "Centromere",
+     "tier": "mid",
+     "aliases": [
+      "centromeric chromatin"
+     ]
+    },
+    {
+     "answer": "Telomere",
+     "tier": "mid",
+     "aliases": [
+      "telomeric chromatin",
+      "t-loop"
+     ]
+    },
+    {
+     "answer": "Constitutive heterochromatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Facultative heterochromatin",
+     "tier": "low"
+    },
+    {
+     "answer": "A/B compartment",
+     "tier": "low",
+     "aliases": [
+      "compartment",
+      "A compartment",
+      "B compartment",
+      "chromatin compartment",
+      "nuclear compartment"
+     ]
+    },
+    {
+     "answer": "Chromosome territory",
+     "tier": "low",
+     "aliases": [
+      "chromosome territories"
+     ]
+    },
+    {
+     "answer": "Lamina-associated domain",
+     "tier": "low",
+     "aliases": [
+      "LAD",
+      "LADs"
+     ]
+    },
+    {
+     "answer": "Linker DNA",
+     "tier": "low"
+    },
+    {
+     "answer": "Polytene chromosome",
+     "tier": "low",
+     "aliases": [
+      "polytene",
+      "giant chromosome"
+     ]
+    },
+    {
+     "answer": "Pericentromeric heterochromatin",
+     "tier": "low",
+     "aliases": [
+      "pericentromere",
+      "pericentric heterochromatin"
+     ]
+    },
+    {
+     "answer": "Bivalent chromatin",
+     "tier": "low",
+     "aliases": [
+      "bivalent domain",
+      "poised chromatin"
+     ]
+    },
+    {
+     "answer": "Nucleosome-free region",
+     "tier": "low",
+     "aliases": [
+      "nucleosome depleted region",
+      "NDR",
+      "NFR",
+      "DNase hypersensitive site"
+     ]
+    },
+    {
+     "answer": "Chromatosome",
+     "tier": "low"
+    },
+    {
+     "answer": "Double helix",
+     "tier": "low",
+     "aliases": [
+      "B-DNA",
+      "B-form DNA"
+     ]
+    },
+    {
+     "answer": "Nucleosome array",
+     "tier": "low",
+     "aliases": [
+      "polynucleosome",
+      "tetranucleosome",
+      "dinucleosome"
+     ]
+    },
+    {
+     "answer": "Nucleolus",
+     "tier": "low",
+     "aliases": [
+      "nucleolar organizer region"
+     ]
+    },
+    {
+     "answer": "Chromocenter",
+     "tier": "low",
+     "aliases": [
+      "chromocentre"
+     ]
+    },
+    {
+     "answer": "Lampbrush chromosome",
+     "tier": "off",
+     "aliases": [
+      "lampbrush"
+     ]
+    },
+    {
+     "answer": "Polycomb body",
+     "tier": "off",
+     "aliases": [
+      "Polycomb bodies",
+      "Pc body"
+     ]
+    },
+    {
+     "answer": "Senescence-associated heterochromatin foci",
+     "tier": "off",
+     "aliases": [
+      "SAHF",
+      "senescence associated heterochromatin focus"
+     ]
+    },
+    {
+     "answer": "Nucleosome clutch",
+     "tier": "off",
+     "aliases": [
+      "clutch",
+      "clutches"
+     ]
+    },
+    {
+     "answer": "Insulated neighborhood",
+     "tier": "off",
+     "aliases": [
+      "insulated neighbourhood"
+     ]
+    },
+    {
+     "answer": "Nucleolus-associated domain",
+     "tier": "off",
+     "aliases": [
+      "NAD",
+      "NADs"
+     ]
+    },
+    {
+     "answer": "Chromomere",
+     "tier": "off"
+    },
+    {
+     "answer": "Nuclear scaffold",
+     "tier": "off",
+     "aliases": [
+      "chromosome scaffold",
+      "matrix attachment region",
+      "scaffold attachment region",
+      "MAR",
+      "SAR"
+     ]
+    },
+    {
+     "answer": "Protamine toroid",
+     "tier": "off",
+     "aliases": [
+      "toroid",
+      "protamine"
+     ]
+    }
+   ],
+   "reject": [
+    "nucleoid",
+    "nucleoside",
+    "chromatid bridge",
+    "nucleotide",
+    "chromaffin"
+   ]
+  },
+  {
+   "id": "epigenetics-08",
+   "text": "Name one of the 18 human histone (lysine) deacetylases, counting the sirtuins",
+   "difficulty": "easy",
+   "family": "human-hdacs",
+   "note": "The 11 classical HDACs need a zinc ion, while the 7 sirtuins burn one NAD+ for every acetyl group they remove.",
+   "sources": [
+    "Recommended Tool Compounds: Isoform- and Class-Specific Histone Deacetylase Inhibitors (HDAC1-11 table), https://pmc.ncbi.nlm.nih.gov/articles/PMC12993782/",
+    "Wikipedia: Histone deacetylase inhibitor (classes, SIRT1-7), https://en.wikipedia.org/wiki/Histone_deacetylase_inhibitor"
+   ],
+   "answers": [
+    {
+     "answer": "HDAC1",
+     "tier": "well",
+     "aliases": [
+      "histone deacetylase 1",
+      "HDAC"
+     ]
+    },
+    {
+     "answer": "SIRT1",
+     "tier": "well",
+     "aliases": [
+      "sirtuin 1",
+      "sirtuin"
+     ]
+    },
+    {
+     "answer": "HDAC2",
+     "tier": "high",
+     "aliases": [
+      "histone deacetylase 2"
+     ]
+    },
+    {
+     "answer": "HDAC3",
+     "tier": "high",
+     "aliases": [
+      "histone deacetylase 3"
+     ]
+    },
+    {
+     "answer": "HDAC6",
+     "tier": "high",
+     "aliases": [
+      "histone deacetylase 6"
+     ]
+    },
+    {
+     "answer": "SIRT2",
+     "tier": "high",
+     "aliases": [
+      "sirtuin 2"
+     ]
+    },
+    {
+     "answer": "SIRT3",
+     "tier": "high",
+     "aliases": [
+      "sirtuin 3"
+     ]
+    },
+    {
+     "answer": "HDAC4",
+     "tier": "mid",
+     "aliases": [
+      "histone deacetylase 4"
+     ]
+    },
+    {
+     "answer": "HDAC8",
+     "tier": "mid",
+     "aliases": [
+      "histone deacetylase 8"
+     ]
+    },
+    {
+     "answer": "HDAC5",
+     "tier": "mid",
+     "aliases": [
+      "histone deacetylase 5"
+     ]
+    },
+    {
+     "answer": "SIRT6",
+     "tier": "mid",
+     "aliases": [
+      "sirtuin 6"
+     ]
+    },
+    {
+     "answer": "HDAC7",
+     "tier": "mid",
+     "aliases": [
+      "histone deacetylase 7"
+     ]
+    },
+    {
+     "answer": "HDAC9",
+     "tier": "low",
+     "aliases": [
+      "histone deacetylase 9"
+     ]
+    },
+    {
+     "answer": "HDAC10",
+     "tier": "low",
+     "aliases": [
+      "histone deacetylase 10"
+     ]
+    },
+    {
+     "answer": "SIRT5",
+     "tier": "low",
+     "aliases": [
+      "sirtuin 5"
+     ]
+    },
+    {
+     "answer": "SIRT7",
+     "tier": "low",
+     "aliases": [
+      "sirtuin 7"
+     ]
+    },
+    {
+     "answer": "HDAC11",
+     "tier": "off",
+     "aliases": [
+      "histone deacetylase 11"
+     ]
+    },
+    {
+     "answer": "SIRT4",
+     "tier": "off",
+     "aliases": [
+      "sirtuin 4"
+     ]
+    }
+   ],
+   "reject": [
+    "HDAC12",
+    "SIRT8",
+    "Sir2",
+    "HAT1"
+   ]
+  },
+  {
+   "id": "epigenetics-09",
+   "text": "Name a disease that an FDA-approved inhibitor of an HDAC, DNMT, EZH2, IDH or menin has been labeled to treat (through 2025)",
+   "difficulty": "medium",
+   "family": "epigenetic-drug-indications",
+   "note": "Valproate had been an epilepsy drug for decades before two 2001 papers showed that it also inhibits histone deacetylases.",
+   "sources": [
+    "openFDA drug labels (vorinostat, romidepsin, belinostat, givinostat, azacitidine, decitabine, tazemetostat, IDH and menin inhibitors, valproate, phenylbutyrate), https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22azacitidine%22&limit=1",
+    "General knowledge: the 2001 reports of valproate as an HDAC inhibitor; panobinostat for myeloma (2015) and phenylbutyrate-taurursodiol for ALS (2022) approvals"
+   ],
+   "answers": [
+    {
+     "answer": "Acute myeloid leukemia",
+     "tier": "well",
+     "aliases": [
+      "AML",
+      "leukemia",
+      "leukaemia",
+      "acute myelogenous leukemia",
+      "acute myeloid leukaemia"
+     ]
+    },
+    {
+     "answer": "Cutaneous T-cell lymphoma",
+     "tier": "high",
+     "aliases": [
+      "CTCL",
+      "T-cell lymphoma",
+      "lymphoma",
+      "mycosis fungoides",
+      "Sezary syndrome"
+     ]
+    },
+    {
+     "answer": "Myelodysplastic syndrome",
+     "tier": "high",
+     "aliases": [
+      "MDS",
+      "myelodysplasia",
+      "myelodysplastic syndromes",
+      "refractory anemia",
+      "myelodysplastic neoplasm"
+     ]
+    },
+    {
+     "answer": "Multiple myeloma",
+     "tier": "mid",
+     "aliases": [
+      "myeloma"
+     ]
+    },
+    {
+     "answer": "Peripheral T-cell lymphoma",
+     "tier": "mid",
+     "aliases": [
+      "PTCL"
+     ]
+    },
+    {
+     "answer": "Follicular lymphoma",
+     "tier": "mid",
+     "aliases": [
+      "FL",
+      "B-cell lymphoma",
+      "non-Hodgkin lymphoma"
+     ]
+    },
+    {
+     "answer": "Duchenne muscular dystrophy",
+     "tier": "mid",
+     "aliases": [
+      "DMD",
+      "muscular dystrophy",
+      "Duchenne"
+     ]
+    },
+    {
+     "answer": "Epithelioid sarcoma",
+     "tier": "mid",
+     "aliases": [
+      "sarcoma"
+     ]
+    },
+    {
+     "answer": "Epilepsy",
+     "tier": "mid",
+     "aliases": [
+      "seizures",
+      "absence seizures",
+      "partial seizures"
+     ]
+    },
+    {
+     "answer": "Low-grade glioma",
+     "tier": "low",
+     "aliases": [
+      "glioma",
+      "brain tumor",
+      "brain cancer",
+      "grade 2 glioma"
+     ]
+    },
+    {
+     "answer": "Astrocytoma",
+     "tier": "low"
+    },
+    {
+     "answer": "Oligodendroglioma",
+     "tier": "low"
+    },
+    {
+     "answer": "Cholangiocarcinoma",
+     "tier": "low",
+     "aliases": [
+      "bile duct cancer"
+     ]
+    },
+    {
+     "answer": "Chronic myelomonocytic leukemia",
+     "tier": "low",
+     "aliases": [
+      "CMML"
+     ]
+    },
+    {
+     "answer": "Acute lymphoblastic leukemia",
+     "tier": "low",
+     "aliases": [
+      "ALL",
+      "acute lymphocytic leukemia",
+      "KMT2A-rearranged leukemia",
+      "MLL-rearranged leukemia",
+      "acute leukemia",
+      "mixed lineage leukemia"
+     ]
+    },
+    {
+     "answer": "Bipolar disorder",
+     "tier": "low",
+     "aliases": [
+      "mania",
+      "bipolar",
+      "manic episodes"
+     ]
+    },
+    {
+     "answer": "Juvenile myelomonocytic leukemia",
+     "tier": "off",
+     "aliases": [
+      "JMML"
+     ]
+    },
+    {
+     "answer": "Migraine",
+     "tier": "off",
+     "aliases": [
+      "migraines",
+      "migraine headache"
+     ]
+    },
+    {
+     "answer": "Urea cycle disorder",
+     "tier": "off",
+     "aliases": [
+      "urea cycle disorders",
+      "OTC deficiency",
+      "ornithine transcarbamylase deficiency"
+     ]
+    },
+    {
+     "answer": "Amyotrophic lateral sclerosis",
+     "tier": "off",
+     "aliases": [
+      "ALS",
+      "Lou Gehrigs disease"
+     ]
+    }
+   ],
+   "reject": [
+    "chronic lymphocytic leukemia",
+    "Hodgkin lymphoma",
+    "synovial sarcoma"
+   ]
+  },
+  {
+   "id": "epigenetics-10",
+   "text": "Name a human genetic syndrome caused by a broken chromatin gene, faulty imprinting or abnormal DNA methylation",
+   "difficulty": "medium",
+   "family": "chromatin-syndromes",
+   "note": "Losing the same stretch of chromosome 15 gives one syndrome if it came from the father and a different one if it came from the mother.",
+   "sources": [
+    "UniProt disease annotations for about 100 human chromatin genes, https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(gene_exact:KMT2D)&format=tsv&fields=gene_primary,cc_disease",
+    "Epigenetics of cognition and behavior: insights from Mendelian disorders of epigenetic machinery, https://pmc.ncbi.nlm.nih.gov/articles/PMC10224589/",
+    "Wikipedia: Genomic imprinting, https://en.wikipedia.org/wiki/Genomic_imprinting"
+   ],
+   "answers": [
+    {
+     "answer": "Rett syndrome",
+     "tier": "well",
+     "aliases": [
+      "Rett"
+     ]
+    },
+    {
+     "answer": "Prader-Willi syndrome",
+     "tier": "well",
+     "aliases": [
+      "Prader-Willi",
+      "PWS"
+     ]
+    },
+    {
+     "answer": "Angelman syndrome",
+     "tier": "well",
+     "aliases": [
+      "Angelman"
+     ]
+    },
+    {
+     "answer": "Beckwith-Wiedemann syndrome",
+     "tier": "high",
+     "aliases": [
+      "Beckwith-Wiedemann",
+      "BWS"
+     ]
+    },
+    {
+     "answer": "Fragile X syndrome",
+     "tier": "high",
+     "aliases": [
+      "Fragile X",
+      "FXS"
+     ]
+    },
+    {
+     "answer": "Kabuki syndrome",
+     "tier": "high",
+     "aliases": [
+      "Kabuki"
+     ]
+    },
+    {
+     "answer": "Rubinstein-Taybi syndrome",
+     "tier": "high",
+     "aliases": [
+      "Rubinstein-Taybi",
+      "RSTS",
+      "RTS"
+     ]
+    },
+    {
+     "answer": "Sotos syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Sotos"
+     ]
+    },
+    {
+     "answer": "Weaver syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Weaver"
+     ]
+    },
+    {
+     "answer": "CHARGE syndrome",
+     "tier": "mid",
+     "aliases": [
+      "CHARGE"
+     ]
+    },
+    {
+     "answer": "Cornelia de Lange syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Cornelia de Lange",
+      "CdLS"
+     ]
+    },
+    {
+     "answer": "Coffin-Siris syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Coffin-Siris"
+     ]
+    },
+    {
+     "answer": "ICF syndrome",
+     "tier": "mid",
+     "aliases": [
+      "ICF",
+      "immunodeficiency centromeric instability facial anomalies"
+     ]
+    },
+    {
+     "answer": "Silver-Russell syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Silver-Russell",
+      "Russell-Silver syndrome"
+     ]
+    },
+    {
+     "answer": "ATR-X syndrome",
+     "tier": "mid",
+     "aliases": [
+      "ATRX",
+      "ATRX syndrome",
+      "alpha thalassemia X-linked intellectual disability"
+     ]
+    },
+    {
+     "answer": "Facioscapulohumeral muscular dystrophy",
+     "tier": "mid",
+     "aliases": [
+      "FSHD",
+      "facioscapulohumeral dystrophy"
+     ]
+    },
+    {
+     "answer": "Tatton-Brown-Rahman syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Tatton-Brown-Rahman",
+      "TBRS",
+      "DNMT3A overgrowth syndrome"
+     ]
+    },
+    {
+     "answer": "Kleefstra syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Kleefstra"
+     ]
+    },
+    {
+     "answer": "Wiedemann-Steiner syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Wiedemann-Steiner"
+     ]
+    },
+    {
+     "answer": "Smith-Magenis syndrome",
+     "tier": "low",
+     "aliases": [
+      "Smith-Magenis"
+     ]
+    },
+    {
+     "answer": "Floating-Harbor syndrome",
+     "tier": "low",
+     "aliases": [
+      "Floating-Harbor"
+     ]
+    },
+    {
+     "answer": "Claes-Jensen syndrome",
+     "tier": "low",
+     "aliases": [
+      "Claes-Jensen"
+     ]
+    },
+    {
+     "answer": "Siderius syndrome",
+     "tier": "low",
+     "aliases": [
+      "Siderius X-linked intellectual disability"
+     ]
+    },
+    {
+     "answer": "Borjeson-Forssman-Lehmann syndrome",
+     "tier": "low",
+     "aliases": [
+      "Borjeson-Forssman-Lehmann",
+      "BFLS"
+     ]
+    },
+    {
+     "answer": "Nicolaides-Baraitser syndrome",
+     "tier": "low",
+     "aliases": [
+      "Nicolaides-Baraitser"
+     ]
+    },
+    {
+     "answer": "Cohen-Gibson syndrome",
+     "tier": "low",
+     "aliases": [
+      "Cohen-Gibson"
+     ]
+    },
+    {
+     "answer": "Imagawa-Matsumoto syndrome",
+     "tier": "low",
+     "aliases": [
+      "Imagawa-Matsumoto"
+     ]
+    },
+    {
+     "answer": "Arboleda-Tham syndrome",
+     "tier": "low",
+     "aliases": [
+      "Arboleda-Tham",
+      "KAT6A syndrome"
+     ]
+    },
+    {
+     "answer": "Ohdo syndrome",
+     "tier": "low",
+     "aliases": [
+      "Say-Barber-Biesecker-Young-Simpson syndrome",
+      "SBBYS",
+      "SBBYSS"
+     ]
+    },
+    {
+     "answer": "Genitopatellar syndrome",
+     "tier": "low",
+     "aliases": [
+      "genitopatellar"
+     ]
+    },
+    {
+     "answer": "Koolen-de Vries syndrome",
+     "tier": "low",
+     "aliases": [
+      "Koolen-de Vries"
+     ]
+    },
+    {
+     "answer": "KBG syndrome",
+     "tier": "low",
+     "aliases": [
+      "KBG"
+     ]
+    },
+    {
+     "answer": "Helsmoortel-Van der Aa syndrome",
+     "tier": "low",
+     "aliases": [
+      "ADNP syndrome",
+      "Helsmoortel-Van der Aa"
+     ]
+    },
+    {
+     "answer": "Bohring-Opitz syndrome",
+     "tier": "low",
+     "aliases": [
+      "Bohring-Opitz"
+     ]
+    },
+    {
+     "answer": "Bainbridge-Ropers syndrome",
+     "tier": "low",
+     "aliases": [
+      "Bainbridge-Ropers"
+     ]
+    },
+    {
+     "answer": "Shashi-Pena syndrome",
+     "tier": "low",
+     "aliases": [
+      "Shashi-Pena"
+     ]
+    },
+    {
+     "answer": "Luscan-Lumish syndrome",
+     "tier": "low",
+     "aliases": [
+      "Luscan-Lumish"
+     ]
+    },
+    {
+     "answer": "Rauch-Steindl syndrome",
+     "tier": "low",
+     "aliases": [
+      "Rauch-Steindl"
+     ]
+    },
+    {
+     "answer": "Menke-Hennekam syndrome",
+     "tier": "low",
+     "aliases": [
+      "Menke-Hennekam"
+     ]
+    },
+    {
+     "answer": "Snijders Blok-Campeau syndrome",
+     "tier": "low",
+     "aliases": [
+      "Snijders Blok-Campeau"
+     ]
+    },
+    {
+     "answer": "Sifrim-Hitz-Weiss syndrome",
+     "tier": "low",
+     "aliases": [
+      "Sifrim-Hitz-Weiss"
+     ]
+    },
+    {
+     "answer": "Pilarowski-Bjornsson syndrome",
+     "tier": "low",
+     "aliases": [
+      "Pilarowski-Bjornsson"
+     ]
+    },
+    {
+     "answer": "Rhabdoid tumor predisposition syndrome",
+     "tier": "low",
+     "aliases": [
+      "rhabdoid tumor"
+     ]
+    },
+    {
+     "answer": "MECP2 duplication syndrome",
+     "tier": "low",
+     "aliases": [
+      "Lubs syndrome"
+     ]
+    },
+    {
+     "answer": "Cockayne syndrome",
+     "tier": "low",
+     "aliases": [
+      "Cockayne"
+     ]
+    },
+    {
+     "answer": "Coffin-Lowry syndrome",
+     "tier": "low",
+     "aliases": [
+      "Coffin-Lowry"
+     ]
+    },
+    {
+     "answer": "O'Donnell-Luria-Rodan syndrome",
+     "tier": "low",
+     "aliases": [
+      "ODLURO"
+     ]
+    },
+    {
+     "answer": "Pseudohypoparathyroidism",
+     "tier": "low",
+     "aliases": [
+      "pseudohypoparathyroidism type 1B",
+      "PHP1B"
+     ]
+    },
+    {
+     "answer": "BAP1 tumor predisposition syndrome",
+     "tier": "low",
+     "aliases": [
+      "BAP1 cancer syndrome"
+     ]
+    },
+    {
+     "answer": "Temple syndrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Kagami-Ogata syndrome",
+     "tier": "off",
+     "aliases": [
+      "Kagami-Ogata"
+     ]
+    },
+    {
+     "answer": "Transient neonatal diabetes",
+     "tier": "off",
+     "aliases": [
+      "TNDM",
+      "transient neonatal diabetes mellitus"
+     ]
+    },
+    {
+     "answer": "Schimke immuno-osseous dysplasia",
+     "tier": "off",
+     "aliases": [
+      "Schimke"
+     ]
+    },
+    {
+     "answer": "HSAN1E",
+     "tier": "off",
+     "aliases": [
+      "hereditary sensory neuropathy 1E",
+      "HSN1E"
+     ]
+    },
+    {
+     "answer": "ADCA-DN",
+     "tier": "off",
+     "aliases": [
+      "ADCADN",
+      "autosomal dominant cerebellar ataxia deafness and narcolepsy"
+     ]
+    },
+    {
+     "answer": "Rahman syndrome",
+     "tier": "off",
+     "aliases": [
+      "HIST1H1E syndrome"
+     ]
+    },
+    {
+     "answer": "Beck-Fahrner syndrome",
+     "tier": "off",
+     "aliases": [
+      "Beck-Fahrner",
+      "TET3 deficiency"
+     ]
+    },
+    {
+     "answer": "Bryant-Li-Bhoj syndrome",
+     "tier": "off",
+     "aliases": [
+      "Bryant-Li-Bhoj"
+     ]
+    },
+    {
+     "answer": "Heyn-Sproul-Jackson syndrome",
+     "tier": "off",
+     "aliases": [
+      "Heyn-Sproul-Jackson"
+     ]
+    },
+    {
+     "answer": "Bosma arhinia microphthalmia syndrome",
+     "tier": "off",
+     "aliases": [
+      "Bosma syndrome",
+      "BAMS"
+     ]
+    },
+    {
+     "answer": "Chung-Jansen syndrome",
+     "tier": "off",
+     "aliases": [
+      "Chung-Jansen"
+     ]
+    },
+    {
+     "answer": "Rabin-Pappas syndrome",
+     "tier": "off",
+     "aliases": [
+      "Rabin-Pappas"
+     ]
+    },
+    {
+     "answer": "Diets-Jongmans syndrome",
+     "tier": "off",
+     "aliases": [
+      "Diets-Jongmans"
+     ]
+    },
+    {
+     "answer": "Stolerman syndrome",
+     "tier": "off",
+     "aliases": [
+      "Stolerman neurodevelopmental syndrome"
+     ]
+    },
+    {
+     "answer": "Kury-Isidor syndrome",
+     "tier": "off",
+     "aliases": [
+      "Kury-Isidor"
+     ]
+    }
+   ],
+   "reject": [
+    "Down syndrome",
+    "Turner syndrome",
+    "Klinefelter syndrome",
+    "Marfan syndrome",
+    "Noonan syndrome"
+   ]
+  },
+  {
+   "id": "epigenetics-11",
+   "text": "Name a part, protein or structural feature of the nucleosome",
+   "difficulty": "medium",
+   "family": "nucleosome",
+   "note": "LANA, a herpesvirus protein, was the first partner caught in a crystal structure gripping the negatively charged patch on the histone surface.",
+   "sources": [
+    "Nucleosome Structure and Function, https://pmc.ncbi.nlm.nih.gov/articles/PMC4378457/",
+    "Wikipedia: Nucleosome, https://en.wikipedia.org/wiki/Nucleosome"
+   ],
+   "answers": [
+    {
+     "answer": "Histone octamer",
+     "tier": "well",
+     "aliases": [
+      "histone core",
+      "octamer",
+      "core histones",
+      "histones",
+      "histone",
+      "histone proteins"
+     ]
+    },
+    {
+     "answer": "DNA",
+     "tier": "well",
+     "aliases": [
+      "nucleosomal DNA",
+      "147 bp of DNA",
+      "147 base pairs",
+      "wrapped DNA"
+     ]
+    },
+    {
+     "answer": "Histone H3",
+     "tier": "high",
+     "aliases": [
+      "H3"
+     ]
+    },
+    {
+     "answer": "Histone H4",
+     "tier": "high",
+     "aliases": [
+      "H4"
+     ]
+    },
+    {
+     "answer": "Histone H2A",
+     "tier": "high",
+     "aliases": [
+      "H2A"
+     ]
+    },
+    {
+     "answer": "Histone H2B",
+     "tier": "high",
+     "aliases": [
+      "H2B"
+     ]
+    },
+    {
+     "answer": "Linker DNA",
+     "tier": "high"
+    },
+    {
+     "answer": "Histone tail",
+     "tier": "high",
+     "aliases": [
+      "tails",
+      "N-terminal tail",
+      "H3 tail",
+      "histone tails",
+      "H4 tail"
+     ]
+    },
+    {
+     "answer": "Histone H1",
+     "tier": "mid",
+     "aliases": [
+      "H1",
+      "linker histone"
+     ]
+    },
+    {
+     "answer": "H2A-H2B dimer",
+     "tier": "mid",
+     "aliases": [
+      "H2A/H2B dimer",
+      "H2A H2B"
+     ]
+    },
+    {
+     "answer": "H3-H4 tetramer",
+     "tier": "mid",
+     "aliases": [
+      "H3/H4 tetramer",
+      "(H3-H4)2 tetramer",
+      "H3-H4 dimer",
+      "tetramer"
+     ]
+    },
+    {
+     "answer": "Acidic patch",
+     "tier": "mid",
+     "aliases": [
+      "H2A acidic patch",
+      "H2A-H2B acidic patch"
+     ]
+    },
+    {
+     "answer": "Dyad",
+     "tier": "mid",
+     "aliases": [
+      "dyad axis",
+      "nucleosome dyad",
+      "pseudo-twofold axis"
+     ]
+    },
+    {
+     "answer": "Core particle",
+     "tier": "mid",
+     "aliases": [
+      "nucleosome core particle",
+      "NCP"
+     ]
+    },
+    {
+     "answer": "Histone fold",
+     "tier": "low",
+     "aliases": [
+      "histone fold domain",
+      "handshake motif"
+     ]
+    },
+    {
+     "answer": "Superhelix",
+     "tier": "low",
+     "aliases": [
+      "DNA superhelix",
+      "left-handed superhelix",
+      "left-handed supercoil",
+      "supercoil"
+     ]
+    },
+    {
+     "answer": "Superhelical location",
+     "tier": "low",
+     "aliases": [
+      "SHL",
+      "superhelix location"
+     ]
+    },
+    {
+     "answer": "DNA entry/exit site",
+     "tier": "low",
+     "aliases": [
+      "entry site",
+      "exit site",
+      "DNA ends",
+      "entry-exit site"
+     ]
+    },
+    {
+     "answer": "Minor groove",
+     "tier": "low"
+    },
+    {
+     "answer": "Major groove",
+     "tier": "low"
+    },
+    {
+     "answer": "Arginine anchor",
+     "tier": "low",
+     "aliases": [
+      "arginine",
+      "arginine finger",
+      "arginine minor groove contact"
+     ]
+    },
+    {
+     "answer": "Disk face",
+     "tier": "low",
+     "aliases": [
+      "nucleosome face",
+      "disc face",
+      "nucleosome surface",
+      "histone surface",
+      "lateral surface"
+     ]
+    },
+    {
+     "answer": "Gyre",
+     "tier": "low",
+     "aliases": [
+      "DNA gyre",
+      "gyres",
+      "DNA turn"
+     ]
+    },
+    {
+     "answer": "Salt bridge",
+     "tier": "low",
+     "aliases": [
+      "hydrogen bond",
+      "electrostatic interaction",
+      "ionic interaction"
+     ]
+    },
+    {
+     "answer": "Four-helix bundle",
+     "tier": "low",
+     "aliases": [
+      "4-helix bundle"
+     ]
+    },
+    {
+     "answer": "Phosphate backbone",
+     "tier": "low",
+     "aliases": [
+      "DNA backbone",
+      "phosphates"
+     ]
+    },
+    {
+     "answer": "H2A docking domain",
+     "tier": "off",
+     "aliases": [
+      "docking domain"
+     ]
+    },
+    {
+     "answer": "Alpha-N helix",
+     "tier": "off",
+     "aliases": [
+      "H3 alpha N helix",
+      "alphaN"
+     ]
+    },
+    {
+     "answer": "Alpha-C helix",
+     "tier": "off",
+     "aliases": [
+      "H2B alpha C helix",
+      "alphaC"
+     ]
+    },
+    {
+     "answer": "L1 loop",
+     "tier": "off",
+     "aliases": [
+      "H2A L1 loop",
+      "L1L2 loop",
+      "loop L1",
+      "loop L2"
+     ]
+    },
+    {
+     "answer": "Alpha-2 helix",
+     "tier": "off",
+     "aliases": [
+      "alpha 1 helix",
+      "alpha 3 helix",
+      "alpha helix",
+      "central helix"
+     ]
+    },
+    {
+     "answer": "C-terminal tail",
+     "tier": "off",
+     "aliases": [
+      "H2A C-terminal tail",
+      "H2A C-terminus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epigenetics-12",
+   "text": "Name a compound reported to inhibit a histone deacetylase or a sirtuin (by the end of 2025)",
+   "difficulty": "medium",
+   "family": "hdac-inhibitors",
+   "note": "Vorinostat grew out of the observation that the solvent DMSO makes leukemia cells mature; chemists then built better polar molecules.",
+   "sources": [
+    "Recommended Tool Compounds: Isoform- and Class-Specific Histone Deacetylase Inhibitors, https://pmc.ncbi.nlm.nih.gov/articles/PMC12993782/",
+    "Wikipedia: Histone deacetylase inhibitor, https://en.wikipedia.org/wiki/Histone_deacetylase_inhibitor",
+    "Anticancer Therapy with HDAC Inhibitors, https://pmc.ncbi.nlm.nih.gov/articles/PMC7915831/"
+   ],
+   "answers": [
+    {
+     "answer": "Vorinostat",
+     "tier": "well",
+     "aliases": [
+      "SAHA",
+      "Zolinza",
+      "suberoylanilide hydroxamic acid"
+     ]
+    },
+    {
+     "answer": "Trichostatin A",
+     "tier": "well",
+     "aliases": [
+      "TSA",
+      "trichostatin"
+     ]
+    },
+    {
+     "answer": "Romidepsin",
+     "tier": "high",
+     "aliases": [
+      "Istodax",
+      "FK228",
+      "FK-228",
+      "depsipeptide",
+      "FR901228"
+     ]
+    },
+    {
+     "answer": "Panobinostat",
+     "tier": "high",
+     "aliases": [
+      "Farydak",
+      "LBH589"
+     ]
+    },
+    {
+     "answer": "Belinostat",
+     "tier": "high",
+     "aliases": [
+      "Beleodaq",
+      "PXD101"
+     ]
+    },
+    {
+     "answer": "Valproic acid",
+     "tier": "high",
+     "aliases": [
+      "valproate",
+      "VPA",
+      "Depakote",
+      "sodium valproate",
+      "divalproex"
+     ]
+    },
+    {
+     "answer": "Butyrate",
+     "tier": "high",
+     "aliases": [
+      "butyric acid",
+      "sodium butyrate"
+     ]
+    },
+    {
+     "answer": "Entinostat",
+     "tier": "high",
+     "aliases": [
+      "MS-275"
+     ]
+    },
+    {
+     "answer": "Givinostat",
+     "tier": "mid",
+     "aliases": [
+      "Duvyzat",
+      "ITF2357"
+     ]
+    },
+    {
+     "answer": "Tucidinostat",
+     "tier": "mid",
+     "aliases": [
+      "chidamide",
+      "Epidaza"
+     ]
+    },
+    {
+     "answer": "Ricolinostat",
+     "tier": "mid",
+     "aliases": [
+      "ACY-1215",
+      "rocilinostat"
+     ]
+    },
+    {
+     "answer": "Tubastatin A",
+     "tier": "mid",
+     "aliases": [
+      "tubastatin"
+     ]
+    },
+    {
+     "answer": "Nicotinamide",
+     "tier": "mid",
+     "aliases": [
+      "niacinamide",
+      "vitamin B3",
+      "NAM"
+     ]
+    },
+    {
+     "answer": "EX-527",
+     "tier": "mid",
+     "aliases": [
+      "selisistat",
+      "EX527"
+     ]
+    },
+    {
+     "answer": "Mocetinostat",
+     "tier": "mid",
+     "aliases": [
+      "MGCD0103"
+     ]
+    },
+    {
+     "answer": "Phenylbutyrate",
+     "tier": "mid",
+     "aliases": [
+      "4-phenylbutyrate",
+      "sodium phenylbutyrate",
+      "4-PBA",
+      "phenylbutyric acid",
+      "Buphenyl"
+     ]
+    },
+    {
+     "answer": "Sulforaphane",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tubacin",
+     "tier": "mid"
+    },
+    {
+     "answer": "RGFP966",
+     "tier": "mid"
+    },
+    {
+     "answer": "Resveratrol",
+     "tier": "low"
+    },
+    {
+     "answer": "EGCG",
+     "tier": "low",
+     "aliases": [
+      "epigallocatechin gallate"
+     ]
+    },
+    {
+     "answer": "Carbamazepine",
+     "tier": "low"
+    },
+    {
+     "answer": "MC1568",
+     "tier": "low"
+    },
+    {
+     "answer": "JBI-802",
+     "tier": "low"
+    },
+    {
+     "answer": "Zabadinostat",
+     "tier": "low",
+     "aliases": [
+      "CXD101"
+     ]
+    },
+    {
+     "answer": "Bisthianostat",
+     "tier": "low"
+    },
+    {
+     "answer": "SBHA",
+     "tier": "low",
+     "aliases": [
+      "suberohydroxamic acid"
+     ]
+    },
+    {
+     "answer": "Isonicotinamide",
+     "tier": "low"
+    },
+    {
+     "answer": "Quisinostat",
+     "tier": "low",
+     "aliases": [
+      "JNJ-26481585"
+     ]
+    },
+    {
+     "answer": "Pracinostat",
+     "tier": "low",
+     "aliases": [
+      "SB939"
+     ]
+    },
+    {
+     "answer": "Abexinostat",
+     "tier": "low",
+     "aliases": [
+      "PCI-24781"
+     ]
+    },
+    {
+     "answer": "Resminostat",
+     "tier": "low",
+     "aliases": [
+      "4SC-201"
+     ]
+    },
+    {
+     "answer": "Trapoxin",
+     "tier": "low",
+     "aliases": [
+      "trapoxin A",
+      "trapoxin B"
+     ]
+    },
+    {
+     "answer": "Apicidin",
+     "tier": "low"
+    },
+    {
+     "answer": "Largazole",
+     "tier": "low"
+    },
+    {
+     "answer": "Tacedinaline",
+     "tier": "low",
+     "aliases": [
+      "CI-994"
+     ]
+    },
+    {
+     "answer": "PCI-34051",
+     "tier": "low"
+    },
+    {
+     "answer": "Citarinostat",
+     "tier": "low",
+     "aliases": [
+      "ACY-241"
+     ]
+    },
+    {
+     "answer": "Nexturastat A",
+     "tier": "low",
+     "aliases": [
+      "nexturastat"
+     ]
+    },
+    {
+     "answer": "CUDC-101",
+     "tier": "low"
+    },
+    {
+     "answer": "Fimepinostat",
+     "tier": "low",
+     "aliases": [
+      "CUDC-907"
+     ]
+    },
+    {
+     "answer": "Sirtinol",
+     "tier": "low"
+    },
+    {
+     "answer": "Cambinol",
+     "tier": "low"
+    },
+    {
+     "answer": "Suramin",
+     "tier": "low"
+    },
+    {
+     "answer": "AGK2",
+     "tier": "low"
+    },
+    {
+     "answer": "SirReal2",
+     "tier": "low"
+    },
+    {
+     "answer": "Tenovin-6",
+     "tier": "low",
+     "aliases": [
+      "tenovin",
+      "tenovin-1"
+     ]
+    },
+    {
+     "answer": "Beta-hydroxybutyrate",
+     "tier": "low",
+     "aliases": [
+      "BHB",
+      "3-hydroxybutyrate",
+      "beta-hydroxybutyric acid"
+     ]
+    },
+    {
+     "answer": "Scriptaid",
+     "tier": "low"
+    },
+    {
+     "answer": "M344",
+     "tier": "low"
+    },
+    {
+     "answer": "Droxinostat",
+     "tier": "low"
+    },
+    {
+     "answer": "TMP269",
+     "tier": "low"
+    },
+    {
+     "answer": "TMP195",
+     "tier": "low"
+    },
+    {
+     "answer": "LMK-235",
+     "tier": "low"
+    },
+    {
+     "answer": "Martinostat",
+     "tier": "low"
+    },
+    {
+     "answer": "Curcumin",
+     "tier": "low",
+     "aliases": [
+      "turmeric"
+     ]
+    },
+    {
+     "answer": "Splitomicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pyroxamide",
+     "tier": "low"
+    },
+    {
+     "answer": "Oxamflatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Salermide",
+     "tier": "low"
+    },
+    {
+     "answer": "Dacinostat",
+     "tier": "low",
+     "aliases": [
+      "LAQ824"
+     ]
+    },
+    {
+     "answer": "Ivaltinostat",
+     "tier": "low",
+     "aliases": [
+      "CG200745"
+     ]
+    },
+    {
+     "answer": "Bufexamac",
+     "tier": "low"
+    },
+    {
+     "answer": "Tinostamustine",
+     "tier": "low",
+     "aliases": [
+      "EDO-S101"
+     ]
+    },
+    {
+     "answer": "BRD3308",
+     "tier": "low"
+    },
+    {
+     "answer": "AR-42",
+     "tier": "low"
+    },
+    {
+     "answer": "Domatinostat",
+     "tier": "low",
+     "aliases": [
+      "4SC-202"
+     ]
+    },
+    {
+     "answer": "Remetinostat",
+     "tier": "low",
+     "aliases": [
+      "SHP-141"
+     ]
+    },
+    {
+     "answer": "Nanatinostat",
+     "tier": "low",
+     "aliases": [
+      "tractinostat",
+      "CHR-3996"
+     ]
+    },
+    {
+     "answer": "WT161",
+     "tier": "low"
+    },
+    {
+     "answer": "ACY-738",
+     "tier": "low"
+    },
+    {
+     "answer": "ACY-957",
+     "tier": "low"
+    },
+    {
+     "answer": "BML-210",
+     "tier": "low"
+    },
+    {
+     "answer": "HPOB",
+     "tier": "low"
+    },
+    {
+     "answer": "Merck60",
+     "tier": "low",
+     "aliases": [
+      "BRD6929",
+      "BRD-6929",
+      "Cpd-60"
+     ]
+    },
+    {
+     "answer": "Santacruzamate A",
+     "tier": "low",
+     "aliases": [
+      "santacruzamate"
+     ]
+    },
+    {
+     "answer": "Depudecin",
+     "tier": "low"
+    },
+    {
+     "answer": "HC toxin",
+     "tier": "low"
+    },
+    {
+     "answer": "Chlamydocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Psammaplin A",
+     "tier": "low",
+     "aliases": [
+      "psammaplin"
+     ]
+    },
+    {
+     "answer": "Azumamide E",
+     "tier": "low",
+     "aliases": [
+      "azumamide"
+     ]
+    },
+    {
+     "answer": "Crebinostat",
+     "tier": "low"
+    },
+    {
+     "answer": "Thailandepsin A",
+     "tier": "low",
+     "aliases": [
+      "thailandepsin"
+     ]
+    },
+    {
+     "answer": "Spiruchostatin A",
+     "tier": "low",
+     "aliases": [
+      "spiruchostatin"
+     ]
+    },
+    {
+     "answer": "SIS17",
+     "tier": "off"
+    },
+    {
+     "answer": "DKFZ-748",
+     "tier": "off",
+     "aliases": [
+      "DKFZ-728"
+     ]
+    },
+    {
+     "answer": "TNG260",
+     "tier": "off"
+    },
+    {
+     "answer": "Tasquinimod",
+     "tier": "off"
+    },
+    {
+     "answer": "BG45",
+     "tier": "off"
+    },
+    {
+     "answer": "CAY10603",
+     "tier": "off"
+    },
+    {
+     "answer": "FT895",
+     "tier": "off"
+    },
+    {
+     "answer": "Rodin-A",
+     "tier": "off"
+    },
+    {
+     "answer": "Tianeptinaline",
+     "tier": "off"
+    },
+    {
+     "answer": "SIRT2 thiomyristoyl lysine",
+     "tier": "off",
+     "aliases": [
+      "TM",
+      "thiomyristoyl"
+     ]
+    },
+    {
+     "answer": "OSS_128167",
+     "tier": "off",
+     "aliases": [
+      "OSS-128167"
+     ]
+    },
+    {
+     "answer": "3-TYP",
+     "tier": "off"
+    },
+    {
+     "answer": "Quercetin",
+     "tier": "off"
+    },
+    {
+     "answer": "BRD4884",
+     "tier": "off"
+    },
+    {
+     "answer": "ITF3756",
+     "tier": "off"
+    },
+    {
+     "answer": "T-518",
+     "tier": "off"
+    },
+    {
+     "answer": "SE-7552",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "tazemetostat",
+    "pinometostat",
+    "epacadostat",
+    "nirogacestat",
+    "orlistat",
+    "cobicistat",
+    "trichostatin C"
+   ]
+  },
+  {
+   "id": "epigenetics-13",
+   "text": "Name a lab method or assay used to map or measure chromatin, histone marks or DNA methylation",
+   "difficulty": "medium",
+   "family": "epigenomics-methods",
+   "note": "Bisulfite turns plain cytosine into uracil but spares 5-methylcytosine, so every C that survives sequencing was protected.",
+   "sources": [
+    "Chromatin accessibility: methods, mechanisms, and biological insights (assay table), https://pmc.ncbi.nlm.nih.gov/articles/PMC9683059/",
+    "Chromatin accessibility profiling methods, https://pmc.ncbi.nlm.nih.gov/articles/PMC10895463/",
+    "General knowledge: epigenomics methods covered in genomics courses"
+   ],
+   "answers": [
+    {
+     "answer": "ChIP-seq",
+     "tier": "well",
+     "aliases": [
+      "ChIP",
+      "chromatin immunoprecipitation",
+      "chromatin immunoprecipitation sequencing"
+     ]
+    },
+    {
+     "answer": "ATAC-seq",
+     "tier": "well",
+     "aliases": [
+      "ATAC",
+      "assay for transposase-accessible chromatin"
+     ]
+    },
+    {
+     "answer": "Bisulfite sequencing",
+     "tier": "high",
+     "aliases": [
+      "whole-genome bisulfite sequencing",
+      "WGBS",
+      "bisulfite",
+      "bisulfite conversion",
+      "BS-seq",
+      "bisulphite sequencing"
+     ]
+    },
+    {
+     "answer": "Hi-C",
+     "tier": "high",
+     "aliases": [
+      "HiC"
+     ]
+    },
+    {
+     "answer": "CUT&RUN",
+     "tier": "high",
+     "aliases": [
+      "cut and run",
+      "cutrun"
+     ]
+    },
+    {
+     "answer": "CUT&Tag",
+     "tier": "high",
+     "aliases": [
+      "cut and tag",
+      "cutntag"
+     ]
+    },
+    {
+     "answer": "Western blot",
+     "tier": "high",
+     "aliases": [
+      "western",
+      "immunoblot"
+     ]
+    },
+    {
+     "answer": "MNase-seq",
+     "tier": "high",
+     "aliases": [
+      "MNase",
+      "micrococcal nuclease",
+      "MNase digestion"
+     ]
+    },
+    {
+     "answer": "DNase-seq",
+     "tier": "high",
+     "aliases": [
+      "DNase I hypersensitivity",
+      "DNase footprinting",
+      "DNase hypersensitivity"
+     ]
+    },
+    {
+     "answer": "Mass spectrometry",
+     "tier": "mid",
+     "aliases": [
+      "LC-MS",
+      "LC-MS/MS",
+      "mass spec",
+      "proteomics"
+     ]
+    },
+    {
+     "answer": "ChIP-qPCR",
+     "tier": "mid",
+     "aliases": [
+      "ChIP-PCR"
+     ]
+    },
+    {
+     "answer": "Nanopore sequencing",
+     "tier": "mid",
+     "aliases": [
+      "nanopore",
+      "Oxford Nanopore",
+      "direct nanopore sequencing"
+     ]
+    },
+    {
+     "answer": "Chromosome conformation capture",
+     "tier": "mid",
+     "aliases": [
+      "3C"
+     ]
+    },
+    {
+     "answer": "4C",
+     "tier": "mid",
+     "aliases": [
+      "4C-seq",
+      "circular chromosome conformation capture"
+     ]
+    },
+    {
+     "answer": "5C",
+     "tier": "mid"
+    },
+    {
+     "answer": "RRBS",
+     "tier": "mid",
+     "aliases": [
+      "reduced representation bisulfite sequencing"
+     ]
+    },
+    {
+     "answer": "MeDIP-seq",
+     "tier": "mid",
+     "aliases": [
+      "MeDIP",
+      "methylated DNA immunoprecipitation"
+     ]
+    },
+    {
+     "answer": "Methylation array",
+     "tier": "mid",
+     "aliases": [
+      "Illumina 450K",
+      "450K array",
+      "EPIC array",
+      "Infinium array",
+      "850K array",
+      "BeadChip"
+     ]
+    },
+    {
+     "answer": "FAIRE-seq",
+     "tier": "mid",
+     "aliases": [
+      "FAIRE"
+     ]
+    },
+    {
+     "answer": "Micro-C",
+     "tier": "mid"
+    },
+    {
+     "answer": "ChIA-PET",
+     "tier": "mid"
+    },
+    {
+     "answer": "HiChIP",
+     "tier": "mid",
+     "aliases": [
+      "PLAC-seq"
+     ]
+    },
+    {
+     "answer": "Immunofluorescence",
+     "tier": "mid",
+     "aliases": [
+      "immunostaining",
+      "immunohistochemistry",
+      "IF",
+      "IHC"
+     ]
+    },
+    {
+     "answer": "DNA FISH",
+     "tier": "mid",
+     "aliases": [
+      "FISH",
+      "fluorescence in situ hybridization"
+     ]
+    },
+    {
+     "answer": "ELISA",
+     "tier": "mid",
+     "aliases": [
+      "histone ELISA",
+      "HTRF",
+      "AlphaLISA"
+     ]
+    },
+    {
+     "answer": "Single-cell ATAC-seq",
+     "tier": "mid",
+     "aliases": [
+      "scATAC-seq",
+      "scATAC"
+     ]
+    },
+    {
+     "answer": "ChIP-chip",
+     "tier": "low",
+     "aliases": [
+      "ChIP-on-chip"
+     ]
+    },
+    {
+     "answer": "ChIP-exo",
+     "tier": "low"
+    },
+    {
+     "answer": "DamID",
+     "tier": "low",
+     "aliases": [
+      "DamID-seq",
+      "DNA adenine methyltransferase identification"
+     ]
+    },
+    {
+     "answer": "EM-seq",
+     "tier": "low",
+     "aliases": [
+      "enzymatic methyl-seq"
+     ]
+    },
+    {
+     "answer": "TAB-seq",
+     "tier": "low",
+     "aliases": [
+      "Tet-assisted bisulfite sequencing"
+     ]
+    },
+    {
+     "answer": "oxBS-seq",
+     "tier": "low",
+     "aliases": [
+      "oxidative bisulfite sequencing"
+     ]
+    },
+    {
+     "answer": "NOMe-seq",
+     "tier": "low",
+     "aliases": [
+      "NOMe"
+     ]
+    },
+    {
+     "answer": "PacBio sequencing",
+     "tier": "low",
+     "aliases": [
+      "SMRT sequencing",
+      "PacBio",
+      "HiFi sequencing"
+     ]
+    },
+    {
+     "answer": "Methylation-specific PCR",
+     "tier": "low",
+     "aliases": [
+      "MSP",
+      "MS-PCR"
+     ]
+    },
+    {
+     "answer": "Pyrosequencing",
+     "tier": "low",
+     "aliases": [
+      "bisulfite pyrosequencing"
+     ]
+    },
+    {
+     "answer": "Fiber-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "Southern blot",
+     "tier": "low",
+     "aliases": [
+      "methylation-sensitive Southern blot"
+     ]
+    },
+    {
+     "answer": "Methylation-sensitive restriction digest",
+     "tier": "low",
+     "aliases": [
+      "HpaII digest",
+      "methylation-sensitive restriction enzymes",
+      "HpaII"
+     ]
+    },
+    {
+     "answer": "COBRA",
+     "tier": "low",
+     "aliases": [
+      "combined bisulfite restriction analysis"
+     ]
+    },
+    {
+     "answer": "Capture Hi-C",
+     "tier": "low",
+     "aliases": [
+      "Capture-C",
+      "promoter capture Hi-C"
+     ]
+    },
+    {
+     "answer": "MBD-seq",
+     "tier": "low",
+     "aliases": [
+      "MBDCap-seq",
+      "MethylCap"
+     ]
+    },
+    {
+     "answer": "Electron microscopy",
+     "tier": "low",
+     "aliases": [
+      "cryo-EM",
+      "cryo-ET"
+     ]
+    },
+    {
+     "answer": "Histone acetyltransferase assay",
+     "tier": "low",
+     "aliases": [
+      "HDAC assay",
+      "methyltransferase assay",
+      "HAT assay",
+      "enzyme assay"
+     ]
+    },
+    {
+     "answer": "SPRITE",
+     "tier": "low",
+     "aliases": [
+      "split-pool SPRITE"
+     ]
+    },
+    {
+     "answer": "Genome architecture mapping",
+     "tier": "low",
+     "aliases": [
+      "GAM"
+     ]
+    },
+    {
+     "answer": "Super-resolution microscopy",
+     "tier": "low",
+     "aliases": [
+      "STORM",
+      "ORCA",
+      "chromatin tracing"
+     ]
+    },
+    {
+     "answer": "ACT-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "TAPS",
+     "tier": "low",
+     "aliases": [
+      "TET-assisted pyridine borane sequencing"
+     ]
+    },
+    {
+     "answer": "CUTAC",
+     "tier": "low"
+    },
+    {
+     "answer": "Triton-acid-urea gel",
+     "tier": "low",
+     "aliases": [
+      "acid urea gel",
+      "AU gel",
+      "AUT gel",
+      "TAU gel"
+     ]
+    },
+    {
+     "answer": "hMeDIP-seq",
+     "tier": "low",
+     "aliases": [
+      "hMeDIP"
+     ]
+    },
+    {
+     "answer": "Dot blot",
+     "tier": "low",
+     "aliases": [
+      "5mC dot blot"
+     ]
+    },
+    {
+     "answer": "Re-ChIP",
+     "tier": "low",
+     "aliases": [
+      "sequential ChIP"
+     ]
+    },
+    {
+     "answer": "FRAP",
+     "tier": "low"
+    },
+    {
+     "answer": "SAMOSA",
+     "tier": "off"
+    },
+    {
+     "answer": "SMAC-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "KAS-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "CATCH-IT",
+     "tier": "off"
+    },
+    {
+     "answer": "RICC-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "ChromEMT",
+     "tier": "off"
+    },
+    {
+     "answer": "MPE-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "LUMA",
+     "tier": "off",
+     "aliases": [
+      "luminometric methylation assay"
+     ]
+    },
+    {
+     "answer": "DiMeLo-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "hMe-Seal",
+     "tier": "off",
+     "aliases": [
+      "5hmC-Seal"
+     ]
+    },
+    {
+     "answer": "Mint-ChIP",
+     "tier": "off"
+    },
+    {
+     "answer": "ICeChIP",
+     "tier": "off",
+     "aliases": [
+      "internal standard calibrated ChIP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epigenetics-14",
+   "text": "Name a human protein that writes, reads, erases or helps maintain DNA methylation",
+   "difficulty": "medium",
+   "family": "dna-methylation-proteins",
+   "note": "TET1 is named after ten-eleven translocation, the chromosome swap in leukemia that first exposed the gene.",
+   "sources": [
+    "UniProt human proteins with DNA methylation GO terms, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0008327)&format=tsv",
+    "UniProt DNMT1 entry, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(gene_exact:DNMT1)+AND+(reviewed:true)&format=tsv",
+    "General knowledge: DNMT, TET, MBD and UHRF families in epigenetics courses"
+   ],
+   "answers": [
+    {
+     "answer": "DNMT1",
+     "tier": "well",
+     "aliases": [
+      "DNA methyltransferase 1",
+      "DNMT",
+      "DNA methyltransferase"
+     ]
+    },
+    {
+     "answer": "DNMT3A",
+     "tier": "high",
+     "aliases": [
+      "DNA methyltransferase 3A",
+      "DNMT3"
+     ]
+    },
+    {
+     "answer": "DNMT3B",
+     "tier": "high",
+     "aliases": [
+      "DNA methyltransferase 3B"
+     ]
+    },
+    {
+     "answer": "TET1",
+     "tier": "high",
+     "aliases": [
+      "TET",
+      "ten-eleven translocation 1"
+     ]
+    },
+    {
+     "answer": "TET2",
+     "tier": "high",
+     "aliases": [
+      "ten-eleven translocation 2"
+     ]
+    },
+    {
+     "answer": "MeCP2",
+     "tier": "high",
+     "aliases": [
+      "methyl-CpG binding protein 2",
+      "methyl CpG binding protein 2"
+     ]
+    },
+    {
+     "answer": "TET3",
+     "tier": "mid",
+     "aliases": [
+      "ten-eleven translocation 3"
+     ]
+    },
+    {
+     "answer": "UHRF1",
+     "tier": "mid",
+     "aliases": [
+      "NP95",
+      "ICBP90"
+     ]
+    },
+    {
+     "answer": "DNMT3L",
+     "tier": "mid"
+    },
+    {
+     "answer": "MBD2",
+     "tier": "mid",
+     "aliases": [
+      "MBD",
+      "methyl-CpG binding domain protein 2"
+     ]
+    },
+    {
+     "answer": "TDG",
+     "tier": "mid",
+     "aliases": [
+      "thymine DNA glycosylase"
+     ]
+    },
+    {
+     "answer": "MBD1",
+     "tier": "mid"
+    },
+    {
+     "answer": "MBD3",
+     "tier": "mid"
+    },
+    {
+     "answer": "MBD4",
+     "tier": "mid"
+    },
+    {
+     "answer": "Kaiso",
+     "tier": "low",
+     "aliases": [
+      "ZBTB33"
+     ]
+    },
+    {
+     "answer": "UHRF2",
+     "tier": "low"
+    },
+    {
+     "answer": "ZBTB4",
+     "tier": "low"
+    },
+    {
+     "answer": "ZBTB38",
+     "tier": "low"
+    },
+    {
+     "answer": "ZFP57",
+     "tier": "low"
+    },
+    {
+     "answer": "LSH",
+     "tier": "low",
+     "aliases": [
+      "HELLS"
+     ]
+    },
+    {
+     "answer": "PCNA",
+     "tier": "low"
+    },
+    {
+     "answer": "MGMT",
+     "tier": "low",
+     "aliases": [
+      "AGT",
+      "O6-methylguanine DNA methyltransferase",
+      "O6-alkylguanine DNA alkyltransferase"
+     ]
+    },
+    {
+     "answer": "ALKBH2",
+     "tier": "low",
+     "aliases": [
+      "ABH2"
+     ]
+    },
+    {
+     "answer": "ALKBH3",
+     "tier": "low",
+     "aliases": [
+      "ABH3"
+     ]
+    },
+    {
+     "answer": "CDCA7",
+     "tier": "low"
+    },
+    {
+     "answer": "STELLA",
+     "tier": "low",
+     "aliases": [
+      "DPPA3",
+      "PGC7"
+     ]
+    },
+    {
+     "answer": "TRIM28",
+     "tier": "low",
+     "aliases": [
+      "KAP1",
+      "TIF1 beta"
+     ]
+    },
+    {
+     "answer": "USP7",
+     "tier": "low",
+     "aliases": [
+      "HAUSP"
+     ]
+    },
+    {
+     "answer": "ZNF445",
+     "tier": "off"
+    },
+    {
+     "answer": "LIG1",
+     "tier": "off",
+     "aliases": [
+      "DNA ligase 1",
+      "DNA ligase I"
+     ]
+    },
+    {
+     "answer": "PAF15",
+     "tier": "off",
+     "aliases": [
+      "PCLAF",
+      "KIAA0101"
+     ]
+    },
+    {
+     "answer": "KLF4",
+     "tier": "off"
+    },
+    {
+     "answer": "ZBTB24",
+     "tier": "off"
+    },
+    {
+     "answer": "ZBTB21",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "DNMT2",
+    "TRDMT1",
+    "METTL3",
+    "FTO",
+    "EZH2",
+    "HDAC1",
+    "TET4"
+   ]
+  },
+  {
+   "id": "epigenetics-15",
+   "text": "Name a nutrient, metabolite or metal that the enzymes of epigenetics use, need or are blocked by",
+   "difficulty": "medium",
+   "family": "epigenetic-metabolites",
+   "note": "Tumors with mutant IDH pile up 2-hydroxyglutarate, a near-copy of alpha-ketoglutarate that jams many demethylases.",
+   "sources": [
+    "Metabolism and Epigenetics, https://pmc.ncbi.nlm.nih.gov/articles/PMC5091661/",
+    "Dietary natural products as epigenetic modifiers in aging-associated inflammation and disease, https://pmc.ncbi.nlm.nih.gov/articles/PMC7577396/",
+    "General knowledge: cosubstrates of chromatin enzymes"
+   ],
+   "answers": [
+    {
+     "answer": "S-Adenosylmethionine",
+     "tier": "well",
+     "aliases": [
+      "SAM",
+      "AdoMet",
+      "SAMe",
+      "S-adenosyl methionine"
+     ]
+    },
+    {
+     "answer": "Acetyl-CoA",
+     "tier": "well",
+     "aliases": [
+      "acetyl coenzyme A",
+      "acetyl CoA"
+     ]
+    },
+    {
+     "answer": "NAD+",
+     "tier": "high",
+     "aliases": [
+      "NAD",
+      "nicotinamide adenine dinucleotide",
+      "NADH"
+     ]
+    },
+    {
+     "answer": "Folate",
+     "tier": "high",
+     "aliases": [
+      "folic acid",
+      "vitamin B9",
+      "methyl-THF",
+      "5-methyltetrahydrofolate",
+      "THF"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "high"
+    },
+    {
+     "answer": "Alpha-ketoglutarate",
+     "tier": "high",
+     "aliases": [
+      "2-oxoglutarate",
+      "aKG",
+      "2-OG",
+      "alpha ketoglutaric acid",
+      "2OG"
+     ]
+    },
+    {
+     "answer": "Iron",
+     "tier": "high",
+     "aliases": [
+      "Fe",
+      "Fe(II)",
+      "iron(II)",
+      "Fe2+",
+      "ferrous iron"
+     ]
+    },
+    {
+     "answer": "Zinc",
+     "tier": "high",
+     "aliases": [
+      "Zn",
+      "Zn2+"
+     ]
+    },
+    {
+     "answer": "Vitamin C",
+     "tier": "mid",
+     "aliases": [
+      "ascorbate",
+      "ascorbic acid"
+     ]
+    },
+    {
+     "answer": "Vitamin B12",
+     "tier": "mid",
+     "aliases": [
+      "B12",
+      "cobalamin"
+     ]
+    },
+    {
+     "answer": "2-Hydroxyglutarate",
+     "tier": "mid",
+     "aliases": [
+      "2-HG",
+      "2HG",
+      "D-2-hydroxyglutarate"
+     ]
+    },
+    {
+     "answer": "FAD",
+     "tier": "mid",
+     "aliases": [
+      "flavin adenine dinucleotide",
+      "FADH2"
+     ]
+    },
+    {
+     "answer": "Butyrate",
+     "tier": "mid",
+     "aliases": [
+      "butyric acid",
+      "sodium butyrate",
+      "short-chain fatty acids",
+      "SCFA"
+     ]
+    },
+    {
+     "answer": "ATP",
+     "tier": "mid",
+     "aliases": [
+      "adenosine triphosphate"
+     ]
+    },
+    {
+     "answer": "S-Adenosylhomocysteine",
+     "tier": "mid",
+     "aliases": [
+      "SAH",
+      "AdoHcy"
+     ]
+    },
+    {
+     "answer": "Choline",
+     "tier": "mid"
+    },
+    {
+     "answer": "Betaine",
+     "tier": "mid",
+     "aliases": [
+      "trimethylglycine"
+     ]
+    },
+    {
+     "answer": "Nicotinamide",
+     "tier": "mid",
+     "aliases": [
+      "niacinamide",
+      "NAM"
+     ]
+    },
+    {
+     "answer": "Oxygen",
+     "tier": "mid",
+     "aliases": [
+      "O2"
+     ]
+    },
+    {
+     "answer": "Niacin",
+     "tier": "mid",
+     "aliases": [
+      "vitamin B3",
+      "nicotinic acid"
+     ]
+    },
+    {
+     "answer": "Succinate",
+     "tier": "mid",
+     "aliases": [
+      "succinic acid"
+     ]
+    },
+    {
+     "answer": "Beta-hydroxybutyrate",
+     "tier": "mid",
+     "aliases": [
+      "BHB",
+      "ketone bodies",
+      "3-hydroxybutyrate",
+      "beta-hydroxybutyric acid"
+     ]
+    },
+    {
+     "answer": "Fumarate",
+     "tier": "mid",
+     "aliases": [
+      "fumaric acid"
+     ]
+    },
+    {
+     "answer": "Glucose",
+     "tier": "mid",
+     "aliases": [
+      "sugar"
+     ]
+    },
+    {
+     "answer": "Lactate",
+     "tier": "low",
+     "aliases": [
+      "lactic acid",
+      "lactyl-CoA"
+     ]
+    },
+    {
+     "answer": "Acetate",
+     "tier": "low",
+     "aliases": [
+      "acetic acid"
+     ]
+    },
+    {
+     "answer": "Citrate",
+     "tier": "low",
+     "aliases": [
+      "citric acid"
+     ]
+    },
+    {
+     "answer": "Riboflavin",
+     "tier": "low",
+     "aliases": [
+      "vitamin B2"
+     ]
+    },
+    {
+     "answer": "Vitamin B6",
+     "tier": "low",
+     "aliases": [
+      "pyridoxine",
+      "PLP",
+      "pyridoxal phosphate"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "low"
+    },
+    {
+     "answer": "Glycine",
+     "tier": "low"
+    },
+    {
+     "answer": "Threonine",
+     "tier": "low"
+    },
+    {
+     "answer": "Homocysteine",
+     "tier": "low"
+    },
+    {
+     "answer": "UDP-GlcNAc",
+     "tier": "low",
+     "aliases": [
+      "UDP-N-acetylglucosamine",
+      "GlcNAc"
+     ]
+    },
+    {
+     "answer": "Crotonyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "crotonate"
+     ]
+    },
+    {
+     "answer": "Coenzyme A",
+     "tier": "low",
+     "aliases": [
+      "CoA",
+      "pantothenate",
+      "vitamin B5"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "low"
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "low",
+     "aliases": [
+      "glutamic acid"
+     ]
+    },
+    {
+     "answer": "Propionyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "propionate"
+     ]
+    },
+    {
+     "answer": "Succinyl-CoA",
+     "tier": "low"
+    },
+    {
+     "answer": "Methylthioadenosine",
+     "tier": "low",
+     "aliases": [
+      "MTA",
+      "5-methylthioadenosine"
+     ]
+    },
+    {
+     "answer": "Spermidine",
+     "tier": "low"
+    },
+    {
+     "answer": "Magnesium",
+     "tier": "low",
+     "aliases": [
+      "Mg2+"
+     ]
+    },
+    {
+     "answer": "Calcium",
+     "tier": "low",
+     "aliases": [
+      "Ca2+"
+     ]
+    },
+    {
+     "answer": "Nicotinamide riboside",
+     "tier": "low",
+     "aliases": [
+      "NR",
+      "NMN",
+      "nicotinamide mononucleotide"
+     ]
+    },
+    {
+     "answer": "Fatty acids",
+     "tier": "low",
+     "aliases": [
+      "fat",
+      "palmitoyl-CoA"
+     ]
+    },
+    {
+     "answer": "Ethanol",
+     "tier": "low",
+     "aliases": [
+      "alcohol"
+     ]
+    },
+    {
+     "answer": "Butyryl-CoA",
+     "tier": "low"
+    },
+    {
+     "answer": "Malonyl-CoA",
+     "tier": "low"
+    },
+    {
+     "answer": "Potassium",
+     "tier": "low",
+     "aliases": [
+      "K+"
+     ]
+    },
+    {
+     "answer": "Sulforaphane",
+     "tier": "low"
+    },
+    {
+     "answer": "Curcumin",
+     "tier": "low"
+    },
+    {
+     "answer": "EGCG",
+     "tier": "low",
+     "aliases": [
+      "epigallocatechin gallate"
+     ]
+    },
+    {
+     "answer": "Nickel",
+     "tier": "off",
+     "aliases": [
+      "Ni2+"
+     ]
+    },
+    {
+     "answer": "Cobalt",
+     "tier": "off",
+     "aliases": [
+      "Co2+"
+     ]
+    },
+    {
+     "answer": "Serotonin",
+     "tier": "off"
+    },
+    {
+     "answer": "Dopamine",
+     "tier": "off"
+    },
+    {
+     "answer": "Histamine",
+     "tier": "off"
+    },
+    {
+     "answer": "Glutaryl-CoA",
+     "tier": "off"
+    },
+    {
+     "answer": "Arsenic",
+     "tier": "off",
+     "aliases": [
+      "arsenite"
+     ]
+    },
+    {
+     "answer": "Copper",
+     "tier": "off",
+     "aliases": [
+      "Cu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epigenetics-16",
+   "text": "Name a residue in human histone H3 or H4, by letter and number, that is known to be chemically modified",
+   "difficulty": "medium",
+   "family": "histone-marks",
+   "note": "Histone residues are numbered without the initiator methionine, which is why UniProt numbers for the same sites are one higher.",
+   "sources": [
+    "UniProt modified-residue annotations for human H3.1, https://rest.uniprot.org/uniprotkb/P68431.txt",
+    "UniProt modified-residue annotations for human H4, https://rest.uniprot.org/uniprotkb/P62805.txt"
+   ],
+   "answers": [
+    {
+     "answer": "H3K27",
+     "tier": "well",
+     "aliases": [
+      "K27",
+      "lysine 27",
+      "Lys27",
+      "H3 lysine 27",
+      "H3 Lys27",
+      "H3K27me",
+      "H3K27me1",
+      "H3K27me2",
+      "H3K27me3",
+      "H3K27ac",
+      "K27me",
+      "K27me1",
+      "K27me2",
+      "K27me3",
+      "K27ac"
+     ]
+    },
+    {
+     "answer": "H3K4",
+     "tier": "well",
+     "aliases": [
+      "K4",
+      "lysine 4",
+      "Lys4",
+      "H3 lysine 4",
+      "H3 Lys4",
+      "H3K4me",
+      "H3K4me1",
+      "H3K4me2",
+      "H3K4me3",
+      "H3K4ac",
+      "K4me",
+      "K4me1",
+      "K4me2",
+      "K4me3",
+      "K4ac"
+     ]
+    },
+    {
+     "answer": "H3K9",
+     "tier": "high",
+     "aliases": [
+      "K9",
+      "lysine 9",
+      "Lys9",
+      "H3 lysine 9",
+      "H3 Lys9",
+      "H3K9me",
+      "H3K9me1",
+      "H3K9me2",
+      "H3K9me3",
+      "H3K9ac",
+      "K9me",
+      "K9me1",
+      "K9me2",
+      "K9me3",
+      "K9ac"
+     ]
+    },
+    {
+     "answer": "H3K36",
+     "tier": "high",
+     "aliases": [
+      "K36",
+      "lysine 36",
+      "Lys36",
+      "H3 lysine 36",
+      "H3 Lys36",
+      "H3K36me",
+      "H3K36me1",
+      "H3K36me2",
+      "H3K36me3",
+      "H3K36ac",
+      "K36me",
+      "K36me1",
+      "K36me2",
+      "K36me3",
+      "K36ac"
+     ]
+    },
+    {
+     "answer": "H3K79",
+     "tier": "mid",
+     "aliases": [
+      "K79",
+      "lysine 79",
+      "Lys79",
+      "H3 lysine 79",
+      "H3 Lys79",
+      "H3K79me",
+      "H3K79me1",
+      "H3K79me2",
+      "H3K79me3",
+      "K79me",
+      "K79me1",
+      "K79me2",
+      "K79me3"
+     ]
+    },
+    {
+     "answer": "H3S10",
+     "tier": "mid",
+     "aliases": [
+      "S10",
+      "serine 10",
+      "Ser10",
+      "H3 serine 10",
+      "H3 Ser10",
+      "H3S10ph",
+      "H3S10p",
+      "S10ph",
+      "S10p"
+     ]
+    },
+    {
+     "answer": "H4K16",
+     "tier": "mid",
+     "aliases": [
+      "K16",
+      "lysine 16",
+      "Lys16",
+      "H4 lysine 16",
+      "H4 Lys16",
+      "H4K16ac",
+      "K16ac"
+     ]
+    },
+    {
+     "answer": "H4K20",
+     "tier": "mid",
+     "aliases": [
+      "K20",
+      "lysine 20",
+      "Lys20",
+      "H4 lysine 20",
+      "H4 Lys20",
+      "H4K20me",
+      "H4K20me1",
+      "H4K20me2",
+      "H4K20me3",
+      "H4K20ac",
+      "K20me",
+      "K20me1",
+      "K20me2",
+      "K20me3",
+      "K20ac"
+     ]
+    },
+    {
+     "answer": "H3K14",
+     "tier": "mid",
+     "aliases": [
+      "K14",
+      "lysine 14",
+      "Lys14",
+      "H3 lysine 14",
+      "H3 Lys14",
+      "H3K14ac",
+      "K14ac"
+     ]
+    },
+    {
+     "answer": "H3K18",
+     "tier": "mid",
+     "aliases": [
+      "K18",
+      "lysine 18",
+      "Lys18",
+      "H3 lysine 18",
+      "H3 Lys18",
+      "H3K18ac",
+      "H3K18la",
+      "H3K18cr",
+      "K18ac",
+      "K18la",
+      "K18cr"
+     ]
+    },
+    {
+     "answer": "H3K23",
+     "tier": "mid",
+     "aliases": [
+      "K23",
+      "lysine 23",
+      "Lys23",
+      "H3 lysine 23",
+      "H3 Lys23",
+      "H3K23ac",
+      "K23ac"
+     ]
+    },
+    {
+     "answer": "H3K56",
+     "tier": "low",
+     "aliases": [
+      "K56",
+      "lysine 56",
+      "Lys56",
+      "H3 lysine 56",
+      "H3 Lys56",
+      "H3K56ac",
+      "K56ac"
+     ]
+    },
+    {
+     "answer": "H4K5",
+     "tier": "low",
+     "aliases": [
+      "K5",
+      "lysine 5",
+      "Lys5",
+      "H4 lysine 5",
+      "H4 Lys5",
+      "H4K5ac",
+      "K5ac"
+     ]
+    },
+    {
+     "answer": "H4K8",
+     "tier": "low",
+     "aliases": [
+      "K8",
+      "lysine 8",
+      "Lys8",
+      "H4 lysine 8",
+      "H4 Lys8",
+      "H4K8ac",
+      "K8ac"
+     ]
+    },
+    {
+     "answer": "H4K12",
+     "tier": "low",
+     "aliases": [
+      "K12",
+      "lysine 12",
+      "Lys12",
+      "H4 lysine 12",
+      "H4 Lys12",
+      "H4K12ac",
+      "K12ac"
+     ]
+    },
+    {
+     "answer": "H4R3",
+     "tier": "low",
+     "aliases": [
+      "R3",
+      "arginine 3",
+      "Arg3",
+      "H4 arginine 3",
+      "H4 Arg3",
+      "H4R3me",
+      "H4R3me2a",
+      "H4R3me2s",
+      "H4R3me2",
+      "R3me",
+      "R3me2a",
+      "R3me2s",
+      "R3me2"
+     ]
+    },
+    {
+     "answer": "H3S28",
+     "tier": "low",
+     "aliases": [
+      "S28",
+      "serine 28",
+      "Ser28",
+      "H3 serine 28",
+      "H3 Ser28",
+      "H3S28ph",
+      "S28ph"
+     ]
+    },
+    {
+     "answer": "H3T3",
+     "tier": "low",
+     "aliases": [
+      "T3",
+      "threonine 3",
+      "Thr3",
+      "H3 threonine 3",
+      "H3 Thr3",
+      "H3T3ph",
+      "T3ph"
+     ]
+    },
+    {
+     "answer": "H3K64",
+     "tier": "low",
+     "aliases": [
+      "K64",
+      "lysine 64",
+      "Lys64",
+      "H3 lysine 64",
+      "H3 Lys64",
+      "H3K64ac",
+      "H3K64me3",
+      "K64ac",
+      "K64me3"
+     ]
+    },
+    {
+     "answer": "H3K122",
+     "tier": "low",
+     "aliases": [
+      "K122",
+      "lysine 122",
+      "Lys122",
+      "H3 lysine 122",
+      "H3 Lys122",
+      "H3K122ac",
+      "K122ac"
+     ]
+    },
+    {
+     "answer": "H3K37",
+     "tier": "low",
+     "aliases": [
+      "K37",
+      "lysine 37",
+      "Lys37",
+      "H3 lysine 37",
+      "H3 Lys37",
+      "H3K37me",
+      "H3K37me1",
+      "K37me",
+      "K37me1"
+     ]
+    },
+    {
+     "answer": "H3K115",
+     "tier": "low",
+     "aliases": [
+      "K115",
+      "lysine 115",
+      "Lys115",
+      "H3 lysine 115",
+      "H3 Lys115",
+      "H3K115ac",
+      "K115ac"
+     ]
+    },
+    {
+     "answer": "H3R2",
+     "tier": "low",
+     "aliases": [
+      "R2",
+      "arginine 2",
+      "Arg2",
+      "H3 arginine 2",
+      "H3 Arg2",
+      "H3R2me2",
+      "H3R2me2a",
+      "H3R2me2s",
+      "R2me2",
+      "R2me2a",
+      "R2me2s"
+     ]
+    },
+    {
+     "answer": "H3R8",
+     "tier": "low",
+     "aliases": [
+      "R8",
+      "arginine 8",
+      "Arg8",
+      "H3 arginine 8",
+      "H3 Arg8",
+      "H3R8me2",
+      "H3R8me2s",
+      "R8me2",
+      "R8me2s"
+     ]
+    },
+    {
+     "answer": "H3R17",
+     "tier": "low",
+     "aliases": [
+      "R17",
+      "arginine 17",
+      "Arg17",
+      "H3 arginine 17",
+      "H3 Arg17",
+      "H3R17me2",
+      "H3R17me2a",
+      "R17me2",
+      "R17me2a"
+     ]
+    },
+    {
+     "answer": "H3R26",
+     "tier": "low",
+     "aliases": [
+      "R26",
+      "arginine 26",
+      "Arg26",
+      "H3 arginine 26",
+      "H3 Arg26",
+      "H3R26me2",
+      "H3R26me2a",
+      "H3R26cit",
+      "R26me2",
+      "R26me2a",
+      "R26cit"
+     ]
+    },
+    {
+     "answer": "H3T11",
+     "tier": "low",
+     "aliases": [
+      "T11",
+      "threonine 11",
+      "Thr11",
+      "H3 threonine 11",
+      "H3 Thr11",
+      "H3T11ph",
+      "T11ph"
+     ]
+    },
+    {
+     "answer": "H3T6",
+     "tier": "low",
+     "aliases": [
+      "T6",
+      "threonine 6",
+      "Thr6",
+      "H3 threonine 6",
+      "H3 Thr6",
+      "H3T6ph",
+      "T6ph"
+     ]
+    },
+    {
+     "answer": "H3Y41",
+     "tier": "low",
+     "aliases": [
+      "Y41",
+      "tyrosine 41",
+      "Tyr41",
+      "H3 tyrosine 41",
+      "H3 Tyr41",
+      "H3Y41ph",
+      "Y41ph"
+     ]
+    },
+    {
+     "answer": "H4S1",
+     "tier": "low",
+     "aliases": [
+      "S1",
+      "serine 1",
+      "Ser1",
+      "H4 serine 1",
+      "H4 Ser1",
+      "H4S1ph",
+      "S1ph"
+     ]
+    },
+    {
+     "answer": "H4K91",
+     "tier": "low",
+     "aliases": [
+      "K91",
+      "lysine 91",
+      "Lys91",
+      "H4 lysine 91",
+      "H4 Lys91",
+      "H4K91ac",
+      "K91ac"
+     ]
+    },
+    {
+     "answer": "H4K31",
+     "tier": "low",
+     "aliases": [
+      "K31",
+      "lysine 31",
+      "Lys31",
+      "H4 lysine 31",
+      "H4 Lys31",
+      "H4K31ac",
+      "K31ac"
+     ]
+    },
+    {
+     "answer": "H4K44",
+     "tier": "low",
+     "aliases": [
+      "K44",
+      "lysine 44",
+      "Lys44",
+      "H4 lysine 44",
+      "H4 Lys44"
+     ]
+    },
+    {
+     "answer": "H4K59",
+     "tier": "low",
+     "aliases": [
+      "K59",
+      "lysine 59",
+      "Lys59",
+      "H4 lysine 59",
+      "H4 Lys59"
+     ]
+    },
+    {
+     "answer": "H4K77",
+     "tier": "low",
+     "aliases": [
+      "K77",
+      "lysine 77",
+      "Lys77",
+      "H4 lysine 77",
+      "H4 Lys77"
+     ]
+    },
+    {
+     "answer": "H4K79",
+     "tier": "low",
+     "aliases": [
+      "H4 lysine 79",
+      "H4 Lys79"
+     ]
+    },
+    {
+     "answer": "H3S31",
+     "tier": "low",
+     "aliases": [
+      "S31",
+      "serine 31",
+      "Ser31",
+      "H3 serine 31",
+      "H3 Ser31",
+      "H3S31ph",
+      "S31ph"
+     ]
+    },
+    {
+     "answer": "H3T45",
+     "tier": "low",
+     "aliases": [
+      "T45",
+      "threonine 45",
+      "Thr45",
+      "H3 threonine 45",
+      "H3 Thr45",
+      "H3T45ph",
+      "T45ph"
+     ]
+    },
+    {
+     "answer": "H3S57",
+     "tier": "low",
+     "aliases": [
+      "S57",
+      "serine 57",
+      "Ser57",
+      "H3 serine 57",
+      "H3 Ser57",
+      "H3S57ph",
+      "S57ph"
+     ]
+    },
+    {
+     "answer": "H3Q5",
+     "tier": "off",
+     "aliases": [
+      "Q5",
+      "glutamine 5",
+      "Gln5",
+      "H3 glutamine 5",
+      "H3 Gln5",
+      "H3Q5ser",
+      "H3Q5dop",
+      "Q5ser",
+      "Q5dop"
+     ]
+    },
+    {
+     "answer": "H4S47",
+     "tier": "off",
+     "aliases": [
+      "S47",
+      "serine 47",
+      "Ser47",
+      "H4 serine 47",
+      "H4 Ser47",
+      "H4S47ph",
+      "S47ph"
+     ]
+    },
+    {
+     "answer": "H3T80",
+     "tier": "off",
+     "aliases": [
+      "H3 threonine 80",
+      "H3 Thr80",
+      "H3T80ph"
+     ]
+    },
+    {
+     "answer": "H4T80",
+     "tier": "off",
+     "aliases": [
+      "H4 threonine 80",
+      "H4 Thr80",
+      "H4T80ph"
+     ]
+    },
+    {
+     "answer": "H4Y51",
+     "tier": "off",
+     "aliases": [
+      "Y51",
+      "tyrosine 51",
+      "Tyr51",
+      "H4 tyrosine 51",
+      "H4 Tyr51"
+     ]
+    },
+    {
+     "answer": "H4Y88",
+     "tier": "off",
+     "aliases": [
+      "Y88",
+      "tyrosine 88",
+      "Tyr88",
+      "H4 tyrosine 88",
+      "H4 Tyr88"
+     ]
+    },
+    {
+     "answer": "H3T107",
+     "tier": "off",
+     "aliases": [
+      "T107",
+      "threonine 107",
+      "Thr107",
+      "H3 threonine 107",
+      "H3 Thr107"
+     ]
+    },
+    {
+     "answer": "H3S86",
+     "tier": "off",
+     "aliases": [
+      "S86",
+      "serine 86",
+      "Ser86",
+      "H3 serine 86",
+      "H3 Ser86"
+     ]
+    },
+    {
+     "answer": "H3C110",
+     "tier": "off",
+     "aliases": [
+      "C110",
+      "cysteine 110",
+      "Cys110",
+      "H3 cysteine 110",
+      "H3 Cys110"
+     ]
+    },
+    {
+     "answer": "H3R42",
+     "tier": "off",
+     "aliases": [
+      "R42",
+      "arginine 42",
+      "Arg42",
+      "H3 arginine 42",
+      "H3 Arg42",
+      "H3R42me2a",
+      "R42me2a"
+     ]
+    }
+   ],
+   "reject": [
+    "K13",
+    "K7",
+    "K119",
+    "K120",
+    "H2AK119",
+    "H2BK120",
+    "K11"
+   ]
+  },
+  {
+   "id": "epigenetics-17",
+   "text": "Name a human enzyme that can put methyl groups on histones",
+   "difficulty": "medium",
+   "family": "histone-methyltransferases",
+   "note": "Dot1L is the odd one out among lysine methyltransferases: it has no SET domain and modifies the body of H3, not its tail.",
+   "sources": [
+    "UniProt human proteins with the histone methyltransferase activity GO term, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0042054)&format=tsv"
+   ],
+   "answers": [
+    {
+     "answer": "EZH2",
+     "tier": "well",
+     "aliases": [
+      "KMT6",
+      "KMT6A",
+      "enhancer of zeste homolog 2"
+     ]
+    },
+    {
+     "answer": "G9a",
+     "tier": "high",
+     "aliases": [
+      "EHMT2",
+      "KMT1C"
+     ]
+    },
+    {
+     "answer": "DOT1L",
+     "tier": "high",
+     "aliases": [
+      "KMT4",
+      "DOT1"
+     ]
+    },
+    {
+     "answer": "MLL1",
+     "tier": "high",
+     "aliases": [
+      "KMT2A",
+      "MLL",
+      "HRX",
+      "ALL-1"
+     ]
+    },
+    {
+     "answer": "PRC2",
+     "tier": "high",
+     "aliases": [
+      "polycomb repressive complex 2"
+     ]
+    },
+    {
+     "answer": "SUV39H1",
+     "tier": "high",
+     "aliases": [
+      "KMT1A",
+      "SUV39"
+     ]
+    },
+    {
+     "answer": "PRMT5",
+     "tier": "high"
+    },
+    {
+     "answer": "SETD2",
+     "tier": "high",
+     "aliases": [
+      "KMT3A",
+      "SET2",
+      "HYPB"
+     ]
+    },
+    {
+     "answer": "EZH1",
+     "tier": "mid",
+     "aliases": [
+      "KMT6B"
+     ]
+    },
+    {
+     "answer": "PRMT1",
+     "tier": "mid"
+    },
+    {
+     "answer": "CARM1",
+     "tier": "mid",
+     "aliases": [
+      "PRMT4"
+     ]
+    },
+    {
+     "answer": "GLP",
+     "tier": "mid",
+     "aliases": [
+      "EHMT1",
+      "KMT1D"
+     ]
+    },
+    {
+     "answer": "SETDB1",
+     "tier": "mid",
+     "aliases": [
+      "KMT1E",
+      "ESET"
+     ]
+    },
+    {
+     "answer": "NSD1",
+     "tier": "mid",
+     "aliases": [
+      "KMT3B"
+     ]
+    },
+    {
+     "answer": "NSD2",
+     "tier": "mid",
+     "aliases": [
+      "WHSC1",
+      "MMSET"
+     ]
+    },
+    {
+     "answer": "MLL3",
+     "tier": "mid",
+     "aliases": [
+      "KMT2C"
+     ]
+    },
+    {
+     "answer": "KMT2D",
+     "tier": "mid",
+     "aliases": [
+      "ALR"
+     ]
+    },
+    {
+     "answer": "SUV39H2",
+     "tier": "mid",
+     "aliases": [
+      "KMT1B"
+     ]
+    },
+    {
+     "answer": "SETD7",
+     "tier": "mid",
+     "aliases": [
+      "SET7/9",
+      "SET7",
+      "SET9",
+      "KMT7"
+     ]
+    },
+    {
+     "answer": "SETD8",
+     "tier": "mid",
+     "aliases": [
+      "KMT5A",
+      "PR-Set7",
+      "SET8",
+      "PRSET7"
+     ]
+    },
+    {
+     "answer": "PRDM9",
+     "tier": "mid"
+    },
+    {
+     "answer": "COMPASS",
+     "tier": "low",
+     "aliases": [
+      "MLL complex",
+      "SET1 complex"
+     ]
+    },
+    {
+     "answer": "NSD3",
+     "tier": "low",
+     "aliases": [
+      "WHSC1L1"
+     ]
+    },
+    {
+     "answer": "KMT2B",
+     "tier": "low",
+     "aliases": [
+      "WBP7"
+     ]
+    },
+    {
+     "answer": "SUV420H1",
+     "tier": "low",
+     "aliases": [
+      "KMT5B",
+      "SUV4-20H1"
+     ]
+    },
+    {
+     "answer": "SUV420H2",
+     "tier": "low",
+     "aliases": [
+      "KMT5C",
+      "SUV4-20H2"
+     ]
+    },
+    {
+     "answer": "SETD1A",
+     "tier": "low",
+     "aliases": [
+      "KMT2F",
+      "SET1A",
+      "SET1"
+     ]
+    },
+    {
+     "answer": "SETD1B",
+     "tier": "low",
+     "aliases": [
+      "KMT2G",
+      "SET1B"
+     ]
+    },
+    {
+     "answer": "SETDB2",
+     "tier": "low",
+     "aliases": [
+      "KMT1F",
+      "CLLD8"
+     ]
+    },
+    {
+     "answer": "ASH1L",
+     "tier": "low",
+     "aliases": [
+      "KMT2H",
+      "ASH1"
+     ]
+    },
+    {
+     "answer": "SMYD3",
+     "tier": "low",
+     "aliases": [
+      "KMT3E"
+     ]
+    },
+    {
+     "answer": "SMYD2",
+     "tier": "low",
+     "aliases": [
+      "KMT3C"
+     ]
+    },
+    {
+     "answer": "PRMT6",
+     "tier": "low"
+    },
+    {
+     "answer": "PRMT7",
+     "tier": "low"
+    },
+    {
+     "answer": "PRMT2",
+     "tier": "low"
+    },
+    {
+     "answer": "PRMT3",
+     "tier": "low"
+    },
+    {
+     "answer": "PRMT8",
+     "tier": "low"
+    },
+    {
+     "answer": "PRDM2",
+     "tier": "low",
+     "aliases": [
+      "RIZ1",
+      "KMT8",
+      "RIZ"
+     ]
+    },
+    {
+     "answer": "PRDM16",
+     "tier": "low",
+     "aliases": [
+      "MEL1"
+     ]
+    },
+    {
+     "answer": "MECOM",
+     "tier": "low",
+     "aliases": [
+      "EVI1",
+      "PRDM3",
+      "MDS1-EVI1"
+     ]
+    },
+    {
+     "answer": "SMYD1",
+     "tier": "low"
+    },
+    {
+     "answer": "SMYD5",
+     "tier": "low"
+    },
+    {
+     "answer": "SETMAR",
+     "tier": "low",
+     "aliases": [
+      "metnase"
+     ]
+    },
+    {
+     "answer": "PRDM7",
+     "tier": "low"
+    },
+    {
+     "answer": "PRDM6",
+     "tier": "low"
+    },
+    {
+     "answer": "SETD5",
+     "tier": "low"
+    },
+    {
+     "answer": "SETD4",
+     "tier": "low"
+    },
+    {
+     "answer": "PRMT9",
+     "tier": "off"
+    },
+    {
+     "answer": "PRDM13",
+     "tier": "off"
+    },
+    {
+     "answer": "N6AMT1",
+     "tier": "off",
+     "aliases": [
+      "KMT9",
+      "HEMK2"
+     ]
+    },
+    {
+     "answer": "Fibrillarin",
+     "tier": "off",
+     "aliases": [
+      "FBL"
+     ]
+    },
+    {
+     "answer": "NTMT1",
+     "tier": "off",
+     "aliases": [
+      "NRMT1",
+      "NRMT"
+     ]
+    },
+    {
+     "answer": "METTL23",
+     "tier": "off"
+    },
+    {
+     "answer": "SETD6",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "DNMT1",
+    "DNMT3A",
+    "LSD1",
+    "KDM1A",
+    "METTL3",
+    "EED",
+    "SUZ12",
+    "SETD3",
+    "MLL2",
+    "MLL4",
+    "COMT"
+   ]
+  },
+  {
+   "id": "epigenetics-18",
+   "text": "Name an ATP-dependent chromatin remodeler, from any organism: a complex, a family or a motor protein",
+   "difficulty": "medium",
+   "family": "chromatin-remodelers",
+   "note": "SWI/SNF is named after yeast mutants that could not switch mating type or ferment sucrose (sucrose non-fermenting).",
+   "sources": [
+    "UniProt human proteins with the ATP-dependent chromatin remodeler GO term, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0140658)&format=tsv",
+    "Wikipedia: Chromatin remodeling, https://en.wikipedia.org/wiki/Chromatin_remodeling",
+    "General knowledge: origin of the SWI/SNF name in yeast genetics"
+   ],
+   "answers": [
+    {
+     "answer": "SWI/SNF",
+     "tier": "well",
+     "aliases": [
+      "SWI-SNF",
+      "mSWI/SNF",
+      "SWI2/SNF2",
+      "SWI",
+      "SNF",
+      "switch sucrose non-fermentable"
+     ]
+    },
+    {
+     "answer": "BAF",
+     "tier": "high",
+     "aliases": [
+      "BAF complex",
+      "cBAF",
+      "canonical BAF",
+      "BRG1-associated factor complex"
+     ]
+    },
+    {
+     "answer": "ISWI",
+     "tier": "high",
+     "aliases": [
+      "imitation switch",
+      "imitation SWI"
+     ]
+    },
+    {
+     "answer": "CHD family",
+     "tier": "high",
+     "aliases": [
+      "CHD",
+      "chromodomain helicase DNA-binding"
+     ]
+    },
+    {
+     "answer": "INO80",
+     "tier": "high",
+     "aliases": [
+      "INO80 complex"
+     ]
+    },
+    {
+     "answer": "BRG1",
+     "tier": "high",
+     "aliases": [
+      "SMARCA4"
+     ]
+    },
+    {
+     "answer": "NuRD",
+     "tier": "mid",
+     "aliases": [
+      "NuRD complex",
+      "nucleosome remodeling and deacetylase",
+      "Mi-2/NuRD"
+     ]
+    },
+    {
+     "answer": "RSC",
+     "tier": "mid",
+     "aliases": [
+      "RSC complex",
+      "remodels the structure of chromatin"
+     ]
+    },
+    {
+     "answer": "BRM",
+     "tier": "mid",
+     "aliases": [
+      "SMARCA2",
+      "Brahma"
+     ]
+    },
+    {
+     "answer": "CHD4",
+     "tier": "mid",
+     "aliases": [
+      "Mi-2 beta"
+     ]
+    },
+    {
+     "answer": "CHD1",
+     "tier": "mid"
+    },
+    {
+     "answer": "SNF2H",
+     "tier": "mid",
+     "aliases": [
+      "SMARCA5"
+     ]
+    },
+    {
+     "answer": "PBAF",
+     "tier": "mid",
+     "aliases": [
+      "polybromo-associated BAF",
+      "PBAF complex"
+     ]
+    },
+    {
+     "answer": "ATRX",
+     "tier": "mid"
+    },
+    {
+     "answer": "SWR1",
+     "tier": "mid",
+     "aliases": [
+      "SWR1 complex",
+      "SWR-C",
+      "Swr1"
+     ]
+    },
+    {
+     "answer": "SRCAP",
+     "tier": "low",
+     "aliases": [
+      "SRCAP complex"
+     ]
+    },
+    {
+     "answer": "p400",
+     "tier": "low",
+     "aliases": [
+      "EP400",
+      "TIP60/p400",
+      "TIP60 complex"
+     ]
+    },
+    {
+     "answer": "CHD7",
+     "tier": "low"
+    },
+    {
+     "answer": "CHD8",
+     "tier": "low"
+    },
+    {
+     "answer": "CHD2",
+     "tier": "low"
+    },
+    {
+     "answer": "CHD3",
+     "tier": "low",
+     "aliases": [
+      "Mi-2 alpha"
+     ]
+    },
+    {
+     "answer": "CHD5",
+     "tier": "low"
+    },
+    {
+     "answer": "CHD6",
+     "tier": "low"
+    },
+    {
+     "answer": "CHD9",
+     "tier": "low"
+    },
+    {
+     "answer": "Mi-2",
+     "tier": "low"
+    },
+    {
+     "answer": "SNF2L",
+     "tier": "low",
+     "aliases": [
+      "SMARCA1"
+     ]
+    },
+    {
+     "answer": "ACF",
+     "tier": "low"
+    },
+    {
+     "answer": "CHRAC",
+     "tier": "low"
+    },
+    {
+     "answer": "NURF",
+     "tier": "low",
+     "aliases": [
+      "nucleosome remodeling factor"
+     ]
+    },
+    {
+     "answer": "LSH",
+     "tier": "low",
+     "aliases": [
+      "HELLS",
+      "SMARCA6"
+     ]
+    },
+    {
+     "answer": "ALC1",
+     "tier": "low",
+     "aliases": [
+      "CHD1L"
+     ]
+    },
+    {
+     "answer": "ncBAF",
+     "tier": "low",
+     "aliases": [
+      "GBAF",
+      "non-canonical BAF"
+     ]
+    },
+    {
+     "answer": "Snf2",
+     "tier": "low",
+     "aliases": [
+      "Swi2"
+     ]
+    },
+    {
+     "answer": "Sth1",
+     "tier": "low"
+    },
+    {
+     "answer": "Isw1",
+     "tier": "low",
+     "aliases": [
+      "ISW1a",
+      "ISW1b"
+     ]
+    },
+    {
+     "answer": "Isw2",
+     "tier": "low"
+    },
+    {
+     "answer": "CSB",
+     "tier": "low",
+     "aliases": [
+      "ERCC6",
+      "Rad26"
+     ]
+    },
+    {
+     "answer": "MORC2",
+     "tier": "low"
+    },
+    {
+     "answer": "DDM1",
+     "tier": "low"
+    },
+    {
+     "answer": "nBAF",
+     "tier": "low",
+     "aliases": [
+      "npBAF",
+      "esBAF",
+      "neuronal BAF"
+     ]
+    },
+    {
+     "answer": "Domino",
+     "tier": "low"
+    },
+    {
+     "answer": "WICH",
+     "tier": "off"
+    },
+    {
+     "answer": "NoRC",
+     "tier": "off"
+    },
+    {
+     "answer": "RSF",
+     "tier": "off",
+     "aliases": [
+      "remodeling and spacing factor"
+     ]
+    },
+    {
+     "answer": "SMARCAD1",
+     "tier": "off",
+     "aliases": [
+      "ETL1"
+     ]
+    },
+    {
+     "answer": "Fun30",
+     "tier": "off",
+     "aliases": [
+      "Fft3"
+     ]
+    },
+    {
+     "answer": "Kismet",
+     "tier": "off"
+    },
+    {
+     "answer": "CERF",
+     "tier": "off"
+    },
+    {
+     "answer": "PICKLE",
+     "tier": "off",
+     "aliases": [
+      "PKL"
+     ]
+    },
+    {
+     "answer": "SPLAYED",
+     "tier": "off",
+     "aliases": [
+      "SYD"
+     ]
+    },
+    {
+     "answer": "BAP complex",
+     "tier": "off",
+     "aliases": [
+      "PBAP",
+      "BAP",
+      "Brahma complex"
+     ]
+    }
+   ],
+   "reject": [
+    "FACT",
+    "CAF-1",
+    "cohesin",
+    "condensin",
+    "PRC2",
+    "PRC1",
+    "topoisomerase II",
+    "COMPASS"
+   ]
+  },
+  {
+   "id": "epigenetics-19",
+   "text": "Name a human protein that contains a bromodomain, the pocket that reads acetyl-lysine",
+   "difficulty": "medium",
+   "family": "bromodomain-proteins",
+   "note": "The module is named after brahma, the fruit fly gene in which it was first recognized, and not after the element bromine.",
+   "sources": [
+    "UniProt human proteins with a bromodomain annotation, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(ft_domain:Bromo)&format=tsv",
+    "General knowledge: origin of the name bromodomain from the fly gene brahma"
+   ],
+   "answers": [
+    {
+     "answer": "BRD4",
+     "tier": "well",
+     "aliases": [
+      "BET",
+      "BET protein",
+      "BET family"
+     ]
+    },
+    {
+     "answer": "BRD2",
+     "tier": "high",
+     "aliases": [
+      "RING3"
+     ]
+    },
+    {
+     "answer": "BRD3",
+     "tier": "high"
+    },
+    {
+     "answer": "p300",
+     "tier": "high",
+     "aliases": [
+      "EP300",
+      "KAT3B",
+      "p300/CBP"
+     ]
+    },
+    {
+     "answer": "CBP",
+     "tier": "high",
+     "aliases": [
+      "CREBBP",
+      "KAT3A",
+      "CREB-binding protein"
+     ]
+    },
+    {
+     "answer": "BRG1",
+     "tier": "high",
+     "aliases": [
+      "SMARCA4",
+      "BAF190A"
+     ]
+    },
+    {
+     "answer": "BRD9",
+     "tier": "mid"
+    },
+    {
+     "answer": "BRDT",
+     "tier": "mid",
+     "aliases": [
+      "BRD6",
+      "bromodomain testis-specific"
+     ]
+    },
+    {
+     "answer": "BRD7",
+     "tier": "mid"
+    },
+    {
+     "answer": "BRM",
+     "tier": "mid",
+     "aliases": [
+      "SMARCA2",
+      "BAF190B"
+     ]
+    },
+    {
+     "answer": "PCAF",
+     "tier": "mid",
+     "aliases": [
+      "KAT2B"
+     ]
+    },
+    {
+     "answer": "GCN5",
+     "tier": "mid",
+     "aliases": [
+      "KAT2A"
+     ]
+    },
+    {
+     "answer": "BRD1",
+     "tier": "mid",
+     "aliases": [
+      "BRPF2"
+     ]
+    },
+    {
+     "answer": "BPTF",
+     "tier": "mid",
+     "aliases": [
+      "FALZ"
+     ]
+    },
+    {
+     "answer": "TAF1",
+     "tier": "mid",
+     "aliases": [
+      "TAFII250",
+      "TAF250"
+     ]
+    },
+    {
+     "answer": "PBRM1",
+     "tier": "mid",
+     "aliases": [
+      "polybromo",
+      "BAF180",
+      "PB1",
+      "polybromo-1"
+     ]
+    },
+    {
+     "answer": "TRIM24",
+     "tier": "mid",
+     "aliases": [
+      "TIF1 alpha"
+     ]
+    },
+    {
+     "answer": "BRPF1",
+     "tier": "mid",
+     "aliases": [
+      "peregrin"
+     ]
+    },
+    {
+     "answer": "ATAD2",
+     "tier": "mid",
+     "aliases": [
+      "ANCCA"
+     ]
+    },
+    {
+     "answer": "BRD8",
+     "tier": "low"
+    },
+    {
+     "answer": "BAZ2B",
+     "tier": "low"
+    },
+    {
+     "answer": "BAZ2A",
+     "tier": "low",
+     "aliases": [
+      "TIP5"
+     ]
+    },
+    {
+     "answer": "BAZ1A",
+     "tier": "low",
+     "aliases": [
+      "ACF1"
+     ]
+    },
+    {
+     "answer": "BAZ1B",
+     "tier": "low",
+     "aliases": [
+      "WSTF"
+     ]
+    },
+    {
+     "answer": "BRPF3",
+     "tier": "low"
+    },
+    {
+     "answer": "TRIM28",
+     "tier": "low",
+     "aliases": [
+      "KAP1",
+      "TIF1 beta"
+     ]
+    },
+    {
+     "answer": "TRIM33",
+     "tier": "low",
+     "aliases": [
+      "TIF1 gamma"
+     ]
+    },
+    {
+     "answer": "MLL1",
+     "tier": "low",
+     "aliases": [
+      "KMT2A",
+      "MLL",
+      "HRX"
+     ]
+    },
+    {
+     "answer": "ASH1L",
+     "tier": "low",
+     "aliases": [
+      "KMT2H"
+     ]
+    },
+    {
+     "answer": "CECR2",
+     "tier": "low"
+    },
+    {
+     "answer": "SP100",
+     "tier": "low"
+    },
+    {
+     "answer": "SP110",
+     "tier": "low"
+    },
+    {
+     "answer": "SP140",
+     "tier": "low"
+    },
+    {
+     "answer": "SP140L",
+     "tier": "low"
+    },
+    {
+     "answer": "ATAD2B",
+     "tier": "low"
+    },
+    {
+     "answer": "BRWD1",
+     "tier": "low",
+     "aliases": [
+      "WDR9"
+     ]
+    },
+    {
+     "answer": "BRWD3",
+     "tier": "low"
+    },
+    {
+     "answer": "PHIP",
+     "tier": "low",
+     "aliases": [
+      "DCAF14",
+      "BRWD2"
+     ]
+    },
+    {
+     "answer": "TAF1L",
+     "tier": "low"
+    },
+    {
+     "answer": "KMT2B",
+     "tier": "low",
+     "aliases": [
+      "WBP7"
+     ]
+    },
+    {
+     "answer": "ZMYND8",
+     "tier": "off",
+     "aliases": [
+      "RACK7",
+      "PRKCBP1"
+     ]
+    },
+    {
+     "answer": "ZMYND11",
+     "tier": "off",
+     "aliases": [
+      "BS69"
+     ]
+    },
+    {
+     "answer": "TRIM66",
+     "tier": "off",
+     "aliases": [
+      "TIF1 delta"
+     ]
+    },
+    {
+     "answer": "BRD10",
+     "tier": "off",
+     "aliases": [
+      "KIAA2026"
+     ]
+    }
+   ],
+   "reject": [
+    "BRD5",
+    "CBX1",
+    "BRMS1",
+    "BRCA1",
+    "BRAF",
+    "MLL2",
+    "MLL4",
+    "KAT5",
+    "TIP60"
+   ]
+  },
+  {
+   "id": "epigenetics-20",
+   "text": "Name a specific histone mark (residue plus modification) that is linked to active genes or enhancers",
+   "difficulty": "medium",
+   "family": "histone-marks",
+   "note": "Active promoters and enhancers carry different methylation on the same lysine: three methyls at one, a single methyl at the other.",
+   "sources": [
+    "Wikipedia: Histone code (table of marks and their roles), https://en.wikipedia.org/wiki/Histone_code",
+    "General knowledge: chromatin-state marks taught in epigenomics courses (ENCODE and Roadmap Epigenomics mark sets)"
+   ],
+   "answers": [
+    {
+     "answer": "H3K4me3",
+     "tier": "well",
+     "aliases": [
+      "H3K4 trimethylation",
+      "H3K4me",
+      "H3K4 methylation",
+      "K4me3"
+     ]
+    },
+    {
+     "answer": "H3K27ac",
+     "tier": "well",
+     "aliases": [
+      "H3K27 acetylation",
+      "K27ac"
+     ]
+    },
+    {
+     "answer": "H3K36me3",
+     "tier": "high",
+     "aliases": [
+      "H3K36 trimethylation",
+      "H3K36me",
+      "H3K36 methylation",
+      "K36me3"
+     ]
+    },
+    {
+     "answer": "H3K9ac",
+     "tier": "high",
+     "aliases": [
+      "H3K9 acetylation",
+      "K9ac"
+     ]
+    },
+    {
+     "answer": "H3K4me1",
+     "tier": "high",
+     "aliases": [
+      "H3K4 monomethylation",
+      "K4me1"
+     ]
+    },
+    {
+     "answer": "H3K79me2",
+     "tier": "mid",
+     "aliases": [
+      "H3K79 methylation",
+      "H3K79me",
+      "H3K79 dimethylation",
+      "K79me2"
+     ]
+    },
+    {
+     "answer": "H4K16ac",
+     "tier": "mid",
+     "aliases": [
+      "H4K16 acetylation",
+      "K16ac"
+     ]
+    },
+    {
+     "answer": "H3K4me2",
+     "tier": "mid",
+     "aliases": [
+      "H3K4 dimethylation",
+      "K4me2"
+     ]
+    },
+    {
+     "answer": "H3K14ac",
+     "tier": "mid",
+     "aliases": [
+      "H3K14 acetylation",
+      "K14ac"
+     ]
+    },
+    {
+     "answer": "H2BK120ub",
+     "tier": "mid",
+     "aliases": [
+      "H2Bub",
+      "H2Bub1",
+      "H2BK120ub1",
+      "K120ub",
+      "H2BK123ub",
+      "H2B ubiquitination",
+      "H2B monoubiquitination",
+      "H2BK120 ubiquitination"
+     ]
+    },
+    {
+     "answer": "H3K18ac",
+     "tier": "mid",
+     "aliases": [
+      "H3K18 acetylation",
+      "K18ac"
+     ]
+    },
+    {
+     "answer": "H3K23ac",
+     "tier": "low",
+     "aliases": [
+      "H3K23 acetylation",
+      "K23ac"
+     ]
+    },
+    {
+     "answer": "H3K36me2",
+     "tier": "low",
+     "aliases": [
+      "H3K36 dimethylation",
+      "K36me2"
+     ]
+    },
+    {
+     "answer": "H3K56ac",
+     "tier": "low",
+     "aliases": [
+      "H3K56 acetylation",
+      "K56ac"
+     ]
+    },
+    {
+     "answer": "H3K64ac",
+     "tier": "low",
+     "aliases": [
+      "H3K64 acetylation",
+      "K64ac"
+     ]
+    },
+    {
+     "answer": "H3K122ac",
+     "tier": "low",
+     "aliases": [
+      "H3K122 acetylation",
+      "K122ac"
+     ]
+    },
+    {
+     "answer": "H4K5ac",
+     "tier": "low",
+     "aliases": [
+      "H4K5 acetylation",
+      "K5ac"
+     ]
+    },
+    {
+     "answer": "H4K8ac",
+     "tier": "low",
+     "aliases": [
+      "H4K8 acetylation",
+      "K8ac"
+     ]
+    },
+    {
+     "answer": "H4K12ac",
+     "tier": "low",
+     "aliases": [
+      "H4K12 acetylation",
+      "K12ac"
+     ]
+    },
+    {
+     "answer": "H4K20me1",
+     "tier": "low",
+     "aliases": [
+      "H4K20 monomethylation",
+      "K20me1"
+     ]
+    },
+    {
+     "answer": "H3K79me3",
+     "tier": "low",
+     "aliases": [
+      "H3K79 trimethylation",
+      "K79me3"
+     ]
+    },
+    {
+     "answer": "H3K79me1",
+     "tier": "low",
+     "aliases": [
+      "H3K79 monomethylation",
+      "K79me1"
+     ]
+    },
+    {
+     "answer": "H3S10ph",
+     "tier": "low",
+     "aliases": [
+      "H3S10 phosphorylation",
+      "S10ph",
+      "H3S10p",
+      "phospho-H3S10",
+      "H3pS10",
+      "pS10"
+     ]
+    },
+    {
+     "answer": "H3R17me2a",
+     "tier": "low",
+     "aliases": [
+      "H3R17 methylation",
+      "R17me2a",
+      "H3R17me2",
+      "H3R17me"
+     ]
+    },
+    {
+     "answer": "H4R3me2a",
+     "tier": "low",
+     "aliases": [
+      "H4R3me2",
+      "H4R3 methylation",
+      "R3me2a",
+      "H4R3me"
+     ]
+    },
+    {
+     "answer": "H2A.Zac",
+     "tier": "low",
+     "aliases": [
+      "H2AZ acetylation",
+      "acetylated H2A.Z",
+      "H2A.Z acetylation"
+     ]
+    },
+    {
+     "answer": "H2BK5ac",
+     "tier": "low",
+     "aliases": [
+      "H2BK5 acetylation",
+      "K5ac H2B"
+     ]
+    },
+    {
+     "answer": "H2BK20ac",
+     "tier": "low",
+     "aliases": [
+      "H2BK20 acetylation",
+      "K20ac",
+      "H2B N-terminal acetylation",
+      "H2BNTac"
+     ]
+    },
+    {
+     "answer": "H3K9me1",
+     "tier": "low",
+     "aliases": [
+      "H3K9 monomethylation",
+      "K9me1"
+     ]
+    },
+    {
+     "answer": "H3K27me1",
+     "tier": "low",
+     "aliases": [
+      "H3K27 monomethylation",
+      "K27me1"
+     ]
+    },
+    {
+     "answer": "H3K4ac",
+     "tier": "low",
+     "aliases": [
+      "H3K4 acetylation",
+      "K4ac"
+     ]
+    },
+    {
+     "answer": "H3K36ac",
+     "tier": "low",
+     "aliases": [
+      "H3K36 acetylation",
+      "K36ac"
+     ]
+    },
+    {
+     "answer": "H4K91ac",
+     "tier": "low",
+     "aliases": [
+      "H4K91 acetylation",
+      "K91ac"
+     ]
+    },
+    {
+     "answer": "H3K9la",
+     "tier": "low",
+     "aliases": [
+      "H3K9 lactylation",
+      "K9la"
+     ]
+    },
+    {
+     "answer": "H2BK5me1",
+     "tier": "low",
+     "aliases": [
+      "K5me1",
+      "H2BK5 methylation",
+      "H2BK5 monomethylation"
+     ]
+    },
+    {
+     "answer": "H3K18la",
+     "tier": "off",
+     "aliases": [
+      "H3K18 lactylation",
+      "K18la"
+     ]
+    },
+    {
+     "answer": "H3K9cr",
+     "tier": "off",
+     "aliases": [
+      "H3K9 crotonylation",
+      "K9cr"
+     ]
+    },
+    {
+     "answer": "H3K18cr",
+     "tier": "off",
+     "aliases": [
+      "H3K18 crotonylation",
+      "K18cr"
+     ]
+    },
+    {
+     "answer": "H3K27cr",
+     "tier": "off",
+     "aliases": [
+      "H3K27 crotonylation",
+      "K27cr"
+     ]
+    },
+    {
+     "answer": "H3K9bhb",
+     "tier": "off",
+     "aliases": [
+      "H3K9 beta-hydroxybutyrylation",
+      "K9bhb"
+     ]
+    },
+    {
+     "answer": "H3Q5ser",
+     "tier": "off",
+     "aliases": [
+      "H3 serotonylation",
+      "H3Q5 serotonylation",
+      "H3K4me3Q5ser"
+     ]
+    },
+    {
+     "answer": "H3S28ph",
+     "tier": "off",
+     "aliases": [
+      "H3S28 phosphorylation",
+      "S28ph"
+     ]
+    },
+    {
+     "answer": "H3R2me2s",
+     "tier": "off",
+     "aliases": [
+      "R2me2s",
+      "H3R2 symmetric dimethylation"
+     ]
+    },
+    {
+     "answer": "H3R26me2a",
+     "tier": "off",
+     "aliases": [
+      "H3R26me2",
+      "R26me2a",
+      "H3R26 methylation"
+     ]
+    }
+   ],
+   "reject": [
+    "H3K27me3",
+    "H3K9me3",
+    "H3K9me2",
+    "H2AK119ub",
+    "H4K20me3",
+    "K27me3",
+    "K9me3",
+    "K9me2",
+    "H3K27me2"
+   ]
+  },
+  {
+   "id": "epigenetics-21",
+   "text": "Name a natural product or diet compound reported to inhibit or activate an epigenetic enzyme (by the end of 2025)",
+   "difficulty": "medium",
+   "family": "epigenetic-natural-products",
+   "note": "Bacteria in the gut make butyrate from dietary fiber, so the lining of the colon is bathed in an HDAC inhibitor.",
+   "sources": [
+    "Dietary natural products as epigenetic modifiers in aging-associated inflammation and disease, https://pmc.ncbi.nlm.nih.gov/articles/PMC7577396/",
+    "Wikipedia: Histone deacetylase inhibitor, https://en.wikipedia.org/wiki/Histone_deacetylase_inhibitor",
+    "PubMed searches for each rarer compound, e.g. https://pubmed.ncbi.nlm.nih.gov/?term=laccaic+acid+DNMT1"
+   ],
+   "answers": [
+    {
+     "answer": "Curcumin",
+     "tier": "well",
+     "aliases": [
+      "turmeric"
+     ]
+    },
+    {
+     "answer": "Butyrate",
+     "tier": "well",
+     "aliases": [
+      "butyric acid",
+      "sodium butyrate"
+     ]
+    },
+    {
+     "answer": "Trichostatin A",
+     "tier": "well",
+     "aliases": [
+      "TSA",
+      "trichostatin"
+     ]
+    },
+    {
+     "answer": "Resveratrol",
+     "tier": "well"
+    },
+    {
+     "answer": "EGCG",
+     "tier": "high",
+     "aliases": [
+      "epigallocatechin gallate",
+      "green tea catechin",
+      "catechin",
+      "green tea polyphenols",
+      "epigallocatechin-3-gallate"
+     ]
+    },
+    {
+     "answer": "Sulforaphane",
+     "tier": "high"
+    },
+    {
+     "answer": "Romidepsin",
+     "tier": "high",
+     "aliases": [
+      "FK228",
+      "depsipeptide",
+      "Istodax",
+      "FR901228"
+     ]
+    },
+    {
+     "answer": "Vitamin C",
+     "tier": "high",
+     "aliases": [
+      "ascorbic acid",
+      "ascorbate"
+     ]
+    },
+    {
+     "answer": "Nicotinamide",
+     "tier": "high",
+     "aliases": [
+      "niacinamide",
+      "vitamin B3"
+     ]
+    },
+    {
+     "answer": "Genistein",
+     "tier": "mid",
+     "aliases": [
+      "soy isoflavone"
+     ]
+    },
+    {
+     "answer": "Quercetin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Trapoxin",
+     "tier": "mid",
+     "aliases": [
+      "trapoxin A",
+      "trapoxin B"
+     ]
+    },
+    {
+     "answer": "Apicidin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Largazole",
+     "tier": "mid"
+    },
+    {
+     "answer": "Garcinol",
+     "tier": "mid"
+    },
+    {
+     "answer": "Anacardic acid",
+     "tier": "mid"
+    },
+    {
+     "answer": "Theophylline",
+     "tier": "mid",
+     "aliases": [
+      "aminophylline"
+     ]
+    },
+    {
+     "answer": "Chaetocin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sinefungin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Allicin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Beta-hydroxybutyrate",
+     "tier": "mid",
+     "aliases": [
+      "BHB",
+      "3-hydroxybutyrate",
+      "ketone bodies"
+     ]
+    },
+    {
+     "answer": "Berberine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Diallyl disulfide",
+     "tier": "low",
+     "aliases": [
+      "DADS",
+      "allyl mercaptan"
+     ]
+    },
+    {
+     "answer": "Luteolin",
+     "tier": "low"
+    },
+    {
+     "answer": "Apigenin",
+     "tier": "low"
+    },
+    {
+     "answer": "Kaempferol",
+     "tier": "low"
+    },
+    {
+     "answer": "Fisetin",
+     "tier": "low"
+    },
+    {
+     "answer": "Ellagic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Caffeic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Parthenolide",
+     "tier": "low"
+    },
+    {
+     "answer": "Depudecin",
+     "tier": "low"
+    },
+    {
+     "answer": "HC toxin",
+     "tier": "low"
+    },
+    {
+     "answer": "Chlamydocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Psammaplin A",
+     "tier": "low",
+     "aliases": [
+      "psammaplin"
+     ]
+    },
+    {
+     "answer": "Azumamide E",
+     "tier": "low",
+     "aliases": [
+      "azumamide"
+     ]
+    },
+    {
+     "answer": "Plumbagin",
+     "tier": "low"
+    },
+    {
+     "answer": "Gossypol",
+     "tier": "low"
+    },
+    {
+     "answer": "Emodin",
+     "tier": "low"
+    },
+    {
+     "answer": "Lycopene",
+     "tier": "low"
+    },
+    {
+     "answer": "Honokiol",
+     "tier": "low"
+    },
+    {
+     "answer": "Phenethyl isothiocyanate",
+     "tier": "low",
+     "aliases": [
+      "PEITC"
+     ]
+    },
+    {
+     "answer": "Indole-3-carbinol",
+     "tier": "low",
+     "aliases": [
+      "3,3-diindolylmethane",
+      "DIM"
+     ]
+    },
+    {
+     "answer": "Cinnamic acid",
+     "tier": "low",
+     "aliases": [
+      "p-coumaric acid"
+     ]
+    },
+    {
+     "answer": "Gliotoxin",
+     "tier": "low"
+    },
+    {
+     "answer": "Wedelolactone",
+     "tier": "low"
+    },
+    {
+     "answer": "Ursolic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Withaferin A",
+     "tier": "low"
+    },
+    {
+     "answer": "Procyanidin",
+     "tier": "low",
+     "aliases": [
+      "proanthocyanidin",
+      "grape seed extract"
+     ]
+    },
+    {
+     "answer": "Daidzein",
+     "tier": "low"
+    },
+    {
+     "answer": "Piceatannol",
+     "tier": "low"
+    },
+    {
+     "answer": "Butein",
+     "tier": "low"
+    },
+    {
+     "answer": "Spermidine",
+     "tier": "low"
+    },
+    {
+     "answer": "Anthocyanin",
+     "tier": "low",
+     "aliases": [
+      "anthocyanins"
+     ]
+    },
+    {
+     "answer": "Propionate",
+     "tier": "low",
+     "aliases": [
+      "propionic acid"
+     ]
+    },
+    {
+     "answer": "Valeric acid",
+     "tier": "low",
+     "aliases": [
+      "valerate",
+      "pentanoate"
+     ]
+    },
+    {
+     "answer": "Chlorogenic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Nicotinamide riboside",
+     "tier": "low"
+    },
+    {
+     "answer": "Hinokitiol",
+     "tier": "low"
+    },
+    {
+     "answer": "Thymoquinone",
+     "tier": "low"
+    },
+    {
+     "answer": "Nanaomycin A",
+     "tier": "off"
+    },
+    {
+     "answer": "Laccaic acid A",
+     "tier": "off",
+     "aliases": [
+      "laccaic acid"
+     ]
+    },
+    {
+     "answer": "Tanshindiol C",
+     "tier": "off",
+     "aliases": [
+      "tanshindiol"
+     ]
+    },
+    {
+     "answer": "Embelin",
+     "tier": "off"
+    },
+    {
+     "answer": "Santacruzamate A",
+     "tier": "off",
+     "aliases": [
+      "santacruzamate"
+     ]
+    },
+    {
+     "answer": "Thailandepsin A",
+     "tier": "off",
+     "aliases": [
+      "thailandepsin"
+     ]
+    },
+    {
+     "answer": "Spiruchostatin A",
+     "tier": "off",
+     "aliases": [
+      "spiruchostatin"
+     ]
+    },
+    {
+     "answer": "Mahanine",
+     "tier": "off"
+    },
+    {
+     "answer": "Chrysin",
+     "tier": "off"
+    },
+    {
+     "answer": "10-Hydroxy-2-decenoic acid",
+     "tier": "off",
+     "aliases": [
+      "10-HDA",
+      "royal jelly acid",
+      "queen bee acid",
+      "10-hydroxydecenoic acid"
+     ]
+    }
+   ],
+   "reject": [
+    "vorinostat",
+    "entinostat",
+    "decitabine",
+    "azacitidine",
+    "panobinostat"
+   ]
+  },
+  {
+   "id": "epigenetics-22",
+   "text": "Name an inhibitor of PRC2, LSD1, DOT1L, a PRMT, BET proteins or menin that had been tested in people by the end of 2025",
+   "difficulty": "hard",
+   "family": "epigenetic-clinical-drugs",
+   "note": "Tumors that lose the gene MTAP pile up a metabolite that half-blocks PRMT5, a weakness that newer PRMT5 drugs exploit.",
+   "sources": [
+    "ClinicalTrials.gov API, one search per compound, https://clinicaltrials.gov/api/v2/studies?query.intr=bomedemstat",
+    "openFDA drug labels (tazemetostat, revumenib, ziftomenib, tranylcypromine), https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22revumenib%22&limit=1",
+    "General knowledge: MTAP loss and PRMT5 synthetic lethality"
+   ],
+   "answers": [
+    {
+     "answer": "Tazemetostat",
+     "tier": "well",
+     "aliases": [
+      "Tazverik",
+      "EPZ-6438",
+      "EPZ6438",
+      "E7438"
+     ]
+    },
+    {
+     "answer": "Revumenib",
+     "tier": "high",
+     "aliases": [
+      "Revuforj",
+      "SNDX-5613"
+     ]
+    },
+    {
+     "answer": "Ziftomenib",
+     "tier": "high",
+     "aliases": [
+      "Komzifti",
+      "KO-539"
+     ]
+    },
+    {
+     "answer": "Pinometostat",
+     "tier": "high",
+     "aliases": [
+      "EPZ-5676",
+      "EPZ5676"
+     ]
+    },
+    {
+     "answer": "Birabresib",
+     "tier": "high",
+     "aliases": [
+      "OTX015",
+      "MK-8628",
+      "OTX-015"
+     ]
+    },
+    {
+     "answer": "Valemetostat",
+     "tier": "mid",
+     "aliases": [
+      "Ezharmia",
+      "DS-3201"
+     ]
+    },
+    {
+     "answer": "Pelabresib",
+     "tier": "mid",
+     "aliases": [
+      "CPI-0610"
+     ]
+    },
+    {
+     "answer": "Iadademstat",
+     "tier": "mid",
+     "aliases": [
+      "ORY-1001"
+     ]
+    },
+    {
+     "answer": "Bomedemstat",
+     "tier": "mid",
+     "aliases": [
+      "IMG-7289",
+      "MK-3543"
+     ]
+    },
+    {
+     "answer": "GSK126",
+     "tier": "mid",
+     "aliases": [
+      "GSK2816126"
+     ]
+    },
+    {
+     "answer": "Molibresib",
+     "tier": "mid",
+     "aliases": [
+      "GSK525762",
+      "I-BET762",
+      "I-BET-762"
+     ]
+    },
+    {
+     "answer": "Bleximenib",
+     "tier": "mid",
+     "aliases": [
+      "JNJ-75276617"
+     ]
+    },
+    {
+     "answer": "Apabetalone",
+     "tier": "mid",
+     "aliases": [
+      "RVX-208",
+      "RVX208"
+     ]
+    },
+    {
+     "answer": "Tranylcypromine",
+     "tier": "mid",
+     "aliases": [
+      "Parnate",
+      "TCP"
+     ]
+    },
+    {
+     "answer": "MRTX1719",
+     "tier": "mid",
+     "aliases": [
+      "BMS-986504",
+      "navlimetostat"
+     ]
+    },
+    {
+     "answer": "Anvumetostat",
+     "tier": "mid",
+     "aliases": [
+      "AMG 193"
+     ]
+    },
+    {
+     "answer": "Enzomenib",
+     "tier": "low",
+     "aliases": [
+      "DSP-5336"
+     ]
+    },
+    {
+     "answer": "Icovamenib",
+     "tier": "low",
+     "aliases": [
+      "BMF-219"
+     ]
+    },
+    {
+     "answer": "Mivebresib",
+     "tier": "low",
+     "aliases": [
+      "ABBV-075"
+     ]
+    },
+    {
+     "answer": "ABBV-744",
+     "tier": "low"
+    },
+    {
+     "answer": "Trotabresib",
+     "tier": "low",
+     "aliases": [
+      "CC-90010",
+      "BMS-986378"
+     ]
+    },
+    {
+     "answer": "Lirametostat",
+     "tier": "low",
+     "aliases": [
+      "CPI-1205"
+     ]
+    },
+    {
+     "answer": "Tulmimetostat",
+     "tier": "low",
+     "aliases": [
+      "CPI-0209"
+     ]
+    },
+    {
+     "answer": "Mevrometostat",
+     "tier": "low",
+     "aliases": [
+      "PF-06821497"
+     ]
+    },
+    {
+     "answer": "SHR2554",
+     "tier": "low"
+    },
+    {
+     "answer": "Seclidemstat",
+     "tier": "low",
+     "aliases": [
+      "SP-2577"
+     ]
+    },
+    {
+     "answer": "GSK2879552",
+     "tier": "low"
+    },
+    {
+     "answer": "Pulrodemstat",
+     "tier": "low",
+     "aliases": [
+      "CC-90011"
+     ]
+    },
+    {
+     "answer": "Vafidemstat",
+     "tier": "low",
+     "aliases": [
+      "ORY-2001"
+     ]
+    },
+    {
+     "answer": "GSK3326595",
+     "tier": "low",
+     "aliases": [
+      "pemrametostat",
+      "EPZ015938"
+     ]
+    },
+    {
+     "answer": "Onametostat",
+     "tier": "low",
+     "aliases": [
+      "JNJ-64619178"
+     ]
+    },
+    {
+     "answer": "PF-06939999",
+     "tier": "low"
+    },
+    {
+     "answer": "PRT543",
+     "tier": "low"
+    },
+    {
+     "answer": "PRT811",
+     "tier": "low"
+    },
+    {
+     "answer": "TNG908",
+     "tier": "low"
+    },
+    {
+     "answer": "Vopimetostat",
+     "tier": "low",
+     "aliases": [
+      "TNG462"
+     ]
+    },
+    {
+     "answer": "GSK3368715",
+     "tier": "low"
+    },
+    {
+     "answer": "AZD5153",
+     "tier": "low"
+    },
+    {
+     "answer": "BMS-986158",
+     "tier": "low",
+     "aliases": [
+      "ezobresib"
+     ]
+    },
+    {
+     "answer": "PLX51107",
+     "tier": "low"
+    },
+    {
+     "answer": "ZEN-3694",
+     "tier": "low",
+     "aliases": [
+      "ZEN003694"
+     ]
+    },
+    {
+     "answer": "MAK683",
+     "tier": "low"
+    },
+    {
+     "answer": "ORIC-944",
+     "tier": "low",
+     "aliases": [
+      "rinzimetostat"
+     ]
+    },
+    {
+     "answer": "INCB059872",
+     "tier": "low"
+    },
+    {
+     "answer": "INCB054329",
+     "tier": "low"
+    },
+    {
+     "answer": "INCB057643",
+     "tier": "low"
+    },
+    {
+     "answer": "TEN-010",
+     "tier": "low",
+     "aliases": [
+      "RO6870810"
+     ]
+    },
+    {
+     "answer": "BGB-58067",
+     "tier": "low"
+    },
+    {
+     "answer": "BAY 3713372",
+     "tier": "low"
+    },
+    {
+     "answer": "EP31670",
+     "tier": "low",
+     "aliases": [
+      "NEO2734"
+     ]
+    },
+    {
+     "answer": "HH2853",
+     "tier": "low"
+    },
+    {
+     "answer": "XNW5004",
+     "tier": "low"
+    },
+    {
+     "answer": "NHWD-870",
+     "tier": "low"
+    },
+    {
+     "answer": "SYHA1807",
+     "tier": "low"
+    },
+    {
+     "answer": "JBI-802",
+     "tier": "low"
+    },
+    {
+     "answer": "Phenelzine",
+     "tier": "low",
+     "aliases": [
+      "Nardil"
+     ]
+    },
+    {
+     "answer": "Alobresib",
+     "tier": "off",
+     "aliases": [
+      "GS-5829"
+     ]
+    },
+    {
+     "answer": "BI 894999",
+     "tier": "off",
+     "aliases": [
+      "amredobresib"
+     ]
+    },
+    {
+     "answer": "ODM-207",
+     "tier": "off"
+    },
+    {
+     "answer": "PLX2853",
+     "tier": "off"
+    },
+    {
+     "answer": "TAK-418",
+     "tier": "off"
+    },
+    {
+     "answer": "AZD3470",
+     "tier": "off"
+    },
+    {
+     "answer": "TNG456",
+     "tier": "off"
+    },
+    {
+     "answer": "HMPL-506",
+     "tier": "off"
+    },
+    {
+     "answer": "BN104",
+     "tier": "off"
+    },
+    {
+     "answer": "BAY 1238097",
+     "tier": "off"
+    },
+    {
+     "answer": "NUV-868",
+     "tier": "off"
+    },
+    {
+     "answer": "FT-1101",
+     "tier": "off"
+    },
+    {
+     "answer": "HM97662",
+     "tier": "off"
+    },
+    {
+     "answer": "SCR-6920",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "JQ1",
+    "EPZ004777",
+    "EPZ015666",
+    "vorinostat",
+    "UNC1999",
+    "GSK343",
+    "GSK-J4",
+    "I-BET151",
+    "OICR-9429"
+   ]
+  },
+  {
+   "id": "epigenetics-23",
+   "text": "Name a histone chaperone, or a named subunit of one, from any organism",
+   "difficulty": "hard",
+   "family": "histone-chaperones",
+   "note": "The word molecular chaperone was coined in 1978 for nucleoplasmin, a frog egg protein that keeps histones from clumping with DNA.",
+   "sources": [
+    "Histone Chaperones as Cardinal Players in Development (Table 1), https://pmc.ncbi.nlm.nih.gov/articles/PMC9014011/",
+    "UniProt human histone chaperones, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0140713)&format=tsv",
+    "PubMed searches for rarer members, e.g. https://pubmed.ncbi.nlm.nih.gov/?term=POLE3+POLE4+histone+chaperone",
+    "General knowledge: Laskey and co-workers coined molecular chaperone for nucleoplasmin in 1978"
+   ],
+   "answers": [
+    {
+     "answer": "CAF-1",
+     "tier": "well",
+     "aliases": [
+      "chromatin assembly factor 1",
+      "CAF1",
+      "CAF-I"
+     ]
+    },
+    {
+     "answer": "ASF1",
+     "tier": "well",
+     "aliases": [
+      "anti-silencing function 1",
+      "ASF1A",
+      "ASF1B",
+      "CIA"
+     ]
+    },
+    {
+     "answer": "FACT",
+     "tier": "high",
+     "aliases": [
+      "facilitates chromatin transcription"
+     ]
+    },
+    {
+     "answer": "HIRA",
+     "tier": "high",
+     "aliases": [
+      "HIR complex"
+     ]
+    },
+    {
+     "answer": "NAP1",
+     "tier": "high",
+     "aliases": [
+      "nucleosome assembly protein 1",
+      "NAP1L1",
+      "NAP-1",
+      "NAP1L4",
+      "NAP1L2"
+     ]
+    },
+    {
+     "answer": "DAXX",
+     "tier": "high"
+    },
+    {
+     "answer": "Nucleoplasmin",
+     "tier": "mid",
+     "aliases": [
+      "NPM2",
+      "NPM3"
+     ]
+    },
+    {
+     "answer": "Nucleophosmin",
+     "tier": "mid",
+     "aliases": [
+      "NPM1",
+      "B23",
+      "NPM"
+     ]
+    },
+    {
+     "answer": "HJURP",
+     "tier": "mid"
+    },
+    {
+     "answer": "SPT6",
+     "tier": "mid",
+     "aliases": [
+      "SUPT6H"
+     ]
+    },
+    {
+     "answer": "SPT16",
+     "tier": "mid",
+     "aliases": [
+      "SUPT16H"
+     ]
+    },
+    {
+     "answer": "SSRP1",
+     "tier": "mid",
+     "aliases": [
+      "Pob3"
+     ]
+    },
+    {
+     "answer": "NASP",
+     "tier": "mid",
+     "aliases": [
+      "sNASP",
+      "tNASP",
+      "N1/N2"
+     ]
+    },
+    {
+     "answer": "ATRX",
+     "tier": "mid"
+    },
+    {
+     "answer": "RbAp48",
+     "tier": "mid",
+     "aliases": [
+      "RBBP4",
+      "CAF-1 p48",
+      "p55"
+     ]
+    },
+    {
+     "answer": "CHAF1A",
+     "tier": "mid",
+     "aliases": [
+      "CAF-1 p150",
+      "p150",
+      "Cac1"
+     ]
+    },
+    {
+     "answer": "CHAF1B",
+     "tier": "mid",
+     "aliases": [
+      "CAF-1 p60",
+      "p60",
+      "Cac2"
+     ]
+    },
+    {
+     "answer": "Rtt106",
+     "tier": "low"
+    },
+    {
+     "answer": "Vps75",
+     "tier": "low"
+    },
+    {
+     "answer": "Scm3",
+     "tier": "low"
+    },
+    {
+     "answer": "RbAp46",
+     "tier": "low",
+     "aliases": [
+      "RBBP7"
+     ]
+    },
+    {
+     "answer": "UBN1",
+     "tier": "low",
+     "aliases": [
+      "ubinuclein",
+      "ubinuclein 1",
+      "Hpc2"
+     ]
+    },
+    {
+     "answer": "CABIN1",
+     "tier": "low"
+    },
+    {
+     "answer": "MCM2",
+     "tier": "low"
+    },
+    {
+     "answer": "ANP32E",
+     "tier": "low"
+    },
+    {
+     "answer": "YL1",
+     "tier": "low",
+     "aliases": [
+      "VPS72",
+      "Swc2"
+     ]
+    },
+    {
+     "answer": "APLF",
+     "tier": "low"
+    },
+    {
+     "answer": "SET",
+     "tier": "low",
+     "aliases": [
+      "TAF-I",
+      "SET/TAF-I beta",
+      "TAF-Ibeta"
+     ]
+    },
+    {
+     "answer": "Nucleolin",
+     "tier": "low",
+     "aliases": [
+      "NCL"
+     ]
+    },
+    {
+     "answer": "DEK",
+     "tier": "low"
+    },
+    {
+     "answer": "Chz1",
+     "tier": "low"
+    },
+    {
+     "answer": "Hir1",
+     "tier": "low",
+     "aliases": [
+      "Hir2",
+      "Hir3"
+     ]
+    },
+    {
+     "answer": "Importin-4",
+     "tier": "low",
+     "aliases": [
+      "IPO4"
+     ]
+    },
+    {
+     "answer": "Importin-9",
+     "tier": "low",
+     "aliases": [
+      "IPO9"
+     ]
+    },
+    {
+     "answer": "ANP32B",
+     "tier": "low"
+    },
+    {
+     "answer": "DNAJC9",
+     "tier": "off"
+    },
+    {
+     "answer": "TONSL",
+     "tier": "off"
+    },
+    {
+     "answer": "Prothymosin alpha",
+     "tier": "off",
+     "aliases": [
+      "PTMA"
+     ]
+    },
+    {
+     "answer": "POLE3",
+     "tier": "off",
+     "aliases": [
+      "POLE4",
+      "POLE3-POLE4"
+     ]
+    },
+    {
+     "answer": "SPT2",
+     "tier": "off",
+     "aliases": [
+      "SPTY2D1"
+     ]
+    },
+    {
+     "answer": "Spn1",
+     "tier": "off",
+     "aliases": [
+      "IWS1"
+     ]
+    },
+    {
+     "answer": "GRWD1",
+     "tier": "off"
+    },
+    {
+     "answer": "C1QBP",
+     "tier": "off",
+     "aliases": [
+      "p32",
+      "gC1qR"
+     ]
+    },
+    {
+     "answer": "HIRIP3",
+     "tier": "off"
+    },
+    {
+     "answer": "CAL1",
+     "tier": "off"
+    },
+    {
+     "answer": "Hif1",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "HSP90",
+    "HSP70",
+    "GroEL",
+    "ISWI",
+    "BRG1",
+    "TRiC"
+   ]
+  },
+  {
+   "id": "epigenetics-24",
+   "text": "Name a subunit of a human SWI/SNF (BAF, PBAF or ncBAF) chromatin remodeling complex",
+   "difficulty": "hard",
+   "family": "baf-subunits",
+   "note": "About one in five human cancers carries a mutation in one of the genes for this complex.",
+   "sources": [
+    "UniProt human proteins annotated to SWI/SNF-family complexes, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0016514)&format=tsv",
+    "UniProt human PBAF components, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0016586)&format=tsv"
+   ],
+   "answers": [
+    {
+     "answer": "BRG1",
+     "tier": "well",
+     "aliases": [
+      "SMARCA4",
+      "BAF190A",
+      "BAF190"
+     ]
+    },
+    {
+     "answer": "ARID1A",
+     "tier": "well",
+     "aliases": [
+      "BAF250A",
+      "BAF250",
+      "ARID1"
+     ]
+    },
+    {
+     "answer": "BRM",
+     "tier": "high",
+     "aliases": [
+      "SMARCA2",
+      "BAF190B",
+      "Brahma"
+     ]
+    },
+    {
+     "answer": "SMARCB1",
+     "tier": "high",
+     "aliases": [
+      "SNF5",
+      "INI1",
+      "BAF47",
+      "hSNF5"
+     ]
+    },
+    {
+     "answer": "ARID1B",
+     "tier": "high",
+     "aliases": [
+      "BAF250B"
+     ]
+    },
+    {
+     "answer": "PBRM1",
+     "tier": "mid",
+     "aliases": [
+      "BAF180",
+      "polybromo",
+      "PB1",
+      "polybromo-1"
+     ]
+    },
+    {
+     "answer": "BRD9",
+     "tier": "mid"
+    },
+    {
+     "answer": "ARID2",
+     "tier": "mid",
+     "aliases": [
+      "BAF200"
+     ]
+    },
+    {
+     "answer": "BAF155",
+     "tier": "mid",
+     "aliases": [
+      "SMARCC1"
+     ]
+    },
+    {
+     "answer": "BAF170",
+     "tier": "mid",
+     "aliases": [
+      "SMARCC2"
+     ]
+    },
+    {
+     "answer": "SS18",
+     "tier": "mid",
+     "aliases": [
+      "SYT",
+      "SSXT"
+     ]
+    },
+    {
+     "answer": "BRD7",
+     "tier": "mid"
+    },
+    {
+     "answer": "Actin",
+     "tier": "mid",
+     "aliases": [
+      "beta-actin",
+      "ACTB"
+     ]
+    },
+    {
+     "answer": "BAF57",
+     "tier": "mid",
+     "aliases": [
+      "SMARCE1"
+     ]
+    },
+    {
+     "answer": "BAF53A",
+     "tier": "low",
+     "aliases": [
+      "ACTL6A",
+      "BAF53"
+     ]
+    },
+    {
+     "answer": "BAF53B",
+     "tier": "low",
+     "aliases": [
+      "ACTL6B"
+     ]
+    },
+    {
+     "answer": "BAF60A",
+     "tier": "low",
+     "aliases": [
+      "SMARCD1",
+      "BAF60"
+     ]
+    },
+    {
+     "answer": "BAF60B",
+     "tier": "low",
+     "aliases": [
+      "SMARCD2"
+     ]
+    },
+    {
+     "answer": "BAF60C",
+     "tier": "low",
+     "aliases": [
+      "SMARCD3"
+     ]
+    },
+    {
+     "answer": "DPF2",
+     "tier": "low",
+     "aliases": [
+      "BAF45D",
+      "BAF45"
+     ]
+    },
+    {
+     "answer": "DPF1",
+     "tier": "low",
+     "aliases": [
+      "BAF45B"
+     ]
+    },
+    {
+     "answer": "DPF3",
+     "tier": "low",
+     "aliases": [
+      "BAF45C"
+     ]
+    },
+    {
+     "answer": "PHF10",
+     "tier": "low",
+     "aliases": [
+      "BAF45A"
+     ]
+    },
+    {
+     "answer": "GLTSCR1",
+     "tier": "low",
+     "aliases": [
+      "BICRA"
+     ]
+    },
+    {
+     "answer": "SS18L1",
+     "tier": "low",
+     "aliases": [
+      "CREST"
+     ]
+    },
+    {
+     "answer": "BCL11B",
+     "tier": "low",
+     "aliases": [
+      "CTIP2"
+     ]
+    },
+    {
+     "answer": "BCL11A",
+     "tier": "low",
+     "aliases": [
+      "CTIP1"
+     ]
+    },
+    {
+     "answer": "GLTSCR1L",
+     "tier": "off",
+     "aliases": [
+      "BICRAL"
+     ]
+    },
+    {
+     "answer": "BCL7A",
+     "tier": "off",
+     "aliases": [
+      "BCL7"
+     ]
+    },
+    {
+     "answer": "BCL7B",
+     "tier": "off"
+    },
+    {
+     "answer": "BCL7C",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "SNF2H",
+    "SMARCA5",
+    "SMARCA1",
+    "INO80",
+    "CHD4",
+    "ARID5B",
+    "HDAC1",
+    "BRD4",
+    "ATRX"
+   ]
+  },
+  {
+   "id": "epigenetics-25",
+   "text": "Name a human protein that belongs to a Polycomb complex, PRC1 or PRC2 (core or accessory subunit)",
+   "difficulty": "hard",
+   "family": "polycomb-complexes",
+   "note": "The name comes from male fruit flies whose extra sex combs, bristly patches for gripping a mate, grew on the wrong legs.",
+   "sources": [
+    "UniProt human PRC1 components, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0035102)&format=tsv",
+    "UniProt human PRC2 (ESC/E(Z) complex) components, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0035098)&format=tsv",
+    "UniProt human Polycomb group complex proteins, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0031519)&format=tsv"
+   ],
+   "answers": [
+    {
+     "answer": "EZH2",
+     "tier": "well",
+     "aliases": [
+      "enhancer of zeste homolog 2",
+      "KMT6"
+     ]
+    },
+    {
+     "answer": "EED",
+     "tier": "high"
+    },
+    {
+     "answer": "SUZ12",
+     "tier": "high"
+    },
+    {
+     "answer": "BMI1",
+     "tier": "high",
+     "aliases": [
+      "PCGF4"
+     ]
+    },
+    {
+     "answer": "RING1B",
+     "tier": "high",
+     "aliases": [
+      "RNF2",
+      "RING2"
+     ]
+    },
+    {
+     "answer": "EZH1",
+     "tier": "high"
+    },
+    {
+     "answer": "RING1A",
+     "tier": "mid",
+     "aliases": [
+      "RING1",
+      "RNF1"
+     ]
+    },
+    {
+     "answer": "JARID2",
+     "tier": "mid"
+    },
+    {
+     "answer": "CBX7",
+     "tier": "mid"
+    },
+    {
+     "answer": "CBX2",
+     "tier": "mid"
+    },
+    {
+     "answer": "CBX8",
+     "tier": "mid"
+    },
+    {
+     "answer": "CBX4",
+     "tier": "mid",
+     "aliases": [
+      "Pc2"
+     ]
+    },
+    {
+     "answer": "CBX6",
+     "tier": "mid"
+    },
+    {
+     "answer": "RbAp48",
+     "tier": "mid",
+     "aliases": [
+      "RBBP4"
+     ]
+    },
+    {
+     "answer": "RbAp46",
+     "tier": "mid",
+     "aliases": [
+      "RBBP7"
+     ]
+    },
+    {
+     "answer": "AEBP2",
+     "tier": "mid"
+    },
+    {
+     "answer": "RYBP",
+     "tier": "mid"
+    },
+    {
+     "answer": "PHF19",
+     "tier": "mid",
+     "aliases": [
+      "PCL3"
+     ]
+    },
+    {
+     "answer": "MTF2",
+     "tier": "mid",
+     "aliases": [
+      "PCL2"
+     ]
+    },
+    {
+     "answer": "PHF1",
+     "tier": "mid",
+     "aliases": [
+      "PCL1"
+     ]
+    },
+    {
+     "answer": "KDM2B",
+     "tier": "low",
+     "aliases": [
+      "FBXL10"
+     ]
+    },
+    {
+     "answer": "MEL18",
+     "tier": "low",
+     "aliases": [
+      "PCGF2"
+     ]
+    },
+    {
+     "answer": "PCGF1",
+     "tier": "low",
+     "aliases": [
+      "NSPC1"
+     ]
+    },
+    {
+     "answer": "PCGF3",
+     "tier": "low"
+    },
+    {
+     "answer": "PCGF5",
+     "tier": "low"
+    },
+    {
+     "answer": "PCGF6",
+     "tier": "low",
+     "aliases": [
+      "MBLR"
+     ]
+    },
+    {
+     "answer": "PHC1",
+     "tier": "low",
+     "aliases": [
+      "polyhomeotic",
+      "EDR1"
+     ]
+    },
+    {
+     "answer": "PHC2",
+     "tier": "low"
+    },
+    {
+     "answer": "PHC3",
+     "tier": "low"
+    },
+    {
+     "answer": "YAF2",
+     "tier": "low"
+    },
+    {
+     "answer": "BCOR",
+     "tier": "low"
+    },
+    {
+     "answer": "BCORL1",
+     "tier": "low"
+    },
+    {
+     "answer": "L3MBTL2",
+     "tier": "low"
+    },
+    {
+     "answer": "E2F6",
+     "tier": "low"
+    },
+    {
+     "answer": "MGA",
+     "tier": "low"
+    },
+    {
+     "answer": "MAX",
+     "tier": "low"
+    },
+    {
+     "answer": "AUTS2",
+     "tier": "low"
+    },
+    {
+     "answer": "SCMH1",
+     "tier": "low"
+    },
+    {
+     "answer": "SCML2",
+     "tier": "low"
+    },
+    {
+     "answer": "USP7",
+     "tier": "low",
+     "aliases": [
+      "HAUSP"
+     ]
+    },
+    {
+     "answer": "HDAC2",
+     "tier": "low"
+    },
+    {
+     "answer": "HDAC1",
+     "tier": "low"
+    },
+    {
+     "answer": "DCAF7",
+     "tier": "low",
+     "aliases": [
+      "HAN11"
+     ]
+    },
+    {
+     "answer": "EPOP",
+     "tier": "off",
+     "aliases": [
+      "C17orf96"
+     ]
+    },
+    {
+     "answer": "LCOR",
+     "tier": "off",
+     "aliases": [
+      "PALI1",
+      "C10orf12"
+     ]
+    },
+    {
+     "answer": "LCORL",
+     "tier": "off",
+     "aliases": [
+      "PALI2"
+     ]
+    },
+    {
+     "answer": "EZHIP",
+     "tier": "off",
+     "aliases": [
+      "CXorf67",
+      "CATACOMB"
+     ]
+    },
+    {
+     "answer": "SKP1",
+     "tier": "off"
+    },
+    {
+     "answer": "TFDP1",
+     "tier": "off",
+     "aliases": [
+      "DP1"
+     ]
+    },
+    {
+     "answer": "CK2",
+     "tier": "off",
+     "aliases": [
+      "CSNK2A1",
+      "casein kinase 2",
+      "CSNK2B"
+     ]
+    },
+    {
+     "answer": "SAMD11",
+     "tier": "off"
+    },
+    {
+     "answer": "SAMD7",
+     "tier": "off"
+    },
+    {
+     "answer": "FBRS",
+     "tier": "off",
+     "aliases": [
+      "fibrosin"
+     ]
+    },
+    {
+     "answer": "WDR5",
+     "tier": "off"
+    },
+    {
+     "answer": "Elongin B",
+     "tier": "off",
+     "aliases": [
+      "ELOB",
+      "elongin BC",
+      "elongin C",
+      "ELOC"
+     ]
+    }
+   ],
+   "reject": [
+    "CBX1",
+    "CBX3",
+    "CBX5",
+    "HP1",
+    "MLL1",
+    "LSD1",
+    "PHF8",
+    "BRD4"
+   ]
+  },
+  {
+   "id": "epigenetics-26",
+   "text": "Name a fruit fly gene from the Polycomb group, the Trithorax group or the Su(var) family",
+   "difficulty": "hard",
+   "family": "fly-chromatin-genes",
+   "note": "Su(var) is short for suppressor of variegation: the mutants restore solid red to an eye mottled by a silenced white gene.",
+   "sources": [
+    "Wikipedia: Trithorax-group proteins (table of fly genes), https://en.wikipedia.org/wiki/Trithorax-group_proteins",
+    "UniProt fly proteins with Polycomb, trithorax or heterochromatin annotation, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:7227)+AND+(reviewed:true)+AND+(go:0031519)&format=tsv",
+    "The Interactive Fly: Polycomb and trithorax groups, https://www.sdbonline.org/sites/fly/aignfam/polycomb.htm"
+   ],
+   "answers": [
+    {
+     "answer": "Polycomb",
+     "tier": "well",
+     "aliases": [
+      "Pc"
+     ]
+    },
+    {
+     "answer": "Enhancer of zeste",
+     "tier": "well",
+     "aliases": [
+      "E(z)",
+      "EZ"
+     ]
+    },
+    {
+     "answer": "trithorax",
+     "tier": "high",
+     "aliases": [
+      "trx"
+     ]
+    },
+    {
+     "answer": "Su(var)3-9",
+     "tier": "high",
+     "aliases": [
+      "suppressor of variegation 3-9",
+      "Su(var)39",
+      "Su(var)"
+     ]
+    },
+    {
+     "answer": "brahma",
+     "tier": "mid",
+     "aliases": [
+      "brm"
+     ]
+    },
+    {
+     "answer": "extra sex combs",
+     "tier": "mid",
+     "aliases": [
+      "esc"
+     ]
+    },
+    {
+     "answer": "HP1",
+     "tier": "mid",
+     "aliases": [
+      "Su(var)2-5",
+      "Su(var)205",
+      "heterochromatin protein 1",
+      "HP1a"
+     ]
+    },
+    {
+     "answer": "Suppressor of zeste 12",
+     "tier": "mid",
+     "aliases": [
+      "Su(z)12"
+     ]
+    },
+    {
+     "answer": "polyhomeotic",
+     "tier": "mid",
+     "aliases": [
+      "ph",
+      "ph-p",
+      "ph-d"
+     ]
+    },
+    {
+     "answer": "Posterior sex combs",
+     "tier": "mid",
+     "aliases": [
+      "Psc"
+     ]
+    },
+    {
+     "answer": "ash1",
+     "tier": "mid",
+     "aliases": [
+      "absent small or homeotic discs 1"
+     ]
+    },
+    {
+     "answer": "Trithorax-like",
+     "tier": "mid",
+     "aliases": [
+      "Trl",
+      "GAGA factor",
+      "GAF"
+     ]
+    },
+    {
+     "answer": "zeste",
+     "tier": "mid"
+    },
+    {
+     "answer": "Additional sex combs",
+     "tier": "low",
+     "aliases": [
+      "Asx"
+     ]
+    },
+    {
+     "answer": "Sex combs extra",
+     "tier": "low",
+     "aliases": [
+      "Sce",
+      "dRing",
+      "sex comb extra"
+     ]
+    },
+    {
+     "answer": "Sex comb on midleg",
+     "tier": "low",
+     "aliases": [
+      "Scm",
+      "sex combs on midleg"
+     ]
+    },
+    {
+     "answer": "Suppressor of zeste 2",
+     "tier": "low",
+     "aliases": [
+      "Su(z)2"
+     ]
+    },
+    {
+     "answer": "Polycomblike",
+     "tier": "low",
+     "aliases": [
+      "Pcl",
+      "Polycomb-like"
+     ]
+    },
+    {
+     "answer": "pleiohomeotic",
+     "tier": "low",
+     "aliases": [
+      "pho"
+     ]
+    },
+    {
+     "answer": "pho-like",
+     "tier": "low",
+     "aliases": [
+      "phol",
+      "pleiohomeotic-like"
+     ]
+    },
+    {
+     "answer": "ash2",
+     "tier": "low",
+     "aliases": [
+      "absent small or homeotic discs 2"
+     ]
+    },
+    {
+     "answer": "osa",
+     "tier": "low",
+     "aliases": [
+      "eyelid"
+     ]
+    },
+    {
+     "answer": "moira",
+     "tier": "low",
+     "aliases": [
+      "mor"
+     ]
+    },
+    {
+     "answer": "kismet",
+     "tier": "low",
+     "aliases": [
+      "kis"
+     ]
+    },
+    {
+     "answer": "Su(var)4-20",
+     "tier": "low",
+     "aliases": [
+      "Suv4-20",
+      "suppressor of variegation 4-20"
+     ]
+    },
+    {
+     "answer": "little imaginal discs",
+     "tier": "low",
+     "aliases": [
+      "lid"
+     ]
+    },
+    {
+     "answer": "Su(var)3-7",
+     "tier": "low",
+     "aliases": [
+      "suppressor of variegation 3-7"
+     ]
+    },
+    {
+     "answer": "Su(var)3-3",
+     "tier": "low",
+     "aliases": [
+      "suppressor of variegation 3-3",
+      "dLSD1"
+     ]
+    },
+    {
+     "answer": "snr1",
+     "tier": "low",
+     "aliases": [
+      "snf5-related 1"
+     ]
+    },
+    {
+     "answer": "Enhancer of Polycomb",
+     "tier": "low",
+     "aliases": [
+      "E(Pc)"
+     ]
+    },
+    {
+     "answer": "Nurf301",
+     "tier": "low",
+     "aliases": [
+      "E(bx)",
+      "enhancer of bithorax"
+     ]
+    },
+    {
+     "answer": "verthandi",
+     "tier": "low",
+     "aliases": [
+      "vtd",
+      "Rad21"
+     ]
+    },
+    {
+     "answer": "eggless",
+     "tier": "low",
+     "aliases": [
+      "egg",
+      "dSETDB1"
+     ]
+    },
+    {
+     "answer": "domino",
+     "tier": "low",
+     "aliases": [
+      "dom"
+     ]
+    },
+    {
+     "answer": "Iswi",
+     "tier": "low",
+     "aliases": [
+      "imitation SWI"
+     ]
+    },
+    {
+     "answer": "Utx",
+     "tier": "low"
+    },
+    {
+     "answer": "Su(var)2-10",
+     "tier": "low",
+     "aliases": [
+      "dPIAS",
+      "suppressor of variegation 2-10"
+     ]
+    },
+    {
+     "answer": "esc-like",
+     "tier": "low",
+     "aliases": [
+      "escl"
+     ]
+    },
+    {
+     "answer": "Caf1-55",
+     "tier": "low",
+     "aliases": [
+      "p55",
+      "Nurf55"
+     ]
+    },
+    {
+     "answer": "jing",
+     "tier": "low"
+    },
+    {
+     "answer": "Jarid2",
+     "tier": "low"
+    },
+    {
+     "answer": "corto",
+     "tier": "low"
+    },
+    {
+     "answer": "calypso",
+     "tier": "off"
+    },
+    {
+     "answer": "Sfmbt",
+     "tier": "off",
+     "aliases": [
+      "dSfmbt"
+     ]
+    },
+    {
+     "answer": "multi sex combs",
+     "tier": "off",
+     "aliases": [
+      "mxc"
+     ]
+    },
+    {
+     "answer": "super sex combs",
+     "tier": "off",
+     "aliases": [
+      "sxc",
+      "Ogt"
+     ]
+    },
+    {
+     "answer": "female sterile (1) homeotic",
+     "tier": "off",
+     "aliases": [
+      "fs(1)h"
+     ]
+    },
+    {
+     "answer": "grappa",
+     "tier": "off",
+     "aliases": [
+      "gpp"
+     ]
+    },
+    {
+     "answer": "tonalli",
+     "tier": "off",
+     "aliases": [
+      "tna"
+     ]
+    },
+    {
+     "answer": "skuld",
+     "tier": "off",
+     "aliases": [
+      "skd"
+     ]
+    },
+    {
+     "answer": "kohtalo",
+     "tier": "off",
+     "aliases": [
+      "kto"
+     ]
+    },
+    {
+     "answer": "cramped",
+     "tier": "off",
+     "aliases": [
+      "crm"
+     ]
+    },
+    {
+     "answer": "batman",
+     "tier": "off",
+     "aliases": [
+      "lolal",
+      "lola-like"
+     ]
+    },
+    {
+     "answer": "taranis",
+     "tier": "off",
+     "aliases": [
+      "tara"
+     ]
+    },
+    {
+     "answer": "mod(mdg4)",
+     "tier": "off",
+     "aliases": [
+      "modifier of mdg4",
+      "doom"
+     ]
+    }
+   ],
+   "reject": [
+    "white",
+    "Antennapedia",
+    "Ultrabithorax",
+    "bithorax",
+    "hedgehog",
+    "sex combs reduced",
+    "wingless",
+    "engrailed"
+   ]
+  },
+  {
+   "id": "epigenetics-27",
+   "text": "Name a gene imprinted in humans or mice: switched on only from the copy that came from one parent",
+   "difficulty": "hard",
+   "family": "imprinted-genes",
+   "note": "Mouse embryos made from two maternal or two paternal genomes die, which is how imprinting was discovered in 1984.",
+   "sources": [
+    "Geneimprint: imprinted genes by species (human list), https://www.geneimprint.com/site/genes-by-species",
+    "Wikipedia: Genomic imprinting, https://en.wikipedia.org/wiki/Genomic_imprinting"
+   ],
+   "answers": [
+    {
+     "answer": "IGF2",
+     "tier": "well",
+     "aliases": [
+      "insulin-like growth factor 2"
+     ]
+    },
+    {
+     "answer": "H19",
+     "tier": "well"
+    },
+    {
+     "answer": "UBE3A",
+     "tier": "high",
+     "aliases": [
+      "E6AP",
+      "E6-AP"
+     ]
+    },
+    {
+     "answer": "SNRPN",
+     "tier": "high",
+     "aliases": [
+      "SNURF",
+      "SNURF-SNRPN"
+     ]
+    },
+    {
+     "answer": "IGF2R",
+     "tier": "high",
+     "aliases": [
+      "insulin-like growth factor 2 receptor",
+      "CI-MPR",
+      "CIMPR",
+      "cation-independent mannose-6-phosphate receptor"
+     ]
+    },
+    {
+     "answer": "KCNQ1OT1",
+     "tier": "high",
+     "aliases": [
+      "LIT1",
+      "KvDMR1"
+     ]
+    },
+    {
+     "answer": "CDKN1C",
+     "tier": "mid",
+     "aliases": [
+      "p57",
+      "p57Kip2",
+      "KIP2"
+     ]
+    },
+    {
+     "answer": "PEG3",
+     "tier": "mid",
+     "aliases": [
+      "PW1"
+     ]
+    },
+    {
+     "answer": "MEG3",
+     "tier": "mid",
+     "aliases": [
+      "GTL2"
+     ]
+    },
+    {
+     "answer": "DLK1",
+     "tier": "mid",
+     "aliases": [
+      "PREF1"
+     ]
+    },
+    {
+     "answer": "GNAS",
+     "tier": "mid",
+     "aliases": [
+      "GNASXL",
+      "XLalphas",
+      "Gs alpha",
+      "NESP55",
+      "NESP"
+     ]
+    },
+    {
+     "answer": "MEST",
+     "tier": "mid",
+     "aliases": [
+      "PEG1"
+     ]
+    },
+    {
+     "answer": "PEG10",
+     "tier": "mid"
+    },
+    {
+     "answer": "NDN",
+     "tier": "mid",
+     "aliases": [
+      "necdin"
+     ]
+    },
+    {
+     "answer": "AIRN",
+     "tier": "mid",
+     "aliases": [
+      "AIR"
+     ]
+    },
+    {
+     "answer": "GRB10",
+     "tier": "mid",
+     "aliases": [
+      "MEG1"
+     ]
+    },
+    {
+     "answer": "KCNQ1",
+     "tier": "mid"
+    },
+    {
+     "answer": "MAGEL2",
+     "tier": "low"
+    },
+    {
+     "answer": "PLAGL1",
+     "tier": "low",
+     "aliases": [
+      "ZAC1",
+      "ZAC"
+     ]
+    },
+    {
+     "answer": "RTL1",
+     "tier": "low",
+     "aliases": [
+      "PEG11"
+     ]
+    },
+    {
+     "answer": "DIO3",
+     "tier": "low"
+    },
+    {
+     "answer": "PHLDA2",
+     "tier": "low",
+     "aliases": [
+      "IPL",
+      "TSSC3"
+     ]
+    },
+    {
+     "answer": "NNAT",
+     "tier": "low",
+     "aliases": [
+      "neuronatin",
+      "PEG5"
+     ]
+    },
+    {
+     "answer": "DIRAS3",
+     "tier": "low",
+     "aliases": [
+      "ARHI",
+      "NOEY2"
+     ]
+    },
+    {
+     "answer": "MKRN3",
+     "tier": "low",
+     "aliases": [
+      "ZNF127"
+     ]
+    },
+    {
+     "answer": "SNORD116",
+     "tier": "low",
+     "aliases": [
+      "HBII-85"
+     ]
+    },
+    {
+     "answer": "SNORD115",
+     "tier": "low",
+     "aliases": [
+      "HBII-52"
+     ]
+    },
+    {
+     "answer": "SGCE",
+     "tier": "low",
+     "aliases": [
+      "epsilon-sarcoglycan"
+     ]
+    },
+    {
+     "answer": "KCNK9",
+     "tier": "low",
+     "aliases": [
+      "TASK3"
+     ]
+    },
+    {
+     "answer": "L3MBTL1",
+     "tier": "low",
+     "aliases": [
+      "L3MBTL"
+     ]
+    },
+    {
+     "answer": "RASGRF1",
+     "tier": "low"
+    },
+    {
+     "answer": "ZDBF2",
+     "tier": "low"
+    },
+    {
+     "answer": "INS",
+     "tier": "low",
+     "aliases": [
+      "insulin",
+      "INS2"
+     ]
+    },
+    {
+     "answer": "SLC22A18",
+     "tier": "low",
+     "aliases": [
+      "IMPT1"
+     ]
+    },
+    {
+     "answer": "ATP10A",
+     "tier": "low",
+     "aliases": [
+      "ATP10C"
+     ]
+    },
+    {
+     "answer": "BLCAP",
+     "tier": "low"
+    },
+    {
+     "answer": "NAP1L5",
+     "tier": "low"
+    },
+    {
+     "answer": "PEG13",
+     "tier": "low"
+    },
+    {
+     "answer": "MEG8",
+     "tier": "low",
+     "aliases": [
+      "Rian"
+     ]
+    },
+    {
+     "answer": "TP73",
+     "tier": "low",
+     "aliases": [
+      "p73"
+     ]
+    },
+    {
+     "answer": "RB1",
+     "tier": "low",
+     "aliases": [
+      "retinoblastoma",
+      "Rb"
+     ]
+    },
+    {
+     "answer": "WT1",
+     "tier": "low"
+    },
+    {
+     "answer": "Ascl2",
+     "tier": "low",
+     "aliases": [
+      "Mash2"
+     ]
+    },
+    {
+     "answer": "Slc22a3",
+     "tier": "low",
+     "aliases": [
+      "OCT3"
+     ]
+    },
+    {
+     "answer": "Slc22a2",
+     "tier": "low"
+    },
+    {
+     "answer": "Osbpl5",
+     "tier": "low"
+    },
+    {
+     "answer": "Tssc4",
+     "tier": "low"
+    },
+    {
+     "answer": "Cd81",
+     "tier": "low"
+    },
+    {
+     "answer": "XIST",
+     "tier": "low"
+    },
+    {
+     "answer": "Tsix",
+     "tier": "low"
+    },
+    {
+     "answer": "UBE3A-ATS",
+     "tier": "low",
+     "aliases": [
+      "UBE3A-AS"
+     ]
+    },
+    {
+     "answer": "miR-371",
+     "tier": "low",
+     "aliases": [
+      "C19MC",
+      "microRNA 371 cluster"
+     ]
+    },
+    {
+     "answer": "miR-296",
+     "tier": "low"
+    },
+    {
+     "answer": "nc886",
+     "tier": "low",
+     "aliases": [
+      "VTRNA2-1"
+     ]
+    },
+    {
+     "answer": "Impact",
+     "tier": "low"
+    },
+    {
+     "answer": "Mcts2",
+     "tier": "low"
+    },
+    {
+     "answer": "NLRP2",
+     "tier": "low"
+    },
+    {
+     "answer": "Copg2",
+     "tier": "low"
+    },
+    {
+     "answer": "Calcr",
+     "tier": "low",
+     "aliases": [
+      "calcitonin receptor"
+     ]
+    },
+    {
+     "answer": "ERAP2",
+     "tier": "low"
+    },
+    {
+     "answer": "DLGAP2",
+     "tier": "low"
+    },
+    {
+     "answer": "Zrsr1",
+     "tier": "off",
+     "aliases": [
+      "U2af1-rs1"
+     ]
+    },
+    {
+     "answer": "Sfmbt2",
+     "tier": "off"
+    },
+    {
+     "answer": "Slc38a4",
+     "tier": "off"
+    },
+    {
+     "answer": "Gab1",
+     "tier": "off"
+    },
+    {
+     "answer": "HYMAI",
+     "tier": "off"
+    },
+    {
+     "answer": "ZNF597",
+     "tier": "off"
+    },
+    {
+     "answer": "TFPI2",
+     "tier": "off"
+    },
+    {
+     "answer": "DDC",
+     "tier": "off"
+    },
+    {
+     "answer": "KLF14",
+     "tier": "off"
+    },
+    {
+     "answer": "LRRTM1",
+     "tier": "off"
+    },
+    {
+     "answer": "FAM50B",
+     "tier": "off"
+    },
+    {
+     "answer": "ZFAT",
+     "tier": "off"
+    },
+    {
+     "answer": "Zim1",
+     "tier": "off",
+     "aliases": [
+      "ZIM2"
+     ]
+    },
+    {
+     "answer": "Usp29",
+     "tier": "off"
+    },
+    {
+     "answer": "CPA4",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "MECP2",
+    "IGF1",
+    "IGF1R",
+    "FMR1",
+    "BRCA1",
+    "HOXA1"
+   ]
+  },
+  {
+   "id": "epigenetics-28",
+   "text": "Name a human enzyme that can remove methyl groups from histones",
+   "difficulty": "hard",
+   "family": "histone-demethylases",
+   "note": "Until 2004 many biologists thought histone methylation was permanent; that year the first histone demethylase was reported.",
+   "sources": [
+    "UniProt human proteins with the histone demethylase activity GO term, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)+AND+(reviewed:true)+AND+(go:0032452)&format=tsv",
+    "General knowledge: LSD1 reported in 2004 as the first histone demethylase"
+   ],
+   "answers": [
+    {
+     "answer": "LSD1",
+     "tier": "well",
+     "aliases": [
+      "KDM1A",
+      "AOF2",
+      "BHC110",
+      "lysine-specific demethylase 1",
+      "KDM1"
+     ]
+    },
+    {
+     "answer": "KDM6A",
+     "tier": "high",
+     "aliases": [
+      "UTX"
+     ]
+    },
+    {
+     "answer": "KDM6B",
+     "tier": "high",
+     "aliases": [
+      "JMJD3"
+     ]
+    },
+    {
+     "answer": "KDM5A",
+     "tier": "high",
+     "aliases": [
+      "JARID1A",
+      "RBP2",
+      "RBBP2"
+     ]
+    },
+    {
+     "answer": "KDM4A",
+     "tier": "high",
+     "aliases": [
+      "JMJD2A",
+      "JHDM3A",
+      "JMJD2"
+     ]
+    },
+    {
+     "answer": "KDM5B",
+     "tier": "mid",
+     "aliases": [
+      "JARID1B",
+      "PLU-1",
+      "PLU1"
+     ]
+    },
+    {
+     "answer": "KDM5C",
+     "tier": "mid",
+     "aliases": [
+      "JARID1C",
+      "SMCX"
+     ]
+    },
+    {
+     "answer": "LSD2",
+     "tier": "mid",
+     "aliases": [
+      "KDM1B",
+      "AOF1"
+     ]
+    },
+    {
+     "answer": "KDM2B",
+     "tier": "mid",
+     "aliases": [
+      "FBXL10",
+      "JHDM1B",
+      "NDY1"
+     ]
+    },
+    {
+     "answer": "KDM2A",
+     "tier": "mid",
+     "aliases": [
+      "FBXL11",
+      "JHDM1A"
+     ]
+    },
+    {
+     "answer": "KDM4C",
+     "tier": "mid",
+     "aliases": [
+      "JMJD2C",
+      "GASC1"
+     ]
+    },
+    {
+     "answer": "KDM4B",
+     "tier": "mid",
+     "aliases": [
+      "JMJD2B"
+     ]
+    },
+    {
+     "answer": "KDM3A",
+     "tier": "low",
+     "aliases": [
+      "JMJD1A",
+      "JHDM2A"
+     ]
+    },
+    {
+     "answer": "KDM3B",
+     "tier": "low",
+     "aliases": [
+      "JMJD1B"
+     ]
+    },
+    {
+     "answer": "KDM4D",
+     "tier": "low",
+     "aliases": [
+      "JMJD2D"
+     ]
+    },
+    {
+     "answer": "KDM5D",
+     "tier": "low",
+     "aliases": [
+      "JARID1D",
+      "SMCY"
+     ]
+    },
+    {
+     "answer": "PHF8",
+     "tier": "low",
+     "aliases": [
+      "KDM7B"
+     ]
+    },
+    {
+     "answer": "KDM7A",
+     "tier": "low",
+     "aliases": [
+      "KIAA1718",
+      "JHDM1D",
+      "KDM7"
+     ]
+    },
+    {
+     "answer": "PHF2",
+     "tier": "low",
+     "aliases": [
+      "KDM7C"
+     ]
+    },
+    {
+     "answer": "JMJD1C",
+     "tier": "low",
+     "aliases": [
+      "KDM3C",
+      "TRIP8"
+     ]
+    },
+    {
+     "answer": "UTY",
+     "tier": "low",
+     "aliases": [
+      "KDM6C"
+     ]
+    },
+    {
+     "answer": "KDM4E",
+     "tier": "low",
+     "aliases": [
+      "JMJD2E"
+     ]
+    },
+    {
+     "answer": "RAD23B",
+     "tier": "low",
+     "aliases": [
+      "HR23B"
+     ]
+    },
+    {
+     "answer": "RAD23A",
+     "tier": "low",
+     "aliases": [
+      "HR23A"
+     ]
+    },
+    {
+     "answer": "JMJD6",
+     "tier": "low",
+     "aliases": [
+      "PSR",
+      "phosphatidylserine receptor"
+     ]
+    },
+    {
+     "answer": "NO66",
+     "tier": "off",
+     "aliases": [
+      "RIOX1"
+     ]
+    },
+    {
+     "answer": "MINA53",
+     "tier": "off",
+     "aliases": [
+      "RIOX2",
+      "MINA",
+      "MDIG"
+     ]
+    },
+    {
+     "answer": "Hairless",
+     "tier": "off",
+     "aliases": [
+      "HR"
+     ]
+    },
+    {
+     "answer": "RSBN1",
+     "tier": "off",
+     "aliases": [
+      "KDM9"
+     ]
+    },
+    {
+     "answer": "KDM4F",
+     "tier": "off"
+    },
+    {
+     "answer": "KDM8",
+     "tier": "off",
+     "aliases": [
+      "JMJD5"
+     ]
+    }
+   ],
+   "reject": [
+    "TET1",
+    "TET2",
+    "FTO",
+    "ALKBH5",
+    "HDAC1",
+    "JARID2",
+    "EZH2",
+    "PADI4",
+    "PAD4",
+    "KDM1C"
+   ]
+  },
+  {
+   "id": "epigenetics-29",
+   "text": "Name a published DNA methylation clock: a score built from methylation that tracks age or the pace of aging",
+   "difficulty": "hard",
+   "family": "epigenetic-clocks",
+   "note": "Steve Horvath built his 2013 clock from 353 CpG sites, and it keeps time in nearly every human tissue.",
+   "sources": [
+    "DNA Methylation Clocks and Their Predictive Capacity for Aging Phenotypes and Healthspan (Table 1), https://pmc.ncbi.nlm.nih.gov/articles/PMC7376380/",
+    "A systematic review of phenotypic and epigenetic clocks, https://pmc.ncbi.nlm.nih.gov/articles/PMC11424583/",
+    "Biolearn clock list, https://bio-learn.github.io/clocks.html",
+    "pyaging clock catalogue, https://pyaging.readthedocs.io/en/latest/clock_glossary.html"
+   ],
+   "answers": [
+    {
+     "answer": "Horvath clock",
+     "tier": "well",
+     "aliases": [
+      "Horvath",
+      "pan-tissue clock",
+      "Horvath multi-tissue clock",
+      "DNAmAge",
+      "Horvath1"
+     ]
+    },
+    {
+     "answer": "GrimAge",
+     "tier": "high",
+     "aliases": [
+      "DNAm GrimAge",
+      "GrimAge1"
+     ]
+    },
+    {
+     "answer": "PhenoAge",
+     "tier": "high",
+     "aliases": [
+      "DNAm PhenoAge",
+      "Levine clock",
+      "Levine"
+     ]
+    },
+    {
+     "answer": "Hannum clock",
+     "tier": "high",
+     "aliases": [
+      "Hannum"
+     ]
+    },
+    {
+     "answer": "DunedinPACE",
+     "tier": "high",
+     "aliases": [
+      "Dunedin",
+      "Dunedin pace of aging"
+     ]
+    },
+    {
+     "answer": "Skin and blood clock",
+     "tier": "mid",
+     "aliases": [
+      "Horvath skin and blood clock",
+      "skin & blood",
+      "Horvath2"
+     ]
+    },
+    {
+     "answer": "GrimAge2",
+     "tier": "mid",
+     "aliases": [
+      "GrimAge version 2"
+     ]
+    },
+    {
+     "answer": "DunedinPoAm",
+     "tier": "mid"
+    },
+    {
+     "answer": "Pan-mammalian clock",
+     "tier": "mid",
+     "aliases": [
+      "universal mammalian clock",
+      "mammalian clock",
+      "Lu clock"
+     ]
+    },
+    {
+     "answer": "Mouse clock",
+     "tier": "mid",
+     "aliases": [
+      "Petkovich clock",
+      "Stubbs clock",
+      "Meer clock",
+      "mouse methylation clock"
+     ]
+    },
+    {
+     "answer": "DNAmTL",
+     "tier": "mid",
+     "aliases": [
+      "DNA methylation telomere length"
+     ]
+    },
+    {
+     "answer": "Zhang clock",
+     "tier": "low",
+     "aliases": [
+      "Zhang",
+      "Zhang mortality clock",
+      "Zhang10"
+     ]
+    },
+    {
+     "answer": "epiTOC",
+     "tier": "low",
+     "aliases": [
+      "epigenetic timer of cancer"
+     ]
+    },
+    {
+     "answer": "epiTOC2",
+     "tier": "low"
+    },
+    {
+     "answer": "PedBE",
+     "tier": "low",
+     "aliases": [
+      "pediatric buccal epigenetic clock"
+     ]
+    },
+    {
+     "answer": "Knight clock",
+     "tier": "low",
+     "aliases": [
+      "Knight",
+      "Knight gestational age clock"
+     ]
+    },
+    {
+     "answer": "Bohlin clock",
+     "tier": "low",
+     "aliases": [
+      "Bohlin"
+     ]
+    },
+    {
+     "answer": "Weidner clock",
+     "tier": "low",
+     "aliases": [
+      "Weidner"
+     ]
+    },
+    {
+     "answer": "Bocklandt clock",
+     "tier": "low",
+     "aliases": [
+      "Bocklandt"
+     ]
+    },
+    {
+     "answer": "MiAge",
+     "tier": "low"
+    },
+    {
+     "answer": "PC clocks",
+     "tier": "low",
+     "aliases": [
+      "principal component clocks",
+      "PCGrimAge",
+      "PCPhenoAge",
+      "PC Horvath"
+     ]
+    },
+    {
+     "answer": "AltumAge",
+     "tier": "low"
+    },
+    {
+     "answer": "Cortical clock",
+     "tier": "low",
+     "aliases": [
+      "Shireby clock",
+      "brain clock",
+      "DNAmClockCortical"
+     ]
+    },
+    {
+     "answer": "CausAge",
+     "tier": "low"
+    },
+    {
+     "answer": "DamAge",
+     "tier": "low"
+    },
+    {
+     "answer": "AdaptAge",
+     "tier": "low"
+    },
+    {
+     "answer": "DeepMAge",
+     "tier": "low"
+    },
+    {
+     "answer": "MEAT",
+     "tier": "low",
+     "aliases": [
+      "muscle clock",
+      "skeletal muscle clock",
+      "Voisin clock"
+     ]
+    },
+    {
+     "answer": "bAge",
+     "tier": "low",
+     "aliases": [
+      "cAge"
+     ]
+    },
+    {
+     "answer": "SystemsAge",
+     "tier": "low",
+     "aliases": [
+      "systems age"
+     ]
+    },
+    {
+     "answer": "IEAA",
+     "tier": "low",
+     "aliases": [
+      "intrinsic epigenetic age acceleration"
+     ]
+    },
+    {
+     "answer": "EEAA",
+     "tier": "low",
+     "aliases": [
+      "extrinsic epigenetic age acceleration"
+     ]
+    },
+    {
+     "answer": "Lin clock",
+     "tier": "low",
+     "aliases": [
+      "Lin"
+     ]
+    },
+    {
+     "answer": "Garagnani clock",
+     "tier": "low",
+     "aliases": [
+      "Garagnani",
+      "ELOVL2 clock",
+      "ELOVL2"
+     ]
+    },
+    {
+     "answer": "Placental clock",
+     "tier": "low",
+     "aliases": [
+      "placental epigenetic clock",
+      "Lee clock",
+      "Mayne clock"
+     ]
+    },
+    {
+     "answer": "Florath clock",
+     "tier": "low",
+     "aliases": [
+      "Florath"
+     ]
+    },
+    {
+     "answer": "Han clock",
+     "tier": "low",
+     "aliases": [
+      "Han"
+     ]
+    },
+    {
+     "answer": "IntrinClock",
+     "tier": "off"
+    },
+    {
+     "answer": "CheekAge",
+     "tier": "off"
+    },
+    {
+     "answer": "DNAmFitAge",
+     "tier": "off",
+     "aliases": [
+      "FitAge"
+     ]
+    },
+    {
+     "answer": "HypoClock",
+     "tier": "off"
+    },
+    {
+     "answer": "OMICmAge",
+     "tier": "off"
+    },
+    {
+     "answer": "Vidal-Bralo clock",
+     "tier": "off",
+     "aliases": [
+      "Vidal-Bralo"
+     ]
+    },
+    {
+     "answer": "EnsembleAge",
+     "tier": "off"
+    },
+    {
+     "answer": "Retroelement-Age",
+     "tier": "off",
+     "aliases": [
+      "Retro-Age",
+      "retroelement clock"
+     ]
+    },
+    {
+     "answer": "Wu clock",
+     "tier": "off"
+    },
+    {
+     "answer": "GP-age",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "iAge",
+    "GlycanAge",
+    "telomere length",
+    "PhotoAgeClock"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9637 @@
+{
+ "topic": "crispr-editing",
+ "prompts": [
+  {
+   "id": "crispr-editing-01",
+   "text": "Name a CRISPR protein or protein complex whose name starts with \"Cas\"",
+   "difficulty": "easy",
+   "family": "cas-proteins",
+   "note": "Cas is short for CRISPR-associated. Only a few of these proteins cut the target: Cas1 and Cas2 file away new spacers as memories of infection.",
+   "sources": [
+    "An updated evolutionary classification of CRISPR-Cas systems including rare variants (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12669027/",
+    "Recent application of CRISPR-Cas12 and OMEGA system for genome editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC10787141/",
+    "Research progress and application of miniature CRISPR-Cas12 system in gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC11641405/",
+    "Wikipedia: CRISPR, https://en.wikipedia.org/wiki/CRISPR"
+   ],
+   "answers": [
+    {
+     "answer": "Cas9",
+     "tier": "well",
+     "aliases": [
+      "SpCas9",
+      "Csn1",
+      "Cas-9",
+      "Cas9 nuclease",
+      "dCas9",
+      "nCas9",
+      "SaCas9",
+      "Cas9n"
+     ]
+    },
+    {
+     "answer": "Cas12a",
+     "tier": "high",
+     "aliases": [
+      "Cas12",
+      "Cpf1",
+      "Cas12a (Cpf1)",
+      "AsCas12a",
+      "LbCas12a"
+     ]
+    },
+    {
+     "answer": "Cas13a",
+     "tier": "high",
+     "aliases": [
+      "Cas13",
+      "C2c2",
+      "Cas13a (C2c2)",
+      "LwaCas13a"
+     ]
+    },
+    {
+     "answer": "Cas3",
+     "tier": "high",
+     "aliases": [
+      "Cas3 helicase"
+     ]
+    },
+    {
+     "answer": "Cas1",
+     "tier": "mid",
+     "aliases": [
+      "Cas1 integrase"
+     ]
+    },
+    {
+     "answer": "Cas2",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cas13d",
+     "tier": "mid",
+     "aliases": [
+      "CasRx",
+      "RfxCas13d"
+     ]
+    },
+    {
+     "answer": "Cascade",
+     "tier": "mid",
+     "aliases": [
+      "Cascade complex",
+      "CRISPR-associated complex for antiviral defense"
+     ]
+    },
+    {
+     "answer": "Cas12b",
+     "tier": "mid",
+     "aliases": [
+      "C2c1"
+     ]
+    },
+    {
+     "answer": "CasX",
+     "tier": "mid",
+     "aliases": [
+      "Cas12e"
+     ]
+    },
+    {
+     "answer": "CasΦ",
+     "tier": "mid",
+     "aliases": [
+      "Cas12j",
+      "Cas phi",
+      "CasPhi",
+      "Cas12j2"
+     ]
+    },
+    {
+     "answer": "Cas4",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cas5",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cas6",
+     "tier": "mid",
+     "aliases": [
+      "Cas6e",
+      "Cas6f"
+     ]
+    },
+    {
+     "answer": "Cas7",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cas8",
+     "tier": "mid",
+     "aliases": [
+      "Cas8c",
+      "Cas8a",
+      "Cas8b",
+      "Cas8f"
+     ]
+    },
+    {
+     "answer": "Cas10",
+     "tier": "mid",
+     "aliases": [
+      "Csm1",
+      "Cmr2",
+      "Cas10d"
+     ]
+    },
+    {
+     "answer": "Cas13b",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cas14",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cas7-11",
+     "tier": "low",
+     "aliases": [
+      "gRAMP",
+      "Cas7-11e"
+     ]
+    },
+    {
+     "answer": "Cas12f",
+     "tier": "low",
+     "aliases": [
+      "Cas14a",
+      "Cas12f1",
+      "Un1Cas12f1",
+      "Cas14b",
+      "Cas14c"
+     ]
+    },
+    {
+     "answer": "Cas11",
+     "tier": "low"
+    },
+    {
+     "answer": "CasY",
+     "tier": "low",
+     "aliases": [
+      "Cas12d"
+     ]
+    },
+    {
+     "answer": "Cas12k",
+     "tier": "low",
+     "aliases": [
+      "C2c5"
+     ]
+    },
+    {
+     "answer": "Cas12c",
+     "tier": "low",
+     "aliases": [
+      "C2c3"
+     ]
+    },
+    {
+     "answer": "Cas12g",
+     "tier": "low"
+    },
+    {
+     "answer": "Cas12h",
+     "tier": "low"
+    },
+    {
+     "answer": "Cas12i",
+     "tier": "low",
+     "aliases": [
+      "Cas12i2"
+     ]
+    },
+    {
+     "answer": "Cas12m",
+     "tier": "low",
+     "aliases": [
+      "C2c4"
+     ]
+    },
+    {
+     "answer": "Cas12n",
+     "tier": "low",
+     "aliases": [
+      "C2c9"
+     ]
+    },
+    {
+     "answer": "Cas13c",
+     "tier": "low"
+    },
+    {
+     "answer": "Cas13e",
+     "tier": "low",
+     "aliases": [
+      "Cas13X",
+      "Cas13X.1"
+     ]
+    },
+    {
+     "answer": "Cas13bt",
+     "tier": "low",
+     "aliases": [
+      "Cas13bt1",
+      "Cas13bt3"
+     ]
+    },
+    {
+     "answer": "Cas13f",
+     "tier": "low",
+     "aliases": [
+      "Cas13Y"
+     ]
+    },
+    {
+     "answer": "CasMINI",
+     "tier": "low",
+     "aliases": [
+      "Cas mini"
+     ]
+    },
+    {
+     "answer": "Cas12Max",
+     "tier": "low",
+     "aliases": [
+      "hfCas12Max"
+     ]
+    },
+    {
+     "answer": "Casπ",
+     "tier": "off",
+     "aliases": [
+      "Cas pi",
+      "CasPi",
+      "Cas12l"
+     ]
+    },
+    {
+     "answer": "Casλ",
+     "tier": "off",
+     "aliases": [
+      "Cas lambda",
+      "CasLambda"
+     ]
+    },
+    {
+     "answer": "Cas12a2",
+     "tier": "off"
+    },
+    {
+     "answer": "Cas-CLOVER",
+     "tier": "off",
+     "aliases": [
+      "CasCLOVER"
+     ]
+    }
+   ],
+   "reject": [
+    "caspase",
+    "casein",
+    "caspase-9",
+    "caspase-3",
+    "cascades",
+    "Cas15",
+    "Cas16",
+    "Cas12z",
+    "Cas13g",
+    "cassette",
+    "casette"
+   ]
+  },
+  {
+   "id": "crispr-editing-02",
+   "text": "Name a word you get when you spell out CRISPR, PAM, sgRNA, HDR, NHEJ, TALEN or AAV",
+   "difficulty": "easy",
+   "family": "editing-acronyms",
+   "note": "The name CRISPR dates from 2002, when Ruud Jansen and Francisco Mojica settled on one term for repeats that rival labs had been calling by different names.",
+   "sources": [
+    "Wikipedia: CRISPR, https://en.wikipedia.org/wiki/CRISPR",
+    "Wikipedia: Transcription activator-like effector nuclease, https://en.wikipedia.org/wiki/Transcription_activator-like_effector_nuclease",
+    "Wikipedia: Adeno-associated virus, https://en.wikipedia.org/wiki/Adeno-associated_virus",
+    "General knowledge: expansions of sgRNA, HDR and NHEJ, taught in any genome editing course"
+   ],
+   "answers": [
+    {
+     "answer": "Repeats",
+     "tier": "well",
+     "aliases": [
+      "repeat"
+     ]
+    },
+    {
+     "answer": "Short",
+     "tier": "well"
+    },
+    {
+     "answer": "Palindromic",
+     "tier": "high",
+     "aliases": [
+      "palindrome"
+     ]
+    },
+    {
+     "answer": "Clustered",
+     "tier": "high",
+     "aliases": [
+      "cluster"
+     ]
+    },
+    {
+     "answer": "Interspaced",
+     "tier": "high",
+     "aliases": [
+      "interspace"
+     ]
+    },
+    {
+     "answer": "Regularly",
+     "tier": "high",
+     "aliases": [
+      "regular"
+     ]
+    },
+    {
+     "answer": "Guide",
+     "tier": "high"
+    },
+    {
+     "answer": "Single",
+     "tier": "high"
+    },
+    {
+     "answer": "Repair",
+     "tier": "high"
+    },
+    {
+     "answer": "Adjacent",
+     "tier": "mid"
+    },
+    {
+     "answer": "Motif",
+     "tier": "mid"
+    },
+    {
+     "answer": "Protospacer",
+     "tier": "mid",
+     "aliases": [
+      "proto-spacer"
+     ]
+    },
+    {
+     "answer": "Homology",
+     "tier": "high"
+    },
+    {
+     "answer": "Directed",
+     "tier": "mid"
+    },
+    {
+     "answer": "End",
+     "tier": "mid",
+     "aliases": [
+      "ends"
+     ]
+    },
+    {
+     "answer": "Joining",
+     "tier": "mid",
+     "aliases": [
+      "join"
+     ]
+    },
+    {
+     "answer": "Nuclease",
+     "tier": "mid"
+    },
+    {
+     "answer": "Virus",
+     "tier": "high"
+    },
+    {
+     "answer": "Non-homologous",
+     "tier": "mid",
+     "aliases": [
+      "nonhomologous",
+      "homologous",
+      "non"
+     ]
+    },
+    {
+     "answer": "Ribonucleic",
+     "tier": "mid",
+     "aliases": [
+      "ribonucleic acid"
+     ]
+    },
+    {
+     "answer": "Associated",
+     "tier": "low"
+    },
+    {
+     "answer": "Adeno",
+     "tier": "low"
+    },
+    {
+     "answer": "Acid",
+     "tier": "mid"
+    },
+    {
+     "answer": "Transcription",
+     "tier": "low"
+    },
+    {
+     "answer": "Activator",
+     "tier": "low"
+    },
+    {
+     "answer": "Like",
+     "tier": "low",
+     "aliases": [
+      "activator-like"
+     ]
+    },
+    {
+     "answer": "Effector",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "deoxyribonucleic",
+    "adenovirus",
+    "activation",
+    "transcriptional",
+    "interfering",
+    "interference",
+    "spacer"
+   ]
+  },
+  {
+   "id": "crispr-editing-03",
+   "text": "Name an English word of 3 or more letters spelled only with the letters in CRISPR (each used once, R twice)",
+   "difficulty": "easy",
+   "family": "crispr-wordplay",
+   "note": "CRISPR is usually said as 'crisper', the name of the vegetable drawer in a fridge. Spelling that word takes an E that the acronym does not have.",
+   "sources": [
+    "Free Dictionary API (Wiktionary data), entries for scrip, sic, cis, psi, pis, https://api.dictionaryapi.dev/api/v2/entries/en/scrip",
+    "General knowledge: ordinary English and Scrabble vocabulary; letters checked by script, and against the Webster's Second word list in /usr/share/dict"
+   ],
+   "answers": [
+    {
+     "answer": "Crisp",
+     "tier": "well"
+    },
+    {
+     "answer": "Sip",
+     "tier": "high"
+    },
+    {
+     "answer": "Rip",
+     "tier": "high",
+     "aliases": [
+      "rips"
+     ]
+    },
+    {
+     "answer": "Sir",
+     "tier": "high"
+    },
+    {
+     "answer": "Pic",
+     "tier": "high",
+     "aliases": [
+      "pics"
+     ]
+    },
+    {
+     "answer": "Cis",
+     "tier": "mid"
+    },
+    {
+     "answer": "Psi",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sic",
+     "tier": "mid"
+    },
+    {
+     "answer": "Scrip",
+     "tier": "low"
+    },
+    {
+     "answer": "Pis",
+     "tier": "low"
+    },
+    {
+     "answer": "Sri",
+     "tier": "off"
+    },
+    {
+     "answer": "Cris",
+     "tier": "off"
+    },
+    {
+     "answer": "Pir",
+     "tier": "off",
+     "aliases": [
+      "pirs"
+     ]
+    }
+   ],
+   "reject": [
+    "crisper",
+    "crispy",
+    "crisps",
+    "crips",
+    "script",
+    "spire",
+    "spirit",
+    "scrips",
+    "prism",
+    "price",
+    "rise",
+    "rice"
+   ]
+  },
+  {
+   "id": "crispr-editing-04",
+   "text": "Name a way to get DNA, RNA or a protein like Cas9 into living cells",
+   "difficulty": "easy",
+   "family": "gene-delivery",
+   "note": "The first gene gun, built at Cornell, was a modified air pistol that fired tungsten specks; later versions borrowed 22 caliber nail-gun cartridges.",
+   "sources": [
+    "Wikipedia: Transfection, https://en.wikipedia.org/wiki/Transfection",
+    "Wikipedia: Gene delivery, https://en.wikipedia.org/wiki/Gene_delivery",
+    "Recent advances in CRISPR/Cas9 delivery strategies, https://pmc.ncbi.nlm.nih.gov/articles/PMC7356196/",
+    "Recent advances in the delivery and applications of nonviral CRISPR/Cas9 gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC10052255/",
+    "Wikipedia: Gene gun, https://en.wikipedia.org/wiki/Gene_gun"
+   ],
+   "answers": [
+    {
+     "answer": "Electroporation",
+     "tier": "well",
+     "aliases": [
+      "electroporate",
+      "electric shock",
+      "electropermeabilization",
+      "electrotransfection",
+      "electroporator",
+      "gene pulser",
+      "zap",
+      "zapping"
+     ]
+    },
+    {
+     "answer": "Lipofection",
+     "tier": "well",
+     "aliases": [
+      "Lipofectamine",
+      "liposomes",
+      "liposome",
+      "lipid transfection",
+      "cationic lipids",
+      "lipoplex",
+      "lipofectamine 3000",
+      "transfection reagent",
+      "transfection",
+      "transfect",
+      "FuGENE",
+      "RNAiMAX"
+     ]
+    },
+    {
+     "answer": "Lipid nanoparticles",
+     "tier": "high",
+     "aliases": [
+      "LNP",
+      "LNPs",
+      "lipid nanoparticle",
+      "nanoparticles",
+      "nanoparticle"
+     ]
+    },
+    {
+     "answer": "Adeno-associated virus",
+     "tier": "high",
+     "aliases": [
+      "AAV",
+      "AAVs"
+     ]
+    },
+    {
+     "answer": "Lentivirus",
+     "tier": "high",
+     "aliases": [
+      "lentiviral vector",
+      "lentiviral transduction",
+      "lentiviruses",
+      "HIV vector"
+     ]
+    },
+    {
+     "answer": "Microinjection",
+     "tier": "high",
+     "aliases": [
+      "injection",
+      "inject",
+      "needle",
+      "embryo injection",
+      "pronuclear injection",
+      "direct injection",
+      "zygote injection"
+     ]
+    },
+    {
+     "answer": "Heat shock",
+     "tier": "high",
+     "aliases": [
+      "transformation",
+      "chemical transformation",
+      "competent cells",
+      "heat shock transformation",
+      "bacterial transformation"
+     ]
+    },
+    {
+     "answer": "Viral transduction",
+     "tier": "high",
+     "aliases": [
+      "virus",
+      "viral vector",
+      "viruses",
+      "viral vectors",
+      "transduction",
+      "viral delivery"
+     ]
+    },
+    {
+     "answer": "Retrovirus",
+     "tier": "mid",
+     "aliases": [
+      "retroviral vector",
+      "gammaretrovirus",
+      "retroviral transduction",
+      "gamma-retrovirus"
+     ]
+    },
+    {
+     "answer": "Adenovirus",
+     "tier": "mid",
+     "aliases": [
+      "adenoviral vector"
+     ]
+    },
+    {
+     "answer": "Gene gun",
+     "tier": "mid",
+     "aliases": [
+      "biolistics",
+      "particle bombardment",
+      "biolistic",
+      "bombardment",
+      "gold particle bombardment",
+      "ballistic delivery"
+     ]
+    },
+    {
+     "answer": "Nucleofection",
+     "tier": "mid",
+     "aliases": [
+      "nucleofector",
+      "nucleofect",
+      "Amaxa"
+     ]
+    },
+    {
+     "answer": "Calcium phosphate",
+     "tier": "mid",
+     "aliases": [
+      "calcium phosphate precipitation",
+      "CaPO4",
+      "calcium phosphate transfection"
+     ]
+    },
+    {
+     "answer": "Agrobacterium",
+     "tier": "mid",
+     "aliases": [
+      "Agrobacterium tumefaciens",
+      "Agrobacterium-mediated transformation",
+      "Ti plasmid",
+      "agroinfiltration",
+      "floral dip"
+     ]
+    },
+    {
+     "answer": "Cell-penetrating peptides",
+     "tier": "mid",
+     "aliases": [
+      "CPP",
+      "CPPs",
+      "cell penetrating peptide",
+      "TAT peptide",
+      "polyarginine",
+      "TAT",
+      "penetratin",
+      "PERC"
+     ]
+    },
+    {
+     "answer": "Polyethylenimine",
+     "tier": "mid",
+     "aliases": [
+      "PEI",
+      "polyethyleneimine",
+      "polyplex",
+      "cationic polymer",
+      "polymers",
+      "polymer nanoparticles",
+      "PBAE"
+     ]
+    },
+    {
+     "answer": "Virus-like particles",
+     "tier": "mid",
+     "aliases": [
+      "VLP",
+      "VLPs",
+      "eVLP",
+      "engineered virus-like particles",
+      "eVLPs",
+      "virus like particle",
+      "Gag particles"
+     ]
+    },
+    {
+     "answer": "Exosomes",
+     "tier": "mid",
+     "aliases": [
+      "extracellular vesicles",
+      "EVs",
+      "exosome",
+      "microvesicles",
+      "extracellular vesicle"
+     ]
+    },
+    {
+     "answer": "Conjugation",
+     "tier": "mid",
+     "aliases": [
+      "bacterial conjugation",
+      "mating",
+      "bacterial mating"
+     ]
+    },
+    {
+     "answer": "Gold nanoparticles",
+     "tier": "low",
+     "aliases": [
+      "AuNP",
+      "CRISPR-Gold",
+      "gold",
+      "AuNPs"
+     ]
+    },
+    {
+     "answer": "Hydrodynamic injection",
+     "tier": "low",
+     "aliases": [
+      "hydrodynamic tail vein injection",
+      "hydrodynamic delivery",
+      "tail vein injection",
+      "HTVI"
+     ]
+    },
+    {
+     "answer": "DEAE-dextran",
+     "tier": "low",
+     "aliases": [
+      "DEAE dextran",
+      "DEAE"
+     ]
+    },
+    {
+     "answer": "Cell squeezing",
+     "tier": "low",
+     "aliases": [
+      "microfluidic squeezing",
+      "cell squeeze",
+      "squeezing",
+      "mechanoporation",
+      "microfluidics",
+      "CellSqueeze",
+      "microfluidic deformation"
+     ]
+    },
+    {
+     "answer": "Sonoporation",
+     "tier": "low",
+     "aliases": [
+      "ultrasound",
+      "sonication",
+      "microbubbles"
+     ]
+    },
+    {
+     "answer": "Magnetofection",
+     "tier": "low",
+     "aliases": [
+      "magnetic nanoparticles",
+      "magnetic beads"
+     ]
+    },
+    {
+     "answer": "Bacteriophage",
+     "tier": "low",
+     "aliases": [
+      "phage",
+      "phage transduction",
+      "phages"
+     ]
+    },
+    {
+     "answer": "GalNAc conjugate",
+     "tier": "low",
+     "aliases": [
+      "GalNAc",
+      "GalNAc conjugation"
+     ]
+    },
+    {
+     "answer": "Baculovirus",
+     "tier": "low",
+     "aliases": [
+      "BacMam"
+     ]
+    },
+    {
+     "answer": "Herpes simplex virus",
+     "tier": "low",
+     "aliases": [
+      "HSV",
+      "herpesvirus",
+      "herpes virus"
+     ]
+    },
+    {
+     "answer": "Protoplast fusion",
+     "tier": "low",
+     "aliases": [
+      "cell fusion",
+      "PEG fusion",
+      "PEG",
+      "polyethylene glycol",
+      "spheroplast fusion",
+      "protoplast transformation",
+      "PEG-mediated transformation"
+     ]
+    },
+    {
+     "answer": "Lithium acetate",
+     "tier": "low",
+     "aliases": [
+      "LiAc",
+      "yeast transformation",
+      "lithium acetate transformation"
+     ]
+    },
+    {
+     "answer": "Gymnosis",
+     "tier": "low",
+     "aliases": [
+      "naked uptake",
+      "gymnotic delivery",
+      "free uptake",
+      "naked DNA",
+      "naked plasmid"
+     ]
+    },
+    {
+     "answer": "Natural competence",
+     "tier": "low",
+     "aliases": [
+      "natural transformation",
+      "competence",
+      "natural uptake"
+     ]
+    },
+    {
+     "answer": "Optoporation",
+     "tier": "low",
+     "aliases": [
+      "laserfection",
+      "optical transfection",
+      "photoporation",
+      "laser",
+      "phototransfection",
+      "laser transfection",
+      "optical injection"
+     ]
+    },
+    {
+     "answer": "Dendrimers",
+     "tier": "low",
+     "aliases": [
+      "PAMAM",
+      "dendrimer",
+      "PAMAM dendrimer",
+      "SuperFect"
+     ]
+    },
+    {
+     "answer": "Impalefection",
+     "tier": "low",
+     "aliases": [
+      "nanoneedles",
+      "nanowires",
+      "carbon nanofibers"
+     ]
+    },
+    {
+     "answer": "iTOP",
+     "tier": "off",
+     "aliases": [
+      "induced transduction by osmocytosis and propanebetaine",
+      "osmocytosis"
+     ]
+    },
+    {
+     "answer": "Bead loading",
+     "tier": "off",
+     "aliases": [
+      "glass beads",
+      "bead-loading",
+      "scrape loading"
+     ]
+    },
+    {
+     "answer": "Feeding worms dsRNA",
+     "tier": "off",
+     "aliases": [
+      "feeding",
+      "feeding bacteria",
+      "RNAi feeding",
+      "soaking"
+     ]
+    },
+    {
+     "answer": "Silicon carbide whiskers",
+     "tier": "off",
+     "aliases": [
+      "whiskers",
+      "silicon carbide",
+      "whisker-mediated transformation"
+     ]
+    },
+    {
+     "answer": "Contractile injection systems",
+     "tier": "off",
+     "aliases": [
+      "eCIS",
+      "Photorhabdus virulence cassette",
+      "PVC",
+      "type III secretion",
+      "T3SS",
+      "bacterial injection system",
+      "type 3 secretion system"
+     ]
+    },
+    {
+     "answer": "DNA origami",
+     "tier": "off",
+     "aliases": [
+      "DNA nanoclew",
+      "nanoclew",
+      "DNA nanostructures"
+     ]
+    }
+   ],
+   "reject": [
+    "transcription",
+    "translation",
+    "infusion",
+    "electrophoresis",
+    "transposition"
+   ]
+  },
+  {
+   "id": "crispr-editing-05",
+   "text": "Name a crop, farm animal or farmed fish that scientists had edited with CRISPR by the end of 2025",
+   "difficulty": "easy",
+   "family": "edited-organisms",
+   "note": "Japan put a CRISPR-edited GABA tomato on sale in 2021, and edited sea bream and pufferfish followed within months.",
+   "sources": [
+    "Wikipedia: CRISPR gene editing, https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+    "CRISPR in livestock: from editing to printing, https://pmc.ncbi.nlm.nih.gov/articles/PMC7102594/",
+    "Genome-editing products line up for the market, https://pmc.ncbi.nlm.nih.gov/articles/PMC11353485/",
+    "CRISPR/Cas9-mediated gene knockout in cereal crops, https://pmc.ncbi.nlm.nih.gov/articles/PMC12461677/",
+    "Global status of gene edited animals for agricultural applications, https://pubmed.ncbi.nlm.nih.gov/38788996/",
+    "PubMed title searches for each species with CRISPR or genome editing, https://pubmed.ncbi.nlm.nih.gov/"
+   ],
+   "answers": [
+    {
+     "answer": "Tomato",
+     "tier": "well",
+     "aliases": [
+      "tomatoes",
+      "GABA tomato",
+      "cherry tomato"
+     ]
+    },
+    {
+     "answer": "Rice",
+     "tier": "well",
+     "aliases": [
+      "golden rice"
+     ]
+    },
+    {
+     "answer": "Corn",
+     "tier": "high",
+     "aliases": [
+      "maize"
+     ]
+    },
+    {
+     "answer": "Wheat",
+     "tier": "high",
+     "aliases": [
+      "bread wheat"
+     ]
+    },
+    {
+     "answer": "Pig",
+     "tier": "high",
+     "aliases": [
+      "pigs",
+      "pork",
+      "swine",
+      "hog"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "high",
+     "aliases": [
+      "cattle",
+      "cows",
+      "bull",
+      "beef",
+      "dairy cow"
+     ]
+    },
+    {
+     "answer": "Chicken",
+     "tier": "high",
+     "aliases": [
+      "chickens",
+      "hen",
+      "poultry"
+     ]
+    },
+    {
+     "answer": "Soybean",
+     "tier": "high",
+     "aliases": [
+      "soy",
+      "soybeans",
+      "soya"
+     ]
+    },
+    {
+     "answer": "Potato",
+     "tier": "high",
+     "aliases": [
+      "potatoes"
+     ]
+    },
+    {
+     "answer": "Mushroom",
+     "tier": "mid",
+     "aliases": [
+      "mushrooms",
+      "button mushroom",
+      "white button mushroom"
+     ]
+    },
+    {
+     "answer": "Salmon",
+     "tier": "high",
+     "aliases": [
+      "Atlantic salmon"
+     ]
+    },
+    {
+     "answer": "Sheep",
+     "tier": "mid",
+     "aliases": [
+      "lamb"
+     ]
+    },
+    {
+     "answer": "Goat",
+     "tier": "mid",
+     "aliases": [
+      "goats",
+      "cashmere goat"
+     ]
+    },
+    {
+     "answer": "Banana",
+     "tier": "mid",
+     "aliases": [
+      "bananas",
+      "Cavendish",
+      "plantain"
+     ]
+    },
+    {
+     "answer": "Apple",
+     "tier": "mid",
+     "aliases": [
+      "apples"
+     ]
+    },
+    {
+     "answer": "Orange",
+     "tier": "mid",
+     "aliases": [
+      "citrus",
+      "oranges",
+      "sweet orange"
+     ]
+    },
+    {
+     "answer": "Grape",
+     "tier": "mid",
+     "aliases": [
+      "grapevine",
+      "grapes",
+      "wine grape"
+     ]
+    },
+    {
+     "answer": "Strawberry",
+     "tier": "mid",
+     "aliases": [
+      "strawberries"
+     ]
+    },
+    {
+     "answer": "Cotton",
+     "tier": "mid"
+    },
+    {
+     "answer": "Barley",
+     "tier": "mid"
+    },
+    {
+     "answer": "Lettuce",
+     "tier": "mid",
+     "aliases": [
+      "romaine"
+     ]
+    },
+    {
+     "answer": "Tobacco",
+     "tier": "mid",
+     "aliases": [
+      "Nicotiana"
+     ]
+    },
+    {
+     "answer": "Canola",
+     "tier": "mid",
+     "aliases": [
+      "rapeseed",
+      "oilseed rape",
+      "Brassica napus"
+     ]
+    },
+    {
+     "answer": "Tilapia",
+     "tier": "mid",
+     "aliases": [
+      "Nile tilapia"
+     ]
+    },
+    {
+     "answer": "Catfish",
+     "tier": "mid",
+     "aliases": [
+      "channel catfish"
+     ]
+    },
+    {
+     "answer": "Trout",
+     "tier": "mid",
+     "aliases": [
+      "rainbow trout"
+     ]
+    },
+    {
+     "answer": "Cucumber",
+     "tier": "mid",
+     "aliases": [
+      "cucumbers"
+     ]
+    },
+    {
+     "answer": "Pepper",
+     "tier": "mid",
+     "aliases": [
+      "bell pepper",
+      "chili",
+      "chili pepper",
+      "peppers",
+      "chilli"
+     ]
+    },
+    {
+     "answer": "Mustard greens",
+     "tier": "mid",
+     "aliases": [
+      "mustard",
+      "mustard green",
+      "brown mustard"
+     ]
+    },
+    {
+     "answer": "Rabbit",
+     "tier": "mid",
+     "aliases": [
+      "rabbits"
+     ]
+    },
+    {
+     "answer": "Horse",
+     "tier": "mid",
+     "aliases": [
+      "horses",
+      "polo pony"
+     ]
+    },
+    {
+     "answer": "Coffee",
+     "tier": "mid",
+     "aliases": [
+      "coffee bean",
+      "Robusta"
+     ]
+    },
+    {
+     "answer": "Watermelon",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cabbage",
+     "tier": "mid",
+     "aliases": [
+      "Chinese cabbage",
+      "napa cabbage"
+     ]
+    },
+    {
+     "answer": "Carrot",
+     "tier": "mid",
+     "aliases": [
+      "carrots"
+     ]
+    },
+    {
+     "answer": "Peanut",
+     "tier": "mid",
+     "aliases": [
+      "peanuts",
+      "groundnut"
+     ]
+    },
+    {
+     "answer": "Sorghum",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cassava",
+     "tier": "mid",
+     "aliases": [
+      "manioc",
+      "yuca"
+     ]
+    },
+    {
+     "answer": "Cannabis",
+     "tier": "mid",
+     "aliases": [
+      "hemp",
+      "marijuana"
+     ]
+    },
+    {
+     "answer": "Cacao",
+     "tier": "mid",
+     "aliases": [
+      "cocoa",
+      "chocolate",
+      "cacao tree"
+     ]
+    },
+    {
+     "answer": "Broccoli",
+     "tier": "mid"
+    },
+    {
+     "answer": "Kale",
+     "tier": "mid",
+     "aliases": [
+      "Chinese kale"
+     ]
+    },
+    {
+     "answer": "Shrimp",
+     "tier": "mid",
+     "aliases": [
+      "prawn",
+      "prawns"
+     ]
+    },
+    {
+     "answer": "Carp",
+     "tier": "mid",
+     "aliases": [
+      "common carp",
+      "crucian carp"
+     ]
+    },
+    {
+     "answer": "Sea bream",
+     "tier": "low",
+     "aliases": [
+      "red sea bream",
+      "madai"
+     ]
+    },
+    {
+     "answer": "Pufferfish",
+     "tier": "low",
+     "aliases": [
+      "tiger puffer",
+      "fugu",
+      "torafugu"
+     ]
+    },
+    {
+     "answer": "Melon",
+     "tier": "low",
+     "aliases": [
+      "cantaloupe",
+      "muskmelon"
+     ]
+    },
+    {
+     "answer": "Sweet potato",
+     "tier": "low"
+    },
+    {
+     "answer": "Sugarcane",
+     "tier": "low",
+     "aliases": [
+      "sugar cane"
+     ]
+    },
+    {
+     "answer": "Oat",
+     "tier": "low",
+     "aliases": [
+      "oats"
+     ]
+    },
+    {
+     "answer": "Rye",
+     "tier": "low"
+    },
+    {
+     "answer": "Millet",
+     "tier": "low",
+     "aliases": [
+      "foxtail millet",
+      "pearl millet"
+     ]
+    },
+    {
+     "answer": "Alfalfa",
+     "tier": "low",
+     "aliases": [
+      "lucerne"
+     ]
+    },
+    {
+     "answer": "Chickpea",
+     "tier": "low",
+     "aliases": [
+      "chickpeas"
+     ]
+    },
+    {
+     "answer": "Cowpea",
+     "tier": "low",
+     "aliases": [
+      "black-eyed pea",
+      "cowpeas"
+     ]
+    },
+    {
+     "answer": "Pea",
+     "tier": "low",
+     "aliases": [
+      "peas"
+     ]
+    },
+    {
+     "answer": "Common bean",
+     "tier": "low",
+     "aliases": [
+      "bean",
+      "beans",
+      "kidney bean"
+     ]
+    },
+    {
+     "answer": "Eggplant",
+     "tier": "low",
+     "aliases": [
+      "aubergine",
+      "brinjal"
+     ]
+    },
+    {
+     "answer": "Onion",
+     "tier": "low",
+     "aliases": [
+      "onions"
+     ]
+    },
+    {
+     "answer": "Pumpkin",
+     "tier": "low",
+     "aliases": [
+      "squash"
+     ]
+    },
+    {
+     "answer": "Spinach",
+     "tier": "low"
+    },
+    {
+     "answer": "Grapefruit",
+     "tier": "low"
+    },
+    {
+     "answer": "Kiwifruit",
+     "tier": "low",
+     "aliases": [
+      "kiwi"
+     ]
+    },
+    {
+     "answer": "Pear",
+     "tier": "low",
+     "aliases": [
+      "pears"
+     ]
+    },
+    {
+     "answer": "Blueberry",
+     "tier": "low",
+     "aliases": [
+      "blueberries"
+     ]
+    },
+    {
+     "answer": "Raspberry",
+     "tier": "low",
+     "aliases": [
+      "raspberries"
+     ]
+    },
+    {
+     "answer": "Blackberry",
+     "tier": "low",
+     "aliases": [
+      "seedless blackberry",
+      "blackberries"
+     ]
+    },
+    {
+     "answer": "Avocado",
+     "tier": "low"
+    },
+    {
+     "answer": "Papaya",
+     "tier": "low"
+    },
+    {
+     "answer": "Pineapple",
+     "tier": "low"
+    },
+    {
+     "answer": "Pomegranate",
+     "tier": "low"
+    },
+    {
+     "answer": "Walnut",
+     "tier": "low",
+     "aliases": [
+      "walnuts"
+     ]
+    },
+    {
+     "answer": "Yam",
+     "tier": "low",
+     "aliases": [
+      "yams"
+     ]
+    },
+    {
+     "answer": "Radish",
+     "tier": "low"
+    },
+    {
+     "answer": "Celery",
+     "tier": "low"
+    },
+    {
+     "answer": "Asparagus",
+     "tier": "low"
+    },
+    {
+     "answer": "Camelina",
+     "tier": "low",
+     "aliases": [
+      "false flax"
+     ]
+    },
+    {
+     "answer": "Flax",
+     "tier": "low",
+     "aliases": [
+      "linseed"
+     ]
+    },
+    {
+     "answer": "Oil palm",
+     "tier": "low",
+     "aliases": [
+      "palm oil",
+      "palm"
+     ]
+    },
+    {
+     "answer": "Sunflower",
+     "tier": "low"
+    },
+    {
+     "answer": "Buckwheat",
+     "tier": "low",
+     "aliases": [
+      "Tartary buckwheat"
+     ]
+    },
+    {
+     "answer": "Sesame",
+     "tier": "low"
+    },
+    {
+     "answer": "Sugar beet",
+     "tier": "low",
+     "aliases": [
+      "beet"
+     ]
+    },
+    {
+     "answer": "Ginseng",
+     "tier": "low"
+    },
+    {
+     "answer": "Tea",
+     "tier": "low",
+     "aliases": [
+      "tea plant"
+     ]
+    },
+    {
+     "answer": "Poplar",
+     "tier": "low",
+     "aliases": [
+      "poplar tree"
+     ]
+    },
+    {
+     "answer": "Petunia",
+     "tier": "low"
+    },
+    {
+     "answer": "Groundcherry",
+     "tier": "low",
+     "aliases": [
+      "ground cherry",
+      "physalis"
+     ]
+    },
+    {
+     "answer": "Dandelion",
+     "tier": "low",
+     "aliases": [
+      "Russian dandelion",
+      "rubber dandelion"
+     ]
+    },
+    {
+     "answer": "Chicory",
+     "tier": "low"
+    },
+    {
+     "answer": "Hops",
+     "tier": "low",
+     "aliases": [
+      "hop"
+     ]
+    },
+    {
+     "answer": "Water buffalo",
+     "tier": "low",
+     "aliases": [
+      "buffalo"
+     ]
+    },
+    {
+     "answer": "Quail",
+     "tier": "low",
+     "aliases": [
+      "Japanese quail"
+     ]
+    },
+    {
+     "answer": "Honeybee",
+     "tier": "low",
+     "aliases": [
+      "bee",
+      "honey bee",
+      "bees"
+     ]
+    },
+    {
+     "answer": "Silkworm",
+     "tier": "low",
+     "aliases": [
+      "silk worm",
+      "silkworms"
+     ]
+    },
+    {
+     "answer": "Oyster",
+     "tier": "low",
+     "aliases": [
+      "oysters",
+      "Pacific oyster"
+     ]
+    },
+    {
+     "answer": "Olive flounder",
+     "tier": "low",
+     "aliases": [
+      "flounder"
+     ]
+    },
+    {
+     "answer": "Sturgeon",
+     "tier": "low"
+    },
+    {
+     "answer": "Abalone",
+     "tier": "low"
+    },
+    {
+     "answer": "Lupin",
+     "tier": "low",
+     "aliases": [
+      "white lupin",
+      "lupine"
+     ]
+    },
+    {
+     "answer": "Opium poppy",
+     "tier": "low",
+     "aliases": [
+      "poppy"
+     ]
+    },
+    {
+     "answer": "Pennycress",
+     "tier": "off",
+     "aliases": [
+      "field pennycress"
+     ]
+    },
+    {
+     "answer": "Loach",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "mouse",
+    "Arabidopsis",
+    "zebrafish",
+    "goose",
+    "turkey"
+   ]
+  },
+  {
+   "id": "crispr-editing-06",
+   "text": "Name a disease or condition that a gene-editing therapy had entered a clinical trial to treat by the end of 2025",
+   "difficulty": "easy",
+   "family": "editing-trials",
+   "note": "In 2025 a baby known as KJ, born with CPS1 deficiency, got a base editor designed for his own mutation, about six months after work on it began.",
+   "sources": [
+    "CRISPR Medicine News, gene-editing clinical trials register, https://crisprmedicinenews.com/clinical-trials/",
+    "Advancing CRISPR genome editing into gene therapy clinical trials (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12094669/",
+    "Therapeutic applications of CRISPR-Cas9 gene editing (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12748150/",
+    "Synthego, CRISPR clinical trials, https://www.synthego.com/blog/crispr-clinical-trials/",
+    "ClinicalTrials.gov study records, such as the APOC3 base-editing trial, https://clinicaltrials.gov/study/NCT07176923",
+    "UC Berkeley News on the infant KJ, https://news.berkeley.edu/2025/05/15/infant-born-with-deadly-disease-now-thriving-thanks-to-customized-crispr-treatment-six-months-after-birth/"
+   ],
+   "answers": [
+    {
+     "answer": "Sickle cell disease",
+     "tier": "well",
+     "aliases": [
+      "sickle cell anemia",
+      "sickle cell",
+      "SCD",
+      "sickle cell anaemia"
+     ]
+    },
+    {
+     "answer": "Beta-thalassemia",
+     "tier": "high",
+     "aliases": [
+      "thalassemia",
+      "beta thalassaemia",
+      "TDT",
+      "transfusion-dependent beta thalassemia",
+      "thalassaemia"
+     ]
+    },
+    {
+     "answer": "Leukemia",
+     "tier": "high",
+     "aliases": [
+      "ALL",
+      "AML",
+      "acute myeloid leukemia",
+      "acute lymphoblastic leukemia",
+      "leukaemia",
+      "T-ALL",
+      "B-ALL",
+      "acute lymphocytic leukemia",
+      "T-cell leukemia"
+     ]
+    },
+    {
+     "answer": "HIV",
+     "tier": "high",
+     "aliases": [
+      "AIDS",
+      "HIV infection",
+      "HIV/AIDS",
+      "HIV-1"
+     ]
+    },
+    {
+     "answer": "Duchenne muscular dystrophy",
+     "tier": "high",
+     "aliases": [
+      "DMD",
+      "Duchenne"
+     ]
+    },
+    {
+     "answer": "Lymphoma",
+     "tier": "high",
+     "aliases": [
+      "non-Hodgkin lymphoma",
+      "B-cell lymphoma",
+      "DLBCL",
+      "diffuse large B-cell lymphoma",
+      "T-cell lymphoma",
+      "NHL"
+     ]
+    },
+    {
+     "answer": "Cancer",
+     "tier": "high",
+     "aliases": [
+      "solid tumors",
+      "solid tumor",
+      "tumors",
+      "solid tumours"
+     ]
+    },
+    {
+     "answer": "Leber congenital amaurosis",
+     "tier": "high",
+     "aliases": [
+      "blindness",
+      "LCA",
+      "LCA10",
+      "inherited blindness",
+      "Leber's congenital amaurosis",
+      "congenital blindness"
+     ]
+    },
+    {
+     "answer": "CPS1 deficiency",
+     "tier": "high",
+     "aliases": [
+      "carbamoyl phosphate synthetase 1 deficiency",
+      "baby KJ",
+      "CPS1",
+      "urea cycle disorder",
+      "carbamoyl-phosphate synthetase deficiency"
+     ]
+    },
+    {
+     "answer": "Familial hypercholesterolemia",
+     "tier": "high",
+     "aliases": [
+      "high cholesterol",
+      "hypercholesterolemia",
+      "FH",
+      "HeFH",
+      "HoFH",
+      "LDL cholesterol",
+      "familial hypercholesterolaemia"
+     ]
+    },
+    {
+     "answer": "Transthyretin amyloidosis",
+     "tier": "mid",
+     "aliases": [
+      "ATTR",
+      "ATTR amyloidosis",
+      "amyloidosis",
+      "hereditary transthyretin amyloidosis",
+      "TTR amyloidosis",
+      "hATTR",
+      "amyloid cardiomyopathy",
+      "ATTR-CM",
+      "amyloid polyneuropathy"
+     ]
+    },
+    {
+     "answer": "Hereditary angioedema",
+     "tier": "mid",
+     "aliases": [
+      "HAE",
+      "angioedema"
+     ]
+    },
+    {
+     "answer": "Type 1 diabetes",
+     "tier": "mid",
+     "aliases": [
+      "diabetes",
+      "T1D",
+      "type I diabetes"
+     ]
+    },
+    {
+     "answer": "Lung cancer",
+     "tier": "mid",
+     "aliases": [
+      "non-small cell lung cancer",
+      "NSCLC"
+     ]
+    },
+    {
+     "answer": "Multiple myeloma",
+     "tier": "mid",
+     "aliases": [
+      "myeloma"
+     ]
+    },
+    {
+     "answer": "Hemophilia B",
+     "tier": "mid",
+     "aliases": [
+      "hemophilia",
+      "haemophilia B",
+      "haemophilia"
+     ]
+    },
+    {
+     "answer": "Alpha-1 antitrypsin deficiency",
+     "tier": "mid",
+     "aliases": [
+      "AATD",
+      "A1AT deficiency",
+      "alpha 1 antitrypsin",
+      "alpha-1"
+     ]
+    },
+    {
+     "answer": "Lupus",
+     "tier": "mid",
+     "aliases": [
+      "systemic lupus erythematosus",
+      "SLE",
+      "lupus nephritis"
+     ]
+    },
+    {
+     "answer": "Urinary tract infection",
+     "tier": "mid",
+     "aliases": [
+      "UTI",
+      "urinary tract infections",
+      "E. coli infection",
+      "bladder infection"
+     ]
+    },
+    {
+     "answer": "Retinitis pigmentosa",
+     "tier": "mid",
+     "aliases": [
+      "RP"
+     ]
+    },
+    {
+     "answer": "Hepatitis B",
+     "tier": "mid",
+     "aliases": [
+      "HBV",
+      "chronic hepatitis B"
+     ]
+    },
+    {
+     "answer": "Melanoma",
+     "tier": "mid",
+     "aliases": [
+      "skin cancer"
+     ]
+    },
+    {
+     "answer": "Cervical cancer",
+     "tier": "mid",
+     "aliases": [
+      "HPV",
+      "HPV infection",
+      "cervical neoplasia",
+      "HSIL",
+      "cervical intraepithelial neoplasia"
+     ]
+    },
+    {
+     "answer": "Macular degeneration",
+     "tier": "mid",
+     "aliases": [
+      "AMD",
+      "wet AMD",
+      "age-related macular degeneration",
+      "neovascular AMD"
+     ]
+    },
+    {
+     "answer": "Severe combined immunodeficiency",
+     "tier": "mid",
+     "aliases": [
+      "SCID",
+      "X-SCID",
+      "SCID-X1",
+      "bubble boy disease"
+     ]
+    },
+    {
+     "answer": "Kidney cancer",
+     "tier": "mid",
+     "aliases": [
+      "renal cell carcinoma",
+      "RCC"
+     ]
+    },
+    {
+     "answer": "Prostate cancer",
+     "tier": "mid",
+     "aliases": [
+      "castration-resistant prostate cancer"
+     ]
+    },
+    {
+     "answer": "Glioblastoma",
+     "tier": "mid",
+     "aliases": [
+      "GBM",
+      "brain tumor",
+      "glioma",
+      "brain cancer"
+     ]
+    },
+    {
+     "answer": "Heart disease",
+     "tier": "mid",
+     "aliases": [
+      "coronary artery disease",
+      "cardiovascular disease",
+      "atherosclerosis",
+      "CAD"
+     ]
+    },
+    {
+     "answer": "Chronic granulomatous disease",
+     "tier": "low",
+     "aliases": [
+      "CGD"
+     ]
+    },
+    {
+     "answer": "Multiple sclerosis",
+     "tier": "low",
+     "aliases": [
+      "MS"
+     ]
+    },
+    {
+     "answer": "Herpes keratitis",
+     "tier": "low",
+     "aliases": [
+      "HSV keratitis",
+      "herpes",
+      "herpes simplex keratitis",
+      "HSV-1",
+      "herpes simplex"
+     ]
+    },
+    {
+     "answer": "Glaucoma",
+     "tier": "low",
+     "aliases": [
+      "primary open-angle glaucoma",
+      "POAG"
+     ]
+    },
+    {
+     "answer": "Phenylketonuria",
+     "tier": "low",
+     "aliases": [
+      "PKU"
+     ]
+    },
+    {
+     "answer": "Primary hyperoxaluria",
+     "tier": "low",
+     "aliases": [
+      "PH1",
+      "primary hyperoxaluria type 1",
+      "hyperoxaluria"
+     ]
+    },
+    {
+     "answer": "Glycogen storage disease type Ia",
+     "tier": "low",
+     "aliases": [
+      "GSD1a",
+      "GSDIa",
+      "von Gierke disease",
+      "glycogen storage disease",
+      "GSD1",
+      "von Gierke's disease"
+     ]
+    },
+    {
+     "answer": "OTC deficiency",
+     "tier": "low",
+     "aliases": [
+      "ornithine transcarbamylase deficiency",
+      "OTCD"
+     ]
+    },
+    {
+     "answer": "Hurler syndrome",
+     "tier": "low",
+     "aliases": [
+      "MPS I",
+      "mucopolysaccharidosis type I",
+      "mucopolysaccharidosis",
+      "MPS1"
+     ]
+    },
+    {
+     "answer": "Hunter syndrome",
+     "tier": "low",
+     "aliases": [
+      "MPS II",
+      "mucopolysaccharidosis type II",
+      "MPS2"
+     ]
+    },
+    {
+     "answer": "Ovarian cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Breast cancer",
+     "tier": "low",
+     "aliases": [
+      "triple-negative breast cancer"
+     ]
+    },
+    {
+     "answer": "Liver cancer",
+     "tier": "low",
+     "aliases": [
+      "hepatocellular carcinoma",
+      "HCC"
+     ]
+    },
+    {
+     "answer": "Esophageal cancer",
+     "tier": "low",
+     "aliases": [
+      "oesophageal cancer"
+     ]
+    },
+    {
+     "answer": "Bladder cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Colorectal cancer",
+     "tier": "low",
+     "aliases": [
+      "colon cancer",
+      "gastrointestinal cancer"
+     ]
+    },
+    {
+     "answer": "Stomach cancer",
+     "tier": "low",
+     "aliases": [
+      "gastric cancer"
+     ]
+    },
+    {
+     "answer": "Sarcoma",
+     "tier": "low",
+     "aliases": [
+      "soft tissue sarcoma"
+     ]
+    },
+    {
+     "answer": "Facioscapulohumeral muscular dystrophy",
+     "tier": "low",
+     "aliases": [
+      "FSHD"
+     ]
+    },
+    {
+     "answer": "Hyper-IgM syndrome",
+     "tier": "low",
+     "aliases": [
+      "CD40L deficiency",
+      "X-linked hyper IgM syndrome",
+      "hyper IgM"
+     ]
+    },
+    {
+     "answer": "High triglycerides",
+     "tier": "low",
+     "aliases": [
+      "hypertriglyceridemia",
+      "severe hypertriglyceridemia",
+      "dyslipidemia",
+      "familial chylomicronemia syndrome",
+      "FCS"
+     ]
+    },
+    {
+     "answer": "High lipoprotein(a)",
+     "tier": "low",
+     "aliases": [
+      "Lp(a)",
+      "lipoprotein a",
+      "elevated Lp(a)"
+     ]
+    },
+    {
+     "answer": "MECP2 duplication syndrome",
+     "tier": "off",
+     "aliases": [
+      "MDS"
+     ]
+    },
+    {
+     "answer": "Neuromyelitis optica",
+     "tier": "off",
+     "aliases": [
+      "NMOSD",
+      "neuromyelitis optica spectrum disorder",
+      "NMO"
+     ]
+    },
+    {
+     "answer": "Pyruvate kinase deficiency",
+     "tier": "off",
+     "aliases": [
+      "PKD",
+      "PK deficiency"
+     ]
+    },
+    {
+     "answer": "Snijders Blok-Campeau syndrome",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "cystic fibrosis",
+    "Huntington's disease",
+    "hemophilia A",
+    "hepatitis C",
+    "hepatitis A",
+    "Alzheimer's disease"
+   ]
+  },
+  {
+   "id": "crispr-editing-07",
+   "text": "Name a kind of virus that has been engineered to carry new genes into cells",
+   "difficulty": "easy",
+   "family": "gene-delivery",
+   "note": "AAV was first noticed in the 1960s as a contaminant of adenovirus preparations, and it needs a helper virus to copy itself.",
+   "sources": [
+    "Wikipedia: Viral vector, https://en.wikipedia.org/wiki/Viral_vector",
+    "Wikipedia: Adeno-associated virus, https://en.wikipedia.org/wiki/Adeno-associated_virus",
+    "Addgene: AAV guide, https://www.addgene.org/guides/aav/",
+    "Addgene: viral vector guides, https://www.addgene.org/viral-vectors/",
+    "General knowledge: virus vectors used in virology, vaccine and plant biology labs"
+   ],
+   "answers": [
+    {
+     "answer": "Adeno-associated virus",
+     "tier": "well",
+     "aliases": [
+      "AAV",
+      "AAVs",
+      "AAV9",
+      "AAV2",
+      "dependoparvovirus",
+      "parvovirus"
+     ]
+    },
+    {
+     "answer": "Lentivirus",
+     "tier": "well",
+     "aliases": [
+      "lentiviral vector",
+      "lentiviruses"
+     ]
+    },
+    {
+     "answer": "Adenovirus",
+     "tier": "high",
+     "aliases": [
+      "Ad5",
+      "adenoviral vector",
+      "chimpanzee adenovirus",
+      "ChAdOx1",
+      "Ad26",
+      "human adenovirus 5"
+     ]
+    },
+    {
+     "answer": "Retrovirus",
+     "tier": "high",
+     "aliases": [
+      "gammaretrovirus",
+      "gamma-retrovirus",
+      "MMLV",
+      "murine leukemia virus",
+      "Moloney murine leukemia virus",
+      "MLV",
+      "MuLV",
+      "MSCV",
+      "retroviruses"
+     ]
+    },
+    {
+     "answer": "Herpes simplex virus",
+     "tier": "high",
+     "aliases": [
+      "HSV",
+      "herpesvirus",
+      "HSV-1",
+      "herpes",
+      "herpes virus",
+      "herpes simplex"
+     ]
+    },
+    {
+     "answer": "HIV",
+     "tier": "high",
+     "aliases": [
+      "HIV-1",
+      "human immunodeficiency virus"
+     ]
+    },
+    {
+     "answer": "Bacteriophage",
+     "tier": "high",
+     "aliases": [
+      "phage",
+      "phages",
+      "lambda phage",
+      "M13",
+      "M13 phage",
+      "bacteriophage lambda",
+      "P1 phage",
+      "T7 phage",
+      "T4 phage"
+     ]
+    },
+    {
+     "answer": "Baculovirus",
+     "tier": "mid",
+     "aliases": [
+      "AcMNPV",
+      "BacMam"
+     ]
+    },
+    {
+     "answer": "Vaccinia virus",
+     "tier": "mid",
+     "aliases": [
+      "vaccinia",
+      "poxvirus",
+      "MVA",
+      "modified vaccinia Ankara",
+      "pox virus"
+     ]
+    },
+    {
+     "answer": "Vesicular stomatitis virus",
+     "tier": "mid",
+     "aliases": [
+      "VSV",
+      "rVSV"
+     ]
+    },
+    {
+     "answer": "Rabies virus",
+     "tier": "mid",
+     "aliases": [
+      "rabies",
+      "G-deleted rabies"
+     ]
+    },
+    {
+     "answer": "Sendai virus",
+     "tier": "mid",
+     "aliases": [
+      "Sendai",
+      "SeV",
+      "CytoTune"
+     ]
+    },
+    {
+     "answer": "Measles virus",
+     "tier": "mid",
+     "aliases": [
+      "measles"
+     ]
+    },
+    {
+     "answer": "Influenza virus",
+     "tier": "mid",
+     "aliases": [
+      "influenza",
+      "flu",
+      "flu virus"
+     ]
+    },
+    {
+     "answer": "Tobacco mosaic virus",
+     "tier": "mid",
+     "aliases": [
+      "TMV",
+      "plant virus",
+      "tobamovirus"
+     ]
+    },
+    {
+     "answer": "Alphavirus",
+     "tier": "low",
+     "aliases": [
+      "Semliki Forest virus",
+      "Sindbis virus",
+      "SFV",
+      "Venezuelan equine encephalitis virus",
+      "VEEV",
+      "Sindbis",
+      "VEE",
+      "togavirus"
+     ]
+    },
+    {
+     "answer": "Newcastle disease virus",
+     "tier": "low",
+     "aliases": [
+      "NDV"
+     ]
+    },
+    {
+     "answer": "SV40",
+     "tier": "low",
+     "aliases": [
+      "simian virus 40",
+      "polyomavirus"
+     ]
+    },
+    {
+     "answer": "Cytomegalovirus",
+     "tier": "low",
+     "aliases": [
+      "CMV",
+      "HCMV",
+      "human cytomegalovirus"
+     ]
+    },
+    {
+     "answer": "Epstein-Barr virus",
+     "tier": "low",
+     "aliases": [
+      "EBV"
+     ]
+    },
+    {
+     "answer": "Avipoxvirus",
+     "tier": "low",
+     "aliases": [
+      "fowlpox",
+      "canarypox",
+      "ALVAC",
+      "fowlpox virus",
+      "canarypox virus",
+      "avipox"
+     ]
+    },
+    {
+     "answer": "Tobacco rattle virus",
+     "tier": "low",
+     "aliases": [
+      "TRV"
+     ]
+    },
+    {
+     "answer": "Geminivirus",
+     "tier": "low",
+     "aliases": [
+      "bean yellow dwarf virus",
+      "BeYDV",
+      "wheat dwarf virus"
+     ]
+    },
+    {
+     "answer": "Potato virus X",
+     "tier": "low",
+     "aliases": [
+      "PVX"
+     ]
+    },
+    {
+     "answer": "Simian immunodeficiency virus",
+     "tier": "low",
+     "aliases": [
+      "SIV"
+     ]
+    },
+    {
+     "answer": "Yellow fever virus",
+     "tier": "low",
+     "aliases": [
+      "yellow fever 17D",
+      "ChimeriVax",
+      "flavivirus",
+      "YF17D"
+     ]
+    },
+    {
+     "answer": "Coronavirus",
+     "tier": "low",
+     "aliases": [
+      "coronaviruses"
+     ]
+    },
+    {
+     "answer": "Enterovirus",
+     "tier": "low",
+     "aliases": [
+      "polio",
+      "poliovirus",
+      "picornavirus",
+      "coxsackievirus"
+     ]
+    },
+    {
+     "answer": "Feline immunodeficiency virus",
+     "tier": "low",
+     "aliases": [
+      "FIV"
+     ]
+    },
+    {
+     "answer": "Papillomavirus",
+     "tier": "low",
+     "aliases": [
+      "bovine papillomavirus",
+      "HPV",
+      "BPV"
+     ]
+    },
+    {
+     "answer": "Foamy virus",
+     "tier": "off",
+     "aliases": [
+      "spumavirus",
+      "human foamy virus",
+      "spumaretrovirus"
+     ]
+    },
+    {
+     "answer": "Avian sarcoma leukosis virus",
+     "tier": "off",
+     "aliases": [
+      "RCAS",
+      "Rous sarcoma virus",
+      "ASLV",
+      "avian leukosis virus"
+     ]
+    },
+    {
+     "answer": "Equine infectious anemia virus",
+     "tier": "off",
+     "aliases": [
+      "EIAV"
+     ]
+    },
+    {
+     "answer": "Bocavirus",
+     "tier": "off",
+     "aliases": [
+      "human bocavirus"
+     ]
+    },
+    {
+     "answer": "Arenavirus",
+     "tier": "off",
+     "aliases": [
+      "LCMV",
+      "lymphocytic choriomeningitis virus",
+      "Pichinde virus",
+      "Pichinde"
+     ]
+    },
+    {
+     "answer": "Pseudorabies virus",
+     "tier": "off",
+     "aliases": [
+      "PRV"
+     ]
+    }
+   ],
+   "reject": [
+    "adenine",
+    "rhinovirus",
+    "rotavirus"
+   ]
+  },
+  {
+   "id": "crispr-editing-08",
+   "text": "Name something that can happen to a cell or its DNA after Cas9 makes a double-strand break",
+   "difficulty": "easy",
+   "family": "cut-outcomes",
+   "note": "A clean, error-free repair just rebuilds the target site, so Cas9 can cut it again and again until a mistake finally destroys the match.",
+   "sources": [
+    "Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC10883050/",
+    "Assessing and advancing the safety of CRISPR-Cas tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC9838544/",
+    "Addgene: CRISPR guide, https://www.addgene.org/guides/crispr/",
+    "General knowledge: double-strand break repair and the DNA damage response, taught in molecular biology courses"
+   ],
+   "answers": [
+    {
+     "answer": "Non-homologous end joining",
+     "tier": "well",
+     "aliases": [
+      "NHEJ",
+      "end joining",
+      "c-NHEJ",
+      "ligation",
+      "nonhomologous end joining",
+      "DNA repair",
+      "repair"
+     ]
+    },
+    {
+     "answer": "Indel",
+     "tier": "high",
+     "aliases": [
+      "indels",
+      "insertion or deletion",
+      "mutation",
+      "mutations"
+     ]
+    },
+    {
+     "answer": "Homology-directed repair",
+     "tier": "high",
+     "aliases": [
+      "HDR",
+      "homologous recombination",
+      "HR",
+      "homology directed repair",
+      "homologous repair"
+     ]
+    },
+    {
+     "answer": "Cell death",
+     "tier": "high",
+     "aliases": [
+      "apoptosis",
+      "dies",
+      "death",
+      "cell dies",
+      "cytotoxicity",
+      "toxicity"
+     ]
+    },
+    {
+     "answer": "Frameshift",
+     "tier": "high",
+     "aliases": [
+      "frameshift mutation",
+      "frame shift",
+      "reading frame shift"
+     ]
+    },
+    {
+     "answer": "Gene knockout",
+     "tier": "high",
+     "aliases": [
+      "knockout",
+      "KO",
+      "loss of function",
+      "gene disruption",
+      "gene silencing",
+      "knock-out",
+      "loss of function mutation"
+     ]
+    },
+    {
+     "answer": "Deletion",
+     "tier": "high",
+     "aliases": [
+      "small deletion",
+      "deletions"
+     ]
+    },
+    {
+     "answer": "Insertion",
+     "tier": "high",
+     "aliases": [
+      "small insertion",
+      "insertions"
+     ]
+    },
+    {
+     "answer": "Knock-in",
+     "tier": "high",
+     "aliases": [
+      "gene insertion",
+      "donor integration",
+      "knockin",
+      "transgene insertion",
+      "gene correction"
+     ]
+    },
+    {
+     "answer": "Premature stop codon",
+     "tier": "mid",
+     "aliases": [
+      "stop codon",
+      "nonsense mutation",
+      "PTC",
+      "early stop codon",
+      "truncated protein",
+      "truncation",
+      "premature termination codon"
+     ]
+    },
+    {
+     "answer": "Translocation",
+     "tier": "mid",
+     "aliases": [
+      "chromosomal translocation",
+      "chromosome translocation",
+      "translocations"
+     ]
+    },
+    {
+     "answer": "Cell cycle arrest",
+     "tier": "mid",
+     "aliases": [
+      "G2 arrest",
+      "arrest",
+      "G1 arrest",
+      "growth arrest",
+      "checkpoint activation",
+      "checkpoint"
+     ]
+    },
+    {
+     "answer": "p53 activation",
+     "tier": "mid",
+     "aliases": [
+      "p53",
+      "p53 response",
+      "p53 pathway activation"
+     ]
+    },
+    {
+     "answer": "Microhomology-mediated end joining",
+     "tier": "mid",
+     "aliases": [
+      "MMEJ",
+      "alt-EJ",
+      "alternative end joining",
+      "theta-mediated end joining",
+      "TMEJ",
+      "alt-NHEJ",
+      "polymerase theta-mediated end joining"
+     ]
+    },
+    {
+     "answer": "DNA damage response",
+     "tier": "mid",
+     "aliases": [
+      "DDR",
+      "gamma-H2AX",
+      "H2AX phosphorylation",
+      "ATM activation",
+      "γH2AX foci",
+      "53BP1 foci"
+     ]
+    },
+    {
+     "answer": "Large deletion",
+     "tier": "mid",
+     "aliases": [
+      "large deletions",
+      "kilobase deletion"
+     ]
+    },
+    {
+     "answer": "Inversion",
+     "tier": "mid",
+     "aliases": [
+      "chromosomal inversion",
+      "inversions"
+     ]
+    },
+    {
+     "answer": "Nonsense-mediated decay",
+     "tier": "mid",
+     "aliases": [
+      "NMD",
+      "mRNA decay",
+      "nonsense mediated mRNA decay"
+     ]
+    },
+    {
+     "answer": "Perfect repair",
+     "tier": "mid",
+     "aliases": [
+      "error-free repair",
+      "recutting",
+      "re-cutting",
+      "nothing",
+      "accurate repair",
+      "no change",
+      "precise repair"
+     ]
+    },
+    {
+     "answer": "Chromothripsis",
+     "tier": "low",
+     "aliases": [
+      "chromosome shattering"
+     ]
+    },
+    {
+     "answer": "Loss of heterozygosity",
+     "tier": "low",
+     "aliases": [
+      "LOH"
+     ]
+    },
+    {
+     "answer": "Chromosome loss",
+     "tier": "low",
+     "aliases": [
+      "aneuploidy",
+      "chromosome arm loss",
+      "loss of a chromosome",
+      "chromosome truncation"
+     ]
+    },
+    {
+     "answer": "End resection",
+     "tier": "low",
+     "aliases": [
+      "resection",
+      "strand resection",
+      "DNA resection",
+      "5' to 3' resection"
+     ]
+    },
+    {
+     "answer": "Single-strand annealing",
+     "tier": "low",
+     "aliases": [
+      "SSA"
+     ]
+    },
+    {
+     "answer": "Mosaicism",
+     "tier": "low",
+     "aliases": [
+      "mosaic",
+      "genetic mosaicism"
+     ]
+    },
+    {
+     "answer": "Exon skipping",
+     "tier": "low",
+     "aliases": [
+      "altered splicing",
+      "exon loss",
+      "alternative splicing",
+      "splicing change"
+     ]
+    },
+    {
+     "answer": "Duplication",
+     "tier": "low",
+     "aliases": [
+      "tandem duplication",
+      "template duplication"
+     ]
+    },
+    {
+     "answer": "Vector integration",
+     "tier": "low",
+     "aliases": [
+      "AAV integration",
+      "plasmid integration",
+      "viral DNA integration",
+      "AAV insertion",
+      "vector insertion"
+     ]
+    },
+    {
+     "answer": "Senescence",
+     "tier": "low",
+     "aliases": [
+      "cell senescence"
+     ]
+    },
+    {
+     "answer": "Gene conversion",
+     "tier": "low",
+     "aliases": [
+      "allele conversion",
+      "interhomolog repair",
+      "interhomolog recombination"
+     ]
+    },
+    {
+     "answer": "Substitution",
+     "tier": "low",
+     "aliases": [
+      "base substitution",
+      "point mutation"
+     ]
+    },
+    {
+     "answer": "Micronucleus",
+     "tier": "off",
+     "aliases": [
+      "micronuclei",
+      "micronucleus formation",
+      "nuclear bud"
+     ]
+    },
+    {
+     "answer": "Retrotransposon insertion",
+     "tier": "off",
+     "aliases": [
+      "LINE-1 insertion",
+      "L1 insertion",
+      "retrotransposition"
+     ]
+    },
+    {
+     "answer": "Chromosome fusion",
+     "tier": "off",
+     "aliases": [
+      "dicentric chromosome",
+      "chromosomal fusion",
+      "chromosome bridge",
+      "breakage-fusion-bridge"
+     ]
+    }
+   ],
+   "reject": [
+    "transcription",
+    "transduction",
+    "transposition",
+    "duplication of cells"
+   ]
+  },
+  {
+   "id": "crispr-editing-09",
+   "text": "Name a part, domain or partner molecule of the Cas9-guide RNA complex as it sits on its target DNA",
+   "difficulty": "medium",
+   "family": "cas9-structure",
+   "note": "Cas9 checks for the PAM first and only then unzips the DNA, so a perfect guide match with no PAM beside it is ignored.",
+   "sources": [
+    "Wikipedia: Cas9, https://en.wikipedia.org/wiki/Cas9",
+    "Wikipedia: Protospacer adjacent motif, https://en.wikipedia.org/wiki/Protospacer_adjacent_motif",
+    "Addgene: CRISPR guide, https://www.addgene.org/guides/crispr/",
+    "General knowledge: Cas9 crystal and cryo-EM structure papers, taught in structural biology courses"
+   ],
+   "answers": [
+    {
+     "answer": "Guide RNA",
+     "tier": "well",
+     "aliases": [
+      "sgRNA",
+      "gRNA",
+      "single guide RNA",
+      "guide"
+     ]
+    },
+    {
+     "answer": "PAM",
+     "tier": "well",
+     "aliases": [
+      "protospacer adjacent motif",
+      "NGG"
+     ]
+    },
+    {
+     "answer": "HNH domain",
+     "tier": "high",
+     "aliases": [
+      "HNH",
+      "HNH nuclease domain"
+     ]
+    },
+    {
+     "answer": "RuvC domain",
+     "tier": "high",
+     "aliases": [
+      "RuvC",
+      "RuvC nuclease domain",
+      "RuvC-like domain"
+     ]
+    },
+    {
+     "answer": "tracrRNA",
+     "tier": "high",
+     "aliases": [
+      "trans-activating crRNA",
+      "tracr",
+      "trans-activating CRISPR RNA"
+     ]
+    },
+    {
+     "answer": "crRNA",
+     "tier": "high",
+     "aliases": [
+      "CRISPR RNA"
+     ]
+    },
+    {
+     "answer": "Protospacer",
+     "tier": "high",
+     "aliases": [
+      "target DNA",
+      "target sequence",
+      "target site",
+      "DNA",
+      "double-stranded DNA",
+      "target"
+     ]
+    },
+    {
+     "answer": "Spacer",
+     "tier": "high",
+     "aliases": [
+      "spacer sequence",
+      "guide sequence",
+      "20-nt guide"
+     ]
+    },
+    {
+     "answer": "Target strand",
+     "tier": "mid",
+     "aliases": [
+      "complementary strand"
+     ]
+    },
+    {
+     "answer": "Non-target strand",
+     "tier": "mid",
+     "aliases": [
+      "nontarget strand",
+      "displaced strand",
+      "noncomplementary strand"
+     ]
+    },
+    {
+     "answer": "R-loop",
+     "tier": "mid",
+     "aliases": [
+      "R loop",
+      "RNA-DNA hybrid",
+      "DNA-RNA hybrid",
+      "heteroduplex",
+      "RNA:DNA heteroduplex"
+     ]
+    },
+    {
+     "answer": "Recognition lobe",
+     "tier": "mid",
+     "aliases": [
+      "REC lobe",
+      "REC",
+      "alpha-helical lobe",
+      "REC domain"
+     ]
+    },
+    {
+     "answer": "Nuclease lobe",
+     "tier": "mid",
+     "aliases": [
+      "NUC lobe",
+      "NUC"
+     ]
+    },
+    {
+     "answer": "Seed region",
+     "tier": "mid",
+     "aliases": [
+      "seed",
+      "seed sequence"
+     ]
+    },
+    {
+     "answer": "PAM-interacting domain",
+     "tier": "mid",
+     "aliases": [
+      "PI domain",
+      "PID",
+      "C-terminal domain",
+      "CTD",
+      "PAM interacting domain"
+     ]
+    },
+    {
+     "answer": "Magnesium",
+     "tier": "mid",
+     "aliases": [
+      "Mg2+",
+      "Mg",
+      "magnesium ion",
+      "metal ion"
+     ]
+    },
+    {
+     "answer": "Stem-loop",
+     "tier": "mid",
+     "aliases": [
+      "stem loops",
+      "stem loop",
+      "hairpin",
+      "guide RNA hairpin",
+      "hairpins",
+      "stem loop 1",
+      "stem loop 2",
+      "stem loop 3"
+     ]
+    },
+    {
+     "answer": "Bridge helix",
+     "tier": "low",
+     "aliases": [
+      "arginine-rich bridge helix",
+      "BH",
+      "arginine rich helix"
+     ]
+    },
+    {
+     "answer": "Tetraloop",
+     "tier": "low",
+     "aliases": [
+      "GAAA tetraloop",
+      "linker loop",
+      "GAAA"
+     ]
+    },
+    {
+     "answer": "REC3",
+     "tier": "low",
+     "aliases": [
+      "REC3 domain"
+     ]
+    },
+    {
+     "answer": "REC1",
+     "tier": "low",
+     "aliases": [
+      "REC1 domain"
+     ]
+    },
+    {
+     "answer": "REC2",
+     "tier": "low",
+     "aliases": [
+      "REC2 domain"
+     ]
+    },
+    {
+     "answer": "Repeat:anti-repeat duplex",
+     "tier": "low",
+     "aliases": [
+      "repeat anti-repeat",
+      "anti-repeat",
+      "repeat-antirepeat duplex",
+      "repeat",
+      "upper stem",
+      "lower stem"
+     ]
+    },
+    {
+     "answer": "Active-site aspartate D10",
+     "tier": "low",
+     "aliases": [
+      "D10",
+      "Asp10",
+      "aspartate 10"
+     ]
+    },
+    {
+     "answer": "Active-site histidine H840",
+     "tier": "low",
+     "aliases": [
+      "H840",
+      "His840",
+      "histidine 840"
+     ]
+    },
+    {
+     "answer": "Nexus",
+     "tier": "low",
+     "aliases": [
+      "nexus hairpin"
+     ]
+    },
+    {
+     "answer": "Scaffold",
+     "tier": "low",
+     "aliases": [
+      "sgRNA scaffold",
+      "gRNA scaffold",
+      "guide scaffold"
+     ]
+    },
+    {
+     "answer": "Phosphate lock loop",
+     "tier": "off",
+     "aliases": [
+      "phosphate lock"
+     ]
+    },
+    {
+     "answer": "PAM-reading arginines",
+     "tier": "off",
+     "aliases": [
+      "R1333",
+      "R1335",
+      "Arg1333",
+      "Arg1335",
+      "arginine 1333",
+      "arginine 1335"
+     ]
+    }
+   ],
+   "reject": [
+    "NHN",
+    "RuvB",
+    "RuvA"
+   ]
+  },
+  {
+   "id": "crispr-editing-10",
+   "text": "Name a protein, enzyme or protein domain that has been fused to dead or nickase Cas9 to give it a new job",
+   "difficulty": "medium",
+   "family": "cas9-fusions",
+   "note": "Glue a bacterial tRNA deaminase to a Cas9 that only nicks, evolve it, and you get a tool that turns A into G: the adenine base editor.",
+   "sources": [
+    "Addgene: CRISPR guide, https://www.addgene.org/guides/crispr/",
+    "Wikipedia: Epigenome editing, https://en.wikipedia.org/wiki/Epigenome_editing",
+    "Wikipedia: CRISPR interference, https://en.wikipedia.org/wiki/CRISPR_interference",
+    "Research progress of base editing and prime editing tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC12703980/",
+    "General knowledge: dCas9 effector fusions reviewed in genome and epigenome engineering courses"
+   ],
+   "answers": [
+    {
+     "answer": "GFP",
+     "tier": "well",
+     "aliases": [
+      "green fluorescent protein",
+      "EGFP",
+      "fluorescent protein",
+      "eGFP"
+     ]
+    },
+    {
+     "answer": "KRAB",
+     "tier": "high",
+     "aliases": [
+      "KRAB domain",
+      "Kruppel-associated box",
+      "ZIM3",
+      "ZIM3 KRAB",
+      "KOX1"
+     ]
+    },
+    {
+     "answer": "Cytidine deaminase",
+     "tier": "high",
+     "aliases": [
+      "APOBEC1",
+      "APOBEC",
+      "rAPOBEC1",
+      "cytosine deaminase",
+      "APOBEC3A",
+      "deaminase",
+      "A3A"
+     ]
+    },
+    {
+     "answer": "Adenosine deaminase",
+     "tier": "high",
+     "aliases": [
+      "TadA",
+      "adenine deaminase",
+      "evolved TadA",
+      "TadA8e",
+      "TadA*"
+     ]
+    },
+    {
+     "answer": "Reverse transcriptase",
+     "tier": "high",
+     "aliases": [
+      "RT",
+      "M-MLV reverse transcriptase",
+      "MMLV RT",
+      "M-MLV RT",
+      "M-MLV"
+     ]
+    },
+    {
+     "answer": "VP64",
+     "tier": "high",
+     "aliases": [
+      "VP16",
+      "VP160"
+     ]
+    },
+    {
+     "answer": "FokI",
+     "tier": "mid",
+     "aliases": [
+      "FokI nuclease",
+      "Fok1"
+     ]
+    },
+    {
+     "answer": "p300",
+     "tier": "mid",
+     "aliases": [
+      "p300 core",
+      "histone acetyltransferase",
+      "HAT",
+      "EP300"
+     ]
+    },
+    {
+     "answer": "DNMT3A",
+     "tier": "mid",
+     "aliases": [
+      "DNA methyltransferase",
+      "DNMT",
+      "Dnmt3a",
+      "DNMT3A3L"
+     ]
+    },
+    {
+     "answer": "TET1",
+     "tier": "mid",
+     "aliases": [
+      "TET1 catalytic domain",
+      "TET",
+      "TET dioxygenase"
+     ]
+    },
+    {
+     "answer": "VPR",
+     "tier": "mid",
+     "aliases": [
+      "VP64-p65-Rta"
+     ]
+    },
+    {
+     "answer": "Uracil glycosylase inhibitor",
+     "tier": "mid",
+     "aliases": [
+      "UGI"
+     ]
+    },
+    {
+     "answer": "mCherry",
+     "tier": "mid",
+     "aliases": [
+      "RFP",
+      "red fluorescent protein",
+      "tdTomato"
+     ]
+    },
+    {
+     "answer": "AID",
+     "tier": "mid",
+     "aliases": [
+      "activation-induced deaminase",
+      "activation-induced cytidine deaminase"
+     ]
+    },
+    {
+     "answer": "PmCDA1",
+     "tier": "low",
+     "aliases": [
+      "CDA1",
+      "sea lamprey CDA1",
+      "lamprey deaminase"
+     ]
+    },
+    {
+     "answer": "HDAC3",
+     "tier": "mid",
+     "aliases": [
+      "HDAC",
+      "histone deacetylase"
+     ]
+    },
+    {
+     "answer": "LSD1",
+     "tier": "mid",
+     "aliases": [
+      "KDM1A",
+      "histone demethylase",
+      "lysine demethylase"
+     ]
+    },
+    {
+     "answer": "TurboID",
+     "tier": "mid",
+     "aliases": [
+      "BioID",
+      "BirA*",
+      "miniTurbo",
+      "BirA",
+      "BASU",
+      "biotin ligase"
+     ]
+    },
+    {
+     "answer": "APEX2",
+     "tier": "mid",
+     "aliases": [
+      "APEX",
+      "ascorbate peroxidase",
+      "engineered peroxidase"
+     ]
+    },
+    {
+     "answer": "p65",
+     "tier": "low",
+     "aliases": [
+      "p65 activation domain",
+      "RelA",
+      "p65AD"
+     ]
+    },
+    {
+     "answer": "Rta",
+     "tier": "low",
+     "aliases": [
+      "Rta activation domain"
+     ]
+    },
+    {
+     "answer": "SunTag",
+     "tier": "low",
+     "aliases": [
+      "GCN4",
+      "GCN4 peptide array",
+      "GCN4 tail"
+     ]
+    },
+    {
+     "answer": "PRDM9",
+     "tier": "low"
+    },
+    {
+     "answer": "DOT1L",
+     "tier": "low"
+    },
+    {
+     "answer": "EZH2",
+     "tier": "low"
+    },
+    {
+     "answer": "DNMT3L",
+     "tier": "low"
+    },
+    {
+     "answer": "SUV39H1",
+     "tier": "low",
+     "aliases": [
+      "histone methyltransferase"
+     ]
+    },
+    {
+     "answer": "G9a",
+     "tier": "low",
+     "aliases": [
+      "EHMT2"
+     ]
+    },
+    {
+     "answer": "MeCP2",
+     "tier": "low",
+     "aliases": [
+      "MeCP2 repressor domain",
+      "KRAB-MeCP2"
+     ]
+    },
+    {
+     "answer": "HaloTag",
+     "tier": "low",
+     "aliases": [
+      "Halo"
+     ]
+    },
+    {
+     "answer": "Luciferase",
+     "tier": "low",
+     "aliases": [
+      "split luciferase",
+      "NanoLuc",
+      "firefly luciferase",
+      "HiBiT"
+     ]
+    },
+    {
+     "answer": "Transposase",
+     "tier": "low",
+     "aliases": [
+      "piggyBac transposase",
+      "Himar1 transposase",
+      "piggyBac",
+      "Himar1",
+      "Sleeping Beauty transposase"
+     ]
+    },
+    {
+     "answer": "Gin recombinase",
+     "tier": "low",
+     "aliases": [
+      "recombinase",
+      "Gin",
+      "serine recombinase"
+     ]
+    },
+    {
+     "answer": "LDB1",
+     "tier": "low"
+    },
+    {
+     "answer": "CRY2",
+     "tier": "low",
+     "aliases": [
+      "CIB1",
+      "CIBN",
+      "cryptochrome"
+     ]
+    },
+    {
+     "answer": "FKBP",
+     "tier": "low",
+     "aliases": [
+      "FRB",
+      "FKBP12"
+     ]
+    },
+    {
+     "answer": "ABI1",
+     "tier": "low",
+     "aliases": [
+      "PYL1",
+      "ABI"
+     ]
+    },
+    {
+     "answer": "Error-prone DNA polymerase",
+     "tier": "low",
+     "aliases": [
+      "EvolvR",
+      "DNA polymerase I",
+      "PolI3M",
+      "DNA polymerase",
+      "Pol I"
+     ]
+    },
+    {
+     "answer": "Uracil DNA glycosylase",
+     "tier": "low",
+     "aliases": [
+      "UNG",
+      "UDG",
+      "uracil-N-glycosylase"
+     ]
+    },
+    {
+     "answer": "CtIP",
+     "tier": "low",
+     "aliases": [
+      "HE domain"
+     ]
+    },
+    {
+     "answer": "SID4X",
+     "tier": "low",
+     "aliases": [
+      "mSin3 interaction domain",
+      "SID"
+     ]
+    },
+    {
+     "answer": "Nuclear localization signal",
+     "tier": "low",
+     "aliases": [
+      "NLS"
+     ]
+    },
+    {
+     "answer": "HSF1",
+     "tier": "low",
+     "aliases": [
+      "heat shock factor 1",
+      "VPH"
+     ]
+    },
+    {
+     "answer": "Geminin",
+     "tier": "low",
+     "aliases": [
+      "Cas9-geminin"
+     ]
+    },
+    {
+     "answer": "Gam",
+     "tier": "off",
+     "aliases": [
+      "Mu Gam",
+      "Gam protein"
+     ]
+    },
+    {
+     "answer": "XRCC1",
+     "tier": "off"
+    },
+    {
+     "answer": "N-methylpurine glycosylase",
+     "tier": "off",
+     "aliases": [
+      "MPG",
+      "AAG",
+      "alkyladenine glycosylase"
+     ]
+    },
+    {
+     "answer": "HUH endonuclease",
+     "tier": "off",
+     "aliases": [
+      "PCV2 Rep",
+      "Rep",
+      "HUH tag"
+     ]
+    },
+    {
+     "answer": "Clo051",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "HDAC inhibitor",
+    "Cas12a",
+    "p53"
+   ]
+  },
+  {
+   "id": "crispr-editing-11",
+   "text": "Name a site-specific recombinase or integrase used to cut, flip or insert DNA in cells or test tubes",
+   "difficulty": "medium",
+   "family": "recombinases",
+   "note": "Cre comes from a bacterial virus, phage P1, and needs no helper protein or energy source to recombine DNA.",
+   "sources": [
+    "Wikipedia: Site-specific recombinase technology, https://en.wikipedia.org/wiki/Site-specific_recombinase_technology",
+    "Wikipedia: Site-specific recombination, https://en.wikipedia.org/wiki/Site-specific_recombination",
+    "Discovery and characterization of novel Cre-type tyrosine site-specific recombinases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10250229/",
+    "New applications for phage integrases, https://pmc.ncbi.nlm.nih.gov/articles/PMC4111918/",
+    "Attachment site recognition and regulation of directionality by the serine integrases, https://pmc.ncbi.nlm.nih.gov/articles/PMC3783163/",
+    "Multiple new site-specific recombinases for use in manipulating animal genomes, https://pubmed.ncbi.nlm.nih.gov/21831835/",
+    "Directed evolution of a recombinase that excises the provirus of most HIV-1 primary isolates (Brec1), https://pubmed.ncbi.nlm.nih.gov/26900663/",
+    "Bridge RNAs direct programmable recombination of target and donor DNA, https://pubmed.ncbi.nlm.nih.gov/38926615/",
+    "Crystal structure of an engineered, HIV-specific recombinase (Tre), https://pubmed.ncbi.nlm.nih.gov/28934476/"
+   ],
+   "answers": [
+    {
+     "answer": "Cre",
+     "tier": "well",
+     "aliases": [
+      "Cre recombinase",
+      "Cre-lox",
+      "CreER",
+      "CreERT2",
+      "Cre/lox"
+     ]
+    },
+    {
+     "answer": "Flp",
+     "tier": "high",
+     "aliases": [
+      "flippase",
+      "Flp recombinase",
+      "FLPe",
+      "FLPo",
+      "FLP-FRT"
+     ]
+    },
+    {
+     "answer": "Bxb1",
+     "tier": "high",
+     "aliases": [
+      "Bxb1 integrase",
+      "Bxb-1"
+     ]
+    },
+    {
+     "answer": "PhiC31",
+     "tier": "high",
+     "aliases": [
+      "φC31",
+      "phiC31 integrase",
+      "C31",
+      "ΦC31",
+      "C31 integrase"
+     ]
+    },
+    {
+     "answer": "Lambda integrase",
+     "tier": "high",
+     "aliases": [
+      "lambda Int",
+      "Int",
+      "integrase",
+      "phage integrase",
+      "λ Int",
+      "BP Clonase",
+      "LR Clonase",
+      "Gateway Clonase",
+      "Clonase",
+      "Gateway",
+      "λ integrase"
+     ]
+    },
+    {
+     "answer": "Dre",
+     "tier": "mid",
+     "aliases": [
+      "Dre recombinase",
+      "Dre-rox"
+     ]
+    },
+    {
+     "answer": "VCre",
+     "tier": "low",
+     "aliases": [
+      "VCre recombinase"
+     ]
+    },
+    {
+     "answer": "SCre",
+     "tier": "low",
+     "aliases": [
+      "SCre recombinase"
+     ]
+    },
+    {
+     "answer": "Vika",
+     "tier": "low",
+     "aliases": [
+      "Vika recombinase"
+     ]
+    },
+    {
+     "answer": "XerC",
+     "tier": "low",
+     "aliases": [
+      "XerD",
+      "XerCD",
+      "Xer recombinase",
+      "XerC/XerD"
+     ]
+    },
+    {
+     "answer": "Tn3 resolvase",
+     "tier": "low",
+     "aliases": [
+      "Tn3",
+      "resolvase"
+     ]
+    },
+    {
+     "answer": "Gamma-delta resolvase",
+     "tier": "low",
+     "aliases": [
+      "γδ resolvase",
+      "gamma delta",
+      "Tn1000 resolvase"
+     ]
+    },
+    {
+     "answer": "Gin",
+     "tier": "low",
+     "aliases": [
+      "Gin invertase",
+      "Gin recombinase"
+     ]
+    },
+    {
+     "answer": "Hin",
+     "tier": "low",
+     "aliases": [
+      "Hin recombinase",
+      "Hin invertase",
+      "DNA invertase"
+     ]
+    },
+    {
+     "answer": "TP901-1",
+     "tier": "low",
+     "aliases": [
+      "TP901-1 integrase",
+      "TP901"
+     ]
+    },
+    {
+     "answer": "PhiBT1",
+     "tier": "low",
+     "aliases": [
+      "φBT1",
+      "phiBT1 integrase",
+      "BT1"
+     ]
+    },
+    {
+     "answer": "R4 integrase",
+     "tier": "low",
+     "aliases": [
+      "R4"
+     ]
+    },
+    {
+     "answer": "KD recombinase",
+     "tier": "low",
+     "aliases": [
+      "KD"
+     ]
+    },
+    {
+     "answer": "B3 recombinase",
+     "tier": "low",
+     "aliases": [
+      "B3"
+     ]
+    },
+    {
+     "answer": "B2 recombinase",
+     "tier": "low",
+     "aliases": [
+      "B2"
+     ]
+    },
+    {
+     "answer": "R recombinase",
+     "tier": "low",
+     "aliases": [
+      "R",
+      "Zygosaccharomyces rouxii R"
+     ]
+    },
+    {
+     "answer": "Tre",
+     "tier": "low",
+     "aliases": [
+      "Tre recombinase"
+     ]
+    },
+    {
+     "answer": "A118 integrase",
+     "tier": "low",
+     "aliases": [
+      "A118"
+     ]
+    },
+    {
+     "answer": "Brec1",
+     "tier": "off",
+     "aliases": [
+      "Brec1 recombinase"
+     ]
+    },
+    {
+     "answer": "Panto",
+     "tier": "off",
+     "aliases": [
+      "Panto recombinase"
+     ]
+    },
+    {
+     "answer": "Nigri",
+     "tier": "off",
+     "aliases": [
+      "Nigri recombinase"
+     ]
+    },
+    {
+     "answer": "TG1 integrase",
+     "tier": "off",
+     "aliases": [
+      "TG1"
+     ]
+    },
+    {
+     "answer": "PhiRV1",
+     "tier": "off",
+     "aliases": [
+      "φRv1",
+      "phiRv1 integrase"
+     ]
+    },
+    {
+     "answer": "Bridge recombinase",
+     "tier": "off",
+     "aliases": [
+      "IS621",
+      "IS110",
+      "IS621 recombinase",
+      "bridge RNA recombinase",
+      "IS622",
+      "ISCro4"
+     ]
+    }
+   ],
+   "reject": [
+    "RecA",
+    "Rad51",
+    "Cas9",
+    "RecBCD"
+   ]
+  },
+  {
+   "id": "crispr-editing-12",
+   "text": "Name a tool or method, other than CRISPR itself, for changing an organism's DNA or turning a chosen gene off",
+   "difficulty": "medium",
+   "family": "non-crispr-editing",
+   "note": "Why cutting helps: in 1994 Maria Jasin's lab at Memorial Sloan Kettering cut a mouse cell chromosome with a yeast enzyme and recombination jumped.",
+   "sources": [
+    "Wikipedia: Genome editing, https://en.wikipedia.org/wiki/Genome_editing",
+    "Wikipedia: Zinc finger nuclease, https://en.wikipedia.org/wiki/Zinc_finger_nuclease",
+    "Wikipedia: Transcription activator-like effector nuclease, https://en.wikipedia.org/wiki/Transcription_activator-like_effector_nuclease",
+    "Wikipedia: Meganuclease, https://en.wikipedia.org/wiki/Meganuclease",
+    "Wikipedia: Retron, https://en.wikipedia.org/wiki/Retron",
+    "Wikipedia: Argonaute, https://en.wikipedia.org/wiki/Argonaute",
+    "TIGR-Tas: a family of modular RNA-guided DNA-targeting systems, https://pubmed.ncbi.nlm.nih.gov/40014690/",
+    "Fanzor is a eukaryotic programmable RNA-guided endonuclease, https://pubmed.ncbi.nlm.nih.gov/37380027/",
+    "Introduction of double-strand breaks into the genome of mouse cells by expression of a rare-cutting endonuclease, https://pubmed.ncbi.nlm.nih.gov/7969147/",
+    "General knowledge: classical mutagenesis, RNAi and gene targeting, taught in genetics courses"
+   ],
+   "answers": [
+    {
+     "answer": "TALEN",
+     "tier": "well",
+     "aliases": [
+      "TALENs",
+      "TALE nuclease",
+      "TALE",
+      "transcription activator-like effector nuclease",
+      "TAL effector"
+     ]
+    },
+    {
+     "answer": "Zinc finger nuclease",
+     "tier": "well",
+     "aliases": [
+      "ZFN",
+      "ZFNs",
+      "zinc finger nucleases",
+      "zinc fingers",
+      "zinc finger"
+     ]
+    },
+    {
+     "answer": "RNA interference",
+     "tier": "high",
+     "aliases": [
+      "RNAi",
+      "gene silencing",
+      "knockdown"
+     ]
+    },
+    {
+     "answer": "siRNA",
+     "tier": "high",
+     "aliases": [
+      "small interfering RNA",
+      "siRNAs"
+     ]
+    },
+    {
+     "answer": "Cre-lox",
+     "tier": "high",
+     "aliases": [
+      "Cre",
+      "Cre recombinase",
+      "Cre/loxP",
+      "loxP",
+      "Cre-loxP"
+     ]
+    },
+    {
+     "answer": "Homologous recombination",
+     "tier": "high",
+     "aliases": [
+      "gene targeting",
+      "HR",
+      "ES cell gene targeting",
+      "knockout mouse",
+      "ES cell targeting"
+     ]
+    },
+    {
+     "answer": "shRNA",
+     "tier": "high",
+     "aliases": [
+      "short hairpin RNA"
+     ]
+    },
+    {
+     "answer": "Transposon",
+     "tier": "high",
+     "aliases": [
+      "transposons",
+      "transposase",
+      "Sleeping Beauty",
+      "piggyBac",
+      "transposon mutagenesis",
+      "Tn5",
+      "Tol2"
+     ]
+    },
+    {
+     "answer": "Antisense oligonucleotide",
+     "tier": "high",
+     "aliases": [
+      "ASO",
+      "antisense",
+      "ASOs",
+      "gapmer",
+      "antisense RNA"
+     ]
+    },
+    {
+     "answer": "Meganuclease",
+     "tier": "mid",
+     "aliases": [
+      "homing endonuclease",
+      "I-SceI",
+      "I-CreI",
+      "meganucleases",
+      "ARCUS"
+     ]
+    },
+    {
+     "answer": "Chemical mutagenesis",
+     "tier": "mid",
+     "aliases": [
+      "EMS",
+      "ENU",
+      "ethyl methanesulfonate",
+      "mutagen",
+      "nitrosoguanidine",
+      "random mutagenesis",
+      "mutagens"
+     ]
+    },
+    {
+     "answer": "Radiation",
+     "tier": "mid",
+     "aliases": [
+      "X-rays",
+      "UV",
+      "gamma rays",
+      "UV light",
+      "UV mutagenesis",
+      "irradiation",
+      "ionizing radiation",
+      "X-ray mutagenesis",
+      "fast neutrons"
+     ]
+    },
+    {
+     "answer": "Viral vector",
+     "tier": "mid",
+     "aliases": [
+      "lentivirus",
+      "AAV",
+      "retrovirus",
+      "viral integration",
+      "viral transduction",
+      "adenovirus",
+      "virus"
+     ]
+    },
+    {
+     "answer": "Flp-FRT",
+     "tier": "mid",
+     "aliases": [
+      "Flp",
+      "Flp recombinase",
+      "flippase",
+      "Flp-In"
+     ]
+    },
+    {
+     "answer": "Recombineering",
+     "tier": "mid",
+     "aliases": [
+      "lambda Red",
+      "Red/ET",
+      "lambda red recombineering",
+      "gene gorging",
+      "Datsenko-Wanner"
+     ]
+    },
+    {
+     "answer": "Morpholino",
+     "tier": "mid",
+     "aliases": [
+      "morpholinos"
+     ]
+    },
+    {
+     "answer": "Site-directed mutagenesis",
+     "tier": "mid",
+     "aliases": [
+      "QuikChange",
+      "PCR mutagenesis",
+      "site directed mutagenesis"
+     ]
+    },
+    {
+     "answer": "Phage integrase",
+     "tier": "mid",
+     "aliases": [
+      "Bxb1",
+      "PhiC31",
+      "Bxb1 integrase",
+      "PhiC31 integrase",
+      "serine integrase",
+      "integrase"
+     ]
+    },
+    {
+     "answer": "miRNA",
+     "tier": "mid",
+     "aliases": [
+      "microRNA",
+      "artificial miRNA",
+      "amiRNA"
+     ]
+    },
+    {
+     "answer": "Selective breeding",
+     "tier": "mid",
+     "aliases": [
+      "breeding",
+      "crossbreeding",
+      "artificial selection",
+      "genetic cross",
+      "hybridization"
+     ]
+    },
+    {
+     "answer": "Agrobacterium T-DNA",
+     "tier": "mid",
+     "aliases": [
+      "Agrobacterium",
+      "T-DNA",
+      "T-DNA insertion",
+      "Ti plasmid"
+     ]
+    },
+    {
+     "answer": "ADAR RNA editing",
+     "tier": "low",
+     "aliases": [
+      "ADAR",
+      "RNA editing",
+      "LEAPER",
+      "RESTORE"
+     ]
+    },
+    {
+     "answer": "Gene trap",
+     "tier": "low",
+     "aliases": [
+      "gene trapping",
+      "enhancer trap",
+      "promoter trap"
+     ]
+    },
+    {
+     "answer": "Retron",
+     "tier": "low",
+     "aliases": [
+      "retrons",
+      "retron library recombineering"
+     ]
+    },
+    {
+     "answer": "MAGE",
+     "tier": "low",
+     "aliases": [
+      "multiplex automated genome engineering"
+     ]
+    },
+    {
+     "answer": "TnpB",
+     "tier": "low",
+     "aliases": [
+      "IscB",
+      "OMEGA",
+      "OMEGA systems",
+      "OMEGA nuclease"
+     ]
+    },
+    {
+     "answer": "Fanzor",
+     "tier": "low"
+    },
+    {
+     "answer": "Argonaute",
+     "tier": "low",
+     "aliases": [
+      "NgAgo",
+      "pAgo",
+      "TtAgo",
+      "prokaryotic Argonaute"
+     ]
+    },
+    {
+     "answer": "Bridge RNA",
+     "tier": "low",
+     "aliases": [
+      "bridge recombinase",
+      "bridge editing",
+      "IS621",
+      "IS110",
+      "seekRNA"
+     ]
+    },
+    {
+     "answer": "Mitochondrial base editor",
+     "tier": "low",
+     "aliases": [
+      "DdCBE",
+      "TALED",
+      "mitochondrial base editing"
+     ]
+    },
+    {
+     "answer": "Group II intron",
+     "tier": "low",
+     "aliases": [
+      "targetron",
+      "TargeTron",
+      "group II introns"
+     ]
+    },
+    {
+     "answer": "Peptide nucleic acid",
+     "tier": "low",
+     "aliases": [
+      "PNA",
+      "triplex-forming oligonucleotide",
+      "TFO",
+      "triplex",
+      "PNAs"
+     ]
+    },
+    {
+     "answer": "Ribozyme",
+     "tier": "low",
+     "aliases": [
+      "hammerhead ribozyme",
+      "ribozymes"
+     ]
+    },
+    {
+     "answer": "Gene drive",
+     "tier": "low",
+     "aliases": [
+      "homing endonuclease gene drive"
+     ]
+    },
+    {
+     "answer": "P element",
+     "tier": "low",
+     "aliases": [
+      "P elements",
+      "P-element"
+     ]
+    },
+    {
+     "answer": "Yeast mating",
+     "tier": "low",
+     "aliases": [
+      "tetrad dissection",
+      "yeast cross"
+     ]
+    },
+    {
+     "answer": "Allelic exchange",
+     "tier": "low",
+     "aliases": [
+      "suicide plasmid",
+      "suicide vector",
+      "sacB",
+      "two-step allelic exchange",
+      "suicide vectors"
+     ]
+    },
+    {
+     "answer": "TIGR-Tas",
+     "tier": "off",
+     "aliases": [
+      "TIGR",
+      "TIGR Tas"
+     ]
+    },
+    {
+     "answer": "Megatal",
+     "tier": "off",
+     "aliases": [
+      "megaTAL",
+      "mega-TAL"
+     ]
+    },
+    {
+     "answer": "Single-stranded oligo editing",
+     "tier": "off",
+     "aliases": [
+      "oligonucleotide-directed mutagenesis",
+      "chimeraplasty",
+      "ODM",
+      "RTDS",
+      "chimeraplast"
+     ]
+    }
+   ],
+   "reject": [
+    "transcription",
+    "translation",
+    "prime editing",
+    "base editing"
+   ]
+  },
+  {
+   "id": "crispr-editing-13",
+   "text": "Name a winner, by 2025, of a Nobel, Wolf, Kavli, Gairdner, Tang, Albany or Breakthrough prize for gene editing or mRNA vaccines",
+   "difficulty": "medium",
+   "family": "editing-people",
+   "note": "CRISPR won the 2020 chemistry Nobel, the first science Nobel shared by two women and no men.",
+   "sources": [
+    "The Nobel Prize in Chemistry 2020, https://www.nobelprize.org/prizes/chemistry/2020/summary/",
+    "Wikipedia: Kavli Prize, https://en.wikipedia.org/wiki/Kavli_Prize",
+    "Wikipedia: Canada Gairdner International Award, https://en.wikipedia.org/wiki/Canada_Gairdner_International_Award",
+    "Wikipedia: Breakthrough Prize in Life Sciences, https://en.wikipedia.org/wiki/Breakthrough_Prize_in_Life_Sciences",
+    "Wikipedia: Albany Medical Center Prize, https://en.wikipedia.org/wiki/Albany_Medical_Center_Prize",
+    "Wikipedia: Wolf Prize in Medicine, https://en.wikipedia.org/wiki/Wolf_Prize_in_Medicine",
+    "Wikipedia: Tang Prize, https://en.wikipedia.org/wiki/Tang_Prize",
+    "General knowledge: 2007 Nobel Prize in Physiology or Medicine for gene targeting in mice; 2023 prize for mRNA vaccines"
+   ],
+   "answers": [
+    {
+     "answer": "Jennifer Doudna",
+     "tier": "well",
+     "aliases": [
+      "Doudna",
+      "Jennifer A. Doudna"
+     ]
+    },
+    {
+     "answer": "Emmanuelle Charpentier",
+     "tier": "well",
+     "aliases": [
+      "Charpentier"
+     ]
+    },
+    {
+     "answer": "Feng Zhang",
+     "tier": "high",
+     "aliases": [
+      "Zhang"
+     ]
+    },
+    {
+     "answer": "David Liu",
+     "tier": "high",
+     "aliases": [
+      "Liu",
+      "David R. Liu"
+     ]
+    },
+    {
+     "answer": "Katalin Karikó",
+     "tier": "high",
+     "aliases": [
+      "Kariko"
+     ]
+    },
+    {
+     "answer": "Drew Weissman",
+     "tier": "high",
+     "aliases": [
+      "Weissman"
+     ]
+    },
+    {
+     "answer": "Luciano Marraffini",
+     "tier": "mid",
+     "aliases": [
+      "Marraffini"
+     ]
+    },
+    {
+     "answer": "Francisco Mojica",
+     "tier": "mid",
+     "aliases": [
+      "Mojica",
+      "Francis Mojica"
+     ]
+    },
+    {
+     "answer": "Virginijus Šikšnys",
+     "tier": "mid",
+     "aliases": [
+      "Siksnys",
+      "Virginijus Siksnys"
+     ]
+    },
+    {
+     "answer": "Mario Capecchi",
+     "tier": "mid",
+     "aliases": [
+      "Capecchi"
+     ]
+    },
+    {
+     "answer": "Rodolphe Barrangou",
+     "tier": "low",
+     "aliases": [
+      "Barrangou"
+     ]
+    },
+    {
+     "answer": "Philippe Horvath",
+     "tier": "low",
+     "aliases": [
+      "Horvath"
+     ]
+    },
+    {
+     "answer": "Oliver Smithies",
+     "tier": "low",
+     "aliases": [
+      "Smithies"
+     ]
+    },
+    {
+     "answer": "Martin Evans",
+     "tier": "low",
+     "aliases": [
+      "Evans"
+     ]
+    },
+    {
+     "answer": "Pieter Cullis",
+     "tier": "low",
+     "aliases": [
+      "Cullis"
+     ]
+    },
+    {
+     "answer": "Barney Graham",
+     "tier": "off",
+     "aliases": [
+      "Graham"
+     ]
+    }
+   ],
+   "reject": [
+    "George Church",
+    "Church"
+   ]
+  },
+  {
+   "id": "crispr-editing-14",
+   "text": "Name an AAV serotype or engineered AAV capsid",
+   "difficulty": "medium",
+   "family": "aav-capsids",
+   "note": "A serotype is defined by the capsid, so packing the same genome in a different AAV shell can redirect it from liver to muscle, retina or brain.",
+   "sources": [
+    "Addgene: AAV guide, https://www.addgene.org/guides/aav/",
+    "Wikipedia: Adeno-associated virus, https://en.wikipedia.org/wiki/Adeno-associated_virus",
+    "Advances in AAV capsid engineering (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12126824/",
+    "Strategies of AAV capsid engineering for targeted delivery to brain, muscle, and retina (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12816303/",
+    "General knowledge: named AAV capsids in common use in gene therapy and neuroscience labs"
+   ],
+   "answers": [
+    {
+     "answer": "AAV9",
+     "tier": "well",
+     "aliases": [
+      "9",
+      "AAV serotype 9",
+      "rAAV9",
+      "scAAV9"
+     ]
+    },
+    {
+     "answer": "AAV2",
+     "tier": "well",
+     "aliases": [
+      "2",
+      "AAV serotype 2",
+      "rAAV2",
+      "AAV2/2"
+     ]
+    },
+    {
+     "answer": "AAV8",
+     "tier": "high",
+     "aliases": [
+      "8",
+      "AAV serotype 8",
+      "AAV2/8"
+     ]
+    },
+    {
+     "answer": "AAV5",
+     "tier": "high",
+     "aliases": [
+      "5",
+      "AAV serotype 5",
+      "AAV2/5"
+     ]
+    },
+    {
+     "answer": "AAV1",
+     "tier": "high",
+     "aliases": [
+      "1",
+      "AAV serotype 1",
+      "AAV2/1"
+     ]
+    },
+    {
+     "answer": "AAV6",
+     "tier": "high",
+     "aliases": [
+      "6",
+      "AAV serotype 6",
+      "AAV2/6"
+     ]
+    },
+    {
+     "answer": "AAV-PHP.eB",
+     "tier": "mid",
+     "aliases": [
+      "PHP.eB",
+      "PHPeB"
+     ]
+    },
+    {
+     "answer": "AAV-DJ",
+     "tier": "mid",
+     "aliases": [
+      "DJ"
+     ]
+    },
+    {
+     "answer": "AAV7",
+     "tier": "mid",
+     "aliases": [
+      "7",
+      "AAV serotype 7"
+     ]
+    },
+    {
+     "answer": "AAV4",
+     "tier": "mid",
+     "aliases": [
+      "4",
+      "AAV serotype 4"
+     ]
+    },
+    {
+     "answer": "AAV3",
+     "tier": "mid",
+     "aliases": [
+      "3",
+      "AAV3B",
+      "AAV serotype 3"
+     ]
+    },
+    {
+     "answer": "AAV10",
+     "tier": "mid",
+     "aliases": [
+      "10"
+     ]
+    },
+    {
+     "answer": "AAV2-retro",
+     "tier": "mid",
+     "aliases": [
+      "AAVrg",
+      "retroAAV",
+      "AAV retrograde",
+      "rAAV2-retro",
+      "retrograde AAV",
+      "AAV-retro"
+     ]
+    },
+    {
+     "answer": "AAV11",
+     "tier": "mid",
+     "aliases": [
+      "11"
+     ]
+    },
+    {
+     "answer": "AAVrh10",
+     "tier": "mid",
+     "aliases": [
+      "rh10",
+      "rh.10"
+     ]
+    },
+    {
+     "answer": "AAVrh74",
+     "tier": "mid",
+     "aliases": [
+      "rh74",
+      "rh.74"
+     ]
+    },
+    {
+     "answer": "AAV12",
+     "tier": "low",
+     "aliases": [
+      "12"
+     ]
+    },
+    {
+     "answer": "AAV13",
+     "tier": "low",
+     "aliases": [
+      "13"
+     ]
+    },
+    {
+     "answer": "AAV-PHP.B",
+     "tier": "low",
+     "aliases": [
+      "PHP.B"
+     ]
+    },
+    {
+     "answer": "AAV-PHP.S",
+     "tier": "low",
+     "aliases": [
+      "PHP.S"
+     ]
+    },
+    {
+     "answer": "AAV-DJ8",
+     "tier": "low",
+     "aliases": [
+      "AAV-DJ/8",
+      "DJ8"
+     ]
+    },
+    {
+     "answer": "MyoAAV",
+     "tier": "low",
+     "aliases": [
+      "MyoAAV 1A",
+      "MyoAAV 4A",
+      "MyoAAV 2A"
+     ]
+    },
+    {
+     "answer": "AAVMYO",
+     "tier": "low",
+     "aliases": [
+      "AAV-MYO"
+     ]
+    },
+    {
+     "answer": "7m8",
+     "tier": "low",
+     "aliases": [
+      "AAV2.7m8",
+      "AAV2-7m8"
+     ]
+    },
+    {
+     "answer": "Anc80L65",
+     "tier": "low",
+     "aliases": [
+      "Anc80"
+     ]
+    },
+    {
+     "answer": "AAVhu68",
+     "tier": "low",
+     "aliases": [
+      "hu68"
+     ]
+    },
+    {
+     "answer": "AAV-LK03",
+     "tier": "low",
+     "aliases": [
+      "LK03"
+     ]
+    },
+    {
+     "answer": "AAV-CAP-B10",
+     "tier": "low",
+     "aliases": [
+      "CAP-B10"
+     ]
+    },
+    {
+     "answer": "AAV-KP1",
+     "tier": "low",
+     "aliases": [
+      "KP1"
+     ]
+    },
+    {
+     "answer": "AAV-SLB101",
+     "tier": "low",
+     "aliases": [
+      "SLB101"
+     ]
+    },
+    {
+     "answer": "R100",
+     "tier": "low",
+     "aliases": [
+      "4D-R100",
+      "4D R100"
+     ]
+    },
+    {
+     "answer": "AAV.CPP.16",
+     "tier": "low",
+     "aliases": [
+      "CPP.16"
+     ]
+    },
+    {
+     "answer": "AAV2i8",
+     "tier": "low"
+    },
+    {
+     "answer": "BI-hTFR1",
+     "tier": "off",
+     "aliases": [
+      "AAV-BI-hTFR1"
+     ]
+    },
+    {
+     "answer": "MaCPNS1",
+     "tier": "off",
+     "aliases": [
+      "AAV-MaCPNS1"
+     ]
+    },
+    {
+     "answer": "A101",
+     "tier": "off",
+     "aliases": [
+      "4D-A101"
+     ]
+    },
+    {
+     "answer": "AAVrh8",
+     "tier": "off",
+     "aliases": [
+      "rh8"
+     ]
+    },
+    {
+     "answer": "AAV-NP59",
+     "tier": "off",
+     "aliases": [
+      "NP59"
+     ]
+    },
+    {
+     "answer": "AAV.cc47",
+     "tier": "off",
+     "aliases": [
+      "cc47",
+      "AAVcc47"
+     ]
+    }
+   ],
+   "reject": [
+    "AAVS1",
+    "AAV14",
+    "AAV15"
+   ]
+  },
+  {
+   "id": "crispr-editing-15",
+   "text": "Name a gene therapy, other than a CAR-T or TCR-T, approved by the FDA by the end of 2025 (brand or generic name)",
+   "difficulty": "medium",
+   "family": "approved-gene-therapy",
+   "note": "The first approval for an inherited disease, for a rare form of blindness in 2017, came 27 years after the first approved gene therapy trial treated a four-year-old.",
+   "sources": [
+    "FDA: Approved Cellular and Gene Therapy Products, https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+    "FDA: 2025 Biological License Application Approvals, https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals",
+    "FDA: 2026 Biological License Application Approvals (to exclude later ones), https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-approvals",
+    "Wikipedia: Gene therapy, https://en.wikipedia.org/wiki/Gene_therapy"
+   ],
+   "answers": [
+    {
+     "answer": "Casgevy",
+     "tier": "well",
+     "aliases": [
+      "exa-cel",
+      "exagamglogene autotemcel",
+      "exagamglogene",
+      "CTX001"
+     ]
+    },
+    {
+     "answer": "Zolgensma",
+     "tier": "high",
+     "aliases": [
+      "onasemnogene abeparvovec",
+      "onasemnogene"
+     ]
+    },
+    {
+     "answer": "Luxturna",
+     "tier": "high",
+     "aliases": [
+      "voretigene neparvovec",
+      "voretigene"
+     ]
+    },
+    {
+     "answer": "Lyfgenia",
+     "tier": "high",
+     "aliases": [
+      "lovotibeglogene autotemcel",
+      "lovo-cel",
+      "lovotibeglogene"
+     ]
+    },
+    {
+     "answer": "Elevidys",
+     "tier": "mid",
+     "aliases": [
+      "delandistrogene moxeparvovec",
+      "delandistrogene",
+      "SRP-9001"
+     ]
+    },
+    {
+     "answer": "Hemgenix",
+     "tier": "mid",
+     "aliases": [
+      "etranacogene dezaparvovec",
+      "etranacogene"
+     ]
+    },
+    {
+     "answer": "Zynteglo",
+     "tier": "mid",
+     "aliases": [
+      "betibeglogene autotemcel",
+      "beti-cel",
+      "betibeglogene"
+     ]
+    },
+    {
+     "answer": "Roctavian",
+     "tier": "mid",
+     "aliases": [
+      "valoctocogene roxaparvovec",
+      "valrox",
+      "valoctocogene"
+     ]
+    },
+    {
+     "answer": "Vyjuvek",
+     "tier": "mid",
+     "aliases": [
+      "beremagene geperpavec",
+      "B-VEC",
+      "beremagene"
+     ]
+    },
+    {
+     "answer": "Skysona",
+     "tier": "mid",
+     "aliases": [
+      "elivaldogene autotemcel",
+      "eli-cel",
+      "elivaldogene"
+     ]
+    },
+    {
+     "answer": "Imlygic",
+     "tier": "mid",
+     "aliases": [
+      "talimogene laherparepvec",
+      "T-VEC",
+      "TVEC",
+      "talimogene"
+     ]
+    },
+    {
+     "answer": "Lenmeldy",
+     "tier": "mid",
+     "aliases": [
+      "atidarsagene autotemcel",
+      "arsa-cel",
+      "Libmeldy",
+      "atidarsagene"
+     ]
+    },
+    {
+     "answer": "Beqvez",
+     "tier": "low",
+     "aliases": [
+      "fidanacogene elaparvovec",
+      "fidanacogene"
+     ]
+    },
+    {
+     "answer": "Adstiladrin",
+     "tier": "low",
+     "aliases": [
+      "nadofaragene firadenovec",
+      "nadofaragene"
+     ]
+    },
+    {
+     "answer": "Kebilidi",
+     "tier": "low",
+     "aliases": [
+      "eladocagene exuparvovec",
+      "Upstaza",
+      "eladocagene"
+     ]
+    },
+    {
+     "answer": "Zevaskyn",
+     "tier": "low",
+     "aliases": [
+      "prademagene zamikeracel",
+      "pz-cel",
+      "EB-101",
+      "prademagene"
+     ]
+    },
+    {
+     "answer": "Itvisma",
+     "tier": "low",
+     "aliases": [
+      "onasemnogene abeparvovec-brve",
+      "OAV101 IT",
+      "intrathecal onasemnogene"
+     ]
+    },
+    {
+     "answer": "Encelto",
+     "tier": "off",
+     "aliases": [
+      "revakinagene taroretcel",
+      "revakinagene",
+      "NT-501"
+     ]
+    },
+    {
+     "answer": "Papzimeos",
+     "tier": "off",
+     "aliases": [
+      "zopapogene imadenovec",
+      "zopapogene",
+      "PRGN-2012"
+     ]
+    },
+    {
+     "answer": "Waskyra",
+     "tier": "off",
+     "aliases": [
+      "etuvetidigene autotemcel",
+      "etuvetidigene"
+     ]
+    }
+   ],
+   "reject": [
+    "Kresladi",
+    "Kymriah",
+    "Yescarta",
+    "Glybera",
+    "Strimvelis",
+    "Otarmeni"
+   ]
+  },
+  {
+   "id": "crispr-editing-16",
+   "text": "Name a disease treated by a gene therapy, other than a CAR-T or TCR-T, that the FDA approved by the end of 2025",
+   "difficulty": "medium",
+   "family": "approved-gene-therapy",
+   "note": "The gel for butterfly-skin disease is dripped onto open wounds once a week: a herpes virus, with its own growth switched off, delivers the collagen gene.",
+   "sources": [
+    "FDA: Approved Cellular and Gene Therapy Products, https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+    "FDA: 2025 Biological License Application Approvals, https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals",
+    "Wikipedia: Gene therapy, https://en.wikipedia.org/wiki/Gene_therapy",
+    "General knowledge: labeled uses of the FDA-approved gene therapies named on the FDA list"
+   ],
+   "answers": [
+    {
+     "answer": "Sickle cell disease",
+     "tier": "well",
+     "aliases": [
+      "sickle cell anemia",
+      "sickle cell",
+      "SCD",
+      "sickle cell anaemia"
+     ]
+    },
+    {
+     "answer": "Spinal muscular atrophy",
+     "tier": "high",
+     "aliases": [
+      "SMA",
+      "SMA type 1"
+     ]
+    },
+    {
+     "answer": "Beta-thalassemia",
+     "tier": "high",
+     "aliases": [
+      "thalassemia",
+      "beta thalassaemia",
+      "TDT",
+      "transfusion-dependent beta thalassemia",
+      "thalassaemia"
+     ]
+    },
+    {
+     "answer": "Inherited blindness",
+     "tier": "high",
+     "aliases": [
+      "Leber congenital amaurosis",
+      "LCA",
+      "RPE65 retinal dystrophy",
+      "RPE65 deficiency",
+      "inherited retinal dystrophy",
+      "blindness",
+      "retinal dystrophy",
+      "inherited retinal disease",
+      "LCA2"
+     ]
+    },
+    {
+     "answer": "Hemophilia B",
+     "tier": "high",
+     "aliases": [
+      "haemophilia B",
+      "factor IX deficiency",
+      "Christmas disease"
+     ]
+    },
+    {
+     "answer": "Hemophilia A",
+     "tier": "high",
+     "aliases": [
+      "haemophilia A",
+      "hemophilia",
+      "factor VIII deficiency",
+      "haemophilia"
+     ]
+    },
+    {
+     "answer": "Duchenne muscular dystrophy",
+     "tier": "mid",
+     "aliases": [
+      "DMD",
+      "Duchenne",
+      "muscular dystrophy"
+     ]
+    },
+    {
+     "answer": "Bladder cancer",
+     "tier": "mid",
+     "aliases": [
+      "non-muscle invasive bladder cancer",
+      "NMIBC"
+     ]
+    },
+    {
+     "answer": "Melanoma",
+     "tier": "mid",
+     "aliases": [
+      "skin cancer"
+     ]
+    },
+    {
+     "answer": "Epidermolysis bullosa",
+     "tier": "mid",
+     "aliases": [
+      "dystrophic epidermolysis bullosa",
+      "DEB",
+      "RDEB",
+      "butterfly skin",
+      "EB",
+      "butterfly skin disease",
+      "recessive dystrophic epidermolysis bullosa"
+     ]
+    },
+    {
+     "answer": "Adrenoleukodystrophy",
+     "tier": "mid",
+     "aliases": [
+      "cerebral adrenoleukodystrophy",
+      "ALD",
+      "CALD",
+      "X-ALD"
+     ]
+    },
+    {
+     "answer": "Metachromatic leukodystrophy",
+     "tier": "low",
+     "aliases": [
+      "MLD"
+     ]
+    },
+    {
+     "answer": "AADC deficiency",
+     "tier": "low",
+     "aliases": [
+      "aromatic L-amino acid decarboxylase deficiency",
+      "aromatic amino acid decarboxylase deficiency",
+      "DDC deficiency"
+     ]
+    },
+    {
+     "answer": "Wiskott-Aldrich syndrome",
+     "tier": "low",
+     "aliases": [
+      "WAS",
+      "Wiskott Aldrich"
+     ]
+    },
+    {
+     "answer": "Macular telangiectasia type 2",
+     "tier": "off",
+     "aliases": [
+      "MacTel",
+      "macular telangiectasia"
+     ]
+    },
+    {
+     "answer": "Recurrent respiratory papillomatosis",
+     "tier": "off",
+     "aliases": [
+      "RRP",
+      "respiratory papillomatosis",
+      "laryngeal papillomatosis"
+     ]
+    }
+   ],
+   "reject": [
+    "hemophilia C",
+    "macular degeneration",
+    "leukodystrophy",
+    "Krabbe disease"
+   ]
+  },
+  {
+   "id": "crispr-editing-17",
+   "text": "Name a company that had made or sold gene-editing tools, medicines or edited crops by the end of 2025",
+   "difficulty": "medium",
+   "family": "editing-companies",
+   "note": "The first CRISPR medicine on the market came from a partnership: one company had the editing know-how, the other the money and the cystic fibrosis drugs that earned it.",
+   "sources": [
+    "CRISPR Medicine News, clinical trials register with sponsors, https://crisprmedicinenews.com/clinical-trials/",
+    "William Blair, CRISPR and sharper gene-editing technologies (2026), https://www.williamblair.com/-/media/downloads/eqr/2026/williamblair-crispr-and-sharper_gene-editing-technologies.pdf",
+    "GenePro/GEN: Top five privately held gene editing therapy companies, https://genengnews.com/topics/genome-editing/top-five-privately-held-gene-editing-therapy-companies",
+    "BioPharma Dive: epigenetic editing, https://www.biopharmadive.com/news/epigenetic-gene-editing-crispr-epic-tune-chroma/627703/",
+    "Synthego, CRISPR clinical trials, https://www.synthego.com/blog/crispr-clinical-trials/",
+    "General knowledge: well-known suppliers of CRISPR reagents and edited crops"
+   ],
+   "answers": [
+    {
+     "answer": "CRISPR Therapeutics",
+     "tier": "well",
+     "aliases": [
+      "CRSP",
+      "CRISPR Tx"
+     ]
+    },
+    {
+     "answer": "Editas Medicine",
+     "tier": "high",
+     "aliases": [
+      "Editas"
+     ]
+    },
+    {
+     "answer": "Intellia Therapeutics",
+     "tier": "high",
+     "aliases": [
+      "Intellia"
+     ]
+    },
+    {
+     "answer": "Beam Therapeutics",
+     "tier": "high",
+     "aliases": [
+      "Beam"
+     ]
+    },
+    {
+     "answer": "Vertex Pharmaceuticals",
+     "tier": "high",
+     "aliases": [
+      "Vertex"
+     ]
+    },
+    {
+     "answer": "Integrated DNA Technologies",
+     "tier": "high",
+     "aliases": [
+      "IDT"
+     ]
+    },
+    {
+     "answer": "Prime Medicine",
+     "tier": "mid",
+     "aliases": [
+      "Prime"
+     ]
+    },
+    {
+     "answer": "Caribou Biosciences",
+     "tier": "mid",
+     "aliases": [
+      "Caribou"
+     ]
+    },
+    {
+     "answer": "Verve Therapeutics",
+     "tier": "mid",
+     "aliases": [
+      "Verve"
+     ]
+    },
+    {
+     "answer": "Synthego",
+     "tier": "mid"
+    },
+    {
+     "answer": "Mammoth Biosciences",
+     "tier": "mid",
+     "aliases": [
+      "Mammoth"
+     ]
+    },
+    {
+     "answer": "Sangamo Therapeutics",
+     "tier": "mid",
+     "aliases": [
+      "Sangamo",
+      "Sangamo BioSciences"
+     ]
+    },
+    {
+     "answer": "Thermo Fisher Scientific",
+     "tier": "mid",
+     "aliases": [
+      "Thermo Fisher",
+      "Thermo",
+      "Invitrogen",
+      "Life Technologies"
+     ]
+    },
+    {
+     "answer": "New England Biolabs",
+     "tier": "mid",
+     "aliases": [
+      "NEB"
+     ]
+    },
+    {
+     "answer": "Sherlock Biosciences",
+     "tier": "mid",
+     "aliases": [
+      "Sherlock"
+     ]
+    },
+    {
+     "answer": "Cellectis",
+     "tier": "mid"
+    },
+    {
+     "answer": "Precision BioSciences",
+     "tier": "mid",
+     "aliases": [
+      "Precision Bio"
+     ]
+    },
+    {
+     "answer": "Merck KGaA",
+     "tier": "mid",
+     "aliases": [
+      "MilliporeSigma",
+      "Sigma-Aldrich",
+      "Sigma",
+      "Sigma Aldrich",
+      "Millipore Sigma"
+     ]
+    },
+    {
+     "answer": "Arbor Biotechnologies",
+     "tier": "mid",
+     "aliases": [
+      "Arbor"
+     ]
+    },
+    {
+     "answer": "Scribe Therapeutics",
+     "tier": "mid",
+     "aliases": [
+      "Scribe"
+     ]
+    },
+    {
+     "answer": "Metagenomi",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tessera Therapeutics",
+     "tier": "mid",
+     "aliases": [
+      "Tessera"
+     ]
+    },
+    {
+     "answer": "Pairwise",
+     "tier": "mid",
+     "aliases": [
+      "Pairwise Plants"
+     ]
+    },
+    {
+     "answer": "Novartis",
+     "tier": "mid"
+    },
+    {
+     "answer": "Regeneron",
+     "tier": "mid",
+     "aliases": [
+      "Regeneron Pharmaceuticals"
+     ]
+    },
+    {
+     "answer": "Eli Lilly",
+     "tier": "mid",
+     "aliases": [
+      "Lilly"
+     ]
+    },
+    {
+     "answer": "Corteva",
+     "tier": "mid",
+     "aliases": [
+      "Corteva Agriscience",
+      "DuPont Pioneer",
+      "DuPont",
+      "Pioneer"
+     ]
+    },
+    {
+     "answer": "Horizon Discovery",
+     "tier": "mid",
+     "aliases": [
+      "Horizon",
+      "Revvity",
+      "Dharmacon"
+     ]
+    },
+    {
+     "answer": "GenScript",
+     "tier": "mid"
+    },
+    {
+     "answer": "Agilent",
+     "tier": "mid",
+     "aliases": [
+      "Agilent Technologies"
+     ]
+    },
+    {
+     "answer": "Takara Bio",
+     "tier": "mid",
+     "aliases": [
+      "Takara",
+      "Clontech"
+     ]
+    },
+    {
+     "answer": "Chroma Medicine",
+     "tier": "low",
+     "aliases": [
+      "Chroma",
+      "nChroma Bio",
+      "nChroma"
+     ]
+    },
+    {
+     "answer": "Tune Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Tune"
+     ]
+    },
+    {
+     "answer": "Tome Biosciences",
+     "tier": "low",
+     "aliases": [
+      "Tome"
+     ]
+    },
+    {
+     "answer": "Epicrispr Biotechnologies",
+     "tier": "low",
+     "aliases": [
+      "Epic Bio",
+      "Epicrispr"
+     ]
+    },
+    {
+     "answer": "Excision BioTherapeutics",
+     "tier": "low",
+     "aliases": [
+      "Excision"
+     ]
+    },
+    {
+     "answer": "YolTech Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "YolTech"
+     ]
+    },
+    {
+     "answer": "HuidaGene Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "HuidaGene",
+      "Huida Gene"
+     ]
+    },
+    {
+     "answer": "Locus Biosciences",
+     "tier": "low",
+     "aliases": [
+      "Locus"
+     ]
+    },
+    {
+     "answer": "SNIPR Biome",
+     "tier": "low",
+     "aliases": [
+      "SNIPR"
+     ]
+    },
+    {
+     "answer": "Inscripta",
+     "tier": "low"
+    },
+    {
+     "answer": "Twist Bioscience",
+     "tier": "low",
+     "aliases": [
+      "Twist"
+     ]
+    },
+    {
+     "answer": "OriGene",
+     "tier": "low",
+     "aliases": [
+      "OriGene Technologies"
+     ]
+    },
+    {
+     "answer": "Aldevron",
+     "tier": "low"
+    },
+    {
+     "answer": "Graphite Bio",
+     "tier": "low",
+     "aliases": [
+      "Graphite"
+     ]
+    },
+    {
+     "answer": "Kamau Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Kamau"
+     ]
+    },
+    {
+     "answer": "EdiGene",
+     "tier": "low"
+    },
+    {
+     "answer": "BRL Medicine",
+     "tier": "low",
+     "aliases": [
+      "BioRay",
+      "BioRay Laboratories",
+      "Bangyao",
+      "Bioray Laboratories"
+     ]
+    },
+    {
+     "answer": "CorrectSequence Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "CorrectSequence",
+      "Correctseq"
+     ]
+    },
+    {
+     "answer": "ToolGen",
+     "tier": "low"
+    },
+    {
+     "answer": "eGenesis",
+     "tier": "low"
+    },
+    {
+     "answer": "Bayer",
+     "tier": "low",
+     "aliases": [
+      "Monsanto"
+     ]
+    },
+    {
+     "answer": "Cibus",
+     "tier": "low"
+    },
+    {
+     "answer": "Calyxt",
+     "tier": "low"
+    },
+    {
+     "answer": "Recombinetics",
+     "tier": "low",
+     "aliases": [
+      "Acceligen"
+     ]
+    },
+    {
+     "answer": "Genus",
+     "tier": "low",
+     "aliases": [
+      "PIC",
+      "Genus plc",
+      "Pig Improvement Company"
+     ]
+    },
+    {
+     "answer": "Sanatech Seed",
+     "tier": "low",
+     "aliases": [
+      "Sanatech"
+     ]
+    },
+    {
+     "answer": "Regional Fish Institute",
+     "tier": "low",
+     "aliases": [
+      "Regional Fish"
+     ]
+    },
+    {
+     "answer": "Homology Medicines",
+     "tier": "low",
+     "aliases": [
+      "Homology"
+     ]
+    },
+    {
+     "answer": "iECURE",
+     "tier": "low"
+    },
+    {
+     "answer": "Allogene Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Allogene"
+     ]
+    },
+    {
+     "answer": "Fate Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Fate"
+     ]
+    },
+    {
+     "answer": "Poseida Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Poseida"
+     ]
+    },
+    {
+     "answer": "Vor Bio",
+     "tier": "low",
+     "aliases": [
+      "Vor Biopharma",
+      "Vor"
+     ]
+    },
+    {
+     "answer": "Life Edit Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Life Edit",
+      "ElevateBio"
+     ]
+    },
+    {
+     "answer": "Bio-Rad",
+     "tier": "low",
+     "aliases": [
+      "BioRad"
+     ]
+    },
+    {
+     "answer": "Cellecta",
+     "tier": "low"
+    },
+    {
+     "answer": "VectorBuilder",
+     "tier": "low"
+    },
+    {
+     "answer": "Lonza",
+     "tier": "low"
+    },
+    {
+     "answer": "AccurEdit Therapeutics",
+     "tier": "off",
+     "aliases": [
+      "AccurEdit"
+     ]
+    },
+    {
+     "answer": "Seamless Therapeutics",
+     "tier": "off",
+     "aliases": [
+      "Seamless"
+     ]
+    },
+    {
+     "answer": "Ascidian Therapeutics",
+     "tier": "off",
+     "aliases": [
+      "Ascidian"
+     ]
+    },
+    {
+     "answer": "Tropic Biosciences",
+     "tier": "off",
+     "aliases": [
+      "Tropic"
+     ]
+    },
+    {
+     "answer": "Inari",
+     "tier": "off",
+     "aliases": [
+      "Inari Agriculture"
+     ]
+    }
+   ],
+   "reject": [
+    "Moderna",
+    "BioNTech",
+    "Alnylam",
+    "bluebird bio"
+   ]
+  },
+  {
+   "id": "crispr-editing-18",
+   "text": "Name a test, instrument or software tool that can show whether a CRISPR edit worked",
+   "difficulty": "medium",
+   "family": "edit-validation",
+   "note": "T7 endonuclease I misses cells in which every copy carries the same edit: with no mismatched DNA strands to pair up, it finds nothing to cut.",
+   "sources": [
+    "Comparative analysis of methods for assessing on-target gene editing efficiencies (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC11932317/",
+    "Addgene: CRISPR references and tools, https://www.addgene.org/crispr/reference/",
+    "General knowledge: genotyping and protein assays taught in molecular biology labs"
+   ],
+   "answers": [
+    {
+     "answer": "Sanger sequencing",
+     "tier": "well",
+     "aliases": [
+      "Sanger",
+      "sequencing",
+      "DNA sequencing",
+      "sequence it"
+     ]
+    },
+    {
+     "answer": "PCR",
+     "tier": "high",
+     "aliases": [
+      "genotyping PCR",
+      "colony PCR",
+      "genomic PCR",
+      "junction PCR",
+      "genotyping"
+     ]
+    },
+    {
+     "answer": "Western blot",
+     "tier": "well",
+     "aliases": [
+      "western",
+      "immunoblot",
+      "western blotting",
+      "immunoblotting",
+      "Wes",
+      "Jess"
+     ]
+    },
+    {
+     "answer": "T7 endonuclease I assay",
+     "tier": "high",
+     "aliases": [
+      "T7E1",
+      "T7EI",
+      "T7 endonuclease",
+      "T7 endo",
+      "T7 endonuclease assay",
+      "T7 assay",
+      "T7E1 assay",
+      "T7"
+     ]
+    },
+    {
+     "answer": "Next-generation sequencing",
+     "tier": "high",
+     "aliases": [
+      "NGS",
+      "amplicon sequencing",
+      "deep sequencing",
+      "Illumina",
+      "amplicon-seq",
+      "Illumina sequencing",
+      "MiSeq",
+      "targeted sequencing",
+      "high-throughput sequencing",
+      "amplicon deep sequencing"
+     ]
+    },
+    {
+     "answer": "Flow cytometry",
+     "tier": "high",
+     "aliases": [
+      "FACS",
+      "flow cytometer",
+      "flow"
+     ]
+    },
+    {
+     "answer": "Gel electrophoresis",
+     "tier": "high",
+     "aliases": [
+      "agarose gel",
+      "gel",
+      "electrophoresis",
+      "DNA gel"
+     ]
+    },
+    {
+     "answer": "qPCR",
+     "tier": "mid",
+     "aliases": [
+      "RT-qPCR",
+      "quantitative PCR",
+      "real-time PCR",
+      "RT-PCR"
+     ]
+    },
+    {
+     "answer": "TIDE",
+     "tier": "mid",
+     "aliases": [
+      "tracking of indels by decomposition",
+      "TIDER"
+     ]
+    },
+    {
+     "answer": "ICE",
+     "tier": "mid",
+     "aliases": [
+      "Synthego ICE",
+      "inference of CRISPR edits",
+      "ICE analysis"
+     ]
+    },
+    {
+     "answer": "CRISPResso",
+     "tier": "mid",
+     "aliases": [
+      "CRISPResso2"
+     ]
+    },
+    {
+     "answer": "Digital PCR",
+     "tier": "mid",
+     "aliases": [
+      "ddPCR",
+      "droplet digital PCR",
+      "dPCR"
+     ]
+    },
+    {
+     "answer": "Surveyor assay",
+     "tier": "mid",
+     "aliases": [
+      "Surveyor",
+      "Surveyor nuclease",
+      "CEL-I",
+      "Surveyor nuclease assay",
+      "CEL I",
+      "mismatch cleavage assay"
+     ]
+    },
+    {
+     "answer": "Immunofluorescence",
+     "tier": "mid",
+     "aliases": [
+      "IF",
+      "microscopy",
+      "immunostaining",
+      "fluorescence microscopy",
+      "microscope",
+      "imaging",
+      "immunocytochemistry",
+      "immunohistochemistry"
+     ]
+    },
+    {
+     "answer": "Restriction digest",
+     "tier": "mid",
+     "aliases": [
+      "RFLP",
+      "restriction enzyme digest",
+      "PCR-RFLP",
+      "restriction fragment length polymorphism",
+      "CAPS",
+      "restriction digestion"
+     ]
+    },
+    {
+     "answer": "Southern blot",
+     "tier": "mid",
+     "aliases": [
+      "southern"
+     ]
+    },
+    {
+     "answer": "Mass spectrometry",
+     "tier": "mid",
+     "aliases": [
+      "mass spec",
+      "proteomics",
+      "LC-MS",
+      "targeted proteomics"
+     ]
+    },
+    {
+     "answer": "Nanopore sequencing",
+     "tier": "mid",
+     "aliases": [
+      "Oxford Nanopore",
+      "long-read sequencing",
+      "PacBio",
+      "nanopore",
+      "MinION"
+     ]
+    },
+    {
+     "answer": "RNA-seq",
+     "tier": "mid",
+     "aliases": [
+      "RNA sequencing",
+      "transcriptomics"
+     ]
+    },
+    {
+     "answer": "Fluorescent reporter",
+     "tier": "mid",
+     "aliases": [
+      "GFP reporter",
+      "reporter assay",
+      "traffic light reporter",
+      "GFP",
+      "luciferase reporter",
+      "GFP disruption assay",
+      "HiBiT",
+      "fluorescent reporter assay"
+     ]
+    },
+    {
+     "answer": "Whole-genome sequencing",
+     "tier": "mid",
+     "aliases": [
+      "WGS",
+      "genome sequencing"
+     ]
+    },
+    {
+     "answer": "Growth assay",
+     "tier": "mid",
+     "aliases": [
+      "drug selection",
+      "6-thioguanine",
+      "viability assay",
+      "drug resistance",
+      "selection",
+      "proliferation assay",
+      "HPRT assay",
+      "phenotypic assay"
+     ]
+    },
+    {
+     "answer": "ELISA",
+     "tier": "mid"
+    },
+    {
+     "answer": "High-resolution melting",
+     "tier": "low",
+     "aliases": [
+      "HRM",
+      "HRMA",
+      "melt curve",
+      "high resolution melt analysis",
+      "melting curve analysis"
+     ]
+    },
+    {
+     "answer": "Fragment analysis",
+     "tier": "low",
+     "aliases": [
+      "IDAA",
+      "capillary electrophoresis",
+      "indel detection by amplicon analysis",
+      "TapeStation",
+      "Bioanalyzer",
+      "Fragment Analyzer",
+      "fluorescent PCR"
+     ]
+    },
+    {
+     "answer": "Heteroduplex mobility assay",
+     "tier": "low",
+     "aliases": [
+      "HMA",
+      "PAGE heteroduplex",
+      "native PAGE",
+      "polyacrylamide gel",
+      "heteroduplex analysis"
+     ]
+    },
+    {
+     "answer": "DECODR",
+     "tier": "off"
+    },
+    {
+     "answer": "EditR",
+     "tier": "low",
+     "aliases": [
+      "BEAT",
+      "BE-Analyzer"
+     ]
+    },
+    {
+     "answer": "FISH",
+     "tier": "low",
+     "aliases": [
+      "fluorescence in situ hybridization",
+      "DNA FISH"
+     ]
+    },
+    {
+     "answer": "Karyotyping",
+     "tier": "low",
+     "aliases": [
+      "karyotype",
+      "G-banding"
+     ]
+    },
+    {
+     "answer": "Cas9 RNP re-digestion",
+     "tier": "low",
+     "aliases": [
+      "in vitro cleavage assay",
+      "Cas9 digestion",
+      "RGEN-RFLP",
+      "in vitro cleavage",
+      "RNP digestion"
+     ]
+    },
+    {
+     "answer": "Allele-specific PCR",
+     "tier": "low",
+     "aliases": [
+      "ARMS-PCR",
+      "ACT-PCR",
+      "annealing at critical temperature PCR"
+     ]
+    },
+    {
+     "answer": "Cas-Analyzer",
+     "tier": "off"
+    },
+    {
+     "answer": "Northern blot",
+     "tier": "low",
+     "aliases": [
+      "northern"
+     ]
+    },
+    {
+     "answer": "SDS-PAGE",
+     "tier": "low",
+     "aliases": [
+      "Coomassie"
+     ]
+    },
+    {
+     "answer": "rhAmpSeq",
+     "tier": "off",
+     "aliases": [
+      "rhAmp"
+     ]
+    }
+   ],
+   "reject": [
+    "ChIP-seq",
+    "Eastern blot"
+   ]
+  },
+  {
+   "id": "crispr-editing-19",
+   "text": "Name a DNA transposon (or its transposase) that has been used as a lab tool; retrotransposons do not count",
+   "difficulty": "medium",
+   "family": "transposon-tools",
+   "note": "Sleeping Beauty is a molecular resurrection: Ivics, Izsvák, Hackett and colleagues rebuilt it in 1997 from dead transposon remains in salmonid fish genomes.",
+   "sources": [
+    "Contemporary transposon tools: Sleeping Beauty, piggyBac and Tol2, https://pmc.ncbi.nlm.nih.gov/articles/PMC8151067/",
+    "The expanding universe of transposon technologies for gene and cell engineering, https://pmc.ncbi.nlm.nih.gov/articles/PMC3016246/",
+    "Wikipedia: Sleeping Beauty transposon system, https://en.wikipedia.org/wiki/Sleeping_Beauty_transposon_system",
+    "Wikipedia: Transposable element, https://en.wikipedia.org/wiki/Transposable_element",
+    "RNA-guided DNA insertion with CRISPR-associated transposases, https://pubmed.ncbi.nlm.nih.gov/31171706/",
+    "Transposon-encoded CRISPR-Cas systems direct RNA-guided DNA integration, https://pubmed.ncbi.nlm.nih.gov/31189177/",
+    "General knowledge: bacterial and insect transposon mutagenesis tools, taught in genetics"
+   ],
+   "answers": [
+    {
+     "answer": "Sleeping Beauty",
+     "tier": "well",
+     "aliases": [
+      "SB100X",
+      "SB",
+      "SB10",
+      "hyperactive Sleeping Beauty",
+      "SB11"
+     ]
+    },
+    {
+     "answer": "piggyBac",
+     "tier": "well",
+     "aliases": [
+      "PB",
+      "piggyBac transposase",
+      "hyPBase"
+     ]
+    },
+    {
+     "answer": "Tn5",
+     "tier": "high",
+     "aliases": [
+      "Tn5 transposase",
+      "Nextera",
+      "tagmentase",
+      "EZ-Tn5"
+     ]
+    },
+    {
+     "answer": "Tol2",
+     "tier": "high",
+     "aliases": [
+      "Tol2 transposase"
+     ]
+    },
+    {
+     "answer": "P element",
+     "tier": "mid",
+     "aliases": [
+      "P-element",
+      "P elements",
+      "Drosophila P element"
+     ]
+    },
+    {
+     "answer": "Ac/Ds",
+     "tier": "mid",
+     "aliases": [
+      "Activator",
+      "Dissociation",
+      "Ac",
+      "Ds",
+      "Activator/Dissociation",
+      "jumping genes in maize",
+      "Ac-Ds"
+     ]
+    },
+    {
+     "answer": "Mariner",
+     "tier": "mid",
+     "aliases": [
+      "Mos1",
+      "Mos1 mariner",
+      "MosSCI"
+     ]
+    },
+    {
+     "answer": "Tn7",
+     "tier": "mid",
+     "aliases": [
+      "TnsABCD",
+      "Tn7 transposase",
+      "TnsB"
+     ]
+    },
+    {
+     "answer": "Tn10",
+     "tier": "mid",
+     "aliases": [
+      "mini-Tn10"
+     ]
+    },
+    {
+     "answer": "Mu",
+     "tier": "mid",
+     "aliases": [
+      "phage Mu",
+      "MuA",
+      "Mu transposase",
+      "bacteriophage Mu",
+      "MuA transposase"
+     ]
+    },
+    {
+     "answer": "Himar1",
+     "tier": "low",
+     "aliases": [
+      "Himar",
+      "Himar1 mariner"
+     ]
+    },
+    {
+     "answer": "Minos",
+     "tier": "low",
+     "aliases": [
+      "MiMIC"
+     ]
+    },
+    {
+     "answer": "Hermes",
+     "tier": "low"
+    },
+    {
+     "answer": "Tc1",
+     "tier": "low",
+     "aliases": [
+      "Tc1/mariner"
+     ]
+    },
+    {
+     "answer": "Tn3",
+     "tier": "low"
+    },
+    {
+     "answer": "Tc3",
+     "tier": "low"
+    },
+    {
+     "answer": "Tol1",
+     "tier": "low"
+    },
+    {
+     "answer": "Frog Prince",
+     "tier": "low"
+    },
+    {
+     "answer": "Hsmar1",
+     "tier": "low"
+    },
+    {
+     "answer": "Hobo",
+     "tier": "low"
+    },
+    {
+     "answer": "TcBuster",
+     "tier": "low"
+    },
+    {
+     "answer": "ShCAST",
+     "tier": "low",
+     "aliases": [
+      "CAST",
+      "CRISPR-associated transposon",
+      "CRISPR-associated transposase"
+     ]
+    },
+    {
+     "answer": "INTEGRATE",
+     "tier": "low",
+     "aliases": [
+      "VchCAST",
+      "Tn6677",
+      "VcCAST"
+     ]
+    },
+    {
+     "answer": "Harbinger3_DR",
+     "tier": "low",
+     "aliases": [
+      "Harbinger",
+      "Harbinger3"
+     ]
+    },
+    {
+     "answer": "En/Spm",
+     "tier": "low",
+     "aliases": [
+      "Spm",
+      "CACTA",
+      "dSpm",
+      "Suppressor-mutator"
+     ]
+    },
+    {
+     "answer": "ZB",
+     "tier": "low",
+     "aliases": [
+      "ZB transposon",
+      "zebrafish ZB"
+     ]
+    },
+    {
+     "answer": "Tn917",
+     "tier": "low"
+    },
+    {
+     "answer": "Tn916",
+     "tier": "low"
+    },
+    {
+     "answer": "Helraiser",
+     "tier": "off",
+     "aliases": [
+      "Helitron"
+     ]
+    },
+    {
+     "answer": "Passport",
+     "tier": "off"
+    },
+    {
+     "answer": "piggyBat",
+     "tier": "off"
+    },
+    {
+     "answer": "mPing",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "Ty1",
+    "LINE-1",
+    "Alu",
+    "copia",
+    "gypsy"
+   ]
+  },
+  {
+   "id": "crispr-editing-20",
+   "text": "Name a way to limit Cas9's off-target cutting or to shut Cas9 down",
+   "difficulty": "medium",
+   "family": "cas9-control",
+   "note": "The first anti-CRISPR proteins turned up in phages in 2013: after eons of arms race, viruses had already invented the off switch.",
+   "sources": [
+    "Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC10883050/",
+    "Assessing and advancing the safety of CRISPR-Cas tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC9838544/",
+    "Wikipedia: Off-target genome editing, https://en.wikipedia.org/wiki/Off-target_genome_editing",
+    "Wikipedia: Anti-CRISPR, https://en.wikipedia.org/wiki/Anti-CRISPR",
+    "Bacteriophage genes that inactivate the CRISPR/Cas bacterial immune system, https://pubmed.ncbi.nlm.nih.gov/23242138/",
+    "Addgene: CRISPR guide, https://www.addgene.org/guides/crispr/",
+    "Application of the SpCas9 inhibitor BRD0539, https://pubmed.ncbi.nlm.nih.gov/39764496/",
+    "Controlling CRISPR: a review of current anti-CRISPR technologies, https://pmc.ncbi.nlm.nih.gov/articles/PMC13809892/"
+   ],
+   "answers": [
+    {
+     "answer": "High-fidelity Cas9",
+     "tier": "well",
+     "aliases": [
+      "SpCas9-HF1",
+      "HiFi Cas9",
+      "eSpCas9",
+      "HypaCas9",
+      "evoCas9",
+      "Sniper-Cas9",
+      "HF Cas9",
+      "engineered Cas9",
+      "Cas9-HF1",
+      "high fidelity Cas9 variant",
+      "Cas9 mutants"
+     ]
+    },
+    {
+     "answer": "Better guide design",
+     "tier": "well",
+     "aliases": [
+      "guide design",
+      "guide RNA design",
+      "gRNA design",
+      "specific guide RNA",
+      "choose a unique guide",
+      "CRISPOR",
+      "Cas-OFFinder",
+      "CHOPCHOP",
+      "Benchling",
+      "good guide",
+      "sgRNA design",
+      "bioinformatics"
+     ]
+    },
+    {
+     "answer": "Anti-CRISPR protein",
+     "tier": "high",
+     "aliases": [
+      "AcrIIA4",
+      "Acr",
+      "anti-CRISPR",
+      "anti-CRISPRs",
+      "AcrIIA2",
+      "Acrs",
+      "AcrIIC1",
+      "AcrIIA5"
+     ]
+    },
+    {
+     "answer": "RNP delivery",
+     "tier": "high",
+     "aliases": [
+      "ribonucleoprotein",
+      "RNP",
+      "deliver as RNP",
+      "Cas9 RNP",
+      "Cas9 protein delivery",
+      "protein delivery"
+     ]
+    },
+    {
+     "answer": "Paired nickases",
+     "tier": "high",
+     "aliases": [
+      "Cas9 nickase",
+      "nickase",
+      "double nicking",
+      "D10A",
+      "Cas9n",
+      "D10A nickase",
+      "dual nickases",
+      "paired nickase"
+     ]
+    },
+    {
+     "answer": "Lower the dose",
+     "tier": "high",
+     "aliases": [
+      "less Cas9",
+      "lower dose",
+      "lower concentration",
+      "reduce Cas9 concentration",
+      "titrate",
+      "use less Cas9",
+      "lower Cas9 expression"
+     ]
+    },
+    {
+     "answer": "Base editing",
+     "tier": "high",
+     "aliases": [
+      "base editor",
+      "base editors"
+     ]
+    },
+    {
+     "answer": "Prime editing",
+     "tier": "high",
+     "aliases": [
+      "prime editor"
+     ]
+    },
+    {
+     "answer": "Truncated guide RNA",
+     "tier": "mid",
+     "aliases": [
+      "tru-gRNA",
+      "truncated guide",
+      "shorter guide",
+      "truncated gRNA",
+      "tru-gRNAs"
+     ]
+    },
+    {
+     "answer": "Inducible Cas9",
+     "tier": "mid",
+     "aliases": [
+      "doxycycline",
+      "inducible promoter",
+      "Tet-On",
+      "doxycycline-inducible Cas9",
+      "iCas9",
+      "tamoxifen",
+      "4-OHT",
+      "drug-inducible Cas9",
+      "tetracycline"
+     ]
+    },
+    {
+     "answer": "Transient expression",
+     "tier": "mid",
+     "aliases": [
+      "mRNA delivery",
+      "Cas9 mRNA",
+      "shorter exposure",
+      "transient delivery",
+      "mRNA",
+      "short exposure",
+      "transient transfection",
+      "limit the time"
+     ]
+    },
+    {
+     "answer": "Light control",
+     "tier": "mid",
+     "aliases": [
+      "optogenetics",
+      "photoactivatable Cas9",
+      "light-activated Cas9",
+      "paCas9",
+      "light",
+      "photocaging",
+      "caged guide RNA",
+      "CASANOVA",
+      "very fast CRISPR",
+      "vfCRISPR"
+     ]
+    },
+    {
+     "answer": "Split Cas9",
+     "tier": "mid",
+     "aliases": [
+      "split-Cas9",
+      "split intein Cas9"
+     ]
+    },
+    {
+     "answer": "FokI-dCas9",
+     "tier": "mid",
+     "aliases": [
+      "dCas9-FokI",
+      "fCas9",
+      "RFN",
+      "FokI"
+     ]
+    },
+    {
+     "answer": "Chemically modified guide",
+     "tier": "mid",
+     "aliases": [
+      "modified guide RNA",
+      "2'-O-methyl",
+      "MS modifications",
+      "chemical modifications",
+      "2'-O-methyl-3'-phosphonoacetate"
+     ]
+    },
+    {
+     "answer": "Use a different Cas",
+     "tier": "mid",
+     "aliases": [
+      "Cas12a",
+      "SaCas9",
+      "Cas9 ortholog",
+      "Cpf1",
+      "orthologous Cas9",
+      "NmeCas9",
+      "Cas12"
+     ]
+    },
+    {
+     "answer": "Dead Cas9",
+     "tier": "mid",
+     "aliases": [
+      "dCas9",
+      "CRISPRi",
+      "catalytically dead Cas9"
+     ]
+    },
+    {
+     "answer": "Small-molecule inhibitor",
+     "tier": "mid",
+     "aliases": [
+      "BRD0539",
+      "Cas9 inhibitor",
+      "inhibitor",
+      "small molecule"
+     ]
+    },
+    {
+     "answer": "Targeted degradation",
+     "tier": "mid",
+     "aliases": [
+      "degron",
+      "dTAG",
+      "PROTAC",
+      "AID degron",
+      "Cas9 degron",
+      "degradation tag",
+      "IMiD degron",
+      "auxin-inducible degron",
+      "FKBP degron"
+     ]
+    },
+    {
+     "answer": "Tissue-specific promoter",
+     "tier": "mid",
+     "aliases": [
+      "cell-type-specific promoter",
+      "tissue specific promoter",
+      "tissue-specific delivery",
+      "targeted delivery"
+     ]
+    },
+    {
+     "answer": "Self-inactivating Cas9",
+     "tier": "low",
+     "aliases": [
+      "self-targeting guide",
+      "self-destructing Cas9",
+      "self-cleaving Cas9",
+      "KamiCas9",
+      "guide against Cas9",
+      "self-limiting Cas9"
+     ]
+    },
+    {
+     "answer": "DNA-RNA hybrid guide",
+     "tier": "low",
+     "aliases": [
+      "chRDNA",
+      "hybrid guide",
+      "DNA-RNA chimeric guide",
+      "crRNA with DNA"
+     ]
+    },
+    {
+     "answer": "Hairpin guide RNA",
+     "tier": "low",
+     "aliases": [
+      "hp-sgRNA",
+      "hairpin sgRNA",
+      "hp-gRNA"
+     ]
+    },
+    {
+     "answer": "Extra 5' guanines on guide",
+     "tier": "low",
+     "aliases": [
+      "GGX20",
+      "GG guide",
+      "5' GG"
+     ]
+    },
+    {
+     "answer": "microRNA switch",
+     "tier": "low",
+     "aliases": [
+      "miRNA",
+      "miRNA target sites",
+      "microRNA target sites",
+      "miRNA switch"
+     ]
+    },
+    {
+     "answer": "Virus-like particles",
+     "tier": "low",
+     "aliases": [
+      "VLP",
+      "eVLP",
+      "engineered virus-like particles",
+      "VLPs"
+     ]
+    },
+    {
+     "answer": "Chelate magnesium",
+     "tier": "low",
+     "aliases": [
+      "EDTA",
+      "chelation",
+      "remove magnesium"
+     ]
+    },
+    {
+     "answer": "Heat inactivation",
+     "tier": "low",
+     "aliases": [
+      "heat",
+      "heat denaturation",
+      "boiling"
+     ]
+    },
+    {
+     "answer": "Proteinase K",
+     "tier": "low",
+     "aliases": [
+      "protease"
+     ]
+    },
+    {
+     "answer": "Cell-cycle restriction",
+     "tier": "low",
+     "aliases": [
+      "Cas9-geminin",
+      "geminin",
+      "cell cycle control"
+     ]
+    },
+    {
+     "answer": "Knock down Cas9",
+     "tier": "low",
+     "aliases": [
+      "siRNA",
+      "shRNA",
+      "RNAi",
+      "siRNA against Cas9"
+     ]
+    },
+    {
+     "answer": "Allosteric Cas9",
+     "tier": "low",
+     "aliases": [
+      "ligand-dependent intein",
+      "intein Cas9",
+      "arC9"
+     ]
+    },
+    {
+     "answer": "Inhibitory oligonucleotide",
+     "tier": "off",
+     "aliases": [
+      "anti-CRISPR oligo",
+      "phosphorothioate oligo",
+      "anti-crRNA oligonucleotide",
+      "nucleic acid inhibitor"
+     ]
+    },
+    {
+     "answer": "Anti-tracrRNA",
+     "tier": "off",
+     "aliases": [
+      "tracr-L",
+      "anti-guide RNA"
+     ]
+    },
+    {
+     "answer": "Cas9-pDBD",
+     "tier": "off",
+     "aliases": [
+      "Cas9 fused to a DNA-binding domain",
+      "zinc finger fusion",
+      "programmable DNA-binding domain fusion"
+     ]
+    }
+   ],
+   "reject": [
+    "Cas13",
+    "prime edit"
+   ]
+  },
+  {
+   "id": "crispr-editing-21",
+   "text": "Name a microbe whose own CRISPR enzyme or complex has been turned into a lab or editing tool (genus is enough)",
+   "difficulty": "medium",
+   "family": "cas-sources",
+   "note": "The most used Cas9 in the world comes from the germ behind strep throat, and many people already carry antibodies against it.",
+   "sources": [
+    "Addgene: CRISPR guide, table of Cas enzymes and PAMs, https://www.addgene.org/guides/crispr/",
+    "Research progress and application of miniature CRISPR-Cas12 system in gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC11641405/",
+    "SauriCas9 (Staphylococcus auricularis), https://pubmed.ncbi.nlm.nih.gov/32226015/",
+    "Minimal PAM specificity of a highly similar SpCas9 ortholog (S. canis), https://pubmed.ncbi.nlm.nih.gov/30397647/",
+    "A thermostable Cas9 with increased lifetime in human plasma (Geobacillus), https://pubmed.ncbi.nlm.nih.gov/29127284/",
+    "Discovery and engineering of small SlugCas9, https://pubmed.ncbi.nlm.nih.gov/33721016/",
+    "ErCas12a CRISPR-MAD7, https://pubmed.ncbi.nlm.nih.gov/32315227/",
+    "RNA targeting with CRISPR-Cas13 (Leptotrichia), https://pubmed.ncbi.nlm.nih.gov/28976959/",
+    "RNA-guided DNA insertion with CRISPR-associated transposases (Scytonema), https://pubmed.ncbi.nlm.nih.gov/31171706/",
+    "Transposon-encoded CRISPR-Cas systems (Vibrio cholerae), https://pubmed.ncbi.nlm.nih.gov/31189177/",
+    "Programmable RNA targeting with Cas7-11, https://pubmed.ncbi.nlm.nih.gov/34489594/",
+    "Engineering of CRISPR-Cas12b for human genome editing, https://pubmed.ncbi.nlm.nih.gov/30670702/",
+    "Identification of preexisting adaptive immunity to Cas9 proteins in humans, https://pubmed.ncbi.nlm.nih.gov/30692695/"
+   ],
+   "answers": [
+    {
+     "answer": "Streptococcus pyogenes",
+     "tier": "well",
+     "aliases": [
+      "S. pyogenes",
+      "Strep pyogenes",
+      "Streptococcus",
+      "strep",
+      "group A strep"
+     ]
+    },
+    {
+     "answer": "Staphylococcus aureus",
+     "tier": "well",
+     "aliases": [
+      "S. aureus",
+      "Staph aureus",
+      "Staphylococcus",
+      "staph"
+     ]
+    },
+    {
+     "answer": "Streptococcus thermophilus",
+     "tier": "high",
+     "aliases": [
+      "S. thermophilus",
+      "yogurt bacteria"
+     ]
+    },
+    {
+     "answer": "Neisseria meningitidis",
+     "tier": "high",
+     "aliases": [
+      "Neisseria",
+      "N. meningitidis",
+      "meningococcus"
+     ]
+    },
+    {
+     "answer": "Escherichia coli",
+     "tier": "high",
+     "aliases": [
+      "E. coli"
+     ]
+    },
+    {
+     "answer": "Campylobacter jejuni",
+     "tier": "mid",
+     "aliases": [
+      "C. jejuni",
+      "Campylobacter"
+     ]
+    },
+    {
+     "answer": "Acidaminococcus",
+     "tier": "mid",
+     "aliases": [
+      "Acidaminococcus sp. BV3L6"
+     ]
+    },
+    {
+     "answer": "Lachnospiraceae bacterium",
+     "tier": "mid",
+     "aliases": [
+      "Lachnospiraceae",
+      "Lachnospira"
+     ]
+    },
+    {
+     "answer": "Francisella novicida",
+     "tier": "mid",
+     "aliases": [
+      "Francisella",
+      "F. novicida",
+      "Francisella tularensis"
+     ]
+    },
+    {
+     "answer": "Leptotrichia",
+     "tier": "mid",
+     "aliases": [
+      "Leptotrichia wadei",
+      "Leptotrichia buccalis",
+      "Leptotrichia shahii"
+     ]
+    },
+    {
+     "answer": "Ruminococcus flavefaciens",
+     "tier": "mid",
+     "aliases": [
+      "Ruminococcus"
+     ]
+    },
+    {
+     "answer": "Pseudomonas aeruginosa",
+     "tier": "mid",
+     "aliases": [
+      "P. aeruginosa",
+      "Pseudomonas"
+     ]
+    },
+    {
+     "answer": "Vibrio cholerae",
+     "tier": "mid",
+     "aliases": [
+      "Vibrio",
+      "V. cholerae"
+     ]
+    },
+    {
+     "answer": "Prevotella",
+     "tier": "low",
+     "aliases": [
+      "Prevotella sp. P5-125"
+     ]
+    },
+    {
+     "answer": "Geobacillus stearothermophilus",
+     "tier": "low",
+     "aliases": [
+      "Geobacillus"
+     ]
+    },
+    {
+     "answer": "Bacillus hisashii",
+     "tier": "low",
+     "aliases": [
+      "Bacillus"
+     ]
+    },
+    {
+     "answer": "Alicyclobacillus",
+     "tier": "low",
+     "aliases": [
+      "Alicyclobacillus acidoterrestris",
+      "Alicyclobacillus acidiphilus"
+     ]
+    },
+    {
+     "answer": "Thermus thermophilus",
+     "tier": "low",
+     "aliases": [
+      "Thermus"
+     ]
+    },
+    {
+     "answer": "Streptococcus canis",
+     "tier": "low",
+     "aliases": [
+      "S. canis"
+     ]
+    },
+    {
+     "answer": "Staphylococcus auricularis",
+     "tier": "low",
+     "aliases": [
+      "S. auricularis"
+     ]
+    },
+    {
+     "answer": "Staphylococcus lugdunensis",
+     "tier": "low",
+     "aliases": [
+      "S. lugdunensis"
+     ]
+    },
+    {
+     "answer": "Treponema denticola",
+     "tier": "low",
+     "aliases": [
+      "Treponema"
+     ]
+    },
+    {
+     "answer": "Eubacterium",
+     "tier": "low",
+     "aliases": [
+      "Eubacterium rectale",
+      "Eubacterium siraeum",
+      "Agathobacter rectalis"
+     ]
+    },
+    {
+     "answer": "Scytonema hofmanni",
+     "tier": "low",
+     "aliases": [
+      "Scytonema",
+      "cyanobacterium",
+      "cyanobacteria"
+     ]
+    },
+    {
+     "answer": "Moraxella bovoculi",
+     "tier": "low",
+     "aliases": [
+      "Moraxella"
+     ]
+    },
+    {
+     "answer": "Deltaproteobacteria",
+     "tier": "low",
+     "aliases": [
+      "Deltaproteobacterium"
+     ]
+    },
+    {
+     "answer": "Huge phage",
+     "tier": "low",
+     "aliases": [
+      "Biggiephage",
+      "jumbo phage",
+      "bacteriophage",
+      "phage"
+     ]
+    },
+    {
+     "answer": "Thermobifida fusca",
+     "tier": "low",
+     "aliases": [
+      "Thermobifida"
+     ]
+    },
+    {
+     "answer": "Streptococcus macacae",
+     "tier": "low",
+     "aliases": [
+      "S. macacae"
+     ]
+    },
+    {
+     "answer": "Faecalibaculum rodentium",
+     "tier": "off",
+     "aliases": [
+      "Faecalibaculum"
+     ]
+    },
+    {
+     "answer": "Desulfonema ishimotonii",
+     "tier": "off",
+     "aliases": [
+      "Desulfonema"
+     ]
+    },
+    {
+     "answer": "Acidibacillus sulfuroxidans",
+     "tier": "off",
+     "aliases": [
+      "Acidibacillus"
+     ]
+    },
+    {
+     "answer": "Helicobacter",
+     "tier": "off",
+     "aliases": [
+      "Helicobacter sp. MIT 11-5569"
+     ]
+    },
+    {
+     "answer": "Planctomycetes",
+     "tier": "off",
+     "aliases": [
+      "Planctomycetota",
+      "planctomycete"
+     ]
+    },
+    {
+     "answer": "Uncultured archaeon",
+     "tier": "off",
+     "aliases": [
+      "archaea",
+      "archaeon",
+      "uncultivated archaea"
+     ]
+    }
+   ],
+   "reject": [
+    "Saccharomyces cerevisiae",
+    "Streptomyces"
+   ]
+  },
+  {
+   "id": "crispr-editing-22",
+   "text": "Name an engineered version of Streptococcus pyogenes Cas9 (by variant name or key mutation)",
+   "difficulty": "hard",
+   "family": "cas9-variants",
+   "note": "Swap two amino acids, D10A and H840A, and Cas9 still finds its target but cannot cut it. That blunted protein launched a toolbox of its own.",
+   "sources": [
+    "Addgene: CRISPR guide, https://www.addgene.org/guides/crispr/",
+    "In-depth assessment of the PAM compatibility and editing activities of Cas9 variants, https://pmc.ncbi.nlm.nih.gov/articles/PMC8421146/",
+    "Sniper2L is a high-fidelity Cas9 variant with high activity, https://pmc.ncbi.nlm.nih.gov/articles/PMC10374439/",
+    "High-fidelity CRISPR-Cas9 variants with undetectable genome-wide off-targets, https://pmc.ncbi.nlm.nih.gov/articles/PMC4851738/",
+    "Unconstrained genome targeting with near-PAMless engineered CRISPR-Cas9 variants, https://pubmed.ncbi.nlm.nih.gov/32217751/",
+    "Assessing and advancing the safety of CRISPR-Cas tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC9838544/"
+   ],
+   "answers": [
+    {
+     "answer": "dCas9",
+     "tier": "well",
+     "aliases": [
+      "dead Cas9",
+      "dSpCas9",
+      "catalytically dead Cas9",
+      "D10A/H840A",
+      "deactivated Cas9"
+     ]
+    },
+    {
+     "answer": "Cas9 nickase",
+     "tier": "well",
+     "aliases": [
+      "nCas9",
+      "nickase",
+      "D10A",
+      "Cas9n",
+      "Cas9 D10A",
+      "Cas9-D10A",
+      "SpCas9n"
+     ]
+    },
+    {
+     "answer": "SpCas9-HF1",
+     "tier": "high",
+     "aliases": [
+      "Cas9-HF1",
+      "HF1",
+      "high-fidelity Cas9",
+      "HF-Cas9",
+      "SpCas9 HF1"
+     ]
+    },
+    {
+     "answer": "eSpCas9",
+     "tier": "high",
+     "aliases": [
+      "eSpCas9(1.1)",
+      "enhanced specificity Cas9",
+      "eCas9",
+      "eSpCas9 1.1"
+     ]
+    },
+    {
+     "answer": "H840A nickase",
+     "tier": "mid",
+     "aliases": [
+      "H840A",
+      "Cas9 H840A",
+      "Cas9-H840A"
+     ]
+    },
+    {
+     "answer": "SpRY",
+     "tier": "mid",
+     "aliases": [
+      "PAMless Cas9",
+      "SpRY-Cas9",
+      "near-PAMless Cas9"
+     ]
+    },
+    {
+     "answer": "SpG",
+     "tier": "mid",
+     "aliases": [
+      "SpG-Cas9"
+     ]
+    },
+    {
+     "answer": "SpCas9-NG",
+     "tier": "mid",
+     "aliases": [
+      "Cas9-NG",
+      "NG-Cas9",
+      "SpNG"
+     ]
+    },
+    {
+     "answer": "xCas9",
+     "tier": "mid",
+     "aliases": [
+      "xCas9 3.7",
+      "xCas9-3.7"
+     ]
+    },
+    {
+     "answer": "HypaCas9",
+     "tier": "mid",
+     "aliases": [
+      "Hypa-Cas9"
+     ]
+    },
+    {
+     "answer": "evoCas9",
+     "tier": "mid",
+     "aliases": [
+      "evo-Cas9"
+     ]
+    },
+    {
+     "answer": "HiFi Cas9",
+     "tier": "mid",
+     "aliases": [
+      "R691A",
+      "HiFi SpCas9",
+      "Alt-R HiFi Cas9",
+      "HiFi Cas9 R691A"
+     ]
+    },
+    {
+     "answer": "Split Cas9",
+     "tier": "mid",
+     "aliases": [
+      "split-Cas9",
+      "split-intein Cas9",
+      "intein-split Cas9"
+     ]
+    },
+    {
+     "answer": "VQR",
+     "tier": "low",
+     "aliases": [
+      "SpCas9-VQR",
+      "Cas9-VQR",
+      "VQR Cas9",
+      "VQR variant"
+     ]
+    },
+    {
+     "answer": "VRER",
+     "tier": "low",
+     "aliases": [
+      "SpCas9-VRER",
+      "Cas9-VRER",
+      "VRER variant"
+     ]
+    },
+    {
+     "answer": "EQR",
+     "tier": "low",
+     "aliases": [
+      "SpCas9-EQR",
+      "Cas9-EQR",
+      "EQR variant"
+     ]
+    },
+    {
+     "answer": "Sniper-Cas9",
+     "tier": "low",
+     "aliases": [
+      "Sniper",
+      "Sniper1"
+     ]
+    },
+    {
+     "answer": "SuperFi-Cas9",
+     "tier": "low",
+     "aliases": [
+      "SuperFi"
+     ]
+    },
+    {
+     "answer": "D1135E",
+     "tier": "low",
+     "aliases": [
+      "SpCas9 D1135E"
+     ]
+    },
+    {
+     "answer": "HeFSpCas9",
+     "tier": "low",
+     "aliases": [
+      "HeF-Cas9",
+      "Highly enhanced fidelity Cas9"
+     ]
+    },
+    {
+     "answer": "FokI-dCas9",
+     "tier": "low",
+     "aliases": [
+      "fCas9",
+      "dCas9-FokI"
+     ]
+    },
+    {
+     "answer": "N863A nickase",
+     "tier": "low",
+     "aliases": [
+      "N863A",
+      "Cas9 N863A"
+     ]
+    },
+    {
+     "answer": "HF2",
+     "tier": "low",
+     "aliases": [
+      "SpCas9-HF2",
+      "Cas9-HF2"
+     ]
+    },
+    {
+     "answer": "Circularly permuted Cas9",
+     "tier": "low",
+     "aliases": [
+      "CP-Cas9",
+      "CP1012",
+      "CP1041",
+      "CP1028",
+      "Cas9-CP",
+      "CP1249",
+      "CP1300"
+     ]
+    },
+    {
+     "answer": "Sniper2L",
+     "tier": "off",
+     "aliases": [
+      "Sniper2L-Cas9"
+     ]
+    },
+    {
+     "answer": "LZ3 Cas9",
+     "tier": "off",
+     "aliases": [
+      "LZ3"
+     ]
+    },
+    {
+     "answer": "SpRYc",
+     "tier": "off",
+     "aliases": [
+      "SpRYc-Cas9"
+     ]
+    },
+    {
+     "answer": "SpCas9-NRRH",
+     "tier": "low",
+     "aliases": [
+      "NRRH"
+     ]
+    },
+    {
+     "answer": "SpCas9-NRTH",
+     "tier": "low",
+     "aliases": [
+      "NRTH"
+     ]
+    },
+    {
+     "answer": "SpCas9-NRCH",
+     "tier": "low",
+     "aliases": [
+      "NRCH"
+     ]
+    },
+    {
+     "answer": "Opti-SpCas9",
+     "tier": "low",
+     "aliases": [
+      "OptiCas9",
+      "Opti-Cas9"
+     ]
+    },
+    {
+     "answer": "Blackjack Cas9",
+     "tier": "off",
+     "aliases": [
+      "Blackjack",
+      "Blackjack-SpCas9",
+      "B-SpCas9"
+     ]
+    },
+    {
+     "answer": "SpCas9-HF4",
+     "tier": "off",
+     "aliases": [
+      "HF4",
+      "Cas9-HF4"
+     ]
+    }
+   ],
+   "reject": [
+    "SaCas9",
+    "SaCas9-KKH",
+    "NmeCas9"
+   ]
+  },
+  {
+   "id": "crispr-editing-23",
+   "text": "Name a PAM sequence read by a natural or engineered Cas9 or Cas12 (N, R, Y and V codes allowed)",
+   "difficulty": "hard",
+   "family": "pam-sequences",
+   "note": "The PAM tells self from non-self: a bacterium's own CRISPR array holds the spacer but not the motif, so the enzyme leaves it alone.",
+   "sources": [
+    "Addgene: CRISPR guide, table of Cas enzymes and PAM sequences, https://www.addgene.org/guides/crispr/",
+    "Wikipedia: Protospacer adjacent motif, https://en.wikipedia.org/wiki/Protospacer_adjacent_motif",
+    "Research progress and application of miniature CRISPR-Cas12 system in gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC11641405/",
+    "In-depth assessment of the PAM compatibility and editing activities of Cas9 variants, https://pmc.ncbi.nlm.nih.gov/articles/PMC8421146/",
+    "SauriCas9, NNGG PAM, https://pubmed.ncbi.nlm.nih.gov/32226015/",
+    "Minimal PAM specificity of a highly similar SpCas9 ortholog, https://pubmed.ncbi.nlm.nih.gov/30397647/",
+    "Broadening the targeting range of Staphylococcus aureus CRISPR-Cas9, https://pubmed.ncbi.nlm.nih.gov/26524662/",
+    "Research progress of base editing and prime editing tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC12703980/",
+    "A compact, high-accuracy Cas9 with a dinucleotide PAM, https://pubmed.ncbi.nlm.nih.gov/30581144/"
+   ],
+   "answers": [
+    {
+     "answer": "NGG",
+     "tier": "well",
+     "aliases": [
+      "5'-NGG-3'",
+      "AGG",
+      "TGG",
+      "CGG",
+      "GGG",
+      "GG",
+      "3' NGG"
+     ]
+    },
+    {
+     "answer": "TTTV",
+     "tier": "high",
+     "aliases": [
+      "TTTN",
+      "TTTA",
+      "TTTC",
+      "TTTG",
+      "TTT",
+      "5' TTTV",
+      "5'-TTTV-3'"
+     ]
+    },
+    {
+     "answer": "NNGRRT",
+     "tier": "high",
+     "aliases": [
+      "NNGRR",
+      "NNGRRN",
+      "NNGAAT",
+      "NNGGGT",
+      "5'-NNGRRT-3'",
+      "NNGRR(N)",
+      "NNGRRV"
+     ]
+    },
+    {
+     "answer": "NG",
+     "tier": "high",
+     "aliases": [
+      "NGN"
+     ]
+    },
+    {
+     "answer": "NAG",
+     "tier": "mid",
+     "aliases": [
+      "AAG"
+     ]
+    },
+    {
+     "answer": "NGA",
+     "tier": "mid",
+     "aliases": [
+      "NGAN",
+      "TGA",
+      "AGA"
+     ]
+    },
+    {
+     "answer": "TTN",
+     "tier": "mid",
+     "aliases": [
+      "5'-TTN-3'"
+     ]
+    },
+    {
+     "answer": "NRN",
+     "tier": "mid"
+    },
+    {
+     "answer": "NYN",
+     "tier": "mid"
+    },
+    {
+     "answer": "NNG",
+     "tier": "mid"
+    },
+    {
+     "answer": "NNAGAAW",
+     "tier": "mid",
+     "aliases": [
+      "NNAGAA",
+      "AGAAW",
+      "NNAGAAT",
+      "NNAGAAA"
+     ]
+    },
+    {
+     "answer": "NNNNGATT",
+     "tier": "mid",
+     "aliases": [
+      "GATT",
+      "NNNNGMTT",
+      "NNNNGHTT"
+     ]
+    },
+    {
+     "answer": "NAA",
+     "tier": "mid",
+     "aliases": [
+      "NAAN"
+     ]
+    },
+    {
+     "answer": "NNGG",
+     "tier": "low"
+    },
+    {
+     "answer": "TTCN",
+     "tier": "low",
+     "aliases": [
+      "TTC",
+      "TTCA"
+     ]
+    },
+    {
+     "answer": "NGCG",
+     "tier": "low"
+    },
+    {
+     "answer": "NGAG",
+     "tier": "low"
+    },
+    {
+     "answer": "NGNG",
+     "tier": "low"
+    },
+    {
+     "answer": "NNNRRT",
+     "tier": "low"
+    },
+    {
+     "answer": "NNNNCC",
+     "tier": "low",
+     "aliases": [
+      "CC"
+     ]
+    },
+    {
+     "answer": "NNNNRYAC",
+     "tier": "low",
+     "aliases": [
+      "NNNNACAC",
+      "NNNNACA",
+      "NNNNRYA",
+      "NNNNRCAC"
+     ]
+    },
+    {
+     "answer": "NGGNG",
+     "tier": "low",
+     "aliases": [
+      "GGNG",
+      "NNGGNG"
+     ]
+    },
+    {
+     "answer": "TYCV",
+     "tier": "low"
+    },
+    {
+     "answer": "TATV",
+     "tier": "low"
+    },
+    {
+     "answer": "GAA",
+     "tier": "low"
+    },
+    {
+     "answer": "GAT",
+     "tier": "low"
+    },
+    {
+     "answer": "NGT",
+     "tier": "low",
+     "aliases": [
+      "NGTN"
+     ]
+    },
+    {
+     "answer": "NGC",
+     "tier": "low"
+    },
+    {
+     "answer": "TBN",
+     "tier": "low",
+     "aliases": [
+      "TTG"
+     ]
+    },
+    {
+     "answer": "ATTN",
+     "tier": "low"
+    },
+    {
+     "answer": "TTTR",
+     "tier": "low"
+    },
+    {
+     "answer": "GTN",
+     "tier": "low",
+     "aliases": [
+      "GGTT"
+     ]
+    },
+    {
+     "answer": "NNTA",
+     "tier": "off"
+    },
+    {
+     "answer": "NAAAAC",
+     "tier": "off",
+     "aliases": [
+      "NAAAAN"
+     ]
+    },
+    {
+     "answer": "NNNNCRAA",
+     "tier": "off",
+     "aliases": [
+      "NNNNCNAA"
+     ]
+    },
+    {
+     "answer": "NRRH",
+     "tier": "off"
+    },
+    {
+     "answer": "NRCH",
+     "tier": "off"
+    },
+    {
+     "answer": "NRTH",
+     "tier": "off"
+    },
+    {
+     "answer": "CCN",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "NNN"
+   ]
+  },
+  {
+   "id": "crispr-editing-24",
+   "text": "Name a published base editor or prime editor by its lab name, such as a letter code with a version number",
+   "difficulty": "hard",
+   "family": "editor-names",
+   "note": "No known enzyme turns A into G in DNA, so David Liu's lab evolved one from a tRNA-editing enzyme; it took seven rounds to get a good one.",
+   "sources": [
+    "Addgene: base editing plasmids, https://www.addgene.org/crispr/base-edit/",
+    "Addgene: prime editing plasmids, https://www.addgene.org/crispr/prime-edit/",
+    "Research progress of base editing and prime editing tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC12703980/",
+    "Emerging trends in prime editing for precision genome editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC12322275/",
+    "Wikipedia: Prime editing, https://en.wikipedia.org/wiki/Prime_editing",
+    "Phage-assisted evolution of an adenine base editor (ABE8e), https://pubmed.ncbi.nlm.nih.gov/32433547/",
+    "Directed evolution of adenine base editors (ABE8), https://pubmed.ncbi.nlm.nih.gov/32284586/",
+    "Programmable base editing of A-T to G-C in genomic DNA, https://pubmed.ncbi.nlm.nih.gov/29160308/",
+    "Targeted A-to-G base editing in human mitochondrial DNA (TALED), https://pubmed.ncbi.nlm.nih.gov/35472302/",
+    "Targeted nucleotide editing (Target-AID), https://pubmed.ncbi.nlm.nih.gov/27492474/"
+   ],
+   "answers": [
+    {
+     "answer": "BE3",
+     "tier": "well",
+     "aliases": [
+      "base editor 3",
+      "rAPOBEC1-BE3"
+     ]
+    },
+    {
+     "answer": "PE2",
+     "tier": "well",
+     "aliases": [
+      "prime editor 2"
+     ]
+    },
+    {
+     "answer": "ABE8e",
+     "tier": "high"
+    },
+    {
+     "answer": "ABE7.10",
+     "tier": "high",
+     "aliases": [
+      "ABE 7.10"
+     ]
+    },
+    {
+     "answer": "BE4",
+     "tier": "high",
+     "aliases": [
+      "base editor 4"
+     ]
+    },
+    {
+     "answer": "BE4-Gam",
+     "tier": "mid"
+    },
+    {
+     "answer": "PE3",
+     "tier": "high",
+     "aliases": [
+      "prime editor 3"
+     ]
+    },
+    {
+     "answer": "BE4max",
+     "tier": "mid"
+    },
+    {
+     "answer": "PEmax",
+     "tier": "mid",
+     "aliases": [
+      "PE2max"
+     ]
+    },
+    {
+     "answer": "PE1",
+     "tier": "mid",
+     "aliases": [
+      "prime editor 1"
+     ]
+    },
+    {
+     "answer": "BE1",
+     "tier": "mid",
+     "aliases": [
+      "base editor 1"
+     ]
+    },
+    {
+     "answer": "BE2",
+     "tier": "mid",
+     "aliases": [
+      "base editor 2"
+     ]
+    },
+    {
+     "answer": "ABEmax",
+     "tier": "mid",
+     "aliases": [
+      "ABE7.10max"
+     ]
+    },
+    {
+     "answer": "AncBE4max",
+     "tier": "mid"
+    },
+    {
+     "answer": "PE7",
+     "tier": "mid"
+    },
+    {
+     "answer": "PE5",
+     "tier": "mid",
+     "aliases": [
+      "PE5max"
+     ]
+    },
+    {
+     "answer": "PE4",
+     "tier": "mid",
+     "aliases": [
+      "PE4max"
+     ]
+    },
+    {
+     "answer": "PE3b",
+     "tier": "mid"
+    },
+    {
+     "answer": "PE6 (a to g)",
+     "tier": "mid",
+     "aliases": [
+      "PE6",
+      "PE6a",
+      "PE6b",
+      "PE6c",
+      "PE6d",
+      "PE6e",
+      "PE6f",
+      "PE6g"
+     ]
+    },
+    {
+     "answer": "DdCBE",
+     "tier": "mid"
+    },
+    {
+     "answer": "ABE8.20-m",
+     "tier": "low",
+     "aliases": [
+      "ABE8.20",
+      "ABE8",
+      "ABE8s"
+     ]
+    },
+    {
+     "answer": "ABE8.8-m",
+     "tier": "low",
+     "aliases": [
+      "ABE8.8"
+     ]
+    },
+    {
+     "answer": "ABE8.17-m",
+     "tier": "low",
+     "aliases": [
+      "ABE8.17"
+     ]
+    },
+    {
+     "answer": "CGBE1",
+     "tier": "low",
+     "aliases": [
+      "CGBE",
+      "miniCGBE1"
+     ]
+    },
+    {
+     "answer": "GBE",
+     "tier": "low"
+    },
+    {
+     "answer": "Target-AID",
+     "tier": "low"
+    },
+    {
+     "answer": "TALED",
+     "tier": "low"
+    },
+    {
+     "answer": "twinPE",
+     "tier": "low",
+     "aliases": [
+      "twin prime editing",
+      "twin PE"
+     ]
+    },
+    {
+     "answer": "YE1",
+     "tier": "low",
+     "aliases": [
+      "YE1-BE3",
+      "YE1-BE4",
+      "YE1-BE4max"
+     ]
+    },
+    {
+     "answer": "YEE-BE3",
+     "tier": "low",
+     "aliases": [
+      "YEE"
+     ]
+    },
+    {
+     "answer": "eA3A-BE3",
+     "tier": "low",
+     "aliases": [
+      "eA3A"
+     ]
+    },
+    {
+     "answer": "A3A-BE3",
+     "tier": "low",
+     "aliases": [
+      "hA3A-BE3"
+     ]
+    },
+    {
+     "answer": "HF-BE3",
+     "tier": "low"
+    },
+    {
+     "answer": "evoFERNY",
+     "tier": "low",
+     "aliases": [
+      "evoFERNY-BE4max",
+      "FERNY"
+     ]
+    },
+    {
+     "answer": "TadCBE",
+     "tier": "low",
+     "aliases": [
+      "TadCBEd"
+     ]
+    },
+    {
+     "answer": "Td-CBE",
+     "tier": "low"
+    },
+    {
+     "answer": "CBE-T",
+     "tier": "low"
+    },
+    {
+     "answer": "ABE9",
+     "tier": "low"
+    },
+    {
+     "answer": "AYBE",
+     "tier": "low"
+    },
+    {
+     "answer": "SPACE",
+     "tier": "low"
+    },
+    {
+     "answer": "A&C-BEmax",
+     "tier": "low"
+    },
+    {
+     "answer": "ACBE",
+     "tier": "low"
+    },
+    {
+     "answer": "CRISPR-X",
+     "tier": "low"
+    },
+    {
+     "answer": "PBE",
+     "tier": "low"
+    },
+    {
+     "answer": "ePPE",
+     "tier": "low",
+     "aliases": [
+      "ePPEplus"
+     ]
+    },
+    {
+     "answer": "REPAIR",
+     "tier": "low",
+     "aliases": [
+      "REPAIRv2"
+     ]
+    },
+    {
+     "answer": "RESCUE",
+     "tier": "low"
+    },
+    {
+     "answer": "STEME",
+     "tier": "off"
+    },
+    {
+     "answer": "BE-PLUS",
+     "tier": "off"
+    },
+    {
+     "answer": "gGBE",
+     "tier": "off"
+    },
+    {
+     "answer": "gTBE",
+     "tier": "off"
+    },
+    {
+     "answer": "GRAND editing",
+     "tier": "off",
+     "aliases": [
+      "GRAND"
+     ]
+    },
+    {
+     "answer": "vPE",
+     "tier": "off"
+    },
+    {
+     "answer": "SWISS",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "PE8",
+    "BE5",
+    "ABE5"
+   ]
+  },
+  {
+   "id": "crispr-editing-25",
+   "text": "Name a lab method or software tool for finding where Cas9 cuts off-target",
+   "difficulty": "hard",
+   "family": "off-target-detection",
+   "note": "GUIDE-seq works by feeding cells a short scrap of tagged DNA, which gets stitched into every double-strand break and marks the spot.",
+   "sources": [
+    "Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC10883050/",
+    "Off-target analysis in gene editing and applications for HIV-1 therapy, https://pmc.ncbi.nlm.nih.gov/articles/PMC8525399/",
+    "Assessing and advancing the safety of CRISPR-Cas tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC9838544/",
+    "Wikipedia: Off-target genome editing, https://en.wikipedia.org/wiki/Off-target_genome_editing",
+    "Addgene: CRISPR references and tools, https://www.addgene.org/crispr/reference/"
+   ],
+   "answers": [
+    {
+     "answer": "GUIDE-seq",
+     "tier": "well",
+     "aliases": [
+      "guideseq",
+      "iGUIDE"
+     ]
+    },
+    {
+     "answer": "Whole-genome sequencing",
+     "tier": "high",
+     "aliases": [
+      "WGS",
+      "whole genome sequencing",
+      "next-generation sequencing",
+      "NGS",
+      "sequencing",
+      "deep sequencing"
+     ]
+    },
+    {
+     "answer": "CIRCLE-seq",
+     "tier": "high"
+    },
+    {
+     "answer": "Digenome-seq",
+     "tier": "high",
+     "aliases": [
+      "digenome sequencing"
+     ]
+    },
+    {
+     "answer": "CRISPOR",
+     "tier": "high"
+    },
+    {
+     "answer": "Cas-OFFinder",
+     "tier": "mid",
+     "aliases": [
+      "CasOFFinder",
+      "Cas OFFinder"
+     ]
+    },
+    {
+     "answer": "CHANGE-seq",
+     "tier": "mid"
+    },
+    {
+     "answer": "DISCOVER-seq",
+     "tier": "mid",
+     "aliases": [
+      "MRE11 ChIP-seq"
+     ]
+    },
+    {
+     "answer": "SITE-seq",
+     "tier": "mid"
+    },
+    {
+     "answer": "ChIP-seq",
+     "tier": "mid",
+     "aliases": [
+      "dCas9 ChIP-seq",
+      "ChIP"
+     ]
+    },
+    {
+     "answer": "CHOPCHOP",
+     "tier": "mid"
+    },
+    {
+     "answer": "BLESS",
+     "tier": "mid"
+    },
+    {
+     "answer": "Amplicon sequencing",
+     "tier": "mid",
+     "aliases": [
+      "targeted amplicon sequencing",
+      "targeted sequencing",
+      "amplicon-seq",
+      "rhAmpSeq",
+      "rhAmp-seq"
+     ]
+    },
+    {
+     "answer": "T7 endonuclease I assay",
+     "tier": "mid",
+     "aliases": [
+      "T7E1",
+      "T7EI",
+      "Surveyor",
+      "Surveyor assay",
+      "T7E1 assay"
+     ]
+    },
+    {
+     "answer": "BLISS",
+     "tier": "mid"
+    },
+    {
+     "answer": "HTGTS",
+     "tier": "mid",
+     "aliases": [
+      "LAM-HTGTS",
+      "high-throughput genome-wide translocation sequencing"
+     ]
+    },
+    {
+     "answer": "Benchling",
+     "tier": "low"
+    },
+    {
+     "answer": "IDLV capture",
+     "tier": "low",
+     "aliases": [
+      "IDLV",
+      "integrase-defective lentiviral vector",
+      "IDLV integration",
+      "integrase-deficient lentivirus"
+     ]
+    },
+    {
+     "answer": "VIVO",
+     "tier": "low"
+    },
+    {
+     "answer": "UDiTaS",
+     "tier": "low"
+    },
+    {
+     "answer": "CAST-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "TTISS",
+     "tier": "low"
+    },
+    {
+     "answer": "GOTI",
+     "tier": "low"
+    },
+    {
+     "answer": "GUIDE-tag",
+     "tier": "low"
+    },
+    {
+     "answer": "Detect-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "PEM-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "DIG-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "END-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "CCTop",
+     "tier": "low"
+    },
+    {
+     "answer": "E-CRISP",
+     "tier": "low"
+    },
+    {
+     "answer": "COSMID",
+     "tier": "low"
+    },
+    {
+     "answer": "CFD score",
+     "tier": "low",
+     "aliases": [
+      "CFD",
+      "cutting frequency determination"
+     ]
+    },
+    {
+     "answer": "MIT specificity score",
+     "tier": "low",
+     "aliases": [
+      "MIT score",
+      "Hsu score"
+     ]
+    },
+    {
+     "answer": "Elevation",
+     "tier": "low"
+    },
+    {
+     "answer": "ITR-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "ONE-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "INDUCE-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "BreakTag",
+     "tier": "low"
+    },
+    {
+     "answer": "GuideScan",
+     "tier": "low",
+     "aliases": [
+      "GuideScan2"
+     ]
+    },
+    {
+     "answer": "CRISPRme",
+     "tier": "low"
+    },
+    {
+     "answer": "PEAC-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "TAPE-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "EndoV-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "CROss-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "Extru-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "CROP-IT",
+     "tier": "off"
+    },
+    {
+     "answer": "SURRO-seq",
+     "tier": "off"
+    },
+    {
+     "answer": "DeepCRISPR",
+     "tier": "off"
+    },
+    {
+     "answer": "nDigenome-seq",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "RNA-seq",
+    "ATAC-seq",
+    "CUT&Tag",
+    "CROP-seq",
+    "Perturb-seq"
+   ]
+  },
+  {
+   "id": "crispr-editing-26",
+   "text": "Name a DNA site recognized by a site-specific recombinase or integrase, such as a mutant or phage version",
+   "difficulty": "hard",
+   "family": "recombination-sites",
+   "note": "A loxP site is just 34 base pairs. Its 8 bp middle is lopsided, and that gives the site a direction: same way round deletes, head to head flips.",
+   "sources": [
+    "Vika/vox, a novel efficient and specific Cre/loxP-like site-specific recombination system, https://pubmed.ncbi.nlm.nih.gov/23143104/",
+    "Wikipedia: Cre-Lox recombination, https://en.wikipedia.org/wiki/Cre-Lox_recombination",
+    "Wikipedia: FLP-FRT recombination, https://en.wikipedia.org/wiki/FLP-FRT_recombination",
+    "Wikipedia: Site-specific recombinase technology, https://en.wikipedia.org/wiki/Site-specific_recombinase_technology",
+    "Wikipedia: Site-specific recombination, https://en.wikipedia.org/wiki/Site-specific_recombination",
+    "Discovery and characterization of novel Cre-type tyrosine site-specific recombinases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10250229/",
+    "New applications for phage integrases, https://pmc.ncbi.nlm.nih.gov/articles/PMC4111918/",
+    "Multiple new site-specific recombinases for use in manipulating animal genomes, https://pubmed.ncbi.nlm.nih.gov/21831835/",
+    "General knowledge: bacterial resolvase, invertase and Xer sites, taught in microbial genetics"
+   ],
+   "answers": [
+    {
+     "answer": "loxP",
+     "tier": "well",
+     "aliases": [
+      "lox",
+      "loxP site",
+      "lox site",
+      "floxed site"
+     ]
+    },
+    {
+     "answer": "FRT",
+     "tier": "high",
+     "aliases": [
+      "FRT site",
+      "flippase recognition target"
+     ]
+    },
+    {
+     "answer": "attP",
+     "tier": "high",
+     "aliases": [
+      "phage attachment site",
+      "attP site"
+     ]
+    },
+    {
+     "answer": "attB",
+     "tier": "high",
+     "aliases": [
+      "bacterial attachment site",
+      "attB site",
+      "att",
+      "att site"
+     ]
+    },
+    {
+     "answer": "attL",
+     "tier": "mid"
+    },
+    {
+     "answer": "attR",
+     "tier": "mid"
+    },
+    {
+     "answer": "rox",
+     "tier": "mid",
+     "aliases": [
+      "rox site"
+     ]
+    },
+    {
+     "answer": "lox2272",
+     "tier": "mid",
+     "aliases": [
+      "lox 2272"
+     ]
+    },
+    {
+     "answer": "lox511",
+     "tier": "low",
+     "aliases": [
+      "lox 511"
+     ]
+    },
+    {
+     "answer": "lox71",
+     "tier": "low",
+     "aliases": [
+      "lox 71"
+     ]
+    },
+    {
+     "answer": "lox66",
+     "tier": "low",
+     "aliases": [
+      "lox 66"
+     ]
+    },
+    {
+     "answer": "loxN",
+     "tier": "low",
+     "aliases": [
+      "lox N"
+     ]
+    },
+    {
+     "answer": "lox5171",
+     "tier": "low",
+     "aliases": [
+      "lox 5171"
+     ]
+    },
+    {
+     "answer": "vox",
+     "tier": "low",
+     "aliases": [
+      "vox site"
+     ]
+    },
+    {
+     "answer": "F3",
+     "tier": "low",
+     "aliases": [
+      "FRT3",
+      "F3 site"
+     ]
+    },
+    {
+     "answer": "F5",
+     "tier": "low",
+     "aliases": [
+      "FRT5"
+     ]
+    },
+    {
+     "answer": "res",
+     "tier": "low",
+     "aliases": [
+      "res site"
+     ]
+    },
+    {
+     "answer": "dif",
+     "tier": "low",
+     "aliases": [
+      "dif site"
+     ]
+    },
+    {
+     "answer": "VloxP",
+     "tier": "low",
+     "aliases": [
+      "Vlox",
+      "Vlox2272"
+     ]
+    },
+    {
+     "answer": "SloxP",
+     "tier": "low",
+     "aliases": [
+      "Slox",
+      "SloxV1"
+     ]
+    },
+    {
+     "answer": "gix",
+     "tier": "low"
+    },
+    {
+     "answer": "hix",
+     "tier": "low",
+     "aliases": [
+      "hixL",
+      "hixR"
+     ]
+    },
+    {
+     "answer": "B2RT",
+     "tier": "low"
+    },
+    {
+     "answer": "B3RT",
+     "tier": "low"
+    },
+    {
+     "answer": "KDRT",
+     "tier": "off"
+    },
+    {
+     "answer": "pox",
+     "tier": "off",
+     "aliases": [
+      "pox site"
+     ]
+    },
+    {
+     "answer": "nox",
+     "tier": "off",
+     "aliases": [
+      "nox site"
+     ]
+    },
+    {
+     "answer": "RSRT",
+     "tier": "off",
+     "aliases": [
+      "RRS"
+     ]
+    },
+    {
+     "answer": "loxLTR",
+     "tier": "off"
+    },
+    {
+     "answer": "loxBTR",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "Alu",
+    "ITR",
+    "LTR",
+    "ori",
+    "fox",
+    "box"
+   ]
+  },
+  {
+   "id": "crispr-editing-27",
+   "text": "Name a bacterial or archaeal defense against phages other than CRISPR",
+   "difficulty": "hard",
+   "family": "phage-defense",
+   "note": "Many anti-phage systems found since 2018 carry names of gods and guardian spirits; Zorya, for one, comes from Slavic mythology.",
+   "sources": [
+    "Recent advances in the molecular mechanisms of bacterial anti-phage defence systems, https://pmc.ncbi.nlm.nih.gov/articles/PMC13434031/",
+    "A functional selection reveals previously undetected anti-phage defence systems in the E. coli pangenome, https://pmc.ncbi.nlm.nih.gov/articles/PMC9519451/",
+    "DefenseFinder models, list of systems, https://github.com/mdmparis/defense-finder-models",
+    "Wikipedia: Retron, https://en.wikipedia.org/wiki/Retron",
+    "Wikipedia: Restriction modification system, https://en.wikipedia.org/wiki/Restriction_modification_system",
+    "Wikipedia: Argonaute, https://en.wikipedia.org/wiki/Argonaute"
+   ],
+   "answers": [
+    {
+     "answer": "Restriction-modification",
+     "tier": "well",
+     "aliases": [
+      "restriction enzymes",
+      "restriction enzyme",
+      "RM",
+      "R-M system",
+      "restriction modification system",
+      "EcoRI",
+      "restriction endonuclease",
+      "restriction"
+     ]
+    },
+    {
+     "answer": "Abortive infection",
+     "tier": "high",
+     "aliases": [
+      "Abi",
+      "cell suicide",
+      "altruistic suicide",
+      "programmed cell death",
+      "abortive infection system",
+      "AbiE",
+      "AbiZ"
+     ]
+    },
+    {
+     "answer": "Toxin-antitoxin",
+     "tier": "high",
+     "aliases": [
+      "toxin-antitoxin system",
+      "TA system",
+      "MazEF",
+      "ToxIN",
+      "toxin antitoxin",
+      "hok/sok"
+     ]
+    },
+    {
+     "answer": "CBASS",
+     "tier": "high",
+     "aliases": [
+      "cGAS",
+      "cyclic oligonucleotide-based antiphage signaling system",
+      "cGAS-STING",
+      "CD-NTase"
+     ]
+    },
+    {
+     "answer": "Receptor loss",
+     "tier": "high",
+     "aliases": [
+      "receptor mutation",
+      "surface modification",
+      "receptor masking",
+      "mutate the receptor",
+      "block adsorption",
+      "adsorption inhibition",
+      "phase variation",
+      "receptor modification"
+     ]
+    },
+    {
+     "answer": "DNA methylation",
+     "tier": "mid",
+     "aliases": [
+      "methylation",
+      "methyltransferase",
+      "Dam methylation"
+     ]
+    },
+    {
+     "answer": "BREX",
+     "tier": "mid",
+     "aliases": [
+      "bacteriophage exclusion"
+     ]
+    },
+    {
+     "answer": "Retron",
+     "tier": "mid",
+     "aliases": [
+      "retrons",
+      "Ec48",
+      "retron Ec48"
+     ]
+    },
+    {
+     "answer": "Gabija",
+     "tier": "mid",
+     "aliases": [
+      "GajAB"
+     ]
+    },
+    {
+     "answer": "Thoeris",
+     "tier": "mid",
+     "aliases": [
+      "ThsA",
+      "ThsAB",
+      "TIR"
+     ]
+    },
+    {
+     "answer": "Superinfection exclusion",
+     "tier": "mid",
+     "aliases": [
+      "superinfection immunity",
+      "Sie",
+      "prophage",
+      "prophage immunity",
+      "lysogen immunity",
+      "lysogeny"
+     ]
+    },
+    {
+     "answer": "Biofilm",
+     "tier": "mid",
+     "aliases": [
+      "biofilms",
+      "exopolysaccharide"
+     ]
+    },
+    {
+     "answer": "Capsule",
+     "tier": "mid",
+     "aliases": [
+      "polysaccharide capsule"
+     ]
+    },
+    {
+     "answer": "Argonaute",
+     "tier": "mid",
+     "aliases": [
+      "pAgo",
+      "prokaryotic Argonaute",
+      "TtAgo",
+      "SPARTA",
+      "short pAgo"
+     ]
+    },
+    {
+     "answer": "Zorya",
+     "tier": "mid",
+     "aliases": [
+      "ZorAB"
+     ]
+    },
+    {
+     "answer": "Gasdermin",
+     "tier": "mid",
+     "aliases": [
+      "bacterial gasdermin",
+      "bGSDM"
+     ]
+    },
+    {
+     "answer": "DISARM",
+     "tier": "mid"
+    },
+    {
+     "answer": "Druantia",
+     "tier": "low"
+    },
+    {
+     "answer": "Wadjet",
+     "tier": "low",
+     "aliases": [
+      "JetABCD"
+     ]
+    },
+    {
+     "answer": "Septu",
+     "tier": "low"
+    },
+    {
+     "answer": "Hachiman",
+     "tier": "low"
+    },
+    {
+     "answer": "Kiwa",
+     "tier": "low"
+    },
+    {
+     "answer": "Lamassu",
+     "tier": "low"
+    },
+    {
+     "answer": "Shedu",
+     "tier": "low"
+    },
+    {
+     "answer": "Viperin",
+     "tier": "low",
+     "aliases": [
+      "pVip",
+      "prokaryotic viperin"
+     ]
+    },
+    {
+     "answer": "Pycsar",
+     "tier": "low"
+    },
+    {
+     "answer": "Avs",
+     "tier": "low",
+     "aliases": [
+      "AVAST",
+      "antiviral STAND"
+     ]
+    },
+    {
+     "answer": "RADAR",
+     "tier": "low"
+    },
+    {
+     "answer": "Phosphorothioation",
+     "tier": "low",
+     "aliases": [
+      "Dnd",
+      "DndABCDE",
+      "phosphorothioate",
+      "Ssp",
+      "SspBCDE",
+      "DNA phosphorothioation"
+     ]
+    },
+    {
+     "answer": "DRT",
+     "tier": "low",
+     "aliases": [
+      "defense-associated reverse transcriptase",
+      "DRT2",
+      "DRT9",
+      "DRT3"
+     ]
+    },
+    {
+     "answer": "Outer membrane vesicles",
+     "tier": "low",
+     "aliases": [
+      "OMV",
+      "OMVs",
+      "vesicles",
+      "membrane vesicles"
+     ]
+    },
+    {
+     "answer": "Quorum sensing",
+     "tier": "low"
+    },
+    {
+     "answer": "Nucleotide depletion",
+     "tier": "low",
+     "aliases": [
+      "dCTP deaminase",
+      "dGTPase",
+      "dCTPdeaminase",
+      "NTP depletion"
+     ]
+    },
+    {
+     "answer": "NAD depletion",
+     "tier": "low",
+     "aliases": [
+      "SIR2",
+      "NADase",
+      "Sir2",
+      "NAD+ depletion"
+     ]
+    },
+    {
+     "answer": "RexAB",
+     "tier": "low",
+     "aliases": [
+      "Rex"
+     ]
+    },
+    {
+     "answer": "PrrC",
+     "tier": "low",
+     "aliases": [
+      "anticodon nuclease"
+     ]
+    },
+    {
+     "answer": "PARIS",
+     "tier": "low"
+    },
+    {
+     "answer": "Lit",
+     "tier": "low",
+     "aliases": [
+      "Lit protease"
+     ]
+    },
+    {
+     "answer": "Old",
+     "tier": "low",
+     "aliases": [
+      "OLD nuclease",
+      "Old exonuclease"
+     ]
+    },
+    {
+     "answer": "PifA",
+     "tier": "low",
+     "aliases": [
+      "Pif"
+     ]
+    },
+    {
+     "answer": "Panoptes",
+     "tier": "low"
+    },
+    {
+     "answer": "DarTG",
+     "tier": "low"
+    },
+    {
+     "answer": "Detocs",
+     "tier": "low"
+    },
+    {
+     "answer": "CapRel",
+     "tier": "low"
+    },
+    {
+     "answer": "Spore formation",
+     "tier": "low",
+     "aliases": [
+      "sporulation",
+      "spores",
+      "dormancy"
+     ]
+    },
+    {
+     "answer": "Anti-phage small molecules",
+     "tier": "low",
+     "aliases": [
+      "anthracyclines",
+      "aminoglycosides",
+      "daunorubicin",
+      "doxorubicin"
+     ]
+    },
+    {
+     "answer": "Dodola",
+     "tier": "off"
+    },
+    {
+     "answer": "Mokosh",
+     "tier": "off"
+    },
+    {
+     "answer": "Dazbog",
+     "tier": "off"
+    },
+    {
+     "answer": "Olokun",
+     "tier": "off"
+    },
+    {
+     "answer": "Tiamat",
+     "tier": "off"
+    },
+    {
+     "answer": "Hailong",
+     "tier": "off"
+    },
+    {
+     "answer": "Borvo",
+     "tier": "off"
+    },
+    {
+     "answer": "Kongming",
+     "tier": "off"
+    },
+    {
+     "answer": "Azaca",
+     "tier": "off"
+    },
+    {
+     "answer": "Uzume",
+     "tier": "off"
+    },
+    {
+     "answer": "Menshen",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "anti-CRISPR",
+    "Acr",
+    "Cas9",
+    "lysozyme"
+   ]
+  },
+  {
+   "id": "crispr-editing-28",
+   "text": "Name a human gene that a gene-editing therapy in clinical trials by the end of 2025 was built to cut, fix, silence or insert",
+   "difficulty": "hard",
+   "family": "editing-trials",
+   "note": "The first approved CRISPR drug does not touch the broken globin gene at all: it removes a brake so that the fetal version switches back on.",
+   "sources": [
+    "CRISPR Medicine News, gene-editing clinical trials register, https://crisprmedicinenews.com/clinical-trials/",
+    "Therapeutic applications of CRISPR-Cas9 gene editing (2025), table of trials and target genes, https://pmc.ncbi.nlm.nih.gov/articles/PMC12748150/",
+    "Advancing CRISPR genome editing into gene therapy clinical trials (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12094669/",
+    "Synthego, CRISPR clinical trials, https://www.synthego.com/blog/crispr-clinical-trials/",
+    "ClinicalTrials.gov study records for the IL2RG, CYBB, CD40LG, G6PC1 and CHD3 base-editing trials, https://clinicaltrials.gov/study/NCT06851767",
+    "UC Berkeley News on the CPS1 base editor, https://news.berkeley.edu/2025/05/15/infant-born-with-deadly-disease-now-thriving-thanks-to-customized-crispr-treatment-six-months-after-birth/"
+   ],
+   "answers": [
+    {
+     "answer": "BCL11A",
+     "tier": "well",
+     "aliases": [
+      "BCL11A enhancer"
+     ]
+    },
+    {
+     "answer": "HBB",
+     "tier": "high",
+     "aliases": [
+      "beta-globin",
+      "beta globin",
+      "hemoglobin",
+      "hemoglobin beta"
+     ]
+    },
+    {
+     "answer": "PCSK9",
+     "tier": "high"
+    },
+    {
+     "answer": "TTR",
+     "tier": "high",
+     "aliases": [
+      "transthyretin"
+     ]
+    },
+    {
+     "answer": "PDCD1",
+     "tier": "high",
+     "aliases": [
+      "PD-1",
+      "PD1"
+     ]
+    },
+    {
+     "answer": "CCR5",
+     "tier": "high"
+    },
+    {
+     "answer": "DMD",
+     "tier": "high",
+     "aliases": [
+      "dystrophin"
+     ]
+    },
+    {
+     "answer": "HBG1/HBG2",
+     "tier": "mid",
+     "aliases": [
+      "HBG1",
+      "HBG2",
+      "gamma-globin",
+      "HBG",
+      "gamma globin promoter",
+      "fetal hemoglobin",
+      "HBG1/2"
+     ]
+    },
+    {
+     "answer": "TRAC",
+     "tier": "mid",
+     "aliases": [
+      "TCR",
+      "T-cell receptor",
+      "TCR alpha",
+      "T cell receptor",
+      "TCRα"
+     ]
+    },
+    {
+     "answer": "B2M",
+     "tier": "mid",
+     "aliases": [
+      "beta-2 microglobulin",
+      "MHC class I",
+      "HLA class I"
+     ]
+    },
+    {
+     "answer": "CPS1",
+     "tier": "mid",
+     "aliases": [
+      "carbamoyl phosphate synthetase 1"
+     ]
+    },
+    {
+     "answer": "KLKB1",
+     "tier": "mid",
+     "aliases": [
+      "prekallikrein",
+      "kallikrein",
+      "plasma kallikrein"
+     ]
+    },
+    {
+     "answer": "CEP290",
+     "tier": "mid"
+    },
+    {
+     "answer": "ANGPTL3",
+     "tier": "mid"
+    },
+    {
+     "answer": "TRBC",
+     "tier": "low",
+     "aliases": [
+      "TCR beta",
+      "TRBC1",
+      "TRBC2"
+     ]
+    },
+    {
+     "answer": "SERPINA1",
+     "tier": "low",
+     "aliases": [
+      "alpha-1 antitrypsin",
+      "AAT",
+      "A1AT"
+     ]
+    },
+    {
+     "answer": "F9",
+     "tier": "low",
+     "aliases": [
+      "factor IX",
+      "FIX"
+     ]
+    },
+    {
+     "answer": "LPA",
+     "tier": "low",
+     "aliases": [
+      "lipoprotein(a)",
+      "apolipoprotein(a)",
+      "Lp(a)"
+     ]
+    },
+    {
+     "answer": "VEGFA",
+     "tier": "low",
+     "aliases": [
+      "VEGF"
+     ]
+    },
+    {
+     "answer": "CD52",
+     "tier": "low"
+    },
+    {
+     "answer": "CD7",
+     "tier": "low"
+    },
+    {
+     "answer": "CD33",
+     "tier": "low"
+    },
+    {
+     "answer": "CD5",
+     "tier": "low"
+    },
+    {
+     "answer": "CD70",
+     "tier": "low"
+    },
+    {
+     "answer": "CISH",
+     "tier": "low"
+    },
+    {
+     "answer": "RHO",
+     "tier": "low",
+     "aliases": [
+      "rhodopsin"
+     ]
+    },
+    {
+     "answer": "NCF1",
+     "tier": "low",
+     "aliases": [
+      "p47phox"
+     ]
+    },
+    {
+     "answer": "CIITA",
+     "tier": "low",
+     "aliases": [
+      "MHC class II"
+     ]
+    },
+    {
+     "answer": "TGFBR2",
+     "tier": "low",
+     "aliases": [
+      "TGF-beta receptor"
+     ]
+    },
+    {
+     "answer": "MYOC",
+     "tier": "low",
+     "aliases": [
+      "myocilin"
+     ]
+    },
+    {
+     "answer": "MECP2",
+     "tier": "low"
+    },
+    {
+     "answer": "HAO1",
+     "tier": "low",
+     "aliases": [
+      "glycolate oxidase"
+     ]
+    },
+    {
+     "answer": "SOCS1",
+     "tier": "low"
+    },
+    {
+     "answer": "OTC",
+     "tier": "low",
+     "aliases": [
+      "ornithine transcarbamylase"
+     ]
+    },
+    {
+     "answer": "APOC3",
+     "tier": "low"
+    },
+    {
+     "answer": "HLA-A",
+     "tier": "low"
+    },
+    {
+     "answer": "HLA-B",
+     "tier": "low"
+    },
+    {
+     "answer": "ALB",
+     "tier": "low",
+     "aliases": [
+      "albumin"
+     ]
+    },
+    {
+     "answer": "IL2RG",
+     "tier": "low",
+     "aliases": [
+      "common gamma chain"
+     ]
+    },
+    {
+     "answer": "CD40LG",
+     "tier": "low",
+     "aliases": [
+      "CD40L",
+      "CD40 ligand"
+     ]
+    },
+    {
+     "answer": "CYBB",
+     "tier": "low",
+     "aliases": [
+      "gp91phox"
+     ]
+    },
+    {
+     "answer": "CD38",
+     "tier": "low"
+    },
+    {
+     "answer": "PAH",
+     "tier": "low",
+     "aliases": [
+      "phenylalanine hydroxylase"
+     ]
+    },
+    {
+     "answer": "G6PC1",
+     "tier": "low",
+     "aliases": [
+      "G6PC",
+      "glucose-6-phosphatase"
+     ]
+    },
+    {
+     "answer": "ZC3H12A",
+     "tier": "off",
+     "aliases": [
+      "Regnase-1"
+     ]
+    },
+    {
+     "answer": "MAP4K1",
+     "tier": "off",
+     "aliases": [
+      "HPK1"
+     ]
+    },
+    {
+     "answer": "CD274",
+     "tier": "off",
+     "aliases": [
+      "PD-L1"
+     ]
+    },
+    {
+     "answer": "HLA-E",
+     "tier": "off"
+    },
+    {
+     "answer": "TXNIP",
+     "tier": "off"
+    },
+    {
+     "answer": "TNFAIP3",
+     "tier": "off",
+     "aliases": [
+      "A20"
+     ]
+    },
+    {
+     "answer": "MANF",
+     "tier": "off"
+    },
+    {
+     "answer": "SPPL3",
+     "tier": "off"
+    },
+    {
+     "answer": "CHD3",
+     "tier": "off"
+    },
+    {
+     "answer": "IDUA",
+     "tier": "off",
+     "aliases": [
+      "iduronidase"
+     ]
+    },
+    {
+     "answer": "IDS",
+     "tier": "off",
+     "aliases": [
+      "iduronate-2-sulfatase"
+     ]
+    }
+   ],
+   "reject": [
+    "BCMA",
+    "mesothelin",
+    "CD19",
+    "B7-H3",
+    "HBA1"
+   ]
+  },
+  {
+   "id": "crispr-editing-29",
+   "text": "Name a gene, protein or DNA/RNA element in a lentiviral or AAV vector system, packaging plasmids included",
+   "difficulty": "hard",
+   "family": "vector-parts",
+   "note": "Lab lentivirus usually wears the coat protein of a cattle virus, which lets it into almost any animal cell and survives being spun down.",
+   "sources": [
+    "Addgene: Lentiviral vector guide, https://www.addgene.org/guides/lentivirus/",
+    "Addgene: AAV guide, https://www.addgene.org/guides/aav/",
+    "Integrase deficient lentiviral vector: prospects for safe clinical applications, https://pmc.ncbi.nlm.nih.gov/articles/PMC9377332/",
+    "Wikipedia: Adeno-associated virus, https://en.wikipedia.org/wiki/Adeno-associated_virus",
+    "General knowledge: vector maps and HIV genome organization, taught in virology and molecular cloning"
+   ],
+   "answers": [
+    {
+     "answer": "LTR",
+     "tier": "well",
+     "aliases": [
+      "long terminal repeat",
+      "long terminal repeats",
+      "LTRs"
+     ]
+    },
+    {
+     "answer": "ITR",
+     "tier": "high",
+     "aliases": [
+      "inverted terminal repeat",
+      "ITRs",
+      "inverted terminal repeats"
+     ]
+    },
+    {
+     "answer": "Gag",
+     "tier": "high",
+     "aliases": [
+      "capsid",
+      "p24",
+      "gag-pol",
+      "Gag polyprotein",
+      "matrix",
+      "nucleocapsid",
+      "p17"
+     ]
+    },
+    {
+     "answer": "VSV-G",
+     "tier": "high",
+     "aliases": [
+      "VSVG",
+      "envelope",
+      "vesicular stomatitis virus G",
+      "env",
+      "envelope protein",
+      "Env glycoprotein",
+      "pMD2.G",
+      "gp160"
+     ]
+    },
+    {
+     "answer": "Pol",
+     "tier": "high",
+     "aliases": [
+      "Pol polyprotein"
+     ]
+    },
+    {
+     "answer": "Promoter",
+     "tier": "high",
+     "aliases": [
+      "CMV",
+      "CMV promoter",
+      "EF1a",
+      "EF-1 alpha",
+      "PGK",
+      "CAG",
+      "EF1alpha promoter",
+      "PGK promoter",
+      "CAG promoter",
+      "EFS"
+     ]
+    },
+    {
+     "answer": "Transgene",
+     "tier": "high",
+     "aliases": [
+      "GFP",
+      "gene of interest",
+      "cargo",
+      "Cas9"
+     ]
+    },
+    {
+     "answer": "Cap",
+     "tier": "high",
+     "aliases": [
+      "VP1",
+      "VP2",
+      "VP3",
+      "cap gene",
+      "capsid gene"
+     ]
+    },
+    {
+     "answer": "Rep",
+     "tier": "high",
+     "aliases": [
+      "Rep78",
+      "Rep68",
+      "Rep52",
+      "Rep40",
+      "rep gene"
+     ]
+    },
+    {
+     "answer": "Integrase",
+     "tier": "mid",
+     "aliases": [
+      "IN"
+     ]
+    },
+    {
+     "answer": "Reverse transcriptase",
+     "tier": "mid",
+     "aliases": [
+      "RT"
+     ]
+    },
+    {
+     "answer": "Protease",
+     "tier": "mid",
+     "aliases": [
+      "HIV protease"
+     ]
+    },
+    {
+     "answer": "Rev",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tat",
+     "tier": "mid"
+    },
+    {
+     "answer": "WPRE",
+     "tier": "mid",
+     "aliases": [
+      "woodchuck hepatitis virus posttranscriptional regulatory element",
+      "woodchuck posttranscriptional regulatory element",
+      "WHP element"
+     ]
+    },
+    {
+     "answer": "Psi",
+     "tier": "mid",
+     "aliases": [
+      "packaging signal",
+      "ψ",
+      "psi packaging signal",
+      "packaging sequence"
+     ]
+    },
+    {
+     "answer": "U6 promoter",
+     "tier": "mid",
+     "aliases": [
+      "U6",
+      "H1 promoter",
+      "H1"
+     ]
+    },
+    {
+     "answer": "PolyA signal",
+     "tier": "mid",
+     "aliases": [
+      "polyadenylation signal",
+      "poly(A)",
+      "polyA",
+      "bGH polyA",
+      "SV40 polyA",
+      "hGH polyA"
+     ]
+    },
+    {
+     "answer": "Selection marker",
+     "tier": "mid",
+     "aliases": [
+      "puromycin resistance",
+      "PuroR",
+      "puro",
+      "antibiotic resistance",
+      "BlastR",
+      "resistance gene",
+      "blasticidin resistance",
+      "hygromycin resistance",
+      "ampicillin resistance",
+      "AmpR"
+     ]
+    },
+    {
+     "answer": "RRE",
+     "tier": "low",
+     "aliases": [
+      "Rev response element",
+      "Rev responsive element"
+     ]
+    },
+    {
+     "answer": "cPPT",
+     "tier": "low",
+     "aliases": [
+      "central polypurine tract",
+      "cPPT/CTS",
+      "central termination sequence"
+     ]
+    },
+    {
+     "answer": "3' deletion in U3",
+     "tier": "low",
+     "aliases": [
+      "SIN",
+      "self-inactivating LTR",
+      "delta U3",
+      "SIN LTR",
+      "ΔU3",
+      "SIN deletion"
+     ]
+    },
+    {
+     "answer": "R region",
+     "tier": "low",
+     "aliases": [
+      "R"
+     ]
+    },
+    {
+     "answer": "U5",
+     "tier": "low"
+    },
+    {
+     "answer": "U3",
+     "tier": "low"
+    },
+    {
+     "answer": "E2A",
+     "tier": "low",
+     "aliases": [
+      "adenovirus E2A",
+      "E2a"
+     ]
+    },
+    {
+     "answer": "E4",
+     "tier": "low",
+     "aliases": [
+      "E4orf6",
+      "adenovirus E4"
+     ]
+    },
+    {
+     "answer": "E1A/E1B",
+     "tier": "low",
+     "aliases": [
+      "E1",
+      "E1A",
+      "E1B"
+     ]
+    },
+    {
+     "answer": "VA RNA",
+     "tier": "low",
+     "aliases": [
+      "VA",
+      "virus-associated RNA"
+     ]
+    },
+    {
+     "answer": "Guide RNA scaffold",
+     "tier": "low",
+     "aliases": [
+      "sgRNA",
+      "gRNA",
+      "guide RNA",
+      "sgRNA scaffold"
+     ]
+    },
+    {
+     "answer": "IRES",
+     "tier": "low",
+     "aliases": [
+      "internal ribosome entry site"
+     ]
+    },
+    {
+     "answer": "2A peptide",
+     "tier": "low",
+     "aliases": [
+      "P2A",
+      "T2A",
+      "2A"
+     ]
+    },
+    {
+     "answer": "Kozak sequence",
+     "tier": "low",
+     "aliases": [
+      "Kozak"
+     ]
+    },
+    {
+     "answer": "Intron",
+     "tier": "low",
+     "aliases": [
+      "chimeric intron",
+      "SV40 intron"
+     ]
+    },
+    {
+     "answer": "RSV promoter",
+     "tier": "low",
+     "aliases": [
+      "RSV",
+      "Rous sarcoma virus promoter"
+     ]
+    },
+    {
+     "answer": "Origin of replication",
+     "tier": "low",
+     "aliases": [
+      "ori",
+      "pUC ori",
+      "SV40 ori"
+     ]
+    },
+    {
+     "answer": "Primer binding site",
+     "tier": "low",
+     "aliases": [
+      "PBS"
+     ]
+    },
+    {
+     "answer": "AAP",
+     "tier": "off",
+     "aliases": [
+      "assembly-activating protein"
+     ]
+    },
+    {
+     "answer": "MAAP",
+     "tier": "off",
+     "aliases": [
+      "membrane-associated accessory protein"
+     ]
+    },
+    {
+     "answer": "Terminal resolution site",
+     "tier": "off",
+     "aliases": [
+      "trs"
+     ]
+    },
+    {
+     "answer": "Polypurine tract",
+     "tier": "off",
+     "aliases": [
+      "PPT",
+      "3' PPT"
+     ]
+    },
+    {
+     "answer": "HIV accessory gene",
+     "tier": "off",
+     "aliases": [
+      "Vpr",
+      "Nef",
+      "Vif",
+      "Vpu",
+      "accessory genes"
+     ]
+    }
+   ],
+   "reject": [
+    "tac promoter",
+    "Ref",
+    "Tet"
+   ]
+  }
+ ]
+}

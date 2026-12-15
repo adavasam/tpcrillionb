@@ -12,6 +12,8 @@ list gets rejected, which is the worst thing this game can do to an expert, so l
 - If the natural set is open or huge, narrow it until you can list everything a student might type
   (a class, a letter, a target, a decade, a property), or list it exhaustively (60+ answers is fine).
 - Has at least 8 answers, and all five tiers are used.
+- Can be answered from memory. Never ask for "an item in Table 1 of" a paper or "listed in" a database;
+  sources go in `sources`. A broad set with a long, checked list beats a tiny provable one.
 - Is unambiguous. State the convention when it matters ("one of the 20 standard amino acids",
   "human", "FDA-approved by the end of 2025").
 - Any set that grows over time carries a cutoff date, no later than the end of 2025.

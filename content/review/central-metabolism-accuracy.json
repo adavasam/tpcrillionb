@@ -1,0 +1,460 @@
+{
+ "changes": [
+  {
+   "id": "central-metabolism-01",
+   "what": "Phosphoglycerate mutase: removed alias(es) PGM",
+   "why": "PGM is the standard gene symbol for phosphoglucomutase (PGM1), a different enzyme that this prompt rejects.",
+   "source": "UniProtKB P36871 PGM1, phosphoglucomutase-1, https://rest.uniprot.org/uniprotkb/P36871.txt"
+  },
+  {
+   "id": "central-metabolism-02",
+   "what": "Sources: now Wikipedia, Hans Adolf Krebs (rejection by Nature on 14 June 1937, publication in Enzymologia), https://en.wikipedia.org/wiki/Hans_Adolf_Krebs | General knowledge: the citric acid cycle, taught in every biochemistry course",
+   "why": "The note's claim about Nature rejecting the 1937 letter was carried only by a \"widely told\" general-knowledge line; opened a source that states it.",
+   "source": "https://en.wikipedia.org/wiki/Hans_Adolf_Krebs"
+  },
+  {
+   "id": "central-metabolism-03",
+   "what": "Isovalerate: removed alias(es) isobutyrate, isobutyric acid, 2-methylpropanoic acid, branched-chain fatty acids, BCFA",
+   "why": "Isobutyrate is a different acid (C4, from valine) and \"branched-chain fatty acids\" names a class, not isovalerate.",
+   "source": "General knowledge: isovalerate is 3-methylbutanoate, isobutyrate is 2-methylpropanoate"
+  },
+  {
+   "id": "central-metabolism-03",
+   "what": "Added answer \"Isobutyrate\" (off)",
+   "why": "Kept as its own answer so the branched short-chain acid of valine fermentation, previously credited through a wrong alias, is still accepted.",
+   "source": "General knowledge: Stickland/branched-chain amino acid fermentation yields isobutyrate from valine"
+  },
+  {
+   "id": "central-metabolism-03",
+   "what": "p-Cresol: removed alias(es) cresol",
+   "why": "Bare \"cresol\" also means the o- and m- isomers, which are not the fermentation product.",
+   "source": "General knowledge: cresol has three isomers"
+  },
+  {
+   "id": "central-metabolism-04",
+   "what": "Mitochondrial fatty acid synthesis: removed alias(es) fatty acid synthesis, fatty acid biosynthesis",
+   "why": "Unqualified fatty acid synthesis is the cytosolic FASN pathway, which is not the mitochondrial mtFAS pathway.",
+   "source": "UniProtKB P49327 FASN, cytoplasm, https://rest.uniprot.org/uniprotkb/P49327.txt"
+  },
+  {
+   "id": "central-metabolism-04",
+   "what": "Pyrimidine synthesis: removed alias(es) nucleotide synthesis",
+   "why": "Nucleotide synthesis also covers purine synthesis, which is cytosolic; only the pyrimidine route has a mitochondrial step (DHODH).",
+   "source": "UniProtKB Q02127 DHODH, mitochondrial inner membrane, https://rest.uniprot.org/uniprotkb/Q02127.txt"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "NADH: removed alias(es) NAD(P)H",
+   "why": "The matcher strips punctuation, so \"NAD(P)H\" becomes NADPH and would score NADPH as NADH; NADPH is a biosynthetic reductant, not a fuel spent for ATP.",
+   "source": "site/js/rules.mjs normalize()"
+  },
+  {
+   "id": "central-metabolism-07",
+   "what": "Deleted answer \"Resistin\"",
+   "why": "Human resistin comes from monocytes rather than adipocytes and its effect on human blood glucose is disputed, so it fails a strict reading.",
+   "source": "General knowledge: human resistin biology is contested; could not confirm a settled glucose-raising or glucose-lowering role"
+  },
+  {
+   "id": "central-metabolism-07",
+   "what": "Sources: now General knowledge: hormonal control of blood glucose, taught in physiology and endocrinology courses | Wikipedia, Asprosin (fasting-induced, stimulates hepatic glucose release), https://en.wikipedia.org/wiki/Asprosin | Wikipedia, Insulin-like growth factor 2 (tumour IGF-2 excess causes hypoglycaemia, Doege-Potter syndrome), https://en.wikipedia.org/wiki/Insulin-like_growth_factor_2",
+   "why": "The two rarest answers were not textbook material; opened sources that show each one moves blood glucose.",
+   "source": "https://en.wikipedia.org/wiki/Asprosin"
+  },
+  {
+   "id": "central-metabolism-12",
+   "what": "Deleted answer \"Harden\"",
+   "why": "The only Harden eponym is the Harden-Young ester, a compound (fructose 1,6-bisphosphate), not a pathway, cycle, shunt, reaction or effect.",
+   "source": "Wikipedia, Arthur Harden, https://en.wikipedia.org/wiki/Arthur_Harden"
+  },
+  {
+   "id": "central-metabolism-12",
+   "what": "Deleted answer \"Young\"",
+   "why": "Same: \"Harden-Young ester\" names a molecule, so Young fails the prompt.",
+   "source": "Wikipedia, Arthur Harden, https://en.wikipedia.org/wiki/Arthur_Harden"
+  },
+  {
+   "id": "central-metabolism-12",
+   "what": "Sources: now General knowledge: eponymous pathways, cycles and effects in biochemistry texts and reviews | Europe PMC, literature using the term \"Custers effect\", https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Custers%20effect%22&format=json | Europe PMC, literature using the term \"Weimberg pathway\", https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Weimberg%20pathway%22&format=json | Wikipedia, Arthur Harden, https://en.wikipedia.org/wiki/Arthur_Harden",
+   "why": "Two of the rarest surnames rested on an unchecked general-knowledge line; opened literature confirming Custers and Weimberg and the page that disproves Harden and Young.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "central-metabolism-13",
+   "what": "Glyceraldehyde-3-phosphate: removed alias(es) triose phosphate",
+   "why": "\"Triose phosphate\" equally names dihydroxyacetone phosphate, which this prompt rejects.",
+   "source": "General knowledge: the triose phosphates are G3P and DHAP"
+  },
+  {
+   "id": "central-metabolism-14",
+   "what": "Deleted answer \"Acetyldihydrolipoamide\"",
+   "why": "The E2 transacetylase reaction runs the other way in cells: acetyl-dihydrolipoamide is the source of acetyl-CoA, not a product made from it.",
+   "source": "UniProtKB P10515 DLAT, PhysiologicalDirection=right-to-left for this reaction, https://rest.uniprot.org/uniprotkb/P10515.txt"
+  },
+  {
+   "id": "central-metabolism-14",
+   "what": "Deleted answer \"2-Amino-3-ketobutyrate\"",
+   "why": "GCAT runs in the threonine-degrading direction in humans, making glycine and acetyl-CoA, so 2-amino-3-ketobutyrate is a substrate rather than a product.",
+   "source": "UniProtKB O75600 GCAT, PhysiologicalDirection=right-to-left for this reaction, https://rest.uniprot.org/uniprotkb/O75600.txt"
+  },
+  {
+   "id": "central-metabolism-14",
+   "what": "N-acetylglucosamine-6-phosphate: removed alias(es) GlcNAc, N-acetylglucosamine",
+   "why": "GNPNAT1 makes the 6-phosphate; free N-acetylglucosamine is a different molecule and is not made from acetyl-CoA.",
+   "source": "UniProtKB Q96EK6 GNPNAT1 catalytic activity, https://rest.uniprot.org/uniprotkb/Q96EK6.txt"
+  },
+  {
+   "id": "central-metabolism-15",
+   "what": "MODY: removed alias(es) neonatal diabetes, monogenic diabetes",
+   "why": "Neonatal diabetes is a different disease and \"monogenic diabetes\" is the umbrella class that contains both.",
+   "source": "General knowledge: MODY and neonatal diabetes are distinct monogenic diabetes syndromes"
+  },
+  {
+   "id": "central-metabolism-15",
+   "what": "Von Gierke disease: removed alias(es) glycogen storage disease, GSD",
+   "why": "The bare family name covers Pompe, McArdle, Cori, Andersen, Hers and Tarui, which are separate answers in this prompt.",
+   "source": "AUTHORING.md alias rule: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "central-metabolism-16",
+   "what": "3-Phosphoglycerate: removed alias(es) phosphoglycerate, PGA",
+   "why": "2-Phosphoglycerate is a separate answer in this prompt, so the unnumbered forms are ambiguous.",
+   "source": "AUTHORING.md alias rule: ambiguous abbreviations go on neither answer"
+  },
+  {
+   "id": "central-metabolism-17",
+   "what": "Deleted answer \"HMG-CoA cycle\"",
+   "why": "Could not confirm \"HMG-CoA cycle\" as an established name; the route is normally called ketogenesis, and \"Lynen cycle\" is used for the beta-oxidation spiral as well.",
+   "source": "Searched the literature for \"HMG-CoA cycle\" as a named cycle and found only linear ketogenesis descriptions"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "Reworded prompt from \"Name a molecule or cofactor that carries electrons somewhere between glucose and oxygen in human respiration\" to \"Name an electron carrier of human respiration: a cofactor, metal center, carrier protein or complex between glucose and oxygen\"",
+   "why": "The old wording (\"a molecule or cofactor that carries electrons somewhere between glucose and oxygen\") also admitted every oxidisable metabolite, so succinate, isocitrate and lactate would have been correct but rejected.",
+   "source": "AUTHORING.md: narrow an open set until membership is settled"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "Deleted answer \"Malate\"",
+   "why": "A shuttle metabolite, not a cofactor or carrier protein; under the old wording it opened the set to every dehydrogenase substrate.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "Deleted answer \"Glycerol-3-phosphate\"",
+   "why": "Same: a shuttle metabolite rather than an electron-carrying cofactor or protein.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "Heme a3: tier low -> off",
+   "why": "Replaces an emptied \"off\" tier after the two shuttle metabolites were dropped; the terminal heme is rarely typed.",
+   "source": "Re-tiering only"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "Dihydrolipoyl dehydrogenase: tier low -> off",
+   "why": "Same: the E3 flavoprotein is a true gem answer.",
+   "source": "Re-tiering only"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "Heme: removed alias(es) iron",
+   "why": "Iron is an element, and iron also sits in the separate iron-sulfur cluster answer.",
+   "source": "AUTHORING.md alias rule"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "Cytochrome c: removed alias(es) cytochrome",
+   "why": "Cytochrome b and cytochrome c1 are separate answers, so the bare word is ambiguous.",
+   "source": "AUTHORING.md alias rule"
+  },
+  {
+   "id": "central-metabolism-19",
+   "what": "FADH2: removed alias(es) flavin, flavins",
+   "why": "FMN is a separate answer and is also a flavin.",
+   "source": "AUTHORING.md alias rule"
+  },
+  {
+   "id": "central-metabolism-20",
+   "what": "Reworded prompt from \"Name a human metabolite whose name traces back to a plant, animal, food, body part or body fluid\" to \"Name a human metabolite whose name traces back to a plant, animal, food, body part, body fluid or natural material\"",
+   "why": "Succinate (Latin succinum, amber), serine (silk) and lanosterol (wool) trace to natural materials, which the old category list did not cover.",
+   "source": "Wiktionary, serine (from Latin sericus, silken; first isolated from silk protein), https://en.wiktionary.org/wiki/serine"
+  },
+  {
+   "id": "central-metabolism-20",
+   "what": "Deleted answer \"Leukotriene\"",
+   "why": "Named after leukocytes plus its three conjugated double bonds; a white blood cell is not a plant, animal, food, body part, body fluid or material.",
+   "source": "General knowledge: leukotriene = leukocyte + triene"
+  },
+  {
+   "id": "central-metabolism-20",
+   "what": "Deleted answer \"Estradiol\"",
+   "why": "The chain runs estradiol -> estrogen -> oestrus -> Greek oistros (gadfly, frenzy), which is a behavioural state, far too indirect to be settled.",
+   "source": "General knowledge: oestrus etymology"
+  },
+  {
+   "id": "central-metabolism-22",
+   "what": "Deleted answer \"MTHFD2\"",
+   "why": "MTHFD2 is the NAD+-dependent methylenetetrahydrofolate dehydrogenase; UniProt annotates only NAD+ for it, and it is absent from the human NADPH reaction set.",
+   "source": "UniProtKB P13995 MTHFD2 catalytic activity (NAD+), https://rest.uniprot.org/uniprotkb/P13995.txt"
+  },
+  {
+   "id": "central-metabolism-22",
+   "what": "reject: added MTHFD2",
+   "why": "Close in spelling to MTHFD1 and MTHFD2L, which are accepted, so it must never be auto-corrected into them.",
+   "source": "UniProtKB P13995"
+  },
+  {
+   "id": "central-metabolism-22",
+   "what": "ALDH3A1: removed alias(es) aldehyde dehydrogenase, ALDH",
+   "why": "Unqualified ALDH means ALDH2 to most players, which is NAD+-dependent and makes no NADPH.",
+   "source": "UniProtKB P05091 ALDH2 catalytic activity (NAD+), https://rest.uniprot.org/uniprotkb/P05091.txt"
+  },
+  {
+   "id": "central-metabolism-23",
+   "what": "Cytochrome c oxidase subunit 1: removed alias(es) cytochrome c oxidase, complex IV, cytochrome oxidase, COX",
+   "why": "Complex IV has fourteen subunits and eleven are nuclear-encoded, so the complex is not a protein encoded by mitochondrial DNA.",
+   "source": "UniProtKB, reviewed human mitochondrion-encoded proteins (13 proteins), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(organelle:mitochondrion)&format=tsv"
+  },
+  {
+   "id": "central-metabolism-23",
+   "what": "ND1: removed alias(es) NADH dehydrogenase, complex I",
+   "why": "Complex I has 45 subunits, of which only seven are mitochondrially encoded.",
+   "source": "UniProtKB, reviewed human mitochondrion-encoded proteins, same query as above"
+  },
+  {
+   "id": "central-metabolism-23",
+   "what": "ATP6: removed alias(es) ATP synthase",
+   "why": "Only subunits a (ATP6) and 8 (ATP8) of ATP synthase are mitochondrially encoded; the rest are nuclear.",
+   "source": "UniProtKB, reviewed human ATP5* subunits are all nuclear, https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(gene:ATP5*)&format=tsv"
+  },
+  {
+   "id": "central-metabolism-26",
+   "what": "Deleted answer \"AIR carboxylase\"",
+   "why": "In humans PAICS carboxylates AIR during purine synthesis, consuming CO2; calling it a CO2 releaser reverses its physiological direction.",
+   "source": "UniProtKB P22234 PAICS, the decarboxylation is annotated PhysiologicalDirection=right-to-left, i.e. the enzyme carboxylates, https://rest.uniprot.org/uniprotkb/P22234.txt"
+  },
+  {
+   "id": "central-metabolism-27",
+   "what": "1,3-Bisphosphoglycerate: removed alias(es) bisphosphoglycerate",
+   "why": "2,3-bisphosphoglycerate is in this prompt's reject list and is not a high-energy compound of this class.",
+   "source": "Florida State University MCB4403 free energy table (G-1-P -21.0 kJ vs 1,3-DPGA -49.6 kJ), https://www.bio.fsu.edu/~reeves/MCB4403/SpecialTopics-Web/FreeEnergy.tbl.doc"
+  },
+  {
+   "id": "central-metabolism-29",
+   "what": "Reworded prompt from \"Name a subunit or named part of the human ATP synthase\" to \"Name a subunit, named part or bound regulator of the human ATP synthase\"",
+   "why": "IF1 binds and inhibits F1 but is not a subunit of the enzyme, so the old wording made a listed answer arguable.",
+   "source": "UniProtKB Q9UII2 ATP5IF1, ATPase inhibitor, mitochondrial, https://rest.uniprot.org/uniprotkb/Q9UII2.txt"
+  },
+  {
+   "id": "central-metabolism-29",
+   "what": "Beta subunit: removed alias(es) catalytic site, active site",
+   "why": "The catalytic sites lie at alpha/beta interfaces and are not a name for the beta subunit.",
+   "source": "General knowledge: F1 nucleotide sites sit at alpha/beta interfaces"
+  },
+  {
+   "id": "central-metabolism-28",
+   "what": "Sources: now Wikipedia, Anaerobic respiration (table of electron acceptors), https://en.wikipedia.org/wiki/Anaerobic_respiration | Review of dissimilatory reduction of extracellular electron acceptors, 2012, https://pmc.ncbi.nlm.nih.gov/articles/PMC3273014 | Bacillus beveridgei, an isolate that respires oxyanions of tellurium, selenium and arsenic (abstract), https://doi.org/10.1007/s00792-009-0257-z | Wikipedia, Acetobacterium (A. woodii uses caffeate as an electron acceptor, coupled to a sodium gradient), https://en.wikipedia.org/wiki/Acetobacterium",
+   "why": "The cited Wikipedia and PMC sources (both opened) cover iron, manganese, uranium, chromium, humic substances/AQDS, electrodes, graphene oxide, iodate, cobalt and (per)chlorate but not caffeate; opened a source for that answer.",
+   "source": "https://en.wikipedia.org/wiki/Acetobacterium"
+  },
+  {
+   "id": "central-metabolism-03",
+   "what": "reject: added cresol",
+   "why": "After the alias was removed, the matcher still typo-corrected \"cresol\" into p-cresol, so it has to be blocked explicitly.",
+   "source": "site/js/rules.mjs matchAnswer(), one edit allowed on 6-11 character keys"
+  },
+  {
+   "id": "central-metabolism-23",
+   "what": "reject: added cytochrome c oxidase, cytochrome oxidase",
+   "why": "Both still typo-corrected into \"Cytochrome c oxidase subunit 1\" after the aliases were removed; the whole complex is not mtDNA-encoded.",
+   "source": "site/js/rules.mjs matchAnswer()"
+  },
+  {
+   "id": "central-metabolism-27",
+   "what": "Phosphocreatine: removed alias(es) CP",
+   "why": "Carbamoyl phosphate, abbreviated CP, is an answer in this same prompt.",
+   "source": "AUTHORING.md alias rule: ambiguous abbreviations go on neither answer"
+  },
+  {
+   "id": "central-metabolism-16",
+   "what": "Dihydroxyacetone: removed alias(es) DHA",
+   "why": "DHA means docosahexaenoic acid (22 carbons) to most chemical biologists, and also dehydroascorbate.",
+   "source": "General knowledge: DHA is the standard abbreviation for docosahexaenoic acid"
+  },
+  {
+   "id": "central-metabolism-17",
+   "what": "Water-water cycle: removed alias(es) Mehler reaction",
+   "why": "The Mehler reaction is the single photoreduction of O2 to superoxide, one step of the water-water cycle rather than the cycle.",
+   "source": "General knowledge: Mehler reaction vs the water-water (Asada-Halliwell-Foyer) cycle"
+  },
+  {
+   "id": "central-metabolism-12",
+   "what": "Deleted answer \"Felig\"",
+   "why": "The glucose-alanine cycle is normally called the Cahill cycle (already an answer here); no source using \"Felig cycle\" as its usual name turned up.",
+   "source": "Searched the literature and reference pages for \"Felig cycle\"; only Cahill is used as the eponym"
+  },
+  {
+   "id": "central-metabolism-14",
+   "what": "Sources: now UniProtKB, reviewed human enzymes with acetyl-CoA in their annotated reactions (CHEBI:57288), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(chebi:57288)&format=tsv&fields=gene_primary,cc_catalytic_activity | Wikipedia, Coenzyme A (named by Fritz Lipmann in 1946 for \"activation of acetate\"), https://en.wikipedia.org/wiki/Coenzyme_A",
+   "why": "The note about Lipmann and the meaning of the A had no opened source.",
+   "source": "https://en.wikipedia.org/wiki/Coenzyme_A"
+  },
+  {
+   "id": "central-metabolism-21",
+   "what": "Sources: now Rhea, reactions of pyruvate (CHEBI:15361), https://www.rhea-db.org/rhea?query=chebi:15361 | ExPASy ENZYME database, enzyme.dat, https://ftp.expasy.org/databases/enzyme/enzyme.dat | Wikipedia, Pyruvate formate lyase (Gly734 glycyl radical; the enzyme is shut off by molecular oxygen), https://en.wikipedia.org/wiki/Pyruvate_formate_lyase",
+   "why": "The note about the glycine radical and oxygen sensitivity had no opened source.",
+   "source": "https://en.wikipedia.org/wiki/Pyruvate_formate_lyase"
+  },
+  {
+   "id": "central-metabolism-22",
+   "what": "Sources: now UniProtKB, reviewed human enzymes with NADPH in their annotated reactions (CHEBI:57783), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(chebi:57783)&format=tsv&fields=gene_primary,cc_catalytic_activity | Europe PMC record for Fan et al. 2014, Quantitative flux analysis reveals folate-dependent NADPH production, Nature 510:298, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22folate-dependent+NADPH+production%22&format=json",
+   "why": "Replaced the Europe PMC query the writer cited with the title query that actually returns the paper behind the note.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "central-metabolism-26",
+   "what": "Sources: now UniProtKB, reviewed human enzymes with CO2 in their annotated reactions (CHEBI:16526), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(chebi:16526)&format=tsv&fields=gene_primary,cc_catalytic_activity | Wikipedia, Orotidine 5'-phosphate decarboxylase (uncatalysed half-life of 78 million years), https://en.wikipedia.org/wiki/Orotidine_5%27-phosphate_decarboxylase",
+   "why": "The note's 78-million-year figure rested on a Europe PMC query that no longer returns an abstract; opened a source that states the number.",
+   "source": "https://en.wikipedia.org/wiki/Orotidine_5%27-phosphate_decarboxylase"
+  },
+  {
+   "id": "central-metabolism-28",
+   "what": "Sources: now Wikipedia, Anaerobic respiration (table of electron acceptors), https://en.wikipedia.org/wiki/Anaerobic_respiration | Review of dissimilatory reduction of extracellular electron acceptors, 2012, https://pmc.ncbi.nlm.nih.gov/articles/PMC3273014 | Bacillus beveridgei, an isolate that respires oxyanions of tellurium, selenium and arsenic (abstract), https://doi.org/10.1007/s00792-009-0257-z | Wikipedia, Acetobacterium (A. woodii uses caffeate as an electron acceptor, coupled to a sodium gradient), https://en.wikipedia.org/wiki/Acetobacterium | Wikipedia, Bacterial nanowires (Geobacter nanowires are stacked cytochromes OmcS/OmcE/OmcZ with a seamless heme array, used to reduce Fe(III) oxides and electrodes), https://en.wikipedia.org/wiki/Bacterial_nanowires",
+   "why": "The note about heme-stacked filaments post-dates the 2012 review that was cited for it.",
+   "source": "https://en.wikipedia.org/wiki/Bacterial_nanowires"
+  },
+  {
+   "id": "central-metabolism-12",
+   "what": "Sources: now General knowledge: eponymous pathways, cycles and effects in biochemistry texts and reviews | Europe PMC, literature using the term \"Custers effect\", https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Custers%20effect%22&format=json | Europe PMC, literature using the term \"Weimberg pathway\", https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Weimberg%20pathway%22&format=json | Wikipedia, Arthur Harden, https://en.wikipedia.org/wiki/Arthur_Harden | University of Edinburgh BS2003 lipid metabolism chapter, section 9.7 (\"The Lynen cycle describes the formation of acetoacetate from two molecules of acetyl-CoA\"), https://bookdown.org/jcog196013/BS2003/lipid-metabolism.html",
+   "why": "Kept Lynen on the strength of a course text that uses \"Lynen cycle\" as a pathway name.",
+   "source": "https://bookdown.org/jcog196013/BS2003/lipid-metabolism.html"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Reworded prompt from \"Name a molecule or energy store that the human body can burn or spend to make ATP\" to \"Name a fuel or energy store that human tissues can burn or spend to make ATP: a food, a body store or a fuel in the blood\"",
+   "why": "The old wording (\"a molecule or energy store\") also covered every glycolytic and TCA intermediate and every redox cofactor, so fructose-6-phosphate, isocitrate or NADPH would have been as correct as the listed ones but rejected.",
+   "source": "AUTHORING.md: narrow an open set until membership is settled"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"ADP\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"GTP\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"NADH\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"FADH2\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Acetyl-CoA\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Citrate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Succinate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Malate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Alpha-ketoglutarate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Fumarate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Oxaloacetate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Phosphoenolpyruvate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"1,3-Bisphosphoglycerate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Glucose-6-phosphate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Glucose-1-phosphate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Fructose-1,6-bisphosphate\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Deleted answer \"Succinyl-CoA\"",
+   "why": "An intracellular pathway intermediate or redox/nucleotide cofactor, not a food, a body store or a fuel carried in blood; these were what made the old set impossible to list.",
+   "source": "Removed with the reword above"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Propionate: tier off -> low",
+   "why": "Keeps the \"off\" tier within the quarter-of-answers limit after the deletions.",
+   "source": "Re-tiering only"
+  },
+  {
+   "id": "central-metabolism-06",
+   "what": "Sorbitol: tier off -> low",
+   "why": "Same.",
+   "source": "Re-tiering only"
+  },
+  {
+   "id": "central-metabolism-17",
+   "what": "Deleted answer \"CETCH cycle\"",
+   "why": "The CETCH cycle was designed and run in vitro from purified enzymes; no organism is known to use it, so it is not a metabolic cycle under a strict reading. Could not open a source to confirm either way.",
+   "source": "Unconfirmable in this session: Wikipedia has no article and Europe PMC was unreachable"
+  }
+ ]
+}

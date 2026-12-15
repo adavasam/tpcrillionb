@@ -27,7 +27,6 @@
       "hydroxyketone",
       "Ketone group",
       "keto group",
-      "ketos",
       "alkanone group",
       "methyl ketone group",
       "aryl ketone group"
@@ -110,8 +109,7 @@
       "carbonyl group",
       "C=O",
       "oxo",
-      "oxo group",
-      "oxos"
+      "oxo group"
      ]
     },
     {
@@ -219,7 +217,6 @@
       "alkanoyl",
       "benzoyl",
       "acetyl group",
-      "acyls",
       "alkanoyl group",
       "benzoyl group"
      ]
@@ -314,11 +311,9 @@
      "aliases": [
       "acrylate ester",
       "acrylic ester",
-      "methacrylate",
       "Acrylate group",
       "acrylate ester group",
-      "acrylic ester group",
-      "methacrylate group"
+      "acrylic ester group"
      ]
     },
     {
@@ -428,9 +423,7 @@
      "answer": "Semicarbazone",
      "tier": "low",
      "aliases": [
-      "semicarbazide",
-      "Semicarbazone group",
-      "semicarbazide group"
+      "Semicarbazone group"
      ]
     },
     {
@@ -585,9 +578,7 @@
      "answer": "Glyoxal",
      "tier": "off",
      "aliases": [
-      "glyoxylate",
-      "Glyoxal group",
-      "glyoxylate group"
+      "Glyoxal group"
      ]
     },
     {
@@ -607,6 +598,21 @@
       "Carbazate group",
       "carbazic ester group"
      ]
+    },
+    {
+     "answer": "Semicarbazide",
+     "tier": "low"
+    },
+    {
+     "answer": "Glyoxylate",
+     "tier": "off",
+     "aliases": [
+      "glyoxylic acid"
+     ]
+    },
+    {
+     "answer": "Methacrylate",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -908,10 +914,11 @@
    "text": "Name a nitrogen-containing ring or ring system whose name starts with P",
    "difficulty": "easy",
    "family": "nitrogen-rings",
-   "note": "Pyridine was isolated from bone oil by Thomas Anderson in 1849, and its smell is one that few chemists forget.",
+   "note": "Thomas Anderson found pyridine in bone oil around 1850 and named it after the Greek word for fire, because it burns so easily.",
    "sources": [
     "IUPAC Blue Book 2013, chapter P-2, Tables 2.2, 2.3 and 2.8 (retained heterocycle names), https://iupac.qmul.ac.uk/BlueBook/P2.html",
-    "General knowledge: heterocycle names and the history of pyridine, heterocyclic chemistry courses"
+    "General knowledge: heterocycle names and the history of pyridine, heterocyclic chemistry courses",
+    "Pyridine, history section, https://en.wikipedia.org/wiki/Pyridine"
    ],
    "answers": [
     {
@@ -1073,10 +1080,7 @@
     },
     {
      "answer": "Piperazinone",
-     "tier": "low",
-     "aliases": [
-      "ketopiperazine"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Pyridazinone",
@@ -1129,17 +1133,11 @@
     },
     {
      "answer": "Piperazinedione",
-     "tier": "low",
-     "aliases": [
-      "diketopiperazine ring"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Pyrazolidinone",
-     "tier": "low",
-     "aliases": [
-      "pyrazolidinedione"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Pyridothiazine",
@@ -1195,6 +1193,10 @@
     {
      "answer": "Pyridopyrazine",
      "tier": "off"
+    },
+    {
+     "answer": "Pyrazolidinedione",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1489,12 +1491,10 @@
       "3-butenyl",
       "but-3-enyl",
       "butenyl",
-      "1-butenyl",
       "Homoallyl group",
       "3-butenyl group",
       "but-3-enyl group",
-      "butenyl group",
-      "1-butenyl group"
+      "butenyl group"
      ]
     },
     {
@@ -1512,21 +1512,16 @@
      "answer": "Propylene",
      "tier": "low",
      "aliases": [
-      "trimethylene",
-      "propane-1,3-diyl",
       "Propylene group",
-      "trimethylene group",
-      "propane-1,3-diyl group"
+      "propane-1,2-diyl"
      ]
     },
     {
      "answer": "Methine",
      "tier": "low",
      "aliases": [
-      "methylidyne",
       "CH",
-      "Methine group",
-      "methylidyne group"
+      "Methine group"
      ]
     },
     {
@@ -1620,11 +1615,9 @@
      "aliases": [
       "but-2-ynyl",
       "2-butynyl",
-      "1-butynyl",
       "Butynyl group",
       "but-2-ynyl group",
-      "2-butynyl group",
-      "1-butynyl group"
+      "2-butynyl group"
      ]
     },
     {
@@ -1666,6 +1659,33 @@
       "butylene group",
       "butane-1,4-diyl group"
      ]
+    },
+    {
+     "answer": "1-Butenyl",
+     "tier": "low",
+     "aliases": [
+      "but-1-enyl",
+      "but-1-en-1-yl"
+     ]
+    },
+    {
+     "answer": "Trimethylene",
+     "tier": "low",
+     "aliases": [
+      "propane-1,3-diyl"
+     ]
+    },
+    {
+     "answer": "1-Butynyl",
+     "tier": "low",
+     "aliases": [
+      "but-1-ynyl",
+      "but-1-yn-1-yl"
+     ]
+    },
+    {
+     "answer": "Methylidyne",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -2134,7 +2154,8 @@
    "family": "substituted-benzenes",
    "note": "Aniline takes its name from anil, an old name for the indigo plant: it was first made by breaking down indigo.",
    "sources": [
-    "General knowledge: common names of monosubstituted benzenes and the history of aniline, introductory organic chemistry"
+    "PubChem structure records checked for each compound, https://pubchem.ncbi.nlm.nih.gov/",
+    "Aniline, name and history, https://en.wikipedia.org/wiki/Aniline"
    ],
    "answers": [
     {
@@ -2405,9 +2426,7 @@
      "tier": "low",
      "aliases": [
       "PhMgBr",
-      "phenyl Grignard",
-      "phenylmagnesium chloride",
-      "phenylmagnesium iodide"
+      "phenyl Grignard"
      ]
     },
     {
@@ -2667,6 +2686,20 @@
     {
      "answer": "Phenyl thiocyanate",
      "tier": "off"
+    },
+    {
+     "answer": "Phenylmagnesium chloride",
+     "tier": "low",
+     "aliases": [
+      "PhMgCl"
+     ]
+    },
+    {
+     "answer": "Phenylmagnesium iodide",
+     "tier": "low",
+     "aliases": [
+      "PhMgI"
+     ]
     }
    ],
    "reject": [
@@ -2825,8 +2858,7 @@
      "answer": "Atropisomer",
      "tier": "mid",
      "aliases": [
-      "atropisomerism",
-      "axial isomer"
+      "atropisomerism"
      ]
     },
     {
@@ -3028,7 +3060,9 @@
    "note": "E and Z come from the German words entgegen (opposite) and zusammen (together).",
    "sources": [
     "IUPAC Blue Book 2013, chapter P-9, P-91.2.1 (recommended stereodescriptors), https://iupac.qmul.ac.uk/BlueBook/P9.html",
-    "Descriptor (chemistry), https://en.wikipedia.org/wiki/Descriptor_(chemistry)"
+    "Descriptor (chemistry), https://en.wikipedia.org/wiki/Descriptor_(chemistry)",
+    "IUPAC Nomenclature of Carbohydrates, 2-Carb-6 and 2-Carb-8 (configurational prefixes), https://iupac.qmul.ac.uk/2carb/06n07.html",
+    "IUPAC Nomenclature of Cyclitols (myo- and scyllo-), https://iupac.qmul.ac.uk/cyclitol/"
    ],
    "answers": [
     {
@@ -3101,8 +3135,7 @@
      "aliases": [
       "rac",
       "RS",
-      "DL",
-      "racemate"
+      "DL"
      ]
     },
     {
@@ -3201,11 +3234,17 @@
     },
     {
      "answer": "Ra",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "aR"
+     ]
     },
     {
      "answer": "Sa",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "aS"
+     ]
     },
     {
      "answer": "epi",
@@ -3288,12 +3327,24 @@
      "tier": "off"
     },
     {
-     "answer": "es",
-     "tier": "off"
+     "answer": "glycero",
+     "tier": "low"
     },
     {
-     "answer": "ar",
-     "tier": "off"
+     "answer": "talo",
+     "tier": "low"
+    },
+    {
+     "answer": "altro",
+     "tier": "low"
+    },
+    {
+     "answer": "gulo",
+     "tier": "low"
+    },
+    {
+     "answer": "ido",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -3431,8 +3482,7 @@
      "answer": "Twist",
      "tier": "low",
      "aliases": [
-      "twist conformation",
-      "half-twist"
+      "twist conformation"
      ]
     },
     {
@@ -3507,17 +3557,14 @@
     },
     {
      "answer": "Cone",
-     "tier": "off",
-     "aliases": [
-      "partial cone"
-     ]
+     "tier": "off"
     },
     {
      "answer": "Boat-boat",
      "tier": "off"
     },
     {
-     "answer": "Syn-pentane",
+     "answer": "Partial cone",
      "tier": "off"
     }
    ],
@@ -3532,7 +3579,7 @@
    "text": "Name an aromatic heterocycle that is a single five-membered ring",
    "difficulty": "medium",
    "family": "five-ring-heteroaromatics",
-   "note": "Put a single nitrogen in a five-membered aromatic ring and its lone pair joins the pi system, which is why pyrrole is such a weak base.",
+   "note": "Pyrrole is a very weak base because its nitrogen lone pair is part of the aromatic pi system; imidazole's second nitrogen keeps its lone pair free.",
    "sources": [
     "IUPAC Blue Book 2013, chapter P-2, Table 2.2 (retained names of heteromonocycles), https://iupac.qmul.ac.uk/BlueBook/P2.html",
     "Simple aromatic ring, https://en.wikipedia.org/wiki/Simple_aromatic_ring",
@@ -3774,13 +3821,15 @@
   },
   {
    "id": "functional-groups-11",
-   "text": "Name an organic acid with exactly two carboxylic acid (COOH) groups",
+   "text": "Name a small molecule with exactly two carboxylic acid (COOH) groups",
    "difficulty": "medium",
    "family": "dicarboxylic-acids",
    "note": "Suberic acid is named after suber, Latin for cork, because it was first made by treating cork with nitric acid.",
    "sources": [
     "Dicarboxylic acid, tables of saturated, unsaturated, substituted and aromatic acids, https://en.wikipedia.org/wiki/Dicarboxylic_acid",
-    "General knowledge: structures of common metabolites and drugs with two carboxylic acids, biochemistry and medicinal chemistry courses"
+    "PubChem structure records, COOH groups counted for each answer, https://pubchem.ncbi.nlm.nih.gov/",
+    "General knowledge: structures of common metabolites and drugs with two carboxylic acids, biochemistry and medicinal chemistry courses",
+    "Suberic acid, origin of the name, https://en.wikipedia.org/wiki/Suberic_acid"
    ],
    "answers": [
     {
@@ -4960,14 +5009,6 @@
      ]
     },
     {
-     "answer": "Stapled peptide",
-     "tier": "low"
-    },
-    {
-     "answer": "Cavitand",
-     "tier": "low"
-    },
-    {
      "answer": "Pyramidane",
      "tier": "low"
     },
@@ -5052,13 +5093,14 @@
   },
   {
    "id": "functional-groups-13",
-   "text": "Name a chemist whose name is on a rule, effect, projection, model or naming system for organic molecules",
+   "text": "Name a chemist whose name is on a rule, principle, effect, angle, projection, model or naming system for organic molecules",
    "difficulty": "medium",
    "family": "named-rules-models",
    "note": "Emil Fischer introduced his projections in 1891, so he could draw all the isomers of the sugars on flat paper.",
    "sources": [
     "General knowledge: named rules, projections and stereochemical models, organic chemistry courses from introductory to graduate level",
-    "IUPAC Blue Book 2013 (Hantzsch-Widman, von Baeyer and Cahn-Ingold-Prelog systems), https://iupac.qmul.ac.uk/BlueBook/P2.html"
+    "IUPAC Blue Book 2013 (Hantzsch-Widman, von Baeyer and Cahn-Ingold-Prelog systems), https://iupac.qmul.ac.uk/BlueBook/P2.html",
+    "Fischer projection (1891), https://en.wikipedia.org/wiki/Fischer_projection"
    ],
    "answers": [
     {
@@ -5344,8 +5386,7 @@
      "answer": "Dewar",
      "tier": "low",
      "aliases": [
-      "Michael Dewar",
-      "James Dewar"
+      "Michael Dewar"
      ]
     },
     {
@@ -5383,14 +5424,6 @@
      "tier": "low",
      "aliases": [
       "Arthur Walsh"
-     ]
-    },
-    {
-     "answer": "Winstein",
-     "tier": "low",
-     "aliases": [
-      "Saul Winstein",
-      "Grunwald-Winstein"
      ]
     },
     {
@@ -5559,8 +5592,9 @@
    "note": "The FDA's 1992 policy statement on stereoisomeric drugs pushed companies to study each mirror-image form on its own.",
    "sources": [
     "Chiral switch, tables of racemic drugs and their single enantiomers, https://en.wikipedia.org/wiki/Chiral_switch",
-    "Levomilnacipran, arformoterol, dexlansoprazole, armodafinil, eszopiclone and levoketoconazole articles, https://en.wikipedia.org/wiki/Armodafinil",
-    "General knowledge: single-isomer drugs and their racemates, medicinal chemistry courses"
+    "PubChem structure records, stereochemistry of each drug, https://pubchem.ncbi.nlm.nih.gov/",
+    "General knowledge: single-isomer drugs and their racemates, medicinal chemistry courses",
+    "Levocarnitine, over-the-counter DL mixture sold as vitamin Bt, https://myhealth.alberta.ca/health/medications/Pages/conditions.aspx?hwid=fdb9177"
    ],
    "answers": [
     {
@@ -5880,7 +5914,8 @@
    "sources": [
     "Functional group, table of sulfur groups, https://en.wikipedia.org/wiki/Functional_group",
     "Organosulfur chemistry, https://en.wikipedia.org/wiki/Organosulfur_chemistry",
-    "General knowledge: less common sulfur functional groups, organic and medicinal chemistry courses"
+    "General knowledge: less common sulfur functional groups, organic and medicinal chemistry courses",
+    "Thiol, origin of the word mercaptan, https://en.wikipedia.org/wiki/Thiol"
    ],
    "answers": [
     {
@@ -5948,8 +5983,7 @@
       "sulfa",
       "Sulfonamide group",
       "sulphonamide group",
-      "sulfa group",
-      "sulfas"
+      "sulfa group"
      ]
     },
     {
@@ -5983,8 +6017,7 @@
       "sulfo",
       "SO3H",
       "sulfonate group",
-      "sulfo group",
-      "sulfos"
+      "sulfo group"
      ]
     },
     {
@@ -6061,8 +6094,7 @@
       "Ts",
       "OTs",
       "Tosylate group",
-      "tosyl group",
-      "tosyls"
+      "tosyl group"
      ]
     },
     {
@@ -6075,7 +6107,6 @@
       "Triflate group",
       "trifluoromethanesulfonate group",
       "OTf group",
-      "OTfs",
       "triflyl group"
      ]
     },
@@ -6088,7 +6119,6 @@
       "OMs",
       "Mesylate group",
       "mesyl group",
-      "mesyls",
       "methanesulfonate group"
      ]
     },
@@ -6354,8 +6384,7 @@
      "aliases": [
       "nosyl",
       "Nosylate group",
-      "nosyl group",
-      "nosyls"
+      "nosyl group"
      ]
     },
     {
@@ -6523,9 +6552,7 @@
      "answer": "Thiosemicarbazone",
      "tier": "off",
      "aliases": [
-      "thiosemicarbazide",
-      "Thiosemicarbazone group",
-      "thiosemicarbazide group"
+      "Thiosemicarbazone group"
      ]
     },
     {
@@ -6557,6 +6584,10 @@
      "aliases": [
       "Thiuram group"
      ]
+    },
+    {
+     "answer": "Thiosemicarbazide",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6584,8 +6615,7 @@
      "tier": "well",
      "aliases": [
       "NO2",
-      "nitro group",
-      "Nitros"
+      "nitro group"
      ]
     },
     {
@@ -6595,7 +6625,6 @@
       "nitrile",
       "CN",
       "Cyano group",
-      "Cyanos",
       "nitrile group"
      ]
     },
@@ -6636,10 +6665,8 @@
       "methyl ketone",
       "Ketone group",
       "acyl group",
-      "acyls",
       "acetyl group",
-      "keto group",
-      "ketos"
+      "keto group"
      ]
     },
     {
@@ -6664,8 +6691,7 @@
       "Esters",
       "methyl ester group",
       "alkoxycarbonyl group",
-      "CO2Me group",
-      "CO2Mes"
+      "CO2Me group"
      ]
     },
     {
@@ -6677,7 +6703,6 @@
       "sulfonate",
       "sulphonic acid",
       "sulfo group",
-      "sulfos",
       "sulfonate group"
      ]
     },
@@ -6735,7 +6760,6 @@
       "Acyl chloride group",
       "acid chloride group",
       "COCl group",
-      "COCls",
       "acyl halide group"
      ]
     },
@@ -6754,7 +6778,6 @@
       "Sulfone group",
       "sulfonyl group",
       "mesyl group",
-      "mesyls",
       "alkylsulfonyl group",
       "trifluoromethylsulfonyl group"
      ]
@@ -6781,8 +6804,7 @@
      "aliases": [
       "SO2Cl",
       "Sulfonyl chloride group",
-      "SO2Cl group",
-      "SO2Cls"
+      "SO2Cl group"
      ]
     },
     {
@@ -6793,15 +6815,6 @@
       "trialkylphosphonium",
       "Phosphonium group",
       "trialkylphosphonium group"
-     ]
-    },
-    {
-     "answer": "Pyridinium",
-     "tier": "off",
-     "aliases": [
-      "N-pyridinium",
-      "Pyridinium group",
-      "N-pyridinium group"
      ]
     },
     {
@@ -6860,10 +6873,13 @@
    "text": "Name a group that medicinal chemists use to replace a carboxylic acid (a carboxylic acid bioisostere)",
    "difficulty": "medium",
    "family": "acid-bioisosteres",
-   "note": "Losartan's acidic tetrazole stands in for a carboxylic acid, and swapping the acid for it is what made the drug work well by mouth.",
+   "note": "Losartan carries a tetrazole where a carboxylic acid could sit: both groups lose a proton at blood pH and hold one negative charge.",
    "sources": [
     "Lassalas et al. 2016, Structure Property Relationships of Carboxylic Acid Isosteres, https://europepmc.org/article/PMC/PMC4833640",
-    "General knowledge: bioisosteres of carboxylic acids, medicinal chemistry courses"
+    "Ballatore et al. 2013, Carboxylic Acid (Bio)Isosteres in Drug Design, https://pmc.ncbi.nlm.nih.gov/articles/PMC3640829",
+    "Horgan and O'Sullivan 2022, Novel Carboxylic Acid Bioisosteres, https://cora.ucc.ie/bitstreams/1c9b2727-dfa9-43fc-8bd1-4a76b1bd0c02/download",
+    "Ronn et al. 2007 (acyl cyanamide), https://doi.org/10.1016/j.bmc.2007.03.089",
+    "Losartan, https://en.wikipedia.org/wiki/Losartan"
    ],
    "answers": [
     {
@@ -6945,23 +6961,7 @@
      "tier": "mid",
      "aliases": [
       "boronate",
-      "benzoxaborole",
-      "boronate group",
-      "benzoxaborole group"
-     ]
-    },
-    {
-     "answer": "Amide",
-     "tier": "mid",
-     "aliases": [
-      "carboxamide",
-      "primary amide",
-      "primary carboxamide",
-      "Amide group",
-      "Amides",
-      "carboxamide group",
-      "primary amide group",
-      "primary carboxamide group"
+      "boronate group"
      ]
     },
     {
@@ -7086,6 +7086,7 @@
      "answer": "Triazole",
      "tier": "low",
      "aliases": [
+      "hydroxytriazole",
       "1,2,4-triazole",
       "1,2,3-triazole",
       "Triazole group",
@@ -7169,7 +7170,7 @@
   },
   {
    "id": "functional-groups-18",
-   "text": "Name a drug with a carbon-nitrogen triple bond (a nitrile) in its structure, approved in any country by the end of 2025",
+   "text": "Name a drug with a carbon-nitrogen triple bond (a nitrile or cyanide), approved in any country by the end of 2025",
    "difficulty": "medium",
    "family": "nitrile-drugs",
    "note": "The nitriles in saxagliptin and nirmatrelvir are there to be attacked, so the drug forms a reversible covalent bond with its enzyme.",
@@ -7773,16 +7774,6 @@
      "aliases": [
       "cefacetrile"
      ]
-    },
-    {
-     "answer": "Enbucrilate",
-     "tier": "off",
-     "aliases": [
-      "butyl cyanoacrylate",
-      "n-butyl cyanoacrylate",
-      "Histoacryl",
-      "cyanoacrylate"
-     ]
     }
    ],
    "reject": [
@@ -8121,9 +8112,7 @@
      "answer": "SMANCS",
      "tier": "off",
      "aliases": [
-      "zinostatin stimalamer",
-      "neocarzinostatin",
-      "zinostatin"
+      "zinostatin stimalamer"
      ]
     },
     {
@@ -8155,7 +8144,8 @@
     "segesterone",
     "cyproterone",
     "nilotinib",
-    "finasteride"
+    "finasteride",
+    "neocarzinostatin"
    ]
   },
   {
@@ -8167,7 +8157,8 @@
    "sources": [
     "IUPAC Blue Book 2013, chapter P-2, Table 2.8 (retained names of fused heterocycles), https://iupac.qmul.ac.uk/BlueBook/P2.html",
     "Simple aromatic ring, https://en.wikipedia.org/wiki/Simple_aromatic_ring",
-    "General knowledge: fused bicyclic ring systems found in drugs, heterocyclic and medicinal chemistry courses"
+    "General knowledge: fused bicyclic ring systems found in drugs, heterocyclic and medicinal chemistry courses",
+    "Quinoline, history, https://en.wikipedia.org/wiki/Quinoline"
    ],
    "answers": [
     {
@@ -8720,12 +8711,12 @@
      ]
     },
     {
-     "answer": "1,3-Dithiane",
+     "answer": "Dithiane",
      "tier": "low",
      "aliases": [
-      "dithiane",
       "1,4-dithiane",
-      "1,2-dithiane"
+      "1,2-dithiane",
+      "1,3-dithiane"
      ]
     },
     {
@@ -9016,7 +9007,8 @@
     "Axial chirality, https://en.wikipedia.org/wiki/Axial_chirality",
     "Planar chirality, https://en.wikipedia.org/wiki/Planar_chirality",
     "Inherent chirality, https://en.wikipedia.org/wiki/Inherent_chirality",
-    "General knowledge: axial, planar, helical and heteroatom-centered chirality, graduate stereochemistry courses"
+    "General knowledge: axial, planar, helical and heteroatom-centered chirality, graduate stereochemistry courses",
+    "Troger's base, https://en.wikipedia.org/wiki/Tr%C3%B6ger%27s_base"
    ],
    "answers": [
     {
@@ -9130,7 +9122,6 @@
      "aliases": [
       "Ru(bpy)3",
       "tris(bipyridine)ruthenium",
-      "Ru(phen)3",
       "rubpy"
      ]
     },
@@ -9155,7 +9146,8 @@
       "cobalt complex",
       "iridium complex",
       "chiral metal complex",
-      "tris(bidentate) complex"
+      "tris(bidentate) complex",
+      "Ru(phen)3"
      ]
     },
     {
@@ -9416,7 +9408,8 @@
    "note": "Phenothiazine was sold as an insecticide and a worm treatment before its derivatives led to chlorpromazine, the first antipsychotic.",
    "sources": [
     "IUPAC Blue Book 2013, chapter P-2, Table 2.8 (retained names of fused heterocycles), https://iupac.qmul.ac.uk/BlueBook/P2.html",
-    "General knowledge: tricyclic ring systems of dyes and drugs, heterocyclic and medicinal chemistry courses"
+    "General knowledge: tricyclic ring systems of dyes and drugs, heterocyclic and medicinal chemistry courses",
+    "Phenothiazine, history, https://en.wikipedia.org/wiki/Phenothiazine"
    ],
    "answers": [
     {
@@ -9458,10 +9451,7 @@
     },
     {
      "answer": "Phenoxazine",
-     "tier": "mid",
-     "aliases": [
-      "phenoxazinone"
-     ]
+     "tier": "mid"
     },
     {
      "answer": "Phenazine",
@@ -9513,9 +9503,7 @@
      "answer": "Isoalloxazine",
      "tier": "mid",
      "aliases": [
-      "flavin",
-      "alloxazine",
-      "lumichrome"
+      "flavin"
      ]
     },
     {
@@ -9527,8 +9515,7 @@
      "tier": "low",
      "aliases": [
       "furocoumarin",
-      "furanocoumarin",
-      "furochromene"
+      "furanocoumarin"
      ]
     },
     {
@@ -9804,6 +9791,14 @@
     {
      "answer": "Furoquinoline",
      "tier": "off"
+    },
+    {
+     "answer": "Phenoxazinone",
+     "tier": "low"
+    },
+    {
+     "answer": "Alloxazine",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -10059,11 +10054,9 @@
       "PMO linkage",
       "phosphorodiamidate morpholino",
       "PMO",
-      "morpholino",
       "Phosphorodiamidate group",
       "PMO linkage group",
-      "phosphorodiamidate morpholino group",
-      "morpholino group"
+      "phosphorodiamidate morpholino group"
      ]
     },
     {
@@ -10110,10 +10103,8 @@
      "tier": "low",
      "aliases": [
       "phosphonofluoridate",
-      "phosphoryl fluoride",
       "Fluorophosphonate group",
-      "phosphonofluoridate group",
-      "phosphoryl fluoride group"
+      "phosphonofluoridate group"
      ]
     },
     {
@@ -10140,16 +10131,16 @@
      ]
     },
     {
-     "answer": "Phosphoryl chloride",
+     "answer": "Phosphorochloridate",
      "tier": "low",
      "aliases": [
       "chlorophosphate",
-      "phosphorochloridate",
       "phosphoryl halide",
       "Phosphoryl chloride group",
       "chlorophosphate group",
       "phosphorochloridate group",
-      "phosphoryl halide group"
+      "phosphoryl halide group",
+      "phosphoryl chloride"
      ]
     },
     {
@@ -10300,10 +10291,8 @@
      "tier": "off",
      "aliases": [
       "phosphoroimidazolide",
-      "phosphorimidazole",
       "Phosphorimidazolide group",
-      "phosphoroimidazolide group",
-      "phosphorimidazole group"
+      "phosphoroimidazolide group"
      ]
     },
     {
@@ -10319,10 +10308,13 @@
      "aliases": [
       "Phosphoranide group"
      ]
+    },
+    {
+     "answer": "Phospholane",
+     "tier": "low"
     }
    ],
    "reject": [
-    "phospholane",
     "arsine",
     "phosgene",
     "sulfonate",
@@ -10332,7 +10324,7 @@
   },
   {
    "id": "functional-groups-25",
-   "text": "Name an IUPAC replacement (\"a\") prefix: it says which element took carbon's place in a ring or chain",
+   "text": "Name an IUPAC replacement (\"a\") prefix (groups 13-17 only): it says which element took carbon's place in a ring or chain",
    "difficulty": "hard",
    "family": "replacement-prefixes",
    "note": "The order is fixed: when a ring holds O, S and N, oxygen's prefix is always named first, then sulfur's, then nitrogen's.",
@@ -10484,11 +10476,14 @@
    "text": "Name a ring or cage that medicinal chemists use in place of a benzene ring (a phenyl bioisostere)",
    "difficulty": "hard",
    "family": "phenyl-bioisosteres",
-   "note": "Pfizer chemists swapped a benzene for bicyclo[1.1.1]pentane in a gamma-secretase inhibitor in 2012 and got better solubility and permeability.",
+   "note": "In 2012, swapping one benzene ring of a gamma-secretase inhibitor for bicyclo[1.1.1]pentane kept its potency and improved solubility and permeability.",
    "sources": [
     "Denisenko et al. 2023, saturated bioisosteres of ortho-substituted benzene, https://europepmc.org/article/PMC/PMC10718076",
     "Bioisostere (thiophene and naphthalene for phenyl), https://en.wikipedia.org/wiki/Bioisostere",
     "Cubane as a benzene bioisostere of lumacaftor, 2023, https://europepmc.org/article/PMC/PMC10652726",
+    "Stepan et al. 2012, bicyclo[1.1.1]pentane in a gamma-secretase inhibitor, https://figshare.com/articles/Application_of_the_Bicyclo_1_1_1_pentane_Motif_as_a_Nonclassical_Phenyl_Ring_Bioisostere_in_the_Design_of_a_Potent_and_Orally_Active_Secretase_Inhibitor/2531245",
+    "Silver-catalyzed synthesis of cuneanes and their investigation as isosteres, 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10401713/",
+    "Stellane diacid as an ortho-benzene mimic, https://www.cambridge.org/engage/chemrxiv/article-details/64b79429ae3d1a7b0df97464",
     "General knowledge: aromatic and saturated phenyl replacements, medicinal chemistry courses"
    ],
    "answers": [
@@ -10744,13 +10739,6 @@
     {
      "answer": "Stellane",
      "tier": "off"
-    },
-    {
-     "answer": "Azabicyclo[2.1.1]hexane",
-     "tier": "off",
-     "aliases": [
-      "2-azabicyclo[2.1.1]hexane"
-     ]
     }
    ],
    "reject": [
@@ -10771,7 +10759,8 @@
    "sources": [
     "Functional group, table of nitrogen groups, https://en.wikipedia.org/wiki/Functional_group",
     "IUPAC Blue Book 2013, chapter P-2 (heterocycles with adjacent nitrogens), https://iupac.qmul.ac.uk/BlueBook/P2.html",
-    "General knowledge: hydrazine derivatives, azo and diazo chemistry, organic chemistry courses"
+    "General knowledge: hydrazine derivatives, azo and diazo chemistry, organic chemistry courses",
+    "Diazonium compound, history, https://en.wikipedia.org/wiki/Diazonium_compound"
    ],
    "answers": [
     {
@@ -10787,7 +10776,6 @@
       "Azide group",
       "Azides",
       "azido group",
-      "azidos",
       "organic azide group",
       "aryl azide group"
      ]
@@ -10822,7 +10810,6 @@
       "AIBN",
       "azoalkane",
       "Azo group",
-      "Azos",
       "azo compound group",
       "diazene group",
       "azobenzene group",
@@ -10840,7 +10827,6 @@
       "diazoacetate",
       "diazoester",
       "Diazo group",
-      "Diazos",
       "diazo compound group",
       "diazoalkane group",
       "diazomethane group",
@@ -11044,7 +11030,6 @@
      "aliases": [
       "azoxy compound",
       "Azoxy group",
-      "Azoxys",
       "azoxy compound group"
      ]
     },
@@ -11054,7 +11039,8 @@
      "aliases": [
       "nitroamine",
       "Nitramine group",
-      "nitroamine group"
+      "nitroamine group",
+      "nitramide"
      ]
     },
     {
@@ -11084,9 +11070,7 @@
      "answer": "Thiosemicarbazone",
      "tier": "low",
      "aliases": [
-      "thiosemicarbazide",
-      "Thiosemicarbazone group",
-      "thiosemicarbazide group"
+      "Thiosemicarbazone group"
      ]
     },
     {
@@ -11145,9 +11129,7 @@
      "answer": "Pyridazinone",
      "tier": "low",
      "aliases": [
-      "phthalazinone",
-      "Pyridazinone group",
-      "phthalazinone group"
+      "Pyridazinone group"
      ]
     },
     {
@@ -11365,12 +11347,19 @@
       "Nitrilimine group",
       "nitrile imine group"
      ]
+    },
+    {
+     "answer": "Phthalazinone",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiosemicarbazide",
+     "tier": "low"
     }
    ],
    "reject": [
     "thiazine",
     "furazan",
-    "nitramide",
     "imidazole",
     "pyrazine",
     "pyrimidine",
@@ -11771,10 +11760,6 @@
      "tier": "off"
     },
     {
-     "answer": "Nitromersol",
-     "tier": "off"
-    },
-    {
      "answer": "Niridazole",
      "tier": "off"
     },
@@ -11817,11 +11802,12 @@
   },
   {
    "id": "functional-groups-29",
-   "text": "Name a functional group or ring that medicinal chemists flag as a structural alert (toxic, reactive or assay-fouling)",
+   "text": "Name a functional group or ring found on published structural-alert lists (toxic, reactive or assay-fouling)",
    "difficulty": "hard",
    "family": "structural-alerts",
    "note": "A 2010 paper gave the worst assay-foulers a name, PAINS: pan-assay interference compounds, which keep turning up as false hits in many screens.",
    "sources": [
+    "Structural alert sets from ChEMBL (Glaxo, BMS, Dundee, PAINS and others), https://github.com/PatWalters/rd_filters/blob/master/rd_filters/data/alert_collection.csv",
     "Limban et al. 2018, The use of structural alerts to avoid the toxicity of pharmaceuticals, https://europepmc.org/article/PMC/PMC6151358",
     "Pan-assay interference compounds, https://en.wikipedia.org/wiki/Pan-assay_interference_compounds",
     "General knowledge: reactive-metabolite, genotoxicity and PAINS alert lists, medicinal chemistry courses"
@@ -11853,7 +11839,6 @@
       "NO2",
       "aryl nitro",
       "Nitro group",
-      "Nitros",
       "nitroaromatic group",
       "nitroarene group",
       "nitrobenzene group",
@@ -12023,7 +12008,6 @@
       "diazo dye",
       "aryl azo",
       "Azo group",
-      "Azos",
       "azo compound group",
       "diazo dye group",
       "aryl azo group"
@@ -12225,7 +12209,6 @@
      "aliases": [
       "diazonium",
       "Diazo group",
-      "Diazos",
       "diazonium group"
      ]
     },
@@ -12296,14 +12279,14 @@
      ]
     },
     {
-     "answer": "Nitrogen mustard",
+     "answer": "Mustard",
      "tier": "low",
      "aliases": [
-      "mustard",
       "sulfur mustard",
       "Nitrogen mustard group",
       "mustard group",
-      "sulfur mustard group"
+      "sulfur mustard group",
+      "nitrogen mustard"
      ]
     },
     {
@@ -12337,8 +12320,7 @@
      "aliases": [
       "vinyl",
       "Terminal alkene group",
-      "vinyl group",
-      "vinyls"
+      "vinyl group"
      ]
     },
     {
@@ -12390,10 +12372,8 @@
      "tier": "low",
      "aliases": [
       "3-methylindole",
-      "indole",
       "3-Alkylindole group",
-      "3-methylindole group",
-      "indole group"
+      "3-methylindole group"
      ]
     },
     {
@@ -12480,34 +12460,13 @@
      ]
     },
     {
-     "answer": "Sulfonylurea",
+     "answer": "Alkylidene barbiturate",
      "tier": "off",
      "aliases": [
-      "Sulfonylurea group"
-     ]
-    },
-    {
-     "answer": "Barbiturate",
-     "tier": "off",
-     "aliases": [
-      "alkylidene barbiturate",
       "alkylidene barbituric acid",
       "Barbiturate group",
-      "alkylidene barbiturate group"
-     ]
-    },
-    {
-     "answer": "Formamide",
-     "tier": "off",
-     "aliases": [
-      "Formamide group"
-     ]
-    },
-    {
-     "answer": "Nitrile oxide",
-     "tier": "off",
-     "aliases": [
-      "Nitrile oxide group"
+      "alkylidene barbiturate group",
+      "barbiturate"
      ]
     },
     {
@@ -12534,25 +12493,18 @@
      ]
     },
     {
-     "answer": "Triazene",
-     "tier": "off",
-     "aliases": [
-      "Triazene group"
-     ]
-    },
-    {
-     "answer": "Halopyrimidine",
+     "answer": "Activated aryl halide",
      "tier": "off",
      "aliases": [
       "chloropyrimidine",
       "2-chloropyridine",
-      "activated aryl halide",
       "2-halopyridine",
       "Halopyrimidine group",
       "chloropyrimidine group",
       "2-chloropyridine group",
       "activated aryl halide group",
-      "2-halopyridine group"
+      "2-halopyridine group",
+      "halopyrimidine"
      ]
     }
    ]

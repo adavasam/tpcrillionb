@@ -1,0 +1,3654 @@
+{
+ "topic": "cell-death-proteostasis",
+ "prompts": [
+  {
+   "id": "cell-death-proteostasis-01",
+   "text": "Name a form of cell death that has its own name in the scientific literature (by the end of 2025)",
+   "difficulty": "easy",
+   "family": "cell-death-types",
+   "note": "\"Apoptosis\" comes from a Greek word for falling off, as leaves drop from a tree; the term was coined in 1972.",
+   "sources": [
+    "Molecular mechanisms of cell death, NCCD 2018 recommendations, https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/",
+    "Review of regulated cell death with a discovery timeline, Front Cell Dev Biol 2025, https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2025.1611055/full",
+    "St. Jude news release on mitoxyperilysis (2025), https://www.stjude.org/media-resources/news-releases/2025-medicine-science-news/inflammation-and-metabolic-stress-combine-to-drive-new-cell-death-pathway-mitoxyperilysis.html"
+   ],
+   "answers": [
+    {
+     "answer": "Apoptosis",
+     "tier": "well",
+     "aliases": [
+      "apoptotic cell death",
+      "intrinsic apoptosis",
+      "extrinsic apoptosis",
+      "type I cell death",
+      "cell suicide"
+     ]
+    },
+    {
+     "answer": "Necrosis",
+     "tier": "well",
+     "aliases": [
+      "necrotic cell death",
+      "accidental cell death",
+      "secondary necrosis",
+      "coagulative necrosis",
+      "liquefactive necrosis",
+      "caseous necrosis",
+      "type III cell death"
+     ]
+    },
+    {
+     "answer": "Ferroptosis",
+     "tier": "well",
+     "aliases": [
+      "iron-dependent cell death",
+      "ferroptotic cell death"
+     ]
+    },
+    {
+     "answer": "Necroptosis",
+     "tier": "high",
+     "aliases": [
+      "programmed necrosis",
+      "regulated necrosis",
+      "necroptotic cell death"
+     ]
+    },
+    {
+     "answer": "Pyroptosis",
+     "tier": "high",
+     "aliases": [
+      "pyroptotic cell death",
+      "gasdermin-mediated cell death"
+     ]
+    },
+    {
+     "answer": "Autophagic cell death",
+     "tier": "high",
+     "aliases": [
+      "autophagy",
+      "autophagy-dependent cell death",
+      "type II cell death",
+      "death by autophagy"
+     ]
+    },
+    {
+     "answer": "Cuproptosis",
+     "tier": "mid",
+     "aliases": [
+      "cuprotosis",
+      "copper-dependent cell death",
+      "copper-induced cell death"
+     ]
+    },
+    {
+     "answer": "Anoikis",
+     "tier": "mid",
+     "aliases": [
+      "detachment-induced apoptosis"
+     ]
+    },
+    {
+     "answer": "NETosis",
+     "tier": "mid",
+     "aliases": [
+      "NETotic cell death",
+      "neutrophil extracellular trap formation",
+      "NET formation",
+      "NETs",
+      "suicidal netosis"
+     ]
+    },
+    {
+     "answer": "Parthanatos",
+     "tier": "mid",
+     "aliases": [
+      "PARP-1-dependent cell death",
+      "PARP-dependent cell death",
+      "PARP1-mediated cell death"
+     ]
+    },
+    {
+     "answer": "PANoptosis",
+     "tier": "mid",
+     "aliases": [
+      "panoptotic cell death"
+     ]
+    },
+    {
+     "answer": "Entosis",
+     "tier": "mid",
+     "aliases": [
+      "entotic cell death",
+      "cell cannibalism",
+      "cell-in-cell death"
+     ]
+    },
+    {
+     "answer": "Mitotic catastrophe",
+     "tier": "low",
+     "aliases": [
+      "mitotic death",
+      "mitotic cell death",
+      "mitotic catastrophe death"
+     ]
+    },
+    {
+     "answer": "Immunogenic cell death",
+     "tier": "low",
+     "aliases": [
+      "ICD",
+      "immunogenic apoptosis"
+     ]
+    },
+    {
+     "answer": "Disulfidptosis",
+     "tier": "low",
+     "aliases": [
+      "disulfide stress cell death",
+      "disulphidptosis"
+     ]
+    },
+    {
+     "answer": "Excitotoxicity",
+     "tier": "low",
+     "aliases": [
+      "excitotoxic cell death",
+      "excitotoxic death",
+      "glutamate excitotoxicity"
+     ]
+    },
+    {
+     "answer": "Lysosome-dependent cell death",
+     "tier": "low",
+     "aliases": [
+      "lysosomal cell death",
+      "lysosomal death",
+      "lysosome dependent death"
+     ]
+    },
+    {
+     "answer": "Cornification",
+     "tier": "low",
+     "aliases": [
+      "cornified cell death",
+      "keratinocyte cell death"
+     ]
+    },
+    {
+     "answer": "Paraptosis",
+     "tier": "low",
+     "aliases": [
+      "paraptotic cell death"
+     ]
+    },
+    {
+     "answer": "Methuosis",
+     "tier": "low",
+     "aliases": [
+      "methuotic cell death"
+     ]
+    },
+    {
+     "answer": "Oncosis",
+     "tier": "low",
+     "aliases": [
+      "oncotic cell death",
+      "ischemic cell death",
+      "oncotic necrosis"
+     ]
+    },
+    {
+     "answer": "Hypersensitive response",
+     "tier": "low",
+     "aliases": [
+      "hypersensitive cell death",
+      "plant hypersensitive response",
+      "HR cell death",
+      "hypersensitive response cell death"
+     ]
+    },
+    {
+     "answer": "Eryptosis",
+     "tier": "low",
+     "aliases": [
+      "red blood cell death",
+      "suicidal erythrocyte death"
+     ]
+    },
+    {
+     "answer": "Oxeiptosis",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Alkaliptosis",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Mitoptosis",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Pyronecrosis",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "ETosis",
+     "tier": "low",
+     "aliases": [
+      "extracellular trap cell death"
+     ]
+    },
+    {
+     "answer": "Triaptosis",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "MPT-driven necrosis",
+     "tier": "low",
+     "aliases": [
+      "mitochondrial permeability transition driven necrosis",
+      "mitochondrial permeability transition necrosis",
+      "MPT necrosis",
+      "mPTP necrosis"
+     ]
+    },
+    {
+     "answer": "Oxytosis",
+     "tier": "low",
+     "aliases": [
+      "oxidative glutamate toxicity"
+     ]
+    },
+    {
+     "answer": "Autosis",
+     "tier": "off",
+     "aliases": []
+    },
+    {
+     "answer": "Erebosis",
+     "tier": "off",
+     "aliases": []
+    },
+    {
+     "answer": "Lysozincrosis",
+     "tier": "off",
+     "aliases": []
+    },
+    {
+     "answer": "Mitoxyperilysis",
+     "tier": "off",
+     "aliases": []
+    },
+    {
+     "answer": "Phagoptosis",
+     "tier": "off",
+     "aliases": [
+      "cell murder by phagocytosis"
+     ]
+    },
+    {
+     "answer": "Linker cell-type death",
+     "tier": "off",
+     "aliases": [
+      "linker cell death",
+      "linker-cell-type death",
+      "LCD cell death"
+     ]
+    },
+    {
+     "answer": "Sarmoptosis",
+     "tier": "off",
+     "aliases": [
+      "SARM1-dependent cell death"
+     ]
+    }
+   ],
+   "reject": [
+    "senescence",
+    "phagocytosis",
+    "efferocytosis",
+    "mitosis",
+    "endocytosis",
+    "ptosis",
+    "osmosis",
+    "mitophagy",
+    "pyknosis",
+    "karyorrhexis",
+    "phenoptosis",
+    "meiosis",
+    "fibrosis"
+   ]
+  },
+  {
+   "id": "cell-death-proteostasis-02",
+   "text": "Name something that can stress a cell enough to switch on a stress response",
+   "difficulty": "easy",
+   "family": "stress-responses",
+   "note": "The heat shock response was found by chance in 1962, when overheated fruit fly larvae showed new puffs on their giant chromosomes.",
+   "sources": [
+    "General knowledge: heat shock, unfolded protein, integrated stress, hypoxia and antioxidant responses as taught in cell biology courses",
+    "Integrated Stress Response (ISR) Modulators in Vascular Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC12786323/"
+   ],
+   "answers": [
+    {
+     "answer": "Heat",
+     "tier": "well",
+     "aliases": [
+      "heat shock",
+      "high temperature",
+      "hot temperature",
+      "fever",
+      "hyperthermia",
+      "heat stress",
+      "temperature"
+     ]
+    },
+    {
+     "answer": "Oxidative stress",
+     "tier": "well",
+     "aliases": [
+      "ROS",
+      "reactive oxygen species",
+      "hydrogen peroxide",
+      "H2O2",
+      "oxidants",
+      "oxidation",
+      "free radicals",
+      "superoxide",
+      "peroxide"
+     ]
+    },
+    {
+     "answer": "Low oxygen",
+     "tier": "high",
+     "aliases": [
+      "hypoxia",
+      "anoxia",
+      "lack of oxygen",
+      "oxygen deprivation",
+      "ischemia",
+      "no oxygen",
+      "hypoxic stress"
+     ]
+    },
+    {
+     "answer": "Starvation",
+     "tier": "high",
+     "aliases": [
+      "nutrient deprivation",
+      "amino acid starvation",
+      "lack of nutrients",
+      "fasting",
+      "glucose starvation",
+      "glucose deprivation",
+      "serum starvation",
+      "low glucose",
+      "hypoglycemia",
+      "hunger",
+      "nutrient starvation",
+      "amino acid deprivation",
+      "no food",
+      "lack of food",
+      "nutrient stress"
+     ]
+    },
+    {
+     "answer": "UV light",
+     "tier": "high",
+     "aliases": [
+      "UV",
+      "UV radiation",
+      "ultraviolet",
+      "ultraviolet light",
+      "sunlight",
+      "UV damage",
+      "UVB"
+     ]
+    },
+    {
+     "answer": "DNA damage",
+     "tier": "high",
+     "aliases": [
+      "genotoxic stress",
+      "double-strand breaks",
+      "DNA breaks",
+      "mutagens",
+      "carcinogens",
+      "DNA damaging agents",
+      "replication stress"
+     ]
+    },
+    {
+     "answer": "Infection",
+     "tier": "high",
+     "aliases": [
+      "virus",
+      "viral infection",
+      "viruses",
+      "bacteria",
+      "bacterial infection",
+      "pathogen",
+      "pathogens",
+      "double-stranded RNA",
+      "dsRNA",
+      "LPS",
+      "microbes"
+     ]
+    },
+    {
+     "answer": "Misfolded proteins",
+     "tier": "mid",
+     "aliases": [
+      "unfolded proteins",
+      "ER stress",
+      "proteotoxic stress",
+      "protein aggregates",
+      "protein misfolding",
+      "protein aggregation",
+      "proteotoxicity",
+      "unfolded protein"
+     ]
+    },
+    {
+     "answer": "Cold",
+     "tier": "mid",
+     "aliases": [
+      "cold shock",
+      "low temperature",
+      "freezing",
+      "cold temperature",
+      "cold stress",
+      "hypothermia"
+     ]
+    },
+    {
+     "answer": "High salt or osmotic stress",
+     "tier": "mid",
+     "aliases": [
+      "osmotic stress",
+      "high salt",
+      "salt",
+      "hyperosmotic stress",
+      "hypertonic",
+      "hypotonic stress",
+      "osmotic shock",
+      "salt stress",
+      "hyperosmolarity",
+      "osmolarity",
+      "osmolality",
+      "sorbitol",
+      "tonicity"
+     ]
+    },
+    {
+     "answer": "Ionizing radiation",
+     "tier": "mid",
+     "aliases": [
+      "radiation",
+      "X-rays",
+      "gamma rays",
+      "gamma irradiation",
+      "irradiation",
+      "ionising radiation",
+      "radioactivity"
+     ]
+    },
+    {
+     "answer": "Acid or base",
+     "tier": "mid",
+     "aliases": [
+      "low pH",
+      "acid",
+      "acidity",
+      "acidosis",
+      "pH",
+      "pH change",
+      "acid stress",
+      "high pH",
+      "alkaline stress",
+      "acidic pH",
+      "pH stress"
+     ]
+    },
+    {
+     "answer": "Drugs or toxins",
+     "tier": "mid",
+     "aliases": [
+      "chemotherapy",
+      "toxins",
+      "toxin",
+      "drugs",
+      "chemicals",
+      "poison",
+      "poisons",
+      "xenobiotics",
+      "chemical stress",
+      "antibiotics",
+      "cytotoxic drugs"
+     ]
+    },
+    {
+     "answer": "Heavy metals",
+     "tier": "mid",
+     "aliases": [
+      "cadmium",
+      "arsenic",
+      "arsenite",
+      "sodium arsenite",
+      "lead",
+      "mercury",
+      "metals",
+      "heavy metal stress",
+      "metal toxicity",
+      "heavy metal",
+      "copper",
+      "zinc"
+     ]
+    },
+    {
+     "answer": "Mechanical stress",
+     "tier": "low",
+     "aliases": [
+      "shear stress",
+      "stretch",
+      "stretching",
+      "pressure",
+      "mechanical force",
+      "physical force",
+      "compression",
+      "shear",
+      "mechanical strain",
+      "high pressure"
+     ]
+    },
+    {
+     "answer": "Dehydration",
+     "tier": "low",
+     "aliases": [
+      "desiccation",
+      "drying",
+      "drought",
+      "water loss",
+      "lack of water",
+      "drying out",
+      "water stress"
+     ]
+    },
+    {
+     "answer": "Alcohol",
+     "tier": "low",
+     "aliases": [
+      "ethanol",
+      "ethanol stress"
+     ]
+    },
+    {
+     "answer": "Inflammation",
+     "tier": "low",
+     "aliases": [
+      "cytokines",
+      "TNF",
+      "interferon",
+      "inflammatory cytokines",
+      "TNF-alpha",
+      "IL-1"
+     ]
+    },
+    {
+     "answer": "Exercise",
+     "tier": "low",
+     "aliases": [
+      "exertion",
+      "muscle contraction"
+     ]
+    },
+    {
+     "answer": "Fat overload",
+     "tier": "low",
+     "aliases": [
+      "lipotoxicity",
+      "palmitate",
+      "palmitic acid",
+      "saturated fatty acids",
+      "free fatty acids",
+      "lipid overload",
+      "high fat diet",
+      "obesity"
+     ]
+    },
+    {
+     "answer": "High sugar",
+     "tier": "low",
+     "aliases": [
+      "hyperglycemia",
+      "high glucose",
+      "glucotoxicity",
+      "diabetes"
+     ]
+    },
+    {
+     "answer": "Smoke or air pollution",
+     "tier": "low",
+     "aliases": [
+      "cigarette smoke",
+      "smoking",
+      "pollution",
+      "air pollution",
+      "smoke",
+      "ozone",
+      "particulate matter"
+     ]
+    },
+    {
+     "answer": "Proteasome inhibition",
+     "tier": "low",
+     "aliases": [
+      "proteasome inhibitor",
+      "proteasome inhibitors",
+      "MG132",
+      "bortezomib"
+     ]
+    },
+    {
+     "answer": "Wounding",
+     "tier": "low",
+     "aliases": [
+      "injury",
+      "wound",
+      "tissue damage",
+      "trauma",
+      "membrane damage"
+     ]
+    },
+    {
+     "answer": "Mitochondrial dysfunction",
+     "tier": "low",
+     "aliases": [
+      "mitochondrial stress",
+      "mitochondrial damage",
+      "electron transport chain inhibitors",
+      "depolarized mitochondria",
+      "CCCP"
+     ]
+    },
+    {
+     "answer": "Calcium imbalance",
+     "tier": "low",
+     "aliases": [
+      "calcium depletion",
+      "ER calcium depletion",
+      "calcium overload",
+      "thapsigargin",
+      "calcium"
+     ]
+    },
+    {
+     "answer": "Blocked glycosylation",
+     "tier": "low",
+     "aliases": [
+      "tunicamycin",
+      "glycosylation inhibition",
+      "inhibition of glycosylation"
+     ]
+    },
+    {
+     "answer": "Reducing agents",
+     "tier": "low",
+     "aliases": [
+      "reductive stress",
+      "DTT",
+      "dithiothreitol",
+      "reductive"
+     ]
+    },
+    {
+     "answer": "Electrophiles",
+     "tier": "low",
+     "aliases": [
+      "electrophilic stress",
+      "sulforaphane",
+      "4-HNE",
+      "methylglyoxal",
+      "aldehydes",
+      "formaldehyde"
+     ]
+    },
+    {
+     "answer": "Oncogene activation",
+     "tier": "low",
+     "aliases": [
+      "oncogenic stress",
+      "oncogenes",
+      "cancer",
+      "RAS activation"
+     ]
+    },
+    {
+     "answer": "Nitric oxide",
+     "tier": "low",
+     "aliases": [
+      "nitrosative stress",
+      "NO",
+      "RNS",
+      "reactive nitrogen species"
+     ]
+    },
+    {
+     "answer": "Aging",
+     "tier": "low",
+     "aliases": [
+      "ageing",
+      "age",
+      "old age",
+      "telomere shortening",
+      "short telomeres",
+      "telomere attrition"
+     ]
+    },
+    {
+     "answer": "Stalled or colliding ribosomes",
+     "tier": "off",
+     "aliases": [
+      "ribosome stalling",
+      "ribosome collisions",
+      "ribotoxic stress",
+      "translation stress",
+      "ribosome stress",
+      "anisomycin",
+      "ribosomal stress",
+      "nucleolar stress",
+      "translation inhibitors",
+      "cycloheximide"
+     ]
+    },
+    {
+     "answer": "Heme shortage",
+     "tier": "off",
+     "aliases": [
+      "heme deficiency",
+      "iron deficiency",
+      "low iron",
+      "lack of heme",
+      "low heme",
+      "iron starvation",
+      "iron overload"
+     ]
+    },
+    {
+     "answer": "Too much oxygen",
+     "tier": "off",
+     "aliases": [
+      "hyperoxia",
+      "high oxygen",
+      "reoxygenation",
+      "reperfusion"
+     ]
+    },
+    {
+     "answer": "Spaceflight",
+     "tier": "off",
+     "aliases": [
+      "microgravity",
+      "weightlessness",
+      "cosmic rays",
+      "space travel"
+     ]
+    },
+    {
+     "answer": "Overcrowding",
+     "tier": "off",
+     "aliases": [
+      "crowding",
+      "confluence",
+      "overconfluence",
+      "quorum",
+      "high cell density"
+     ]
+    }
+   ],
+   "reject": [
+    "sleep",
+    "growth factors"
+   ]
+  },
+  {
+   "id": "cell-death-proteostasis-03",
+   "text": "Name a number that completes the name of a caspase found in some mammal, as in \"caspase-__\"",
+   "difficulty": "easy",
+   "family": "caspase-numbers",
+   "note": "Caspase-13 was first reported as a human enzyme, but the sequence turned out to come from a cow.",
+   "sources": [
+    "Identification of novel mammalian caspases (caspases 15 to 18), Mol Biol Evol 2008, https://pubmed.ncbi.nlm.nih.gov/18281271/",
+    "Wikipedia, Caspase, https://en.wikipedia.org/wiki/Caspase",
+    "UniProt, bovine caspase-13 entry, https://rest.uniprot.org/uniprotkb/search?query=gene:casp13"
+   ],
+   "answers": [
+    {
+     "answer": "3",
+     "tier": "well",
+     "aliases": [
+      "caspase-3",
+      "casp3",
+      "three",
+      "CPP32",
+      "apopain",
+      "caspase three"
+     ]
+    },
+    {
+     "answer": "8",
+     "tier": "well",
+     "aliases": [
+      "caspase-8",
+      "casp8",
+      "eight",
+      "FLICE",
+      "caspase eight"
+     ]
+    },
+    {
+     "answer": "9",
+     "tier": "high",
+     "aliases": [
+      "caspase-9",
+      "casp9",
+      "nine",
+      "caspase nine"
+     ]
+    },
+    {
+     "answer": "1",
+     "tier": "high",
+     "aliases": [
+      "caspase-1",
+      "casp1",
+      "one",
+      "ICE",
+      "interleukin-1 converting enzyme",
+      "interleukin-1 beta converting enzyme",
+      "caspase one"
+     ]
+    },
+    {
+     "answer": "7",
+     "tier": "high",
+     "aliases": [
+      "caspase-7",
+      "casp7",
+      "seven",
+      "caspase seven"
+     ]
+    },
+    {
+     "answer": "2",
+     "tier": "mid",
+     "aliases": [
+      "caspase-2",
+      "casp2",
+      "two",
+      "ICH-1",
+      "NEDD2",
+      "caspase two"
+     ]
+    },
+    {
+     "answer": "6",
+     "tier": "mid",
+     "aliases": [
+      "caspase-6",
+      "casp6",
+      "six",
+      "caspase six"
+     ]
+    },
+    {
+     "answer": "10",
+     "tier": "mid",
+     "aliases": [
+      "caspase-10",
+      "casp10",
+      "ten",
+      "FLICE2",
+      "caspase ten"
+     ]
+    },
+    {
+     "answer": "4",
+     "tier": "mid",
+     "aliases": [
+      "caspase-4",
+      "casp4",
+      "four",
+      "caspase four"
+     ]
+    },
+    {
+     "answer": "5",
+     "tier": "low",
+     "aliases": [
+      "caspase-5",
+      "casp5",
+      "five",
+      "caspase five"
+     ]
+    },
+    {
+     "answer": "11",
+     "tier": "low",
+     "aliases": [
+      "caspase-11",
+      "casp11",
+      "eleven",
+      "caspase eleven"
+     ]
+    },
+    {
+     "answer": "12",
+     "tier": "low",
+     "aliases": [
+      "caspase-12",
+      "casp12",
+      "twelve",
+      "caspase twelve"
+     ]
+    },
+    {
+     "answer": "14",
+     "tier": "low",
+     "aliases": [
+      "caspase-14",
+      "casp14",
+      "fourteen",
+      "caspase fourteen"
+     ]
+    },
+    {
+     "answer": "13",
+     "tier": "low",
+     "aliases": [
+      "caspase-13",
+      "casp13",
+      "thirteen",
+      "ERICE",
+      "caspase thirteen"
+     ]
+    },
+    {
+     "answer": "15",
+     "tier": "off",
+     "aliases": [
+      "caspase-15",
+      "casp15",
+      "fifteen",
+      "caspase fifteen"
+     ]
+    },
+    {
+     "answer": "16",
+     "tier": "off",
+     "aliases": [
+      "caspase-16",
+      "casp16",
+      "sixteen",
+      "caspase sixteen",
+      "CASP16P"
+     ]
+    },
+    {
+     "answer": "17",
+     "tier": "off",
+     "aliases": [
+      "caspase-17",
+      "casp17",
+      "seventeen",
+      "caspase seventeen"
+     ]
+    },
+    {
+     "answer": "18",
+     "tier": "off",
+     "aliases": [
+      "caspase-18",
+      "casp18",
+      "eighteen",
+      "caspase eighteen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cell-death-proteostasis-04",
+   "text": "Name a change you could see or measure in a cell as it dies by apoptosis",
+   "difficulty": "easy",
+   "family": "apoptosis-features",
+   "note": "A caspase frees the DNA-cutting enzyme CAD from its inhibitor, and CAD then cuts between nucleosomes, about every 180 base pairs.",
+   "sources": [
+    "Molecular mechanisms of cell death, NCCD 2018 recommendations, https://pmc.ncbi.nlm.nih.gov/articles/PMC5864239/",
+    "General knowledge: morphology and biochemistry of apoptosis as taught in cell biology courses"
+   ],
+   "answers": [
+    {
+     "answer": "Membrane blebbing",
+     "tier": "well",
+     "aliases": [
+      "blebbing",
+      "blebs",
+      "bleb",
+      "plasma membrane blebbing",
+      "bubbles",
+      "membrane blebs",
+      "budding",
+      "zeiosis"
+     ]
+    },
+    {
+     "answer": "Cell shrinkage",
+     "tier": "well",
+     "aliases": [
+      "shrinking",
+      "cell shrinking",
+      "shrinkage",
+      "smaller cell",
+      "gets smaller",
+      "loss of volume",
+      "volume loss",
+      "cell volume decrease",
+      "decrease in size",
+      "low forward scatter",
+      "smaller size"
+     ]
+    },
+    {
+     "answer": "DNA fragmentation",
+     "tier": "well",
+     "aliases": [
+      "DNA laddering",
+      "DNA ladder",
+      "TUNEL",
+      "TUNEL staining",
+      "DNA breaks",
+      "DNA degradation",
+      "DNA cleavage",
+      "fragmented DNA",
+      "laddering",
+      "DNA cut up",
+      "internucleosomal cleavage"
+     ]
+    },
+    {
+     "answer": "Phosphatidylserine exposure",
+     "tier": "high",
+     "aliases": [
+      "PS exposure",
+      "phosphatidylserine flipping",
+      "phosphatidylserine",
+      "PS flipping",
+      "annexin V staining",
+      "annexin V",
+      "annexin V binding",
+      "phosphatidylserine externalization",
+      "PS externalization",
+      "loss of membrane asymmetry",
+      "membrane flipping",
+      "PS on the outside",
+      "lipid scrambling",
+      "eat-me signals",
+      "eat me signal"
+     ]
+    },
+    {
+     "answer": "Caspase activation",
+     "tier": "high",
+     "aliases": [
+      "caspase cleavage",
+      "caspase activity",
+      "caspase-3 activation",
+      "cleaved caspase-3",
+      "active caspases",
+      "caspase-3 cleavage",
+      "caspase-3",
+      "caspases",
+      "caspase-9 activation",
+      "caspase-8 activation"
+     ]
+    },
+    {
+     "answer": "Chromatin condensation",
+     "tier": "high",
+     "aliases": [
+      "nuclear condensation",
+      "condensed chromatin",
+      "pyknosis",
+      "pyknotic nucleus",
+      "condensed nucleus",
+      "DNA condensation",
+      "nuclear shrinkage",
+      "condensed DNA"
+     ]
+    },
+    {
+     "answer": "Cytochrome c release",
+     "tier": "high",
+     "aliases": [
+      "cytochrome c",
+      "cytochrome c leaks from mitochondria",
+      "release of cytochrome c",
+      "cyt c release",
+      "cytosolic cytochrome c"
+     ]
+    },
+    {
+     "answer": "Apoptotic bodies",
+     "tier": "high",
+     "aliases": [
+      "apoptotic body formation",
+      "apoptotic body",
+      "cell fragmentation",
+      "cell breaks into pieces",
+      "breaks into fragments",
+      "extracellular vesicles",
+      "apoptotic vesicles"
+     ]
+    },
+    {
+     "answer": "Nuclear fragmentation",
+     "tier": "mid",
+     "aliases": [
+      "karyorrhexis",
+      "fragmented nucleus",
+      "nuclear breakdown",
+      "nucleus breaks up",
+      "nuclear disassembly",
+      "fragmented nuclei"
+     ]
+    },
+    {
+     "answer": "Loss of mitochondrial membrane potential",
+     "tier": "mid",
+     "aliases": [
+      "mitochondrial depolarization",
+      "mitochondrial depolarisation",
+      "loss of membrane potential",
+      "mitochondrial membrane potential",
+      "JC-1",
+      "TMRM",
+      "TMRE",
+      "membrane potential drop",
+      "depolarization",
+      "loss of mitochondrial potential"
+     ]
+    },
+    {
+     "answer": "Mitochondrial outer membrane permeabilization",
+     "tier": "mid",
+     "aliases": [
+      "MOMP",
+      "mitochondrial permeabilization",
+      "leaky mitochondria",
+      "mitochondrial outer membrane permeabilisation",
+      "mitochondrial pores"
+     ]
+    },
+    {
+     "answer": "PARP cleavage",
+     "tier": "mid",
+     "aliases": [
+      "cleaved PARP",
+      "PARP-1 cleavage",
+      "PARP",
+      "cleavage of caspase substrates",
+      "caspase substrate cleavage"
+     ]
+    },
+    {
+     "answer": "Detachment or rounding up",
+     "tier": "mid",
+     "aliases": [
+      "detachment",
+      "cell rounding",
+      "rounding",
+      "rounding up",
+      "cells float",
+      "floating",
+      "floating cells",
+      "loss of adhesion",
+      "cells lift off",
+      "loss of cell contacts",
+      "round shape",
+      "lifting off"
+     ]
+    },
+    {
+     "answer": "Engulfment by other cells",
+     "tier": "mid",
+     "aliases": [
+      "phagocytosis",
+      "efferocytosis",
+      "engulfment",
+      "eaten by macrophages",
+      "eaten",
+      "macrophage uptake",
+      "being eaten",
+      "clearance by phagocytes"
+     ]
+    },
+    {
+     "answer": "Reactive oxygen species",
+     "tier": "low",
+     "aliases": [
+      "ROS",
+      "ROS production",
+      "oxidative stress",
+      "increased ROS",
+      "ROS increase"
+     ]
+    },
+    {
+     "answer": "Falling ATP or metabolism",
+     "tier": "low",
+     "aliases": [
+      "ATP drop",
+      "loss of ATP",
+      "ATP depletion",
+      "reduced metabolism",
+      "loss of viability",
+      "lower MTT signal",
+      "reduced MTT",
+      "decreased ATP",
+      "metabolic activity",
+      "lower ATP"
+     ]
+    },
+    {
+     "answer": "Late membrane leakiness",
+     "tier": "low",
+     "aliases": [
+      "propidium iodide uptake",
+      "PI uptake",
+      "secondary necrosis",
+      "membrane rupture",
+      "loss of membrane integrity",
+      "PI staining",
+      "propidium iodide",
+      "trypan blue uptake",
+      "membrane permeabilization",
+      "LDH release",
+      "permeable membrane",
+      "DAPI uptake",
+      "7-AAD uptake"
+     ]
+    },
+    {
+     "answer": "BAX or BAK clustering",
+     "tier": "low",
+     "aliases": [
+      "BAX activation",
+      "BAK activation",
+      "BAX oligomerization",
+      "BAX translocation",
+      "BAX/BAK pores",
+      "BAX BAK oligomerization",
+      "BAX",
+      "BAK",
+      "BAX insertion",
+      "BAX pores"
+     ]
+    },
+    {
+     "answer": "Apoptosome assembly",
+     "tier": "low",
+     "aliases": [
+      "apoptosome formation",
+      "apoptosome",
+      "APAF1 oligomerization",
+      "APAF-1"
+     ]
+    },
+    {
+     "answer": "Find-me signals",
+     "tier": "low",
+     "aliases": [
+      "ATP release",
+      "find me signal",
+      "chemoattractant release",
+      "release of ATP",
+      "UTP release",
+      "release of find-me signals",
+      "nucleotide release",
+      "LPC release"
+     ]
+    },
+    {
+     "answer": "Nuclear lamina breakdown",
+     "tier": "low",
+     "aliases": [
+      "lamin cleavage",
+      "lamin breakdown",
+      "lamins",
+      "lamin A cleavage",
+      "cleaved lamin",
+      "lamin degradation"
+     ]
+    },
+    {
+     "answer": "Rise in calcium",
+     "tier": "low",
+     "aliases": [
+      "calcium influx",
+      "calcium increase",
+      "calcium release",
+      "cytosolic calcium",
+      "calcium",
+      "increased calcium",
+      "calcium flux"
+     ]
+    },
+    {
+     "answer": "Cytoskeleton breakdown",
+     "tier": "low",
+     "aliases": [
+      "actin cleavage",
+      "cytoskeletal collapse",
+      "actin breakdown",
+      "cytoskeleton collapse",
+      "keratin cleavage",
+      "cleaved cytokeratin 18",
+      "spectrin cleavage",
+      "cytoskeletal breakdown",
+      "actin rearrangement",
+      "actomyosin contraction"
+     ]
+    },
+    {
+     "answer": "Smac and other proteins leaving mitochondria",
+     "tier": "low",
+     "aliases": [
+      "SMAC release",
+      "AIF release",
+      "release of Smac",
+      "SMAC/DIABLO release",
+      "endonuclease G release",
+      "AIF translocation",
+      "Omi release"
+     ]
+    },
+    {
+     "answer": "Mitochondrial fragmentation",
+     "tier": "low",
+     "aliases": [
+      "mitochondrial fission",
+      "fragmented mitochondria",
+      "cristae remodeling",
+      "mitochondrial swelling"
+     ]
+    },
+    {
+     "answer": "Golgi fragmentation",
+     "tier": "off",
+     "aliases": [
+      "Golgi breakdown",
+      "golgi dispersal",
+      "fragmented Golgi",
+      "golgi disassembly"
+     ]
+    },
+    {
+     "answer": "Protein synthesis shutdown",
+     "tier": "off",
+     "aliases": [
+      "translation shutdown",
+      "loss of translation",
+      "translation arrest",
+      "reduced translation",
+      "mRNA decay",
+      "translation inhibition",
+      "loss of protein synthesis",
+      "loss of mRNA",
+      "transcription shutdown"
+     ]
+    },
+    {
+     "answer": "Potassium loss",
+     "tier": "off",
+     "aliases": [
+      "potassium efflux",
+      "loss of potassium",
+      "K+ efflux",
+      "ion loss",
+      "chloride efflux"
+     ]
+    },
+    {
+     "answer": "Sub-G1 peak",
+     "tier": "off",
+     "aliases": [
+      "sub-G1 DNA content",
+      "sub G1 population",
+      "hypodiploid DNA",
+      "sub-G1 cells",
+      "DNA content loss",
+      "hypodiploid peak"
+     ]
+    },
+    {
+     "answer": "Loss of microvilli",
+     "tier": "off",
+     "aliases": [
+      "microvilli loss",
+      "loss of surface microvilli",
+      "smooth surface"
+     ]
+    },
+    {
+     "answer": "Cytosol turns acidic",
+     "tier": "off",
+     "aliases": [
+      "intracellular acidification",
+      "acidification",
+      "pH drop",
+      "cytosolic acidification",
+      "drop in pH",
+      "lower pH"
+     ]
+    }
+   ],
+   "reject": [
+    "mitosis",
+    "cell division",
+    "cell swelling",
+    "oncosis"
+   ]
+  },
+  {
+   "id": "cell-death-proteostasis-05",
+   "text": "Name a body part, tissue or cell type that cell death normally shapes, renews or trims in a healthy animal",
+   "difficulty": "easy",
+   "family": "programmed-death-in-the-body",
+   "note": "Exactly 131 of the 1,090 somatic cells made by a C. elegans hermaphrodite die on schedule, always the same ones.",
+   "sources": [
+    "Programmed Cell Death During C. elegans Development (abstract), https://pmc.ncbi.nlm.nih.gov/articles/PMC4981262/",
+    "General knowledge: programmed cell death in development and tissue turnover, from developmental biology courses"
+   ],
+   "answers": [
+    {
+     "answer": "Fingers and toes",
+     "tier": "well",
+     "aliases": [
+      "fingers",
+      "toes",
+      "digits",
+      "webbing between fingers",
+      "hand",
+      "hands",
+      "feet",
+      "interdigital webbing",
+      "webbed fingers",
+      "finger webbing",
+      "limb",
+      "limbs",
+      "limb bud",
+      "interdigital tissue",
+      "webbing",
+      "paws",
+      "skin between fingers",
+      "finger"
+     ]
+    },
+    {
+     "answer": "T cells",
+     "tier": "well",
+     "aliases": [
+      "thymus",
+      "thymocytes",
+      "T lymphocytes",
+      "T-cell",
+      "lymphocytes",
+      "immune cells",
+      "immune system",
+      "self-reactive T cells",
+      "autoreactive T cells",
+      "lymphocyte",
+      "T lymphocyte"
+     ]
+    },
+    {
+     "answer": "Neurons",
+     "tier": "well",
+     "aliases": [
+      "brain",
+      "nervous system",
+      "nerve cells",
+      "neuron",
+      "motor neurons",
+      "spinal cord",
+      "central nervous system",
+      "nerves"
+     ]
+    },
+    {
+     "answer": "Skin",
+     "tier": "high",
+     "aliases": [
+      "epidermis",
+      "keratinocytes",
+      "skin cells",
+      "stratum corneum",
+      "keratinocyte"
+     ]
+    },
+    {
+     "answer": "Gut lining",
+     "tier": "high",
+     "aliases": [
+      "intestine",
+      "intestinal epithelium",
+      "gut",
+      "colon",
+      "intestines",
+      "enterocytes",
+      "intestinal villi",
+      "small intestine",
+      "gut epithelium",
+      "villi",
+      "stomach lining",
+      "stomach",
+      "colonocytes",
+      "intestinal cells"
+     ]
+    },
+    {
+     "answer": "Tail of a tadpole or early human embryo",
+     "tier": "high",
+     "aliases": [
+      "tadpole tail",
+      "tail",
+      "frog tail",
+      "tadpole",
+      "embryonic tail",
+      "human tail",
+      "tails"
+     ]
+    },
+    {
+     "answer": "Lining of the uterus",
+     "tier": "mid",
+     "aliases": [
+      "endometrium",
+      "uterus",
+      "uterine lining",
+      "womb",
+      "menstruation",
+      "endometrial lining"
+     ]
+    },
+    {
+     "answer": "Neutrophils",
+     "tier": "mid",
+     "aliases": [
+      "neutrophil",
+      "white blood cells",
+      "leukocytes",
+      "eosinophils",
+      "granulocytes",
+      "white blood cell"
+     ]
+    },
+    {
+     "answer": "B cells",
+     "tier": "mid",
+     "aliases": [
+      "B lymphocytes",
+      "germinal center",
+      "B cell",
+      "germinal centre",
+      "bone marrow",
+      "plasma cells",
+      "lymph nodes",
+      "lymph node",
+      "spleen"
+     ]
+    },
+    {
+     "answer": "Breast",
+     "tier": "mid",
+     "aliases": [
+      "mammary gland",
+      "breasts",
+      "mammary glands",
+      "milk ducts",
+      "mammary epithelium",
+      "breast tissue",
+      "milk glands"
+     ]
+    },
+    {
+     "answer": "Egg cells and ovarian follicles",
+     "tier": "mid",
+     "aliases": [
+      "ovary",
+      "ovaries",
+      "oocytes",
+      "eggs",
+      "follicles",
+      "ovarian follicle",
+      "oocyte",
+      "egg cells",
+      "egg",
+      "granulosa cells",
+      "ovarian follicles"
+     ]
+    },
+    {
+     "answer": "Testis and sperm cells",
+     "tier": "mid",
+     "aliases": [
+      "testis",
+      "testes",
+      "sperm",
+      "germ cells",
+      "spermatocytes",
+      "testicles",
+      "sperm cells",
+      "spermatogonia",
+      "testicle"
+     ]
+    },
+    {
+     "answer": "Red blood cells",
+     "tier": "mid",
+     "aliases": [
+      "erythrocytes",
+      "red cells",
+      "red blood cell",
+      "erythroblasts",
+      "blood cells",
+      "erythroid precursors",
+      "blood",
+      "RBCs"
+     ]
+    },
+    {
+     "answer": "Heart",
+     "tier": "mid",
+     "aliases": [
+      "heart valves",
+      "cardiac tissue",
+      "outflow tract",
+      "cardiomyocytes",
+      "heart muscle",
+      "heart septum"
+     ]
+    },
+    {
+     "answer": "Eye",
+     "tier": "low",
+     "aliases": [
+      "retina",
+      "eye lens",
+      "lens",
+      "photoreceptors",
+      "lens fiber cells",
+      "lens fibre cells",
+      "fruit fly eye",
+      "hyaloid vessels",
+      "iris",
+      "cornea",
+      "compound eye",
+      "eyelid",
+      "eyelids"
+     ]
+    },
+    {
+     "answer": "Bone and cartilage",
+     "tier": "low",
+     "aliases": [
+      "bone",
+      "cartilage",
+      "growth plate",
+      "osteoclasts",
+      "osteoblasts",
+      "chondrocytes",
+      "osteocytes",
+      "joints",
+      "bones",
+      "joint",
+      "skeleton"
+     ]
+    },
+    {
+     "answer": "Hair follicles",
+     "tier": "low",
+     "aliases": [
+      "hair",
+      "hair follicle",
+      "hair cells",
+      "scalp"
+     ]
+    },
+    {
+     "answer": "Kidney",
+     "tier": "low",
+     "aliases": [
+      "kidneys",
+      "nephron",
+      "nephrons",
+      "ureteric bud",
+      "pronephros",
+      "mesonephros"
+     ]
+    },
+    {
+     "answer": "Inner ear",
+     "tier": "low",
+     "aliases": [
+      "ear",
+      "cochlea",
+      "semicircular canals",
+      "ears",
+      "otic vesicle"
+     ]
+    },
+    {
+     "answer": "Early embryo",
+     "tier": "low",
+     "aliases": [
+      "embryo",
+      "blastocyst",
+      "inner cell mass",
+      "amniotic cavity",
+      "embryoid body",
+      "pre-amniotic cavity",
+      "epiblast",
+      "stem cells"
+     ]
+    },
+    {
+     "answer": "Neural tube and neural crest",
+     "tier": "low",
+     "aliases": [
+      "neural tube",
+      "neural crest",
+      "neural crest cells",
+      "neural fold"
+     ]
+    },
+    {
+     "answer": "Insect larval tissues",
+     "tier": "low",
+     "aliases": [
+      "salivary glands",
+      "larval salivary gland",
+      "larval muscles",
+      "caterpillar muscles",
+      "intersegmental muscles",
+      "metamorphosis",
+      "insect muscles",
+      "fly salivary gland",
+      "larval midgut",
+      "caterpillar",
+      "imaginal discs",
+      "fruit fly"
+     ]
+    },
+    {
+     "answer": "Roundworm body cells",
+     "tier": "low",
+     "aliases": [
+      "C. elegans",
+      "worm",
+      "nematode cells",
+      "worm neurons",
+      "nematode",
+      "linker cell",
+      "nurse cells"
+     ]
+    },
+    {
+     "answer": "Blood vessels",
+     "tier": "low",
+     "aliases": [
+      "vasculature",
+      "endothelium",
+      "capillaries",
+      "endothelial cells",
+      "ductus arteriosus"
+     ]
+    },
+    {
+     "answer": "Liver",
+     "tier": "low",
+     "aliases": [
+      "hepatocytes",
+      "liver cells",
+      "bile ducts"
+     ]
+    },
+    {
+     "answer": "Muscle",
+     "tier": "low",
+     "aliases": [
+      "muscles",
+      "skeletal muscle",
+      "myoblasts",
+      "muscle cells",
+      "smooth muscle"
+     ]
+    },
+    {
+     "answer": "Lungs",
+     "tier": "low",
+     "aliases": [
+      "lung",
+      "alveoli",
+      "lung epithelium",
+      "airway",
+      "airways"
+     ]
+    },
+    {
+     "answer": "Placenta",
+     "tier": "low",
+     "aliases": [
+      "trophoblast",
+      "trophoblasts",
+      "syncytiotrophoblast",
+      "umbilical cord"
+     ]
+    },
+    {
+     "answer": "Platelets and megakaryocytes",
+     "tier": "low",
+     "aliases": [
+      "platelets",
+      "megakaryocytes",
+      "platelet",
+      "thrombocytes"
+     ]
+    },
+    {
+     "answer": "Macrophages and monocytes",
+     "tier": "low",
+     "aliases": [
+      "macrophages",
+      "monocytes",
+      "macrophage",
+      "monocyte",
+      "dendritic cells",
+      "mast cells",
+      "natural killer cells",
+      "NK cells"
+     ]
+    },
+    {
+     "answer": "Oil glands",
+     "tier": "low",
+     "aliases": [
+      "sebaceous glands",
+      "sebocytes",
+      "sebaceous gland",
+      "sebum glands"
+     ]
+    },
+    {
+     "answer": "Mouth and throat lining",
+     "tier": "low",
+     "aliases": [
+      "mouth",
+      "tongue",
+      "taste buds",
+      "cheek cells",
+      "esophagus",
+      "taste bud",
+      "oral epithelium",
+      "tonsils"
+     ]
+    },
+    {
+     "answer": "Glia",
+     "tier": "low",
+     "aliases": [
+      "oligodendrocytes",
+      "glial cells",
+      "astrocytes",
+      "Schwann cells",
+      "oligodendrocyte precursors",
+      "microglia"
+     ]
+    },
+    {
+     "answer": "Reproductive ducts",
+     "tier": "off",
+     "aliases": [
+      "Mullerian duct",
+      "Wolffian duct",
+      "Mullerian ducts",
+      "Wolffian ducts",
+      "vagina",
+      "reproductive tract"
+     ]
+    },
+    {
+     "answer": "Roof of the mouth",
+     "tier": "off",
+     "aliases": [
+      "palate",
+      "palatal shelves",
+      "palate fusion",
+      "medial edge epithelium",
+      "face"
+     ]
+    },
+    {
+     "answer": "Corpus luteum",
+     "tier": "off",
+     "aliases": [
+      "luteal cells",
+      "luteal tissue"
+     ]
+    },
+    {
+     "answer": "Teeth",
+     "tier": "off",
+     "aliases": [
+      "enamel knot",
+      "ameloblasts",
+      "tooth",
+      "tooth buds",
+      "tooth enamel",
+      "teeth buds"
+     ]
+    },
+    {
+     "answer": "Insect wings",
+     "tier": "off",
+     "aliases": [
+      "butterfly wings",
+      "wing",
+      "wings",
+      "moth wings",
+      "fly wings",
+      "butterfly wing"
+     ]
+    },
+    {
+     "answer": "Pancreas",
+     "tier": "off",
+     "aliases": [
+      "beta cells",
+      "islets",
+      "pancreatic beta cells",
+      "islet cells",
+      "pancreatic islets"
+     ]
+    },
+    {
+     "answer": "Adrenal gland",
+     "tier": "off",
+     "aliases": [
+      "adrenal cortex",
+      "adrenal",
+      "adrenal glands"
+     ]
+    },
+    {
+     "answer": "Prostate",
+     "tier": "off",
+     "aliases": [
+      "prostate gland",
+      "prostate epithelium"
+     ]
+    }
+   ],
+   "reject": [
+    "leaf",
+    "tumor",
+    "tumour",
+    "cancer"
+   ]
+  },
+  {
+   "id": "cell-death-proteostasis-06",
+   "text": "Name a dye, assay or marker used in the lab to tell living cells from dead or dying ones",
+   "difficulty": "easy",
+   "family": "viability-assays",
+   "note": "Trypan blue dates back to 1904, when Paul Ehrlich tested it as a cure for the trypanosome parasites that gave it its name.",
+   "sources": [
+    "NCBI Bookshelf style protocol, Viability assays for cells in culture (abstract), https://pmc.ncbi.nlm.nih.gov/articles/PMC4089439/",
+    "Kinetic viability assays using DRAQ7 probe (title and abstract listing), https://pmc.ncbi.nlm.nih.gov/articles/PMC3873765/",
+    "General knowledge: standard viability, cytotoxicity and apoptosis assays sold by reagent suppliers"
+   ],
+   "answers": [
+    {
+     "answer": "Trypan blue",
+     "tier": "well",
+     "aliases": [
+      "trypan blue exclusion",
+      "trypan",
+      "tryptan blue",
+      "dye exclusion"
+     ]
+    },
+    {
+     "answer": "Propidium iodide",
+     "tier": "well",
+     "aliases": [
+      "PI",
+      "PI staining",
+      "propidium",
+      "propidium iodide staining"
+     ]
+    },
+    {
+     "answer": "Annexin V",
+     "tier": "well",
+     "aliases": [
+      "annexin",
+      "annexin 5",
+      "annexin V staining",
+      "annexin V-FITC",
+      "annexin V/PI",
+      "phosphatidylserine staining",
+      "phosphatidylserine",
+      "annexin A5"
+     ]
+    },
+    {
+     "answer": "MTT",
+     "tier": "well",
+     "aliases": [
+      "MTT assay",
+      "tetrazolium",
+      "thiazolyl blue",
+      "formazan",
+      "tetrazolium assay"
+     ]
+    },
+    {
+     "answer": "TUNEL",
+     "tier": "high",
+     "aliases": [
+      "TUNEL assay",
+      "TUNEL staining",
+      "DNA fragmentation",
+      "DNA nick labeling",
+      "DNA ladder",
+      "DNA laddering"
+     ]
+    },
+    {
+     "answer": "CellTiter-Glo",
+     "tier": "high",
+     "aliases": [
+      "CTG",
+      "cell titer glo",
+      "ATP assay",
+      "ATP",
+      "ATP luminescence",
+      "ATPlite",
+      "CellTiter Glo assay",
+      "luminescent ATP assay",
+      "luciferase ATP assay"
+     ]
+    },
+    {
+     "answer": "LDH release",
+     "tier": "high",
+     "aliases": [
+      "LDH",
+      "LDH assay",
+      "lactate dehydrogenase",
+      "LDH cytotoxicity assay",
+      "lactate dehydrogenase release",
+      "CytoTox 96"
+     ]
+    },
+    {
+     "answer": "Caspase activity assay",
+     "tier": "high",
+     "aliases": [
+      "Caspase-Glo",
+      "caspase 3/7 assay",
+      "caspase assay",
+      "caspase-3 activity",
+      "FLICA",
+      "DEVD",
+      "caspase-3/7",
+      "NucView",
+      "cleaved caspase-3",
+      "caspase-3",
+      "DEVD-AMC",
+      "Caspase-Glo 3/7",
+      "caspase activity",
+      "active caspase-3",
+      "caspase staining",
+      "caspase-3 cleavage",
+      "CellEvent"
+     ]
+    },
+    {
+     "answer": "Live/dead stain",
+     "tier": "high",
+     "aliases": [
+      "live dead",
+      "calcein AM",
+      "calcein",
+      "calcein acetoxymethyl ester",
+      "live-dead assay",
+      "live dead staining",
+      "live/dead assay"
+     ]
+    },
+    {
+     "answer": "7-AAD",
+     "tier": "high",
+     "aliases": [
+      "7AAD",
+      "7-aminoactinomycin D",
+      "7-amino-actinomycin D"
+     ]
+    },
+    {
+     "answer": "DAPI",
+     "tier": "high",
+     "aliases": [
+      "DAPI staining",
+      "DAPI exclusion"
+     ]
+    },
+    {
+     "answer": "SYTOX",
+     "tier": "mid",
+     "aliases": [
+      "SYTOX Green",
+      "SYTOX Blue",
+      "SYTOX Red",
+      "SYTOX Orange",
+      "CellTox Green",
+      "CellTox"
+     ]
+    },
+    {
+     "answer": "alamarBlue",
+     "tier": "mid",
+     "aliases": [
+      "resazurin",
+      "alamar blue",
+      "PrestoBlue",
+      "resazurin assay",
+      "CellTiter-Blue",
+      "resorufin"
+     ]
+    },
+    {
+     "answer": "MTS",
+     "tier": "mid",
+     "aliases": [
+      "MTS assay",
+      "CellTiter 96 AQueous",
+      "CellTiter 96"
+     ]
+    },
+    {
+     "answer": "XTT",
+     "tier": "mid",
+     "aliases": [
+      "XTT assay"
+     ]
+    },
+    {
+     "answer": "CCK-8",
+     "tier": "mid",
+     "aliases": [
+      "WST-8",
+      "cell counting kit-8",
+      "CCK8 assay",
+      "cell counting kit",
+      "WST8"
+     ]
+    },
+    {
+     "answer": "Cleaved PARP",
+     "tier": "mid",
+     "aliases": [
+      "PARP cleavage",
+      "PARP",
+      "cleaved PARP-1",
+      "PARP western blot",
+      "PARP-1 cleavage"
+     ]
+    },
+    {
+     "answer": "Colony formation assay",
+     "tier": "mid",
+     "aliases": [
+      "clonogenic assay",
+      "colony forming assay",
+      "clonogenic survival",
+      "CFU",
+      "plating",
+      "colony forming units",
+      "CFU count",
+      "colony counting",
+      "colony assay",
+      "plate count",
+      "clonogenic"
+     ]
+    },
+    {
+     "answer": "Fixable viability dye",
+     "tier": "mid",
+     "aliases": [
+      "Zombie dye",
+      "Zombie Aqua",
+      "amine-reactive dye",
+      "Zombie Violet",
+      "fixable live/dead",
+      "viability dye",
+      "Zombie",
+      "Ghost dye",
+      "Zombie NIR",
+      "LIVE/DEAD Fixable Aqua"
+     ]
+    },
+    {
+     "answer": "Crystal violet",
+     "tier": "mid",
+     "aliases": [
+      "crystal violet staining"
+     ]
+    },
+    {
+     "answer": "Hoechst",
+     "tier": "mid",
+     "aliases": [
+      "Hoechst 33342",
+      "Hoechst 33258",
+      "hoechst stain"
+     ]
+    },
+    {
+     "answer": "Ethidium homodimer",
+     "tier": "low",
+     "aliases": [
+      "EthD-1",
+      "ethidium homodimer-1",
+      "ethidium homodimer 1"
+     ]
+    },
+    {
+     "answer": "Ethidium bromide",
+     "tier": "low",
+     "aliases": [
+      "EtBr",
+      "ethidium"
+     ]
+    },
+    {
+     "answer": "Acridine orange",
+     "tier": "low",
+     "aliases": [
+      "AO",
+      "AO/PI",
+      "acridine orange/ethidium bromide"
+     ]
+    },
+    {
+     "answer": "Neutral red",
+     "tier": "low",
+     "aliases": [
+      "neutral red uptake",
+      "neutral red assay"
+     ]
+    },
+    {
+     "answer": "JC-1",
+     "tier": "low",
+     "aliases": [
+      "JC1",
+      "JC-1 dye"
+     ]
+    },
+    {
+     "answer": "TMRM or TMRE",
+     "tier": "low",
+     "aliases": [
+      "TMRM",
+      "TMRE",
+      "mitochondrial membrane potential",
+      "tetramethylrhodamine methyl ester",
+      "tetramethylrhodamine ethyl ester",
+      "tetramethylrhodamine",
+      "membrane potential dye",
+      "MitoTracker",
+      "MitoTracker Red",
+      "rhodamine 123",
+      "DiOC6"
+     ]
+    },
+    {
+     "answer": "WST-1",
+     "tier": "low",
+     "aliases": [
+      "WST1",
+      "WST-1 assay"
+     ]
+    },
+    {
+     "answer": "SRB",
+     "tier": "low",
+     "aliases": [
+      "sulforhodamine B",
+      "SRB assay",
+      "sulforhodamine"
+     ]
+    },
+    {
+     "answer": "Cytochrome c release",
+     "tier": "low",
+     "aliases": [
+      "cytochrome c",
+      "cytochrome c staining",
+      "cyt c"
+     ]
+    },
+    {
+     "answer": "Sub-G1 DNA content",
+     "tier": "low",
+     "aliases": [
+      "sub-G1",
+      "sub-G1 peak",
+      "hypodiploid peak",
+      "DNA content",
+      "subG1 analysis"
+     ]
+    },
+    {
+     "answer": "YO-PRO-1",
+     "tier": "low",
+     "aliases": [
+      "YO-PRO",
+      "YOPRO"
+     ]
+    },
+    {
+     "answer": "TO-PRO-3",
+     "tier": "low",
+     "aliases": [
+      "TO-PRO",
+      "TO-PRO-1",
+      "TOPRO3",
+      "TOPRO"
+     ]
+    },
+    {
+     "answer": "DRAQ7",
+     "tier": "low",
+     "aliases": [
+      "DRAQ-7"
+     ]
+    },
+    {
+     "answer": "Fluorescein diacetate",
+     "tier": "low",
+     "aliases": [
+      "FDA",
+      "FDA staining",
+      "carboxyfluorescein diacetate",
+      "CFDA",
+      "FDA/PI"
+     ]
+    },
+    {
+     "answer": "Flow cytometry",
+     "tier": "low",
+     "aliases": [
+      "FACS",
+      "flow",
+      "forward and side scatter",
+      "forward scatter",
+      "flow cytometer"
+     ]
+    },
+    {
+     "answer": "Cell counting",
+     "tier": "low",
+     "aliases": [
+      "cell counter",
+      "hemocytometer",
+      "counting cells",
+      "cell count",
+      "haemocytometer",
+      "automated cell counter",
+      "Countess",
+      "cell number"
+     ]
+    },
+    {
+     "answer": "Microscopy",
+     "tier": "low",
+     "aliases": [
+      "cell morphology",
+      "morphology",
+      "light microscopy",
+      "phase contrast",
+      "Incucyte",
+      "live imaging",
+      "blebbing",
+      "live-cell imaging",
+      "looking under a microscope",
+      "cell shape"
+     ]
+    },
+    {
+     "answer": "RealTime-Glo",
+     "tier": "low",
+     "aliases": [
+      "RealTime Glo",
+      "RealTime-Glo MT",
+      "real time glo"
+     ]
+    },
+    {
+     "answer": "GSDMD cleavage",
+     "tier": "low",
+     "aliases": [
+      "gasdermin D",
+      "gasdermin D cleavage",
+      "cleaved gasdermin D",
+      "GSDMD",
+      "phospho-MLKL",
+      "pMLKL",
+      "MLKL phosphorylation"
+     ]
+    },
+    {
+     "answer": "Erythrosin B",
+     "tier": "off",
+     "aliases": [
+      "erythrosin",
+      "erythrosine B",
+      "erythrosine"
+     ]
+    },
+    {
+     "answer": "Eosin",
+     "tier": "off",
+     "aliases": [
+      "eosin Y",
+      "eosin-nigrosin",
+      "nigrosin",
+      "eosin nigrosin"
+     ]
+    },
+    {
+     "answer": "Evans blue",
+     "tier": "off",
+     "aliases": []
+    },
+    {
+     "answer": "Methylene blue",
+     "tier": "off",
+     "aliases": [
+      "methylene blue staining",
+      "methylene violet"
+     ]
+    },
+    {
+     "answer": "Impedance",
+     "tier": "off",
+     "aliases": [
+      "xCELLigence",
+      "electrical impedance",
+      "ECIS",
+      "real-time cell analysis",
+      "RTCA",
+      "impedance assay"
+     ]
+    },
+    {
+     "answer": "Phloxine B",
+     "tier": "off",
+     "aliases": [
+      "phloxine"
+     ]
+    },
+    {
+     "answer": "Cytokeratin 18 fragment",
+     "tier": "off",
+     "aliases": [
+      "M30",
+      "M65",
+      "cleaved keratin 18",
+      "M30 antibody",
+      "CK18",
+      "caspase-cleaved cytokeratin 18",
+      "keratin 18",
+      "cleaved cytokeratin 18"
+     ]
+    },
+    {
+     "answer": "Adenylate kinase release",
+     "tier": "off",
+     "aliases": [
+      "adenylate kinase",
+      "ToxiLight",
+      "HMGB1 release",
+      "HMGB1"
+     ]
+    }
+   ],
+   "reject": [
+    "Ki-67",
+    "BrdU",
+    "EdU",
+    "CFSE",
+    "Coomassie blue",
+    "Bradford",
+    "BCA",
+    "bromophenol blue"
+   ]
+  },
+  {
+   "id": "cell-death-proteostasis-07",
+   "text": "Name a disease linked to a protein that misfolds or clumps together",
+   "difficulty": "easy",
+   "family": "misfolding-diseases",
+   "note": "In many prion diseases the infectious agent is a protein with the same amino acid sequence as the healthy one, only folded differently.",
+   "sources": [
+    "General knowledge: protein misfolding and conformational diseases as taught in biochemistry and cell biology courses",
+    "Second-Generation Pharmacological Chaperones: Beyond Inhibitors (Gaucher, Fabry, Pompe, PKU), https://pmc.ncbi.nlm.nih.gov/articles/PMC7397201/"
+   ],
+   "answers": [
+    {
+     "answer": "Alzheimer's disease",
+     "tier": "well",
+     "aliases": [
+      "Alzheimers",
+      "Alzheimer",
+      "Alzheimer disease",
+      "AD"
+     ]
+    },
+    {
+     "answer": "Parkinson's disease",
+     "tier": "well",
+     "aliases": [
+      "Parkinsons",
+      "Parkinson",
+      "Parkinson disease",
+      "PD"
+     ]
+    },
+    {
+     "answer": "Huntington's disease",
+     "tier": "high",
+     "aliases": [
+      "Huntingtons",
+      "Huntington",
+      "Huntington disease",
+      "HD",
+      "Huntington's chorea"
+     ]
+    },
+    {
+     "answer": "Creutzfeldt-Jakob disease",
+     "tier": "high",
+     "aliases": [
+      "CJD",
+      "prion disease",
+      "prion diseases",
+      "vCJD",
+      "Creutzfeldt Jakob",
+      "variant CJD",
+      "transmissible spongiform encephalopathy",
+      "spongiform encephalopathy"
+     ]
+    },
+    {
+     "answer": "Mad cow disease",
+     "tier": "high",
+     "aliases": [
+      "BSE",
+      "bovine spongiform encephalopathy",
+      "mad cow"
+     ]
+    },
+    {
+     "answer": "ALS",
+     "tier": "high",
+     "aliases": [
+      "amyotrophic lateral sclerosis",
+      "Lou Gehrig's disease",
+      "motor neuron disease",
+      "motor neurone disease",
+      "Lou Gehrig disease"
+     ]
+    },
+    {
+     "answer": "Cystic fibrosis",
+     "tier": "high",
+     "aliases": [
+      "CF"
+     ]
+    },
+    {
+     "answer": "Sickle cell disease",
+     "tier": "high",
+     "aliases": [
+      "sickle cell anemia",
+      "sickle cell",
+      "sickle cell anaemia",
+      "sickle-cell"
+     ]
+    },
+    {
+     "answer": "Type 2 diabetes",
+     "tier": "mid",
+     "aliases": [
+      "diabetes",
+      "T2D",
+      "type II diabetes",
+      "diabetes mellitus",
+      "type 2 diabetes mellitus"
+     ]
+    },
+    {
+     "answer": "Amyloidosis",
+     "tier": "mid",
+     "aliases": [
+      "systemic amyloidosis",
+      "AA amyloidosis",
+      "amyloid disease",
+      "serum amyloid A amyloidosis"
+     ]
+    },
+    {
+     "answer": "Light-chain amyloidosis",
+     "tier": "mid",
+     "aliases": [
+      "AL amyloidosis",
+      "AL",
+      "immunoglobulin light chain amyloidosis",
+      "primary amyloidosis"
+     ]
+    },
+    {
+     "answer": "Transthyretin amyloidosis",
+     "tier": "mid",
+     "aliases": [
+      "ATTR",
+      "ATTR amyloidosis",
+      "TTR amyloidosis",
+      "familial amyloid polyneuropathy",
+      "ATTR-CM",
+      "transthyretin cardiomyopathy",
+      "cardiac amyloidosis",
+      "senile systemic amyloidosis",
+      "hATTR",
+      "familial amyloid cardiomyopathy",
+      "transthyretin amyloid cardiomyopathy"
+     ]
+    },
+    {
+     "answer": "Frontotemporal dementia",
+     "tier": "mid",
+     "aliases": [
+      "FTD",
+      "frontotemporal lobar degeneration",
+      "FTLD",
+      "tauopathy",
+      "tauopathies"
+     ]
+    },
+    {
+     "answer": "Lewy body dementia",
+     "tier": "mid",
+     "aliases": [
+      "dementia with Lewy bodies",
+      "DLB",
+      "LBD",
+      "Lewy body disease"
+     ]
+    },
+    {
+     "answer": "Alpha-1 antitrypsin deficiency",
+     "tier": "mid",
+     "aliases": [
+      "alpha-1 antitrypsin",
+      "A1AT deficiency",
+      "AATD",
+      "alpha 1",
+      "antitrypsin deficiency",
+      "hereditary emphysema",
+      "serpinopathy"
+     ]
+    },
+    {
+     "answer": "Kuru",
+     "tier": "mid",
+     "aliases": []
+    },
+    {
+     "answer": "Scrapie",
+     "tier": "mid",
+     "aliases": []
+    },
+    {
+     "answer": "Chronic traumatic encephalopathy",
+     "tier": "mid",
+     "aliases": [
+      "CTE"
+     ]
+    },
+    {
+     "answer": "Cataracts",
+     "tier": "mid",
+     "aliases": [
+      "cataract",
+      "lens cataract"
+     ]
+    },
+    {
+     "answer": "Dementia",
+     "tier": "mid",
+     "aliases": [
+      "senile dementia",
+      "neurodegeneration",
+      "neurodegenerative disease"
+     ]
+    },
+    {
+     "answer": "Chronic wasting disease",
+     "tier": "low",
+     "aliases": [
+      "CWD",
+      "zombie deer disease"
+     ]
+    },
+    {
+     "answer": "Fatal familial insomnia",
+     "tier": "low",
+     "aliases": [
+      "FFI",
+      "fatal insomnia"
+     ]
+    },
+    {
+     "answer": "Gerstmann-Straussler-Scheinker syndrome",
+     "tier": "low",
+     "aliases": [
+      "GSS",
+      "Gerstmann Straussler Scheinker",
+      "Gerstmann-Straussler-Scheinker disease"
+     ]
+    },
+    {
+     "answer": "Multiple system atrophy",
+     "tier": "low",
+     "aliases": [
+      "MSA",
+      "Shy-Drager syndrome"
+     ]
+    },
+    {
+     "answer": "Progressive supranuclear palsy",
+     "tier": "low",
+     "aliases": [
+      "PSP"
+     ]
+    },
+    {
+     "answer": "Corticobasal degeneration",
+     "tier": "low",
+     "aliases": [
+      "CBD",
+      "corticobasal syndrome"
+     ]
+    },
+    {
+     "answer": "Pick's disease",
+     "tier": "low",
+     "aliases": [
+      "Picks disease",
+      "Pick disease"
+     ]
+    },
+    {
+     "answer": "Spinocerebellar ataxia",
+     "tier": "low",
+     "aliases": [
+      "SCA",
+      "Machado-Joseph disease",
+      "SCA3",
+      "ataxia",
+      "spinocerebellar ataxia type 3",
+      "SCA1",
+      "polyglutamine disease",
+      "polyQ disease"
+     ]
+    },
+    {
+     "answer": "Spinal and bulbar muscular atrophy",
+     "tier": "low",
+     "aliases": [
+      "SBMA",
+      "Kennedy's disease",
+      "Kennedy disease",
+      "Kennedys disease"
+     ]
+    },
+    {
+     "answer": "Charcot-Marie-Tooth disease",
+     "tier": "low",
+     "aliases": [
+      "CMT",
+      "Charcot Marie Tooth"
+     ]
+    },
+    {
+     "answer": "Retinitis pigmentosa",
+     "tier": "low",
+     "aliases": [
+      "RP"
+     ]
+    },
+    {
+     "answer": "Gaucher disease",
+     "tier": "low",
+     "aliases": [
+      "Gaucher's disease",
+      "Gaucher",
+      "Gauchers disease"
+     ]
+    },
+    {
+     "answer": "Fabry disease",
+     "tier": "low",
+     "aliases": [
+      "Fabry's disease",
+      "Fabry",
+      "Fabrys disease"
+     ]
+    },
+    {
+     "answer": "Phenylketonuria",
+     "tier": "low",
+     "aliases": [
+      "PKU"
+     ]
+    },
+    {
+     "answer": "Cerebral amyloid angiopathy",
+     "tier": "low",
+     "aliases": [
+      "CAA",
+      "amyloid angiopathy",
+      "Icelandic cerebral amyloid angiopathy"
+     ]
+    },
+    {
+     "answer": "Dialysis-related amyloidosis",
+     "tier": "low",
+     "aliases": [
+      "beta-2 microglobulin amyloidosis",
+      "dialysis amyloidosis"
+     ]
+    },
+    {
+     "answer": "Cancer",
+     "tier": "low",
+     "aliases": [
+      "cancers",
+      "tumors",
+      "misfolded p53",
+      "p53 cancers",
+      "tumours",
+      "Li-Fraumeni syndrome"
+     ]
+    },
+    {
+     "answer": "Osteogenesis imperfecta",
+     "tier": "low",
+     "aliases": [
+      "brittle bone disease",
+      "brittle bones"
+     ]
+    },
+    {
+     "answer": "Multiple myeloma",
+     "tier": "low",
+     "aliases": [
+      "light chain deposition disease",
+      "cast nephropathy",
+      "myeloma",
+      "plasma cell myeloma"
+     ]
+    },
+    {
+     "answer": "Inclusion body myositis",
+     "tier": "low",
+     "aliases": [
+      "IBM",
+      "sporadic inclusion body myositis",
+      "myositis"
+     ]
+    },
+    {
+     "answer": "Down syndrome",
+     "tier": "low",
+     "aliases": [
+      "Down's syndrome",
+      "trisomy 21"
+     ]
+    },
+    {
+     "answer": "Desmin-related myopathy",
+     "tier": "low",
+     "aliases": [
+      "desminopathy",
+      "myofibrillar myopathy",
+      "desmin myopathy",
+      "desmin-related cardiomyopathy"
+     ]
+    },
+    {
+     "answer": "Pompe disease",
+     "tier": "low",
+     "aliases": [
+      "Pompe",
+      "Pompe's disease"
+     ]
+    },
+    {
+     "answer": "Thalassemia",
+     "tier": "low",
+     "aliases": [
+      "beta thalassemia",
+      "beta-thalassemia",
+      "thalassaemia",
+      "alpha thalassemia",
+      "Heinz body anemia"
+     ]
+    },
+    {
+     "answer": "LATE",
+     "tier": "low",
+     "aliases": [
+      "limbic-predominant age-related TDP-43 encephalopathy",
+      "LATE dementia",
+      "TDP-43 proteinopathy"
+     ]
+    },
+    {
+     "answer": "Alexander disease",
+     "tier": "off",
+     "aliases": [
+      "Alexander's disease",
+      "Alexanders disease"
+     ]
+    },
+    {
+     "answer": "Nephrogenic diabetes insipidus",
+     "tier": "off",
+     "aliases": [
+      "diabetes insipidus",
+      "arginine vasopressin resistance"
+     ]
+    },
+    {
+     "answer": "Familial hypercholesterolemia",
+     "tier": "off",
+     "aliases": [
+      "hypercholesterolemia",
+      "familial hypercholesterolaemia",
+      "FH"
+     ]
+    },
+    {
+     "answer": "Tay-Sachs disease",
+     "tier": "off",
+     "aliases": [
+      "Tay-Sachs",
+      "Tay Sachs"
+     ]
+    },
+    {
+     "answer": "Preeclampsia",
+     "tier": "off",
+     "aliases": [
+      "pre-eclampsia"
+     ]
+    },
+    {
+     "answer": "Gelatin-like corneal dystrophy",
+     "tier": "off",
+     "aliases": [
+      "corneal dystrophy",
+      "lattice corneal dystrophy"
+     ]
+    },
+    {
+     "answer": "Polycystic kidney or liver disease",
+     "tier": "off",
+     "aliases": [
+      "polycystic kidney disease",
+      "PKD",
+      "polycystic liver disease",
+      "ADPKD"
+     ]
+    },
+    {
+     "answer": "Pulmonary alveolar proteinosis or surfactant lung disease",
+     "tier": "off",
+     "aliases": [
+      "interstitial lung disease",
+      "pulmonary fibrosis",
+      "surfactant protein C deficiency",
+      "idiopathic pulmonary fibrosis"
+     ]
+    },
+    {
+     "answer": "Medullary cystic kidney disease",
+     "tier": "off",
+     "aliases": [
+      "familial juvenile hyperuricemic nephropathy",
+      "uromodulin kidney disease",
+      "UMOD kidney disease",
+      "MUC1 kidney disease",
+      "ADTKD"
+     ]
+    }
+   ],
+   "reject": [
+    "scurvy",
+    "malaria",
+    "multiple sclerosis",
+    "hemophilia"
+   ]
+  },
+  {
+   "id": "cell-death-proteostasis-08",
+   "text": "Name an enzyme, vitamin or other molecule that helps protect human cells from oxidative damage",
+   "difficulty": "easy",
+   "family": "antioxidant-defense",
+   "note": "In the lab, catalase is the enzyme that makes hydrogen peroxide fizz on a cut: it splits it into water and oxygen gas.",
+   "sources": [
+    "Recent progress in ferroptosis: inducers and inhibitors, https://pmc.ncbi.nlm.nih.gov/articles/PMC9800531/",
+    "Activators of Nrf2 to Counteract Neurodegenerative Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10045503/",
+    "General knowledge: cellular antioxidant defenses as taught in biochemistry courses"
+   ],
+   "answers": [
+    {
+     "answer": "Glutathione",
+     "tier": "well",
+     "aliases": [
+      "GSH",
+      "reduced glutathione"
+     ]
+    },
+    {
+     "answer": "Vitamin C",
+     "tier": "well",
+     "aliases": [
+      "ascorbic acid",
+      "ascorbate",
+      "vit C",
+      "L-ascorbic acid"
+     ]
+    },
+    {
+     "answer": "Superoxide dismutase",
+     "tier": "well",
+     "aliases": [
+      "SOD",
+      "SOD1",
+      "SOD2",
+      "SOD3",
+      "MnSOD",
+      "Cu/Zn SOD",
+      "superoxide dismutase 1"
+     ]
+    },
+    {
+     "answer": "Catalase",
+     "tier": "well",
+     "aliases": [
+      "CAT"
+     ]
+    },
+    {
+     "answer": "Vitamin E",
+     "tier": "high",
+     "aliases": [
+      "tocopherol",
+      "alpha-tocopherol",
+      "vit E",
+      "tocotrienol"
+     ]
+    },
+    {
+     "answer": "Glutathione peroxidase",
+     "tier": "high",
+     "aliases": [
+      "GPX4",
+      "GPX",
+      "GPX1",
+      "glutathione peroxidase 4",
+      "glutathione peroxidases"
+     ]
+    },
+    {
+     "answer": "Vitamin A and carotenoids",
+     "tier": "high",
+     "aliases": [
+      "beta-carotene",
+      "vitamin A",
+      "carotenoids",
+      "lutein",
+      "lycopene",
+      "retinol",
+      "zeaxanthin",
+      "carotene",
+      "carotenoid",
+      "astaxanthin"
+     ]
+    },
+    {
+     "answer": "NADPH",
+     "tier": "high",
+     "aliases": [
+      "nicotinamide adenine dinucleotide phosphate"
+     ]
+    },
+    {
+     "answer": "Peroxiredoxin",
+     "tier": "high",
+     "aliases": [
+      "PRDX",
+      "peroxiredoxins",
+      "PRX",
+      "PRDX1",
+      "PRDX6",
+      "PRDX2",
+      "PRDX3"
+     ]
+    },
+    {
+     "answer": "Thioredoxin",
+     "tier": "mid",
+     "aliases": [
+      "TRX",
+      "TXN",
+      "thioredoxin-1",
+      "thioredoxins"
+     ]
+    },
+    {
+     "answer": "Coenzyme Q10",
+     "tier": "mid",
+     "aliases": [
+      "CoQ10",
+      "ubiquinol",
+      "ubiquinone",
+      "coenzyme Q",
+      "CoQ"
+     ]
+    },
+    {
+     "answer": "NRF2",
+     "tier": "mid",
+     "aliases": [
+      "NFE2L2",
+      "KEAP1-NRF2 pathway"
+     ]
+    },
+    {
+     "answer": "N-acetylcysteine",
+     "tier": "mid",
+     "aliases": [
+      "NAC",
+      "acetylcysteine",
+      "N-acetyl cysteine",
+      "Mucomyst"
+     ]
+    },
+    {
+     "answer": "Selenium",
+     "tier": "mid",
+     "aliases": [
+      "selenocysteine",
+      "selenoproteins",
+      "selenoprotein",
+      "selenoprotein P"
+     ]
+    },
+    {
+     "answer": "Uric acid",
+     "tier": "mid",
+     "aliases": [
+      "urate"
+     ]
+    },
+    {
+     "answer": "Melatonin",
+     "tier": "mid",
+     "aliases": []
+    },
+    {
+     "answer": "Cysteine",
+     "tier": "mid",
+     "aliases": [
+      "cystine",
+      "L-cysteine",
+      "thiols"
+     ]
+    },
+    {
+     "answer": "Heme oxygenase-1",
+     "tier": "mid",
+     "aliases": [
+      "HO-1",
+      "HMOX1",
+      "heme oxygenase",
+      "haem oxygenase",
+      "HO1"
+     ]
+    },
+    {
+     "answer": "Polyphenols",
+     "tier": "mid",
+     "aliases": [
+      "resveratrol",
+      "quercetin",
+      "flavonoids",
+      "curcumin",
+      "EGCG",
+      "catechins",
+      "anthocyanins",
+      "flavonoid",
+      "polyphenol",
+      "epigallocatechin gallate",
+      "green tea"
+     ]
+    },
+    {
+     "answer": "Glutathione reductase",
+     "tier": "mid",
+     "aliases": [
+      "GSR",
+      "GR"
+     ]
+    },
+    {
+     "answer": "Peroxidase",
+     "tier": "mid",
+     "aliases": [
+      "peroxidases",
+      "lactoperoxidase",
+      "ascorbate peroxidase"
+     ]
+    },
+    {
+     "answer": "Thioredoxin reductase",
+     "tier": "low",
+     "aliases": [
+      "TXNRD1",
+      "TrxR",
+      "TXNRD",
+      "TXNRD2"
+     ]
+    },
+    {
+     "answer": "NQO1",
+     "tier": "low",
+     "aliases": [
+      "NAD(P)H quinone oxidoreductase",
+      "NAD(P)H:quinone oxidoreductase 1",
+      "quinone reductase",
+      "NAD(P)H quinone dehydrogenase 1",
+      "DT-diaphorase"
+     ]
+    },
+    {
+     "answer": "Bilirubin",
+     "tier": "low",
+     "aliases": [
+      "biliverdin",
+      "biliverdin reductase",
+      "BVRA"
+     ]
+    },
+    {
+     "answer": "Glutathione S-transferase",
+     "tier": "low",
+     "aliases": [
+      "GST",
+      "GSTs",
+      "glutathione transferase"
+     ]
+    },
+    {
+     "answer": "Lipoic acid",
+     "tier": "low",
+     "aliases": [
+      "alpha-lipoic acid",
+      "lipoate",
+      "dihydrolipoic acid",
+      "ALA"
+     ]
+    },
+    {
+     "answer": "FSP1",
+     "tier": "low",
+     "aliases": [
+      "AIFM2",
+      "ferroptosis suppressor protein 1"
+     ]
+    },
+    {
+     "answer": "Glutaredoxin",
+     "tier": "low",
+     "aliases": [
+      "GRX",
+      "GLRX",
+      "glutaredoxins"
+     ]
+    },
+    {
+     "answer": "Ferritin",
+     "tier": "low",
+     "aliases": [
+      "FTH1",
+      "iron storage protein",
+      "mitochondrial ferritin"
+     ]
+    },
+    {
+     "answer": "Albumin",
+     "tier": "low",
+     "aliases": [
+      "human serum albumin",
+      "serum albumin",
+      "HSA"
+     ]
+    },
+    {
+     "answer": "Transferrin or ceruloplasmin",
+     "tier": "low",
+     "aliases": [
+      "transferrin",
+      "ceruloplasmin",
+      "lactoferrin",
+      "haptoglobin",
+      "hemopexin",
+      "caeruloplasmin"
+     ]
+    },
+    {
+     "answer": "Glucose-6-phosphate dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "G6PD",
+      "G6PDH",
+      "pentose phosphate pathway",
+      "6-phosphogluconate dehydrogenase"
+     ]
+    },
+    {
+     "answer": "Zinc",
+     "tier": "low",
+     "aliases": [
+      "Zn",
+      "zinc ion"
+     ]
+    },
+    {
+     "answer": "Manganese",
+     "tier": "low",
+     "aliases": [
+      "Mn",
+      "copper"
+     ]
+    },
+    {
+     "answer": "Taurine",
+     "tier": "low",
+     "aliases": [
+      "hypotaurine"
+     ]
+    },
+    {
+     "answer": "Tetrahydrobiopterin",
+     "tier": "low",
+     "aliases": [
+      "BH4",
+      "GCH1",
+      "biopterin"
+     ]
+    },
+    {
+     "answer": "Methionine sulfoxide reductase",
+     "tier": "low",
+     "aliases": [
+      "MSRA",
+      "MSR",
+      "MSRB",
+      "methionine sulphoxide reductase",
+      "MsrB1"
+     ]
+    },
+    {
+     "answer": "DNA repair enzymes",
+     "tier": "low",
+     "aliases": [
+      "OGG1",
+      "MUTYH",
+      "8-oxoguanine glycosylase",
+      "MTH1",
+      "base excision repair",
+      "NUDT1",
+      "NEIL1",
+      "APE1"
+     ]
+    },
+    {
+     "answer": "Glutamate-cysteine ligase",
+     "tier": "low",
+     "aliases": [
+      "GCLC",
+      "GCL",
+      "GCLM",
+      "gamma-glutamylcysteine synthetase",
+      "glutathione synthetase",
+      "GSS",
+      "glutamate cysteine ligase"
+     ]
+    },
+    {
+     "answer": "xCT",
+     "tier": "low",
+     "aliases": [
+      "SLC7A11",
+      "system xc-",
+      "cystine/glutamate antiporter",
+      "cystine transporter",
+      "system xc"
+     ]
+    },
+    {
+     "answer": "Vitamin K",
+     "tier": "low",
+     "aliases": [
+      "menaquinone",
+      "phylloquinone",
+      "vitamin K hydroquinone",
+      "VKORC1L1"
+     ]
+    },
+    {
+     "answer": "Pyruvate",
+     "tier": "low",
+     "aliases": [
+      "pyruvic acid",
+      "alpha-ketoglutarate"
+     ]
+    },
+    {
+     "answer": "Vitamin B2 or B3",
+     "tier": "low",
+     "aliases": [
+      "riboflavin",
+      "niacin",
+      "vitamin B2",
+      "vitamin B3",
+      "nicotinamide",
+      "NAD+",
+      "niacinamide",
+      "NADH",
+      "FAD"
+     ]
+    },
+    {
+     "answer": "Aldehyde dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "ALDH2",
+      "ALDH",
+      "aldehyde dehydrogenase 2",
+      "ALDH3A1"
+     ]
+    },
+    {
+     "answer": "Vitamin D",
+     "tier": "low",
+     "aliases": [
+      "cholecalciferol",
+      "calcitriol"
+     ]
+    },
+    {
+     "answer": "Sulforaphane",
+     "tier": "low",
+     "aliases": [
+      "broccoli sprout extract"
+     ]
+    },
+    {
+     "answer": "DJ-1",
+     "tier": "off",
+     "aliases": [
+      "PARK7",
+      "protein deglycase DJ-1"
+     ]
+    },
+    {
+     "answer": "Metallothionein",
+     "tier": "off",
+     "aliases": [
+      "MT1",
+      "metallothioneins",
+      "MT2A",
+      "MT3"
+     ]
+    },
+    {
+     "answer": "Ergothioneine",
+     "tier": "off",
+     "aliases": [
+      "L-ergothioneine"
+     ]
+    },
+    {
+     "answer": "Carnosine",
+     "tier": "off",
+     "aliases": [
+      "anserine",
+      "L-carnosine",
+      "homocarnosine"
+     ]
+    },
+    {
+     "answer": "Sestrin",
+     "tier": "off",
+     "aliases": [
+      "SESN1",
+      "SESN2",
+      "sestrins",
+      "sestrin 2",
+      "SESN3"
+     ]
+    },
+    {
+     "answer": "Paraoxonase",
+     "tier": "off",
+     "aliases": [
+      "PON1",
+      "PON2",
+      "paraoxonases"
+     ]
+    },
+    {
+     "answer": "Hydrogen sulfide",
+     "tier": "off",
+     "aliases": [
+      "persulfides",
+      "H2S",
+      "glutathione persulfide",
+      "hydrogen sulphide",
+      "polysulfides"
+     ]
+    },
+    {
+     "answer": "Sulfiredoxin",
+     "tier": "off",
+     "aliases": [
+      "SRXN1",
+      "SRX1"
+     ]
+    },
+    {
+     "answer": "Plasmalogens",
+     "tier": "off",
+     "aliases": [
+      "plasmalogen",
+      "ether lipids",
+      "7-dehydrocholesterol",
+      "7-DHC"
+     ]
+    },
+    {
+     "answer": "Nicotinamide nucleotide transhydrogenase",
+     "tier": "off",
+     "aliases": [
+      "NNT",
+      "transhydrogenase"
+     ]
+    },
+    {
+     "answer": "Thiosulfate sulfurtransferase or other detox quinones",
+     "tier": "off",
+     "aliases": [
+      "squalene",
+      "mitoquinone",
+      "MitoQ"
+     ]
+    }
+   ],
+   "reject": [
+    "NADPH oxidase",
+    "NOX",
+    "xanthine oxidase",
+    "KEAP1",
+    "hydrogen peroxide",
+    "superoxide",
+    "myeloperoxidase"
+   ]
+  }
+ ]
+}

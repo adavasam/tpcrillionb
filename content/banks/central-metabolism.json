@@ -148,7 +148,6 @@
      "answer": "Phosphoglycerate mutase",
      "tier": "off",
      "aliases": [
-      "PGM",
       "PGAM",
       "PGAM1",
       "PGAM2",
@@ -185,7 +184,8 @@
    "family": "tca-cycle",
    "note": "Nature turned down Hans Krebs's 1937 report of the cycle, so he published it in the journal Enzymologia instead.",
    "sources": [
-    "General knowledge: the citric acid cycle, taught in every biochemistry course; the Nature rejection is a widely told piece of its history"
+    "Wikipedia, Hans Adolf Krebs (rejection by Nature on 14 June 1937, publication in Enzymologia), https://en.wikipedia.org/wiki/Hans_Adolf_Krebs",
+    "General knowledge: the citric acid cycle, taught in every biochemistry course"
    ],
    "answers": [
     {
@@ -547,19 +547,22 @@
      "aliases": [
       "isovaleric acid",
       "3-methylbutanoic acid",
-      "3-methylbutyrate",
-      "isobutyrate",
+      "3-methylbutyrate"
+     ]
+    },
+    {
+     "answer": "Isobutyrate",
+     "tier": "off",
+     "aliases": [
       "isobutyric acid",
-      "2-methylpropanoic acid",
-      "branched-chain fatty acids",
-      "BCFA"
+      "2-methylpropanoate",
+      "2-methylpropanoic acid"
      ]
     },
     {
      "answer": "p-Cresol",
      "tier": "off",
      "aliases": [
-      "cresol",
       "4-methylphenol",
       "para-cresol"
      ]
@@ -575,7 +578,8 @@
     "capric acid",
     "malate",
     "malic acid",
-    "propanol"
+    "propanol",
+    "cresol"
    ]
   },
   {
@@ -796,8 +800,7 @@
      "aliases": [
       "de novo pyrimidine synthesis",
       "pyrimidine biosynthesis",
-      "uridine synthesis",
-      "nucleotide synthesis"
+      "uridine synthesis"
      ]
     },
     {
@@ -824,8 +827,6 @@
      "aliases": [
       "mtFAS",
       "mtFASII",
-      "fatty acid synthesis",
-      "fatty acid biosynthesis",
       "FAS II"
      ]
     },
@@ -1124,7 +1125,7 @@
   },
   {
    "id": "central-metabolism-06",
-   "text": "Name a molecule or energy store that the human body can burn or spend to make ATP",
+   "text": "Name a fuel or energy store that human tissues can burn or spend to make ATP: a food, a body store or a fuel in the blood",
    "difficulty": "easy",
    "family": "fuels",
    "note": "In an all-out sprint, muscle's reserve of phosphocreatine lasts only about ten seconds.",
@@ -1243,24 +1244,6 @@
       "fruit sugar",
       "D-fructose"
      ]
-    },
-    {
-     "answer": "Acetyl-CoA",
-     "tier": "mid",
-     "aliases": [
-      "acetyl coenzyme A"
-     ]
-    },
-    {
-     "answer": "NADH",
-     "tier": "mid",
-     "aliases": [
-      "NAD(P)H"
-     ]
-    },
-    {
-     "answer": "FADH2",
-     "tier": "mid"
     },
     {
      "answer": "Starch",
@@ -1400,34 +1383,6 @@
      ]
     },
     {
-     "answer": "Citrate",
-     "tier": "low",
-     "aliases": [
-      "citric acid"
-     ]
-    },
-    {
-     "answer": "Succinate",
-     "tier": "low",
-     "aliases": [
-      "succinic acid"
-     ]
-    },
-    {
-     "answer": "Malate",
-     "tier": "low",
-     "aliases": [
-      "malic acid"
-     ]
-    },
-    {
-     "answer": "Glucose-6-phosphate",
-     "tier": "low",
-     "aliases": [
-      "G6P"
-     ]
-    },
-    {
      "answer": "Alanine",
      "tier": "low",
      "aliases": [
@@ -1501,56 +1456,6 @@
      ]
     },
     {
-     "answer": "Alpha-ketoglutarate",
-     "tier": "low",
-     "aliases": [
-      "a-ketoglutarate",
-      "aKG",
-      "ketoglutarate",
-      "2-oxoglutarate"
-     ]
-    },
-    {
-     "answer": "Fumarate",
-     "tier": "low",
-     "aliases": [
-      "fumaric acid"
-     ]
-    },
-    {
-     "answer": "Oxaloacetate",
-     "tier": "low",
-     "aliases": [
-      "oxaloacetic acid",
-      "OAA"
-     ]
-    },
-    {
-     "answer": "Phosphoenolpyruvate",
-     "tier": "low",
-     "aliases": [
-      "PEP"
-     ]
-    },
-    {
-     "answer": "1,3-Bisphosphoglycerate",
-     "tier": "low",
-     "aliases": [
-      "1,3-BPG"
-     ]
-    },
-    {
-     "answer": "Succinyl-CoA",
-     "tier": "low"
-    },
-    {
-     "answer": "GTP",
-     "tier": "low",
-     "aliases": [
-      "guanosine triphosphate"
-     ]
-    },
-    {
      "answer": "Branched-chain amino acids",
      "tier": "low",
      "aliases": [
@@ -1579,34 +1484,11 @@
      ]
     },
     {
-     "answer": "Glucose-1-phosphate",
-     "tier": "low",
-     "aliases": [
-      "G1P"
-     ]
-    },
-    {
-     "answer": "Fructose-1,6-bisphosphate",
-     "tier": "low",
-     "aliases": [
-      "F1,6BP",
-      "FBP",
-      "fructose 1,6-bisphosphate"
-     ]
-    },
-    {
      "answer": "Short-chain fatty acids",
      "tier": "low",
      "aliases": [
       "SCFA",
       "SCFAs"
-     ]
-    },
-    {
-     "answer": "ADP",
-     "tier": "off",
-     "aliases": [
-      "adenosine diphosphate"
      ]
     },
     {
@@ -1620,7 +1502,7 @@
     },
     {
      "answer": "Sorbitol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Xylitol",
@@ -1628,7 +1510,7 @@
     },
     {
      "answer": "Propionate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "propionic acid",
       "propanoate",
@@ -1755,7 +1637,9 @@
    "family": "glucose-hormones",
    "note": "Exendin-4, a peptide from Gila monster venom, mimics one of these gut hormones and became the diabetes drug exenatide.",
    "sources": [
-    "General knowledge: hormonal control of blood glucose, taught in physiology and endocrinology courses"
+    "General knowledge: hormonal control of blood glucose, taught in physiology and endocrinology courses",
+    "Wikipedia, Asprosin (fasting-induced, stimulates hepatic glucose release), https://en.wikipedia.org/wiki/Asprosin",
+    "Wikipedia, Insulin-like growth factor 2 (tumour IGF-2 excess causes hypoglycaemia, Doege-Potter syndrome), https://en.wikipedia.org/wiki/Insulin-like_growth_factor_2"
    ],
    "answers": [
     {
@@ -1902,10 +1786,6 @@
     },
     {
      "answer": "Asprosin",
-     "tier": "off"
-    },
-    {
-     "answer": "Resistin",
      "tier": "off"
     },
     {
@@ -2762,7 +2642,11 @@
    "family": "named-cycles",
    "note": "In 1947 Gerty Cori became the first woman to win the Nobel Prize in Physiology or Medicine.",
    "sources": [
-    "General knowledge: eponymous pathways, cycles and effects in biochemistry texts and reviews"
+    "General knowledge: eponymous pathways, cycles and effects in biochemistry texts and reviews",
+    "Europe PMC, literature using the term \"Custers effect\", https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Custers%20effect%22&format=json",
+    "Europe PMC, literature using the term \"Weimberg pathway\", https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Weimberg%20pathway%22&format=json",
+    "Wikipedia, Arthur Harden, https://en.wikipedia.org/wiki/Arthur_Harden",
+    "University of Edinburgh BS2003 lipid metabolism chapter, section 9.7 (\"The Lynen cycle describes the formation of acetoacetate from two molecules of acetyl-CoA\"), https://bookdown.org/jcog196013/BS2003/lipid-metabolism.html"
    ],
    "answers": [
     {
@@ -3054,27 +2938,6 @@
      ]
     },
     {
-     "answer": "Felig",
-     "tier": "off",
-     "aliases": [
-      "Philip Felig"
-     ]
-    },
-    {
-     "answer": "Harden",
-     "tier": "off",
-     "aliases": [
-      "Arthur Harden"
-     ]
-    },
-    {
-     "answer": "Young",
-     "tier": "off",
-     "aliases": [
-      "William Young"
-     ]
-    },
-    {
      "answer": "Yang",
      "tier": "off",
      "aliases": [
@@ -3227,8 +3090,7 @@
       "GADP",
       "GA3P",
       "glyceraldehyde phosphate",
-      "PGAL",
-      "triose phosphate"
+      "PGAL"
      ]
     },
     {
@@ -3313,7 +3175,8 @@
    "family": "acetyl-coa",
    "note": "Fritz Lipmann, who discovered coenzyme A, said the A stood for activation of acetate.",
    "sources": [
-    "UniProtKB, reviewed human enzymes with acetyl-CoA in their annotated reactions (CHEBI:57288), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(chebi:57288)&format=tsv&fields=gene_primary,cc_catalytic_activity"
+    "UniProtKB, reviewed human enzymes with acetyl-CoA in their annotated reactions (CHEBI:57288), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(chebi:57288)&format=tsv&fields=gene_primary,cc_catalytic_activity",
+    "Wikipedia, Coenzyme A (named by Fritz Lipmann in 1946 for \"activation of acetate\"), https://en.wikipedia.org/wiki/Coenzyme_A"
    ],
    "answers": [
     {
@@ -3436,8 +3299,6 @@
      "aliases": [
       "GlcNAc-6-phosphate",
       "GlcNAc-6-P",
-      "GlcNAc",
-      "N-acetylglucosamine",
       "N-acetyl-D-glucosamine 6-phosphate"
      ]
     },
@@ -3522,16 +3383,6 @@
      ]
     },
     {
-     "answer": "Acetyldihydrolipoamide",
-     "tier": "low",
-     "aliases": [
-      "acetyllipoamide",
-      "acetyl-lipoamide",
-      "S-acetyldihydrolipoamide",
-      "acetyl-dihydrolipoamide"
-     ]
-    },
-    {
      "answer": "Acetyl-ACP",
      "tier": "low",
      "aliases": [
@@ -3553,15 +3404,6 @@
      "tier": "low",
      "aliases": [
       "acetylhistidine"
-     ]
-    },
-    {
-     "answer": "2-Amino-3-ketobutyrate",
-     "tier": "off",
-     "aliases": [
-      "2-amino-3-oxobutyrate",
-      "2-amino-3-oxobutanoate",
-      "aminoketobutyrate"
      ]
     },
     {
@@ -3663,8 +3505,6 @@
       "glycogen storage disease type I",
       "glucose-6-phosphatase deficiency",
       "von Gierke's disease",
-      "glycogen storage disease",
-      "GSD",
       "GSD 1",
       "GSD type I",
       "GSD type 1",
@@ -3816,9 +3656,7 @@
      "aliases": [
       "MODY2",
       "maturity-onset diabetes of the young",
-      "monogenic diabetes",
-      "GCK-MODY",
-      "neonatal diabetes"
+      "GCK-MODY"
      ]
     },
     {
@@ -4398,9 +4236,7 @@
       "3PG",
       "3-PG",
       "3-PGA",
-      "3-phosphoglyceric acid",
-      "phosphoglycerate",
-      "PGA"
+      "3-phosphoglyceric acid"
      ]
     },
     {
@@ -4480,7 +4316,6 @@
      "answer": "Dihydroxyacetone",
      "tier": "low",
      "aliases": [
-      "DHA",
       "glycerone"
      ]
     },
@@ -4928,13 +4763,6 @@
      ]
     },
     {
-     "answer": "HMG-CoA cycle",
-     "tier": "low",
-     "aliases": [
-      "Lynen cycle"
-     ]
-    },
-    {
      "answer": "Glutathione redox cycle",
      "tier": "low",
      "aliases": [
@@ -4978,9 +4806,7 @@
     {
      "answer": "Water-water cycle",
      "tier": "low",
-     "aliases": [
-      "Mehler reaction"
-     ]
+     "aliases": []
     },
     {
      "answer": "Proline cycle",
@@ -5045,13 +4871,6 @@
      "aliases": [
       "dicarboxylate-hydroxybutyrate cycle",
       "DC/4-HB cycle"
-     ]
-    },
-    {
-     "answer": "CETCH cycle",
-     "tier": "off",
-     "aliases": [
-      "CETCH"
      ]
     },
     {
@@ -5457,7 +5276,7 @@
   },
   {
    "id": "central-metabolism-19",
-   "text": "Name a molecule or cofactor that carries electrons somewhere between glucose and oxygen in human respiration",
+   "text": "Name an electron carrier of human respiration: a cofactor, metal center, carrier protein or complex between glucose and oxygen",
    "difficulty": "medium",
    "family": "respiratory-chain",
    "note": "Cytochrome c moonlights as an executioner: once it leaks into the cytosol it helps switch on caspases.",
@@ -5479,9 +5298,7 @@
      "tier": "high",
      "aliases": [
       "FAD",
-      "flavin adenine dinucleotide",
-      "flavin",
-      "flavins"
+      "flavin adenine dinucleotide"
      ]
     },
     {
@@ -5504,8 +5321,7 @@
      "answer": "Cytochrome c",
      "tier": "high",
      "aliases": [
-      "cyt c",
-      "cytochrome"
+      "cyt c"
      ]
     },
     {
@@ -5537,7 +5353,6 @@
      "tier": "mid",
      "aliases": [
       "haem",
-      "iron",
       "hemes",
       "heme b",
       "heme c"
@@ -5615,7 +5430,7 @@
     },
     {
      "answer": "Heme a3",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "cytochrome a3",
       "haem a3"
@@ -5652,28 +5467,12 @@
     },
     {
      "answer": "Dihydrolipoyl dehydrogenase",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "DLD",
       "E3",
       "dihydrolipoamide dehydrogenase",
       "lipoamide dehydrogenase"
-     ]
-    },
-    {
-     "answer": "Malate",
-     "tier": "off",
-     "aliases": [
-      "malic acid"
-     ]
-    },
-    {
-     "answer": "Glycerol-3-phosphate",
-     "tier": "off",
-     "aliases": [
-      "glycerol 3 phosphate",
-      "G3P",
-      "glycerol phosphate"
      ]
     }
    ],
@@ -5693,7 +5492,7 @@
   },
   {
    "id": "central-metabolism-20",
-   "text": "Name a human metabolite whose name traces back to a plant, animal, food, body part or body fluid",
+   "text": "Name a human metabolite whose name traces back to a plant, animal, food, body part, body fluid or natural material",
    "difficulty": "medium",
    "family": "metabolite-etymology",
    "note": "Bile acids hide a small zoo in their names: urso is bear, cheno is goose, hyo is pig and muri is mouse.",
@@ -6166,14 +5965,6 @@
      "tier": "low"
     },
     {
-     "answer": "Leukotriene",
-     "tier": "low",
-     "aliases": [
-      "leukotrienes",
-      "leukotriene B4"
-     ]
-    },
-    {
      "answer": "Malonate",
      "tier": "low",
      "aliases": [
@@ -6392,17 +6183,6 @@
      "tier": "off"
     },
     {
-     "answer": "Estradiol",
-     "tier": "off",
-     "aliases": [
-      "estrogen",
-      "oestrogen",
-      "estrone",
-      "estriol",
-      "oestradiol"
-     ]
-    },
-    {
      "answer": "Vanillylmandelic acid",
      "tier": "off",
      "aliases": [
@@ -6441,7 +6221,8 @@
    "note": "Pyruvate formate-lyase splits pyruvate with a radical parked on a glycine, so contact with oxygen kills it.",
    "sources": [
     "Rhea, reactions of pyruvate (CHEBI:15361), https://www.rhea-db.org/rhea?query=chebi:15361",
-    "ExPASy ENZYME database, enzyme.dat, https://ftp.expasy.org/databases/enzyme/enzyme.dat"
+    "ExPASy ENZYME database, enzyme.dat, https://ftp.expasy.org/databases/enzyme/enzyme.dat",
+    "Wikipedia, Pyruvate formate lyase (Gly734 glycyl radical; the enzyme is shut off by molecular oxygen), https://en.wikipedia.org/wiki/Pyruvate_formate_lyase"
    ],
    "answers": [
     {
@@ -6880,7 +6661,7 @@
    "note": "Deuterium tracing in 2014 showed folate metabolism making nearly as much NADPH in dividing cells as the pentose pathway.",
    "sources": [
     "UniProtKB, reviewed human enzymes with NADPH in their annotated reactions (CHEBI:57783), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(chebi:57783)&format=tsv&fields=gene_primary,cc_catalytic_activity",
-    "Fan et al. 2014, Quantitative flux analysis reveals folate-dependent NADPH production (abstract), https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22folate-dependent%20NADPH%20production%22"
+    "Europe PMC record for Fan et al. 2014, Quantitative flux analysis reveals folate-dependent NADPH production, Nature 510:298, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22folate-dependent+NADPH+production%22&format=json"
    ],
    "answers": [
     {
@@ -6998,13 +6779,6 @@
      ]
     },
     {
-     "answer": "MTHFD2",
-     "tier": "low",
-     "aliases": [
-      "methylenetetrahydrofolate dehydrogenase 2"
-     ]
-    },
-    {
      "answer": "ALDH1L2",
      "tier": "low",
      "aliases": [
@@ -7019,8 +6793,6 @@
      "answer": "ALDH3A1",
      "tier": "off",
      "aliases": [
-      "aldehyde dehydrogenase",
-      "ALDH",
       "aldehyde dehydrogenase 3A1"
      ]
     },
@@ -7044,7 +6816,8 @@
     "malate dehydrogenase",
     "IDH3",
     "NAD-malic enzyme",
-    "malic enzyme 2"
+    "malic enzyme 2",
+    "MTHFD2"
    ]
   },
   {
@@ -7067,13 +6840,9 @@
       "COXI",
       "MT-CO1",
       "MTCO1",
-      "cytochrome c oxidase",
       "cytochrome c oxidase subunit I",
       "cytochrome oxidase subunit 1",
       "cytochrome oxidase subunit I",
-      "complex IV",
-      "cytochrome oxidase",
-      "COX",
       "COI",
       "cytochrome oxidase I",
       "cytochrome c oxidase I",
@@ -7098,8 +6867,6 @@
       "MT-ND1",
       "NADH dehydrogenase subunit 1",
       "NADH dehydrogenase 1",
-      "NADH dehydrogenase",
-      "complex I",
       "MTND1",
       "NADH-ubiquinone oxidoreductase chain 1"
      ]
@@ -7113,7 +6880,6 @@
       "ATP synthase subunit a",
       "ATPase 6",
       "ATPase subunit 6",
-      "ATP synthase",
       "MTATP6",
       "ATP synthase 6",
       "ATP synthase F0 subunit 6"
@@ -7283,7 +7049,9 @@
     "UCP1",
     "cytochrome d",
     "cytochrome o",
-    "cytochrome f"
+    "cytochrome f",
+    "cytochrome c oxidase",
+    "cytochrome oxidase"
    ]
   },
   {
@@ -7872,7 +7640,7 @@
    "note": "Without its enzyme, orotic acid would take about 78 million years to lose half its CO2 in water at room temperature.",
    "sources": [
     "UniProtKB, reviewed human enzymes with CO2 in their annotated reactions (CHEBI:16526), https://rest.uniprot.org/uniprotkb/stream?query=(organism_id:9606)%20AND%20(reviewed:true)%20AND%20(chebi:16526)&format=tsv&fields=gene_primary,cc_catalytic_activity",
-    "Radzicka and Wolfenden 1995, A proficient enzyme (abstract), https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:7809611"
+    "Wikipedia, Orotidine 5'-phosphate decarboxylase (uncatalysed half-life of 78 million years), https://en.wikipedia.org/wiki/Orotidine_5%27-phosphate_decarboxylase"
    ],
    "answers": [
     {
@@ -8246,14 +8014,6 @@
      ]
     },
     {
-     "answer": "AIR carboxylase",
-     "tier": "low",
-     "aliases": [
-      "PAICS",
-      "phosphoribosylaminoimidazole carboxylase"
-     ]
-    },
-    {
      "answer": "Mitochondrial ketoacyl synthase",
      "tier": "low",
      "aliases": [
@@ -8394,8 +8154,7 @@
      "aliases": [
       "creatine phosphate",
       "PCr",
-      "creatine-P",
-      "CP"
+      "creatine-P"
      ]
     },
     {
@@ -8420,8 +8179,7 @@
       "1,3BPG",
       "1,3-diphosphoglycerate",
       "1,3-BPGA",
-      "1,3-DPG",
-      "bisphosphoglycerate"
+      "1,3-DPG"
      ]
     },
     {
@@ -8736,7 +8494,9 @@
    "sources": [
     "Wikipedia, Anaerobic respiration (table of electron acceptors), https://en.wikipedia.org/wiki/Anaerobic_respiration",
     "Review of dissimilatory reduction of extracellular electron acceptors, 2012, https://pmc.ncbi.nlm.nih.gov/articles/PMC3273014",
-    "Bacillus beveridgei, an isolate that respires oxyanions of tellurium, selenium and arsenic (abstract), https://doi.org/10.1007/s00792-009-0257-z"
+    "Bacillus beveridgei, an isolate that respires oxyanions of tellurium, selenium and arsenic (abstract), https://doi.org/10.1007/s00792-009-0257-z",
+    "Wikipedia, Acetobacterium (A. woodii uses caffeate as an electron acceptor, coupled to a sodium gradient), https://en.wikipedia.org/wiki/Acetobacterium",
+    "Wikipedia, Bacterial nanowires (Geobacter nanowires are stacked cytochromes OmcS/OmcE/OmcZ with a seamless heme array, used to reduce Fe(III) oxides and electrodes), https://en.wikipedia.org/wiki/Bacterial_nanowires"
    ],
    "answers": [
     {
@@ -9068,7 +8828,7 @@
   },
   {
    "id": "central-metabolism-29",
-   "text": "Name a subunit or named part of the human ATP synthase",
+   "text": "Name a subunit, named part or bound regulator of the human ATP synthase",
    "difficulty": "hard",
    "family": "atp-synthase",
    "note": "Animal ATP synthases have eight c subunits in the rotor, so one full turn moves eight protons and makes three ATP.",
@@ -9123,9 +8883,7 @@
       "β",
       "ATP5F1B",
       "ATP5B",
-      "catalytic subunit",
-      "catalytic site",
-      "active site"
+      "catalytic subunit"
      ]
     },
     {

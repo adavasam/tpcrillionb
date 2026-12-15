@@ -73,7 +73,7 @@
   {"answer": "Silyl ether", "tier": "off"},
   {"answer": "Ynamine", "tier": "off"}
  ],
- "reject": ["alkane", "cyclooctane", "cyclooctadiene", "norbornane", "tetrazolium", "phosphate", "phosphite", "phosphonate", "tetrazene", "ketene", "amide"]
+ "reject": ["alkane", "cyclooctane", "cyclooctadiene", "norbornane", "tetrazolium", "phosphate", "phosphite", "phosphonate", "tetrazene", "ketene", "amide", "cyclopropane", "cyclobutane", "cyclopropanone"]
 },
 {
  "id": "bioorthogonal-click-02",
@@ -530,7 +530,8 @@
   "Transition metal-mediated bioorthogonal catalysis (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC10493806/",
   "In situ activation of therapeutics through bioorthogonal catalysis (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC8440397/",
   "Nickel-catalyzed azide-alkyne cycloaddition (abstract), https://pubmed.ncbi.nlm.nih.gov/28814075/",
-  "Metal-catalyzed azide-alkyne click reactions, mechanistic overview (abstract), https://hal.archives-ouvertes.fr/hal-01282461"
+  "Versatile synthetic platform for 1,2,3-triazole chemistry (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC9608397/",
+  "Overview of 1,5-selective click reaction of azides with alkynes, https://pmc.ncbi.nlm.nih.gov/articles/PMC9919577/"
  ],
  "answers": [
   {"answer": "Copper", "tier": "well", "aliases": ["Cu", "copper(I)"]},
@@ -543,9 +544,10 @@
   {"answer": "Iron", "tier": "mid", "aliases": ["Fe"]},
   {"answer": "Platinum", "tier": "mid", "aliases": ["Pt"]},
   {"answer": "Silver", "tier": "low", "aliases": ["Ag"]},
-  {"answer": "Zinc", "tier": "off", "aliases": ["Zn"]}
+  {"answer": "Zinc", "tier": "off", "aliases": ["Zn"]},
+  {"answer": "Samarium", "tier": "off", "aliases": ["Sm"]}
  ],
- "reject": ["radium", "rubidium", "rhenium"]
+ "reject": ["radium", "rubidium", "rhenium", "osmium"]
 },
 {
  "id": "bioorthogonal-click-10",
@@ -820,7 +822,7 @@
   {"answer": "Phthalaldehyde", "tier": "off", "aliases": ["ortho-phthalaldehyde", "OPA", "o-phthalaldehyde"]},
   {"answer": "Arylpropiolonitrile", "tier": "off", "aliases": ["APN", "3-arylpropiolonitrile", "propiolonitrile"]}
  ],
- "reject": ["isocyanide", "acetamide", "succinate", "succinimide", "thiocyanate", "alkyne", "azide", "maleate", "maleic acid"]
+ "reject": ["isocyanide", "acetamide", "succinate", "succinimide", "thiocyanate", "alkyne", "azide", "maleate", "maleic acid", "cyanate", "imidazole"]
 },
 {
  "id": "bioorthogonal-click-16",
@@ -1018,6 +1020,7 @@
   {"answer": "Pyrrole", "tier": "low"},
   {"answer": "Sulfone", "tier": "low"},
   {"answer": "Enamine", "tier": "low"},
+  {"answer": "Thiocarbamate", "tier": "low"},
   {"answer": "Aza-ylide", "tier": "off", "aliases": ["iminophosphorane"]},
   {"answer": "Isoxazolidine", "tier": "off"},
   {"answer": "Diyne", "tier": "off", "aliases": ["1,3-diyne", "Diynes"]},
@@ -1027,7 +1030,7 @@
   {"answer": "Diazaborine", "tier": "off"},
   {"answer": "Indole", "tier": "off", "aliases": ["oxacarboline", "carboline", "tetrahydro-beta-carboline"]}
  ],
- "reject": ["thiazole", "triazine", "tetrazole", "pyrimidine", "pyridine", "hydrogen bond", "ionic bond", "thione"]
+ "reject": ["thiazole", "triazine", "tetrazole", "pyrimidine", "pyridine", "hydrogen bond", "ionic bond", "thione", "pyrazolidine", "pyrrolidine", "pyrroline", "pyrazolone", "phosphoramidite", "sulfinamide", "pyrazine", "sulfoxide"]
 },
 {
  "id": "bioorthogonal-click-20",
@@ -1141,7 +1144,7 @@
   {"answer": "Triethyl phosphite", "tier": "off", "aliases": ["P(OEt)3", "phosphite"]},
   {"answer": "TPMA", "tier": "off", "aliases": ["TMPA", "tris(2-pyridylmethyl)amine", "tris(pyridylmethyl)amine", "TPA"]}
  ],
- "reject": ["histamine", "ethanolamine"]
+ "reject": ["histamine", "ethanolamine", "tetrahydrofuran", "pyrimidine", "pyrrolidine", "piperidine"]
 },
 {
  "id": "bioorthogonal-click-23",
@@ -1333,7 +1336,7 @@
   {"answer": "Cyclobutene lysine", "tier": "off", "aliases": ["CbK"]},
   {"answer": "S-Allylcysteine", "tier": "off", "aliases": ["allylcysteine", "Sac"]}
  ],
- "reject": ["azidoalanine", "azido-D-alanine", "pyrrolysine", "selenocysteine", "homoserine", "homocysteine", "norleucine", "norvaline", "ethionine", "methionine", "selenomethionine", "canavanine", "azidothymidine", "tyrosine", "phenylalanine", "lysine", "acetyllysine"]
+ "reject": ["azidoalanine", "azido-D-alanine", "pyrrolysine", "selenocysteine", "homoserine", "homocysteine", "norleucine", "norvaline", "ethionine", "methionine", "selenomethionine", "canavanine", "azidothymidine", "tyrosine", "phenylalanine", "lysine", "acetyllysine", "aminophenylalanine", "p-aminophenylalanine", "4-aminophenylalanine"]
 },
 {
  "id": "bioorthogonal-click-27",

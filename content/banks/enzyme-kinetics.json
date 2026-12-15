@@ -15,16 +15,12 @@
      "answer": "Kilo",
      "tier": "well",
      "aliases": [
-      "k",
-      "thousand"
+      "k"
      ]
     },
     {
      "answer": "Milli",
-     "tier": "well",
-     "aliases": [
-      "thousandth"
-     ]
+     "tier": "well"
     },
     {
      "answer": "Micro",
@@ -32,47 +28,37 @@
      "aliases": [
       "µ",
       "u",
-      "mu",
-      "millionth"
+      "mu"
      ]
     },
     {
      "answer": "Nano",
      "tier": "high",
      "aliases": [
-      "n",
-      "billionth"
+      "n"
      ]
     },
     {
      "answer": "Mega",
-     "tier": "high",
-     "aliases": [
-      "million"
-     ]
+     "tier": "high"
     },
     {
      "answer": "Giga",
      "tier": "high",
      "aliases": [
-      "G",
-      "billion"
+      "G"
      ]
     },
     {
      "answer": "Centi",
      "tier": "high",
      "aliases": [
-      "c",
-      "hundredth"
+      "c"
      ]
     },
     {
      "answer": "Pico",
-     "tier": "mid",
-     "aliases": [
-      "trillionth"
-     ]
+     "tier": "mid"
     },
     {
      "answer": "Femto",
@@ -85,16 +71,14 @@
      "answer": "Tera",
      "tier": "mid",
      "aliases": [
-      "T",
-      "trillion"
+      "T"
      ]
     },
     {
      "answer": "Deci",
      "tier": "mid",
      "aliases": [
-      "d",
-      "tenth"
+      "d"
      ]
     },
     {
@@ -117,8 +101,7 @@
      "tier": "low",
      "aliases": [
       "deka",
-      "da",
-      "ten"
+      "da"
      ]
     },
     {
@@ -126,8 +109,7 @@
      "tier": "low",
      "aliases": [
       "h",
-      "hecta",
-      "hundred"
+      "hecta"
      ]
     },
     {
@@ -760,7 +742,6 @@
    "family": "word-energy",
    "note": "The 'free' in free energy has nothing to do with price: it means free to do work.",
    "sources": [
-    "Wikipedia, Energy (disambiguation), https://en.wikipedia.org/wiki/Energy_(disambiguation)",
     "General knowledge: general chemistry, physical chemistry and biophysics courses"
    ],
    "answers": [
@@ -800,15 +781,12 @@
      "aliases": [
       "Gibbs",
       "Gibbs free",
-      "G",
       "Free energy",
       "Gibbs energy",
       "Gibbs free energy",
-      "G energy",
       "Free energies",
       "Gibbs energies",
-      "Gibbs free energies",
-      "G energies"
+      "Gibbs free energies"
      ]
     },
     {
@@ -1121,14 +1099,8 @@
      "answer": "Solvation",
      "tier": "low",
      "aliases": [
-      "desolvation",
-      "hydration",
       "Solvation energy",
-      "desolvation energy",
-      "hydration energy",
-      "Solvation energies",
-      "desolvation energies",
-      "hydration energies"
+      "Solvation energies"
      ]
     },
     {
@@ -1243,11 +1215,8 @@
      "answer": "Tidal",
      "tier": "low",
      "aliases": [
-      "wave",
       "Tidal energy",
-      "wave energy",
-      "Tidal energies",
-      "wave energies"
+      "Tidal energies"
      ]
     },
     {
@@ -1255,13 +1224,10 @@
      "tier": "low",
      "aliases": [
       "protein folding",
-      "unfolding",
       "Folding energy",
       "protein folding energy",
-      "unfolding energy",
       "Folding energies",
-      "protein folding energies",
-      "unfolding energies"
+      "protein folding energies"
      ]
     },
     {
@@ -1418,11 +1384,8 @@
      "answer": "Steric",
      "tier": "low",
      "aliases": [
-      "van der waals",
       "Steric energy",
-      "van der waals energy",
-      "Steric energies",
-      "van der waals energies"
+      "Steric energies"
      ]
     },
     {
@@ -1571,6 +1534,49 @@
      ]
     },
     {
+     "answer": "Van der Waals",
+     "tier": "low",
+     "aliases": [
+      "vdW",
+      "Van der Waals energy",
+      "vdW energy",
+      "Van der Waals energies",
+      "vdW energies"
+     ]
+    },
+    {
+     "answer": "Desolvation",
+     "tier": "low",
+     "aliases": [
+      "Desolvation energy",
+      "Desolvation energies"
+     ]
+    },
+    {
+     "answer": "Hydration",
+     "tier": "low",
+     "aliases": [
+      "Hydration energy",
+      "Hydration energies"
+     ]
+    },
+    {
+     "answer": "Unfolding",
+     "tier": "low",
+     "aliases": [
+      "Unfolding energy",
+      "Unfolding energies"
+     ]
+    },
+    {
+     "answer": "Wave",
+     "tier": "low",
+     "aliases": [
+      "Wave energy",
+      "Wave energies"
+     ]
+    },
+    {
      "answer": "Correlation",
      "tier": "off",
      "aliases": [
@@ -1641,16 +1647,10 @@
      "tier": "off",
      "aliases": [
       "triplet state",
-      "singlet",
-      "singlet state",
       "Triplet energy",
       "triplet state energy",
-      "singlet energy",
-      "singlet state energy",
       "Triplet energies",
-      "triplet state energies",
-      "singlet energies",
-      "singlet state energies"
+      "triplet state energies"
      ]
     },
     {
@@ -1733,7 +1733,26 @@
       "Adsorption energy",
       "Adsorption energies"
      ]
+    },
+    {
+     "answer": "Singlet",
+     "tier": "off",
+     "aliases": [
+      "singlet state",
+      "Singlet energy",
+      "singlet state energy",
+      "Singlet energies",
+      "singlet state energies"
+     ]
     }
+   ],
+   "reject": [
+    "energy",
+    "phonon",
+    "electron",
+    "exciton",
+    "bonding",
+    "confirmation"
    ]
   },
   {
@@ -2501,17 +2520,8 @@
      "answer": "Mathematical",
      "tier": "low",
      "aliases": [
-      "euler's",
-      "euler",
-      "euler-mascheroni",
       "Mathematical constant",
-      "euler's constant",
-      "euler constant",
-      "euler-mascheroni constant",
-      "Mathematical constants",
-      "euler's constants",
-      "euler constants",
-      "euler-mascheroni constants"
+      "Mathematical constants"
      ]
     },
     {
@@ -2630,16 +2640,10 @@
      "answer": "Unfolding",
      "tier": "low",
      "aliases": [
-      "folding",
-      "folding rate",
       "unfolding rate",
       "Unfolding constant",
-      "folding constant",
-      "folding rate constant",
       "unfolding rate constant",
       "Unfolding constants",
-      "folding constants",
-      "folding rate constants",
       "unfolding rate constants"
      ]
     },
@@ -2652,6 +2656,31 @@
       "einstein's constant",
       "Einstein constants",
       "einstein's constants"
+     ]
+    },
+    {
+     "answer": "Folding",
+     "tier": "low",
+     "aliases": [
+      "folding rate",
+      "Folding constant",
+      "folding rate constant",
+      "Folding constants",
+      "folding rate constants"
+     ]
+    },
+    {
+     "answer": "Euler's",
+     "tier": "low",
+     "aliases": [
+      "euler",
+      "euler-mascheroni",
+      "Euler's constant",
+      "euler constant",
+      "euler-mascheroni constant",
+      "Euler's constants",
+      "euler constants",
+      "euler-mascheroni constants"
      ]
     },
     {
@@ -2787,15 +2816,19 @@
      "tier": "off",
      "aliases": [
       "quadrupole coupling",
-      "dipolar coupling",
       "Quadrupolar coupling constant",
       "quadrupole coupling constant",
-      "dipolar coupling constant",
       "Quadrupolar coupling constants",
-      "quadrupole coupling constants",
-      "dipolar coupling constants"
+      "quadrupole coupling constants"
      ]
     }
+   ],
+   "reject": [
+    "constant",
+    "bubbles",
+    "avidity",
+    "distributive",
+    "adsorption"
    ]
   },
   {
@@ -3245,24 +3278,12 @@
      "tier": "low",
      "aliases": [
       "type 2",
-      "type III",
-      "type 3",
-      "type IV",
       "Type II inhibition",
       "type 2 inhibition",
-      "type III inhibition",
-      "type 3 inhibition",
-      "type IV inhibition",
       "Type II inhibitor",
       "type 2 inhibitor",
-      "type III inhibitor",
-      "type 3 inhibitor",
-      "type IV inhibitor",
       "Type II inhibitors",
-      "type 2 inhibitors",
-      "type III inhibitors",
-      "type 3 inhibitors",
-      "type IV inhibitors"
+      "type 2 inhibitors"
      ]
     },
     {
@@ -3284,6 +3305,84 @@
      ]
     },
     {
+     "answer": "Hyperbolic",
+     "tier": "low",
+     "aliases": [
+      "Hyperbolic inhibition",
+      "Hyperbolic inhibitor",
+      "Hyperbolic inhibitors"
+     ]
+    },
+    {
+     "answer": "Parabolic",
+     "tier": "low",
+     "aliases": [
+      "Parabolic inhibition",
+      "Parabolic inhibitor",
+      "Parabolic inhibitors"
+     ]
+    },
+    {
+     "answer": "Concerted",
+     "tier": "low",
+     "aliases": [
+      "concerted feedback",
+      "Concerted inhibition",
+      "concerted feedback inhibition",
+      "Concerted inhibitor",
+      "concerted feedback inhibitor",
+      "Concerted inhibitors",
+      "concerted feedback inhibitors"
+     ]
+    },
+    {
+     "answer": "Sequential",
+     "tier": "low",
+     "aliases": [
+      "sequential feedback",
+      "Sequential inhibition",
+      "sequential feedback inhibition",
+      "Sequential inhibitor",
+      "sequential feedback inhibitor",
+      "Sequential inhibitors",
+      "sequential feedback inhibitors"
+     ]
+    },
+    {
+     "answer": "Type III",
+     "tier": "low",
+     "aliases": [
+      "type 3",
+      "Type III inhibition",
+      "type 3 inhibition",
+      "Type III inhibitor",
+      "type 3 inhibitor",
+      "Type III inhibitors",
+      "type 3 inhibitors"
+     ]
+    },
+    {
+     "answer": "Chelating",
+     "tier": "low",
+     "aliases": [
+      "chelator",
+      "metal-chelating",
+      "metal chelation",
+      "Chelating inhibition",
+      "chelator inhibition",
+      "metal-chelating inhibition",
+      "metal chelation inhibition",
+      "Chelating inhibitor",
+      "chelator inhibitor",
+      "metal-chelating inhibitor",
+      "metal chelation inhibitor",
+      "Chelating inhibitors",
+      "chelator inhibitors",
+      "metal-chelating inhibitors",
+      "metal chelation inhibitors"
+     ]
+    },
+    {
      "answer": "Linear",
      "tier": "off",
      "aliases": [
@@ -3296,17 +3395,9 @@
      "answer": "Nonlinear",
      "tier": "off",
      "aliases": [
-      "hyperbolic",
-      "parabolic",
       "Nonlinear inhibition",
-      "hyperbolic inhibition",
-      "parabolic inhibition",
       "Nonlinear inhibitor",
-      "hyperbolic inhibitor",
-      "parabolic inhibitor",
-      "Nonlinear inhibitors",
-      "hyperbolic inhibitors",
-      "parabolic inhibitors"
+      "Nonlinear inhibitors"
      ]
     },
     {
@@ -3340,28 +3431,12 @@
      "tier": "off",
      "aliases": [
       "cumulative feedback",
-      "concerted feedback",
-      "sequential feedback",
-      "cooperative feedback",
-      "concerted",
       "Cumulative inhibition",
       "cumulative feedback inhibition",
-      "concerted feedback inhibition",
-      "sequential feedback inhibition",
-      "cooperative feedback inhibition",
-      "concerted inhibition",
       "Cumulative inhibitor",
       "cumulative feedback inhibitor",
-      "concerted feedback inhibitor",
-      "sequential feedback inhibitor",
-      "cooperative feedback inhibitor",
-      "concerted inhibitor",
       "Cumulative inhibitors",
-      "cumulative feedback inhibitors",
-      "concerted feedback inhibitors",
-      "sequential feedback inhibitors",
-      "cooperative feedback inhibitors",
-      "concerted inhibitors"
+      "cumulative feedback inhibitors"
      ]
     },
     {
@@ -3378,24 +3453,12 @@
      "tier": "off",
      "aliases": [
       "metal",
-      "chelating",
-      "chelator",
-      "metal-chelating",
       "Heavy metal inhibition",
       "metal inhibition",
-      "chelating inhibition",
-      "chelator inhibition",
-      "metal-chelating inhibition",
       "Heavy metal inhibitor",
       "metal inhibitor",
-      "chelating inhibitor",
-      "chelator inhibitor",
-      "metal-chelating inhibitor",
       "Heavy metal inhibitors",
-      "metal inhibitors",
-      "chelating inhibitors",
-      "chelator inhibitors",
-      "metal-chelating inhibitors"
+      "metal inhibitors"
      ]
     },
     {
@@ -3411,13 +3474,9 @@
      "answer": "Homotropic",
      "tier": "off",
      "aliases": [
-      "heterotropic",
       "Homotropic inhibition",
-      "heterotropic inhibition",
       "Homotropic inhibitor",
-      "heterotropic inhibitor",
-      "Homotropic inhibitors",
-      "heterotropic inhibitors"
+      "Homotropic inhibitors"
      ]
     },
     {
@@ -3428,7 +3487,24 @@
       "Catalytic inhibitor",
       "Catalytic inhibitors"
      ]
+    },
+    {
+     "answer": "Heterotropic",
+     "tier": "off",
+     "aliases": [
+      "Heterotropic inhibition",
+      "Heterotropic inhibitor",
+      "Heterotropic inhibitors"
+     ]
     }
+   ],
+   "reject": [
+    "inhibition",
+    "inhibitor",
+    "divalent",
+    "heterotrophic",
+    "homotopic",
+    "stearic"
    ]
   },
   {
@@ -3708,17 +3784,11 @@
     },
     {
      "answer": "pIC50",
-     "tier": "low",
-     "aliases": [
-      "pEC50"
-     ]
+     "tier": "low"
     },
     {
      "answer": "pKi",
-     "tier": "low",
-     "aliases": [
-      "pKd"
-     ]
+     "tier": "low"
     },
     {
      "answer": "K0.5",
@@ -3829,6 +3899,23 @@
      ]
     },
     {
+     "answer": "pEC50",
+     "tier": "low"
+    },
+    {
+     "answer": "pKd",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipophilic efficiency",
+     "tier": "low",
+     "aliases": [
+      "LLE",
+      "LipE",
+      "lipophilic ligand efficiency"
+     ]
+    },
+    {
      "answer": "Rate enhancement",
      "tier": "off",
      "aliases": [
@@ -3860,10 +3947,7 @@
      "answer": "Ligand efficiency",
      "tier": "off",
      "aliases": [
-      "LE",
-      "lipophilic efficiency",
-      "LLE",
-      "LipE"
+      "LE"
      ]
     },
     {
@@ -3926,6 +4010,10 @@
       "pKb"
      ]
     }
+   ],
+   "reject": [
+    "p value",
+    "inefficiency"
    ]
   },
   {
@@ -4392,6 +4480,12 @@
       "sonication"
      ]
     }
+   ],
+   "reject": [
+    "avidity",
+    "molarity",
+    "inhibitory",
+    "immobile"
    ]
   },
   {
@@ -4604,8 +4698,7 @@
      "tier": "low",
      "aliases": [
       "γ",
-      "gamma",
-      "fugacity coefficient"
+      "gamma"
      ]
     },
     {
@@ -4691,13 +4784,16 @@
      "tier": "low"
     },
     {
-     "answer": "Compressibility factor",
-     "tier": "off",
+     "answer": "Compressibility",
+     "tier": "low",
      "aliases": [
-      "compressibility",
       "kappa",
       "isothermal compressibility"
      ]
+    },
+    {
+     "answer": "Compressibility factor",
+     "tier": "off"
     },
     {
      "answer": "Coefficient of thermal expansion",
@@ -4779,6 +4875,12 @@
       "ion charge"
      ]
     }
+   ],
+   "reject": [
+    "polarity",
+    "molality",
+    "regeneracy",
+    "electronegativity"
    ]
   },
   {
@@ -5311,6 +5413,9 @@
       "radical chemistry catalysis"
      ]
     }
+   ],
+   "reject": [
+    "depolarization"
    ]
   },
   {
@@ -5437,8 +5542,6 @@
       "boltzmann equation",
       "boltzmann's entropy formula",
       "boltzmann entropy",
-      "maxwell-boltzmann distribution",
-      "maxwell-boltzmann",
       "boltzmann's law"
      ]
     },
@@ -5520,8 +5623,7 @@
      "aliases": [
       "haldane",
       "haldane equation",
-      "haldane relation",
-      "haldane effect"
+      "haldane relation"
      ]
     },
     {
@@ -5577,9 +5679,7 @@
      "aliases": [
       "stokes-einstein",
       "stokes-einstein relation",
-      "einstein",
-      "stokes",
-      "stokes' law"
+      "einstein"
      ]
     },
     {
@@ -5620,6 +5720,13 @@
      "tier": "mid",
      "aliases": [
       "van der waals"
+     ]
+    },
+    {
+     "answer": "Maxwell-Boltzmann distribution",
+     "tier": "mid",
+     "aliases": [
+      "maxwell-boltzmann"
      ]
     },
     {
@@ -5778,8 +5885,7 @@
      "tier": "low",
      "aliases": [
       "joule-thomson",
-      "joule",
-      "joule's law"
+      "joule"
      ]
     },
     {
@@ -5927,6 +6033,13 @@
      ]
     },
     {
+     "answer": "Stokes' law",
+     "tier": "low",
+     "aliases": [
+      "stokes"
+     ]
+    },
+    {
      "answer": "Swain-Schaad relationship",
      "tier": "off",
      "aliases": [
@@ -6061,6 +6174,10 @@
       "pauling",
       "pauling equation"
      ]
+    },
+    {
+     "answer": "Haldane effect",
+     "tier": "off"
     }
    ]
   },
@@ -6155,19 +6272,10 @@
      "tier": "high",
      "aliases": [
       "redox",
-      "oxidized",
-      "reduced",
-      "reduction",
       "Oxidation state",
       "redox state",
-      "oxidized state",
-      "reduced state",
-      "reduction state",
       "Oxidation states",
-      "redox states",
-      "oxidized states",
-      "reduced states",
-      "reduction states"
+      "redox states"
      ]
     },
     {
@@ -6201,14 +6309,8 @@
      "answer": "Spin",
      "tier": "mid",
      "aliases": [
-      "high spin",
-      "low spin",
       "Spin state",
-      "high spin state",
-      "low spin state",
-      "Spin states",
-      "high spin states",
-      "low spin states"
+      "Spin states"
      ]
     },
     {
@@ -6263,17 +6365,8 @@
      "answer": "Energy",
      "tier": "mid",
      "aliases": [
-      "low energy",
-      "high energy",
-      "lowest energy",
       "Energy state",
-      "low energy state",
-      "high energy state",
-      "lowest energy state",
-      "Energy states",
-      "low energy states",
-      "high energy states",
-      "lowest energy states"
+      "Energy states"
      ]
     },
     {
@@ -6281,19 +6374,10 @@
      "tier": "mid",
      "aliases": [
       "denatured",
-      "misfolded",
       "Unfolded state",
       "denatured state",
-      "misfolded state",
       "Unfolded states",
-      "denatured states",
-      "misfolded states",
-      "partially folded",
-      "partially unfolded",
-      "partially folded state",
-      "partially unfolded state",
-      "partially folded states",
-      "partially unfolded states"
+      "denatured states"
      ]
     },
     {
@@ -6502,14 +6586,8 @@
      "answer": "Protonation",
      "tier": "low",
      "aliases": [
-      "protonated",
-      "deprotonated",
       "Protonation state",
-      "protonated state",
-      "deprotonated state",
-      "Protonation states",
-      "protonated states",
-      "deprotonated states"
+      "Protonation states"
      ]
     },
     {
@@ -6518,27 +6596,15 @@
      "aliases": [
       "oligomerization",
       "multimeric",
-      "monomeric",
-      "dimeric",
       "Oligomeric state",
       "oligomerization state",
       "multimeric state",
-      "monomeric state",
-      "dimeric state",
       "Oligomeric states",
       "oligomerization states",
       "multimeric states",
-      "monomeric states",
-      "dimeric states",
       "polymeric",
-      "tetrameric",
-      "trimeric",
       "polymeric state",
-      "tetrameric state",
-      "trimeric state",
-      "polymeric states",
-      "tetrameric states",
-      "trimeric states"
+      "polymeric states"
      ]
     },
     {
@@ -6546,13 +6612,7 @@
      "tier": "low",
      "aliases": [
       "Molten globule state",
-      "Molten globule states",
-      "compact",
-      "collapsed",
-      "compact state",
-      "collapsed state",
-      "compact states",
-      "collapsed states"
+      "Molten globule states"
      ]
     },
     {
@@ -6590,13 +6650,10 @@
      "tier": "low",
      "aliases": [
       "phosphorylated",
-      "methylation",
       "Phosphorylation state",
       "phosphorylated state",
-      "methylation state",
       "Phosphorylation states",
-      "phosphorylated states",
-      "methylation states"
+      "phosphorylated states"
      ]
     },
     {
@@ -6604,19 +6661,10 @@
      "tier": "low",
      "aliases": [
       "crystal",
-      "amorphous",
-      "glassy",
-      "glass",
       "Crystalline state",
       "crystal state",
-      "amorphous state",
-      "glassy state",
-      "glass state",
       "Crystalline states",
-      "crystal states",
-      "amorphous states",
-      "glassy states",
-      "glass states"
+      "crystal states"
      ]
     },
     {
@@ -6645,14 +6693,8 @@
      "answer": "Doublet",
      "tier": "low",
      "aliases": [
-      "quartet",
-      "quintet",
       "Doublet state",
-      "quartet state",
-      "quintet state",
-      "Doublet states",
-      "quartet states",
-      "quintet states"
+      "Doublet states"
      ]
     },
     {
@@ -6722,31 +6764,16 @@
      "answer": "Fed",
      "tier": "low",
      "aliases": [
-      "fasting",
-      "fasted",
-      "starved",
       "Fed state",
-      "fasting state",
-      "fasted state",
-      "starved state",
-      "Fed states",
-      "fasting states",
-      "fasted states",
-      "starved states"
+      "Fed states"
      ]
     },
     {
      "answer": "Chromatin",
      "tier": "low",
      "aliases": [
-      "epigenetic",
-      "transcriptional",
       "Chromatin state",
-      "epigenetic state",
-      "transcriptional state",
-      "Chromatin states",
-      "epigenetic states",
-      "transcriptional states"
+      "Chromatin states"
      ]
     },
     {
@@ -6754,27 +6781,18 @@
      "tier": "low",
      "aliases": [
       "cellular",
-      "cell cycle",
-      "differentiation",
       "Cell state",
       "cellular state",
-      "cell cycle state",
-      "differentiation state",
       "Cell states",
-      "cellular states",
-      "cell cycle states",
-      "differentiation states"
+      "cellular states"
      ]
     },
     {
      "answer": "Disordered",
      "tier": "low",
      "aliases": [
-      "ordered",
       "Disordered state",
-      "ordered state",
-      "Disordered states",
-      "ordered states"
+      "Disordered states"
      ]
     },
     {
@@ -6804,10 +6822,7 @@
      "tier": "low",
      "aliases": [
       "Valence state",
-      "Valence states",
-      "mixed valence",
-      "mixed valence state",
-      "mixed valence states"
+      "Valence states"
      ]
     },
     {
@@ -6857,20 +6872,11 @@
      "answer": "Outward-facing",
      "tier": "low",
      "aliases": [
-      "inward-facing",
-      "occluded",
       "outward-open",
-      "inward-open",
       "Outward-facing state",
-      "inward-facing state",
-      "occluded state",
       "outward-open state",
-      "inward-open state",
       "Outward-facing states",
-      "inward-facing states",
-      "occluded states",
-      "outward-open states",
-      "inward-open states"
+      "outward-open states"
      ]
     },
     {
@@ -6888,14 +6894,311 @@
      "answer": "Gel",
      "tier": "low",
      "aliases": [
-      "sol",
-      "colloidal",
       "Gel state",
-      "sol state",
-      "colloidal state",
-      "Gel states",
-      "sol states",
-      "colloidal states"
+      "Gel states"
+     ]
+    },
+    {
+     "answer": "Ordered",
+     "tier": "low",
+     "aliases": [
+      "Ordered state",
+      "Ordered states"
+     ]
+    },
+    {
+     "answer": "Fasted",
+     "tier": "low",
+     "aliases": [
+      "fasting",
+      "starved",
+      "Fasted state",
+      "fasting state",
+      "starved state",
+      "Fasted states",
+      "fasting states",
+      "starved states"
+     ]
+    },
+    {
+     "answer": "Amorphous",
+     "tier": "low",
+     "aliases": [
+      "Amorphous state",
+      "Amorphous states"
+     ]
+    },
+    {
+     "answer": "Glassy",
+     "tier": "low",
+     "aliases": [
+      "glass",
+      "Glassy state",
+      "glass state",
+      "Glassy states",
+      "glass states"
+     ]
+    },
+    {
+     "answer": "Methylation",
+     "tier": "low",
+     "aliases": [
+      "methylated",
+      "Methylation state",
+      "methylated state",
+      "Methylation states",
+      "methylated states"
+     ]
+    },
+    {
+     "answer": "Macroscopic",
+     "tier": "low",
+     "aliases": [
+      "macro",
+      "Macroscopic state",
+      "macro state",
+      "Macroscopic states",
+      "macro states"
+     ]
+    },
+    {
+     "answer": "Pure",
+     "tier": "low",
+     "aliases": [
+      "Pure state",
+      "Pure states"
+     ]
+    },
+    {
+     "answer": "Mixed",
+     "tier": "low",
+     "aliases": [
+      "Mixed state",
+      "Mixed states"
+     ]
+    },
+    {
+     "answer": "Superconducting",
+     "tier": "low",
+     "aliases": [
+      "Superconducting state",
+      "Superconducting states"
+     ]
+    },
+    {
+     "answer": "Supercritical",
+     "tier": "low",
+     "aliases": [
+      "Supercritical state",
+      "Supercritical states"
+     ]
+    },
+    {
+     "answer": "Bose-Einstein condensate",
+     "tier": "low",
+     "aliases": [
+      "bose einstein",
+      "Bose-Einstein condensate state",
+      "bose einstein state",
+      "Bose-Einstein condensate states",
+      "bose einstein states"
+     ]
+    },
+    {
+     "answer": "Epigenetic",
+     "tier": "low",
+     "aliases": [
+      "Epigenetic state",
+      "Epigenetic states"
+     ]
+    },
+    {
+     "answer": "Transcriptional",
+     "tier": "low",
+     "aliases": [
+      "Transcriptional state",
+      "Transcriptional states"
+     ]
+    },
+    {
+     "answer": "Quartet",
+     "tier": "low",
+     "aliases": [
+      "Quartet state",
+      "Quartet states"
+     ]
+    },
+    {
+     "answer": "High-spin",
+     "tier": "low",
+     "aliases": [
+      "High-spin state",
+      "High-spin states"
+     ]
+    },
+    {
+     "answer": "Low-spin",
+     "tier": "low",
+     "aliases": [
+      "Low-spin state",
+      "Low-spin states"
+     ]
+    },
+    {
+     "answer": "Oxidized",
+     "tier": "low",
+     "aliases": [
+      "oxidised",
+      "Oxidized state",
+      "oxidised state",
+      "Oxidized states",
+      "oxidised states"
+     ]
+    },
+    {
+     "answer": "Reduced",
+     "tier": "low",
+     "aliases": [
+      "Reduced state",
+      "Reduced states"
+     ]
+    },
+    {
+     "answer": "Protonated",
+     "tier": "low",
+     "aliases": [
+      "Protonated state",
+      "Protonated states"
+     ]
+    },
+    {
+     "answer": "Deprotonated",
+     "tier": "low",
+     "aliases": [
+      "Deprotonated state",
+      "Deprotonated states"
+     ]
+    },
+    {
+     "answer": "Monomeric",
+     "tier": "low",
+     "aliases": [
+      "monomer",
+      "Monomeric state",
+      "monomer state",
+      "Monomeric states",
+      "monomer states"
+     ]
+    },
+    {
+     "answer": "Dimeric",
+     "tier": "low",
+     "aliases": [
+      "dimer",
+      "Dimeric state",
+      "dimer state",
+      "Dimeric states",
+      "dimer states"
+     ]
+    },
+    {
+     "answer": "High-energy",
+     "tier": "low",
+     "aliases": [
+      "High-energy state",
+      "High-energy states"
+     ]
+    },
+    {
+     "answer": "Low-energy",
+     "tier": "low",
+     "aliases": [
+      "lowest-energy",
+      "Low-energy state",
+      "lowest-energy state",
+      "Low-energy states",
+      "lowest-energy states"
+     ]
+    },
+    {
+     "answer": "Inward-facing",
+     "tier": "low",
+     "aliases": [
+      "inward-open",
+      "Inward-facing state",
+      "inward-open state",
+      "Inward-facing states",
+      "inward-open states"
+     ]
+    },
+    {
+     "answer": "Occluded",
+     "tier": "low",
+     "aliases": [
+      "Occluded state",
+      "Occluded states"
+     ]
+    },
+    {
+     "answer": "Colloidal",
+     "tier": "low",
+     "aliases": [
+      "Colloidal state",
+      "Colloidal states"
+     ]
+    },
+    {
+     "answer": "Misfolded",
+     "tier": "low",
+     "aliases": [
+      "Misfolded state",
+      "Misfolded states"
+     ]
+    },
+    {
+     "answer": "Partially folded",
+     "tier": "low",
+     "aliases": [
+      "partially unfolded",
+      "Partially folded state",
+      "partially unfolded state",
+      "Partially folded states",
+      "partially unfolded states"
+     ]
+    },
+    {
+     "answer": "Collapsed",
+     "tier": "low",
+     "aliases": [
+      "compact",
+      "Collapsed state",
+      "compact state",
+      "Collapsed states",
+      "compact states"
+     ]
+    },
+    {
+     "answer": "Critical",
+     "tier": "low",
+     "aliases": [
+      "Critical state",
+      "Critical states"
+     ]
+    },
+    {
+     "answer": "Saturated",
+     "tier": "low",
+     "aliases": [
+      "Saturated state",
+      "Saturated states"
+     ]
+    },
+    {
+     "answer": "Unsaturated",
+     "tier": "low",
+     "aliases": [
+      "Unsaturated state",
+      "Unsaturated states"
      ]
     },
     {
@@ -6910,11 +7213,8 @@
      "answer": "DFG-in",
      "tier": "off",
      "aliases": [
-      "DFG-out",
       "DFG-in state",
-      "DFG-out state",
-      "DFG-in states",
-      "DFG-out states"
+      "DFG-in states"
      ]
     },
     {
@@ -6948,43 +7248,16 @@
      "answer": "Superfluid",
      "tier": "off",
      "aliases": [
-      "superconducting",
-      "supercritical",
-      "Bose-Einstein condensate",
       "Superfluid state",
-      "superconducting state",
-      "supercritical state",
-      "Bose-Einstein condensate state",
-      "Superfluid states",
-      "superconducting states",
-      "supercritical states",
-      "Bose-Einstein condensate states",
-      "bose einstein",
-      "fermionic condensate",
-      "bose einstein state",
-      "fermionic condensate state",
-      "bose einstein states",
-      "fermionic condensate states"
+      "Superfluid states"
      ]
     },
     {
      "answer": "Entangled",
      "tier": "off",
      "aliases": [
-      "superposition",
-      "mixed",
-      "pure",
-      "coherent",
       "Entangled state",
-      "superposition state",
-      "mixed state",
-      "pure state",
-      "coherent state",
-      "Entangled states",
-      "superposition states",
-      "mixed states",
-      "pure states",
-      "coherent states"
+      "Entangled states"
      ]
     },
     {
@@ -7016,17 +7289,11 @@
      "answer": "Microscopic",
      "tier": "off",
      "aliases": [
-      "macroscopic",
       "micro",
-      "macro",
       "Microscopic state",
-      "macroscopic state",
       "micro state",
-      "macro state",
       "Microscopic states",
-      "macroscopic states",
-      "micro states",
-      "macro states"
+      "micro states"
      ]
     },
     {
@@ -7041,11 +7308,8 @@
      "answer": "Prefusion",
      "tier": "off",
      "aliases": [
-      "postfusion",
       "Prefusion state",
-      "postfusion state",
-      "Prefusion states",
-      "postfusion states"
+      "Prefusion states"
      ]
     },
     {
@@ -7077,16 +7341,38 @@
      "answer": "Pluripotent",
      "tier": "off",
      "aliases": [
-      "naive",
-      "primed pluripotent",
       "Pluripotent state",
-      "naive state",
-      "primed pluripotent state",
-      "Pluripotent states",
-      "naive states",
-      "primed pluripotent states"
+      "Pluripotent states"
+     ]
+    },
+    {
+     "answer": "DFG-out",
+     "tier": "off",
+     "aliases": [
+      "DFG-out state",
+      "DFG-out states"
+     ]
+    },
+    {
+     "answer": "Postfusion",
+     "tier": "off",
+     "aliases": [
+      "Postfusion state",
+      "Postfusion states"
+     ]
+    },
+    {
+     "answer": "Mixed-valence",
+     "tier": "off",
+     "aliases": [
+      "Mixed-valence state",
+      "Mixed-valence states"
      ]
     }
+   ],
+   "reject": [
+    "state",
+    "fluorescence"
    ]
   },
   {
@@ -7848,28 +8134,20 @@
      "tier": "low",
      "aliases": [
       "sliding",
-      "hopping",
       "scanning",
       "DNA scanning",
-      "intersegmental transfer",
       "Facilitated diffusion model",
       "sliding model",
-      "hopping model",
       "scanning model",
       "DNA scanning model",
-      "intersegmental transfer model",
       "Facilitated diffusion mechanism",
       "sliding mechanism",
-      "hopping mechanism",
       "scanning mechanism",
       "DNA scanning mechanism",
-      "intersegmental transfer mechanism",
       "Facilitated diffusion theory",
       "sliding theory",
-      "hopping theory",
       "scanning theory",
-      "DNA scanning theory",
-      "intersegmental transfer theory"
+      "DNA scanning theory"
      ]
     },
     {
@@ -7890,20 +8168,12 @@
      "tier": "low",
      "aliases": [
       "noncompetitive inhibition",
-      "mixed inhibition",
-      "mixed",
       "Noncompetitive model",
       "noncompetitive inhibition model",
-      "mixed inhibition model",
-      "mixed model",
       "Noncompetitive mechanism",
       "noncompetitive inhibition mechanism",
-      "mixed inhibition mechanism",
-      "mixed mechanism",
       "Noncompetitive theory",
-      "noncompetitive inhibition theory",
-      "mixed inhibition theory",
-      "mixed theory"
+      "noncompetitive inhibition theory"
      ]
     },
     {
@@ -8042,6 +8312,37 @@
      ]
     },
     {
+     "answer": "Bi ter",
+     "tier": "low",
+     "aliases": [
+      "Bi ter model",
+      "Bi ter mechanism",
+      "Bi ter theory"
+     ]
+    },
+    {
+     "answer": "Ter bi",
+     "tier": "low",
+     "aliases": [
+      "Ter bi model",
+      "Ter bi mechanism",
+      "Ter bi theory"
+     ]
+    },
+    {
+     "answer": "Mixed inhibition",
+     "tier": "low",
+     "aliases": [
+      "mixed",
+      "Mixed inhibition model",
+      "mixed model",
+      "Mixed inhibition mechanism",
+      "mixed mechanism",
+      "Mixed inhibition theory",
+      "mixed theory"
+     ]
+    },
+    {
      "answer": "Fly-casting",
      "tier": "off",
      "aliases": [
@@ -8091,25 +8392,9 @@
      "answer": "Ter ter",
      "tier": "off",
      "aliases": [
-      "bi ter",
-      "ter bi",
-      "hexa uni ping pong",
-      "bi uni uni uni ping pong",
       "Ter ter model",
-      "bi ter model",
-      "ter bi model",
-      "hexa uni ping pong model",
-      "bi uni uni uni ping pong model",
       "Ter ter mechanism",
-      "bi ter mechanism",
-      "ter bi mechanism",
-      "hexa uni ping pong mechanism",
-      "bi uni uni uni ping pong mechanism",
-      "Ter ter theory",
-      "bi ter theory",
-      "ter bi theory",
-      "hexa uni ping pong theory",
-      "bi uni uni uni ping pong theory"
+      "Ter ter theory"
      ]
     },
     {
@@ -8253,23 +8538,24 @@
      "tier": "off",
      "aliases": [
       "event-driven pharmacology",
-      "catalytic turnover",
-      "induced proximity",
-      "proximity-induced",
       "Event-driven model",
       "event-driven pharmacology model",
-      "catalytic turnover model",
-      "induced proximity model",
-      "proximity-induced model",
       "Event-driven mechanism",
       "event-driven pharmacology mechanism",
-      "catalytic turnover mechanism",
-      "induced proximity mechanism",
-      "proximity-induced mechanism",
       "Event-driven theory",
-      "event-driven pharmacology theory",
-      "catalytic turnover theory",
-      "induced proximity theory",
+      "event-driven pharmacology theory"
+     ]
+    },
+    {
+     "answer": "Induced proximity",
+     "tier": "off",
+     "aliases": [
+      "proximity-induced",
+      "Induced proximity model",
+      "proximity-induced model",
+      "Induced proximity mechanism",
+      "proximity-induced mechanism",
+      "Induced proximity theory",
       "proximity-induced theory"
      ]
     }
@@ -8304,11 +8590,8 @@
       "oxyanion intermediates",
       "tetrahedral oxyanion intermediates",
       "tetrahedral alkoxide intermediates",
-      "alkoxide",
       "tetrahedral alkoxide ion",
-      "alkoxide intermediate",
       "tetrahedral alkoxide ion intermediate",
-      "alkoxide intermediates",
       "tetrahedral alkoxide ion intermediates"
      ]
     },
@@ -8434,11 +8717,8 @@
       "carbanions intermediate",
       "Carbanion intermediates",
       "carbanions intermediates",
-      "anion",
       "carboanion",
-      "anion intermediate",
       "carboanion intermediate",
-      "anion intermediates",
       "carboanion intermediates"
      ]
     },
@@ -8831,24 +9111,12 @@
      "tier": "low",
      "aliases": [
       "hemithioacetal",
-      "hemithioketal",
-      "thiohemiketal",
-      "hemiketal",
-      "hemiacetal",
       "tetrahedral hemithioacetal",
       "Thiohemiacetal intermediate",
       "hemithioacetal intermediate",
-      "hemithioketal intermediate",
-      "thiohemiketal intermediate",
-      "hemiketal intermediate",
-      "hemiacetal intermediate",
       "tetrahedral hemithioacetal intermediate",
       "Thiohemiacetal intermediates",
       "hemithioacetal intermediates",
-      "hemithioketal intermediates",
-      "thiohemiketal intermediates",
-      "hemiketal intermediates",
-      "hemiacetal intermediates",
       "tetrahedral hemithioacetal intermediates"
      ]
     },
@@ -8929,7 +9197,6 @@
       "hydroperoxyflavin",
       "flavin-C4a-hydroperoxide",
       "C4a-peroxyflavin",
-      "hydroxyflavin",
       "Flavin hydroperoxide intermediate",
       "flavin peroxide intermediate",
       "C4a-hydroperoxyflavin intermediate",
@@ -8937,15 +9204,13 @@
       "hydroperoxyflavin intermediate",
       "flavin-C4a-hydroperoxide intermediate",
       "C4a-peroxyflavin intermediate",
-      "hydroxyflavin intermediate",
       "Flavin hydroperoxide intermediates",
       "flavin peroxide intermediates",
       "C4a-hydroperoxyflavin intermediates",
       "peroxyflavin intermediates",
       "hydroperoxyflavin intermediates",
       "flavin-C4a-hydroperoxide intermediates",
-      "C4a-peroxyflavin intermediates",
-      "hydroxyflavin intermediates"
+      "C4a-peroxyflavin intermediates"
      ]
     },
     {
@@ -9083,16 +9348,10 @@
      "tier": "low",
      "aliases": [
       "p-quinone methide",
-      "quinone",
-      "quinone imine",
       "Quinone methide intermediate",
       "p-quinone methide intermediate",
-      "quinone intermediate",
-      "quinone imine intermediate",
       "Quinone methide intermediates",
-      "p-quinone methide intermediates",
-      "quinone intermediates",
-      "quinone imine intermediates"
+      "p-quinone methide intermediates"
      ]
     },
     {
@@ -9187,18 +9446,12 @@
      "tier": "low",
      "aliases": [
       "cysteine thiolate",
-      "serine alkoxide",
-      "activated serine",
       "thiolate anion",
       "Thiolate intermediate",
       "cysteine thiolate intermediate",
-      "serine alkoxide intermediate",
-      "activated serine intermediate",
       "thiolate anion intermediate",
       "Thiolate intermediates",
       "cysteine thiolate intermediates",
-      "serine alkoxide intermediates",
-      "activated serine intermediates",
       "thiolate anion intermediates"
      ]
     },
@@ -9238,16 +9491,10 @@
      "tier": "low",
      "aliases": [
       "cation radical",
-      "radical anion",
-      "anion radical",
       "Radical cation intermediate",
       "cation radical intermediate",
-      "radical anion intermediate",
-      "anion radical intermediate",
       "Radical cation intermediates",
-      "cation radical intermediates",
-      "radical anion intermediates",
-      "anion radical intermediates"
+      "cation radical intermediates"
      ]
     },
     {
@@ -9293,6 +9540,84 @@
       "metal hydride intermediates",
       "nickel hydride intermediates",
       "iron hydride intermediates"
+     ]
+    },
+    {
+     "answer": "Lysyl-AMP",
+     "tier": "low",
+     "aliases": [
+      "lysine-AMP",
+      "AMP-lysine",
+      "phosphoramidate",
+      "Lysyl-AMP intermediate",
+      "lysine-AMP intermediate",
+      "AMP-lysine intermediate",
+      "phosphoramidate intermediate",
+      "Lysyl-AMP intermediates",
+      "lysine-AMP intermediates",
+      "AMP-lysine intermediates",
+      "phosphoramidate intermediates"
+     ]
+    },
+    {
+     "answer": "Peroxyl radical",
+     "tier": "low",
+     "aliases": [
+      "peroxy radical",
+      "Peroxyl radical intermediate",
+      "peroxy radical intermediate",
+      "Peroxyl radical intermediates",
+      "peroxy radical intermediates"
+     ]
+    },
+    {
+     "answer": "Hemithioketal",
+     "tier": "low",
+     "aliases": [
+      "thiohemiketal",
+      "Hemithioketal intermediate",
+      "thiohemiketal intermediate",
+      "Hemithioketal intermediates",
+      "thiohemiketal intermediates"
+     ]
+    },
+    {
+     "answer": "Quinone",
+     "tier": "low",
+     "aliases": [
+      "ortho-quinone",
+      "o-quinone",
+      "Quinone intermediate",
+      "ortho-quinone intermediate",
+      "o-quinone intermediate",
+      "Quinone intermediates",
+      "ortho-quinone intermediates",
+      "o-quinone intermediates"
+     ]
+    },
+    {
+     "answer": "Radical anion",
+     "tier": "low",
+     "aliases": [
+      "anion radical",
+      "Radical anion intermediate",
+      "anion radical intermediate",
+      "Radical anion intermediates",
+      "anion radical intermediates"
+     ]
+    },
+    {
+     "answer": "Alkoxide",
+     "tier": "low",
+     "aliases": [
+      "serine alkoxide",
+      "activated serine",
+      "Alkoxide intermediate",
+      "serine alkoxide intermediate",
+      "activated serine intermediate",
+      "Alkoxide intermediates",
+      "serine alkoxide intermediates",
+      "activated serine intermediates"
      ]
     },
     {
@@ -9355,89 +9680,11 @@
      ]
     },
     {
-     "answer": "Vinyl anion",
-     "tier": "off",
-     "aliases": [
-      "vinyl carbanion",
-      "acyl anion",
-      "acyl carbanion",
-      "dianion",
-      "acyl anion equivalent",
-      "Vinyl anion intermediate",
-      "vinyl carbanion intermediate",
-      "acyl anion intermediate",
-      "acyl carbanion intermediate",
-      "dianion intermediate",
-      "acyl anion equivalent intermediate",
-      "Vinyl anion intermediates",
-      "vinyl carbanion intermediates",
-      "acyl anion intermediates",
-      "acyl carbanion intermediates",
-      "dianion intermediates",
-      "acyl anion equivalent intermediates"
-     ]
-    },
-    {
-     "answer": "Amide radical",
-     "tier": "off",
-     "aliases": [
-      "aminyl radical",
-      "nitrogen radical",
-      "peroxyl radical",
-      "alkoxyl radical",
-      "alkoxy radical",
-      "Amide radical intermediate",
-      "aminyl radical intermediate",
-      "nitrogen radical intermediate",
-      "peroxyl radical intermediate",
-      "alkoxyl radical intermediate",
-      "alkoxy radical intermediate",
-      "Amide radical intermediates",
-      "aminyl radical intermediates",
-      "nitrogen radical intermediates",
-      "peroxyl radical intermediates",
-      "alkoxyl radical intermediates",
-      "alkoxy radical intermediates"
-     ]
-    },
-    {
-     "answer": "Imidate",
-     "tier": "off",
-     "aliases": [
-      "oxazoline",
-      "oxazolinium ion",
-      "oxazolinium",
-      "phosphoramidate",
-      "lysyl-AMP",
-      "lysine-AMP",
-      "Imidate intermediate",
-      "oxazoline intermediate",
-      "oxazolinium ion intermediate",
-      "oxazolinium intermediate",
-      "phosphoramidate intermediate",
-      "lysyl-AMP intermediate",
-      "lysine-AMP intermediate",
-      "Imidate intermediates",
-      "oxazoline intermediates",
-      "oxazolinium ion intermediates",
-      "oxazolinium intermediates",
-      "phosphoramidate intermediates",
-      "lysyl-AMP intermediates",
-      "lysine-AMP intermediates"
-     ]
-    },
-    {
      "answer": "Copper-oxyl",
      "tier": "off",
      "aliases": [
-      "copper-superoxo",
-      "cupric superoxo",
       "Copper-oxyl intermediate",
-      "copper-superoxo intermediate",
-      "cupric superoxo intermediate",
-      "Copper-oxyl intermediates",
-      "copper-superoxo intermediates",
-      "cupric superoxo intermediates"
+      "Copper-oxyl intermediates"
      ]
     },
     {
@@ -9445,19 +9692,10 @@
      "tier": "off",
      "aliases": [
       "diiron-peroxo",
-      "compound Q",
-      "intermediate X",
-      "diiron(IV)",
       "Diferric-peroxo intermediate",
       "diiron-peroxo intermediate",
-      "compound Q intermediate",
-      "intermediate X intermediate",
-      "diiron(IV) intermediate",
       "Diferric-peroxo intermediates",
-      "diiron-peroxo intermediates",
-      "compound Q intermediates",
-      "intermediate X intermediates",
-      "diiron(IV) intermediates"
+      "diiron-peroxo intermediates"
      ]
     },
     {
@@ -9473,7 +9711,66 @@
       "nitronate intermediates",
       "nitronate anion intermediates"
      ]
+    },
+    {
+     "answer": "Oxazolinium ion",
+     "tier": "off",
+     "aliases": [
+      "oxazoline",
+      "oxazolinium",
+      "Oxazolinium ion intermediate",
+      "oxazoline intermediate",
+      "oxazolinium intermediate",
+      "Oxazolinium ion intermediates",
+      "oxazoline intermediates",
+      "oxazolinium intermediates"
+     ]
+    },
+    {
+     "answer": "Acyl anion",
+     "tier": "off",
+     "aliases": [
+      "acyl carbanion",
+      "acyl anion equivalent",
+      "Acyl anion intermediate",
+      "acyl carbanion intermediate",
+      "acyl anion equivalent intermediate",
+      "Acyl anion intermediates",
+      "acyl carbanion intermediates",
+      "acyl anion equivalent intermediates"
+     ]
+    },
+    {
+     "answer": "Vinyl carbanion",
+     "tier": "off",
+     "aliases": [
+      "vinyl anion",
+      "Vinyl carbanion intermediate",
+      "vinyl anion intermediate",
+      "Vinyl carbanion intermediates",
+      "vinyl anion intermediates"
+     ]
+    },
+    {
+     "answer": "Compound Q",
+     "tier": "off",
+     "aliases": [
+      "diiron(IV)",
+      "Compound Q intermediate",
+      "diiron(IV) intermediate",
+      "Compound Q intermediates",
+      "diiron(IV) intermediates"
+     ]
     }
+   ],
+   "reject": [
+    "intermediate",
+    "enolase",
+    "ketamine",
+    "phosphonamidate",
+    "enol ether",
+    "quinoline",
+    "carbonate"
    ]
   },
   {
@@ -9561,10 +9858,7 @@
      "answer": "Megajoule",
      "tier": "mid",
      "aliases": [
-      "MJ",
-      "millijoule",
-      "megajoules",
-      "millijoules"
+      "megajoules"
      ]
     },
     {
@@ -9582,10 +9876,7 @@
       "kJ/mol",
       "kilojoules per mole",
       "kJ per mol",
-      "kJ mol-1",
-      "joule per mole",
-      "J/mol",
-      "joules per mole"
+      "kJ mol-1"
      ]
     },
     {
@@ -9603,9 +9894,6 @@
      "tier": "mid",
      "aliases": [
       "Wh",
-      "megawatt-hour",
-      "MWh",
-      "gigawatt hour",
       "watt hours"
      ]
     },
@@ -9614,30 +9902,17 @@
      "tier": "mid",
      "aliases": [
       "tonne of TNT",
-      "kiloton",
-      "megaton",
-      "kilotons",
       "tons of TNT",
-      "kiloton of TNT",
-      "megaton of TNT",
       "TNT equivalent",
-      "TNT",
-      "kilotons of TNT",
-      "megatons"
+      "TNT"
      ]
     },
     {
      "answer": "Megaelectronvolt",
      "tier": "mid",
      "aliases": [
-      "MeV",
       "million electron volts",
-      "kiloelectronvolt",
-      "keV",
-      "GeV",
-      "gigaelectronvolt",
-      "TeV",
-      "millielectronvolt"
+      "MeV"
      ]
     },
     {
@@ -9698,11 +9973,7 @@
      "aliases": [
       "BOE",
       "barrel of oil",
-      "barrels of oil equivalent",
-      "ton of oil equivalent",
-      "tonne of oil equivalent",
-      "toe",
-      "ton of oil"
+      "barrels of oil equivalent"
      ]
     },
     {
@@ -9736,16 +10007,104 @@
     },
     {
      "answer": "Microjoule",
+     "tier": "low"
+    },
+    {
+     "answer": "Kiloelectronvolt",
      "tier": "low",
      "aliases": [
-      "nanojoule",
-      "picojoule",
-      "femtojoule",
-      "gigajoule",
-      "terajoule",
-      "petajoule",
-      "exajoule",
-      "attojoule"
+      "keV"
+     ]
+    },
+    {
+     "answer": "Gigaelectronvolt",
+     "tier": "low",
+     "aliases": [
+      "GeV"
+     ]
+    },
+    {
+     "answer": "Teraelectronvolt",
+     "tier": "low",
+     "aliases": [
+      "TeV"
+     ]
+    },
+    {
+     "answer": "Millijoule",
+     "tier": "low",
+     "aliases": [
+      "millijoules"
+     ]
+    },
+    {
+     "answer": "Nanojoule",
+     "tier": "low",
+     "aliases": [
+      "nJ"
+     ]
+    },
+    {
+     "answer": "Gigajoule",
+     "tier": "low",
+     "aliases": [
+      "GJ"
+     ]
+    },
+    {
+     "answer": "Terajoule",
+     "tier": "low",
+     "aliases": [
+      "TJ"
+     ]
+    },
+    {
+     "answer": "Kiloton of TNT",
+     "tier": "low",
+     "aliases": [
+      "kiloton",
+      "kilotons",
+      "kilotons of TNT"
+     ]
+    },
+    {
+     "answer": "Megaton of TNT",
+     "tier": "low",
+     "aliases": [
+      "megaton",
+      "megatons",
+      "megatons of TNT"
+     ]
+    },
+    {
+     "answer": "Tonne of oil equivalent",
+     "tier": "low",
+     "aliases": [
+      "ton of oil equivalent",
+      "toe",
+      "ton of oil"
+     ]
+    },
+    {
+     "answer": "Megawatt-hour",
+     "tier": "low",
+     "aliases": [
+      "MWh"
+     ]
+    },
+    {
+     "answer": "Gigawatt-hour",
+     "tier": "low",
+     "aliases": [
+      "GWh"
+     ]
+    },
+    {
+     "answer": "Joule per mole",
+     "tier": "low",
+     "aliases": [
+      "J/mol",
+      "joules per mole"
      ]
     },
     {
@@ -9817,6 +10176,9 @@
     "MAT2A in the methionine cycle, abstract, https://pubmed.ncbi.nlm.nih.gov/35796517/",
     "DHODH in pyrimidine synthesis, abstract, https://pubmed.ncbi.nlm.nih.gov/41107985/",
     "IMP dehydrogenase in guanosine nucleotide synthesis, abstract, https://pubmed.ncbi.nlm.nih.gov/10878285/",
+    "Aldose reductase in the polyol pathway, abstract, https://pubmed.ncbi.nlm.nih.gov/33494154/",
+    "Tyrosinase in melanin synthesis, abstract, https://pubmed.ncbi.nlm.nih.gov/28097901/",
+    "AANAT in melatonin synthesis, abstract, https://pubmed.ncbi.nlm.nih.gov/37256589/",
     "General knowledge: rate-limiting enzymes as tabulated in medical and graduate biochemistry courses"
    ],
    "answers": [
@@ -10300,12 +10662,50 @@
      ]
     },
     {
-     "answer": "Cytochrome c oxidase",
+     "answer": "Tyrosinase",
      "tier": "low",
      "aliases": [
-      "complex IV",
-      "COX IV",
-      "cytochrome oxidase"
+      "TYR"
+     ]
+    },
+    {
+     "answer": "Aldose reductase",
+     "tier": "low",
+     "aliases": [
+      "AKR1B1"
+     ]
+    },
+    {
+     "answer": "AANAT",
+     "tier": "low",
+     "aliases": [
+      "arylalkylamine N-acetyltransferase",
+      "serotonin N-acetyltransferase"
+     ]
+    },
+    {
+     "answer": "Glutamate decarboxylase",
+     "tier": "low",
+     "aliases": [
+      "GAD",
+      "GAD65",
+      "GAD67",
+      "glutamic acid decarboxylase"
+     ]
+    },
+    {
+     "answer": "Dihydropyrimidine dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "DPD",
+      "DPYD"
+     ]
+    },
+    {
+     "answer": "Cystathionine beta-synthase",
+     "tier": "low",
+     "aliases": [
+      "CBS"
      ]
     },
     {
@@ -10436,6 +10836,11 @@
       "diglyceride acyltransferase"
      ]
     }
+   ],
+   "reject": [
+    "complex I",
+    "phosphorylated",
+    "glycogen phosphatase"
    ]
   },
   {
@@ -10445,7 +10850,6 @@
    "family": "allostery",
    "note": "The word allosteric comes from the Greek for 'other' and 'solid', meaning another shape or site.",
    "sources": [
-    "Wikipedia, Allosteric enzyme, https://en.wikipedia.org/wiki/Allosteric_enzyme",
     "Cholesterol as an allosteric activator of ACAT, https://pubmed.ncbi.nlm.nih.gov/12533546/",
     "Bicarbonate activates soluble adenylyl cyclase, abstract, https://pubmed.ncbi.nlm.nih.gov/26961873/",
     "General knowledge: allosteric control of glycolysis, gluconeogenesis, nucleotide, amino acid and lipid synthesis, taught in biochemistry"
@@ -10566,8 +10970,7 @@
      "aliases": [
       "long-chain acyl-CoA",
       "fatty acyl-CoA",
-      "acyl-CoA",
-      "palmitate"
+      "acyl-CoA"
      ]
     },
     {
@@ -10836,16 +11239,7 @@
     },
     {
      "answer": "Phosphatidylserine",
-     "tier": "low",
-     "aliases": [
-      "phosphatidic acid",
-      "PIP2",
-      "phosphoinositide",
-      "PIP3",
-      "cardiolipin",
-      "phospholipid",
-      "phospholipids"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Potassium",
@@ -10937,9 +11331,7 @@
      "answer": "Glucosamine 6-phosphate",
      "tier": "low",
      "aliases": [
-      "GlcN6P",
-      "N-acetylglucosamine 6-phosphate",
-      "GlcNAc-6-phosphate"
+      "GlcN6P"
      ]
     },
     {
@@ -10981,6 +11373,37 @@
      ]
     },
     {
+     "answer": "PIP2",
+     "tier": "low",
+     "aliases": [
+      "phosphatidylinositol 4,5-bisphosphate",
+      "PI(4,5)P2"
+     ]
+    },
+    {
+     "answer": "PIP3",
+     "tier": "low",
+     "aliases": [
+      "phosphatidylinositol 3,4,5-trisphosphate",
+      "PI(3,4,5)P3"
+     ]
+    },
+    {
+     "answer": "Phosphatidic acid",
+     "tier": "low",
+     "aliases": [
+      "PA"
+     ]
+    },
+    {
+     "answer": "N-Acetylglucosamine 6-phosphate",
+     "tier": "low",
+     "aliases": [
+      "GlcNAc-6-phosphate",
+      "GlcNAc6P"
+     ]
+    },
+    {
      "answer": "ppGpp",
      "tier": "off",
      "aliases": [
@@ -10999,15 +11422,6 @@
      ]
     },
     {
-     "answer": "UDP-glucose",
-     "tier": "off",
-     "aliases": [
-      "UDP-GlcNAc",
-      "UDP-N-acetylglucosamine",
-      "UDPG"
-     ]
-    },
-    {
      "answer": "5-Methyltetrahydrofolate",
      "tier": "off",
      "aliases": [
@@ -11020,9 +11434,7 @@
      "answer": "Cyclic di-GMP",
      "tier": "off",
      "aliases": [
-      "c-di-GMP",
-      "cyclic di-AMP",
-      "c-di-AMP"
+      "c-di-GMP"
      ]
     },
     {
@@ -11036,11 +11448,7 @@
      "answer": "Arachidonic acid",
      "tier": "off",
      "aliases": [
-      "arachidonate",
-      "oleic acid",
-      "oleate",
-      "fatty acid",
-      "fatty acids"
+      "arachidonate"
      ]
     },
     {
@@ -11074,8 +11482,6 @@
      "tier": "off",
      "aliases": [
       "3PG",
-      "2-phosphoglycerate",
-      "2PG",
       "3-PGA",
       "3-phosphoglyceric acid"
      ]
@@ -11093,18 +11499,7 @@
      "aliases": [
       "IP6",
       "inositol hexaphosphate",
-      "phytic acid",
-      "IP4",
-      "inositol phosphate"
-     ]
-    },
-    {
-     "answer": "Spermine",
-     "tier": "off",
-     "aliases": [
-      "spermidine",
-      "polyamine",
-      "polyamines"
+      "phytic acid"
      ]
     },
     {
@@ -11122,7 +11517,44 @@
       "HCO3-",
       "hydrogencarbonate"
      ]
+    },
+    {
+     "answer": "UDP-GlcNAc",
+     "tier": "off",
+     "aliases": [
+      "UDP-N-acetylglucosamine"
+     ]
+    },
+    {
+     "answer": "CMP-sialic acid",
+     "tier": "off",
+     "aliases": [
+      "CMP-Neu5Ac",
+      "CMP-N-acetylneuraminic acid"
+     ]
+    },
+    {
+     "answer": "Cyclic di-AMP",
+     "tier": "off",
+     "aliases": [
+      "c-di-AMP"
+     ]
     }
+   ],
+   "reject": [
+    "glucose-6-phosphatase",
+    "fumarase",
+    "aspartase",
+    "nitrate",
+    "phosphite",
+    "cytidine diphosphate",
+    "uridine diphosphate",
+    "inosine triphosphate",
+    "thymidine diphosphate",
+    "inosine diphosphate",
+    "fructose-1,6-bisphosphatase",
+    "fructose-2,6-bisphosphatase",
+    "maleate"
    ]
   },
   {
@@ -11324,7 +11756,6 @@
      "tier": "mid",
      "aliases": [
       "lipase",
-      "gastric lipase",
       "PNLIP"
      ]
     },
@@ -11470,6 +11901,13 @@
      ]
     },
     {
+     "answer": "Gastric lipase",
+     "tier": "low",
+     "aliases": [
+      "LIPF"
+     ]
+    },
+    {
      "answer": "DPP1",
      "tier": "off",
      "aliases": [
@@ -11498,15 +11936,19 @@
      "aliases": [
       "ErbB4"
      ]
-    },
-    {
-     "answer": "Methionine aminopeptidase 2",
-     "tier": "off",
-     "aliases": [
-      "MetAP2",
-      "methionine aminopeptidase"
-     ]
     }
+   ],
+   "reject": [
+    "HIV protease",
+    "cathepsin K",
+    "cathepsin B",
+    "cathepsin L",
+    "cathepsin S",
+    "cathepsin D",
+    "cathepsin G",
+    "KRAS G12D",
+    "KRAS G12V",
+    "KRAS G12R"
    ]
   },
   {
@@ -11526,6 +11968,9 @@
     "Methionine sulfoximine phosphate and glutamine synthetase, abstract, https://pubmed.ncbi.nlm.nih.gov/2891374/",
     "Glyphosate proposed as a transition-state analogue of PEP, abstract, https://pubmed.ncbi.nlm.nih.gov/6381057/",
     "Castanospermine as a transition-state analogue, abstract, https://pubmed.ncbi.nlm.nih.gov/10610795/",
+    "Molybdate and vanadate as transition-state analogs, abstract, https://pubmed.ncbi.nlm.nih.gov/10835340/",
+    "Deoxynojirimycin (moranoline) derivative as a lysozyme transition-state analogue, abstract, https://pubmed.ncbi.nlm.nih.gov/23303182/",
+    "Wikipedia, Swainsonine, https://en.wikipedia.org/wiki/Swainsonine",
     "Isofagomine as a glucocation transition-state mimic, abstract, https://pubmed.ncbi.nlm.nih.gov/38334357/",
     "General knowledge: transition-state analogs taught in graduate enzymology (pepstatin, ACE and renin inhibitors, iminosugars)"
    ],
@@ -11704,9 +12149,7 @@
      "answer": "Amprenavir",
      "tier": "mid",
      "aliases": [
-      "agenerase",
-      "fosamprenavir",
-      "lexiva"
+      "agenerase"
      ]
     },
     {
@@ -11723,14 +12166,7 @@
       "mevacor",
       "mevinolin",
       "statin",
-      "statins",
-      "atorvastatin",
-      "simvastatin",
-      "rosuvastatin",
-      "pravastatin",
-      "lipitor",
-      "mevastatin",
-      "compactin"
+      "statins"
      ]
     },
     {
@@ -11851,20 +12287,6 @@
      "tier": "low"
     },
     {
-     "answer": "Miglustat",
-     "tier": "low",
-     "aliases": [
-      "zavesca"
-     ]
-    },
-    {
-     "answer": "Miglitol",
-     "tier": "low",
-     "aliases": [
-      "glyset"
-     ]
-    },
-    {
      "answer": "Phosphoramidon",
      "tier": "low"
     },
@@ -11904,10 +12326,7 @@
       "phosphonates",
       "phosphonate ester",
       "phosphonamidate",
-      "phosphonamidates",
-      "phosphinate",
-      "phosphinic peptide",
-      "phosphinic acid"
+      "phosphonamidates"
      ]
     },
     {
@@ -11918,19 +12337,7 @@
      "answer": "Peptide aldehyde",
      "tier": "low",
      "aliases": [
-      "leupeptin",
-      "MG-132",
-      "aldehyde",
-      "peptide aldehydes",
-      "antipain",
-      "chymostatin"
-     ]
-    },
-    {
-     "answer": "Tipranavir",
-     "tier": "low",
-     "aliases": [
-      "aptivus"
+      "peptide aldehydes"
      ]
     },
     {
@@ -11943,6 +12350,29 @@
     {
      "answer": "Castanospermine",
      "tier": "low"
+    },
+    {
+     "answer": "Fosamprenavir",
+     "tier": "low",
+     "aliases": [
+      "lexiva"
+     ]
+    },
+    {
+     "answer": "Leupeptin",
+     "tier": "low"
+    },
+    {
+     "answer": "MG-132",
+     "tier": "low"
+    },
+    {
+     "answer": "Phosphinate",
+     "tier": "low",
+     "aliases": [
+      "phosphinic peptide",
+      "phosphinic acid"
+     ]
     },
     {
      "answer": "Methionine sulfoximine",
@@ -12015,6 +12445,11 @@
       "hydroxyethylamine"
      ]
     }
+   ],
+   "reject": [
+    "citrate",
+    "phosphoramidate",
+    "nystatin"
    ]
   },
   {
@@ -12101,9 +12536,7 @@
       "GroEL/ES",
       "hsp60",
       "chaperonin",
-      "GroEL/GroES",
-      "TRiC",
-      "CCT"
+      "GroEL/GroES"
      ]
     },
     {
@@ -12307,17 +12740,12 @@
       "SSB",
       "single-strand binding protein",
       "ssDNA binding protein",
-      "gp32",
-      "T4 gene 32 protein",
       "single stranded binding protein"
      ]
     },
     {
      "answer": "RecA",
-     "tier": "low",
-     "aliases": [
-      "Rad51"
-     ]
+     "tier": "low"
     },
     {
      "answer": "PEP carboxylase",
@@ -12360,8 +12788,6 @@
      "tier": "low",
      "aliases": [
       "cyclic nucleotide-gated channel",
-      "HCN channel",
-      "HCN",
       "CNG"
      ]
     },
@@ -12463,6 +12889,41 @@
      ]
     },
     {
+     "answer": "TRiC",
+     "tier": "low",
+     "aliases": [
+      "CCT",
+      "TCP-1 ring complex"
+     ]
+    },
+    {
+     "answer": "Gene 32 protein",
+     "tier": "low",
+     "aliases": [
+      "gp32",
+      "T4 gene 32 protein"
+     ]
+    },
+    {
+     "answer": "RAD51",
+     "tier": "low"
+    },
+    {
+     "answer": "HCN channel",
+     "tier": "low",
+     "aliases": [
+      "HCN",
+      "hyperpolarization-activated channel"
+     ]
+    },
+    {
+     "answer": "AMPA receptor",
+     "tier": "low",
+     "aliases": [
+      "AMPAR"
+     ]
+    },
+    {
      "answer": "Alkaline phosphatase",
      "tier": "off"
     },
@@ -12506,7 +12967,6 @@
      "tier": "off",
      "aliases": [
       "NMDA receptor",
-      "AMPA receptor",
       "NMDAR"
      ]
     },
@@ -12552,6 +13012,11 @@
       "CaR"
      ]
     }
+   ],
+   "reject": [
+    "phosphorylated",
+    "K channel",
+    "phosphofructokinase-2"
    ]
   },
   {
@@ -12993,12 +13458,8 @@
      "answer": "ELISA",
      "tier": "mid",
      "aliases": [
-      "AlphaScreen",
-      "AlphaLISA",
       "immunoassay",
       "ELISA assay",
-      "AlphaScreen assay",
-      "AlphaLISA assay",
       "immunoassay assay"
      ]
     },
@@ -13028,31 +13489,22 @@
      "answer": "Nitrocefin",
      "tier": "mid",
      "aliases": [
+      "Nitrocefin assay"
+     ]
+    },
+    {
+     "answer": "p-Nitrophenol",
+     "tier": "mid",
+     "aliases": [
       "pNPP",
-      "p-nitrophenol",
       "PNP",
       "para-nitrophenol",
-      "ONPG",
-      "X-gal",
       "p-nitrophenyl phosphate",
-      "AMC",
-      "aminomethylcoumarin",
-      "4-MU",
-      "4-methylumbelliferone",
-      "MUG",
-      "Nitrocefin assay",
+      "p-Nitrophenol assay",
       "pNPP assay",
-      "p-nitrophenol assay",
       "PNP assay",
       "para-nitrophenol assay",
-      "ONPG assay",
-      "X-gal assay",
-      "p-nitrophenyl phosphate assay",
-      "AMC assay",
-      "aminomethylcoumarin assay",
-      "4-MU assay",
-      "4-methylumbelliferone assay",
-      "MUG assay"
+      "p-nitrophenyl phosphate assay"
      ]
     },
     {
@@ -13072,10 +13524,8 @@
      "aliases": [
       "SPA",
       "scintillation proximity assay",
-      "filter binding",
       "SPA assay",
-      "scintillation proximity assay assay",
-      "filter binding assay"
+      "scintillation proximity assay assay"
      ]
     },
     {
@@ -13181,16 +13631,12 @@
       "CE",
       "mobility shift",
       "caliper",
-      "electrophoretic mobility shift",
       "microfluidic mobility shift",
       "Capillary electrophoresis assay",
       "CE assay",
       "mobility shift assay",
       "caliper assay",
-      "electrophoretic mobility shift assay",
-      "microfluidic mobility shift assay",
-      "EMSA capillary",
-      "EMSA capillary assay"
+      "microfluidic mobility shift assay"
      ]
     },
     {
@@ -13256,11 +13702,9 @@
      "aliases": [
       "time-resolved crystallography",
       "x-ray crystallography",
-      "cryo-EM",
       "Crystallography assay",
       "time-resolved crystallography assay",
       "x-ray crystallography assay",
-      "cryo-EM assay",
       "crystal structure",
       "x-ray",
       "crystal structure assay",
@@ -13272,33 +13716,15 @@
      "tier": "low",
      "aliases": [
       "SPR",
-      "biolayer interferometry",
-      "BLI",
-      "biosensor",
       "Surface plasmon resonance assay",
-      "SPR assay",
-      "biolayer interferometry assay",
-      "BLI assay",
-      "biosensor assay"
+      "SPR assay"
      ]
     },
     {
      "answer": "Ninhydrin",
      "tier": "low",
      "aliases": [
-      "fluorescamine",
-      "OPA",
-      "ellman's reagent",
-      "DTNB",
-      "resorufin",
-      "amplex red",
-      "Ninhydrin assay",
-      "fluorescamine assay",
-      "OPA assay",
-      "ellman's reagent assay",
-      "DTNB assay",
-      "resorufin assay",
-      "amplex red assay"
+      "Ninhydrin assay"
      ]
     },
     {
@@ -13397,6 +13823,123 @@
      ]
     },
     {
+     "answer": "Magnetic tweezers",
+     "tier": "low",
+     "aliases": [
+      "Magnetic tweezers assay"
+     ]
+    },
+    {
+     "answer": "Nanopore",
+     "tier": "low",
+     "aliases": [
+      "Nanopore assay"
+     ]
+    },
+    {
+     "answer": "Biolayer interferometry",
+     "tier": "low",
+     "aliases": [
+      "BLI",
+      "Biolayer interferometry assay",
+      "BLI assay"
+     ]
+    },
+    {
+     "answer": "Cryo-EM",
+     "tier": "low",
+     "aliases": [
+      "Cryo-EM assay"
+     ]
+    },
+    {
+     "answer": "ONPG",
+     "tier": "low",
+     "aliases": [
+      "ONPG assay"
+     ]
+    },
+    {
+     "answer": "X-gal",
+     "tier": "low",
+     "aliases": [
+      "X-gal assay"
+     ]
+    },
+    {
+     "answer": "AMC",
+     "tier": "low",
+     "aliases": [
+      "aminomethylcoumarin",
+      "7-amino-4-methylcoumarin",
+      "AMC assay",
+      "aminomethylcoumarin assay",
+      "7-amino-4-methylcoumarin assay"
+     ]
+    },
+    {
+     "answer": "4-Methylumbelliferone",
+     "tier": "low",
+     "aliases": [
+      "4-MU",
+      "MUG",
+      "4-Methylumbelliferone assay",
+      "4-MU assay",
+      "MUG assay"
+     ]
+    },
+    {
+     "answer": "Ellman's reagent",
+     "tier": "low",
+     "aliases": [
+      "DTNB",
+      "ellman's",
+      "Ellman's reagent assay",
+      "DTNB assay",
+      "ellman's assay"
+     ]
+    },
+    {
+     "answer": "Amplex Red",
+     "tier": "low",
+     "aliases": [
+      "resorufin",
+      "Amplex Red assay",
+      "resorufin assay"
+     ]
+    },
+    {
+     "answer": "AlphaScreen",
+     "tier": "low",
+     "aliases": [
+      "AlphaLISA",
+      "AlphaScreen assay",
+      "AlphaLISA assay"
+     ]
+    },
+    {
+     "answer": "Filter binding",
+     "tier": "low",
+     "aliases": [
+      "Filter binding assay"
+     ]
+    },
+    {
+     "answer": "Reducing sugar assay",
+     "tier": "low",
+     "aliases": [
+      "DNS",
+      "dinitrosalicylic acid",
+      "benedict's reagent",
+      "benedict's test",
+      "Reducing sugar assay assay",
+      "DNS assay",
+      "dinitrosalicylic acid assay",
+      "benedict's reagent assay",
+      "benedict's test assay"
+     ]
+    },
+    {
      "answer": "Polarimetry",
      "tier": "off",
      "aliases": [
@@ -13437,15 +13980,7 @@
      "answer": "Optical tweezers",
      "tier": "off",
      "aliases": [
-      "magnetic tweezers",
-      "nanopore",
-      "patch clamp",
-      "atomic force microscopy",
-      "Optical tweezers assay",
-      "magnetic tweezers assay",
-      "nanopore assay",
-      "patch clamp assay",
-      "atomic force microscopy assay"
+      "Optical tweezers assay"
      ]
     },
     {
@@ -13478,31 +14013,19 @@
      "aliases": [
       "starch-iodine",
       "iodine staining",
-      "benedict's reagent",
-      "DNS assay",
-      "reducing sugar assay",
       "iodine",
-      "benedict's test",
-      "dinitrosalicylic acid",
       "Iodine test assay",
       "starch-iodine assay",
       "iodine staining assay",
-      "benedict's reagent assay",
-      "DNS assay assay",
-      "reducing sugar assay assay",
-      "iodine assay",
-      "benedict's test assay",
-      "dinitrosalicylic acid assay"
+      "iodine assay"
      ]
     },
     {
      "answer": "Refractive index",
      "tier": "off",
      "aliases": [
-      "interferometry",
       "refractometer",
       "Refractive index assay",
-      "interferometry assay",
       "refractometer assay"
      ]
     },
@@ -14185,6 +14708,11 @@
       "debris"
      ]
     }
+   ],
+   "reject": [
+    "avidity",
+    "hubble",
+    "gas production"
    ]
   },
   {
@@ -14205,7 +14733,7 @@
     "Alkaline phosphatase is an almost perfect enzyme, https://pubmed.ncbi.nlm.nih.gov/8068674/",
     "Crystal structure of enoyl-CoA hydratase, abstract, https://pubmed.ncbi.nlm.nih.gov/8895557/",
     "Catalysis by ribonuclease A is limited by the rate of substrate association, https://pubmed.ncbi.nlm.nih.gov/12653555/",
-    "General knowledge: nitric oxide dioxygenase, from the enzymology literature"
+    "Nitric oxide dioxygenase function and mechanism of flavohemoglobin, abstract, https://pubmed.ncbi.nlm.nih.gov/15598505/"
    ],
    "answers": [
     {
@@ -14387,6 +14915,9 @@
       "flavohaemoglobin"
      ]
     }
+   ],
+   "reject": [
+    "fumarate"
    ]
   },
   {
@@ -15204,15 +15735,10 @@
      "answer": "Guggenheim",
      "tier": "low",
      "aliases": [
-      "kezdy-swinbourne",
       "Guggenheim plot",
-      "kezdy-swinbourne plot",
       "Guggenheim plots",
-      "kezdy-swinbourne plots",
       "Guggenheim graph",
-      "kezdy-swinbourne graph",
-      "Guggenheim diagram",
-      "kezdy-swinbourne diagram"
+      "Guggenheim diagram"
      ]
     },
     {
@@ -15288,6 +15814,16 @@
       "Dixon-Webb plots",
       "Dixon-Webb graph",
       "Dixon-Webb diagram"
+     ]
+    },
+    {
+     "answer": "Kezdy-Swinbourne",
+     "tier": "low",
+     "aliases": [
+      "Kezdy-Swinbourne plot",
+      "Kezdy-Swinbourne plots",
+      "Kezdy-Swinbourne graph",
+      "Kezdy-Swinbourne diagram"
      ]
     },
     {
@@ -15451,7 +15987,13 @@
     "Mitapivat, allosteric pyruvate kinase activator, abstract, https://pubmed.ncbi.nlm.nih.gov/38330179/",
     "Luvometinib: First Approval, abstract, https://pubmed.ncbi.nlm.nih.gov/40751881/",
     "Tunlametinib: First Approval, abstract, https://pubmed.ncbi.nlm.nih.gov/39034326/",
-    "Ceftaroline and the PBP2a allosteric site, abstract, https://pubmed.ncbi.nlm.nih.gov/39915349/",
+    "Fulzerasib: First Approval, abstract, https://pubmed.ncbi.nlm.nih.gov/39587006/",
+    "Garsorasib approval notice, NMPA, https://english.nmpa.gov.cn/2025-02/19/c_1073662.htm",
+    "Wikipedia, Glecirasib (legal status: prescription drug in China), https://en.wikipedia.org/wiki/Glecirasib",
+    "Beclabuvir, allosteric HCV polymerase inhibitor, abstract, https://pubmed.ncbi.nlm.nih.gov/26156630/",
+    "Beclabuvir approved in Japan, abstract, https://pubmed.ncbi.nlm.nih.gov/29855221/",
+    "sGC stimulators act allosterically, abstract, https://pubmed.ncbi.nlm.nih.gov/41252787/",
+    "Dapivirine ring approved in South Africa, https://www.eatg.org/hiv-news/south-africa-approves-dapivirine-vaginal-ring-for-use-by-women/",
     "Biomarker-guided treatment of gliomas (dordaviprone as allosteric ClpP agonist), abstract, https://pubmed.ncbi.nlm.nih.gov/42895284/",
     "General knowledge: MEK inhibitors, NNRTIs, rapalogs, sGC stimulators and IDH inhibitors, taught in medicinal chemistry"
    ],
@@ -15691,9 +16233,15 @@
      "answer": "Zotarolimus",
      "tier": "low",
      "aliases": [
-      "endeavor",
-      "umirolimus",
-      "biolimus"
+      "endeavor"
+     ]
+    },
+    {
+     "answer": "Dapivirine",
+     "tier": "low",
+     "aliases": [
+      "dapivirine ring",
+      "dapiring"
      ]
     },
     {
@@ -15711,15 +16259,6 @@
      "aliases": [
       "modeyso",
       "ONC201"
-     ]
-    },
-    {
-     "answer": "Ceftaroline",
-     "tier": "off",
-     "aliases": [
-      "teflaro",
-      "ceftaroline fosamil",
-      "zinforo"
      ]
     },
     {
@@ -15759,8 +16298,7 @@
     "Metal fluorides, a practical guide (scandium fluoride), abstract, https://pubmed.ncbi.nlm.nih.gov/39106858/",
     "Tungstate as a Transition State Analog, abstract, https://pubmed.ncbi.nlm.nih.gov/27189921/",
     "Cryoenzymic studies on creatine kinase-ADP-nitrate-creatine, abstract, https://pubmed.ncbi.nlm.nih.gov/7439169/",
-    "Aluminum: a requirement for activation by fluoride, title record, https://pubmed.ncbi.nlm.nih.gov/6289322/",
-    "Wikipedia, Adenylyl-imidodiphosphate, https://en.wikipedia.org/wiki/Adenylyl-imidodiphosphate",
+    "Aluminum: a requirement for activation of the regulatory component of adenylate cyclase by fluoride (title), https://pubmed.ncbi.nlm.nih.gov/6289322/",
     "General knowledge: nucleotide analogs used in structural biology and biochemistry of ATPases, kinases and GTPases"
    ],
    "answers": [
@@ -15892,11 +16430,7 @@
       "MgF3-",
       "MgFx",
       "ADP-MgF3",
-      "MgF4",
-      "tetrafluoromagnesate",
-      "trifluoromagnesate",
-      "ADP-MgF4",
-      "magnesium tetrafluoride"
+      "trifluoromagnesate"
      ]
     },
     {
@@ -16006,6 +16540,15 @@
      ]
     },
     {
+     "answer": "Tetrafluoromagnesate",
+     "tier": "low",
+     "aliases": [
+      "MgF4",
+      "magnesium tetrafluoride",
+      "ADP-MgF4"
+     ]
+    },
+    {
      "answer": "Gallium fluoride",
      "tier": "off",
      "aliases": [
@@ -16064,6 +16607,9 @@
       "carbanicotinamide adenine dinucleotide"
      ]
     }
+   ],
+   "reject": [
+    "citrate"
    ]
   },
   {
@@ -16154,8 +16700,6 @@
       "smFRET",
       "FRET",
       "single-molecule fluorescence",
-      "TIRF",
-      "TIRF microscopy",
       "single-molecule",
       "single molecule imaging"
      ]
@@ -16194,15 +16738,8 @@
      "aliases": [
       "relaxation dispersion",
       "CPMG",
-      "CEST",
-      "line shape analysis",
-      "NMR lineshape analysis",
-      "EXSY",
       "R1rho",
-      "ZZ exchange",
-      "saturation transfer",
-      "CPMG relaxation dispersion",
-      "exchange spectroscopy"
+      "CPMG relaxation dispersion"
      ]
     },
     {
@@ -16220,7 +16757,6 @@
      "aliases": [
       "optical trap",
       "laser tweezers",
-      "magnetic tweezers",
       "optical trapping",
       "force spectroscopy"
      ]
@@ -16319,12 +16855,7 @@
     },
     {
      "answer": "pH jump",
-     "tier": "low",
-     "aliases": [
-      "concentration jump",
-      "salt jump",
-      "photoacid"
-     ]
+     "tier": "low"
     },
     {
      "answer": "High-speed AFM",
@@ -16404,6 +16935,48 @@
      ]
     },
     {
+     "answer": "CEST",
+     "tier": "low",
+     "aliases": [
+      "saturation transfer",
+      "chemical exchange saturation transfer"
+     ]
+    },
+    {
+     "answer": "EXSY",
+     "tier": "low",
+     "aliases": [
+      "ZZ exchange",
+      "exchange spectroscopy"
+     ]
+    },
+    {
+     "answer": "NMR line shape analysis",
+     "tier": "low",
+     "aliases": [
+      "line shape analysis"
+     ]
+    },
+    {
+     "answer": "Magnetic tweezers",
+     "tier": "low"
+    },
+    {
+     "answer": "Concentration jump",
+     "tier": "low",
+     "aliases": [
+      "salt jump"
+     ]
+    },
+    {
+     "answer": "TIRF",
+     "tier": "low",
+     "aliases": [
+      "TIRF microscopy",
+      "total internal reflection fluorescence"
+     ]
+    },
+    {
      "answer": "Ultrasonic relaxation",
      "tier": "off",
      "aliases": [
@@ -16419,7 +16992,6 @@
      "aliases": [
       "E-jump",
       "voltage jump",
-      "voltage clamp",
       "electric field pulse"
      ]
     },
@@ -16533,8 +17105,6 @@
      "aliases": [
       "penicillins",
       "penicillin G",
-      "amoxicillin",
-      "ampicillin",
       "beta-lactam",
       "beta-lactams",
       "benzylpenicillin"
@@ -16547,9 +17117,6 @@
       "5-FU",
       "fluorouracil",
       "FdUMP",
-      "fluorodeoxyuridine",
-      "floxuridine",
-      "capecitabine",
       "5-fluoro-dUMP",
       "adrucil"
      ]
@@ -16673,12 +17240,8 @@
      "tier": "mid",
      "aliases": [
       "prilosec",
-      "esomeprazole",
-      "nexium",
       "proton pump inhibitor",
-      "PPI",
-      "lansoprazole",
-      "pantoprazole"
+      "PPI"
      ]
     },
     {
@@ -16720,6 +17283,13 @@
      ]
     },
     {
+     "answer": "Amoxicillin",
+     "tier": "mid",
+     "aliases": [
+      "amoxil"
+     ]
+    },
+    {
      "answer": "Pargyline",
      "tier": "low"
     },
@@ -16745,8 +17315,7 @@
      "answer": "Methimazole",
      "tier": "low",
      "aliases": [
-      "tapazole",
-      "carbimazole"
+      "tapazole"
      ]
     },
     {
@@ -16759,21 +17328,13 @@
     },
     {
      "answer": "Bergamottin",
-     "tier": "low",
-     "aliases": [
-      "grapefruit juice",
-      "6',7'-dihydroxybergamottin",
-      "DHB",
-      "grapefruit",
-      "furanocoumarin"
-     ]
+     "tier": "low"
     },
     {
      "answer": "D-Cycloserine",
      "tier": "low",
      "aliases": [
       "cycloserine",
-      "L-cycloserine",
       "seromycin"
      ]
     },
@@ -16837,21 +17398,12 @@
      "aliases": [
       "paraoxon",
       "organophosphate",
-      "organophosphates",
-      "malathion"
+      "organophosphates"
      ]
     },
     {
      "answer": "Soman",
-     "tier": "low",
-     "aliases": [
-      "sarin",
-      "nerve agent",
-      "nerve agents",
-      "tabun",
-      "VX",
-      "nerve gas"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Paroxetine",
@@ -16887,7 +17439,6 @@
      "tier": "low",
      "aliases": [
       "8-methoxypsalen",
-      "psoralen",
       "8-MOP"
      ]
     },
@@ -16921,10 +17472,7 @@
      "answer": "Carbapenem",
      "tier": "low",
      "aliases": [
-      "carbapenems",
-      "meropenem",
-      "imipenem",
-      "ertapenem"
+      "carbapenems"
      ]
     },
     {
@@ -16947,11 +17495,7 @@
      "answer": "Cephalosporin",
      "tier": "low",
      "aliases": [
-      "cephalosporins",
-      "cefazolin",
-      "ceftriaxone",
-      "cephalexin",
-      "cefepime"
+      "cephalosporins"
      ]
     },
     {
@@ -16961,6 +17505,117 @@
       "sodium fluoroacetate",
       "fluorocitrate",
       "compound 1080"
+     ]
+    },
+    {
+     "answer": "Esomeprazole",
+     "tier": "low",
+     "aliases": [
+      "nexium"
+     ]
+    },
+    {
+     "answer": "Lansoprazole",
+     "tier": "low",
+     "aliases": [
+      "prevacid"
+     ]
+    },
+    {
+     "answer": "Pantoprazole",
+     "tier": "low",
+     "aliases": [
+      "protonix"
+     ]
+    },
+    {
+     "answer": "Floxuridine",
+     "tier": "low",
+     "aliases": [
+      "fluorodeoxyuridine",
+      "FUDR"
+     ]
+    },
+    {
+     "answer": "Capecitabine",
+     "tier": "low",
+     "aliases": [
+      "xeloda"
+     ]
+    },
+    {
+     "answer": "Sarin",
+     "tier": "low",
+     "aliases": [
+      "nerve agent",
+      "nerve agents",
+      "nerve gas"
+     ]
+    },
+    {
+     "answer": "Tabun",
+     "tier": "low"
+    },
+    {
+     "answer": "VX",
+     "tier": "low"
+    },
+    {
+     "answer": "Malathion",
+     "tier": "low"
+    },
+    {
+     "answer": "Carbimazole",
+     "tier": "low"
+    },
+    {
+     "answer": "β-Chloroalanine",
+     "tier": "low",
+     "aliases": [
+      "beta-chloroalanine",
+      "chloroalanine"
+     ]
+    },
+    {
+     "answer": "Ampicillin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cefazolin",
+     "tier": "low",
+     "aliases": [
+      "ancef"
+     ]
+    },
+    {
+     "answer": "Ceftriaxone",
+     "tier": "low",
+     "aliases": [
+      "rocephin"
+     ]
+    },
+    {
+     "answer": "Cephalexin",
+     "tier": "low",
+     "aliases": [
+      "cefalexin",
+      "keflex"
+     ]
+    },
+    {
+     "answer": "Meropenem",
+     "tier": "low"
+    },
+    {
+     "answer": "Imipenem",
+     "tier": "low"
+    },
+    {
+     "answer": "6',7'-Dihydroxybergamottin",
+     "tier": "low",
+     "aliases": [
+      "DHB",
+      "dihydroxybergamottin"
      ]
     },
     {
@@ -16977,20 +17632,13 @@
     },
     {
      "answer": "Trifluoroalanine",
-     "tier": "off",
-     "aliases": [
-      "beta-chloroalanine",
-      "β-chloroalanine",
-      "fluoroalanine",
-      "β-fluoroalanine"
-     ]
+     "tier": "off"
     },
     {
      "answer": "Conduritol B epoxide",
      "tier": "off",
      "aliases": [
-      "CBE",
-      "cyclophellitol"
+      "CBE"
      ]
     },
     {
@@ -17032,7 +17680,16 @@
      "aliases": [
       "ecstasy"
      ]
+    },
+    {
+     "answer": "Cyclophellitol",
+     "tier": "off"
     }
+   ],
+   "reject": [
+    "beta lactamase",
+    "cyclosporine",
+    "penicillinase"
    ]
   },
   {

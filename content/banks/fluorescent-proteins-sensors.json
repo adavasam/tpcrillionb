@@ -1,0 +1,2513 @@
+{
+ "topic": "fluorescent-proteins-sensors",
+ "prompts": [
+  {
+   "id": "fluorescent-proteins-sensors-01",
+   "text": "Name a fluorescent protein, published by the end of 2025, named after a fruit, spice, flower or other plant",
+   "difficulty": "easy",
+   "family": "fp-names",
+   "note": "The 2004 fruit series was evolved from mRFP1, itself made from DsRed, a red protein found in a Discosoma coral.",
+   "sources": [
+    "FPbase fluorescent protein database, full protein list, https://www.fpbase.org/api/proteins/",
+    "Shaner et al. 2004, Nat Biotechnol, https://pubmed.ncbi.nlm.nih.gov/15558047/"
+   ],
+   "answers": [
+    {
+     "answer": "mCherry",
+     "tier": "well",
+     "aliases": [
+      "cherry",
+      "mCherry2",
+      "mCherry-XL",
+      "PAmCherry",
+      "PAmCherry1",
+      "sfCherry",
+      "sfCherry2",
+      "sfCherry3C",
+      "LSSmCherry1",
+      "LSSmCherry",
+      "rsCherry",
+      "RDSmCherry1"
+     ]
+    },
+    {
+     "answer": "tdTomato",
+     "tier": "well",
+     "aliases": [
+      "tomato",
+      "dTomato",
+      "tandem dimer tomato"
+     ]
+    },
+    {
+     "answer": "mOrange",
+     "tier": "high",
+     "aliases": [
+      "orange",
+      "mOrange2",
+      "LSSmOrange",
+      "PSmOrange",
+      "PSmOrange2",
+      "sfOrange"
+     ]
+    },
+    {
+     "answer": "mStrawberry",
+     "tier": "high",
+     "aliases": [
+      "strawberry"
+     ]
+    },
+    {
+     "answer": "mApple",
+     "tier": "high",
+     "aliases": [
+      "apple",
+      "LSSmApple"
+     ]
+    },
+    {
+     "answer": "mPlum",
+     "tier": "high",
+     "aliases": [
+      "plum"
+     ]
+    },
+    {
+     "answer": "mBanana",
+     "tier": "high",
+     "aliases": [
+      "banana"
+     ]
+    },
+    {
+     "answer": "mRaspberry",
+     "tier": "mid",
+     "aliases": [
+      "raspberry"
+     ]
+    },
+    {
+     "answer": "mGrape",
+     "tier": "mid",
+     "aliases": [
+      "grape",
+      "mGrape1",
+      "mGrape2",
+      "mGrape3"
+     ]
+    },
+    {
+     "answer": "mBlueberry",
+     "tier": "mid",
+     "aliases": [
+      "blueberry",
+      "mBlueberry1",
+      "mBlueberry2"
+     ]
+    },
+    {
+     "answer": "mTangerine",
+     "tier": "mid",
+     "aliases": [
+      "tangerine"
+     ]
+    },
+    {
+     "answer": "mWasabi",
+     "tier": "mid",
+     "aliases": [
+      "wasabi"
+     ]
+    },
+    {
+     "answer": "Clover",
+     "tier": "mid",
+     "aliases": [
+      "mClover3",
+      "mClover",
+      "dClover2",
+      "Clover1.5"
+     ]
+    },
+    {
+     "answer": "mMaple",
+     "tier": "mid",
+     "aliases": [
+      "maple",
+      "mMaple2",
+      "mMaple3",
+      "moxMaple3",
+      "pcMaple"
+     ]
+    },
+    {
+     "answer": "mLemon",
+     "tier": "mid",
+     "aliases": [
+      "lemon",
+      "mLem"
+     ]
+    },
+    {
+     "answer": "mHoneydew",
+     "tier": "low",
+     "aliases": [
+      "honeydew",
+      "honeydew melon"
+     ]
+    },
+    {
+     "answer": "mPapaya",
+     "tier": "low",
+     "aliases": [
+      "papaya",
+      "mPapaya1",
+      "tPapaya"
+     ]
+    },
+    {
+     "answer": "mNectarine",
+     "tier": "low",
+     "aliases": [
+      "nectarine"
+     ]
+    },
+    {
+     "answer": "mWatermelon",
+     "tier": "low",
+     "aliases": [
+      "watermelon"
+     ]
+    },
+    {
+     "answer": "mGinger",
+     "tier": "low",
+     "aliases": [
+      "ginger",
+      "mGinger1",
+      "mGinger2"
+     ]
+    },
+    {
+     "answer": "Kaede",
+     "tier": "low",
+     "aliases": [
+      "kaede maple"
+     ]
+    },
+    {
+     "answer": "Lime",
+     "tier": "low"
+    },
+    {
+     "answer": "mLychee",
+     "tier": "low",
+     "aliases": [
+      "lychee",
+      "litchi"
+     ]
+    },
+    {
+     "answer": "mRhubarb",
+     "tier": "low",
+     "aliases": [
+      "rhubarb",
+      "mRhubarb713",
+      "mRhubarb719",
+      "mRhubarb720"
+     ]
+    },
+    {
+     "answer": "YuzuFP",
+     "tier": "off",
+     "aliases": [
+      "yuzu"
+     ]
+    },
+    {
+     "answer": "MintFP",
+     "tier": "off",
+     "aliases": [
+      "mint"
+     ]
+    },
+    {
+     "answer": "Azalea",
+     "tier": "off",
+     "aliases": [
+      "AzaleaB5"
+     ]
+    },
+    {
+     "answer": "mJuniper",
+     "tier": "off",
+     "aliases": [
+      "juniper",
+      "mJun"
+     ]
+    },
+    {
+     "answer": "Rosmarinus",
+     "tier": "off",
+     "aliases": [
+      "rosemary"
+     ]
+    },
+    {
+     "answer": "Bluebonnet2",
+     "tier": "off",
+     "aliases": [
+      "bluebonnet",
+      "Bluebonnet"
+     ]
+    },
+    {
+     "answer": "Sumire",
+     "tier": "off",
+     "aliases": [
+      "violet flower",
+      "sumire violet"
+     ]
+    },
+    {
+     "answer": "SHardonnay",
+     "tier": "off",
+     "aliases": [
+      "chardonnay"
+     ]
+    }
+   ],
+   "reject": [
+    "Spinach",
+    "Broccoli",
+    "Corn",
+    "Mango",
+    "Lettuce",
+    "Squash",
+    "mPeach",
+    "mKiwi",
+    "mCitrine",
+    "Citrine"
+   ]
+  },
+  {
+   "id": "fluorescent-proteins-sensors-02",
+   "text": "Name a color word, plain or fancy, that appears in the name of a fluorescent protein published by the end of 2025",
+   "difficulty": "easy",
+   "family": "fp-colors",
+   "note": "Color is set by the chromophore and its surroundings: mutating one or two amino acids can turn a green protein blue, cyan or yellow.",
+   "sources": [
+    "FPbase fluorescent protein database, full protein list, https://www.fpbase.org/api/proteins/"
+   ],
+   "answers": [
+    {
+     "answer": "Green",
+     "tier": "well",
+     "aliases": [
+      "GFP",
+      "mNeonGreen",
+      "ZsGreen",
+      "mAzamiGreen",
+      "green fluorescent protein"
+     ]
+    },
+    {
+     "answer": "Red",
+     "tier": "well",
+     "aliases": [
+      "RFP",
+      "DsRed",
+      "AsRed",
+      "KillerRed",
+      "TagRFP"
+     ]
+    },
+    {
+     "answer": "Yellow",
+     "tier": "high",
+     "aliases": [
+      "YFP",
+      "ZsYellow",
+      "ZsYellow1"
+     ]
+    },
+    {
+     "answer": "Blue",
+     "tier": "high",
+     "aliases": [
+      "BFP",
+      "mTagBFP2",
+      "TagBFP"
+     ]
+    },
+    {
+     "answer": "Cyan",
+     "tier": "high",
+     "aliases": [
+      "CFP",
+      "AmCyan",
+      "amCyan1",
+      "Midoriishi Cyan"
+     ]
+    },
+    {
+     "answer": "Orange",
+     "tier": "high",
+     "aliases": [
+      "mOrange",
+      "Kusabira Orange",
+      "OFP",
+      "mKO"
+     ]
+    },
+    {
+     "answer": "Scarlet",
+     "tier": "high",
+     "aliases": [
+      "mScarlet",
+      "mScarlet-I",
+      "mScarlet3"
+     ]
+    },
+    {
+     "answer": "Cherry",
+     "tier": "high",
+     "aliases": [
+      "mCherry"
+     ]
+    },
+    {
+     "answer": "Turquoise",
+     "tier": "mid",
+     "aliases": [
+      "mTurquoise",
+      "mTurquoise2"
+     ]
+    },
+    {
+     "answer": "Cerulean",
+     "tier": "mid",
+     "aliases": [
+      "mCerulean",
+      "mCerulean3"
+     ]
+    },
+    {
+     "answer": "Emerald",
+     "tier": "mid",
+     "aliases": [
+      "mEmerald"
+     ]
+    },
+    {
+     "answer": "Sapphire",
+     "tier": "mid",
+     "aliases": [
+      "T-Sapphire"
+     ]
+    },
+    {
+     "answer": "Ruby",
+     "tier": "mid",
+     "aliases": [
+      "mRuby",
+      "mRuby2",
+      "mRuby3"
+     ]
+    },
+    {
+     "answer": "Plum",
+     "tier": "mid",
+     "aliases": [
+      "mPlum"
+     ]
+    },
+    {
+     "answer": "Gold",
+     "tier": "mid",
+     "aliases": [
+      "mGold",
+      "mGold2s"
+     ]
+    },
+    {
+     "answer": "Crimson",
+     "tier": "mid",
+     "aliases": [
+      "E2-Crimson"
+     ]
+    },
+    {
+     "answer": "Citrine",
+     "tier": "mid",
+     "aliases": [
+      "mCitrine"
+     ]
+    },
+    {
+     "answer": "Teal",
+     "tier": "mid",
+     "aliases": [
+      "mTFP1",
+      "TFP",
+      "teal fluorescent protein"
+     ]
+    },
+    {
+     "answer": "Violet",
+     "tier": "mid",
+     "aliases": [
+      "VFP",
+      "mVFP"
+     ]
+    },
+    {
+     "answer": "Tangerine",
+     "tier": "mid",
+     "aliases": [
+      "mTangerine"
+     ]
+    },
+    {
+     "answer": "Raspberry",
+     "tier": "low",
+     "aliases": [
+      "mRaspberry"
+     ]
+    },
+    {
+     "answer": "Strawberry",
+     "tier": "low",
+     "aliases": [
+      "mStrawberry"
+     ]
+    },
+    {
+     "answer": "Maroon",
+     "tier": "low",
+     "aliases": [
+      "mMaroon1",
+      "mMaroon"
+     ]
+    },
+    {
+     "answer": "Purple",
+     "tier": "low",
+     "aliases": [
+      "gfasPurple",
+      "TinselPurple",
+      "tsPurple"
+     ]
+    },
+    {
+     "answer": "Pink",
+     "tier": "low",
+     "aliases": [
+      "asPink",
+      "spisPink",
+      "amilCP-Pink"
+     ]
+    },
+    {
+     "answer": "Magenta",
+     "tier": "low",
+     "aliases": [
+      "mRFP1_Magenta"
+     ]
+    },
+    {
+     "answer": "Lime",
+     "tier": "low",
+     "aliases": [
+      "amajLime"
+     ]
+    },
+    {
+     "answer": "Lemon",
+     "tier": "low",
+     "aliases": [
+      "mLemon"
+     ]
+    },
+    {
+     "answer": "Aquamarine",
+     "tier": "low",
+     "aliases": [
+      "aqua"
+     ]
+    },
+    {
+     "answer": "Ultramarine",
+     "tier": "low"
+    },
+    {
+     "answer": "Cardinal",
+     "tier": "low",
+     "aliases": [
+      "mCardinal"
+     ]
+    },
+    {
+     "answer": "Topaz",
+     "tier": "low"
+    },
+    {
+     "answer": "Azurite",
+     "tier": "low",
+     "aliases": [
+      "azure"
+     ]
+    },
+    {
+     "answer": "Carmine",
+     "tier": "off",
+     "aliases": [
+      "mCarmine"
+     ]
+    },
+    {
+     "answer": "Vermilion",
+     "tier": "off",
+     "aliases": [
+      "mVermilion",
+      "vermillion"
+     ]
+    },
+    {
+     "answer": "Chartreuse",
+     "tier": "off",
+     "aliases": [
+      "mChartreuse"
+     ]
+    },
+    {
+     "answer": "Rouge",
+     "tier": "off",
+     "aliases": [
+      "mRouge"
+     ]
+    },
+    {
+     "answer": "Rojo",
+     "tier": "off",
+     "aliases": [
+      "mRojoA",
+      "mRojoB"
+     ]
+    },
+    {
+     "answer": "Honeydew",
+     "tier": "off",
+     "aliases": [
+      "mHoneydew"
+     ]
+    },
+    {
+     "answer": "Kelly",
+     "tier": "off",
+     "aliases": [
+      "mKelly1",
+      "mKelly2",
+      "kelly green"
+     ]
+    },
+    {
+     "answer": "Rose",
+     "tier": "off",
+     "aliases": [
+      "StayRose"
+     ]
+    },
+    {
+     "answer": "Garnet",
+     "tier": "off",
+     "aliases": [
+      "mGarnet",
+      "mGarnet2"
+     ]
+    }
+   ],
+   "reject": [
+    "Indigo",
+    "Black",
+    "White",
+    "Brown",
+    "Silver"
+   ]
+  },
+  {
+   "id": "fluorescent-proteins-sensors-03",
+   "text": "Name a living thing that makes its own light: any animal, fungus or microbe, common or scientific name",
+   "difficulty": "easy",
+   "family": "bioluminescent-life",
+   "note": "In 17 years of deep-sea video off California, 76% of the individual animals seen in the water column belonged to light-making kinds.",
+   "sources": [
+    "Wikipedia, List of bioluminescent organisms, https://en.wikipedia.org/wiki/List_of_bioluminescent_organisms",
+    "Martini and Haddock 2017, Sci Rep, https://pubmed.ncbi.nlm.nih.gov/28374789/"
+   ],
+   "answers": [
+    {
+     "answer": "Firefly",
+     "tier": "well",
+     "aliases": [
+      "fireflies",
+      "lightning bug",
+      "lightning bugs",
+      "Photinus",
+      "Photinus pyralis",
+      "Luciola",
+      "Lampyris",
+      "lampyrid"
+     ]
+    },
+    {
+     "answer": "Jellyfish",
+     "tier": "well",
+     "aliases": [
+      "jelly fish",
+      "Aequorea victoria",
+      "Aequorea",
+      "crystal jelly",
+      "crystal jellyfish",
+      "Atolla",
+      "helmet jellyfish",
+      "jelly",
+      "mauve stinger",
+      "Pelagia noctiluca"
+     ]
+    },
+    {
+     "answer": "Anglerfish",
+     "tier": "high",
+     "aliases": [
+      "angler fish",
+      "deep-sea anglerfish",
+      "black seadevil",
+      "football fish"
+     ]
+    },
+    {
+     "answer": "Dinoflagellate",
+     "tier": "high",
+     "aliases": [
+      "dinoflagellates",
+      "Noctiluca",
+      "Noctiluca scintillans",
+      "sea sparkle",
+      "Lingulodinium",
+      "Pyrocystis",
+      "Gonyaulax",
+      "plankton",
+      "algae",
+      "Pyrodinium",
+      "phytoplankton"
+     ]
+    },
+    {
+     "answer": "Glowworm",
+     "tier": "high",
+     "aliases": [
+      "glow worm",
+      "glow-worm",
+      "fungus gnat",
+      "Arachnocampa",
+      "New Zealand glowworm",
+      "Arachnocampa luminosa"
+     ]
+    },
+    {
+     "answer": "Mushroom",
+     "tier": "high",
+     "aliases": [
+      "mushrooms",
+      "fungus",
+      "fungi",
+      "foxfire",
+      "honey mushroom",
+      "Armillaria",
+      "Mycena",
+      "Panellus stipticus",
+      "Omphalotus",
+      "jack-o'-lantern mushroom",
+      "ghost mushroom",
+      "Neonothopanus",
+      "Neonothopanus nambi",
+      "bitter oyster"
+     ]
+    },
+    {
+     "answer": "Squid",
+     "tier": "high",
+     "aliases": [
+      "bobtail squid",
+      "Hawaiian bobtail squid",
+      "firefly squid",
+      "Euprymna scolopes",
+      "colossal squid",
+      "Watasenia"
+     ]
+    },
+    {
+     "answer": "Bacteria",
+     "tier": "high",
+     "aliases": [
+      "bacterium",
+      "Vibrio",
+      "Vibrio fischeri",
+      "Aliivibrio fischeri",
+      "Vibrio harveyi",
+      "Vibrio campbellii",
+      "Photobacterium",
+      "Photorhabdus",
+      "Photorhabdus luminescens",
+      "Shewanella",
+      "V. fischeri",
+      "V. harveyi",
+      "Photobacterium phosphoreum"
+     ]
+    },
+    {
+     "answer": "Click beetle",
+     "tier": "mid",
+     "aliases": [
+      "click beetles",
+      "Pyrophorus",
+      "headlight beetle",
+      "cucujo"
+     ]
+    },
+    {
+     "answer": "Krill",
+     "tier": "mid",
+     "aliases": [
+      "Antarctic krill",
+      "euphausiid"
+     ]
+    },
+    {
+     "answer": "Shrimp",
+     "tier": "mid",
+     "aliases": [
+      "deep sea shrimp",
+      "Oplophorus",
+      "Oplophorus gracilirostris",
+      "prawn",
+      "Heterocarpus",
+      "Acanthephyra"
+     ]
+    },
+    {
+     "answer": "Comb jelly",
+     "tier": "mid",
+     "aliases": [
+      "ctenophore",
+      "comb jellies",
+      "ctenophores",
+      "Mnemiopsis",
+      "Beroe",
+      "sea walnut"
+     ]
+    },
+    {
+     "answer": "Sea pansy",
+     "tier": "mid",
+     "aliases": [
+      "Renilla",
+      "Renilla reniformis"
+     ]
+    },
+    {
+     "answer": "Shark",
+     "tier": "mid",
+     "aliases": [
+      "lanternshark",
+      "lantern shark",
+      "cookiecutter shark",
+      "cookie-cutter shark",
+      "kitefin shark",
+      "velvet dogfish",
+      "pygmy shark",
+      "velvet belly lanternshark"
+     ]
+    },
+    {
+     "answer": "Lanternfish",
+     "tier": "mid",
+     "aliases": [
+      "lantern fish",
+      "myctophid"
+     ]
+    },
+    {
+     "answer": "Octopus",
+     "tier": "mid",
+     "aliases": [
+      "glowing sucker octopus",
+      "Stauroteuthis",
+      "Bolitaenidae"
+     ]
+    },
+    {
+     "answer": "Flashlight fish",
+     "tier": "mid",
+     "aliases": [
+      "flashlightfish",
+      "Photoblepharon",
+      "Anomalops",
+      "lanterneye fish"
+     ]
+    },
+    {
+     "answer": "Vampire squid",
+     "tier": "low",
+     "aliases": [
+      "Vampyroteuthis",
+      "Vampyroteuthis infernalis"
+     ]
+    },
+    {
+     "answer": "Railroad worm",
+     "tier": "low",
+     "aliases": [
+      "Phrixothrix",
+      "glowworm beetle",
+      "Phengodidae",
+      "Phengodes"
+     ]
+    },
+    {
+     "answer": "Ostracod",
+     "tier": "low",
+     "aliases": [
+      "seed shrimp",
+      "sea firefly",
+      "Cypridina",
+      "Vargula",
+      "Vargula hilgendorfii",
+      "umihotaru",
+      "Cypridina hilgendorfii"
+     ]
+    },
+    {
+     "answer": "Copepod",
+     "tier": "low",
+     "aliases": [
+      "copepods",
+      "Gaussia",
+      "Gaussia princeps",
+      "Metridia",
+      "Metridia longa"
+     ]
+    },
+    {
+     "answer": "Dragonfish",
+     "tier": "low",
+     "aliases": [
+      "dragon fish",
+      "black dragonfish",
+      "stoplight loosejaw",
+      "Malacosteus",
+      "barbeled dragonfish"
+     ]
+    },
+    {
+     "answer": "Hatchetfish",
+     "tier": "low",
+     "aliases": [
+      "hatchet fish",
+      "marine hatchetfish"
+     ]
+    },
+    {
+     "answer": "Viperfish",
+     "tier": "low",
+     "aliases": [
+      "viper fish",
+      "Chauliodus"
+     ]
+    },
+    {
+     "answer": "Sea pen",
+     "tier": "low",
+     "aliases": [
+      "sea pens",
+      "pennatulacean"
+     ]
+    },
+    {
+     "answer": "Coral",
+     "tier": "low",
+     "aliases": [
+      "corals",
+      "bamboo coral",
+      "soft coral"
+     ]
+    },
+    {
+     "answer": "Brittle star",
+     "tier": "low",
+     "aliases": [
+      "brittlestar",
+      "Amphiura",
+      "Ophiopsila",
+      "Amphiura filiformis"
+     ]
+    },
+    {
+     "answer": "Earthworm",
+     "tier": "low",
+     "aliases": [
+      "earthworms",
+      "Fridericia",
+      "Diplocardia",
+      "Microscolex"
+     ]
+    },
+    {
+     "answer": "Millipede",
+     "tier": "low",
+     "aliases": [
+      "Motyxia",
+      "Sierra luminous millipede"
+     ]
+    },
+    {
+     "answer": "Midshipman fish",
+     "tier": "low",
+     "aliases": [
+      "midshipman",
+      "Porichthys",
+      "plainfin midshipman"
+     ]
+    },
+    {
+     "answer": "Gulper eel",
+     "tier": "low",
+     "aliases": [
+      "pelican eel",
+      "gulper"
+     ]
+    },
+    {
+     "answer": "Pyrosome",
+     "tier": "off",
+     "aliases": [
+      "sea pickle",
+      "Pyrosoma",
+      "tunicate",
+      "fire body",
+      "salp"
+     ]
+    },
+    {
+     "answer": "Fireworm",
+     "tier": "off",
+     "aliases": [
+      "Bermuda fireworm",
+      "Odontosyllis",
+      "syllid worm",
+      "polychaete",
+      "bristle worm",
+      "Tomopteris",
+      "green bomber worm",
+      "Swima"
+     ]
+    },
+    {
+     "answer": "Snail",
+     "tier": "off",
+     "aliases": [
+      "Latia",
+      "limpet",
+      "Quantula",
+      "Quantula striata",
+      "clusterwink",
+      "Hinea brasiliana",
+      "land snail"
+     ]
+    },
+    {
+     "answer": "Centipede",
+     "tier": "off",
+     "aliases": [
+      "Geophilus",
+      "Orphnaeus"
+     ]
+    },
+    {
+     "answer": "Pineconefish",
+     "tier": "off",
+     "aliases": [
+      "pinecone fish",
+      "Monocentris",
+      "pineapple fish"
+     ]
+    },
+    {
+     "answer": "Common piddock",
+     "tier": "off",
+     "aliases": [
+      "piddock",
+      "Pholas",
+      "Pholas dactylus",
+      "clam",
+      "angelwing clam",
+      "boring clam"
+     ]
+    },
+    {
+     "answer": "Hydroid",
+     "tier": "off",
+     "aliases": [
+      "Obelia",
+      "Clytia",
+      "siphonophore",
+      "hydrozoan",
+      "Erenna"
+     ]
+    },
+    {
+     "answer": "Arrow worm",
+     "tier": "off",
+     "aliases": [
+      "chaetognath",
+      "Caecosagitta"
+     ]
+    },
+    {
+     "answer": "Sea slug",
+     "tier": "off",
+     "aliases": [
+      "nudibranch",
+      "Plocamopherus",
+      "Phylliroe"
+     ]
+    },
+    {
+     "answer": "Sea cucumber",
+     "tier": "off",
+     "aliases": [
+      "holothurian",
+      "Enypniastes"
+     ]
+    },
+    {
+     "answer": "Sponge",
+     "tier": "off",
+     "aliases": [
+      "carnivorous sponge",
+      "Cladorhizidae"
+     ]
+    }
+   ],
+   "reject": [
+    "Electric eel",
+    "Cuttlefish",
+    "Scorpion",
+    "Lionfish",
+    "Clownfish"
+   ]
+  },
+  {
+   "id": "fluorescent-proteins-sensors-04",
+   "text": "Name an animal that scientists have genetically engineered to make a fluorescent protein",
+   "difficulty": "easy",
+   "family": "fp-animals",
+   "note": "GloFish, glowing zebrafish first sold in late 2003, reached US pet stores as the first genetically modified pet.",
+   "sources": [
+    "Wikipedia, GloFish, https://en.wikipedia.org/wiki/GloFish",
+    "The Week, 7 genetically modified animals that glow in the dark, https://theweek.com/articles/464980/7-genetically-modified-animals-that-glow-dark",
+    "Okabe et al. 1997, Green mice, FEBS Lett, https://pubmed.ncbi.nlm.nih.gov/9175875/",
+    "General knowledge: reporter lines of the common model organisms, taught in genetics and developmental biology"
+   ],
+   "answers": [
+    {
+     "answer": "Mouse",
+     "tier": "well",
+     "aliases": [
+      "mice",
+      "Mus musculus",
+      "green mice",
+      "lab mouse"
+     ]
+    },
+    {
+     "answer": "Zebrafish",
+     "tier": "well",
+     "aliases": [
+      "zebra fish",
+      "Danio rerio",
+      "GloFish",
+      "danio",
+      "zebra danio",
+      "glo fish",
+      "fish"
+     ]
+    },
+    {
+     "answer": "Fruit fly",
+     "tier": "high",
+     "aliases": [
+      "fly",
+      "flies",
+      "Drosophila",
+      "Drosophila melanogaster",
+      "fruit flies"
+     ]
+    },
+    {
+     "answer": "Worm",
+     "tier": "high",
+     "aliases": [
+      "C. elegans",
+      "nematode",
+      "roundworm",
+      "Caenorhabditis elegans",
+      "worms",
+      "elegans"
+     ]
+    },
+    {
+     "answer": "Rabbit",
+     "tier": "high",
+     "aliases": [
+      "bunny",
+      "Alba",
+      "GFP bunny",
+      "rabbits"
+     ]
+    },
+    {
+     "answer": "Pig",
+     "tier": "high",
+     "aliases": [
+      "pigs",
+      "piglet",
+      "swine",
+      "glowing pig"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "high",
+     "aliases": [
+      "cats",
+      "kitten"
+     ]
+    },
+    {
+     "answer": "Rat",
+     "tier": "high",
+     "aliases": [
+      "rats",
+      "Rattus norvegicus"
+     ]
+    },
+    {
+     "answer": "Monkey",
+     "tier": "mid",
+     "aliases": [
+      "macaque",
+      "rhesus macaque",
+      "cynomolgus monkey",
+      "rhesus monkey",
+      "primate",
+      "monkeys",
+      "rhesus"
+     ]
+    },
+    {
+     "answer": "Marmoset",
+     "tier": "mid",
+     "aliases": [
+      "common marmoset",
+      "marmosets"
+     ]
+    },
+    {
+     "answer": "Dog",
+     "tier": "mid",
+     "aliases": [
+      "dogs",
+      "beagle",
+      "puppy",
+      "Ruppy",
+      "Tegon"
+     ]
+    },
+    {
+     "answer": "Frog",
+     "tier": "mid",
+     "aliases": [
+      "Xenopus",
+      "Xenopus laevis",
+      "Xenopus tropicalis",
+      "African clawed frog",
+      "frogs",
+      "tadpole"
+     ]
+    },
+    {
+     "answer": "Chicken",
+     "tier": "mid",
+     "aliases": [
+      "chick",
+      "chickens",
+      "hen",
+      "Gallus gallus"
+     ]
+    },
+    {
+     "answer": "Sheep",
+     "tier": "mid",
+     "aliases": [
+      "lamb"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "mid",
+     "aliases": [
+      "cattle",
+      "calf",
+      "bovine",
+      "cows"
+     ]
+    },
+    {
+     "answer": "Axolotl",
+     "tier": "mid",
+     "aliases": [
+      "salamander",
+      "Ambystoma",
+      "Ambystoma mexicanum",
+      "Mexican salamander"
+     ]
+    },
+    {
+     "answer": "Mosquito",
+     "tier": "mid",
+     "aliases": [
+      "mosquitoes",
+      "Anopheles",
+      "Aedes aegypti",
+      "Aedes",
+      "Anopheles gambiae"
+     ]
+    },
+    {
+     "answer": "Goat",
+     "tier": "low",
+     "aliases": [
+      "goats"
+     ]
+    },
+    {
+     "answer": "Medaka",
+     "tier": "low",
+     "aliases": [
+      "Japanese rice fish",
+      "Oryzias latipes",
+      "ricefish"
+     ]
+    },
+    {
+     "answer": "Quail",
+     "tier": "low",
+     "aliases": [
+      "Japanese quail"
+     ]
+    },
+    {
+     "answer": "Ferret",
+     "tier": "low",
+     "aliases": [
+      "ferrets"
+     ]
+    },
+    {
+     "answer": "Silkworm",
+     "tier": "low",
+     "aliases": [
+      "Bombyx mori",
+      "silk moth",
+      "silkmoth",
+      "silkworms"
+     ]
+    },
+    {
+     "answer": "Ant",
+     "tier": "low",
+     "aliases": [
+      "ants",
+      "clonal raider ant",
+      "Ooceraea biroi"
+     ]
+    },
+    {
+     "answer": "Honeybee",
+     "tier": "low",
+     "aliases": [
+      "honey bee",
+      "bee",
+      "Apis mellifera",
+      "bees"
+     ]
+    },
+    {
+     "answer": "Newt",
+     "tier": "low",
+     "aliases": [
+      "Iberian ribbed newt",
+      "Pleurodeles",
+      "Pleurodeles waltl"
+     ]
+    },
+    {
+     "answer": "Tetra",
+     "tier": "low",
+     "aliases": [
+      "black tetra",
+      "black skirt tetra",
+      "tetra fish"
+     ]
+    },
+    {
+     "answer": "Flour beetle",
+     "tier": "low",
+     "aliases": [
+      "red flour beetle",
+      "Tribolium",
+      "Tribolium castaneum",
+      "beetle"
+     ]
+    },
+    {
+     "answer": "Sea anemone",
+     "tier": "low",
+     "aliases": [
+      "Nematostella",
+      "Nematostella vectensis",
+      "starlet sea anemone",
+      "anemone"
+     ]
+    },
+    {
+     "answer": "Hydra",
+     "tier": "low"
+    },
+    {
+     "answer": "Betta fish",
+     "tier": "off",
+     "aliases": [
+      "betta",
+      "Siamese fighting fish",
+      "Betta splendens"
+     ]
+    },
+    {
+     "answer": "Tiger barb",
+     "tier": "off",
+     "aliases": [
+      "barb",
+      "Puntius tetrazona",
+      "barbs"
+     ]
+    },
+    {
+     "answer": "Rainbow shark",
+     "tier": "off",
+     "aliases": [
+      "GloFish shark",
+      "shark"
+     ]
+    },
+    {
+     "answer": "Corydoras catfish",
+     "tier": "off",
+     "aliases": [
+      "cory",
+      "corydoras",
+      "catfish",
+      "cory catfish"
+     ]
+    },
+    {
+     "answer": "Zebra finch",
+     "tier": "off",
+     "aliases": [
+      "finch",
+      "songbird"
+     ]
+    },
+    {
+     "answer": "Sea squirt",
+     "tier": "off",
+     "aliases": [
+      "Ciona",
+      "tunicate",
+      "ascidian",
+      "Ciona intestinalis"
+     ]
+    },
+    {
+     "answer": "Butterfly",
+     "tier": "off",
+     "aliases": [
+      "Bicyclus",
+      "Bicyclus anynana",
+      "squinting bush brown"
+     ]
+    },
+    {
+     "answer": "Killifish",
+     "tier": "off",
+     "aliases": [
+      "turquoise killifish",
+      "African turquoise killifish",
+      "Nothobranchius furzeri"
+     ]
+    },
+    {
+     "answer": "Tilapia",
+     "tier": "off",
+     "aliases": [
+      "Nile tilapia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fluorescent-proteins-sensors-05",
+   "text": "Name a word you get when you spell out GFP, FRET, BRET, FRAP, FLIM, BiFC, PALM, GECI or FACS",
+   "difficulty": "easy",
+   "family": "acronym-words",
+   "note": "Energy transfer in FRET falls off with the sixth power of distance, so it reports on gaps of about 1 to 10 nanometers.",
+   "sources": [
+    "General knowledge: standard expansions of fluorescence-method acronyms, taught in cell biology and microscopy courses"
+   ],
+   "answers": [
+    {
+     "answer": "Fluorescence",
+     "tier": "well",
+     "aliases": [
+      "fluorescent"
+     ]
+    },
+    {
+     "answer": "Green",
+     "tier": "well"
+    },
+    {
+     "answer": "Protein",
+     "tier": "well"
+    },
+    {
+     "answer": "Energy",
+     "tier": "high"
+    },
+    {
+     "answer": "Resonance",
+     "tier": "high"
+    },
+    {
+     "answer": "Transfer",
+     "tier": "high"
+    },
+    {
+     "answer": "Cell",
+     "tier": "high"
+    },
+    {
+     "answer": "Microscopy",
+     "tier": "high"
+    },
+    {
+     "answer": "Calcium",
+     "tier": "high"
+    },
+    {
+     "answer": "Forster",
+     "tier": "mid",
+     "aliases": [
+      "Foerster"
+     ]
+    },
+    {
+     "answer": "Recovery",
+     "tier": "mid"
+    },
+    {
+     "answer": "Imaging",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sorting",
+     "tier": "mid",
+     "aliases": [
+      "sorter"
+     ]
+    },
+    {
+     "answer": "Indicator",
+     "tier": "mid",
+     "aliases": [
+      "indicators"
+     ]
+    },
+    {
+     "answer": "Photobleaching",
+     "tier": "mid",
+     "aliases": [
+      "bleaching"
+     ]
+    },
+    {
+     "answer": "Bioluminescence",
+     "tier": "low"
+    },
+    {
+     "answer": "After",
+     "tier": "low"
+    },
+    {
+     "answer": "Lifetime",
+     "tier": "low"
+    },
+    {
+     "answer": "Activated",
+     "tier": "low"
+    },
+    {
+     "answer": "Complementation",
+     "tier": "low"
+    },
+    {
+     "answer": "Encoded",
+     "tier": "low"
+    },
+    {
+     "answer": "Localization",
+     "tier": "low",
+     "aliases": [
+      "localisation"
+     ]
+    },
+    {
+     "answer": "Genetically",
+     "tier": "off",
+     "aliases": [
+      "genetic"
+     ]
+    },
+    {
+     "answer": "Bimolecular",
+     "tier": "off"
+    },
+    {
+     "answer": "Photoactivated",
+     "tier": "off",
+     "aliases": [
+      "photoactivatable",
+      "photo-activated",
+      "photoactivation"
+     ]
+    }
+   ],
+   "reject": [
+    "Reporter",
+    "Depletion",
+    "Emission",
+    "Reconstruction",
+    "Confocal"
+   ]
+  },
+  {
+   "id": "fluorescent-proteins-sensors-06",
+   "text": "Name a cell structure or compartment biologists routinely light up by fusing GFP to a protein or targeting signal",
+   "difficulty": "easy",
+   "family": "fp-targeting",
+   "note": "H2B-GFP lights up chromatin so cleanly that it has become a standard way to film mitosis in living cells.",
+   "sources": [
+    "General knowledge: organelle marker and targeting-signal fusions such as H2B, LifeAct, LC3, KDEL and SKL, taught in cell biology and live-imaging courses"
+   ],
+   "answers": [
+    {
+     "answer": "Nucleus",
+     "tier": "well",
+     "aliases": [
+      "nuclei",
+      "nuclear"
+     ]
+    },
+    {
+     "answer": "Mitochondria",
+     "tier": "well",
+     "aliases": [
+      "mitochondrion",
+      "mito",
+      "mitochondrial matrix"
+     ]
+    },
+    {
+     "answer": "Endoplasmic reticulum",
+     "tier": "high",
+     "aliases": [
+      "ER",
+      "rough ER",
+      "smooth ER",
+      "KDEL"
+     ]
+    },
+    {
+     "answer": "Plasma membrane",
+     "tier": "high",
+     "aliases": [
+      "cell membrane",
+      "membrane",
+      "PM"
+     ]
+    },
+    {
+     "answer": "Golgi apparatus",
+     "tier": "high",
+     "aliases": [
+      "Golgi",
+      "Golgi body",
+      "Golgi complex",
+      "trans-Golgi network",
+      "TGN"
+     ]
+    },
+    {
+     "answer": "Actin filaments",
+     "tier": "high",
+     "aliases": [
+      "actin",
+      "actin cytoskeleton",
+      "F-actin",
+      "microfilaments",
+      "cytoskeleton",
+      "microfilament",
+      "LifeAct"
+     ]
+    },
+    {
+     "answer": "Microtubules",
+     "tier": "high",
+     "aliases": [
+      "microtubule",
+      "tubulin",
+      "plus ends"
+     ]
+    },
+    {
+     "answer": "Lysosome",
+     "tier": "high",
+     "aliases": [
+      "lysosomes",
+      "vacuole"
+     ]
+    },
+    {
+     "answer": "Chromatin",
+     "tier": "mid",
+     "aliases": [
+      "chromosome",
+      "chromosomes",
+      "DNA",
+      "histones",
+      "nucleosomes",
+      "H2B"
+     ]
+    },
+    {
+     "answer": "Autophagosome",
+     "tier": "mid",
+     "aliases": [
+      "autophagosomes",
+      "autophagic vesicle",
+      "LC3 puncta",
+      "phagophore"
+     ]
+    },
+    {
+     "answer": "Nucleolus",
+     "tier": "mid",
+     "aliases": [
+      "nucleoli"
+     ]
+    },
+    {
+     "answer": "Peroxisome",
+     "tier": "mid",
+     "aliases": [
+      "peroxisomes"
+     ]
+    },
+    {
+     "answer": "Endosome",
+     "tier": "mid",
+     "aliases": [
+      "endosomes",
+      "early endosome",
+      "late endosome",
+      "recycling endosome"
+     ]
+    },
+    {
+     "answer": "Mitotic spindle",
+     "tier": "mid",
+     "aliases": [
+      "spindle",
+      "spindle apparatus"
+     ]
+    },
+    {
+     "answer": "Centrosome",
+     "tier": "mid",
+     "aliases": [
+      "centrosomes",
+      "centriole",
+      "centrioles",
+      "MTOC",
+      "spindle pole"
+     ]
+    },
+    {
+     "answer": "Synapse",
+     "tier": "mid",
+     "aliases": [
+      "synapses",
+      "postsynaptic density",
+      "presynaptic terminal",
+      "synaptic vesicle",
+      "synaptic vesicles",
+      "dendritic spine"
+     ]
+    },
+    {
+     "answer": "Cytoplasm",
+     "tier": "mid",
+     "aliases": [
+      "cytosol"
+     ]
+    },
+    {
+     "answer": "Nuclear envelope",
+     "tier": "mid",
+     "aliases": [
+      "nuclear membrane",
+      "nuclear lamina",
+      "lamina",
+      "lamin"
+     ]
+    },
+    {
+     "answer": "Focal adhesion",
+     "tier": "low",
+     "aliases": [
+      "focal adhesions",
+      "adhesion"
+     ]
+    },
+    {
+     "answer": "Cilium",
+     "tier": "low",
+     "aliases": [
+      "cilia",
+      "primary cilium",
+      "flagellum",
+      "flagella"
+     ]
+    },
+    {
+     "answer": "Centromere",
+     "tier": "low",
+     "aliases": [
+      "centromeres",
+      "kinetochore",
+      "kinetochores"
+     ]
+    },
+    {
+     "answer": "Stress granule",
+     "tier": "low",
+     "aliases": [
+      "stress granules",
+      "biomolecular condensate",
+      "condensates",
+      "granule",
+      "granules"
+     ]
+    },
+    {
+     "answer": "Lipid droplet",
+     "tier": "low",
+     "aliases": [
+      "lipid droplets"
+     ]
+    },
+    {
+     "answer": "Nuclear pore",
+     "tier": "low",
+     "aliases": [
+      "nuclear pore complex",
+      "NPC",
+      "nuclear pores"
+     ]
+    },
+    {
+     "answer": "Clathrin-coated pit",
+     "tier": "low",
+     "aliases": [
+      "clathrin",
+      "coated pit",
+      "clathrin-coated vesicle",
+      "clathrin coated pits",
+      "vesicle",
+      "vesicles",
+      "transport vesicle"
+     ]
+    },
+    {
+     "answer": "Cell junction",
+     "tier": "low",
+     "aliases": [
+      "adherens junction",
+      "tight junction",
+      "cell-cell junction",
+      "gap junction",
+      "desmosome",
+      "cell junctions"
+     ]
+    },
+    {
+     "answer": "Telomere",
+     "tier": "low",
+     "aliases": [
+      "telomeres"
+     ]
+    },
+    {
+     "answer": "Intermediate filaments",
+     "tier": "low",
+     "aliases": [
+      "vimentin",
+      "keratin",
+      "intermediate filament",
+      "keratin filaments"
+     ]
+    },
+    {
+     "answer": "Chloroplast",
+     "tier": "low",
+     "aliases": [
+      "chloroplasts",
+      "plastid",
+      "plastids",
+      "stroma"
+     ]
+    },
+    {
+     "answer": "P-body",
+     "tier": "off",
+     "aliases": [
+      "P bodies",
+      "processing body",
+      "processing bodies"
+     ]
+    },
+    {
+     "answer": "Caveolae",
+     "tier": "off",
+     "aliases": [
+      "caveola",
+      "caveolin",
+      "caveosome"
+     ]
+    },
+    {
+     "answer": "Replication focus",
+     "tier": "off",
+     "aliases": [
+      "replication foci",
+      "PCNA foci",
+      "replication fork",
+      "replisome"
+     ]
+    },
+    {
+     "answer": "Nuclear speckle",
+     "tier": "off",
+     "aliases": [
+      "nuclear speckles",
+      "speckles",
+      "Cajal body",
+      "PML body",
+      "PML bodies",
+      "Cajal bodies"
+     ]
+    },
+    {
+     "answer": "Contractile ring",
+     "tier": "off",
+     "aliases": [
+      "cleavage furrow",
+      "cytokinetic ring",
+      "midbody"
+     ]
+    },
+    {
+     "answer": "DNA damage focus",
+     "tier": "off",
+     "aliases": [
+      "DNA damage foci",
+      "DNA repair foci",
+      "repair foci",
+      "53BP1 foci"
+     ]
+    },
+    {
+     "answer": "Membrane contact site",
+     "tier": "off",
+     "aliases": [
+      "ER exit site",
+      "ER-mitochondria contact site",
+      "contact sites",
+      "COPII"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fluorescent-proteins-sensors-07",
+   "text": "Name an abbreviation for a fluorescent protein that ends in FP (a version number may follow)",
+   "difficulty": "easy",
+   "family": "fp-abbreviations",
+   "note": "The original jellyfish GFP prefers near-UV light near 395 nm; the S65T mutation moved its peak to the blue near 488 nm.",
+   "sources": [
+    "FPbase fluorescent protein database, full protein list, https://www.fpbase.org/api/proteins/"
+   ],
+   "answers": [
+    {
+     "answer": "GFP",
+     "tier": "well",
+     "aliases": [
+      "wtGFP",
+      "avGFP",
+      "green fluorescent protein",
+      "wild-type GFP"
+     ]
+    },
+    {
+     "answer": "RFP",
+     "tier": "well",
+     "aliases": [
+      "red fluorescent protein"
+     ]
+    },
+    {
+     "answer": "YFP",
+     "tier": "high",
+     "aliases": [
+      "yellow fluorescent protein"
+     ]
+    },
+    {
+     "answer": "CFP",
+     "tier": "high",
+     "aliases": [
+      "cyan fluorescent protein"
+     ]
+    },
+    {
+     "answer": "BFP",
+     "tier": "high",
+     "aliases": [
+      "blue fluorescent protein"
+     ]
+    },
+    {
+     "answer": "EGFP",
+     "tier": "high",
+     "aliases": [
+      "enhanced GFP",
+      "eGFP",
+      "mEGFP"
+     ]
+    },
+    {
+     "answer": "sfGFP",
+     "tier": "high",
+     "aliases": [
+      "superfolder GFP",
+      "superfolderGFP"
+     ]
+    },
+    {
+     "answer": "mRFP",
+     "tier": "mid",
+     "aliases": [
+      "mRFP1",
+      "monomeric RFP"
+     ]
+    },
+    {
+     "answer": "EYFP",
+     "tier": "mid",
+     "aliases": [
+      "enhanced YFP",
+      "mEYFP"
+     ]
+    },
+    {
+     "answer": "ECFP",
+     "tier": "mid",
+     "aliases": [
+      "enhanced CFP",
+      "mECFP"
+     ]
+    },
+    {
+     "answer": "EBFP",
+     "tier": "mid",
+     "aliases": [
+      "EBFP2",
+      "enhanced BFP"
+     ]
+    },
+    {
+     "answer": "TagRFP",
+     "tier": "mid",
+     "aliases": [
+      "TagRFP-T",
+      "TagRFP675",
+      "TagRFP657",
+      "tag RFP"
+     ]
+    },
+    {
+     "answer": "iRFP",
+     "tier": "mid",
+     "aliases": [
+      "iRFP713",
+      "iRFP670",
+      "iRFP720",
+      "iRFP702",
+      "iRFP682",
+      "near-infrared fluorescent protein"
+     ]
+    },
+    {
+     "answer": "TagBFP",
+     "tier": "mid",
+     "aliases": [
+      "mTagBFP",
+      "mTagBFP2",
+      "tag BFP"
+     ]
+    },
+    {
+     "answer": "PA-GFP",
+     "tier": "mid",
+     "aliases": [
+      "photoactivatable GFP",
+      "mPA-GFP"
+     ]
+    },
+    {
+     "answer": "OFP",
+     "tier": "mid",
+     "aliases": [
+      "orange fluorescent protein"
+     ]
+    },
+    {
+     "answer": "TFP",
+     "tier": "mid",
+     "aliases": [
+      "mTFP1",
+      "mTFP",
+      "teal fluorescent protein",
+      "dTFP"
+     ]
+    },
+    {
+     "answer": "IFP",
+     "tier": "mid",
+     "aliases": [
+      "IFP1.4",
+      "mIFP",
+      "IFP2.0",
+      "infrared fluorescent protein"
+     ]
+    },
+    {
+     "answer": "miRFP",
+     "tier": "low",
+     "aliases": [
+      "miRFP670",
+      "miRFP703",
+      "miRFP709",
+      "miRFP720",
+      "miRFP670nano",
+      "miRFP670nano3",
+      "miRFP680"
+     ]
+    },
+    {
+     "answer": "TurboGFP",
+     "tier": "low",
+     "aliases": [
+      "tGFP",
+      "turbo GFP"
+     ]
+    },
+    {
+     "answer": "TurboRFP",
+     "tier": "low",
+     "aliases": [
+      "tRFP"
+     ]
+    },
+    {
+     "answer": "TagGFP",
+     "tier": "low",
+     "aliases": [
+      "TagGFP2"
+     ]
+    },
+    {
+     "answer": "copGFP",
+     "tier": "low",
+     "aliases": [
+      "ppluGFP2"
+     ]
+    },
+    {
+     "answer": "AcGFP",
+     "tier": "low",
+     "aliases": [
+      "AcGFP1"
+     ]
+    },
+    {
+     "answer": "SYFP2",
+     "tier": "low",
+     "aliases": [
+      "SYFP",
+      "super YFP"
+     ]
+    },
+    {
+     "answer": "SCFP3A",
+     "tier": "low",
+     "aliases": [
+      "SCFP",
+      "super CFP"
+     ]
+    },
+    {
+     "answer": "SGFP2",
+     "tier": "low",
+     "aliases": [
+      "SGFP"
+     ]
+    },
+    {
+     "answer": "roGFP",
+     "tier": "low",
+     "aliases": [
+      "roGFP1",
+      "roGFP2",
+      "redox-sensitive GFP",
+      "Grx1-roGFP2"
+     ]
+    },
+    {
+     "answer": "cpGFP",
+     "tier": "low",
+     "aliases": [
+      "circularly permuted GFP",
+      "cpEGFP"
+     ]
+    },
+    {
+     "answer": "EosFP",
+     "tier": "low",
+     "aliases": [
+      "mEosFP",
+      "Eos FP"
+     ]
+    },
+    {
+     "answer": "TagYFP",
+     "tier": "low"
+    },
+    {
+     "answer": "TagCFP",
+     "tier": "low"
+    },
+    {
+     "answer": "hrGFP",
+     "tier": "low",
+     "aliases": [
+      "rrGFP",
+      "humanized Renilla GFP"
+     ]
+    },
+    {
+     "answer": "usGFP",
+     "tier": "low",
+     "aliases": [
+      "ultrastable GFP",
+      "ultra-stable GFP"
+     ]
+    },
+    {
+     "answer": "muGFP",
+     "tier": "low"
+    },
+    {
+     "answer": "smURFP",
+     "tier": "low",
+     "aliases": [
+      "small ultra red fluorescent protein",
+      "tdsmURFP"
+     ]
+    },
+    {
+     "answer": "emiRFP",
+     "tier": "low",
+     "aliases": [
+      "emiRFP670",
+      "emiRFP703"
+     ]
+    },
+    {
+     "answer": "VFP",
+     "tier": "low",
+     "aliases": [
+      "mVFP",
+      "violet fluorescent protein"
+     ]
+    },
+    {
+     "answer": "moxGFP",
+     "tier": "low",
+     "aliases": [
+      "oxGFP"
+     ]
+    },
+    {
+     "answer": "CyOFP1",
+     "tier": "low",
+     "aliases": [
+      "CyOFP",
+      "cyan-excitable orange fluorescent protein"
+     ]
+    },
+    {
+     "answer": "CyRFP1",
+     "tier": "low",
+     "aliases": [
+      "mCyRFP1",
+      "CyRFP",
+      "mCyRFP"
+     ]
+    },
+    {
+     "answer": "KFP",
+     "tier": "off",
+     "aliases": [
+      "KFP1",
+      "kindling fluorescent protein"
+     ]
+    },
+    {
+     "answer": "PS-CFP",
+     "tier": "off",
+     "aliases": [
+      "PS-CFP2",
+      "photoswitchable CFP"
+     ]
+    },
+    {
+     "answer": "EcFbFP",
+     "tier": "off",
+     "aliases": [
+      "FbFP",
+      "flavin-based fluorescent protein",
+      "PpFbFP",
+      "CagFbFP"
+     ]
+    },
+    {
+     "answer": "IrisFP",
+     "tier": "off",
+     "aliases": [
+      "mIrisFP"
+     ]
+    },
+    {
+     "answer": "WasCFP",
+     "tier": "off"
+    },
+    {
+     "answer": "SNIFP",
+     "tier": "off"
+    },
+    {
+     "answer": "LSSmGFP",
+     "tier": "off"
+    },
+    {
+     "answer": "phiYFP",
+     "tier": "off"
+    },
+    {
+     "answer": "NijiFP",
+     "tier": "off"
+    },
+    {
+     "answer": "YuzuFP",
+     "tier": "off"
+    },
+    {
+     "answer": "MintFP",
+     "tier": "off"
+    },
+    {
+     "answer": "msGFP",
+     "tier": "off",
+     "aliases": [
+      "msGFP2"
+     ]
+    },
+    {
+     "answer": "SBFP2",
+     "tier": "off",
+     "aliases": [
+      "SBFP"
+     ]
+    },
+    {
+     "answer": "hfYFP",
+     "tier": "off",
+     "aliases": [
+      "hyperfolder YFP",
+      "mhYFP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fluorescent-proteins-sensors-08",
+   "text": "Name a chemical element whose symbol is spelled by neighboring letters in CHANNELRHODOPSIN",
+   "difficulty": "easy",
+   "family": "letter-games",
+   "note": "Channelrhodopsin-2, from the green alga Chlamydomonas reinhardtii, is an ion channel that opens when blue light hits its retinal.",
+   "sources": [
+    "Addgene Optogenetics Guide, https://www.addgene.org/optogenetics/guide",
+    "General knowledge: IUPAC element symbols, taught in general chemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Carbon",
+     "tier": "well",
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "answer": "Hydrogen",
+     "tier": "well",
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "answer": "Nitrogen",
+     "tier": "well",
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "answer": "Oxygen",
+     "tier": "well",
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "answer": "Phosphorus",
+     "tier": "high",
+     "aliases": [
+      "P",
+      "phosphorous"
+     ]
+    },
+    {
+     "answer": "Sulfur",
+     "tier": "high",
+     "aliases": [
+      "S",
+      "sulphur"
+     ]
+    },
+    {
+     "answer": "Iodine",
+     "tier": "high",
+     "aliases": [
+      "I"
+     ]
+    },
+    {
+     "answer": "Silicon",
+     "tier": "mid",
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "answer": "Neon",
+     "tier": "mid",
+     "aliases": [
+      "Ne"
+     ]
+    },
+    {
+     "answer": "Rhodium",
+     "tier": "low",
+     "aliases": [
+      "Rh"
+     ]
+    },
+    {
+     "answer": "Indium",
+     "tier": "low",
+     "aliases": [
+      "In"
+     ]
+    },
+    {
+     "answer": "Holmium",
+     "tier": "low",
+     "aliases": [
+      "Ho"
+     ]
+    },
+    {
+     "answer": "Lawrencium",
+     "tier": "off",
+     "aliases": [
+      "Lr"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "changes": [
+  {
+   "id": "nucleic-acids-01",
+   "what": "Prompt reworded from \"Name a dictionary word of three or more letters, or a film, spelled with only A, C, G, T and U\" to \"Name an English dictionary word of 3+ letters, or a 1997 sci-fi film, spelled with only A, C, G, T and U\"",
+   "why": "\"Or a film\" left an endless list of film titles that nobody could check",
+   "source": "General knowledge: film titles are an open set"
+  },
+  {
+   "id": "nucleic-acids-03",
+   "what": "\"Phosphate\": removed alias phosphorus",
+   "why": "Phosphorus is an element, not the phosphate group",
+   "source": "General knowledge: chemical nomenclature"
+  },
+  {
+   "id": "nucleic-acids-03",
+   "what": "\"Roll\": removed alias tilt, slide",
+   "why": "Roll, tilt and slide are three different base-step parameters",
+   "source": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+  },
+  {
+   "id": "nucleic-acids-03",
+   "what": "Added \"Tilt\"",
+   "why": "One of the six named base-step parameters (shift, slide, rise, tilt, roll, twist)",
+   "source": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+  },
+  {
+   "id": "nucleic-acids-03",
+   "what": "Added \"Slide\"",
+   "why": "One of the six named base-step parameters (shift, slide, rise, tilt, roll, twist)",
+   "source": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+  },
+  {
+   "id": "nucleic-acids-03",
+   "what": "Added \"Shift\"",
+   "why": "One of the six named base-step parameters (shift, slide, rise, tilt, roll, twist)",
+   "source": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+  },
+  {
+   "id": "nucleic-acids-03",
+   "what": "\"Phosphodiester bond\": removed alias covalent bond, ester bond",
+   "why": "Generic bond names; glycosidic bonds are covalent too. \"Covalent bond\" is now its own answer",
+   "source": "General knowledge: DNA covalent structure"
+  },
+  {
+   "id": "nucleic-acids-03",
+   "what": "Added \"Covalent bond\"",
+   "why": "Correct in its own right",
+   "source": "General knowledge: DNA covalent structure"
+  },
+  {
+   "id": "nucleic-acids-04",
+   "what": "\"rDNA\": removed alias rcombDNA",
+   "why": "Not a real abbreviation in use, and longer than four letters",
+   "source": "General knowledge: DNA abbreviations"
+  },
+  {
+   "id": "nucleic-acids-04",
+   "what": "\"cffDNA\": removed alias cffetal DNA",
+   "why": "Not a real abbreviation in use",
+   "source": "General knowledge: DNA abbreviations"
+  },
+  {
+   "id": "nucleic-acids-04",
+   "what": "\"D-DNA\": removed alias donor-derived DNA",
+   "why": "Donor-derived DNA is written ddDNA or dd-cfDNA; D-DNA is the helical form",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/11718292/"
+  },
+  {
+   "id": "nucleic-acids-05",
+   "what": "Removed \"Nikolai Koltsov\"",
+   "why": "His 1927 \"giant hereditary molecule\" was a chain of amino acids, not DNA",
+   "source": "https://en.wikipedia.org/wiki/DNA"
+  },
+  {
+   "id": "nucleic-acids-07",
+   "what": "Prompt reworded from \"Name a molecule with a purine ring system but no sugar attached, found in nature or used as a medicine\" to \"Name a compound with a purine ring system but no sugar that is natural, a medicine or a plant hormone\"",
+   "why": "Benzylaminopurine is a synthetic plant hormone used in tissue culture, not a medicine, and was listed",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/16492474/"
+  },
+  {
+   "id": "nucleic-acids-07",
+   "what": "Removed \"Purine\"",
+   "why": "Purine itself has not been found in nature and is not a medicine, so it fails the prompt; it is also in the prompt text",
+   "source": "https://en.wikipedia.org/wiki/Purine"
+  },
+  {
+   "id": "nucleic-acids-07",
+   "what": "Added \"Isopentenyladenine\"",
+   "why": "The other textbook natural cytokinin beside zeatin",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/16492474/"
+  },
+  {
+   "id": "nucleic-acids-08",
+   "what": "\"Heat\": removed alias PCR, thermocycler",
+   "why": "A technique and a machine, not the condition itself",
+   "source": "General knowledge: DNA denaturation"
+  },
+  {
+   "id": "nucleic-acids-08",
+   "what": "\"Strong base\": removed alias ammonia",
+   "why": "Ammonia is a weak base",
+   "source": "General knowledge: acid-base chemistry"
+  },
+  {
+   "id": "nucleic-acids-08",
+   "what": "\"Cas9\" now reads \"Cas9 or Cas12\"",
+   "why": "Cas12 and Cascade are different proteins from Cas9, so the answer now names the group",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/35836018/"
+  },
+  {
+   "id": "nucleic-acids-08",
+   "what": "\"Alcohol or glycol\" now reads \"Alcohol, glycol or glycerol\"",
+   "why": "Glycerol is a triol, not a glycol",
+   "source": "General knowledge: organic nomenclature"
+  },
+  {
+   "id": "nucleic-acids-09",
+   "what": "Prompt reworded from \"Name a scientist whose surname is in the name of a DNA or RNA structure, sequence, rule, experiment, method or tool\" to \"Name a scientist whose surname names a DNA or RNA structure, sequence, rule, experiment or stain, or a tool used on DNA or RNA\"",
+   "why": "Needleman-Wunsch and Smith-Waterman alignment also serve proteins; \"used on DNA or RNA\" settles them, and \"stain\" covers Feulgen and Giemsa",
+   "source": "General knowledge: sequence alignment methods"
+  },
+  {
+   "id": "nucleic-acids-10",
+   "what": "\"Circle\": removed alias plasmid",
+   "why": "A plasmid is a kind of molecule, not a shape",
+   "source": "General knowledge: DNA topology"
+  },
+  {
+   "id": "nucleic-acids-10",
+   "what": "\"Catenane\": removed alias kinetoplast",
+   "why": "The kinetoplast is an organelle structure that holds the catenated network, not the network topology",
+   "source": "General knowledge: kinetoplast DNA"
+  },
+  {
+   "id": "nucleic-acids-10",
+   "what": "\"Replication fork\": removed alias flap, flap structure",
+   "why": "A flap is a different branched structure; it is now its own answer",
+   "source": "General knowledge: flap endonuclease substrates"
+  },
+  {
+   "id": "nucleic-acids-10",
+   "what": "\"Minidumbbell\" now reads \"Dumbbell or minidumbbell\"",
+   "why": "The eight-nucleotide minidumbbell and the ligated dumbbell are different structures; both are valid",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/33807305/"
+  },
+  {
+   "id": "nucleic-acids-11",
+   "what": "\"Multi-branch loop\": removed alias Holliday junction",
+   "why": "A Holliday junction is the DNA recombination intermediate",
+   "source": "General knowledge: recombination intermediates"
+  },
+  {
+   "id": "nucleic-acids-11",
+   "what": "\"Mismatch\": removed alias Hoogsteen pair",
+   "why": "Hoogsteen names a pairing edge; a Hoogsteen pair need not be a mismatch",
+   "source": "https://en.wikipedia.org/wiki/Non-canonical_base_pairing"
+  },
+  {
+   "id": "nucleic-acids-11",
+   "what": "\"Cloverleaf\": removed alias L-shape, L shape, tRNA fold",
+   "why": "The cloverleaf is tRNA secondary structure; the L is its separate tertiary fold",
+   "source": "General knowledge: tRNA structure"
+  },
+  {
+   "id": "nucleic-acids-13",
+   "what": "\"Complement C5\": removed alias complement",
+   "why": "Complement is a whole cascade of proteins, not C5",
+   "source": "General knowledge: complement system"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "Prompt reworded from \"Name a small molecule, ion or other ligand that a natural riboswitch senses\" to \"Name a small molecule or ion that a natural riboswitch senses\"",
+   "why": "\"Other ligand\" let in tRNA, sensed by T-box RNAs, which the Breaker review treats as similar to but separate from riboswitches",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"Thiamine pyrophosphate\": removed alias thiamine, thiamin, vitamin B1",
+   "why": "The riboswitch senses the pyrophosphate; free thiamine is a different compound",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"Flavin mononucleotide\": removed alias riboflavin, vitamin B2",
+   "why": "FMN is the ligand; riboflavin is its precursor",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"Glucosamine-6-phosphate\": removed alias glucosamine",
+   "why": "The phosphate is a different compound",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"Tetrahydrofolate\": removed alias folic acid",
+   "why": "Folic acid is the fully oxidized form, not THF",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"Molybdenum cofactor\": removed alias molybdopterin, molybdenum",
+   "why": "The element and the metal-free pterin are not the cofactor",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"Tungsten cofactor\": removed alias tungsten",
+   "why": "The element is not the cofactor",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"ADP\": removed alias nucleoside diphosphate",
+   "why": "A whole class of compounds, not ADP",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "\"PreQ1\": removed alias preQ0",
+   "why": "A different compound; now its own answer",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "Added \"PreQ0\"",
+   "why": "PreQ1-I riboswitches bind preQ0 with similar affinity",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "Added \"Uric acid\"",
+   "why": "Breaker lab reported a riboswitch class that senses xanthine and uric acid",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/"
+  },
+  {
+   "id": "nucleic-acids-14",
+   "what": "Added \"Iron\"",
+   "why": "The czcD (NiCo) riboswitch responds to iron(II)",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/32250107/"
+  },
+  {
+   "id": "nucleic-acids-15",
+   "what": "\"Dimethoxytrityl\": removed alias trityl chloride",
+   "why": "Trityl chloride is the plain, unsubstituted reagent",
+   "source": "General knowledge: trityl protecting groups"
+  },
+  {
+   "id": "nucleic-acids-15",
+   "what": "\"Controlled pore glass\": removed alias resin, solid support",
+   "why": "Polystyrene is also a resin and a support",
+   "source": "General knowledge: oligo synthesis supports"
+  },
+  {
+   "id": "nucleic-acids-15",
+   "what": "\"Phenoxyacetyl\" now reads \"Phenoxyacetyl (PAC) or a substituted PAC\"",
+   "why": "tBu-PAC and iPr-PAC are different groups used the same way",
+   "source": "https://en.wikipedia.org/wiki/Oligonucleotide_synthesis"
+  },
+  {
+   "id": "nucleic-acids-15",
+   "what": "\"Succinyl linker\": removed alias universal linker, Q-linker, hydroquinone linker",
+   "why": "These are different linkers; now separate answers",
+   "source": "https://en.wikipedia.org/wiki/Oligonucleotide_synthesis"
+  },
+  {
+   "id": "nucleic-acids-16",
+   "what": "\"Bridged nucleic acid\": removed alias 2',4'-BNA",
+   "why": "2',4'-BNA is LNA itself; moved there",
+   "source": "General knowledge: 2',4'-BNA and LNA are two names for the same 2'-O,4'-C-methylene nucleotide"
+  },
+  {
+   "id": "nucleic-acids-16",
+   "what": "\"Locked nucleic acid\": added alias 2',4'-BNA",
+   "why": "2',4'-BNA is another name for LNA",
+   "source": "General knowledge: 2',4'-BNA and LNA are two names for the same nucleotide"
+  },
+  {
+   "id": "nucleic-acids-16",
+   "what": "\"Phosphoramidate\": removed alias thiophosphoramidate",
+   "why": "A different linkage, the one in imetelstat; now its own answer",
+   "source": "General knowledge: imetelstat chemistry"
+  },
+  {
+   "id": "nucleic-acids-16",
+   "what": "\"Deoxynucleic guanidine\": removed alias ribonucleic guanidine",
+   "why": "RNG is the ribose version, a different analog",
+   "source": "General knowledge: guanidinium-linked nucleic acids"
+  },
+  {
+   "id": "nucleic-acids-16",
+   "what": "\"Phosphonoacetate\" now reads \"Phosphonoacetate or thiophosphonoacetate\"",
+   "why": "PACE and thioPACE differ by a sulfur; both are valid",
+   "source": "General knowledge: PACE chemistry"
+  },
+  {
+   "id": "nucleic-acids-17",
+   "what": "Removed \"Uridine triacetate\"",
+   "why": "A prodrug of natural uridine, not an analog",
+   "source": "General knowledge: Vistogard and Xuriden deliver uridine"
+  },
+  {
+   "id": "nucleic-acids-17",
+   "what": "Removed \"Tipiracil\"",
+   "why": "Reviews class it as a thymidine phosphorylase inhibitor; trifluridine is the nucleoside analog in that pill",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/26428513/"
+  },
+  {
+   "id": "nucleic-acids-18",
+   "what": "Added \"N7-cADPR\"",
+   "why": "Listed among Thoeris NAD-derived signals",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13818659/"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "Prompt reworded from \"Name a tag, dye, quencher, linker or end group that you can order on a custom DNA oligo\" to \"Name a tag, dye, quencher, spacer, special linkage or end group that you can order on a custom DNA oligo\"",
+   "why": "Phosphorothioate bonds were listed but are neither a tag nor an end group",
+   "source": "https://www.idtdna.com/site/Catalog/Modifications/Category/2"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "\"NHS ester\": removed alias carboxylate, carboxyl, carboxylic acid, carboxy-dT",
+   "why": "A carboxylate is the product of losing the NHS ester; now its own answer",
+   "source": "General knowledge: NHS ester chemistry"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "\"ATTO 647N\" now reads \"ATTO 647N or ATTO 647\"",
+   "why": "Two different dyes",
+   "source": "General knowledge: ATTO 647 and ATTO 647N are separate ATTO-TEC products"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "Added ATTO 430LS, 465, 490LS, 520, 542, 610, 620, 643, 740 and Rho101, Dy 750 and TYE 705",
+   "why": "In the IDT catalog next to the dyes already listed, so a player naming one would have been wrongly rejected",
+   "source": "https://www.idtdna.com/site/Catalog/Modifications/Category/3"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "Added \"PET\"",
+   "why": "Applied Biosystems sells 5-prime primers in 6-FAM, TET, VIC, HEX, NED and PET; only PET was missing",
+   "source": "https://www.thermofisher.com/us/en/home/life-science/oligonucleotides-primers-probes-genes/applied-biosystems-5-prime-labeled-primers.html"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "Added Alexa Fluor 568, 633, 680 and 700, Oregon Green, Cascade Blue, Tide Fluor and Tide Quencher",
+   "why": "Sold on custom oligos by Eurofins or Thermo Fisher, so a player naming one would have been wrongly rejected",
+   "source": "https://eurofinsgenomics.com/en/products/dnarna-synthesis/modifications ; https://www.thermofisher.com/us/en/home/life-science/oligonucleotides-primers-probes-genes/custom-dna-oligos/oligo-configuration-options.html"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "Removed \"EDANS\"",
+   "why": "No vendor page I could open sells it on oligos; AAT Bioquest only describes it as a past probe dye",
+   "source": "https://aatbio.com/resources/application-notes/fluorescent-oligonucleotide-labeling-reagents"
+  },
+  {
+   "id": "nucleic-acids-19",
+   "what": "Replaced the \"General knowledge\" source with five vendor lists",
+   "why": "Every answer outside the IDT catalog is now tied to a vendor page that sells it on oligos",
+   "source": "https://eurofinsgenomics.com/en/products/dnarna-synthesis/modifications"
+  },
+  {
+   "id": "nucleic-acids-20",
+   "what": "Removed \"Valrubicin\"",
+   "why": "Cancer pharmacology papers call it (AD 32) a DNA-non-binding doxorubicin analog; one later paper says it intercalates, so experts would argue",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/2446792/ ; https://pubmed.ncbi.nlm.nih.gov/29404035/"
+  },
+  {
+   "id": "nucleic-acids-20",
+   "what": "\"SYBR Green\": removed alias SYBR Green II",
+   "why": "SYBR Green II is a different dye sold for RNA",
+   "source": "General knowledge: SYBR dye range"
+  },
+  {
+   "id": "nucleic-acids-20",
+   "what": "\"POPO-1\" now reads \"POPO-1 or POPO-3\"",
+   "why": "Two different dyes",
+   "source": "General knowledge: cyanine dimer dyes"
+  },
+  {
+   "id": "nucleic-acids-20",
+   "what": "\"BOBO-1\" now reads \"BOBO-1 or BOBO-3\"",
+   "why": "Two different dyes",
+   "source": "General knowledge: cyanine dimer dyes"
+  },
+  {
+   "id": "nucleic-acids-20",
+   "what": "\"Aflatoxin B1 epoxide\" now reads \"Aflatoxin B1 or its epoxide\"",
+   "why": "The toxin and its epoxide are different molecules; the epoxide is the one shown to intercalate before it reacts",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/19301826/"
+  },
+  {
+   "id": "nucleic-acids-20",
+   "what": "\"Benzo[a]pyrene\" now reads \"Benzo[a]pyrene or its diol epoxide\"",
+   "why": "Parent and metabolite are different molecules",
+   "source": "General knowledge: benzo[a]pyrene DNA binding"
+  },
+  {
+   "id": "nucleic-acids-20",
+   "what": "\"Psoralen\" now reads \"Psoralen or a psoralen derivative\"",
+   "why": "8-MOP, trioxsalen and AMT are different psoralens",
+   "source": "General knowledge: psoralen photochemistry"
+  },
+  {
+   "id": "nucleic-acids-21",
+   "what": "Prompt reworded from \"Name a nucleoside, natural or used as a drug, whose name ends in -osine or -idine\" to \"Name a nucleoside, natural or synthetic, whose name ends in -osine or -idine\"",
+   "why": "Many listed answers (EdU, 8-azidoadenosine, 8-bromoguanosine, dideoxyguanosine) are lab reagents, neither natural nor drugs",
+   "source": "General knowledge: nucleoside reagents"
+  },
+  {
+   "id": "nucleic-acids-22",
+   "what": "Prompt reworded from \"Name a metal ion or small molecule that binds and stabilizes G-quadruplexes\" to \"Name an ion that stabilizes G-quadruplexes, or a small molecule described as a G-quadruplex ligand\"",
+   "why": "Hemin, thioflavin T and DC-34 are called G4 ligands, but I found no source that they stabilize the fold, as the old wording required; \"ion\" replaces \"metal ion\" because ammonium is listed",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11848209/"
+  },
+  {
+   "id": "nucleic-acids-22",
+   "what": "\"Pyridostatin\": removed alias carboxypyridostatin, cPDS",
+   "why": "A different, RNA-selective ligand; now its own answer",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/28459507/"
+  },
+  {
+   "id": "nucleic-acids-22",
+   "what": "\"Zinc phthalocyanine\" now reads \"Metal phthalocyanine\"",
+   "why": "The aliases include copper phthalocyanine, a different compound",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11848209/"
+  },
+  {
+   "id": "nucleic-acids-22",
+   "what": "Added \"Methylene blue\"",
+   "why": "Shown to bind and stabilize a G-quadruplex; needed once the prompt covers ligands in general",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/25211349/"
+  },
+  {
+   "id": "nucleic-acids-22",
+   "what": "Added \"Crystal violet\"",
+   "why": "A standard fluorescent G-quadruplex probe; needed once the prompt covers ligands in general",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/21975421/"
+  },
+  {
+   "id": "nucleic-acids-22",
+   "what": "Took DAPI and Hoechst 33258 off the reject list",
+   "why": "Under the new wording their status is arguable, and neither is near an accepted spelling",
+   "source": "General knowledge: reject lists only guard against typos"
+  },
+  {
+   "id": "nucleic-acids-24",
+   "what": "\"RhoBAST\": removed alias rhodamine-binding aptamer",
+   "why": "SRB-2 and SiRA bind rhodamines too",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11802350/"
+  },
+  {
+   "id": "nucleic-acids-24",
+   "what": "\"DIR2s\": removed alias DIR",
+   "why": "DIR is the dye (dimethylindole red), not the aptamer",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/30382099/"
+  },
+  {
+   "id": "nucleic-acids-25",
+   "what": "\"Ribothymidine\": removed alias thymidine",
+   "why": "Thymidine is the DNA nucleoside; tRNA carries 5-methyluridine",
+   "source": "https://genesilico.pl/modomics/modifications"
+  },
+  {
+   "id": "nucleic-acids-25",
+   "what": "Added \"5-Taurinomethyl-2-thiouridine\"",
+   "why": "In MODOMICS tRNA sequences",
+   "source": "https://genesilico.pl/modomics/modifications"
+  },
+  {
+   "id": "nucleic-acids-25",
+   "what": "Added \"cmnm5s2U\"",
+   "why": "In MODOMICS tRNA sequences",
+   "source": "https://genesilico.pl/modomics/modifications"
+  },
+  {
+   "id": "nucleic-acids-25",
+   "what": "Added \"ct6A\"",
+   "why": "Present in tRNA of bacteria, fungi, plants and protists",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/27913732/"
+  },
+  {
+   "id": "nucleic-acids-26",
+   "what": "Removed \"N2-Methylguanine\"",
+   "why": "Found only as a lesion built into synthetic templates; the paper calls its formation in living cells \"likely\"",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/11328885/"
+  },
+  {
+   "id": "nucleic-acids-26",
+   "what": "\"Arabinosylated hydroxymethylcytosine\" now reads \"Arabinosylated hydroxycytosine\"",
+   "why": "2025 and 2026 papers show phage RB69 joins arabinose to 5-hydroxycytosine, not to hydroxymethylcytosine as first reported; old names kept as aliases",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/40578341/ ; https://pubmed.ncbi.nlm.nih.gov/42391045/"
+  },
+  {
+   "id": "nucleic-acids-26",
+   "what": "\"Spiroiminodihydantoin\": removed alias hydantoin, guanidinohydantoin",
+   "why": "Guanidinohydantoin is a different lesion; now its own answer",
+   "source": "General knowledge: products of 8-oxoguanine oxidation"
+  },
+  {
+   "id": "nucleic-acids-26",
+   "what": "\"7-Deazaguanine\" now reads \"7-Deazaguanine derivative\"",
+   "why": "Phage DNA carries substituted 7-deazaguanines, not the bare base",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6884629/"
+  },
+  {
+   "id": "nucleic-acids-27",
+   "what": "Prompt reworded from \"Name a chemical or enzyme used to probe or footprint the structure of RNA or DNA\" to \"Name a chemical or enzyme used to probe the structure of RNA or DNA, or to footprint what is bound to it\"",
+   "why": "MNase, exonuclease III, lambda exonuclease and Tn5 map bound proteins rather than nucleic acid structure",
+   "source": "https://en.wikipedia.org/wiki/DNA_footprinting"
+  },
+  {
+   "id": "nucleic-acids-27",
+   "what": "\"Nuclease P1\": removed alias RNase P1",
+   "why": "Not a name for nuclease P1, and one letter from RNase P, which is rejected",
+   "source": "General knowledge: nuclease names"
+  },
+  {
+   "id": "nucleic-acids-27",
+   "what": "\"NAI\": removed alias acylimidazole",
+   "why": "FAI and 2A3 are acylimidazoles too",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8769560/"
+  },
+  {
+   "id": "nucleic-acids-28",
+   "what": "Added \"IGF1R ribozyme\"",
+   "why": "Found in the same human genome screen as the CPEB3, OR4K15 and LINE-1 ribozymes already listed",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11620745/"
+  }
+ ]
+}

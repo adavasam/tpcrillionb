@@ -24,7 +24,9 @@
       "AMY2A",
       "a-amylase",
       "amylases",
-      "lingual amylase"
+      "lingual amylase",
+      "diastase",
+      "AMY2B"
      ]
     },
     {
@@ -40,7 +42,9 @@
      "tier": "high",
      "aliases": [
       "trypsin 1",
-      "trypsins"
+      "trypsins",
+      "mesotrypsin",
+      "PRSS1"
      ]
     },
     {
@@ -50,7 +54,9 @@
       "pancreatic lipase",
       "PNLIP",
       "lipases",
-      "triacylglycerol lipase"
+      "triacylglycerol lipase",
+      "steapsin",
+      "PNLIPRP2"
      ]
     },
     {
@@ -59,7 +65,9 @@
      "aliases": [
       "lactase-phlorizin hydrolase",
       "LPH",
-      "LCT"
+      "LCT",
+      "beta-galactosidase",
+      "b-galactosidase"
      ]
     },
     {
@@ -71,7 +79,10 @@
       "proteinase",
       "peptidases",
       "endopeptidase",
-      "exopeptidase"
+      "exopeptidase",
+      "erepsin",
+      "proteolytic enzyme",
+      "proteolytic enzymes"
      ]
     },
     {
@@ -88,7 +99,9 @@
      "aliases": [
       "sucrase-isomaltase",
       "SI",
-      "saccharase"
+      "saccharase",
+      "invertase",
+      "sucrose isomaltase"
      ]
     },
     {
@@ -111,7 +124,9 @@
       "elastase 1",
       "elastase-1",
       "CELA1",
-      "neutral elastase"
+      "neutral elastase",
+      "CELA2A",
+      "CELA3B"
      ]
     },
     {
@@ -158,7 +173,10 @@
     },
     {
      "answer": "Lingual lipase",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "salivary lipase"
+     ]
     },
     {
      "answer": "Dipeptidase",
@@ -172,7 +190,8 @@
      "answer": "Disaccharidase",
      "tier": "low",
      "aliases": [
-      "disaccharidases"
+      "disaccharidases",
+      "brush border enzyme"
      ]
     },
     {
@@ -304,9 +323,7 @@
      "tier": "off",
      "aliases": [
       "nucleotidases",
-      "5'-nucleotidase",
-      "nucleosidase",
-      "nucleosidases"
+      "5'-nucleotidase"
      ]
     },
     {
@@ -334,6 +351,30 @@
       "sphingomyelinase",
       "ENPP7",
       "alk-SMase"
+     ]
+    },
+    {
+     "answer": "Chymotrypsin C",
+     "tier": "off",
+     "aliases": [
+      "CTRC",
+      "caldecrin"
+     ]
+    },
+    {
+     "answer": "Carbohydrase",
+     "tier": "mid",
+     "aliases": [
+      "carbohydrases",
+      "glycosidase",
+      "glycoside hydrolase"
+     ]
+    },
+    {
+     "answer": "Nucleosidase",
+     "tier": "low",
+     "aliases": [
+      "nucleosidases"
      ]
     }
    ],
@@ -372,7 +413,8 @@
     "trypsinogen",
     "pepsinogen",
     "bile",
-    "colipase"
+    "colipase",
+    "gelatinase"
    ]
   },
   {
@@ -392,7 +434,10 @@
      "aliases": [
       "kinases",
       "phosphokinase",
-      "protein kinase"
+      "protein kinase",
+      "tyrosine kinase",
+      "receptor tyrosine kinase",
+      "serine/threonine kinase"
      ]
     },
     {
@@ -410,7 +455,9 @@
      "aliases": [
       "ligases",
       "DNA ligase",
-      "ubiquitin ligase"
+      "ubiquitin ligase",
+      "E3 ligase",
+      "E3 ubiquitin ligase"
      ]
     },
     {
@@ -427,7 +474,8 @@
      "aliases": [
       "reductases",
       "ketoreductase",
-      "enoylreductase"
+      "enoylreductase",
+      "nitroreductase"
      ]
     },
     {
@@ -450,7 +498,8 @@
      "aliases": [
       "transferases",
       "peptidyl transferase",
-      "phosphoribosyltransferase"
+      "phosphoribosyltransferase",
+      "hydroxymethyltransferase"
      ]
     },
     {
@@ -508,7 +557,9 @@
      "answer": "Helicase",
      "tier": "mid",
      "aliases": [
-      "helicases"
+      "helicases",
+      "DNA helicase",
+      "RNA helicase"
      ]
     },
     {
@@ -539,7 +590,10 @@
       "methylase",
       "methyltransferases",
       "methylases",
-      "transmethylase"
+      "transmethylase",
+      "DNA methyltransferase",
+      "histone methyltransferase",
+      "DNMT"
      ]
     },
     {
@@ -578,21 +632,26 @@
      "aliases": [
       "acetylase",
       "acetyltransferases",
-      "transacetylase"
+      "transacetylase",
+      "histone acetyltransferase",
+      "HAT"
      ]
     },
     {
      "answer": "Deacetylase",
      "tier": "mid",
      "aliases": [
-      "deacetylases"
+      "deacetylases",
+      "histone deacetylase",
+      "HDAC"
      ]
     },
     {
      "answer": "Demethylase",
      "tier": "mid",
      "aliases": [
-      "demethylases"
+      "demethylases",
+      "histone demethylase"
      ]
     },
     {
@@ -925,7 +984,9 @@
      "tier": "low",
      "aliases": [
       "deubiquitinases",
-      "deubiquitylase"
+      "deubiquitylase",
+      "deubiquitinating enzyme",
+      "DUB"
      ]
     },
     {
@@ -1108,6 +1169,72 @@
       "foldase",
       "unfoldases"
      ]
+    },
+    {
+     "answer": "Deiodinase",
+     "tier": "low",
+     "aliases": [
+      "deiodinases"
+     ]
+    },
+    {
+     "answer": "Desulfurase",
+     "tier": "low",
+     "aliases": [
+      "desulfurases",
+      "desulfhydrase"
+     ]
+    },
+    {
+     "answer": "Deamidase",
+     "tier": "low",
+     "aliases": [
+      "deamidases"
+     ]
+    },
+    {
+     "answer": "Deadenylase",
+     "tier": "low",
+     "aliases": [
+      "deadenylases"
+     ]
+    },
+    {
+     "answer": "Epoxidase",
+     "tier": "low",
+     "aliases": [
+      "epoxidases"
+     ]
+    },
+    {
+     "answer": "Decarbonylase",
+     "tier": "low"
+    },
+    {
+     "answer": "Transcarbamoylase",
+     "tier": "low",
+     "aliases": [
+      "transcarbamylase",
+      "carbamoyltransferase"
+     ]
+    },
+    {
+     "answer": "Dehydroxylase",
+     "tier": "low",
+     "aliases": [
+      "dehydroxylases"
+     ]
+    },
+    {
+     "answer": "Sulfurylase",
+     "tier": "low",
+     "aliases": [
+      "ATP sulfurylase"
+     ]
+    },
+    {
+     "answer": "Reductoisomerase",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1122,7 +1249,18 @@
     "hydrogenate",
     "isomers",
     "reductant",
-    "oxidant"
+    "oxidant",
+    "catalase",
+    "peptidase",
+    "ATPase",
+    "GTPase",
+    "esterase",
+    "thioesterase",
+    "sulfatase",
+    "nitrogenase",
+    "exonuclease",
+    "endonuclease",
+    "diastase"
    ]
   },
   {
@@ -1155,7 +1293,12 @@
      "tier": "high",
      "aliases": [
       "proteinase",
-      "proteases"
+      "proteases",
+      "serine protease",
+      "cysteine protease",
+      "metalloprotease",
+      "aspartyl protease",
+      "aspartic protease"
      ]
     },
     {
@@ -1181,7 +1324,10 @@
       "carboxypeptidase",
       "aminopeptidase",
       "dipeptidase",
-      "endopeptidase"
+      "endopeptidase",
+      "exopeptidase",
+      "tripeptidase",
+      "metallopeptidase"
      ]
     },
     {
@@ -1200,7 +1346,8 @@
       "ribonuclease",
       "RNase A",
       "ribonucleases",
-      "RNase H"
+      "RNase H",
+      "ribonuclease H"
      ]
     },
     {
@@ -1255,7 +1402,10 @@
      "aliases": [
       "phosphatases",
       "alkaline phosphatase",
-      "acid phosphatase"
+      "acid phosphatase",
+      "protein phosphatase",
+      "tyrosine phosphatase",
+      "inositol monophosphatase"
      ]
     },
     {
@@ -1263,7 +1413,8 @@
      "tier": "mid",
      "aliases": [
       "esterases",
-      "cholesterol esterase"
+      "cholesterol esterase",
+      "carboxylesterase"
      ]
     },
     {
@@ -1312,7 +1463,8 @@
      "answer": "Phospholipase",
      "tier": "mid",
      "aliases": [
-      "phospholipases"
+      "phospholipases",
+      "lysophospholipase"
      ]
     },
     {
@@ -1350,7 +1502,8 @@
      "tier": "mid",
      "aliases": [
       "beta-galactosidase",
-      "alpha-galactosidase"
+      "alpha-galactosidase",
+      "lactase-phlorizin"
      ]
     },
     {
@@ -1415,7 +1568,8 @@
      "answer": "Tyrosinase",
      "tier": "mid",
      "aliases": [
-      "tyrosinases"
+      "tyrosinases",
+      "phenolase"
      ]
     },
     {
@@ -1555,8 +1709,9 @@
      "tier": "low",
      "aliases": [
       "glucanases",
-      "mannanase",
-      "beta-glucanase"
+      "beta-glucanase",
+      "endoglucanase",
+      "exoglucanase"
      ]
     },
     {
@@ -1604,7 +1759,8 @@
      "tier": "low",
      "aliases": [
       "pyrophosphatases",
-      "diphosphatase"
+      "diphosphatase",
+      "PPase"
      ]
     },
     {
@@ -1612,7 +1768,8 @@
      "tier": "low",
      "aliases": [
       "glycosidases",
-      "glycoside hydrolase"
+      "glycoside hydrolase",
+      "endoglycosidase"
      ]
     },
     {
@@ -1653,8 +1810,7 @@
      "tier": "low",
      "aliases": [
       "nucleotidases",
-      "5'-nucleotidase",
-      "nucleosidase"
+      "5'-nucleotidase"
      ]
     },
     {
@@ -1779,7 +1935,9 @@
      "tier": "low",
      "aliases": [
       "PDE",
-      "phosphodiesterases"
+      "phosphodiesterases",
+      "phosphoesterase",
+      "cyclic nucleotide phosphodiesterase"
      ]
     },
     {
@@ -1808,7 +1966,8 @@
      "answer": "Myrosinase",
      "tier": "off",
      "aliases": [
-      "myrosin"
+      "myrosin",
+      "glucosinolase"
      ]
     },
     {
@@ -1869,6 +2028,224 @@
      "aliases": [
       "fibrinase"
      ]
+    },
+    {
+     "answer": "Glucose-6-phosphatase",
+     "tier": "mid",
+     "aliases": [
+      "G6Pase",
+      "G6PC"
+     ]
+    },
+    {
+     "answer": "Fructose-1,6-bisphosphatase",
+     "tier": "mid",
+     "aliases": [
+      "FBPase",
+      "fructose bisphosphatase"
+     ]
+    },
+    {
+     "answer": "Carbohydrase",
+     "tier": "mid",
+     "aliases": [
+      "carbohydrases",
+      "saccharidase",
+      "disaccharidase"
+     ]
+    },
+    {
+     "answer": "Mannanase",
+     "tier": "low",
+     "aliases": [
+      "mannanases"
+     ]
+    },
+    {
+     "answer": "Nucleosidase",
+     "tier": "low",
+     "aliases": [
+      "nucleosidases"
+     ]
+    },
+    {
+     "answer": "Carbapenemase",
+     "tier": "low",
+     "aliases": [
+      "carbapenemases"
+     ]
+    },
+    {
+     "answer": "Cephalosporinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Histaminase",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiaminase",
+     "tier": "low"
+    },
+    {
+     "answer": "Biotinidase",
+     "tier": "low"
+    },
+    {
+     "answer": "Glyoxalase",
+     "tier": "low",
+     "aliases": [
+      "glyoxalases"
+     ]
+    },
+    {
+     "answer": "Dextrinase",
+     "tier": "low",
+     "aliases": [
+      "limit dextrinase",
+      "alpha-dextrinase"
+     ]
+    },
+    {
+     "answer": "Xylosidase",
+     "tier": "low",
+     "aliases": [
+      "beta-xylosidase"
+     ]
+    },
+    {
+     "answer": "Rhamnosidase",
+     "tier": "low",
+     "aliases": [
+      "alpha-rhamnosidase"
+     ]
+    },
+    {
+     "answer": "Carnosinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Aspartase",
+     "tier": "low"
+    },
+    {
+     "answer": "Cystathionase",
+     "tier": "low"
+    },
+    {
+     "answer": "Argininosuccinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Adenosylhomocysteinase",
+     "tier": "low",
+     "aliases": [
+      "S-adenosylhomocysteinase"
+     ]
+    },
+    {
+     "answer": "Angiotensinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Aggrecanase",
+     "tier": "low"
+    },
+    {
+     "answer": "Fumarylacetoacetase",
+     "tier": "low"
+    },
+    {
+     "answer": "Aminoacylase",
+     "tier": "low"
+    },
+    {
+     "answer": "Paraoxonase",
+     "tier": "low",
+     "aliases": [
+      "PON1"
+     ]
+    },
+    {
+     "answer": "Nicotinamidase",
+     "tier": "low"
+    },
+    {
+     "answer": "Dihydropyrimidinase",
+     "tier": "low",
+     "aliases": [
+      "hydantoinase"
+     ]
+    },
+    {
+     "answer": "NTPase",
+     "tier": "low",
+     "aliases": [
+      "nucleoside triphosphatase"
+     ]
+    },
+    {
+     "answer": "Cyanase",
+     "tier": "low"
+    },
+    {
+     "answer": "Pantetheinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Methioninase",
+     "tier": "low"
+    },
+    {
+     "answer": "Formamidase",
+     "tier": "low"
+    },
+    {
+     "answer": "Prothrombinase",
+     "tier": "off"
+    },
+    {
+     "answer": "Tenase",
+     "tier": "off"
+    },
+    {
+     "answer": "Alliinase",
+     "tier": "off"
+    },
+    {
+     "answer": "Chlorophyllase",
+     "tier": "off"
+    },
+    {
+     "answer": "Nylonase",
+     "tier": "off"
+    },
+    {
+     "answer": "Prolidase",
+     "tier": "off"
+    },
+    {
+     "answer": "Phosphotriesterase",
+     "tier": "low"
+    },
+    {
+     "answer": "Glutenase",
+     "tier": "off"
+    },
+    {
+     "answer": "Polyphosphatase",
+     "tier": "low",
+     "aliases": [
+      "exopolyphosphatase"
+     ]
+    },
+    {
+     "answer": "Hippuricase",
+     "tier": "low"
+    },
+    {
+     "answer": "Mutanase",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1891,7 +2268,20 @@
     "xylose",
     "pectins",
     "transferase",
-    "isomerase"
+    "isomerase",
+    "apyrase",
+    "synthetase",
+    "mutase",
+    "epimerase",
+    "dehydrogenase",
+    "oxidase",
+    "decarboxylase",
+    "photolyase",
+    "tryptase",
+    "convertase",
+    "pronase",
+    "glucokinase",
+    "coagulase"
    ]
   },
   {
@@ -1910,7 +2300,9 @@
      "answer": "Trypsin",
      "tier": "well",
      "aliases": [
-      "trypsins"
+      "trypsins",
+      "trypsin-EDTA",
+      "mesotrypsin"
      ]
     },
     {
@@ -1999,7 +2391,10 @@
     },
     {
      "answer": "Plasmin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "fibrinolysin"
+     ]
     },
     {
      "answer": "Renin",
@@ -2021,7 +2416,10 @@
     },
     {
      "answer": "Thermolysin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "bacillolysin"
+     ]
     },
     {
      "answer": "Chymosin",
@@ -2063,7 +2461,9 @@
       "granzyme",
       "granzyme A",
       "granzymes",
-      "granzyme K"
+      "granzyme K",
+      "granzyme H",
+      "granzyme M"
      ]
     },
     {
@@ -2071,7 +2471,8 @@
      "tier": "mid",
      "aliases": [
       "LysC",
-      "lysyl endopeptidase C"
+      "lysyl endopeptidase C",
+      "endoproteinase LysC"
      ]
     },
     {
@@ -2080,7 +2481,8 @@
      "aliases": [
       "GluC",
       "V8",
-      "V8 protease"
+      "V8 protease",
+      "endoproteinase GluC"
      ]
     },
     {
@@ -2118,7 +2520,15 @@
       "kallikreins",
       "plasma kallikrein",
       "tissue kallikrein",
-      "KLK1"
+      "KLK1",
+      "KLK2",
+      "KLK4",
+      "KLK5",
+      "KLK6",
+      "KLK7",
+      "KLK8",
+      "neuropsin",
+      "neurosin"
      ]
     },
     {
@@ -2129,7 +2539,8 @@
       "PSEN1",
       "PS1",
       "presenilin-1",
-      "presenilin 2"
+      "presenilin 2",
+      "PSEN2"
      ]
     },
     {
@@ -2153,7 +2564,9 @@
      "tier": "mid",
      "aliases": [
       "BACE",
-      "BACE-1"
+      "BACE-1",
+      "memapsin",
+      "memapsin 2"
      ]
     },
     {
@@ -2169,7 +2582,8 @@
      "answer": "Asp-N",
      "tier": "low",
      "aliases": [
-      "AspN"
+      "AspN",
+      "endoproteinase AspN"
      ]
     },
     {
@@ -2177,7 +2591,8 @@
      "tier": "low",
      "aliases": [
       "ArgC",
-      "clostripain"
+      "clostripain",
+      "endoproteinase ArgC"
      ]
     },
     {
@@ -2314,8 +2729,7 @@
      "answer": "MMP9",
      "tier": "low",
      "aliases": [
-      "MMP-9",
-      "MMP"
+      "MMP-9"
      ]
     },
     {
@@ -2403,7 +2817,9 @@
      "answer": "Lon",
      "tier": "low",
      "aliases": [
-      "Lon protease"
+      "Lon protease",
+      "LONP1",
+      "Lon1"
      ]
     },
     {
@@ -2456,7 +2872,12 @@
      "aliases": [
       "ADAMs",
       "ADAM9",
-      "ADAM12"
+      "ADAM12",
+      "ADAM8",
+      "ADAM15",
+      "ADAM19",
+      "ADAM28",
+      "ADAM33"
      ]
     },
     {
@@ -2464,7 +2885,11 @@
      "tier": "low",
      "aliases": [
       "ADAMTS4",
-      "ADAMTS5"
+      "ADAMTS5",
+      "ADAMTS1",
+      "ADAMTS2",
+      "ADAMTS3",
+      "ADAMTS9"
      ]
     },
     {
@@ -2514,7 +2939,9 @@
       "3CLpro",
       "main protease",
       "3CL protease",
-      "nsp5"
+      "nsp5",
+      "3CL",
+      "3C"
      ]
     },
     {
@@ -2541,7 +2968,8 @@
      "answer": "IdeS",
      "tier": "low",
      "aliases": [
-      "imlifidase"
+      "imlifidase",
+      "FabRICATOR"
      ]
     },
     {
@@ -2658,7 +3086,8 @@
      "answer": "Batroxobin",
      "tier": "off",
      "aliases": [
-      "reptilase"
+      "reptilase",
+      "batroxabin"
      ]
     },
     {
@@ -2713,6 +3142,315 @@
       "PAPP-A",
       "pappalysin-1"
      ]
+    },
+    {
+     "answer": "MMP",
+     "tier": "mid",
+     "aliases": [
+      "MMPs",
+      "MMP1",
+      "MMP8",
+      "MMP10",
+      "MMP11",
+      "MMP12",
+      "MMP13",
+      "MMP14",
+      "MMP15",
+      "MMP16",
+      "MMP17",
+      "MMP19",
+      "MMP21",
+      "MMP23",
+      "MMP24",
+      "MMP25",
+      "MMP26",
+      "MMP27",
+      "MT1-MMP",
+      "MT-MMP"
+     ]
+    },
+    {
+     "answer": "TEV",
+     "tier": "mid"
+    },
+    {
+     "answer": "NS3",
+     "tier": "low",
+     "aliases": [
+      "NS3/4A",
+      "NS2B-NS3"
+     ]
+    },
+    {
+     "answer": "TrypLE",
+     "tier": "low",
+     "aliases": [
+      "TrypLE Express"
+     ]
+    },
+    {
+     "answer": "Proteinase 3",
+     "tier": "low",
+     "aliases": [
+      "PR3",
+      "PRTN3"
+     ]
+    },
+    {
+     "answer": "Ulp1",
+     "tier": "low"
+    },
+    {
+     "answer": "Rhomboid",
+     "tier": "low",
+     "aliases": [
+      "GlpG",
+      "PARL",
+      "RHBDL2",
+      "rhomboids"
+     ]
+    },
+    {
+     "answer": "PCSK (other than PCSK9)",
+     "tier": "low",
+     "aliases": [
+      "PCSK",
+      "PCSKs",
+      "PCSK1",
+      "PC1/3",
+      "PC1",
+      "PC2",
+      "PCSK2",
+      "PCSK5",
+      "PCSK6",
+      "PCSK7",
+      "PACE4"
+     ]
+    },
+    {
+     "answer": "USP (a ubiquitin-specific protease)",
+     "tier": "low",
+     "aliases": [
+      "USP",
+      "USPs",
+      "USP14",
+      "USP1",
+      "USP2",
+      "USP4",
+      "USP5",
+      "USP8",
+      "USP9X",
+      "USP10",
+      "USP11",
+      "USP13",
+      "USP15",
+      "USP18",
+      "USP21",
+      "USP22",
+      "USP25",
+      "USP28",
+      "USP30",
+      "USP37"
+     ]
+    },
+    {
+     "answer": "OTU deubiquitinase (such as OTUB1)",
+     "tier": "low",
+     "aliases": [
+      "OTUB1",
+      "OTUB2",
+      "OTUD7B",
+      "Cezanne",
+      "OTUD1",
+      "OTUD5"
+     ]
+    },
+    {
+     "answer": "SENP (other than SENP1)",
+     "tier": "low",
+     "aliases": [
+      "SENP",
+      "SENPs",
+      "SENP2",
+      "SENP3",
+      "SENP5",
+      "SENP6",
+      "SENP7",
+      "SENP8"
+     ]
+    },
+    {
+     "answer": "UCHL3",
+     "tier": "low"
+    },
+    {
+     "answer": "UCHL5",
+     "tier": "low",
+     "aliases": [
+      "UCH37"
+     ]
+    },
+    {
+     "answer": "DPP8",
+     "tier": "low"
+    },
+    {
+     "answer": "DPP9",
+     "tier": "low"
+    },
+    {
+     "answer": "Rpn11",
+     "tier": "low",
+     "aliases": [
+      "PSMD14",
+      "POH1"
+     ]
+    },
+    {
+     "answer": "Endothiapepsin",
+     "tier": "low"
+    },
+    {
+     "answer": "Penicillopepsin",
+     "tier": "low"
+    },
+    {
+     "answer": "Rhizopuspepsin",
+     "tier": "low"
+    },
+    {
+     "answer": "Aspergillopepsin",
+     "tier": "low"
+    },
+    {
+     "answer": "Candidapepsin",
+     "tier": "low"
+    },
+    {
+     "answer": "Saccharopepsin",
+     "tier": "low",
+     "aliases": [
+      "PEP4"
+     ]
+    },
+    {
+     "answer": "Neurotrypsin",
+     "tier": "low"
+    },
+    {
+     "answer": "Streptogrisin",
+     "tier": "low"
+    },
+    {
+     "answer": "Staphopain",
+     "tier": "low",
+     "aliases": [
+      "staphopains"
+     ]
+    },
+    {
+     "answer": "Rhodesain",
+     "tier": "low"
+    },
+    {
+     "answer": "Leishmanolysin",
+     "tier": "low",
+     "aliases": [
+      "GP63"
+     ]
+    },
+    {
+     "answer": "Neurolysin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pitrilysin",
+     "tier": "low"
+    },
+    {
+     "answer": "OMA1",
+     "tier": "low"
+    },
+    {
+     "answer": "ECE-1",
+     "tier": "low"
+    },
+    {
+     "answer": "HGFA",
+     "tier": "low",
+     "aliases": [
+      "HGF activator"
+     ]
+    },
+    {
+     "answer": "HABP2",
+     "tier": "low",
+     "aliases": [
+      "FSAP"
+     ]
+    },
+    {
+     "answer": "Chymotrypsin C",
+     "tier": "off",
+     "aliases": [
+      "caldecrin",
+      "CTRC"
+     ]
+    },
+    {
+     "answer": "Sedolisin",
+     "tier": "off",
+     "aliases": [
+      "kumamolisin"
+     ]
+    },
+    {
+     "answer": "Caricain",
+     "tier": "off"
+    },
+    {
+     "answer": "Asclepain",
+     "tier": "off"
+    },
+    {
+     "answer": "Fragilysin",
+     "tier": "off"
+    },
+    {
+     "answer": "CSN5",
+     "tier": "off"
+    },
+    {
+     "answer": "HslV",
+     "tier": "off",
+     "aliases": [
+      "HslUV"
+     ]
+    },
+    {
+     "answer": "TMPRSS (other than TMPRSS2)",
+     "tier": "low",
+     "aliases": [
+      "TMPRSS",
+      "TMPRSS4",
+      "TMPRSS6",
+      "TMPRSS11D",
+      "TMPRSS13"
+     ]
+    },
+    {
+     "answer": "PreScission",
+     "tier": "low",
+     "aliases": [
+      "HRV 3C"
+     ]
+    },
+    {
+     "answer": "TPP1",
+     "tier": "low",
+     "aliases": [
+      "TPP2"
+     ]
     }
    ],
    "reject": [
@@ -2752,12 +3490,18 @@
     "lysin",
     "lysine",
     "furan",
-    "myosin"
+    "myosin",
+    "3C protease",
+    "azurocidin",
+    "autotaxin",
+    "hirudin",
+    "haptoglobin",
+    "lysostaphin"
    ]
   },
   {
    "id": "enzymes-05",
-   "text": "Name a product people buy that is commonly made with added enzymes, or sold with enzymes in it",
+   "text": "Name a product people buy that commonly has enzymes added to it or is made using added enzymes",
    "difficulty": "easy",
    "family": "enzyme-applications",
    "note": "The German chemist Otto Rohm put enzymes in laundry detergent in the early 1900s, using trypsin extracted from animal tissue.",
@@ -2778,7 +3522,14 @@
       "laundry pods",
       "detergents",
       "Tide Pods",
-      "Persil"
+      "Persil",
+      "Ariel",
+      "Gain",
+      "detergent pods",
+      "laundry pod",
+      "washing detergent",
+      "laundry sheets",
+      "laundry sheet"
      ]
     },
     {
@@ -2790,7 +3541,8 @@
       "mozzarella",
       "hard cheese",
       "cottage cheese",
-      "cream cheese"
+      "cream cheese",
+      "rennet"
      ]
     },
     {
@@ -2801,7 +3553,8 @@
       "lactose free milk",
       "milk",
       "lactose-free dairy",
-      "Fairlife"
+      "Fairlife",
+      "Lactaid milk"
      ]
     },
     {
@@ -2825,7 +3578,11 @@
       "sandwich bread",
       "pizza dough",
       "tortillas",
-      "pizza"
+      "pizza",
+      "sourdough",
+      "donuts",
+      "bun",
+      "tortilla"
      ]
     },
     {
@@ -2836,7 +3593,8 @@
       "tenderized meat",
       "meat",
       "Adolph's",
-      "steak"
+      "steak",
+      "marinade"
      ]
     },
     {
@@ -2845,7 +3603,9 @@
      "aliases": [
       "contact lens solution",
       "contact solution",
-      "contact lens cleaning tablets"
+      "contact lens cleaning tablets",
+      "contact lens cleaning solution",
+      "contacts"
      ]
     },
     {
@@ -2860,7 +3620,16 @@
       "lactase tablets",
       "supplements",
       "bean pills",
-      "enzyme pills"
+      "enzyme pills",
+      "digestive supplements",
+      "digestive aids",
+      "Creon",
+      "pancrelipase",
+      "bromelain",
+      "papain",
+      "nattokinase",
+      "serrapeptase",
+      "probiotics with enzymes"
      ]
     },
     {
@@ -2898,7 +3667,16 @@
       "Coke",
       "Coca-Cola",
       "sweetener",
-      "sweeteners"
+      "sweeteners",
+      "gummy candy",
+      "gummies",
+      "maltodextrin",
+      "invert sugar",
+      "glucose",
+      "dextrose",
+      "energy drinks",
+      "sports drinks",
+      "golden syrup"
      ]
     },
     {
@@ -2949,7 +3727,9 @@
       "pet urine cleaner",
       "odor remover",
       "enzyme cleaner",
-      "carpet cleaner"
+      "carpet cleaner",
+      "pet odor remover",
+      "pet stain cleaner"
      ]
     },
     {
@@ -2968,7 +3748,11 @@
       "enzyme mask",
       "papaya mask",
       "face cream",
-      "lotion"
+      "lotion",
+      "exfoliant",
+      "skin cream",
+      "face peel",
+      "cleanser"
      ]
     },
     {
@@ -2980,7 +3764,8 @@
       "gasoline",
       "gas",
       "E85",
-      "biodiesel"
+      "biodiesel",
+      "ethanol"
      ]
     },
     {
@@ -3000,7 +3785,9 @@
       "septic tank treatment",
       "drain opener",
       "septic treatment",
-      "RID-X"
+      "RID-X",
+      "septic tank cleaner",
+      "septic tabs"
      ]
     },
     {
@@ -3064,7 +3851,8 @@
       "infant formula",
       "baby formula",
       "infant cereal",
-      "formula"
+      "formula",
+      "hypoallergenic formula"
      ]
     },
     {
@@ -3088,7 +3876,8 @@
       "whisky",
       "liquor",
       "bourbon",
-      "sake"
+      "sake",
+      "gin"
      ]
     },
     {
@@ -3103,7 +3892,8 @@
       "deli meat",
       "restructured meat",
       "ham",
-      "hot dogs"
+      "hot dogs",
+      "sausages"
      ]
     },
     {
@@ -3114,7 +3904,11 @@
       "whey",
       "protein bar",
       "protein shake",
-      "hydrolyzed protein"
+      "hydrolyzed protein",
+      "collagen peptides",
+      "collagen powder",
+      "hydrolyzed collagen",
+      "protein bars"
      ]
     },
     {
@@ -3196,7 +3990,8 @@
       "egg white powder",
       "mayonnaise",
       "mayo",
-      "egg powder"
+      "egg powder",
+      "salad dressing"
      ]
     },
     {
@@ -3245,17 +4040,79 @@
      "aliases": [
       "gluten-reduced beer"
      ]
+    },
+    {
+     "answer": "Insulin",
+     "tier": "low",
+     "aliases": [
+      "recombinant insulin"
+     ]
+    },
+    {
+     "answer": "Antibiotics",
+     "tier": "low",
+     "aliases": [
+      "amoxicillin",
+      "ampicillin",
+      "cephalexin",
+      "semisynthetic penicillin",
+      "penicillin"
+     ]
+    },
+    {
+     "answer": "Molecular biology kit",
+     "tier": "low",
+     "aliases": [
+      "PCR kit",
+      "Taq polymerase",
+      "restriction enzymes",
+      "ELISA kit",
+      "luciferase assay kit",
+      "PCR mix",
+      "Gibson assembly kit",
+      "miniprep kit"
+     ]
+    },
+    {
+     "answer": "Prescription drugs (such as sitagliptin)",
+     "tier": "low",
+     "aliases": [
+      "sitagliptin",
+      "Januvia",
+      "prescription drugs",
+      "medicine",
+      "pharmaceuticals",
+      "Lipitor",
+      "atorvastatin",
+      "drugs"
+     ]
+    },
+    {
+     "answer": "Pool cleaner",
+     "tier": "off",
+     "aliases": [
+      "pool enzyme treatment",
+      "hot tub cleaner"
+     ]
     }
    ],
    "reject": [
     "vinegar",
     "salt",
-    "water"
+    "water",
+    "honey",
+    "kombucha",
+    "natto",
+    "kimchi",
+    "sauerkraut",
+    "pickles",
+    "pregnancy test",
+    "bleach"
    ]
   },
   {
    "id": "enzymes-06",
-   "text": "Name an enzyme that doctors measure in a blood sample",
+   "text": "Name an enzyme that doctors measure in a blood sample (inactive precursors count)",
    "difficulty": "easy",
    "family": "clinical-enzymes",
    "note": "ALT and AST sit inside healthy liver cells, so a rise in the blood means that cells are leaking or dying.",
@@ -3274,7 +4131,10 @@
       "GPT",
       "ALAT",
       "liver enzymes",
-      "alanine amino transferase"
+      "alanine amino transferase",
+      "AST/ALT",
+      "ALT/AST",
+      "hepatic enzymes"
      ]
     },
     {
@@ -3299,7 +4159,9 @@
       "CPK",
       "CK-MB",
       "creatine phosphokinase",
-      "CKMB"
+      "CKMB",
+      "cardiac enzymes",
+      "creatine kinase MB"
      ]
     },
     {
@@ -3320,7 +4182,8 @@
       "alk phos",
       "ALKP",
       "bone alkaline phosphatase",
-      "phosphatase"
+      "phosphatase",
+      "placental alkaline phosphatase"
      ]
     },
     {
@@ -3336,7 +4199,8 @@
      "tier": "high",
      "aliases": [
       "serum lipase",
-      "pancreatic lipase"
+      "pancreatic lipase",
+      "lipases"
      ]
     },
     {
@@ -3345,7 +4209,8 @@
      "aliases": [
       "prostate-specific antigen",
       "KLK3",
-      "prostate specific antigen"
+      "prostate specific antigen",
+      "free PSA"
      ]
     },
     {
@@ -3408,7 +4273,8 @@
      "tier": "low",
      "aliases": [
       "mast cell tryptase",
-      "serum tryptase"
+      "serum tryptase",
+      "beta-tryptase"
      ]
     },
     {
@@ -3532,7 +4398,8 @@
      "answer": "Leucine aminopeptidase",
      "tier": "low",
      "aliases": [
-      "LAP"
+      "LAP",
+      "aminopeptidase"
      ]
     },
     {
@@ -3607,7 +4474,8 @@
      "answer": "Ceruloplasmin",
      "tier": "off",
      "aliases": [
-      "ferroxidase"
+      "ferroxidase",
+      "caeruloplasmin"
      ]
     },
     {
@@ -3665,6 +4533,184 @@
       "ARSA",
       "arylsulfatase"
      ]
+    },
+    {
+     "answer": "Clotting factor (VII, IX, X, XI, XII or XIII)",
+     "tier": "low",
+     "aliases": [
+      "clotting factors",
+      "clotting factor",
+      "coagulation factor",
+      "factor IX",
+      "factor VII",
+      "factor X",
+      "factor XI",
+      "factor XII",
+      "factor XIII",
+      "factor II",
+      "factor 7",
+      "factor 9",
+      "factor 10",
+      "factor 11",
+      "factor 12",
+      "factor 13",
+      "prothrombin",
+      "thrombin",
+      "FIX",
+      "FVII",
+      "FX",
+      "FXI",
+      "FXII",
+      "FXIII",
+      "factor Xa"
+     ]
+    },
+    {
+     "answer": "Protein C",
+     "tier": "low",
+     "aliases": [
+      "activated protein C"
+     ]
+    },
+    {
+     "answer": "Plasminogen",
+     "tier": "low",
+     "aliases": [
+      "plasmin"
+     ]
+    },
+    {
+     "answer": "Pepsinogen",
+     "tier": "low",
+     "aliases": [
+      "pepsinogen I",
+      "pepsinogen II",
+      "pepsinogen A",
+      "pepsinogen C",
+      "pepsin"
+     ]
+    },
+    {
+     "answer": "Hexokinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Glucose phosphate isomerase",
+     "tier": "low",
+     "aliases": [
+      "glucose-6-phosphate isomerase",
+      "phosphoglucose isomerase",
+      "GPI"
+     ]
+    },
+    {
+     "answer": "Triosephosphate isomerase",
+     "tier": "low",
+     "aliases": [
+      "TPI"
+     ]
+    },
+    {
+     "answer": "Phosphofructokinase",
+     "tier": "low",
+     "aliases": [
+      "PFK"
+     ]
+    },
+    {
+     "answer": "Phosphoglycerate kinase",
+     "tier": "low",
+     "aliases": [
+      "PGK"
+     ]
+    },
+    {
+     "answer": "Adenylate kinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Galactokinase",
+     "tier": "low",
+     "aliases": [
+      "GALK1",
+      "GALK"
+     ]
+    },
+    {
+     "answer": "Galactocerebrosidase",
+     "tier": "low",
+     "aliases": [
+      "GALC"
+     ]
+    },
+    {
+     "answer": "Acid sphingomyelinase",
+     "tier": "low",
+     "aliases": [
+      "ASM",
+      "sphingomyelinase"
+     ]
+    },
+    {
+     "answer": "Iduronate-2-sulfatase",
+     "tier": "low",
+     "aliases": [
+      "IDS",
+      "I2S",
+      "iduronate sulfatase"
+     ]
+    },
+    {
+     "answer": "Lysosomal acid lipase",
+     "tier": "low",
+     "aliases": [
+      "LAL",
+      "acid lipase"
+     ]
+    },
+    {
+     "answer": "Beta-galactosidase",
+     "tier": "low"
+    },
+    {
+     "answer": "Diamine oxidase",
+     "tier": "low",
+     "aliases": [
+      "DAO"
+     ]
+    },
+    {
+     "answer": "PAPP-A",
+     "tier": "off",
+     "aliases": [
+      "pregnancy-associated plasma protein A",
+      "pappalysin"
+     ]
+    },
+    {
+     "answer": "Arginase",
+     "tier": "off"
+    },
+    {
+     "answer": "LCAT",
+     "tier": "off",
+     "aliases": [
+      "lecithin cholesterol acyltransferase"
+     ]
+    },
+    {
+     "answer": "Beta-glucuronidase",
+     "tier": "low",
+     "aliases": [
+      "GUSB"
+     ]
+    },
+    {
+     "answer": "Uroporphyrinogen decarboxylase",
+     "tier": "low",
+     "aliases": [
+      "UROD"
+     ]
     }
    ],
    "reject": [
@@ -3683,8 +4729,19 @@
     "transferrin",
     "urea",
     "BUN",
-    "plasminogen",
-    "aldosterone"
+    "aldosterone",
+    "factor VIII",
+    "factor V",
+    "factor I",
+    "fibrinogen",
+    "antithrombin",
+    "alpha-1 antitrypsin",
+    "antitrypsin",
+    "C1 esterase inhibitor",
+    "protein S",
+    "D-dimer",
+    "troponin T",
+    "troponin I"
    ]
   },
   {
@@ -3721,7 +4778,20 @@
       "hot water",
       "heat shock",
       "heat denature",
-      "heat inactivation"
+      "heat inactivation",
+      "heat kill",
+      "flame",
+      "burn it",
+      "set it on fire",
+      "oven",
+      "bunsen burner",
+      "65 C",
+      "80 C",
+      "hot plate",
+      "water bath",
+      "thermocycler",
+      "heat it up",
+      "hot"
      ]
     },
     {
@@ -3742,7 +4812,13 @@
       "acetic acid",
       "lower the pH",
       "formic acid",
-      "sulfuric acid"
+      "sulfuric acid",
+      "nitric acid",
+      "phosphoric acid",
+      "citric acid",
+      "lemon juice",
+      "acidify",
+      "vinegar"
      ]
     },
     {
@@ -3751,7 +4827,8 @@
      "aliases": [
       "8 M urea",
       "add urea",
-      "denaturant"
+      "denaturant",
+      "thiourea"
      ]
     },
     {
@@ -3768,7 +4845,19 @@
       "SDS loading dye",
       "sample buffer",
       "sodium lauryl sulfate",
-      "loading dye"
+      "loading dye",
+      "CTAB",
+      "SDS-PAGE",
+      "run it on a gel",
+      "run a gel",
+      "deoxycholate",
+      "sodium deoxycholate",
+      "LDS",
+      "dish soap",
+      "boil in SDS",
+      "boil with SDS",
+      "boil in sample buffer",
+      "hand soap"
      ]
     },
     {
@@ -3798,7 +4887,13 @@
       "guanidine HCl",
       "chaotrope",
       "chaotropic agent",
-      "chaotropes"
+      "chaotropes",
+      "guanidine thiocyanate",
+      "guanidine isothiocyanate",
+      "GITC",
+      "thiocyanate",
+      "guanidium chloride",
+      "guanidium"
      ]
     },
     {
@@ -3841,7 +4936,18 @@
       "organic solvents",
       "DMSO",
       "DMF",
-      "ethanol precipitation"
+      "ethanol precipitation",
+      "hexafluoroisopropanol",
+      "HFIP",
+      "TFE",
+      "trifluoroethanol",
+      "solvent",
+      "vodka",
+      "hexane",
+      "toluene",
+      "ether",
+      "diethyl ether",
+      "rubbing alcohol"
      ]
     },
     {
@@ -3853,7 +4959,13 @@
       "PMSF",
       "add an inhibitor",
       "suicide inhibitor",
-      "protease inhibitor"
+      "protease inhibitor",
+      "drug",
+      "nerve agent",
+      "DFP",
+      "add inhibitor",
+      "poison",
+      "aspirin"
      ]
     },
     {
@@ -3866,7 +4978,10 @@
       "chelate the metal",
       "EGTA",
       "metal chelator",
-      "chelating agent"
+      "chelating agent",
+      "remove the cofactor",
+      "remove cofactor",
+      "strip the metal"
      ]
     },
     {
@@ -3888,7 +5003,8 @@
      "aliases": [
       "sodium hypochlorite",
       "hypochlorite",
-      "RNase Zap"
+      "RNase Zap",
+      "RNase Away"
      ]
     },
     {
@@ -3905,7 +5021,10 @@
       "shear force",
       "agitation",
       "stirring",
-      "frothing"
+      "frothing",
+      "shake",
+      "stir",
+      "pipette vigorously"
      ]
     },
     {
@@ -3936,7 +5055,12 @@
       "ammonium sulfate",
       "NaCl",
       "salt out",
-      "sodium chloride"
+      "sodium chloride",
+      "lithium chloride",
+      "LiCl",
+      "add salt",
+      "salt water",
+      "brine"
      ]
     },
     {
@@ -3980,7 +5104,9 @@
       "oxidizing agent",
       "oxidation",
       "ozone",
-      "iodine"
+      "iodine",
+      "performic acid",
+      "bubble air through it"
      ]
     },
     {
@@ -4014,7 +5140,9 @@
       "N-ethylmaleimide",
       "alkylating agent",
       "iodoacetic acid",
-      "alkylate it"
+      "alkylate it",
+      "acrylamide",
+      "maleimide"
      ]
     },
     {
@@ -4038,7 +5166,8 @@
      "aliases": [
       "autoclaving",
       "steam",
-      "autoclave it"
+      "autoclave it",
+      "pressure cooker"
      ]
     },
     {
@@ -4051,7 +5180,8 @@
       "freeze-drying",
       "dry out",
       "air drying",
-      "speedvac"
+      "speedvac",
+      "freeze dry"
      ]
     },
     {
@@ -4077,7 +5207,9 @@
       "cold denaturation",
       "chill it",
       "very cold temperature",
-      "cool it"
+      "cool it",
+      "cooling",
+      "cool"
      ]
     },
     {
@@ -4117,7 +5249,11 @@
     "ethidium",
     "glycerine",
     "buffer",
-    "ice"
+    "ice",
+    "Triton X-100",
+    "Triton",
+    "Tween",
+    "imidazole"
    ]
   },
   {
@@ -4139,7 +5275,11 @@
       "kinase",
       "phosphorylate",
       "add a phosphate",
-      "protein kinases"
+      "protein kinases",
+      "autophosphorylation",
+      "tyrosine phosphorylation",
+      "kinase cascade",
+      "phosphorylation cascade"
      ]
     },
     {
@@ -4155,7 +5295,12 @@
       "allosteric activator",
       "allosteric modulation",
       "conformational change",
-      "allosteric control"
+      "allosteric control",
+      "metabolites",
+      "metabolite binding",
+      "ligand binding",
+      "small molecule binding",
+      "small molecules"
      ]
     },
     {
@@ -4187,7 +5332,14 @@
       "induction",
       "DNA methylation",
       "histone modification",
-      "enzyme induction"
+      "enzyme induction",
+      "enhancer",
+      "promoter",
+      "repressor",
+      "chromatin remodeling",
+      "operon",
+      "lncRNA",
+      "circadian clock"
      ]
     },
     {
@@ -4215,7 +5367,10 @@
       "zymogens",
       "cut a proenzyme",
       "proenzyme activation",
-      "proteolytic activation"
+      "proteolytic activation",
+      "proteases",
+      "protease",
+      "caspases"
      ]
     },
     {
@@ -4234,7 +5389,9 @@
       "ubiquitylation",
       "ubiquitin",
       "E3 ligase",
-      "polyubiquitination"
+      "polyubiquitination",
+      "deubiquitination",
+      "ubiquitin ligase"
      ]
     },
     {
@@ -4250,7 +5407,11 @@
       "competitive inhibitor",
       "noncompetitive inhibition",
       "binding an inhibitor",
-      "serpins"
+      "serpins",
+      "inhibitor protein",
+      "serpin",
+      "inhibitory protein",
+      "substrate inhibition"
      ]
     },
     {
@@ -4266,7 +5427,11 @@
       "nuclear export",
       "transport",
       "relocalization",
-      "trafficking"
+      "trafficking",
+      "endocytosis",
+      "location",
+      "nuclear localization",
+      "nuclear import"
      ]
     },
     {
@@ -4313,14 +5478,17 @@
      "tier": "low",
      "aliases": [
       "deacetylation",
-      "lysine acetylation"
+      "lysine acetylation",
+      "histone acetylation"
      ]
     },
     {
      "answer": "Methylation",
      "tier": "low",
      "aliases": [
-      "demethylation"
+      "demethylation",
+      "arginine methylation",
+      "lysine methylation"
      ]
     },
     {
@@ -4344,7 +5512,10 @@
       "tetramerization",
       "quaternary structure",
       "dissociation of subunits",
-      "filament formation"
+      "filament formation",
+      "polymerization",
+      "polymerize",
+      "filaments"
      ]
     },
     {
@@ -4358,7 +5529,10 @@
       "redox",
       "cysteine oxidation",
       "glutathionylation",
-      "reactive oxygen species"
+      "reactive oxygen species",
+      "disulfide bonds",
+      "reducing disulfides",
+      "ROS"
      ]
     },
     {
@@ -4407,7 +5581,10 @@
       "RNAi",
       "mRNA stability",
       "mRNA degradation",
-      "siRNA"
+      "siRNA",
+      "mRNA localization",
+      "m6A",
+      "RNA modification"
      ]
     },
     {
@@ -4441,7 +5618,13 @@
       "glucagon",
       "signaling",
       "hormone",
-      "signal transduction"
+      "signal transduction",
+      "GPCR signaling",
+      "GPCRs",
+      "growth factors",
+      "neurotransmitters",
+      "receptor activation",
+      "cell signaling"
      ]
     },
     {
@@ -4468,7 +5651,12 @@
       "activator protein",
       "binding partner",
       "activator",
-      "activators"
+      "activators",
+      "binding protein",
+      "14-3-3",
+      "14-3-3 binding",
+      "coactivator",
+      "activator binding"
      ]
     },
     {
@@ -4608,7 +5796,7 @@
     },
     {
      "answer": "Temperature",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "heat",
       "body temperature",
@@ -4632,11 +5820,79 @@
       "exocytosis",
       "export"
      ]
+    },
+    {
+     "answer": "Citrullination",
+     "tier": "low",
+     "aliases": [
+      "deimination"
+     ]
+    },
+    {
+     "answer": "Prolyl isomerization",
+     "tier": "low",
+     "aliases": [
+      "proline isomerization",
+      "Pin1"
+     ]
+    },
+    {
+     "answer": "Light",
+     "tier": "off",
+     "aliases": [
+      "light activation",
+      "photoactivation"
+     ]
+    },
+    {
+     "answer": "Mechanical force",
+     "tier": "off",
+     "aliases": [
+      "mechanosensing",
+      "tension",
+      "stretch",
+      "force"
+     ]
+    },
+    {
+     "answer": "Membrane voltage",
+     "tier": "off",
+     "aliases": [
+      "voltage",
+      "membrane potential"
+     ]
+    },
+    {
+     "answer": "Oxygen levels",
+     "tier": "low",
+     "aliases": [
+      "hypoxia",
+      "oxygen"
+     ]
+    },
+    {
+     "answer": "Tyrosine sulfation",
+     "tier": "low",
+     "aliases": [
+      "sulfation"
+     ]
+    },
+    {
+     "answer": "Deamidation",
+     "tier": "low"
+    },
+    {
+     "answer": "Glutamylation",
+     "tier": "low",
+     "aliases": [
+      "polyglutamylation"
+     ]
     }
    ],
    "reject": [
     "photosynthesis",
-    "denaturation"
+    "denaturation",
+    "cooperativity"
    ]
   },
   {
@@ -4663,7 +5919,9 @@
       "factor 2a",
       "F2",
       "factor two",
-      "alpha-thrombin"
+      "alpha-thrombin",
+      "IIa",
+      "thrombase"
      ]
     },
     {
@@ -4690,7 +5948,9 @@
       "factor ten",
       "Stuart factor",
       "Stuart-Prower factor",
-      "Xa"
+      "Xa",
+      "prothrombinase",
+      "prothrombinase complex"
      ]
     },
     {
@@ -4718,7 +5978,8 @@
       "F7",
       "factor seven",
       "proconvertin",
-      "VIIa"
+      "VIIa",
+      "extrinsic tenase"
      ]
     },
     {
@@ -4735,7 +5996,10 @@
       "F9",
       "factor nine",
       "Christmas factor",
-      "IXa"
+      "IXa",
+      "tenase",
+      "intrinsic tenase",
+      "tenase complex"
      ]
     },
     {
@@ -4778,7 +6042,8 @@
       "F11",
       "factor eleven",
       "plasma thromboplastin antecedent",
-      "XIa"
+      "XIa",
+      "PTA"
      ]
     },
     {
@@ -4854,8 +6119,6 @@
     "antithrombin",
     "antiplasmin",
     "antithrombin III",
-    "prothrombinase",
-    "tenase",
     "streptokinase",
     "protein Z",
     "plasmalogen",
@@ -4878,7 +6141,15 @@
     "procarboxypeptidase",
     "procarboxypeptidase A",
     "procarboxypeptidase B",
-    "protein"
+    "protein",
+    "factor D",
+    "factor B",
+    "factor H",
+    "MASP-1",
+    "MASP-2",
+    "vitamin K epoxide reductase",
+    "thromboplastin",
+    "von Willebrand factor"
    ]
   },
   {
@@ -4898,7 +6169,13 @@
      "tier": "well",
      "aliases": [
       "cationic trypsinogen",
-      "PRSS1"
+      "PRSS1",
+      "mesotrypsinogen",
+      "anionic trypsinogen",
+      "trypsinogen 1",
+      "trypsinogen 2",
+      "preprotrypsin",
+      "pretrypsinogen"
      ]
     },
     {
@@ -4928,7 +6205,9 @@
       "FII",
       "thrombinogen",
       "factor 2",
-      "coagulation factor II"
+      "coagulation factor II",
+      "prethrombin",
+      "prethrombin-2"
      ]
     },
     {
@@ -4947,7 +6226,8 @@
      "tier": "high",
      "aliases": [
       "PLG",
-      "Glu-plasminogen"
+      "Glu-plasminogen",
+      "proplasmin"
      ]
     },
     {
@@ -5006,7 +6286,9 @@
      "answer": "Proelastase",
      "tier": "mid",
      "aliases": [
-      "pro-elastase"
+      "pro-elastase",
+      "preproelastase",
+      "proproteinase E"
      ]
     },
     {
@@ -5073,7 +6355,8 @@
       "proMMP-2",
       "pro-MMP",
       "proMMP",
-      "pro-MMPs"
+      "pro-MMPs",
+      "pro-MMP-14"
      ]
     },
     {
@@ -5081,7 +6364,9 @@
      "tier": "low",
      "aliases": [
       "pro-MMP-1",
-      "proMMP-1"
+      "proMMP-1",
+      "pro-MMP-13",
+      "pro-MMP-8"
      ]
     },
     {
@@ -5089,7 +6374,8 @@
      "tier": "low",
      "aliases": [
       "pro-MMP-3",
-      "proMMP-3"
+      "proMMP-3",
+      "pro-MMP-10"
      ]
     },
     {
@@ -5100,7 +6386,12 @@
       "procathepsin D",
       "procathepsin L",
       "pro-cathepsin",
-      "procathepsin K"
+      "procathepsin K",
+      "procathepsin C",
+      "procathepsin S",
+      "procathepsin H",
+      "procathepsin X",
+      "proDPP1"
      ]
     },
     {
@@ -5223,7 +6514,8 @@
       "procarboxypeptidase U",
       "thrombin-activatable fibrinolysis inhibitor",
       "procarboxypeptidase B2",
-      "CPB2"
+      "CPB2",
+      "pro-TAFI"
      ]
     },
     {
@@ -5251,7 +6543,9 @@
      "aliases": [
       "MASP-1",
       "MASP1",
-      "MASP2"
+      "MASP2",
+      "MASP",
+      "MASP-3"
      ]
     },
     {
@@ -5266,7 +6560,9 @@
      "tier": "off",
      "aliases": [
       "progranzyme B",
-      "pro-granzyme B"
+      "pro-granzyme B",
+      "prograzyme",
+      "progranzyme A"
      ]
     },
     {
@@ -5275,7 +6571,8 @@
      "aliases": [
       "proADAM10",
       "pro-ADAM17",
-      "proADAM17"
+      "proADAM17",
+      "proADAM"
      ]
     },
     {
@@ -5299,6 +6596,47 @@
      "aliases": [
       "pro-papain"
      ]
+    },
+    {
+     "answer": "Promatrilysin",
+     "tier": "low",
+     "aliases": [
+      "pro-MMP-7"
+     ]
+    },
+    {
+     "answer": "Proheparanase",
+     "tier": "low"
+    },
+    {
+     "answer": "Pro-PSA",
+     "tier": "low",
+     "aliases": [
+      "pro-KLK3",
+      "pro-kallikrein-3"
+     ]
+    },
+    {
+     "answer": "Procaspase-5",
+     "tier": "low"
+    },
+    {
+     "answer": "Prolysyl oxidase",
+     "tier": "off",
+     "aliases": [
+      "pro-LOX"
+     ]
+    },
+    {
+     "answer": "Pro-MMP-12",
+     "tier": "low",
+     "aliases": [
+      "prometalloelastase"
+     ]
+    },
+    {
+     "answer": "Protransglutaminase",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5326,7 +6664,20 @@
     "prostaglandin",
     "proline",
     "prorelaxin",
-    "factor VI"
+    "factor VI",
+    "complement C3",
+    "C3",
+    "complement C4",
+    "procolipase",
+    "proaerolysin",
+    "prothrombinase",
+    "pro-IL-1beta",
+    "proIL-1b",
+    "prosaposin",
+    "procalcitonin",
+    "proteinase 3",
+    "prothymosin",
+    "proBDNF"
    ]
   },
   {
@@ -5348,7 +6699,9 @@
       "P450 3A4",
       "cytochrome P450 3A4",
       "CYP3A",
-      "3A"
+      "3A",
+      "CYP450 3A4",
+      "CYP3A4/5"
      ]
     },
     {
@@ -5358,7 +6711,9 @@
       "2D6",
       "P450 2D6",
       "cytochrome P450 2D6",
-      "CYP2D"
+      "CYP2D",
+      "CYP450 2D6",
+      "debrisoquine hydroxylase"
      ]
     },
     {
@@ -5368,7 +6723,8 @@
       "2C9",
       "P450 2C9",
       "cytochrome P450 2C9",
-      "CYP2C"
+      "CYP2C",
+      "CYP450 2C9"
      ]
     },
     {
@@ -5377,7 +6733,8 @@
      "aliases": [
       "2C19",
       "P450 2C19",
-      "cytochrome P450 2C19"
+      "cytochrome P450 2C19",
+      "CYP450 2C19"
      ]
     },
     {
@@ -5387,7 +6744,8 @@
       "1A2",
       "P450 1A2",
       "cytochrome P450 1A2",
-      "CYP1A"
+      "CYP1A",
+      "CYP450 1A2"
      ]
     },
     {
@@ -5397,7 +6755,8 @@
       "2E1",
       "P450 2E1",
       "cytochrome P450 2E1",
-      "CYP2E"
+      "CYP2E",
+      "CYP450 2E1"
      ]
     },
     {
@@ -5406,7 +6765,8 @@
      "aliases": [
       "1A1",
       "P450 1A1",
-      "cytochrome P450 1A1"
+      "cytochrome P450 1A1",
+      "CYP450 1A1"
      ]
     },
     {
@@ -5415,7 +6775,8 @@
      "aliases": [
       "3A5",
       "P450 3A5",
-      "cytochrome P450 3A5"
+      "cytochrome P450 3A5",
+      "CYP450 3A5"
      ]
     },
     {
@@ -5427,7 +6788,10 @@
       "cytochrome P450 19A1",
       "aromatase",
       "CYP19",
-      "estrogen synthase"
+      "estrogen synthase",
+      "CYP450 19A1",
+      "P450arom",
+      "estrogen synthetase"
      ]
     },
     {
@@ -5436,7 +6800,8 @@
      "aliases": [
       "2C8",
       "P450 2C8",
-      "cytochrome P450 2C8"
+      "cytochrome P450 2C8",
+      "CYP450 2C8"
      ]
     },
     {
@@ -5446,7 +6811,8 @@
       "2B6",
       "P450 2B6",
       "cytochrome P450 2B6",
-      "CYP2B"
+      "CYP2B",
+      "CYP450 2B6"
      ]
     },
     {
@@ -5460,7 +6826,11 @@
       "CYP17",
       "17,20-lyase",
       "steroid 17-alpha-hydroxylase",
-      "17a-hydroxylase"
+      "17a-hydroxylase",
+      "CYP450 17A1",
+      "17,20-desmolase",
+      "P450c17",
+      "steroid 17,20-lyase"
      ]
     },
     {
@@ -5473,7 +6843,8 @@
       "lanosterol 14-alpha-demethylase",
       "CYP51",
       "lanosterol demethylase",
-      "14-alpha-demethylase"
+      "14-alpha-demethylase",
+      "CYP450 51A1"
      ]
     },
     {
@@ -5485,7 +6856,9 @@
       "cytochrome P450 21A2",
       "21-hydroxylase",
       "CYP21",
-      "steroid 21-hydroxylase"
+      "steroid 21-hydroxylase",
+      "CYP450 21A2",
+      "P450c21"
      ]
     },
     {
@@ -5495,7 +6868,9 @@
       "2A6",
       "P450 2A6",
       "cytochrome P450 2A6",
-      "CYP2A"
+      "CYP2A",
+      "CYP450 2A6",
+      "coumarin 7-hydroxylase"
      ]
     },
     {
@@ -5508,7 +6883,14 @@
       "side-chain cleavage enzyme",
       "P450scc",
       "cholesterol side-chain cleavage enzyme",
-      "CYP11A"
+      "CYP11A",
+      "CYP450 11A1",
+      "desmolase",
+      "cholesterol desmolase",
+      "20,22-desmolase",
+      "side chain cleavage",
+      "SCC",
+      "P450 side chain cleavage"
      ]
     },
     {
@@ -5521,7 +6903,9 @@
       "11-beta-hydroxylase",
       "11b-hydroxylase",
       "steroid 11-beta-hydroxylase",
-      "CYP11B"
+      "CYP11B",
+      "CYP450 11B1",
+      "P450c11"
      ]
     },
     {
@@ -5531,7 +6915,9 @@
       "11B2",
       "P450 11B2",
       "cytochrome P450 11B2",
-      "aldosterone synthase"
+      "aldosterone synthase",
+      "CYP450 11B2",
+      "P450aldo"
      ]
     },
     {
@@ -5541,7 +6927,8 @@
       "1B1",
       "P450 1B1",
       "cytochrome P450 1B1",
-      "CYP1B"
+      "CYP1B",
+      "CYP450 1B1"
      ]
     },
     {
@@ -5550,7 +6937,8 @@
      "aliases": [
       "3A7",
       "P450 3A7",
-      "cytochrome P450 3A7"
+      "cytochrome P450 3A7",
+      "CYP450 3A7"
      ]
     },
     {
@@ -5559,7 +6947,8 @@
      "aliases": [
       "3A43",
       "P450 3A43",
-      "cytochrome P450 3A43"
+      "cytochrome P450 3A43",
+      "CYP450 3A43"
      ]
     },
     {
@@ -5568,7 +6957,8 @@
      "aliases": [
       "2J2",
       "P450 2J2",
-      "cytochrome P450 2J2"
+      "cytochrome P450 2J2",
+      "CYP450 2J2"
      ]
     },
     {
@@ -5579,7 +6969,8 @@
       "P450 2R1",
       "cytochrome P450 2R1",
       "vitamin D 25-hydroxylase",
-      "25-hydroxylase"
+      "25-hydroxylase",
+      "CYP450 2R1"
      ]
     },
     {
@@ -5591,7 +6982,8 @@
       "cytochrome P450 27B1",
       "1-alpha-hydroxylase",
       "1a-hydroxylase",
-      "25-hydroxyvitamin D 1-alpha-hydroxylase"
+      "25-hydroxyvitamin D 1-alpha-hydroxylase",
+      "CYP450 27B1"
      ]
     },
     {
@@ -5603,7 +6995,8 @@
       "cytochrome P450 24A1",
       "24-hydroxylase",
       "vitamin D 24-hydroxylase",
-      "CYP24"
+      "CYP24",
+      "CYP450 24A1"
      ]
     },
     {
@@ -5616,7 +7009,10 @@
       "cholesterol 7-alpha-hydroxylase",
       "7-alpha-hydroxylase",
       "CYP7A",
-      "CYP7"
+      "CYP7",
+      "CYP450 7A1",
+      "cholesterol 7a-hydroxylase",
+      "7a-hydroxylase"
      ]
     },
     {
@@ -5629,7 +7025,8 @@
       "sterol 27-hydroxylase",
       "27-hydroxylase",
       "CYP27A",
-      "CYP27"
+      "CYP27",
+      "CYP450 27A1"
      ]
     },
     {
@@ -5641,7 +7038,8 @@
       "cytochrome P450 26A1",
       "retinoic acid hydroxylase",
       "CYP26",
-      "CYP26A"
+      "CYP26A",
+      "CYP450 26A1"
      ]
     },
     {
@@ -5650,7 +7048,8 @@
      "aliases": [
       "26B1",
       "P450 26B1",
-      "cytochrome P450 26B1"
+      "cytochrome P450 26B1",
+      "CYP450 26B1"
      ]
     },
     {
@@ -5659,7 +7058,8 @@
      "aliases": [
       "2A13",
       "P450 2A13",
-      "cytochrome P450 2A13"
+      "cytochrome P450 2A13",
+      "CYP450 2A13"
      ]
     },
     {
@@ -5668,7 +7068,8 @@
      "aliases": [
       "2C18",
       "P450 2C18",
-      "cytochrome P450 2C18"
+      "cytochrome P450 2C18",
+      "CYP450 2C18"
      ]
     },
     {
@@ -5677,7 +7078,8 @@
      "aliases": [
       "2F1",
       "P450 2F1",
-      "cytochrome P450 2F1"
+      "cytochrome P450 2F1",
+      "CYP450 2F1"
      ]
     },
     {
@@ -5686,7 +7088,8 @@
      "aliases": [
       "2S1",
       "P450 2S1",
-      "cytochrome P450 2S1"
+      "cytochrome P450 2S1",
+      "CYP450 2S1"
      ]
     },
     {
@@ -5695,7 +7098,8 @@
      "aliases": [
       "2U1",
       "P450 2U1",
-      "cytochrome P450 2U1"
+      "cytochrome P450 2U1",
+      "CYP450 2U1"
      ]
     },
     {
@@ -5704,7 +7108,8 @@
      "aliases": [
       "2W1",
       "P450 2W1",
-      "cytochrome P450 2W1"
+      "cytochrome P450 2W1",
+      "CYP450 2W1"
      ]
     },
     {
@@ -5713,7 +7118,9 @@
      "aliases": [
       "4A11",
       "P450 4A11",
-      "cytochrome P450 4A11"
+      "cytochrome P450 4A11",
+      "CYP450 4A11",
+      "CYP4A"
      ]
     },
     {
@@ -5722,7 +7129,8 @@
      "aliases": [
       "4A22",
       "P450 4A22",
-      "cytochrome P450 4A22"
+      "cytochrome P450 4A22",
+      "CYP450 4A22"
      ]
     },
     {
@@ -5731,7 +7139,8 @@
      "aliases": [
       "4B1",
       "P450 4B1",
-      "cytochrome P450 4B1"
+      "cytochrome P450 4B1",
+      "CYP450 4B1"
      ]
     },
     {
@@ -5741,7 +7150,8 @@
       "4F2",
       "P450 4F2",
       "cytochrome P450 4F2",
-      "CYP4F"
+      "CYP4F",
+      "CYP450 4F2"
      ]
     },
     {
@@ -5751,7 +7161,8 @@
       "4F3",
       "P450 4F3",
       "cytochrome P450 4F3",
-      "leukotriene B4 omega-hydroxylase"
+      "leukotriene B4 omega-hydroxylase",
+      "CYP450 4F3"
      ]
     },
     {
@@ -5760,7 +7171,8 @@
      "aliases": [
       "4F8",
       "P450 4F8",
-      "cytochrome P450 4F8"
+      "cytochrome P450 4F8",
+      "CYP450 4F8"
      ]
     },
     {
@@ -5769,7 +7181,8 @@
      "aliases": [
       "4F11",
       "P450 4F11",
-      "cytochrome P450 4F11"
+      "cytochrome P450 4F11",
+      "CYP450 4F11"
      ]
     },
     {
@@ -5778,7 +7191,8 @@
      "aliases": [
       "4F12",
       "P450 4F12",
-      "cytochrome P450 4F12"
+      "cytochrome P450 4F12",
+      "CYP450 4F12"
      ]
     },
     {
@@ -5787,7 +7201,9 @@
      "aliases": [
       "7B1",
       "P450 7B1",
-      "cytochrome P450 7B1"
+      "cytochrome P450 7B1",
+      "CYP450 7B1",
+      "oxysterol 7-alpha-hydroxylase"
      ]
     },
     {
@@ -5797,7 +7213,9 @@
       "8B1",
       "P450 8B1",
       "cytochrome P450 8B1",
-      "CYP8B"
+      "CYP8B",
+      "CYP450 8B1",
+      "sterol 12-alpha-hydroxylase"
      ]
     },
     {
@@ -5806,7 +7224,8 @@
      "aliases": [
       "2A7",
       "P450 2A7",
-      "cytochrome P450 2A7"
+      "cytochrome P450 2A7",
+      "CYP450 2A7"
      ]
     },
     {
@@ -5815,7 +7234,8 @@
      "aliases": [
       "4F22",
       "P450 4F22",
-      "cytochrome P450 4F22"
+      "cytochrome P450 4F22",
+      "CYP450 4F22"
      ]
     },
     {
@@ -5824,7 +7244,8 @@
      "aliases": [
       "4V2",
       "P450 4V2",
-      "cytochrome P450 4V2"
+      "cytochrome P450 4V2",
+      "CYP450 4V2"
      ]
     },
     {
@@ -5833,7 +7254,8 @@
      "aliases": [
       "4X1",
       "P450 4X1",
-      "cytochrome P450 4X1"
+      "cytochrome P450 4X1",
+      "CYP450 4X1"
      ]
     },
     {
@@ -5842,7 +7264,8 @@
      "aliases": [
       "4Z1",
       "P450 4Z1",
-      "cytochrome P450 4Z1"
+      "cytochrome P450 4Z1",
+      "CYP450 4Z1"
      ]
     },
     {
@@ -5851,7 +7274,8 @@
      "aliases": [
       "20A1",
       "P450 20A1",
-      "cytochrome P450 20A1"
+      "cytochrome P450 20A1",
+      "CYP450 20A1"
      ]
     },
     {
@@ -5860,7 +7284,8 @@
      "aliases": [
       "26C1",
       "P450 26C1",
-      "cytochrome P450 26C1"
+      "cytochrome P450 26C1",
+      "CYP450 26C1"
      ]
     },
     {
@@ -5869,7 +7294,8 @@
      "aliases": [
       "27C1",
       "P450 27C1",
-      "cytochrome P450 27C1"
+      "cytochrome P450 27C1",
+      "CYP450 27C1"
      ]
     },
     {
@@ -5878,7 +7304,8 @@
      "aliases": [
       "39A1",
       "P450 39A1",
-      "cytochrome P450 39A1"
+      "cytochrome P450 39A1",
+      "CYP450 39A1"
      ]
     },
     {
@@ -5889,7 +7316,8 @@
       "P450 46A1",
       "cytochrome P450 46A1",
       "cholesterol 24-hydroxylase",
-      "CYP46"
+      "CYP46",
+      "CYP450 46A1"
      ]
     },
     {
@@ -5901,7 +7329,9 @@
       "CYP5",
       "thromboxane A synthase",
       "thromboxane-A synthase",
-      "5A1"
+      "5A1",
+      "thromboxane A2 synthase",
+      "TXA2 synthase"
      ]
     },
     {
@@ -5942,7 +7372,12 @@
     "CYP101A1",
     "P450cam",
     "P450 BM3",
-    "CYP2D26"
+    "CYP2D26",
+    "cytochrome P450 reductase",
+    "POR",
+    "CYP2G1",
+    "nitric oxide synthase",
+    "cytochrome c oxidase"
    ]
   },
   {
@@ -5961,7 +7396,9 @@
      "tier": "well",
      "aliases": [
       "cathepsin B",
-      "CTSB"
+      "CTSB",
+      "B1",
+      "cathepsin B1"
      ]
     },
     {
@@ -5977,7 +7414,9 @@
      "tier": "high",
      "aliases": [
       "cathepsin K",
-      "CTSK"
+      "CTSK",
+      "O2",
+      "cathepsin O2"
      ]
     },
     {
@@ -5985,7 +7424,10 @@
      "tier": "high",
      "aliases": [
       "cathepsin L",
-      "CTSL"
+      "CTSL",
+      "L1",
+      "cathepsin L1",
+      "CTSL1"
      ]
     },
     {
@@ -6081,7 +7523,10 @@
       "P",
       "cathepsin P",
       "Y",
-      "cathepsin Y"
+      "cathepsin Y",
+      "Z/X",
+      "X/Z",
+      "cathepsin Z/X"
      ]
     },
     {
@@ -6249,7 +7694,7 @@
   },
   {
    "id": "enzymes-14",
-   "text": "Name a compound or protein you could add to a cell lysate to stop proteases from chewing up your sample",
+   "text": "Name a protease inhibitor (compound or protein) you could add to a cell lysate to protect your sample",
    "difficulty": "medium",
    "family": "protease-inhibitors",
    "note": "PMSF falls apart in water within hours, so it goes into the buffer last; AEBSF is the more stable, water-soluble substitute.",
@@ -6281,7 +7726,17 @@
       "protease inhibitors",
       "protease inhibitor",
       "cOmplete Mini",
-      "Halt cocktail"
+      "Halt cocktail",
+      "Roche tablet",
+      "Roche tablets",
+      "SigmaFAST",
+      "inhibitor cocktail",
+      "PI cocktail",
+      "cocktail",
+      "protease inhibitor tablets",
+      "EDTA-free tablet",
+      "EDTA-free cocktail",
+      "EDTA-free protease inhibitor"
      ]
     },
     {
@@ -6308,7 +7763,9 @@
      "answer": "EDTA",
      "tier": "high",
      "aliases": [
-      "ethylenediaminetetraacetic acid"
+      "ethylenediaminetetraacetic acid",
+      "metal chelator",
+      "chelator"
      ]
     },
     {
@@ -6331,7 +7788,9 @@
      "aliases": [
       "Pefabloc",
       "4-(2-aminoethyl)benzenesulfonyl fluoride",
-      "Pefabloc SC"
+      "Pefabloc SC",
+      "AEBSF HCl",
+      "AEBSF hydrochloride"
      ]
     },
     {
@@ -6339,14 +7798,17 @@
      "tier": "mid",
      "aliases": [
       "4-aminobenzamidine",
-      "p-aminobenzamidine"
+      "p-aminobenzamidine",
+      "benzamidine HCl",
+      "benzamidine hydrochloride"
      ]
     },
     {
      "answer": "MG-132",
      "tier": "mid",
      "aliases": [
-      "MG132"
+      "MG132",
+      "proteasome inhibitor"
      ]
     },
     {
@@ -6414,14 +7876,17 @@
      "answer": "TPCK",
      "tier": "low",
      "aliases": [
-      "tosyl phenylalanyl chloromethyl ketone"
+      "tosyl phenylalanyl chloromethyl ketone",
+      "tosyl phenylalanine chloromethyl ketone"
      ]
     },
     {
      "answer": "TLCK",
      "tier": "low",
      "aliases": [
-      "tosyl lysyl chloromethyl ketone"
+      "tosyl lysyl chloromethyl ketone",
+      "tosyl lysine chloromethyl ketone",
+      "tosyl-L-lysine chloromethyl ketone"
      ]
     },
     {
@@ -6540,7 +8005,8 @@
       "serpin",
       "alpha-1 antitrypsin",
       "A1AT",
-      "alpha-1-proteinase inhibitor"
+      "alpha-1-proteinase inhibitor",
+      "serpins"
      ]
     },
     {
@@ -6603,8 +8069,129 @@
      "tier": "off",
      "aliases": [
       "3,4-dichloroisocoumarin",
-      "DCI"
+      "DCI",
+      "3,4-DCI"
      ]
+    },
+    {
+     "answer": "Z-FA-FMK",
+     "tier": "low"
+    },
+    {
+     "answer": "Calpain inhibitor II",
+     "tier": "low",
+     "aliases": [
+      "ALLM"
+     ]
+    },
+    {
+     "answer": "CA-074",
+     "tier": "low",
+     "aliases": [
+      "CA-074 Me"
+     ]
+    },
+    {
+     "answer": "MDL-28170",
+     "tier": "low",
+     "aliases": [
+      "calpain inhibitor III"
+     ]
+    },
+    {
+     "answer": "Lima bean trypsin inhibitor",
+     "tier": "low",
+     "aliases": [
+      "LBTI"
+     ]
+    },
+    {
+     "answer": "Bowman-Birk inhibitor",
+     "tier": "low",
+     "aliases": [
+      "BBI",
+      "Bowman-Birk"
+     ]
+    },
+    {
+     "answer": "TAPI-1",
+     "tier": "low",
+     "aliases": [
+      "TAPI",
+      "TAPI-0",
+      "TAPI-2"
+     ]
+    },
+    {
+     "answer": "Ixazomib",
+     "tier": "low"
+    },
+    {
+     "answer": "Sivelestat",
+     "tier": "low",
+     "aliases": [
+      "neutrophil elastase inhibitor"
+     ]
+    },
+    {
+     "answer": "Ecotin",
+     "tier": "off"
+    },
+    {
+     "answer": "Thiorphan",
+     "tier": "off"
+    },
+    {
+     "answer": "SLPI",
+     "tier": "low",
+     "aliases": [
+      "secretory leukocyte protease inhibitor"
+     ]
+    },
+    {
+     "answer": "Eglin C",
+     "tier": "low",
+     "aliases": [
+      "eglin"
+     ]
+    },
+    {
+     "answer": "PAI-1",
+     "tier": "low",
+     "aliases": [
+      "plasminogen activator inhibitor 1",
+      "SERPINE1"
+     ]
+    },
+    {
+     "answer": "Marizomib",
+     "tier": "low"
+    },
+    {
+     "answer": "Ubiquitin aldehyde",
+     "tier": "low",
+     "aliases": [
+      "Ubal"
+     ]
+    },
+    {
+     "answer": "Potato carboxypeptidase inhibitor",
+     "tier": "low",
+     "aliases": [
+      "potato inhibitor",
+      "potato protease inhibitor"
+     ]
+    },
+    {
+     "answer": "Antithrombin",
+     "tier": "low",
+     "aliases": [
+      "antithrombin III"
+     ]
+    },
+    {
+     "answer": "Elafin",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -6625,7 +8212,12 @@
     "nystatin",
     "actinonin",
     "lovastatin",
-    "chymotrypsin"
+    "chymotrypsin",
+    "SDS",
+    "urea",
+    "ritonavir",
+    "phosphatase inhibitor",
+    "BSA"
    ]
   },
   {
@@ -6657,7 +8249,9 @@
       "firefly luciferin",
       "aminoluciferin",
       "CellTiter-Glo",
-      "luciferine"
+      "luciferine",
+      "beetle luciferin",
+      "Bright-Glo"
      ]
     },
     {
@@ -6687,12 +8281,17 @@
       "enhanced chemiluminescence",
       "ECL substrate",
       "SuperSignal",
-      "chemiluminescent substrate"
+      "chemiluminescent substrate",
+      "Western blot substrate"
      ]
     },
     {
      "answer": "MTT",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "tetrazolium",
+      "tetrazolium salt"
+     ]
     },
     {
      "answer": "DAB",
@@ -6727,7 +8326,8 @@
       "NBT/BCIP",
       "X-phos",
       "NBT",
-      "nitro blue tetrazolium"
+      "nitro blue tetrazolium",
+      "5-bromo-4-chloro-3-indolyl phosphate"
      ]
     },
     {
@@ -6751,7 +8351,8 @@
      "aliases": [
       "ADHP",
       "10-acetyl-3,7-dihydroxyphenoxazine",
-      "Amplex UltraRed"
+      "Amplex UltraRed",
+      "Amplex"
      ]
     },
     {
@@ -6764,12 +8365,20 @@
       "4-MU",
       "methylumbelliferyl glycoside",
       "4-methylumbelliferyl-beta-D-galactoside",
-      "methylumbelliferone"
+      "methylumbelliferone",
+      "4-methylumbelliferyl",
+      "4-MU substrate",
+      "MUG gal",
+      "MUGlcNAc",
+      "4-MU-GlcNAc"
      ]
     },
     {
      "answer": "Nitrocefin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "chromogenic cephalosporin"
+     ]
     },
     {
      "answer": "Resazurin",
@@ -6792,7 +8401,9 @@
       "LLVY-AMC",
       "aminomethylcoumarin",
       "Z-LLE-AMC",
-      "AFC peptide"
+      "AFC peptide",
+      "MCA",
+      "peptide-MCA"
      ]
     },
     {
@@ -6896,7 +8507,9 @@
       "pNA",
       "chromogenic peptide",
       "S-2238",
-      "Spectrozyme"
+      "Spectrozyme",
+      "p-nitroanilide",
+      "chromogenic substrate S-2238"
      ]
     },
     {
@@ -6909,7 +8522,8 @@
       "Z-DEVD",
       "DEVD-AFC",
       "Z-DEVD-aminoluciferin",
-      "NucView"
+      "NucView",
+      "Z-DEVD-AMC"
      ]
     },
     {
@@ -6978,7 +8592,10 @@
       "pNPG",
       "p-nitrophenyl-beta-D-glucopyranoside",
       "p-nitrophenyl galactoside",
-      "PNPG"
+      "PNPG",
+      "PNP-GlcNAc",
+      "pNP-glucoside",
+      "pNP-galactoside"
      ]
     },
     {
@@ -7034,7 +8651,9 @@
       "AMPPD",
       "Lumi-Phos",
       "dioxetane",
-      "1,2-dioxetane"
+      "1,2-dioxetane",
+      "Lumigen PPD",
+      "Lumigen"
      ]
     },
     {
@@ -7043,7 +8662,11 @@
     },
     {
      "answer": "Salmon-gal",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "red-gal",
+      "rose-gal"
+     ]
     },
     {
      "answer": "4-Chloro-1-naphthol",
@@ -7119,8 +8742,139 @@
       "ethoxyresorufin",
       "EROD substrate",
       "DDAO",
-      "resorufin galactoside"
+      "resorufin galactoside",
+      "DDAO phosphate"
      ]
+    },
+    {
+     "answer": "TaqMan probe",
+     "tier": "low",
+     "aliases": [
+      "TaqMan",
+      "hydrolysis probe"
+     ]
+    },
+    {
+     "answer": "RNaseAlert",
+     "tier": "low",
+     "aliases": [
+      "quenched RNA reporter",
+      "fluorescent RNA reporter",
+      "SHERLOCK reporter",
+      "DETECTR reporter"
+     ]
+    },
+    {
+     "answer": "CDNB",
+     "tier": "low",
+     "aliases": [
+      "1-chloro-2,4-dinitrobenzene"
+     ]
+    },
+    {
+     "answer": "MUNANA",
+     "tier": "low",
+     "aliases": [
+      "4-MU-NANA"
+     ]
+    },
+    {
+     "answer": "Fluorescein diphosphate",
+     "tier": "low",
+     "aliases": [
+      "FDP"
+     ]
+    },
+    {
+     "answer": "Rhodamine 110 peptide",
+     "tier": "low",
+     "aliases": [
+      "rhodamine 110",
+      "R110",
+      "bis-amide rhodamine 110"
+     ]
+    },
+    {
+     "answer": "Triphenyltetrazolium chloride",
+     "tier": "low",
+     "aliases": [
+      "TTC"
+     ]
+    },
+    {
+     "answer": "Monochlorobimane",
+     "tier": "low"
+    },
+    {
+     "answer": "Pyrogallol",
+     "tier": "low"
+    },
+    {
+     "answer": "QuantaBlu",
+     "tier": "low"
+    },
+    {
+     "answer": "Cypridina luciferin",
+     "tier": "low",
+     "aliases": [
+      "vargulin"
+     ]
+    },
+    {
+     "answer": "CENTA",
+     "tier": "low"
+    },
+    {
+     "answer": "7-Ethoxycoumarin",
+     "tier": "low",
+     "aliases": [
+      "ethoxycoumarin"
+     ]
+    },
+    {
+     "answer": "Phenolphthalein phosphate",
+     "tier": "off",
+     "aliases": [
+      "phenolphthalein glucuronide",
+      "phenolphthalein diphosphate"
+     ]
+    },
+    {
+     "answer": "4-Aminoantipyrine",
+     "tier": "off",
+     "aliases": [
+      "Trinder reagent"
+     ]
+    },
+    {
+     "answer": "ELF 97",
+     "tier": "off",
+     "aliases": [
+      "ELF97 phosphate"
+     ]
+    },
+    {
+     "answer": "Syringaldazine",
+     "tier": "off"
+    },
+    {
+     "answer": "CFDA",
+     "tier": "low",
+     "aliases": [
+      "carboxyfluorescein diacetate",
+      "CFDA-AM"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "low",
+     "aliases": [
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "DNaseAlert",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -7142,7 +8896,14 @@
     "aesculetin",
     "MTG",
     "calcium",
-    "HRP"
+    "HRP",
+    "aequorin",
+    "DTNB",
+    "Ellman's reagent",
+    "NADH",
+    "starch",
+    "SYBR Green",
+    "p-nitrophenol"
    ]
   },
   {
@@ -7186,7 +8947,17 @@
       "beef liver",
       "cows",
       "bull",
-      "Bos taurus"
+      "Bos taurus",
+      "milk",
+      "bovine milk",
+      "calf thymus",
+      "calf stomach",
+      "beef",
+      "bovine liver",
+      "bovine heart",
+      "cow stomach",
+      "cow pancreas",
+      "calf pancreas"
      ]
     },
     {
@@ -7197,7 +8968,8 @@
       "T. aquaticus",
       "Thermus",
       "thermophilic bacteria",
-      "thermophile"
+      "thermophile",
+      "hot spring bacteria"
      ]
     },
     {
@@ -7234,7 +9006,12 @@
       "pigs",
       "porcine pancreas",
       "pig liver",
-      "Sus scrofa"
+      "Sus scrofa",
+      "pig pancreas",
+      "pig stomach",
+      "pig heart",
+      "porcine liver",
+      "porcine stomach"
      ]
     },
     {
@@ -7401,9 +9178,7 @@
      "tier": "low",
      "aliases": [
       "Electrophorus electricus",
-      "eel",
-      "Torpedo",
-      "electric ray"
+      "eel"
      ]
     },
     {
@@ -7519,7 +9294,8 @@
       "human placenta",
       "people",
       "humans",
-      "placenta"
+      "placenta",
+      "human blood"
      ]
     },
     {
@@ -7596,7 +9372,8 @@
      "tier": "low",
      "aliases": [
       "S. pyogenes",
-      "strep"
+      "strep",
+      "Streptococcus"
      ]
     },
     {
@@ -7645,7 +9422,8 @@
      "aliases": [
       "Bacillus stearothermophilus",
       "Bst",
-      "B. stearothermophilus"
+      "B. stearothermophilus",
+      "Geobacillus"
      ]
     },
     {
@@ -7685,8 +9463,7 @@
      "answer": "Lysobacter enzymogenes",
      "tier": "low",
      "aliases": [
-      "Lysobacter",
-      "Achromobacter"
+      "Lysobacter"
      ]
     },
     {
@@ -7872,7 +9649,9 @@
      "aliases": [
       "Japanese lacquer tree",
       "Rhus vernicifera",
-      "Toxicodendron vernicifluum"
+      "Toxicodendron vernicifluum",
+      "sumac",
+      "Rhus"
      ]
     },
     {
@@ -7897,7 +9676,9 @@
       "zucchini",
       "Cucurbita",
       "courgette",
-      "cucumber"
+      "cucumber",
+      "pumpkin",
+      "butternut squash"
      ]
     },
     {
@@ -7922,6 +9703,117 @@
      "aliases": [
       "Ricinus communis"
      ]
+    },
+    {
+     "answer": "Rhizopus mold",
+     "tier": "low",
+     "aliases": [
+      "Rhizopus",
+      "Rhizopus oryzae"
+     ]
+    },
+    {
+     "answer": "Rhizomucor miehei",
+     "tier": "low",
+     "aliases": [
+      "Mucor miehei",
+      "Mucor",
+      "Rhizomucor"
+     ]
+    },
+    {
+     "answer": "Arthrobacter",
+     "tier": "low",
+     "aliases": [
+      "Arthrobacter luteus"
+     ]
+    },
+    {
+     "answer": "Bacteriophage lambda",
+     "tier": "low",
+     "aliases": [
+      "lambda",
+      "lambda phage",
+      "phage lambda"
+     ]
+    },
+    {
+     "answer": "Bacteriophage P1",
+     "tier": "low",
+     "aliases": [
+      "P1",
+      "P1 phage",
+      "phage P1"
+     ]
+    },
+    {
+     "answer": "Bacillus cereus",
+     "tier": "low",
+     "aliases": [
+      "B. cereus"
+     ]
+    },
+    {
+     "answer": "Mustard",
+     "tier": "low",
+     "aliases": [
+      "mustard seed",
+      "white mustard"
+     ]
+    },
+    {
+     "answer": "Achromobacter",
+     "tier": "low",
+     "aliases": [
+      "Achromobacter lyticus"
+     ]
+    },
+    {
+     "answer": "Torpedo ray",
+     "tier": "low",
+     "aliases": [
+      "Torpedo",
+      "electric ray",
+      "Torpedo californica"
+     ]
+    },
+    {
+     "answer": "Thermotoga",
+     "tier": "off",
+     "aliases": [
+      "Thermotoga maritima"
+     ]
+    },
+    {
+     "answer": "Sulfolobus",
+     "tier": "off",
+     "aliases": [
+      "Sulfolobus solfataricus"
+     ]
+    },
+    {
+     "answer": "Cardoon",
+     "tier": "off",
+     "aliases": [
+      "thistle",
+      "artichoke",
+      "Cynara cardunculus"
+     ]
+    },
+    {
+     "answer": "Thermus thermophilus",
+     "tier": "low",
+     "aliases": [
+      "T. thermophilus",
+      "Tth"
+     ]
+    },
+    {
+     "answer": "Pyrococcus sp. GB-D",
+     "tier": "low",
+     "aliases": [
+      "Deep Vent"
+     ]
     }
    ],
    "reject": [
@@ -7936,7 +9828,7 @@
   },
   {
    "id": "enzymes-17",
-   "text": "Name an enzyme that has itself been an FDA-approved drug (generic, brand or enzyme name; by the end of 2025)",
+   "text": "Name an enzyme that was FDA-approved as a drug by the end of 2025 (any name counts; so do inactive precursors)",
    "difficulty": "medium",
    "family": "enzyme-drugs",
    "note": "Streptokinase misses out on a technicality: it is not an enzyme at all, but a bacterial protein that switches on human plasminogen.",
@@ -7944,7 +9836,12 @@
     "openFDA Drugs@FDA and label data (queried by active ingredient), https://api.fda.gov/drug/drugsfda.json",
     "Hennigan and Lynch review of enzyme therapeutics, https://pmc.ncbi.nlm.nih.gov/articles/PMC8714691",
     "Wikipedia, Drotrecogin alfa, https://en.wikipedia.org/wiki/Drotrecogin_alfa",
-    "Wikipedia, Alglucerase, https://en.wikipedia.org/wiki/Alglucerase"
+    "Wikipedia, Alglucerase, https://en.wikipedia.org/wiki/Alglucerase",
+    "FDA, Coagulation factors, https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/coagulation-factors",
+    "openFDA Drugs@FDA, NDA012828 Travase (sutilains), https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22sutilains%22",
+    "FDA, Fractionated plasma products, https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/fractionated-plasma-products",
+    "Medical Letter issue 812, 1990, anistreplase recently approved by the FDA (search abstract), https://secure.medicalletter.org/TML-article-812a",
+    "Wikipedia, Anistreplase (what it is), https://en.wikipedia.org/wiki/Anistreplase"
    ],
    "answers": [
     {
@@ -8003,7 +9900,8 @@
       "Santyl",
       "collagenase clostridium histolyticum",
       "Qwo",
-      "bacterial collagenase"
+      "bacterial collagenase",
+      "collagenase ointment"
      ]
     },
     {
@@ -8030,7 +9928,10 @@
       "amylase",
       "Pancreaze",
       "Viokace",
-      "Pertzye"
+      "Pertzye",
+      "Ultresa",
+      "pancreatic enzyme",
+      "protease"
      ]
     },
     {
@@ -8054,7 +9955,8 @@
       "Vitrase",
       "Amphadase",
       "Hydase",
-      "PH20"
+      "PH20",
+      "Wydase"
      ]
     },
     {
@@ -8137,7 +10039,9 @@
       "Thrombin-JMI",
       "Evithrom",
       "topical thrombin",
-      "thrombin alfa"
+      "thrombin alfa",
+      "Tisseel",
+      "Evicel"
      ]
     },
     {
@@ -8154,7 +10058,12 @@
       "Daxxify",
       "botulinum neurotoxin",
       "incobotulinumtoxinA",
-      "rimabotulinumtoxinB"
+      "rimabotulinumtoxinB",
+      "Letybo",
+      "letibotulinumtoxinA",
+      "prabotulinumtoxinA",
+      "daxibotulinumtoxinA",
+      "botulinum"
      ]
     },
     {
@@ -8338,7 +10247,9 @@
       "drotrecogin alfa",
       "drotrecogin",
       "APC",
-      "protein C"
+      "protein C",
+      "Ceprotin",
+      "protein C concentrate"
      ]
     },
     {
@@ -8346,7 +10257,82 @@
      "tier": "off",
      "aliases": [
       "fibrinolysin",
-      "Elase"
+      "Elase",
+      "Elase-Chloromycetin"
+     ]
+    },
+    {
+     "answer": "Factor IX",
+     "tier": "mid",
+     "aliases": [
+      "BeneFIX",
+      "Alprolix",
+      "Idelvion",
+      "Rebinyn",
+      "Rixubis",
+      "Ixinity",
+      "AlphaNine",
+      "Mononine",
+      "factor 9",
+      "coagulation factor IX",
+      "nonacog alfa",
+      "FIX"
+     ]
+    },
+    {
+     "answer": "Factor X",
+     "tier": "low",
+     "aliases": [
+      "Coagadex",
+      "factor 10",
+      "coagulation factor X"
+     ]
+    },
+    {
+     "answer": "Factor XIII",
+     "tier": "low",
+     "aliases": [
+      "Corifact",
+      "Tretten",
+      "factor 13",
+      "coagulation factor XIII",
+      "catridecacog"
+     ]
+    },
+    {
+     "answer": "Plasminogen",
+     "tier": "low",
+     "aliases": [
+      "Ryplazim",
+      "plasminogen, human-tvmh"
+     ]
+    },
+    {
+     "answer": "Prothrombin complex concentrate",
+     "tier": "low",
+     "aliases": [
+      "Kcentra",
+      "prothrombin complex",
+      "PCC",
+      "Balfaxar",
+      "Profilnine",
+      "FEIBA",
+      "prothrombin"
+     ]
+    },
+    {
+     "answer": "Anistreplase",
+     "tier": "low",
+     "aliases": [
+      "Eminase",
+      "APSAC"
+     ]
+    },
+    {
+     "answer": "Sutilains",
+     "tier": "off",
+     "aliases": [
+      "Travase"
      ]
     }
    ],
@@ -8367,7 +10353,6 @@
     "ranpirnase",
     "lactase",
     "factor VIII",
-    "factor IX",
     "tividenofusp alfa",
     "Avlayah",
     "andexanet",
@@ -8377,12 +10362,18 @@
     "teprotumumab",
     "albumin",
     "pegfilgrastim",
-    "plasminogen",
     "antithrombin",
     "kinase",
     "elastase",
     "avalglutamase",
-    "superoxide dismutase"
+    "superoxide dismutase",
+    "factor V",
+    "factor XI",
+    "factor XII",
+    "factor VIIIa",
+    "Hympavzi",
+    "papain",
+    "pepsin"
    ]
   },
   {
@@ -8394,7 +10385,8 @@
    "sources": [
     "Wikipedia, Lysosomal storage disease, https://en.wikipedia.org/wiki/Lysosomal_storage_disease",
     "Wikipedia, Enzyme replacement therapy, https://en.wikipedia.org/wiki/Enzyme_replacement_therapy",
-    "General knowledge: enzyme defects of the mucopolysaccharidoses and sphingolipidoses, taught in medical biochemistry"
+    "General knowledge: enzyme defects of the mucopolysaccharidoses and sphingolipidoses, taught in medical biochemistry",
+    "Novel subtype of mucopolysaccharidosis caused by arylsulfatase K deficiency (MPS subtype X), https://pmc.ncbi.nlm.nih.gov/articles/PMC9554054"
    ],
    "answers": [
     {
@@ -8406,7 +10398,12 @@
       "Gaucher's",
       "GBA deficiency",
       "glucocerebrosidase deficiency",
-      "gauchers disease"
+      "gauchers disease",
+      "Gaucher type 1",
+      "Gaucher disease type 1",
+      "Gaucher type 2",
+      "Gaucher type 3",
+      "sphingolipidosis"
      ]
     },
     {
@@ -8420,7 +10417,8 @@
       "gangliosidosis",
       "hexosaminidase deficiency",
       "Tay Sachs disease",
-      "Tay-Sachs syndrome"
+      "Tay-Sachs syndrome",
+      "GM2"
      ]
     },
     {
@@ -8430,7 +10428,8 @@
       "Fabry",
       "Fabry's disease",
       "alpha-galactosidase A deficiency",
-      "Anderson-Fabry disease"
+      "Anderson-Fabry disease",
+      "Fabrys"
      ]
     },
     {
@@ -8444,7 +10443,8 @@
       "acid maltase deficiency",
       "GSD2",
       "GSD type II",
-      "glycogen storage disease II"
+      "glycogen storage disease II",
+      "glycogen storage disease type 2"
      ]
     },
     {
@@ -8459,7 +10459,9 @@
       "acid sphingomyelinase deficiency",
       "ASMD",
       "Niemann-Pick A",
-      "Niemann-Pick B"
+      "Niemann-Pick B",
+      "NPA",
+      "NPB"
      ]
     },
     {
@@ -8479,7 +10481,9 @@
       "mucopolysaccharidosis I",
       "MPS",
       "Scheie",
-      "MPS IH"
+      "MPS IH",
+      "Hurler-Scheie",
+      "Hurlers"
      ]
     },
     {
@@ -8504,7 +10508,8 @@
       "Krabbe",
       "globoid cell leukodystrophy",
       "Krabbe's disease",
-      "GALC deficiency"
+      "GALC deficiency",
+      "Krabbes"
      ]
     },
     {
@@ -8520,7 +10525,8 @@
      "tier": "mid",
      "aliases": [
       "Sandhoff",
-      "Sandhoff's disease"
+      "Sandhoff's disease",
+      "Sandhoffs"
      ]
     },
     {
@@ -8536,7 +10542,11 @@
       "MPS IIIB",
       "MPS IIIC",
       "MPS IIID",
-      "mucopolysaccharidosis III"
+      "mucopolysaccharidosis III",
+      "Sanfilippo A",
+      "Sanfilippo B",
+      "Sanfilippo C",
+      "Sanfilippo D"
      ]
     },
     {
@@ -8550,7 +10560,11 @@
       "pseudo-Hurler polydystrophy",
       "mucolipidosis III",
       "mucolipidosis type III",
-      "mucolipidosis"
+      "mucolipidosis",
+      "pseudo-Hurler",
+      "ML III",
+      "I cell",
+      "mucolipidosis type II alpha/beta"
      ]
     },
     {
@@ -8568,7 +10582,12 @@
       "Santavuori-Haltia disease",
       "CLN1",
       "CLN10 disease",
-      "Batten"
+      "Batten",
+      "CLN10",
+      "late infantile Batten",
+      "late infantile Batten disease",
+      "infantile Batten",
+      "infantile Batten disease"
      ]
     },
     {
@@ -8582,7 +10601,11 @@
       "MPS IVA",
       "MPS IVB",
       "Morquio disease",
-      "mucopolysaccharidosis IV"
+      "mucopolysaccharidosis IV",
+      "Morquio B",
+      "Morquio A",
+      "MPS4A",
+      "MPS4B"
      ]
     },
     {
@@ -8618,7 +10641,8 @@
       "LAL-D",
       "cholesteryl ester storage disease",
       "CESD",
-      "LAL deficiency"
+      "LAL deficiency",
+      "Wolmans"
      ]
     },
     {
@@ -8628,7 +10652,8 @@
       "Farber",
       "acid ceramidase deficiency",
       "Farber lipogranulomatosis",
-      "ceramidase deficiency"
+      "ceramidase deficiency",
+      "Farbers"
      ]
     },
     {
@@ -8678,7 +10703,8 @@
      "aliases": [
       "Kanzaki disease",
       "alpha-N-acetylgalactosaminidase deficiency",
-      "Schindler"
+      "Schindler",
+      "Kanzaki"
      ]
     },
     {
@@ -8717,7 +10743,18 @@
      "aliases": [
       "MPS IX",
       "hyaluronidase deficiency",
-      "mucopolysaccharidosis type IX"
+      "mucopolysaccharidosis type IX",
+      "Natowicz"
+     ]
+    },
+    {
+     "answer": "MPS X",
+     "tier": "off",
+     "aliases": [
+      "mucopolysaccharidosis type X",
+      "mucopolysaccharidosis type 10",
+      "arylsulfatase K deficiency",
+      "MPS 10"
      ]
     }
    ],
@@ -8743,7 +10780,15 @@
     "Cori disease",
     "Fanconi",
     "GSD I",
-    "Refsum disease"
+    "Refsum disease",
+    "glycogen storage disease",
+    "Canavan disease",
+    "adrenoleukodystrophy",
+    "Alexander disease",
+    "CLN3",
+    "CLN6",
+    "Wilson disease",
+    "sialic acid storage disease"
    ]
   },
   {
@@ -8768,7 +10813,11 @@
       "HIV-2",
       "AIDS virus",
       "retrovirus",
-      "lentivirus"
+      "lentivirus",
+      "human immunodeficiency",
+      "retroviridae",
+      "retroviruses",
+      "AIDS"
      ]
     },
     {
@@ -8782,7 +10831,8 @@
       "SARS2",
       "COVID virus",
       "coronaviruses",
-      "covid19"
+      "covid19",
+      "coronaviridae"
      ]
     },
     {
@@ -8810,7 +10860,9 @@
      "aliases": [
       "dengue",
       "DENV",
-      "flavivirus"
+      "flavivirus",
+      "flaviviridae",
+      "flaviviruses"
      ]
     },
     {
@@ -8834,7 +10886,9 @@
      "tier": "mid",
      "aliases": [
       "polio",
-      "picornavirus"
+      "picornavirus",
+      "picornaviridae",
+      "picornaviruses"
      ]
     },
     {
@@ -8844,7 +10898,10 @@
       "human rhinovirus",
       "common cold virus",
       "HRV",
-      "common cold"
+      "common cold",
+      "rhino",
+      "cold virus",
+      "cold"
      ]
     },
     {
@@ -8852,7 +10909,9 @@
      "tier": "mid",
      "aliases": [
       "West Nile",
-      "WNV"
+      "WNV",
+      "Kunjin virus",
+      "Kunjin"
      ]
     },
     {
@@ -8865,7 +10924,9 @@
       "HSV-2",
       "herpesvirus",
       "HSV1",
-      "herpes simplex"
+      "herpes simplex",
+      "herpesviridae",
+      "herpesviruses"
      ]
     },
     {
@@ -8882,7 +10943,10 @@
      "tier": "mid",
      "aliases": [
       "TEV",
-      "potyvirus"
+      "potyvirus",
+      "Tobacco etch",
+      "potyviridae",
+      "potyviruses"
      ]
     },
     {
@@ -8901,7 +10965,11 @@
       "Norwalk virus",
       "calicivirus",
       "noroviruses",
-      "stomach flu virus"
+      "stomach flu virus",
+      "Norwalk",
+      "caliciviridae",
+      "murine norovirus",
+      "caliciviruses"
      ]
     },
     {
@@ -8944,7 +11012,9 @@
       "HTLV",
       "human T-cell leukemia virus",
       "HTLV1",
-      "human T-lymphotropic virus"
+      "human T-lymphotropic virus",
+      "human T-cell leukemia",
+      "human T-lymphotropic"
      ]
     },
     {
@@ -8969,7 +11039,8 @@
      "aliases": [
       "TBEV",
       "Powassan virus",
-      "tick-borne encephalitis"
+      "tick-borne encephalitis",
+      "Powassan"
      ]
     },
     {
@@ -8989,7 +11060,10 @@
       "EV-A71",
       "EV-D68",
       "enterovirus D68",
-      "enterovirus A71"
+      "enterovirus A71",
+      "EV71",
+      "echovirus",
+      "enteroviruses"
      ]
     },
     {
@@ -8999,7 +11073,9 @@
       "coxsackie virus",
       "coxsackie",
       "coxsackievirus B3",
-      "hand foot and mouth disease virus"
+      "hand foot and mouth disease virus",
+      "hand foot and mouth disease",
+      "hand foot and mouth"
      ]
     },
     {
@@ -9024,7 +11100,10 @@
      "aliases": [
       "Sindbis",
       "Semliki Forest virus",
-      "alphavirus"
+      "alphavirus",
+      "Semliki Forest",
+      "togaviridae",
+      "alphaviruses"
      ]
     },
     {
@@ -9049,7 +11128,10 @@
       "smallpox",
       "variola",
       "variola virus",
-      "poxvirus"
+      "poxvirus",
+      "poxviridae",
+      "poxviruses",
+      "pox"
      ]
     },
     {
@@ -9067,21 +11149,25 @@
      "aliases": [
       "MLV",
       "MMLV",
-      "Moloney murine leukemia virus"
+      "Moloney murine leukemia virus",
+      "Murine leukemia",
+      "Moloney murine leukemia"
      ]
     },
     {
      "answer": "Simian immunodeficiency virus",
      "tier": "low",
      "aliases": [
-      "SIV"
+      "SIV",
+      "Simian immunodeficiency"
      ]
     },
     {
      "answer": "Feline immunodeficiency virus",
      "tier": "low",
      "aliases": [
-      "FIV"
+      "FIV",
+      "Feline immunodeficiency"
      ]
     },
     {
@@ -9089,7 +11175,9 @@
      "tier": "low",
      "aliases": [
       "Rous",
-      "avian sarcoma virus"
+      "avian sarcoma virus",
+      "Rous sarcoma",
+      "avian sarcoma"
      ]
     },
     {
@@ -9109,7 +11197,9 @@
      "tier": "low",
      "aliases": [
       "FIPV",
-      "feline coronavirus"
+      "feline coronavirus",
+      "Feline infectious peritonitis",
+      "FIP"
      ]
     },
     {
@@ -9119,14 +11209,19 @@
       "VEEV",
       "eastern equine encephalitis virus",
       "EEEV",
-      "western equine encephalitis virus"
+      "western equine encephalitis virus",
+      "Venezuelan equine encephalitis",
+      "eastern equine encephalitis",
+      "western equine encephalitis",
+      "equine encephalitis"
      ]
     },
     {
      "answer": "Encephalomyocarditis virus",
      "tier": "low",
      "aliases": [
-      "EMCV"
+      "EMCV",
+      "Encephalomyocarditis"
      ]
     },
     {
@@ -9136,7 +11231,10 @@
       "BVDV",
       "classical swine fever virus",
       "pestivirus",
-      "CSFV"
+      "CSFV",
+      "Bovine viral diarrhea",
+      "classical swine fever",
+      "bovine viral diarrhoea virus"
      ]
     },
     {
@@ -9167,18 +11265,24 @@
      "answer": "Mouse hepatitis virus",
      "tier": "low",
      "aliases": [
-      "MHV"
+      "MHV",
+      "Mouse hepatitis",
+      "murine hepatitis virus",
+      "murine hepatitis",
+      "murine coronavirus"
      ]
     },
     {
      "answer": "Sapovirus",
-     "tier": "low"
+     "tier": "low",
+     "aliases": []
     },
     {
      "answer": "Feline leukemia virus",
      "tier": "low",
      "aliases": [
-      "FeLV"
+      "FeLV",
+      "Feline leukemia"
      ]
     },
     {
@@ -9192,14 +11296,16 @@
      "answer": "Mouse mammary tumor virus",
      "tier": "low",
      "aliases": [
-      "MMTV"
+      "MMTV",
+      "Mouse mammary tumor"
      ]
     },
     {
      "answer": "Cauliflower mosaic virus",
      "tier": "low",
      "aliases": [
-      "CaMV"
+      "CaMV",
+      "Cauliflower mosaic"
      ]
     },
     {
@@ -9208,7 +11314,10 @@
      "aliases": [
       "human foamy virus",
       "simian foamy virus",
-      "spumavirus"
+      "spumavirus",
+      "Foamy",
+      "human foamy",
+      "simian foamy"
      ]
     },
     {
@@ -9216,7 +11325,8 @@
      "tier": "off",
      "aliases": [
       "ASFV",
-      "African swine fever"
+      "African swine fever",
+      "swine fever"
      ]
     },
     {
@@ -9225,7 +11335,9 @@
      "aliases": [
       "porcine reproductive and respiratory syndrome virus",
       "arterivirus",
-      "equine arteritis virus"
+      "equine arteritis virus",
+      "porcine reproductive and respiratory syndrome",
+      "equine arteritis"
      ]
     },
     {
@@ -9234,7 +11346,9 @@
      "aliases": [
       "CCHFV",
       "Crimean-Congo virus",
-      "CCHF"
+      "CCHF",
+      "Crimean-Congo hemorrhagic fever",
+      "Crimean-Congo"
      ]
     },
     {
@@ -9256,14 +11370,16 @@
       "phage",
       "HK97",
       "bacteriophage lambda",
-      "lambda phage"
+      "lambda phage",
+      "lambda"
      ]
     },
     {
      "answer": "Turnip mosaic virus",
      "tier": "off",
      "aliases": [
-      "TuMV"
+      "TuMV",
+      "Turnip mosaic"
      ]
     },
     {
@@ -9278,7 +11394,9 @@
      "tier": "off",
      "aliases": [
       "PPV",
-      "sharka virus"
+      "sharka virus",
+      "Plum pox",
+      "sharka"
      ]
     },
     {
@@ -9292,7 +11410,8 @@
      "answer": "HERV-K",
      "tier": "off",
      "aliases": [
-      "human endogenous retrovirus K"
+      "human endogenous retrovirus K",
+      "HERV"
      ]
     },
     {
@@ -9301,7 +11420,266 @@
      "aliases": [
       "PEDV",
       "transmissible gastroenteritis virus",
-      "TGEV"
+      "TGEV",
+      "Porcine epidemic diarrhea",
+      "transmissible gastroenteritis"
+     ]
+    },
+    {
+     "answer": "Tobacco vein mottling virus",
+     "tier": "low",
+     "aliases": [
+      "TVMV",
+      "tobacco vein mottling"
+     ]
+    },
+    {
+     "answer": "Avian myeloblastosis virus",
+     "tier": "low",
+     "aliases": [
+      "AMV",
+      "avian myeloblastosis"
+     ]
+    },
+    {
+     "answer": "Infectious bronchitis virus",
+     "tier": "low",
+     "aliases": [
+      "IBV",
+      "avian coronavirus"
+     ]
+    },
+    {
+     "answer": "Ross River virus",
+     "tier": "low",
+     "aliases": [
+      "Ross River"
+     ]
+    },
+    {
+     "answer": "O'nyong-nyong virus",
+     "tier": "low",
+     "aliases": [
+      "O'nyong nyong",
+      "ONNV"
+     ]
+    },
+    {
+     "answer": "Langat virus",
+     "tier": "low",
+     "aliases": [
+      "Langat"
+     ]
+    },
+    {
+     "answer": "Hepatitis G virus",
+     "tier": "low",
+     "aliases": [
+      "pegivirus",
+      "GB virus C",
+      "hepatitis G",
+      "HGV",
+      "HPgV"
+     ]
+    },
+    {
+     "answer": "Aichi virus",
+     "tier": "low",
+     "aliases": [
+      "Aichi",
+      "kobuvirus"
+     ]
+    },
+    {
+     "answer": "Theiler's virus",
+     "tier": "low",
+     "aliases": [
+      "TMEV",
+      "Theiler's murine encephalomyelitis virus",
+      "Theiler virus",
+      "cardiovirus"
+     ]
+    },
+    {
+     "answer": "St. Louis encephalitis virus",
+     "tier": "low",
+     "aliases": [
+      "SLEV",
+      "Saint Louis encephalitis",
+      "St. Louis encephalitis"
+     ]
+    },
+    {
+     "answer": "Murray Valley encephalitis virus",
+     "tier": "low",
+     "aliases": [
+      "MVEV",
+      "Murray Valley encephalitis"
+     ]
+    },
+    {
+     "answer": "Mayaro virus",
+     "tier": "low",
+     "aliases": [
+      "Mayaro"
+     ]
+    },
+    {
+     "answer": "Equine infectious anemia virus",
+     "tier": "low",
+     "aliases": [
+      "EIAV",
+      "equine infectious anemia"
+     ]
+    },
+    {
+     "answer": "Bovine leukemia virus",
+     "tier": "low",
+     "aliases": [
+      "BLV",
+      "bovine leukemia"
+     ]
+    },
+    {
+     "answer": "Pseudorabies virus",
+     "tier": "low",
+     "aliases": [
+      "PRV",
+      "pseudorabies"
+     ]
+    },
+    {
+     "answer": "Cowpea mosaic virus",
+     "tier": "low",
+     "aliases": [
+      "CPMV",
+      "cowpea mosaic"
+     ]
+    },
+    {
+     "answer": "Turnip yellow mosaic virus",
+     "tier": "low",
+     "aliases": [
+      "TYMV",
+      "turnip yellow mosaic"
+     ]
+    },
+    {
+     "answer": "Rabbit hemorrhagic disease virus",
+     "tier": "low",
+     "aliases": [
+      "RHDV",
+      "rabbit hemorrhagic disease"
+     ]
+    },
+    {
+     "answer": "Feline calicivirus",
+     "tier": "low",
+     "aliases": [
+      "FCV"
+     ]
+    },
+    {
+     "answer": "HTLV-2",
+     "tier": "low"
+    },
+    {
+     "answer": "Usutu virus",
+     "tier": "low",
+     "aliases": [
+      "Usutu"
+     ]
+    },
+    {
+     "answer": "Kyasanur Forest disease virus",
+     "tier": "low",
+     "aliases": [
+      "Kyasanur Forest disease",
+      "KFDV"
+     ]
+    },
+    {
+     "answer": "Omsk hemorrhagic fever virus",
+     "tier": "low",
+     "aliases": [
+      "Omsk hemorrhagic fever",
+      "OHFV"
+     ]
+    },
+    {
+     "answer": "Myxoma virus",
+     "tier": "low",
+     "aliases": [
+      "myxoma"
+     ]
+    },
+    {
+     "answer": "Visna-maedi virus",
+     "tier": "low",
+     "aliases": [
+      "visna",
+      "visna virus",
+      "maedi-visna virus",
+      "maedi visna"
+     ]
+    },
+    {
+     "answer": "Caprine arthritis encephalitis virus",
+     "tier": "low",
+     "aliases": [
+      "CAEV"
+     ]
+    },
+    {
+     "answer": "Jaagsiekte sheep retrovirus",
+     "tier": "low",
+     "aliases": [
+      "JSRV",
+      "jaagsiekte"
+     ]
+    },
+    {
+     "answer": "Koala retrovirus",
+     "tier": "low",
+     "aliases": [
+      "KoRV"
+     ]
+    },
+    {
+     "answer": "Camelpox virus",
+     "tier": "low",
+     "aliases": [
+      "camelpox"
+     ]
+    },
+    {
+     "answer": "Canine coronavirus",
+     "tier": "low",
+     "aliases": [
+      "CCoV"
+     ]
+    },
+    {
+     "answer": "Porcine deltacoronavirus",
+     "tier": "low",
+     "aliases": [
+      "PDCoV"
+     ]
+    },
+    {
+     "answer": "Potato leafroll virus",
+     "tier": "low",
+     "aliases": [
+      "PLRV",
+      "potato leafroll"
+     ]
+    },
+    {
+     "answer": "Grapevine fanleaf virus",
+     "tier": "low",
+     "aliases": [
+      "GFLV",
+      "grapevine fanleaf"
      ]
     }
    ],
@@ -9318,7 +11696,6 @@
     "Ebola",
     "hepatitis B virus HBV",
     "parvovirus B19",
-    "norwalk",
     "HDV",
     "HEV",
     "rotavirus",
@@ -9327,7 +11704,19 @@
     "parainfluenza virus",
     "parainfluenza",
     "mumps",
-    "respiratory syncytial virus"
+    "respiratory syncytial virus",
+    "influenza virus",
+    "influenza A",
+    "tobacco mosaic virus",
+    "TMV",
+    "cucumber mosaic virus",
+    "parvovirus",
+    "Ebola virus",
+    "hantavirus",
+    "Lassa virus",
+    "HPV16",
+    "bacteriophage T7",
+    "T7"
    ]
   },
   {
@@ -9337,7 +11726,8 @@
    "family": "catalytic-residues",
    "note": "Sulfatases make their own version: an enzyme converts a cysteine into formylglycine, which then attacks the sulfate.",
    "sources": [
-    "M-CSA, Mechanism and Catalytic Site Atlas, residue roles \"covalently attached\" and \"nucleophile\", https://www.ebi.ac.uk/thornton-srv/m-csa/api/residues/?format=json"
+    "M-CSA, Mechanism and Catalytic Site Atlas, residue roles \"covalently attached\" and \"nucleophile\", https://www.ebi.ac.uk/thornton-srv/m-csa/api/residues/?format=json",
+    "M-CSA entry 864, primary-amine oxidase (topaquinone is made from a tyrosine and forms a Schiff base with the amine), https://www.ebi.ac.uk/thornton-srv/m-csa/entry/864"
    ],
    "answers": [
     {
@@ -9431,7 +11821,8 @@
      "aliases": [
       "Pro",
       "P",
-      "L-Proline"
+      "L-Proline",
+      "N-terminal proline"
      ]
     },
     {
@@ -9441,6 +11832,28 @@
       "FGly",
       "C-alpha-formylglycine",
       "alpha-formylglycine"
+     ]
+    },
+    {
+     "answer": "Topaquinone",
+     "tier": "off",
+     "aliases": [
+      "TPQ",
+      "trihydroxyphenylalanine quinone"
+     ]
+    },
+    {
+     "answer": "Tryptophan tryptophylquinone",
+     "tier": "off",
+     "aliases": [
+      "TTQ"
+     ]
+    },
+    {
+     "answer": "Lysine tyrosylquinone",
+     "tier": "low",
+     "aliases": [
+      "LTQ"
      ]
     }
    ],
@@ -9464,7 +11877,14 @@
     "o-tyrosine",
     "m-tyrosine",
     "meta-tyrosine",
-    "allysine"
+    "allysine",
+    "glycine",
+    "alanine",
+    "asparagine",
+    "glutamine",
+    "arginine",
+    "methionine",
+    "pyruvate"
    ]
   },
   {
@@ -9515,9 +11935,8 @@
       "DNA topoisomerase I",
       "DNA topoisomerase",
       "topo I",
-      "TOP3A",
-      "TOP3B",
-      "DNA topoisomerase 1"
+      "DNA topoisomerase 1",
+      "TOP1MT"
      ]
     },
     {
@@ -9544,7 +11963,15 @@
       "ERp57",
       "protein disulphide isomerase",
       "PDIA4",
-      "PDIA6"
+      "PDIA6",
+      "PDIA2",
+      "PDIA5",
+      "TXNDC5",
+      "ERp46",
+      "TMX1",
+      "TMX3",
+      "ERp72",
+      "ERp5"
      ]
     },
     {
@@ -9561,7 +11988,20 @@
       "cyclophilin D",
       "PPIF",
       "proline isomerase",
-      "cyclophilin B"
+      "cyclophilin B",
+      "PPIB",
+      "PPIC",
+      "PPID",
+      "PPIE",
+      "PPIG",
+      "PPIH",
+      "cyclophilin C",
+      "cyclophilin 40",
+      "PPWD1",
+      "rotamase",
+      "CypA",
+      "CypB",
+      "CypD"
      ]
     },
     {
@@ -9570,10 +12010,7 @@
      "aliases": [
       "FKBP",
       "FKBP1A",
-      "FKBP5",
-      "FKBP51",
-      "FKBP52",
-      "FKBP4"
+      "FK506-binding protein"
      ]
     },
     {
@@ -9587,7 +12024,9 @@
       "PGAM",
       "PGAM1",
       "PGAM2",
-      "phosphoglyceromutase"
+      "phosphoglyceromutase",
+      "mutase",
+      "PGAM4"
      ]
     },
     {
@@ -9671,7 +12110,16 @@
       "TWNK",
       "MCM helicase",
       "MCM8",
-      "MCM9"
+      "MCM9",
+      "dsDNA helicase",
+      "HFM1",
+      "POLQ",
+      "HELQ",
+      "FBH1",
+      "IGHMBP2",
+      "ASCC3",
+      "RecQ",
+      "ChlR1"
      ]
     },
     {
@@ -9729,7 +12177,12 @@
       "DEAD-box RNA helicase",
       "DDX3",
       "senataxin",
-      "SETX"
+      "SETX",
+      "HELZ2",
+      "MOV10L1",
+      "DDX5",
+      "DDX21",
+      "DDX6"
      ]
     },
     {
@@ -9887,7 +12340,15 @@
       "PUS7",
       "PUS3",
       "TRUB1",
-      "PUS10"
+      "PUS10",
+      "TRUB2",
+      "PUSL1",
+      "PUS7L",
+      "RPUSD1",
+      "RPUSD2",
+      "RPUSD3",
+      "RPUSD4",
+      "PUS"
      ]
     },
     {
@@ -9900,7 +12361,9 @@
       "ECI2",
       "dodecenoyl-CoA isomerase",
       "ECH1",
-      "dienoyl-CoA isomerase"
+      "dienoyl-CoA isomerase",
+      "ECHS1",
+      "EHHADH"
      ]
     },
     {
@@ -9918,7 +12381,8 @@
       "GLCE",
       "glucuronyl C5-epimerase",
       "heparosan-glucuronate 5-epimerase",
-      "D-glucuronyl C5-epimerase"
+      "D-glucuronyl C5-epimerase",
+      "heparosan epimerase"
      ]
     },
     {
@@ -9986,7 +12450,9 @@
      "aliases": [
       "spastin",
       "SPAST",
-      "KATNA1"
+      "KATNA1",
+      "KATNAL1",
+      "KATNAL2"
      ]
     },
     {
@@ -10064,7 +12530,72 @@
      "tier": "off",
      "aliases": [
       "FAHD1",
-      "FAHD2A"
+      "FAHD2A",
+      "FAHD2B"
+     ]
+    },
+    {
+     "answer": "Topoisomerase III",
+     "tier": "low",
+     "aliases": [
+      "topoisomerase 3",
+      "topo III",
+      "TOP3",
+      "TOP3A",
+      "TOP3B",
+      "topoisomerase III alpha",
+      "topoisomerase III beta"
+     ]
+    },
+    {
+     "answer": "FKBP (other than FKBP12)",
+     "tier": "mid",
+     "aliases": [
+      "FKBP51",
+      "FKBP5",
+      "FKBP52",
+      "FKBP4",
+      "FKBP1B",
+      "FKBP2",
+      "FKBP3",
+      "FKBP7",
+      "FKBP8",
+      "FKBP9",
+      "FKBP10",
+      "FKBP11",
+      "FKBP14",
+      "FKBP12.6",
+      "FKBP13",
+      "FKBP25",
+      "FKBP38",
+      "FKBP65"
+     ]
+    },
+    {
+     "answer": "Parvulin 14",
+     "tier": "low",
+     "aliases": [
+      "PIN4",
+      "Par14",
+      "parvulin"
+     ]
+    },
+    {
+     "answer": "Ku70/Ku80",
+     "tier": "low",
+     "aliases": [
+      "Ku70",
+      "Ku80",
+      "XRCC6",
+      "XRCC5",
+      "Ku"
+     ]
+    },
+    {
+     "answer": "PTPA",
+     "tier": "low",
+     "aliases": [
+      "protein phosphatase 2A activator"
      ]
     }
    ],
@@ -10092,7 +12623,15 @@
     "mevalonate kinase",
     "FKBP52 ligand",
     "phosphoglucose mutarotase",
-    "squalene synthase"
+    "squalene synthase",
+    "glyoxalase",
+    "aconitase",
+    "p97",
+    "VCP",
+    "NSF",
+    "TRAP1",
+    "vitamin K epoxide reductase",
+    "GNE"
    ]
   },
   {
@@ -10119,7 +12658,9 @@
       "gelatinase B",
       "gelatinase",
       "92 kDa gelatinase",
-      "92 kDa type IV collagenase"
+      "92 kDa type IV collagenase",
+      "proMMP-9",
+      "neutrophil gelatinase"
      ]
     },
     {
@@ -10133,7 +12674,9 @@
       "MMP2",
       "gelatinase A",
       "72 kDa gelatinase",
-      "72 kDa type IV collagenase"
+      "72 kDa type IV collagenase",
+      "type IV collagenase",
+      "collagenase IV"
      ]
     },
     {
@@ -10148,7 +12691,8 @@
       "collagenase 1",
       "interstitial collagenase",
       "collagenase",
-      "fibroblast collagenase"
+      "fibroblast collagenase",
+      "tissue collagenase"
      ]
     },
     {
@@ -10215,7 +12759,8 @@
       "MT1-MMP",
       "membrane type 1 MMP",
       "MT-MMP",
-      "membrane-type MMP"
+      "membrane-type MMP",
+      "MT1"
      ]
     },
     {
@@ -10277,7 +12822,8 @@
       "matrix metallopeptidase 16",
       "matrix metalloprotease 16",
       "MMP16",
-      "MT3-MMP"
+      "MT3-MMP",
+      "MT3"
      ]
     },
     {
@@ -10289,7 +12835,8 @@
       "matrix metallopeptidase 17",
       "matrix metalloprotease 17",
       "MMP17",
-      "MT4-MMP"
+      "MT4-MMP",
+      "MT4"
      ]
     },
     {
@@ -10301,7 +12848,8 @@
       "matrix metallopeptidase 19",
       "matrix metalloprotease 19",
       "MMP19",
-      "RASI-1"
+      "RASI-1",
+      "RASI"
      ]
     },
     {
@@ -10415,7 +12963,13 @@
     "collagenase 4",
     "collagenase-4",
     "meprin",
-    "matriptase"
+    "matriptase",
+    "elastase",
+    "TIMP",
+    "TIMP-2",
+    "ADAM10",
+    "ADAMTS13",
+    "MMP-22"
    ]
   },
   {
@@ -10440,7 +12994,8 @@
       "retropepsin",
       "HIV-2 protease",
       "HIV",
-      "retroviral protease"
+      "retroviral protease",
+      "HIV aspartyl protease"
      ]
     },
     {
@@ -10467,7 +13022,8 @@
       "beta-secretase 1",
       "memapsin 2",
       "BACE-1",
-      "beta-site APP cleaving enzyme 1"
+      "beta-site APP cleaving enzyme 1",
+      "memapsin"
      ]
     },
     {
@@ -10567,7 +13123,8 @@
       "SPPL2B",
       "SPPL3",
       "signal peptide peptidase-like 2A",
-      "SPPL2"
+      "SPPL2",
+      "SPPL"
      ]
     },
     {
@@ -10626,7 +13183,9 @@
       "SAP",
       "Sap1",
       "secreted aspartyl protease",
-      "candidapepsin-2"
+      "candidapepsin-2",
+      "canditropsin",
+      "Sap3"
      ]
     },
     {
@@ -10649,7 +13208,8 @@
      "tier": "low",
      "aliases": [
       "Ty3 protease",
-      "retrotransposon protease"
+      "retrotransposon protease",
+      "Ty1"
      ]
     },
     {
@@ -10683,7 +13243,8 @@
      "aliases": [
       "DDI1",
       "Ddi1",
-      "DNA damage-inducible 1"
+      "DNA damage-inducible 1",
+      "Ddi"
      ]
     },
     {
@@ -10749,6 +13310,84 @@
      "aliases": [
       "PAG"
      ]
+    },
+    {
+     "answer": "Toxoplasma ASP5",
+     "tier": "low",
+     "aliases": [
+      "TgASP5",
+      "ASP5",
+      "toxoplasma aspartyl protease",
+      "ASP3",
+      "TgASP3"
+     ]
+    },
+    {
+     "answer": "HERV-K protease",
+     "tier": "low",
+     "aliases": [
+      "HERV-K",
+      "endogenous retrovirus K protease",
+      "HERV"
+     ]
+    },
+    {
+     "answer": "EIAV protease",
+     "tier": "low",
+     "aliases": [
+      "equine infectious anemia virus protease"
+     ]
+    },
+    {
+     "answer": "BLV protease",
+     "tier": "low",
+     "aliases": [
+      "bovine leukemia virus protease"
+     ]
+    },
+    {
+     "answer": "M-PMV protease",
+     "tier": "low",
+     "aliases": [
+      "Mason-Pfizer monkey virus protease"
+     ]
+    },
+    {
+     "answer": "Polyporopepsin",
+     "tier": "low"
+    },
+    {
+     "answer": "Thermopsin",
+     "tier": "off"
+    },
+    {
+     "answer": "Nothepsin",
+     "tier": "off"
+    },
+    {
+     "answer": "MMTV protease",
+     "tier": "low",
+     "aliases": [
+      "mouse mammary tumor virus protease"
+     ]
+    },
+    {
+     "answer": "FeLV protease",
+     "tier": "low",
+     "aliases": [
+      "feline leukemia virus protease"
+     ]
+    },
+    {
+     "answer": "Foamy virus protease",
+     "tier": "low"
+    },
+    {
+     "answer": "Preflagellin peptidase",
+     "tier": "off",
+     "aliases": [
+      "FlaK"
+     ]
     }
    ],
    "reject": [
@@ -10783,7 +13422,14 @@
     "pepsin inhibitor",
     "thermolysin",
     "3CL protease",
-    "HCV protease"
+    "HCV protease",
+    "omptin",
+    "kexin",
+    "eqolisin",
+    "scytalidoglutamic peptidase",
+    "signal peptidase",
+    "prorenin",
+    "furin"
    ]
   },
   {
@@ -10794,7 +13440,9 @@
    "note": "Serine hydrolases make up about 1% of the human proteome, which is why fluorophosphonate probes light up so many bands on a gel.",
    "sources": [
     "Wikipedia, Serine hydrolase, https://en.wikipedia.org/wiki/Serine_hydrolase",
-    "General knowledge: serine hydrolase families (lipases, esterases, thioesterases, beta-lactamases) as covered in activity-based protein profiling reviews"
+    "General knowledge: serine hydrolase families (lipases, esterases, thioesterases, beta-lactamases) as covered in activity-based protein profiling reviews",
+    "UniProt human reviewed entries with EC 3.1, https://rest.uniprot.org/uniprotkb/stream?query=(ec:3.1.*)+AND+(organism_id:9606)+AND+(reviewed:true)",
+    "All known tannases are serine esterases, review, https://pmc.ncbi.nlm.nih.gov/articles/PMC3175710"
    ],
    "answers": [
     {
@@ -10812,7 +13460,12 @@
       "pancreatic lipase",
       "PNLIP",
       "lipases",
-      "triacylglycerol lipase"
+      "triacylglycerol lipase",
+      "LipY",
+      "triglyceride lipase",
+      "Thermomyces lanuginosus lipase",
+      "Rhizomucor miehei lipase",
+      "PNLIPRP2"
      ]
     },
     {
@@ -10851,7 +13504,12 @@
       "SHV-1",
       "serine beta-lactamase",
       "cephalosporinase",
-      "lactamase"
+      "lactamase",
+      "ESBL",
+      "extended-spectrum beta-lactamase",
+      "class A beta-lactamase",
+      "NMC-A",
+      "OXA"
      ]
     },
     {
@@ -10875,7 +13533,10 @@
       "liver esterase",
       "pig liver esterase",
       "CES",
-      "PLE"
+      "PLE",
+      "CES3",
+      "CES5A",
+      "CES4A"
      ]
     },
     {
@@ -10948,7 +13609,8 @@
       "APT2",
       "LYPLA2",
       "acyl-protein thioesterase",
-      "lysophospholipase"
+      "lysophospholipase",
+      "depalmitoylase"
      ]
     },
     {
@@ -10983,7 +13645,12 @@
       "OLAH",
       "TesA",
       "acyl-CoA thioesterase",
-      "ACOT1"
+      "ACOT1",
+      "polyketide synthase thioesterase",
+      "PKS thioesterase",
+      "DEBS TE",
+      "ACOT2",
+      "ACOT4"
      ]
     },
     {
@@ -10999,7 +13666,8 @@
      "tier": "low",
      "aliases": [
       "ABHD17A",
-      "ABHD17B"
+      "ABHD17B",
+      "ABHD17C"
      ]
     },
     {
@@ -11105,7 +13773,8 @@
       "bile salt-stimulated lipase",
       "carboxyl ester lipase",
       "bile salt-activated lipase",
-      "sterol esterase"
+      "sterol esterase",
+      "bile salt lipase"
      ]
     },
     {
@@ -11151,7 +13820,8 @@
      "aliases": [
       "penicillin amidase",
       "penicillin G acylase",
-      "cephalosporin acylase"
+      "cephalosporin acylase",
+      "glutaryl-7-ACA acylase"
      ]
     },
     {
@@ -11196,7 +13866,10 @@
     },
     {
      "answer": "RBBP9",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "retinoblastoma binding protein 9"
+     ]
     },
     {
      "answer": "OVCA2",
@@ -11248,6 +13921,156 @@
     {
      "answer": "Acetylxylan esterase",
      "tier": "off"
+    },
+    {
+     "answer": "LYPLAL1",
+     "tier": "low",
+     "aliases": [
+      "lysophospholipase-like 1"
+     ]
+    },
+    {
+     "answer": "LCAT",
+     "tier": "low",
+     "aliases": [
+      "lecithin cholesterol acyltransferase"
+     ]
+    },
+    {
+     "answer": "Amidase",
+     "tier": "low"
+    },
+    {
+     "answer": "Tannase",
+     "tier": "low",
+     "aliases": [
+      "tannin acyl hydrolase"
+     ]
+    },
+    {
+     "answer": "Lysosomal phospholipase A2",
+     "tier": "low",
+     "aliases": [
+      "PLA2G15",
+      "LPLA2"
+     ]
+    },
+    {
+     "answer": "BPHL",
+     "tier": "low",
+     "aliases": [
+      "valacyclovirase",
+      "biphenyl hydrolase-like protein"
+     ]
+    },
+    {
+     "answer": "PNPLA family lipase (PNPLA4, 5, 7 or 8)",
+     "tier": "low",
+     "aliases": [
+      "PNPLA",
+      "PNPLA4",
+      "PNPLA5",
+      "PNPLA7",
+      "PNPLA8"
+     ]
+    },
+    {
+     "answer": "Lipase H, I, K, M or N",
+     "tier": "low",
+     "aliases": [
+      "LIPH",
+      "LIPI",
+      "LIPK",
+      "LIPM",
+      "LIPN"
+     ]
+    },
+    {
+     "answer": "ABHD14B",
+     "tier": "low"
+    },
+    {
+     "answer": "ABHD13",
+     "tier": "low"
+    },
+    {
+     "answer": "PAFAH2",
+     "tier": "low"
+    },
+    {
+     "answer": "LDAH",
+     "tier": "low"
+    },
+    {
+     "answer": "PLB1",
+     "tier": "low",
+     "aliases": [
+      "phospholipase B"
+     ]
+    },
+    {
+     "answer": "PGAP1",
+     "tier": "low"
+    },
+    {
+     "answer": "PREPL",
+     "tier": "off"
+    },
+    {
+     "answer": "IAH1",
+     "tier": "off"
+    },
+    {
+     "answer": "pNB esterase",
+     "tier": "off",
+     "aliases": [
+      "p-nitrobenzyl esterase",
+      "para-nitrobenzyl esterase"
+     ]
+    },
+    {
+     "answer": "Cephalosporin deacetylase",
+     "tier": "low",
+     "aliases": [
+      "cephalosporin C deacetylase",
+      "CE7 esterase"
+     ]
+    },
+    {
+     "answer": "Enterobactin esterase",
+     "tier": "low",
+     "aliases": [
+      "Fes",
+      "IroE"
+     ]
+    },
+    {
+     "answer": "FphF",
+     "tier": "low",
+     "aliases": [
+      "Fph",
+      "FphB"
+     ]
+    },
+    {
+     "answer": "PagL",
+     "tier": "low",
+     "aliases": [
+      "lipid A deacylase"
+     ]
+    },
+    {
+     "answer": "Chlorophyllase",
+     "tier": "low"
+    },
+    {
+     "answer": "MhpC",
+     "tier": "off",
+     "aliases": [
+      "C-C hydrolase",
+      "meta-cleavage product hydrolase",
+      "BphD"
+     ]
     }
    ],
    "reject": [
@@ -11279,7 +14102,14 @@
     "FAAH inhibitor",
     "lipoate",
     "lactate",
-    "lipin"
+    "lipin",
+    "sPLA2",
+    "secretory phospholipase A2",
+    "PLA2G2A",
+    "arylsulfatase",
+    "arylesterase",
+    "subtilisin",
+    "pectin methylesterase"
    ]
   },
   {
@@ -11304,7 +14134,22 @@
       "CAII",
       "CA9",
       "carbonic anhydrase IX",
-      "CAIX"
+      "CAIX",
+      "CA1",
+      "CA3",
+      "CA4",
+      "CA5A",
+      "CA5B",
+      "CA6",
+      "CA7",
+      "CA12",
+      "CA13",
+      "CA14",
+      "carbonic anhydrase I",
+      "carbonic anhydrase XII",
+      "carbonic anhydrase 2",
+      "carbonic anhydrase 9",
+      "carbonic anhydrase 12"
      ]
     },
     {
@@ -11318,7 +14163,8 @@
       "aldolase B",
       "FBA",
       "fructose 1,6-bisphosphate aldolase",
-      "aldolase C"
+      "aldolase C",
+      "ALDOC"
      ]
     },
     {
@@ -11330,7 +14176,11 @@
       "ENO2",
       "phosphopyruvate hydratase",
       "neuron-specific enolase",
-      "enolase 1"
+      "enolase 1",
+      "ENO3",
+      "ENO4",
+      "enolase 2",
+      "enolase 3"
      ]
     },
     {
@@ -11348,7 +14198,9 @@
       "ACO2",
       "aconitate hydratase",
       "ACO1",
-      "IRP1"
+      "IRP1",
+      "iron regulatory protein",
+      "iron regulatory protein 1"
      ]
     },
     {
@@ -11361,7 +14213,18 @@
       "ADCY5",
       "ADCY1",
       "adenyl cyclase",
-      "soluble adenylyl cyclase"
+      "soluble adenylyl cyclase",
+      "ADCY2",
+      "ADCY3",
+      "ADCY4",
+      "ADCY6",
+      "ADCY7",
+      "ADCY8",
+      "ADCY9",
+      "ADCY10",
+      "AC5",
+      "AC6",
+      "sAC"
      ]
     },
     {
@@ -11418,7 +14281,13 @@
       "NPR1",
       "NPR-A",
       "GC-C",
-      "GUCY1A1"
+      "GUCY1A1",
+      "NPR2",
+      "NPR-B",
+      "GUCY1B1",
+      "GUCY2D",
+      "GUCY2F",
+      "GUCY1A2"
      ]
     },
     {
@@ -11459,7 +14328,8 @@
      "aliases": [
       "HMGCL",
       "hydroxymethylglutaryl-CoA lyase",
-      "3-hydroxy-3-methylglutaryl-CoA lyase"
+      "3-hydroxy-3-methylglutaryl-CoA lyase",
+      "HMGCLL1"
      ]
     },
     {
@@ -11505,7 +14375,9 @@
       "crotonase",
       "trifunctional protein",
       "HADHA",
-      "EHHADH"
+      "EHHADH",
+      "HSD17B4",
+      "D-bifunctional protein"
      ]
     },
     {
@@ -11588,7 +14460,8 @@
       "MVD",
       "diphosphomevalonate decarboxylase",
       "mevalonate pyrophosphate decarboxylase",
-      "MDD"
+      "MDD",
+      "mevalonate decarboxylase"
      ]
     },
     {
@@ -11686,7 +14559,8 @@
      "answer": "2-hydroxyacyl-CoA lyase",
      "tier": "low",
      "aliases": [
-      "HACL1"
+      "HACL1",
+      "HACL2"
      ]
     },
     {
@@ -11703,7 +14577,8 @@
      "answer": "4-hydroxy-2-oxoglutarate aldolase",
      "tier": "low",
      "aliases": [
-      "HOGA1"
+      "HOGA1",
+      "2-keto-4-hydroxyglutarate aldolase"
      ]
     },
     {
@@ -11766,12 +14641,16 @@
      "tier": "low",
      "aliases": [
       "pterin-4a-carbinolamine dehydratase",
-      "pterin carbinolamine dehydratase"
+      "pterin carbinolamine dehydratase",
+      "PCBD2"
      ]
     },
     {
      "answer": "MOCS1",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "cyclic pyranopterin monophosphate synthase"
+     ]
     },
     {
      "answer": "Gamma-glutamylcyclotransferase",
@@ -11800,7 +14679,10 @@
       "HACD1",
       "HACD2",
       "HACD3",
-      "very-long-chain 3-hydroxyacyl-CoA dehydratase"
+      "very-long-chain 3-hydroxyacyl-CoA dehydratase",
+      "HACD",
+      "HACD4",
+      "hydroxyacid dehydratase"
      ]
     },
     {
@@ -11823,7 +14705,9 @@
       "RNase",
       "RNASE2",
       "RNase T2",
-      "RNASET2"
+      "RNASET2",
+      "EDN",
+      "eosinophil-derived neurotoxin"
      ]
     },
     {
@@ -11845,7 +14729,8 @@
       "NEIL1",
       "8-oxoguanine glycosylase",
       "NEIL2",
-      "NEIL3"
+      "NEIL3",
+      "NTH1"
      ]
     },
     {
@@ -11891,7 +14776,10 @@
     },
     {
      "answer": "TYW1",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "TYW1B"
+     ]
     },
     {
      "answer": "FMN cyclase",
@@ -11900,6 +14788,144 @@
       "TKFC",
       "triokinase"
      ]
+    },
+    {
+     "answer": "Formimidoyltransferase-cyclodeaminase",
+     "tier": "low",
+     "aliases": [
+      "FTCD",
+      "formiminotransferase cyclodeaminase"
+     ]
+    },
+    {
+     "answer": "Cysteine-S-conjugate beta-lyase",
+     "tier": "low",
+     "aliases": [
+      "KYAT1",
+      "KYAT3",
+      "CCBL1",
+      "kynurenine aminotransferase"
+     ]
+    },
+    {
+     "answer": "Ethylmalonyl-CoA decarboxylase",
+     "tier": "low",
+     "aliases": [
+      "ECHDC1"
+     ]
+    },
+    {
+     "answer": "Oxaloacetate decarboxylase",
+     "tier": "low",
+     "aliases": [
+      "FAHD1"
+     ]
+    },
+    {
+     "answer": "NAD(P)HX dehydratase",
+     "tier": "low",
+     "aliases": [
+      "NAXD",
+      "NAD(P)H-hydrate dehydratase"
+     ]
+    },
+    {
+     "answer": "Ku70/Ku80",
+     "tier": "low",
+     "aliases": [
+      "Ku70",
+      "Ku80",
+      "Ku",
+      "XRCC5",
+      "XRCC6"
+     ]
+    },
+    {
+     "answer": "dTDP-glucose 4,6-dehydratase",
+     "tier": "low",
+     "aliases": [
+      "TGDS",
+      "TDP-glucose 4,6-dehydratase"
+     ]
+    },
+    {
+     "answer": "DNA polymerase lambda",
+     "tier": "low",
+     "aliases": [
+      "POLL",
+      "Pol lambda"
+     ]
+    },
+    {
+     "answer": "DNA polymerase gamma",
+     "tier": "low",
+     "aliases": [
+      "POLG",
+      "Pol gamma"
+     ]
+    },
+    {
+     "answer": "Methylthioribulose-1-phosphate dehydratase",
+     "tier": "low",
+     "aliases": [
+      "APIP"
+     ]
+    },
+    {
+     "answer": "Phosphohydroxylysine phospho-lyase",
+     "tier": "low",
+     "aliases": [
+      "PHYKPL",
+      "5-phosphohydroxy-L-lysine phospho-lyase"
+     ]
+    },
+    {
+     "answer": "MGST2",
+     "tier": "low"
+    },
+    {
+     "answer": "MGST3",
+     "tier": "low"
+    },
+    {
+     "answer": "COQ4",
+     "tier": "low"
+    },
+    {
+     "answer": "L-fuconate dehydratase",
+     "tier": "low",
+     "aliases": [
+      "ENOSF1"
+     ]
+    },
+    {
+     "answer": "Hydroxyproline dehydratase",
+     "tier": "low",
+     "aliases": [
+      "L3HYPDH"
+     ]
+    },
+    {
+     "answer": "D-glutamate cyclase",
+     "tier": "low",
+     "aliases": [
+      "DGLUCY"
+     ]
+    },
+    {
+     "answer": "Crotonyl-CoA hydratase",
+     "tier": "low",
+     "aliases": [
+      "CDYL"
+     ]
+    },
+    {
+     "answer": "ALKBH1",
+     "tier": "off"
+    },
+    {
+     "answer": "RPS3",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -11952,7 +14978,16 @@
     "phospholipase C",
     "threonine synthase",
     "ketolase",
-    "carbonic acid"
+    "carbonic acid",
+    "cGAS",
+    "AP endonuclease",
+    "APE1",
+    "kynureninase",
+    "glycine decarboxylase",
+    "Dicer",
+    "lysyl oxidase",
+    "threonine aldolase",
+    "arginine decarboxylase"
    ]
   },
   {
@@ -12011,7 +15046,9 @@
       "N-glycosidic",
       "O-glycosidic",
       "3.2",
-      "glycosidic bonds"
+      "glycosidic bonds",
+      "nucleoside",
+      "N-glycosyl"
      ]
     },
     {
@@ -12028,7 +15065,10 @@
       "phosphoric anhydride",
       "anhydride bond",
       "3.6",
-      "triphosphate"
+      "triphosphate",
+      "acyl phosphate",
+      "ATP phosphoanhydride",
+      "high energy phosphate"
      ]
     },
     {
@@ -12050,7 +15090,11 @@
       "carbon-nitrogen bond",
       "nonpeptide amide",
       "nitrogen-carbon",
-      "3.5"
+      "3.5",
+      "beta-lactam",
+      "carbamate",
+      "guanidino",
+      "guanidine"
      ]
     },
     {
@@ -12062,7 +15106,8 @@
       "epoxide",
       "ethers",
       "ether linkage",
-      "3.3"
+      "3.3",
+      "enol ether"
      ]
     },
     {
@@ -12073,7 +15118,8 @@
       "C-C bond",
       "carbon-carbon bond",
       "CC",
-      "3.7"
+      "3.7",
+      "ketone"
      ]
     },
     {
@@ -12094,12 +15140,18 @@
       "C-Br",
       "carbon-halogen bond",
       "halogen",
-      "3.8"
+      "3.8",
+      "C-halogen",
+      "C-Cl bond",
+      "C-F bond",
+      "C-Br bond",
+      "C-I",
+      "C-X bond"
      ]
     },
     {
      "answer": "Sulfur-sulfur",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "disulfide",
       "S-S",
@@ -12181,7 +15233,10 @@
     "sulfur-oxygen",
     "C-H",
     "C-O",
-    "oxygen-oxygen"
+    "oxygen-oxygen",
+    "imine",
+    "sulfur-phosphorus",
+    "phosphorus-oxygen"
    ]
   },
   {
@@ -12205,7 +15260,9 @@
       "HEWL",
       "T4 lysozyme",
       "egg white lysozyme",
-      "lysozyme C"
+      "lysozyme C",
+      "phage lysozyme",
+      "bacteriophage T4 lysozyme"
      ]
     },
     {
@@ -12214,7 +15271,8 @@
      "aliases": [
       "alpha-chymotrypsin",
       "chymotrypsinogen",
-      "gamma-chymotrypsin"
+      "gamma-chymotrypsin",
+      "chymotrypsin A"
      ]
     },
     {
@@ -12265,7 +15323,9 @@
      "answer": "Lactate dehydrogenase",
      "tier": "mid",
      "aliases": [
-      "LDH"
+      "LDH",
+      "dogfish lactate dehydrogenase",
+      "dogfish LDH"
      ]
     },
     {
@@ -12273,7 +15333,8 @@
      "tier": "mid",
      "aliases": [
       "porcine pancreatic elastase",
-      "pancreatic elastase"
+      "pancreatic elastase",
+      "tosyl-elastase"
      ]
     },
     {
@@ -12308,7 +15369,8 @@
      "tier": "mid",
      "aliases": [
       "yeast hexokinase",
-      "hexokinase B"
+      "hexokinase B",
+      "yeast hexokinase B"
      ]
     },
     {
@@ -12365,7 +15427,8 @@
      "answer": "Phosphoglycerate kinase",
      "tier": "low",
      "aliases": [
-      "PGK"
+      "PGK",
+      "yeast PGK"
      ]
     },
     {
@@ -12418,7 +15481,9 @@
      "tier": "low",
      "aliases": [
       "Rhizopus pepsin",
-      "Rhizopus acid protease"
+      "Rhizopus acid protease",
+      "acid protease",
+      "acid proteinase"
      ]
     },
     {
@@ -12466,7 +15531,11 @@
       "Streptomyces griseus protease B",
       "SGPB",
       "protease B",
-      "Streptogrisin"
+      "Streptogrisin",
+      "streptogrisin A",
+      "streptogrisin B",
+      "proteinase A",
+      "proteinase B"
      ]
     }
    ],
@@ -12506,7 +15575,20 @@
     "isocitrate dehydrogenase",
     "phosphoglycerate dehydrogenase",
     "guanylate kinase",
-    "bromelain"
+    "bromelain",
+    "glycogen phosphorylase",
+    "dihydrofolate reductase",
+    "DHFR",
+    "alkaline phosphatase",
+    "glutathione reductase",
+    "pyruvate kinase",
+    "proteinase K",
+    "carboxypeptidase C",
+    "flavodoxin",
+    "proteinase",
+    "protease",
+    "cytochrome c oxidase",
+    "aspartate aminotransferase"
    ]
   },
   {
@@ -12520,7 +15602,8 @@
     "Wikipedia, Enzyme, https://en.wikipedia.org/wiki/Enzyme",
     "Wikipedia, Raphael Dubois (luciferase, 1887), https://en.wikipedia.org/wiki/Rapha%C3%ABl_Dubois",
     "Wikipedia, Enteropeptidase (1899), https://en.wikipedia.org/wiki/Enteropeptidase",
-    "Wikipedia, Catalase (activity noticed in 1818), https://en.wikipedia.org/wiki/Catalase"
+    "Wikipedia, Catalase (activity noticed in 1818), https://en.wikipedia.org/wiki/Catalase",
+    "Wikipedia, Tannase (Van Tieghem, 1867; read as a search abstract), https://www.wikipedia.org/wiki/Tannase"
    ],
    "answers": [
     {
@@ -12535,7 +15618,12 @@
       "ptyalin",
       "alpha-amylase",
       "salivary amylase",
-      "malt diastase"
+      "malt diastase",
+      "pancreatic amylase",
+      "pancreatic diastase",
+      "amylopsin",
+      "salivary diastase",
+      "animal diastase"
      ]
     },
     {
@@ -12564,7 +15652,8 @@
      "tier": "high",
      "aliases": [
       "steapsin",
-      "pancreatic lipase"
+      "pancreatic lipase",
+      "pialyn"
      ]
     },
     {
@@ -12573,7 +15662,10 @@
     },
     {
      "answer": "Lactase",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "beta-galactosidase"
+     ]
     },
     {
      "answer": "Papain",
@@ -12592,7 +15684,8 @@
      "aliases": [
       "rennet",
       "rennin",
-      "lab ferment"
+      "lab ferment",
+      "lab"
      ]
     },
     {
@@ -12608,7 +15701,8 @@
      "tier": "mid",
      "aliases": [
       "glucase",
-      "alpha-glucosidase"
+      "alpha-glucosidase",
+      "glycase"
      ]
     },
     {
@@ -12641,7 +15735,8 @@
       "beta-glucosidase",
       "synaptase",
       "amygdalase",
-      "amygdalin hydrolase"
+      "amygdalin hydrolase",
+      "glucosidase"
      ]
     },
     {
@@ -12678,7 +15773,8 @@
      "tier": "low",
      "aliases": [
       "oxydase",
-      "oxidases"
+      "oxidases",
+      "oenoxydase"
      ]
     },
     {
@@ -12725,6 +15821,49 @@
     {
      "answer": "Melizitase",
      "tier": "off"
+    },
+    {
+     "answer": "Fig protease (cradina)",
+     "tier": "low",
+     "aliases": [
+      "cradina",
+      "ficin",
+      "ficain",
+      "fig enzyme"
+     ]
+    },
+    {
+     "answer": "Tannase",
+     "tier": "low",
+     "aliases": [
+      "tannin acyl hydrolase"
+     ]
+    },
+    {
+     "answer": "Betulase",
+     "tier": "low",
+     "aliases": [
+      "gaultherase"
+     ]
+    },
+    {
+     "answer": "Casease",
+     "tier": "low"
+    },
+    {
+     "answer": "Histozyme",
+     "tier": "low",
+     "aliases": [
+      "histozym"
+     ]
+    },
+    {
+     "answer": "Caroubinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Dextrinase",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -12745,7 +15884,14 @@
     "trypan",
     "phosphatase",
     "arginase",
-    "pectinate"
+    "pectinate",
+    "ribonuclease",
+    "alcohol dehydrogenase",
+    "nuclease",
+    "erepsin",
+    "plasmin",
+    "cytochrome oxidase",
+    "xanthine oxidase"
    ]
   },
   {
@@ -12758,7 +15904,8 @@
     "Expasy ENZYME database, https://ftp.expasy.org/databases/enzyme/enzyme.dat",
     "UniProt reviewed entries with EC 7, https://rest.uniprot.org/uniprotkb/stream?query=(ec:7.*)+AND+(reviewed:true)",
     "Wikipedia, Translocase, https://en.wikipedia.org/wiki/Translocase",
-    "Wikipedia, Enzyme Commission number, https://en.wikipedia.org/wiki/Enzyme_Commission_number"
+    "Wikipedia, Enzyme Commission number, https://en.wikipedia.org/wiki/Enzyme_Commission_number",
+    "UniProt, human ABCC1, ABCC2, ABCC4 and ABCA4 (catalytic activities: cyclic nucleotides, folate, prostaglandins, leukotrienes, S1P, retinylidene-PE), https://rest.uniprot.org/uniprotkb/stream?query=(accession:O15439+OR+accession:Q92887+OR+accession:P78363+OR+accession:P33527)"
    ],
    "answers": [
     {
@@ -12816,7 +15963,9 @@
       "lipid",
       "PS",
       "phosphatidylethanolamine",
-      "sphingomyelin"
+      "sphingomyelin",
+      "lysophospholipid",
+      "phosphatidylinositol"
      ]
     },
     {
@@ -12834,7 +15983,22 @@
       "vinblastine",
       "antibiotics",
       "toxins",
-      "small molecules"
+      "small molecules",
+      "antibiotic",
+      "quinine",
+      "quinidine",
+      "vincristine",
+      "colchicine",
+      "digoxin",
+      "daunorubicin",
+      "tetracycline",
+      "erythromycin",
+      "methotrexate",
+      "imatinib",
+      "bacitracin",
+      "toxin",
+      "taxol",
+      "bleomycin"
      ]
     },
     {
@@ -12844,7 +16008,8 @@
       "Cu+",
       "copper ion",
       "Cu",
-      "Cu2+"
+      "Cu2+",
+      "cuprous"
      ]
     },
     {
@@ -12855,7 +16020,10 @@
       "ferric iron",
       "Fe",
       "iron ion",
-      "Fe2+"
+      "Fe2+",
+      "ferric",
+      "ferrous",
+      "ferrous iron"
      ]
     },
     {
@@ -12867,7 +16035,14 @@
       "polypeptides",
       "preprotein",
       "toxin protein",
-      "hemolysin"
+      "hemolysin",
+      "bacteriocin",
+      "colicin",
+      "microcin",
+      "mitochondrial precursor proteins",
+      "signal peptide",
+      "unfolded protein",
+      "bacteriocins"
      ]
     },
     {
@@ -12880,7 +16055,8 @@
       "antigen peptide",
       "antigenic peptides",
       "antigens",
-      "oligopeptides"
+      "oligopeptides",
+      "MHC peptides"
      ]
     },
     {
@@ -12913,7 +16089,17 @@
       "cystine",
       "arginine",
       "glutamine",
-      "glutamate"
+      "glutamate",
+      "lysine",
+      "alanine",
+      "cysteine",
+      "isoleucine",
+      "valine",
+      "aspartate",
+      "glutamic acid",
+      "aspartic acid",
+      "ornithine",
+      "asparagine"
      ]
     },
     {
@@ -13022,7 +16208,10 @@
       "sugar",
       "sugars",
       "carbohydrate",
-      "oligosaccharides"
+      "oligosaccharides",
+      "raffinose",
+      "melibiose",
+      "polysaccharides"
      ]
     },
     {
@@ -13045,7 +16234,8 @@
      "answer": "Heme",
      "tier": "low",
      "aliases": [
-      "haem"
+      "haem",
+      "hemin"
      ]
     },
     {
@@ -13054,7 +16244,9 @@
      "aliases": [
       "cobalamin",
       "B12",
-      "vitamin B-12"
+      "vitamin B-12",
+      "vitamins",
+      "vitamin"
      ]
     },
     {
@@ -13101,7 +16293,10 @@
       "cholesterol",
       "steroid",
       "sterols",
-      "sterol"
+      "sterol",
+      "estrogen",
+      "estradiol glucuronide",
+      "estrone sulfate"
      ]
     },
     {
@@ -13112,7 +16307,9 @@
       "siderophores",
       "ferrichrome",
       "ferric enterobactin",
-      "ferric citrate"
+      "ferric citrate",
+      "iron siderophore",
+      "ferric hydroxamate"
      ]
     },
     {
@@ -13162,7 +16359,7 @@
     },
     {
      "answer": "Glucose",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "D-glucose"
      ]
@@ -13203,7 +16400,8 @@
      "answer": "Riboflavin",
      "tier": "low",
      "aliases": [
-      "vitamin B2"
+      "vitamin B2",
+      "flavin"
      ]
     },
     {
@@ -13241,7 +16439,9 @@
      "aliases": [
       "glycolipid",
       "ceramide",
-      "glycolipids"
+      "glycolipids",
+      "sphingolipid",
+      "sphingolipids"
      ]
     },
     {
@@ -13313,6 +16513,79 @@
       "sulfonate",
       "aliphatic sulfonate"
      ]
+    },
+    {
+     "answer": "Galactofuranose",
+     "tier": "low",
+     "aliases": [
+      "D-galactofuranose"
+     ]
+    },
+    {
+     "answer": "Retinal",
+     "tier": "low",
+     "aliases": [
+      "retinaldehyde",
+      "N-retinylidene-phosphatidylethanolamine"
+     ]
+    },
+    {
+     "answer": "Urate",
+     "tier": "low",
+     "aliases": [
+      "uric acid"
+     ]
+    },
+    {
+     "answer": "Cyclic nucleotides",
+     "tier": "low",
+     "aliases": [
+      "cyclic AMP",
+      "cAMP",
+      "cGMP",
+      "cyclic GMP",
+      "cGAMP",
+      "nucleotides"
+     ]
+    },
+    {
+     "answer": "Folate",
+     "tier": "low",
+     "aliases": [
+      "folic acid"
+     ]
+    },
+    {
+     "answer": "Prostaglandin",
+     "tier": "low",
+     "aliases": [
+      "prostaglandins",
+      "prostaglandin E2",
+      "PGE2"
+     ]
+    },
+    {
+     "answer": "Leukotriene",
+     "tier": "low",
+     "aliases": [
+      "leukotrienes",
+      "leukotriene B4",
+      "LTB4"
+     ]
+    },
+    {
+     "answer": "Sphingosine-1-phosphate",
+     "tier": "low",
+     "aliases": [
+      "S1P"
+     ]
+    },
+    {
+     "answer": "Bilirubin glucuronide",
+     "tier": "low",
+     "aliases": [
+      "bilirubin"
+     ]
     }
    ],
    "reject": [
@@ -13330,7 +16603,22 @@
     "oxygen",
     "lithium",
     "cobalamide",
-    "cyanide"
+    "cyanide",
+    "chloride",
+    "iodide",
+    "ATP",
+    "ADP",
+    "DNA",
+    "electron",
+    "lactose",
+    "sucrose",
+    "cellobiose",
+    "mannose",
+    "mannitol",
+    "mercury",
+    "rubidium",
+    "urea",
+    "carbon dioxide"
    ]
   }
  ]

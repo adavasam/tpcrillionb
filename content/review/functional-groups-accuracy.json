@@ -1,0 +1,382 @@
+{
+ "changes": [
+  {
+   "id": "functional-groups-16",
+   "what": "Removed machine-made plurals such as CO2Mes, OTfs, COCls, ketos and azidos here and in prompts 01, 15, 24, 27 and 29",
+   "why": "They are not real terms, and CO2Mes reads as a mesityl ester",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-01",
+   "what": "Split Semicarbazide from Semicarbazone (was an alias)",
+   "why": "Semicarbazide is the reagent, not the hydrazone-type product",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-01",
+   "what": "Split Glyoxylate from Glyoxal (was an alias)",
+   "why": "Glyoxylate is an acid or ester, glyoxal is a dialdehyde",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-01",
+   "what": "Split Methacrylate from Acrylate (was an alias)",
+   "why": "Methacrylate is a different group from acrylate",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-03",
+   "what": "Removed alias(es) ketopiperazine from Piperazinone",
+   "why": "Does not start with P",
+   "source": "General knowledge: spelling"
+  },
+  {
+   "id": "functional-groups-03",
+   "what": "Removed alias(es) diketopiperazine ring from Piperazinedione",
+   "why": "Does not start with P",
+   "source": "General knowledge: spelling"
+  },
+  {
+   "id": "functional-groups-03",
+   "what": "Split Pyrazolidinedione from Pyrazolidinone (was an alias)",
+   "why": "The dione (phenylbutazone core) is a different ring from the mono-ketone",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-03",
+   "what": "Rewrote the note",
+   "why": "He examined the oil in 1849 but isolated pure pyridine two years later",
+   "source": "https://en.wikipedia.org/wiki/Pyridine"
+  },
+  {
+   "id": "functional-groups-04",
+   "what": "Split 1-Butenyl from Homoallyl (was an alias)",
+   "why": "1-Butenyl has the double bond at the attachment carbon; homoallyl is 3-butenyl",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-04",
+   "what": "Split Trimethylene from Propylene (was an alias)",
+   "why": "Propylene is propane-1,2-diyl; trimethylene is the 1,3 isomer",
+   "source": "https://iupac.qmul.ac.uk/BlueBook/P3.html"
+  },
+  {
+   "id": "functional-groups-04",
+   "what": "Split 1-Butynyl from Butynyl (was an alias)",
+   "why": "1-Butynyl and 2-butynyl are different substituents",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-04",
+   "what": "Split Methylidyne from Methine (was an alias)",
+   "why": "Methine is =CH-, methylidyne is the triply bonded CH group",
+   "source": "https://iupac.qmul.ac.uk/BlueBook/P3.html"
+  },
+  {
+   "id": "functional-groups-06",
+   "what": "Split phenylmagnesium chloride and iodide from the bromide",
+   "why": "Different compounds, each correct on its own",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-06",
+   "what": "Replaced the single general-knowledge source",
+   "why": "Structures were checked in PubChem and the note against the Aniline article",
+   "source": "https://en.wikipedia.org/wiki/Aniline"
+  },
+  {
+   "id": "functional-groups-07",
+   "what": "Removed alias(es) axial isomer from Atropisomer",
+   "why": "Could as easily mean an axial or equatorial conformer",
+   "source": "https://en.wikipedia.org/wiki/Conformational_isomerism"
+  },
+  {
+   "id": "functional-groups-08",
+   "what": "Removed es, ar",
+   "why": "\"es\" is not a stereodescriptor; \"ar\" was a mangled form of the axial descriptor aR",
+   "source": "https://iupac.qmul.ac.uk/BlueBook/P9.html"
+  },
+  {
+   "id": "functional-groups-08",
+   "what": "Added aR and aS as aliases of Ra and Sa",
+   "why": "Older way of writing the same axial descriptors",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-08",
+   "what": "Removed alias(es) racemate from racemic",
+   "why": "A racemate is a substance, not a name prefix",
+   "source": "https://iupac.qmul.ac.uk/BlueBook/P9.html"
+  },
+  {
+   "id": "functional-groups-08",
+   "what": "Added glycero, talo, altro, gulo and ido",
+   "why": "The list accepted the other sugar configuration prefixes, so leaving these out rejected equally correct answers",
+   "source": "https://iupac.qmul.ac.uk/2carb/06n07.html"
+  },
+  {
+   "id": "functional-groups-09",
+   "what": "Removed Syn-pentane",
+   "why": "Normally names an interaction between two bonds, not a conformation about one bond or of a ring",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-09",
+   "what": "Split Partial cone from Cone (was an alias)",
+   "why": "Cone and partial cone are two different calixarene conformations",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-09",
+   "what": "Removed alias(es) half-twist from Twist",
+   "why": "Could not be confirmed as a name for this conformation",
+   "source": "https://en.wikipedia.org/wiki/Cyclohexane_conformation"
+  },
+  {
+   "id": "functional-groups-10",
+   "what": "Rewrote the note",
+   "why": "The old note said any single nitrogen in such a ring gives up its lone pair, which is false for thiazole and oxazole",
+   "source": "General knowledge: aromaticity and basicity of azoles, introductory organic chemistry"
+  },
+  {
+   "id": "functional-groups-11",
+   "what": "Reworded prompt to \"Name a small molecule with exactly two carboxylic acid (COOH) groups\"",
+   "why": "Whether heme, bilirubin or Ellman's reagent is \"an organic acid\" is arguable; the COOH count is not",
+   "source": "General knowledge: definition of organic acid"
+  },
+  {
+   "id": "functional-groups-12",
+   "what": "Removed Stapled peptide, Cavitand",
+   "why": "Named for the stapling step and for having a cavity, not for an object they look like",
+   "source": "General knowledge: supramolecular and peptide chemistry"
+  },
+  {
+   "id": "functional-groups-13",
+   "what": "Reworded prompt to \"Name a chemist whose name is on a rule, principle, effect, angle, projection, model or naming system for organic molecules\"",
+   "why": "Curtin-Hammett is a principle and Burgi-Dunitz an angle, so the old wording excluded accepted answers",
+   "source": "General knowledge: physical organic chemistry"
+  },
+  {
+   "id": "functional-groups-13",
+   "what": "Removed Winstein",
+   "why": "Grunwald-Winstein is an equation, which is outside the prompt",
+   "source": "General knowledge: physical organic chemistry"
+  },
+  {
+   "id": "functional-groups-13",
+   "what": "Removed alias(es) James Dewar from Dewar",
+   "why": "The models (Dewar-Chatt-Duncanson, Dewar-Zimmerman) are named after Michael Dewar, a different person",
+   "source": "General knowledge: physical organic chemistry"
+  },
+  {
+   "id": "functional-groups-14",
+   "what": "Replaced a source that named six articles but linked one, and added one for levocarnitine",
+   "why": "The linked article could not support the other five",
+   "source": "https://en.wikipedia.org/wiki/Chiral_switch"
+  },
+  {
+   "id": "functional-groups-15",
+   "what": "Split Thiosemicarbazide from Thiosemicarbazone (was an alias)",
+   "why": "The hydrazide reagent is a different group from its condensation product",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-16",
+   "what": "Removed Pyridinium",
+   "why": "No source found for the orientation of substitution on N-phenylpyridinium",
+   "source": "https://en.wikipedia.org/wiki/Electrophilic_aromatic_directing_groups"
+  },
+  {
+   "id": "functional-groups-17",
+   "what": "Removed Amide",
+   "why": "None of the three isostere reviews opened lists a plain amide as a carboxylic acid isostere",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3640829"
+  },
+  {
+   "id": "functional-groups-17",
+   "what": "Removed alias(es) benzoxaborole from Boronic acid",
+   "why": "A different ring system, and not supported by the reviews",
+   "source": "https://cora.ucc.ie/bitstreams/1c9b2727-dfa9-43fc-8bd1-4a76b1bd0c02/download"
+  },
+  {
+   "id": "functional-groups-17",
+   "what": "Added alias hydroxytriazole to Triazole",
+   "why": "It is the form the reviews describe",
+   "source": "https://cora.ucc.ie/bitstreams/1c9b2727-dfa9-43fc-8bd1-4a76b1bd0c02/download"
+  },
+  {
+   "id": "functional-groups-17",
+   "what": "Rewrote the note",
+   "why": "The old claim about what made losartan work by mouth was not in any source opened",
+   "source": "https://en.wikipedia.org/wiki/Losartan"
+  },
+  {
+   "id": "functional-groups-17",
+   "what": "Replaced the general-knowledge source with two reviews and a paper",
+   "why": "They cover boronic acid, tetronic acid, oxetanol, hydroxypyrazole, sulfonimidamide and acyl cyanamide, which Lassalas et al. do not",
+   "source": "https://cora.ucc.ie/bitstreams/1c9b2727-dfa9-43fc-8bd1-4a76b1bd0c02/download"
+  },
+  {
+   "id": "functional-groups-18",
+   "what": "Reworded prompt to \"Name a drug with a carbon-nitrogen triple bond (a nitrile or cyanide), approved in any country by the end of 2025\"",
+   "why": "Cyanocobalamin, nitroprusside and Prussian blue hold cyanide ligands, not nitriles",
+   "source": "General knowledge: coordination chemistry"
+  },
+  {
+   "id": "functional-groups-18",
+   "what": "Removed Enbucrilate",
+   "why": "A tissue glue usually approved as a device, so \"drug\" is arguable",
+   "source": "General knowledge: regulation of tissue adhesives"
+  },
+  {
+   "id": "functional-groups-19",
+   "what": "Removed alias(es) neocarzinostatin, zinostatin from SMANCS",
+   "why": "SMANCS is the polymer conjugate; approval of plain neocarzinostatin could not be confirmed",
+   "source": "https://link.springer.com/article/10.1007/s10637-011-9776-4"
+  },
+  {
+   "id": "functional-groups-21",
+   "what": "Renamed 1,3-Dithiane to Dithiane",
+   "why": "1,2- and 1,4-dithiane were aliases of the 1,3 isomer; the general name covers all three",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-22",
+   "what": "Removed alias(es) Ru(phen)3 from Ruthenium tris(bipyridine)",
+   "why": "A different complex",
+   "source": "General knowledge: coordination chemistry"
+  },
+  {
+   "id": "functional-groups-23",
+   "what": "Split Phenoxazinone from Phenoxazine (was an alias)",
+   "why": "The oxidized ketone ring (actinomycin, resorufin) is not phenoxazine",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-23",
+   "what": "Split Alloxazine from Isoalloxazine (was an alias)",
+   "why": "Alloxazine is the isomer (tautomer) of isoalloxazine, not the flavin ring",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-23",
+   "what": "Removed alias(es) lumichrome from Isoalloxazine",
+   "why": "Lumichrome is a dimethylalloxazine molecule, not the isoalloxazine ring",
+   "source": "General knowledge: flavin chemistry"
+  },
+  {
+   "id": "functional-groups-23",
+   "what": "Removed alias(es) furochromene from Psoralen",
+   "why": "A general ring name that covers other isomers",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-24",
+   "what": "Removed alias(es) morpholino from Phosphorodiamidate",
+   "why": "A morpholino group is the morpholine ring and holds no phosphorus",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-24",
+   "what": "Removed alias(es) phosphoryl fluoride from Fluorophosphonate",
+   "why": "Phosphoryl fluoride is POF3 or a fluorophosphate",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-24",
+   "what": "Removed alias(es) phosphorimidazole from Phosphorimidazolide",
+   "why": "Not a term that could be confirmed",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-24",
+   "what": "Renamed Phosphoryl chloride to Phosphorochloridate",
+   "why": "Phosphoryl chloride on its own is the molecule POCl3; the group is a phosphorochloridate",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-24",
+   "what": "Added Phospholane as its own answer",
+   "why": "It was on the reject list, but phosphole and phosphirane rings were accepted and it contains phosphorus just the same",
+   "source": "https://en.wikipedia.org/wiki/Organophosphorus_chemistry"
+  },
+  {
+   "id": "functional-groups-25",
+   "what": "Reworded prompt to \"Name an IUPAC replacement (\"a\") prefix (groups 13-17 only): it says which element took carbon's place in a ring or chain\"",
+   "why": "Metal prefixes such as platina are also valid in IUPAC names of metallacycles (P-69.4), so the set was open",
+   "source": "https://iupac.qmul.ac.uk/BlueBook/P1.html"
+  },
+  {
+   "id": "functional-groups-26",
+   "what": "Removed Azabicyclo[2.1.1]hexane",
+   "why": "Sources opened describe it as a pyrrolidine or pyridine mimic, not a phenyl one",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12090186/"
+  },
+  {
+   "id": "functional-groups-26",
+   "what": "Rewrote the note",
+   "why": "The result is confirmed, but the source opened did not name the company",
+   "source": "https://figshare.com/articles/Application_of_the_Bicyclo_1_1_1_pentane_Motif_as_a_Nonclassical_Phenyl_Ring_Bioisostere_in_the_Design_of_a_Potent_and_Orally_Active_Secretase_Inhibitor/2531245"
+  },
+  {
+   "id": "functional-groups-27",
+   "what": "Split Phthalazinone from Pyridazinone (was an alias)",
+   "why": "Phthalazinone is the benzo-fused ring, a different system",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-27",
+   "what": "Split Thiosemicarbazide from Thiosemicarbazone (was an alias)",
+   "why": "The reagent is a different group from its condensation product",
+   "source": "General knowledge: organic chemistry nomenclature"
+  },
+  {
+   "id": "functional-groups-27",
+   "what": "Moved nitramide from the reject list to an alias of Nitramine",
+   "why": "Nitramide is H2N-NO2 and has a nitrogen-nitrogen bond",
+   "source": "General knowledge: organic chemistry nomenclature, introductory and graduate courses"
+  },
+  {
+   "id": "functional-groups-28",
+   "what": "Removed Nitromersol",
+   "why": "No approval found, and the FDA ruled it out of over-the-counter products in 1998",
+   "source": "https://www.govinfo.gov/content/pkg/FR-1998-04-22/html/98-10578.htm"
+  },
+  {
+   "id": "functional-groups-29",
+   "what": "Reworded prompt to \"Name a functional group or ring found on published structural-alert lists (toxic, reactive or assay-fouling)\"",
+   "why": "\"Medicinal chemists flag\" had no limit; published alert lists settle membership",
+   "source": "https://github.com/PatWalters/rd_filters/blob/master/rd_filters/data/alert_collection.csv"
+  },
+  {
+   "id": "functional-groups-29",
+   "what": "Removed Sulfonylurea, Formamide, Nitrile oxide, Triazene",
+   "why": "Not found as alerts in the ChEMBL alert sets, the Limban review or the PAINS article",
+   "source": "https://github.com/PatWalters/rd_filters/blob/master/rd_filters/data/alert_collection.csv"
+  },
+  {
+   "id": "functional-groups-29",
+   "what": "Removed alias(es) indole from 3-Alkylindole",
+   "why": "The alert is the 3-alkyl group; indole itself is a common safe ring",
+   "source": "https://github.com/PatWalters/rd_filters/blob/master/rd_filters/data/alert_collection.csv"
+  },
+  {
+   "id": "functional-groups-29",
+   "what": "Renamed Nitrogen mustard to Mustard",
+   "why": "Sulfur mustard is not a nitrogen mustard; both are alerts",
+   "source": "https://github.com/PatWalters/rd_filters/blob/master/rd_filters/data/alert_collection.csv"
+  },
+  {
+   "id": "functional-groups-29",
+   "what": "Renamed Halopyrimidine to Activated aryl halide",
+   "why": "2-Chloropyridine was an alias of a pyrimidine; the class name covers both",
+   "source": "https://github.com/PatWalters/rd_filters/blob/master/rd_filters/data/alert_collection.csv"
+  },
+  {
+   "id": "functional-groups-29",
+   "what": "Renamed Barbiturate to Alkylidene barbiturate",
+   "why": "The PAINS alert needs the exocyclic double bond; plain barbiturates are not flagged",
+   "source": "https://github.com/PatWalters/rd_filters/blob/master/rd_filters/data/alert_collection.csv"
+  }
+ ]
+}

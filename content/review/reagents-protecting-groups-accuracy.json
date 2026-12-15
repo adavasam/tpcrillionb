@@ -1,0 +1,1264 @@
+{
+ "changes": [
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) carbamate, carbamate ester, carbamates from Boc",
+   "why": "A carbamate is a whole class (Cbz, Fmoc, Alloc are carbamates too), not Boc",
+   "source": "https://en.wikipedia.org/wiki/Protecting_group"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Added Carbamate (as a class)",
+   "why": "Split off from Boc so the general word still scores as itself",
+   "source": "https://en.wikipedia.org/wiki/Protecting_group"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) silyl, silyl ether from TBS",
+   "why": "Silyl ether is the class (TMS, TES, TIPS, TBDPS), not TBS",
+   "source": "https://www.organic-chemistry.org/protectivegroups/hydroxyl.shtm"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Added Silyl ether (as a class)",
+   "why": "Split off from TBS",
+   "source": "https://www.organic-chemistry.org/protectivegroups/hydroxyl.shtm"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Renamed Cyclic acetal to Acetal or ketal (as a class)",
+   "why": "The aliases were the class, not only cyclic acetals",
+   "source": "https://en.wikipedia.org/wiki/Protecting_group"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) ivDde from Dde",
+   "why": "ivDde is a different, bulkier group that migrates less",
+   "source": "General knowledge: Fmoc peptide chemistry, orthogonal lysine protection"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Added ivDde",
+   "why": "Split off from Dde",
+   "source": "General knowledge: Fmoc peptide chemistry, orthogonal lysine protection"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Renamed NVOC to NVOC or nitroveratryl (NV)",
+   "why": "NVOC is the carbamate and nitroveratryl the ether/ester version",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) tetrahydrofuran from Tetrahydrofuranyl",
+   "why": "Tetrahydrofuran is the solvent, not the protecting group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) diphenylmethylene from Benzhydryl",
+   "why": "Diphenylmethylene (Ph2C=N, benzophenone imine) is a different amine protecting group",
+   "source": "General knowledge: Greene and Wuts-style protecting-group nomenclature"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Added Diphenylmethylene (benzophenone imine)",
+   "why": "Split off from benzhydryl",
+   "source": "General knowledge: benzophenone imine protection of amines, taught with amino acid alkylation and Buchwald-Hartwig amination"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) benzylidene ketal from Benzylidene",
+   "why": "A benzylidene group comes from an aldehyde, so it is an acetal, never a ketal",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Renamed Nosyl to Nosyl (2- or 4-nitrobenzenesulfonyl)",
+   "why": "oNs and pNs are two isomers of the same family; the answer now says so",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Note now reads: Peptide chemists often shorten Cbz to Z, in honor of Leonidas Zervas, who introduced the group with Max Bergmann in 1932.",
+   "why": "The old note said Z belongs to \"older papers\" (it is still standard) and called it short for his full name",
+   "source": "https://en.wikipedia.org/wiki/Leonidas_Zervas"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Prompt now reads: Name a chemical (not an enzyme) used as oxidant, catalyst or activator when oxidizing alcohols to aldehydes or ketones",
+   "why": "Oxalyl chloride, DCC, acetic anhydride and TFAA only activate DMSO; they are not the oxidant, so the old wording left them open to argument",
+   "source": "https://en.wikipedia.org/wiki/Alcohol_oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Chromium trioxide to Chromium(VI), such as CrO3",
+   "why": "Aliases covered Cr(VI) in general",
+   "source": "https://en.wikipedia.org/wiki/Alcohol_oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Dichromate salt to Chromate or dichromate salt",
+   "why": "Sodium and potassium chromate were aliases of dichromate, a different ion",
+   "source": "https://en.wikipedia.org/wiki/Alcohol_oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Collins reagent to Collins or Sarett reagent",
+   "why": "Sarett (CrO3 in pyridine) and Collins (CrO3-pyridine in CH2Cl2) are different reagents",
+   "source": "General knowledge: chromium oxidants in organic chemistry courses"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Copper to Copper (metal or salts)",
+   "why": "The aliases are salts of copper",
+   "source": "https://en.wikipedia.org/wiki/Alcohol_oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Removed alias(es) silver oxide, Ag2O from Silver carbonate or oxide",
+   "why": "Silver(I) oxide is the textbook oxidant for aldehydes to acids (Tollens type), not for alcohols to carbonyls",
+   "source": "General knowledge: Tollens and Fetizon oxidations in organic chemistry courses"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Silver carbonate or oxide to Silver carbonate (Fétizon)",
+   "why": "Follows the removal of silver oxide",
+   "source": "General knowledge: Fetizon oxidation in organic chemistry courses"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Removed alias(es) cyclohexanone from Acetone",
+   "why": "Cyclohexanone is a different hydride acceptor",
+   "source": "General knowledge: Oppenauer oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Added Cyclohexanone",
+   "why": "Split off from acetone; it is the other classic Oppenauer hydride acceptor",
+   "source": "General knowledge: Oppenauer oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Aluminum isopropoxide to Aluminum alkoxide (isopropoxide or tert-butoxide)",
+   "why": "The aliases were two different alkoxides",
+   "source": "General knowledge: Oppenauer oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Ruthenium tetroxide to Ruthenium tetroxide or chloride",
+   "why": "RuCl3 and RuO2 are precatalysts, not RuO4",
+   "source": "https://en.wikipedia.org/wiki/Alcohol_oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed Sodium periodate to Periodate or periodic acid",
+   "why": "Periodic acid is not sodium periodate",
+   "source": "https://en.wikipedia.org/wiki/Alcohol_oxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Renamed NAD+ to NAD+ or NADP+",
+   "why": "NADP+ does the same job in chemoenzymatic oxidations",
+   "source": "General knowledge: alcohol dehydrogenase cofactors in biochemistry"
+  },
+  {
+   "id": "reagents-protecting-groups-03",
+   "what": "Prompt now reads: Name a reducing or hydroborating reagent that has a hydrogen atom on boron, aluminum, silicon or tin",
+   "why": "Ipc2BH, dicyclohexylborane and friends are used mainly for hydroboration, so \"reducing agent\" was arguable",
+   "source": "https://www.organic-chemistry.org/chemicals/reductions/"
+  },
+  {
+   "id": "reagents-protecting-groups-03",
+   "what": "Removed alias(es) silane, silanes from Triethylsilane",
+   "why": "Silane is SiH4, a different compound",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-03",
+   "what": "Added Silane",
+   "why": "Split off from triethylsilane",
+   "source": "General knowledge: hydrosilane reductants in organic chemistry"
+  },
+  {
+   "id": "reagents-protecting-groups-03",
+   "what": "Renamed Borane to Borane (BH3) or its THF or DMS complex",
+   "why": "The aliases were the complexes as well as BH3",
+   "source": "https://en.wikipedia.org/wiki/Diborane"
+  },
+  {
+   "id": "reagents-protecting-groups-04",
+   "what": "Removed amino acids, nucleobases, butadiene, acetylene and boron as aliases of functional groups",
+   "why": "Lysine is a molecule that contains an amine, not a functional group; the prompt asks for a functional group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-04",
+   "what": "Renamed Terminal alkyne to Alkyne",
+   "why": "Internal alkynes are protected too (as cobalt complexes), and the alias was the general word",
+   "source": "General knowledge: silyl and Co2(CO)6 protection of alkynes"
+  },
+  {
+   "id": "reagents-protecting-groups-04",
+   "what": "Renamed Hydrazine to Hydrazine or hydrazide",
+   "why": "A hydrazide is not a hydrazine",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-04",
+   "what": "Added Amidine",
+   "why": "Correct answer that was missing next to guanidine; amidines are routinely Boc or Cbz protected",
+   "source": "General knowledge: amidine protection in medicinal chemistry"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Removed alias(es) acetyl chloride from Acid chloride",
+   "why": "A compound, not a functional group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Removed alias(es) Schiff's reagent, Schiff, Schiff reagent, Schiff's from Imine",
+   "why": "Schiff's reagent is the fuchsin-sulfite aldehyde stain, not an imine",
+   "source": "General knowledge: Schiff's reagent for aldehydes versus Schiff bases"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Removed alias(es) allyl bromide, allyl iodide from Alkyl halide",
+   "why": "Compounds, not functional groups",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Renamed Tosylate to Sulfonate ester (tosylate, mesylate)",
+   "why": "Mesylate is not a tosylate; the aliases were the class",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Renamed Carbamate to Carbamate (including Boc and Cbz)",
+   "why": "Boc and Cbz are members of the class",
+   "source": "https://en.wikipedia.org/wiki/Lithium_aluminium_hydride"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Renamed Hydroperoxide to Peroxide or hydroperoxide",
+   "why": "The aliases were peroxides in general",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Removed alias(es) alkyne, alkynes from Propargylic alcohol",
+   "why": "LiAlH4 reduces an alkyne only when an alcohol sits nearby, so plain \"alkyne\" is wrong",
+   "source": "https://en.wikipedia.org/wiki/Lithium_aluminium_hydride"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Note now reads: LiAlH4 was first reported in 1947 by Finholt, Bond and Schlesinger; the classic way to reduce an ester before that was sodium metal in boiling ethanol.",
+   "why": "Copper chromite hydrogenation also reduced esters before 1947, so sodium was not the only way",
+   "source": "https://en.wikipedia.org/wiki/Lithium_aluminium_hydride"
+  },
+  {
+   "id": "reagents-protecting-groups-06",
+   "what": "Renamed Dihydrolipoic acid to Dihydrolipoic acid or dihydrolipoamide",
+   "why": "The amide is the protein-bound form, a different molecule",
+   "source": "General knowledge: pyruvate dehydrogenase in biochemistry"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "First rewording, later changed again: Name a chemical reagent, catalyst, ligand or auxiliary whose usual name includes a person's surname",
+   "why": "The list includes auxiliaries (Evans), which are neither reagents, catalysts nor ligands",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Renamed Lewis acid to Lewis acid or Lewis base",
+   "why": "A Lewis base is not a Lewis acid",
+   "source": "https://en.wikipedia.org/wiki/Lewis_acids_and_bases"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Removed alias(es) Ellman's sulfinamide, Ellman auxiliary, Ellman sulfinamide from Ellman's reagent",
+   "why": "Two different people: George Ellman's DTNB and Jonathan Ellman's tert-butanesulfinamide",
+   "source": "https://en.wikipedia.org/wiki/Ellman%27s_reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Ellman's sulfinamide",
+   "why": "Split off from Ellman's reagent",
+   "source": "General knowledge: tert-butanesulfinamide chemistry of Jonathan Ellman"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Removed alias(es) Schiff base, Schiff's base from Schiff's reagent",
+   "why": "A Schiff base is an imine; Schiff's reagent is an aldehyde stain",
+   "source": "General knowledge: Schiff's reagent for aldehydes versus Schiff bases"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Schiff base ligand",
+   "why": "Split off from Schiff's reagent; salen-type ligands are Schiff base ligands",
+   "source": "General knowledge: salen and other Schiff base ligands"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Removed alias(es) Evans ligand, Evans's ligand from Evans auxiliary",
+   "why": "The Evans auxiliary is not a ligand",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Removed alias(es) Folin-Ciocalteu reagent, Folin-Ciocalteu, Folin-Ciocalteu's, Folin-Ciocalteu's reagent, Folin from Folin reagent",
+   "why": "Folin's reagent is a naphthoquinone sulfonate for amines; Folin-Ciocalteu is the phosphomolybdate/tungstate phenol reagent",
+   "source": "https://en.wikipedia.org/wiki/Folin%27s_reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Renamed Folin reagent to Folin's reagent",
+   "why": "Usual name",
+   "source": "https://en.wikipedia.org/wiki/Folin%27s_reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Folin-Ciocalteu reagent",
+   "why": "Split off from Folin's reagent",
+   "source": "https://en.wikipedia.org/wiki/Folin%27s_reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Turbo-Grignard reagent",
+   "why": "Turbo-Grignard (iPrMgCl-LiCl) and the Knochel-Hauser base (TMPMgCl-LiCl) were one answer but are different reagents",
+   "source": "https://en.wikipedia.org/wiki/Turbo-Hauser_bases"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Knochel-Hauser base",
+   "why": "Split off from turbo-Grignard",
+   "source": "https://en.wikipedia.org/wiki/Turbo-Hauser_bases"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Removed alias(es) Brookhart catalyst, Brookhart's catalyst from Brookhart's acid",
+   "why": "Brookhart's acid is H(OEt2)2 BArF; the Brookhart catalysts are nickel and palladium diimines",
+   "source": "https://en.wikipedia.org/wiki/Brookhart%27s_acid"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Brookhart catalyst",
+   "why": "Split off from Brookhart's acid",
+   "source": "General knowledge: diimine nickel and palladium polymerization catalysts"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Renamed CBS catalyst to CBS (Corey-Bakshi-Shibata) catalyst",
+   "why": "Spells out the surnames",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added 19 named reagents (Hantzsch ester, Olah, Corey-Chaykovsky, HWE, Corey-Kim, Cleland, Ishikawa, Castro, Knowles, Adkins, Feringa, Oppolzer, Crimmins, Myers, Enders, Schöllkopf, Schwesinger, Nishimura and Yarovenko)",
+   "why": "These names are accepted elsewhere in this same file, so rejecting them here would be wrong",
+   "source": "Other prompts in this file; General knowledge: named reagents in synthesis"
+  },
+  {
+   "id": "reagents-protecting-groups-08",
+   "what": "Added Lead",
+   "why": "Cadmium-lead couple and lead metal are used in synthesis (Troc removal, allylation)",
+   "source": "General knowledge: Cd/Pb couple for Troc removal"
+  },
+  {
+   "id": "reagents-protecting-groups-09",
+   "what": "Prompt now reads: Name a substance that is a gas at 25 °C and 1 atm and can be a reactant in chemical synthesis",
+   "why": "HF boils at 19.5 °C and NO2 at 21 °C, so \"room temperature\" left them open to argument; 25 °C settles it",
+   "source": "https://en.wikipedia.org/wiki/Nitrogen_dioxide"
+  },
+  {
+   "id": "reagents-protecting-groups-09",
+   "what": "Removed alias(es) cyanogen from Cyanogen chloride",
+   "why": "Cyanogen is (CN)2, a different gas",
+   "source": "https://en.wikipedia.org/wiki/Cyanogen"
+  },
+  {
+   "id": "reagents-protecting-groups-09",
+   "what": "Added Cyanogen",
+   "why": "Split off from cyanogen chloride; boils at -21 °C",
+   "source": "https://en.wikipedia.org/wiki/Cyanogen"
+  },
+  {
+   "id": "reagents-protecting-groups-09",
+   "what": "Added Acetaldehyde",
+   "why": "Boils at 20.2 °C, so it is a gas at 25 °C; it had been listed as wrong",
+   "source": "https://en.wikipedia.org/wiki/Acetaldehyde"
+  },
+  {
+   "id": "reagents-protecting-groups-09",
+   "what": "Added Dimethyl ether",
+   "why": "Common gas reactant that was missing; boils at -24 °C",
+   "source": "General knowledge: industrial methylation and carbonylation with dimethyl ether"
+  },
+  {
+   "id": "reagents-protecting-groups-10",
+   "what": "Removed alias(es) NHS ester from NHS",
+   "why": "An NHS ester is the activated acid, not the reagent",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-10",
+   "what": "Removed alias(es) PFP ester from Pentafluorophenol",
+   "why": "The ester is the product of activation, not the reagent",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-11",
+   "what": "Prompt now reads: Name a Lewis acid used as a catalyst, promoter or reagent in organic synthesis",
+   "why": "BH3, the trialkylaluminums and the copper(I) halides are Lewis acids but are often consumed as reagents, so \"promote or catalyze\" was arguable",
+   "source": "https://en.wikipedia.org/wiki/Lewis_acid_catalysis"
+  },
+  {
+   "id": "reagents-protecting-groups-12",
+   "what": "Renamed SEGPHOS to SEGPHOS or DTBM-SEGPHOS",
+   "why": "The alias was a different member of the same ligand family",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-12",
+   "what": "Renamed MeO-BIPHEP to MeO-BIPHEP or BIPHEP",
+   "why": "The alias was a different member of the same ligand family",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Prompt now reads: Name a reagent, solvent, ligand or protecting group used by synthetic chemists whose abbreviation starts with D",
+   "why": "DMSO, DMF and DME were accepted while DCM and DCE were marked wrong because they are solvents; including solvents settles it",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Added DCM",
+   "why": "Solvents now count",
+   "source": "General knowledge: standard solvent abbreviations"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Added DCE, DMA, DMI, DMAD, DTBAD, DPEN, DEA, DCHA and Dmab",
+   "why": "Standard D abbreviations that the prompt includes and players would type",
+   "source": "General knowledge: standard abbreviations in organic synthesis papers"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Removed DavePhos",
+   "why": "Named after a person (Dave), not an abbreviation",
+   "source": "https://en.wikipedia.org/wiki/Dialkylbiaryl_phosphine_ligands"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Removed DuPhos",
+   "why": "A coined name from DuPont, not an abbreviation that starts with the word it shortens",
+   "source": "General knowledge: DuPhos ligands from DuPont"
+  },
+  {
+   "id": "reagents-protecting-groups-14",
+   "what": "Removed Silver iodide",
+   "why": "A precipitate of iodide chemistry, not a recognized synthesis reagent; membership is arguable",
+   "source": "General knowledge: silver salts as halide scavengers"
+  },
+  {
+   "id": "reagents-protecting-groups-14",
+   "what": "Added Iodine pentafluoride",
+   "why": "Accepted as a fluorinating reagent elsewhere in this file",
+   "source": "General knowledge: halogen fluorides as reagents"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Removed alias(es) ynamide from Alkyne",
+   "why": "An ynamide is a different functional group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Removed alias(es) dibenzyl ether from Benzyl ether",
+   "why": "A compound, not a group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Removed alias(es) Schiff's reagent, Schiff, Schiff reagent, Schiff's from Imine",
+   "why": "Schiff's reagent is an aldehyde stain, not an imine",
+   "source": "General knowledge: Schiff's reagent for aldehydes versus Schiff bases"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Removed alias(es) benzylidene ketal from Benzylidene acetal",
+   "why": "It is an acetal, never a ketal",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Removed alias(es) diallyl ether from Alloc",
+   "why": "A compound, not a group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Renamed Alloc to Alloc or allyl",
+   "why": "The aliases were neighboring groups, so the answer now names them",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Renamed Diazo to Diazo or diazonium",
+   "why": "The aliases were neighboring groups, so the answer now names them",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Renamed Enone to Enone or other Michael acceptor",
+   "why": "The aliases were neighboring groups, so the answer now names them",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Renamed Enamine to Enamine or enol ether",
+   "why": "The aliases were neighboring groups, so the answer now names them",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Renamed Arene to Arene or heteroarene",
+   "why": "The aliases were neighboring groups, so the answer now names them",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Renamed Hydrazine to Hydrazine or hydrazide",
+   "why": "The aliases were neighboring groups, so the answer now names them",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Added Benzyloxymethyl (BOM)",
+   "why": "Benzyl-type group cleaved by hydrogenolysis, like Cbz",
+   "source": "https://en.wikipedia.org/wiki/Protecting_group"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Added Naphthylmethyl (Nap)",
+   "why": "Benzyl-type group cleaved by hydrogenolysis",
+   "source": "General knowledge: Nap ethers in carbohydrate chemistry"
+  },
+  {
+   "id": "reagents-protecting-groups-16",
+   "what": "Prompt now reads: Name a methylating agent: a small molecule (reagent, drug or metabolite) that gives a methyl group to another",
+   "why": "\"Biomolecule\" also covered methyltransferase enzymes, which would have been rejected",
+   "source": "https://en.wikipedia.org/wiki/Methylation"
+  },
+  {
+   "id": "reagents-protecting-groups-16",
+   "what": "Removed alias(es) methyl sulfate from Dimethyl sulfate",
+   "why": "Methyl sulfate is the monomethyl anion left after the methyl transfer",
+   "source": "General knowledge: products of dimethyl sulfate methylation"
+  },
+  {
+   "id": "reagents-protecting-groups-16",
+   "what": "Renamed Methylmagnesium bromide to Methyl Grignard (MeMgBr, MeMgCl, MeMgI)",
+   "why": "The aliases were three different halides",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-16",
+   "what": "Renamed Methylzinc chloride to Methylzinc halide",
+   "why": "The aliases were three different halides",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-16",
+   "what": "Added S-Methylmethionine",
+   "why": "Methyl donor to homocysteine in plants and yeast; correct and missing",
+   "source": "General knowledge: homocysteine S-methyltransferase in amino acid metabolism"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Prompt now reads: Name a metal-containing catalyst used to add H2 to organic molecules",
+   "why": "PtO2, nickel boride and copper chromite are neither a metal nor a metal complex",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Renamed Palladium on carbon to Palladium (on carbon or as black)",
+   "why": "Palladium black is not palladium on carbon",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Renamed Platinum on carbon to Platinum (on carbon or as black)",
+   "why": "Platinum black is not platinum on carbon",
+   "source": "https://en.wikipedia.org/wiki/Hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Removed alias(es) DIPAMP from Rhodium DIPAMP",
+   "why": "DIPAMP alone is the ligand, not a catalyst",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Removed alias(es) DuPhos from Rhodium DuPhos",
+   "why": "DuPhos alone is the ligand, not a catalyst",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Removed alias(es) Josiphos from Josiphos iridium",
+   "why": "Josiphos alone is the ligand, not a catalyst",
+   "source": "https://en.wikipedia.org/wiki/Josiphos_ligands"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Removed alias(es) MACHO from Ru-MACHO",
+   "why": "MACHO alone is the ligand",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-17",
+   "what": "Removed alias(es) Brown's catalyst from Nickel boride",
+   "why": "Brown's catalyst also means a cationic rhodium catalyst, so the name is ambiguous",
+   "source": "General knowledge: Brown catalysts in hydrogenation and hydroboration"
+  },
+  {
+   "id": "reagents-protecting-groups-18",
+   "what": "First rewording, later changed again: Name a compound used to start or help start radical reactions or polymerizations, by heat, light or redox",
+   "why": "TEMED only speeds up persulfate; it is a co-initiator, so \"used to start\" was arguable",
+   "source": "https://en.wikipedia.org/wiki/Radical_initiator"
+  },
+  {
+   "id": "reagents-protecting-groups-18",
+   "what": "Renamed Thioxanthone to Thioxanthone or ITX",
+   "why": "Isopropylthioxanthone (ITX) is a derivative, not thioxanthone itself",
+   "source": "https://en.wikipedia.org/wiki/Photoinitiator"
+  },
+  {
+   "id": "reagents-protecting-groups-18",
+   "what": "Removed alias(es) VAZO from ACHN",
+   "why": "Vazo is a brand range; Vazo 88 is ACHN but Vazo 64 is AIBN",
+   "source": "https://en.wikipedia.org/wiki/Azobisisobutyronitrile"
+  },
+  {
+   "id": "reagents-protecting-groups-19",
+   "what": "Prompt now reads: Name an organic, alkoxide or organometallic base that synthetic chemists usually write in shorthand",
+   "why": "NaOMe, KOtBu and n-BuLi are formulas or shorthand rather than abbreviations, and alkoxides are not plainly \"organic or organometallic\"",
+   "source": "https://en.wikipedia.org/wiki/Superbase"
+  },
+  {
+   "id": "reagents-protecting-groups-19",
+   "what": "Removed NMP",
+   "why": "NMP almost always means the solvent N-methylpyrrolidone; N-methylpiperidine is not usually written this way",
+   "source": "General knowledge: standard abbreviations in organic synthesis papers"
+  },
+  {
+   "id": "reagents-protecting-groups-19",
+   "what": "Removed alias(es) Knochel Grignard, turbo Grignard from TMPMgCl",
+   "why": "Turbo-Grignard is iPrMgCl-LiCl, a different reagent",
+   "source": "https://en.wikipedia.org/wiki/Turbo-Hauser_bases"
+  },
+  {
+   "id": "reagents-protecting-groups-19",
+   "what": "Added NaOtAm or KOtAm",
+   "why": "Common shorthand alkoxide that was missing",
+   "source": "General knowledge: tert-amylate bases in cross-coupling"
+  },
+  {
+   "id": "reagents-protecting-groups-19",
+   "what": "Added KOMe or KOEt",
+   "why": "Potassium partners of NaOMe and NaOEt that were missing",
+   "source": "General knowledge: alkoxide bases"
+  },
+  {
+   "id": "reagents-protecting-groups-20",
+   "what": "Prompt now reads: Name an element that gets reduced when a chemical oxidant built around it does its job",
+   "why": "Xenon, krypton, platinum and cobalt oxidants are real but \"well-known\" was a matter of taste",
+   "source": "https://en.wikipedia.org/wiki/Oxidizing_agent"
+  },
+  {
+   "id": "reagents-protecting-groups-20",
+   "what": "Added Arsenic",
+   "why": "Arsenic acid is the classic oxidant of the Skraup quinoline synthesis",
+   "source": "General knowledge: Skraup reaction"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Added Ethyllithium",
+   "why": "It had been marked wrong, but carries H250",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/compound/79107"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Added Neodymium",
+   "why": "Listed as pyrophoric when finely divided; was missing",
+   "source": "https://en.wikipedia.org/wiki/Pyrophoricity"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Added Lead",
+   "why": "Fine lead powder from lead citrate is pyrophoric; was missing",
+   "source": "https://en.wikipedia.org/wiki/Pyrophoricity"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Added Strontium",
+   "why": "Carries H250; was missing",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5359327"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Added Triisopropylphosphine",
+   "why": "Carries H250 like the other trialkylphosphines listed",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/compound/80969"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Note now reads: Pyrophoric comes from the Greek for \"fire-bearing\"; on hazard labels, pyrophoric liquids and solids carry the GHS code H250.",
+   "why": "H250 covers liquids and solids; pyrophoric gases are coded differently",
+   "source": "https://en.wikipedia.org/wiki/Pyrophoricity"
+  },
+  {
+   "id": "reagents-protecting-groups-22",
+   "what": "Removed Dicyanobenzene",
+   "why": "In photoredox arylations 1,4-dicyanobenzene is the substrate that gets consumed, so calling it the catalyst would start an argument",
+   "source": "General knowledge: photoredox arylation with 1,4-dicyanobenzene"
+  },
+  {
+   "id": "reagents-protecting-groups-22",
+   "what": "Removed alias(es) phenazine from Dihydrophenazine",
+   "why": "Phenazine is the oxidized parent, a different compound",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-22",
+   "what": "Renamed Riboflavin to Riboflavin or a related flavin",
+   "why": "The tetraacetate is a derivative of riboflavin",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7277890/"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Removed alias(es) caged ATP, nitrophenethyl from Nitrophenylethyl",
+   "why": "Caged ATP is a compound that carries the group, and 2-(2-nitrophenyl)ethyl is a different photocage",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Renamed Nitrophenylethyl to Nitrophenylethyl (NPE or NPEC)",
+   "why": "NPEC is the oxycarbonyl version",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Renamed Nitroveratryl to Nitroveratryl (DMNB or NVOC)",
+   "why": "NVOC is the oxycarbonyl version",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Removed alias(es) MNI-glutamate from Nitroindoline",
+   "why": "A caged neurotransmitter, not the cage",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Removed alias(es) RuBi-GABA from Ruthenium bipyridine",
+   "why": "A caged neurotransmitter, not the cage",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Removed alias(es) ketoprofen from Benzophenone",
+   "why": "Ketoprofen is a drug derived from benzophenone, not benzophenone",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-24",
+   "what": "Renamed m-Cresol to Cresol (m- or p-)",
+   "why": "p-Cresol was an alias of m-cresol, its isomer",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-24",
+   "what": "Added Triflic acid (TFMSA)",
+   "why": "Classic booster in TFA/thioanisole cocktails for Boc chemistry; was missing",
+   "source": "https://ppmc.udel.edu/?p=878"
+  },
+  {
+   "id": "reagents-protecting-groups-25",
+   "what": "Removed alias(es) photocage, photolabile from o-Nitrobenzyl",
+   "why": "General words, not the name of this group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-25",
+   "what": "Renamed o-Nitrobenzyl to o-Nitrobenzyl or NVOC",
+   "why": "NVOC is a dimethoxy carbamate relative, not o-nitrobenzyl",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-25",
+   "what": "Added 2,6-Dichlorobenzyl",
+   "why": "Standard tyrosine protection in Boc chemistry; was missing",
+   "source": "General knowledge: Boc solid-phase peptide synthesis"
+  },
+  {
+   "id": "reagents-protecting-groups-26",
+   "what": "Prompt now reads: Name a reagent that can put a single fluorine atom onto an organic molecule, whether as F-, F+ or a radical",
+   "why": "\"Used to\" was arguable for BF3 and the halogen fluorides, and radical fluorination was left out",
+   "source": "https://en.wikipedia.org/wiki/Electrophilic_fluorination"
+  },
+  {
+   "id": "reagents-protecting-groups-26",
+   "what": "Added Sodium fluoride",
+   "why": "Obvious fluoride source that was missing",
+   "source": "General knowledge: fluoride salts in nucleophilic fluorination"
+  },
+  {
+   "id": "reagents-protecting-groups-27",
+   "what": "Renamed Fmoc chloride to Fmoc chloride or Fmoc-OSu",
+   "why": "Fmoc-OSu is a different reagent",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-27",
+   "what": "Renamed Ethylene carbonate to Ethylene or propylene carbonate",
+   "why": "Propylene carbonate is a different compound",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-27",
+   "what": "Renamed Bicarbonate to Carbonate or bicarbonate salt",
+   "why": "The aliases were carbonates",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-27",
+   "what": "Renamed Cyanate to Cyanate or isocyanic acid",
+   "why": "Isocyanic acid is the conjugate acid",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Prompt now reads: Name a chiral ligand, catalyst, auxiliary or reagent used in asymmetric synthesis",
+   "why": "Ipc2BH, DIP-chloride and AD-mix are reagents or mixtures, not ligands, catalysts or auxiliaries",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Removed alias(es) phosphoric acid from Chiral phosphoric acid",
+   "why": "Phosphoric acid itself is not chiral",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Removed alias(es) Evans ligand, Evans's ligand from Evans auxiliary",
+   "why": "The auxiliary is not a ligand",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Diethyl tartrate to Tartrate ester (DET or DIPT)",
+   "why": "DIPT was an alias of DET",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Added Tartaric acid",
+   "why": "Split off from its esters; a classic chiral acid used to build ligands and for boronate catalysts",
+   "source": "General knowledge: tartaric acid in asymmetric synthesis"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Added BINAM",
+   "why": "It is a chiral diamine ligand and catalyst scaffold, but had been marked wrong",
+   "source": "General knowledge: 1,1-binaphthyl-2,2-diamine in asymmetric catalysis"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Quinine to Cinchona alkaloid (quinine, quinidine)",
+   "why": "Quinidine and cinchonine are different alkaloids",
+   "source": "General knowledge: cinchona alkaloid catalysis"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed AD-mix to AD-mix or its ligands",
+   "why": "DHQD and DHQ are the ligands inside AD-mix",
+   "source": "https://en.wikipedia.org/wiki/AD-mix"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Removed alias(es) thiourea, squaramide from Takemoto catalyst",
+   "why": "Plain thiourea is achiral, and squaramides are a different catalyst class",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Added Chiral squaramide",
+   "why": "Split off from the Takemoto thiourea",
+   "source": "General knowledge: hydrogen-bond organocatalysts"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Diisopinocampheylborane to Pinene-derived borane (Ipc2BH, DIP-chloride, Alpine-Borane)",
+   "why": "These are three different reagents built from pinene",
+   "source": "General knowledge: Brown asymmetric boranes"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Noyori catalyst to Noyori catalyst or its diamine ligand",
+   "why": "TsDPEN and DPEN are ligands",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed SAMP to SAMP or RAMP",
+   "why": "They are opposite enantiomers",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Menthol to Menthol or 8-phenylmenthol",
+   "why": "8-Phenylmenthol is a derivative",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed VANOL to VANOL or VAPOL",
+   "why": "They are different ligands",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed SPINOL to SPINOL or a ligand built on it (SDP)",
+   "why": "SDP is the diphosphine made from SPINOL",
+   "source": "General knowledge: spirobiindane ligands"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Pseudoephedrine to Pseudoephedrine or pseudoephenamine (Myers)",
+   "why": "Pseudoephenamine is the replacement auxiliary, a different compound",
+   "source": "General knowledge: Myers alkylation"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Prompt now reads: Name a reagent, catalyst, resin, filter aid or desiccant from the synthesis lab known by a brand or trade name",
+   "why": "\"Lab reagent\" also took in every molecular biology kit and buffer brand, which the list could never cover",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Removed Dynabeads",
+   "why": "Magnetic beads for cell and protein isolation, not a synthesis-lab item",
+   "source": "General knowledge: immunomagnetic separation"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Renamed Aliquat 336 to Aliquat 336 or Adogen 464",
+   "why": "The alias was a different brand",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Renamed Cab-O-Sil to Cab-O-Sil or Aerosil",
+   "why": "The alias was a different brand",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Renamed SiliaCat to SiliaCat or SiliaMetS",
+   "why": "The alias was a different brand",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Renamed QuadraPure to QuadraPure or QuadraSil",
+   "why": "The alias was a different brand",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Renamed L-Selectride to Selectride (L-, K-, N- or LS-)",
+   "why": "The four Selectrides have different cations or groups",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) tetrahydropyran from THP",
+   "why": "Tetrahydropyran is the parent ring (a solvent), not the protecting group; same rule as tetrahydrofuran",
+   "source": "https://www.organic-chemistry.org/protectivegroups/hydroxyl.shtm"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) allylamine from Allyl",
+   "why": "Allylamine is a compound, not the name of the group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-01",
+   "what": "Removed alias(es) PhOAc from Phenoxyacetyl",
+   "why": "PhOAc is the usual shorthand for phenyl acetate, a different thing",
+   "source": "General knowledge: standard abbreviations in organic synthesis papers"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Removed alias(es) lead acetate from Lead tetraacetate",
+   "why": "Lead acetate normally means lead(II) acetate, which is not the oxidant",
+   "source": "https://en.wikipedia.org/wiki/Lead(II)_acetate"
+  },
+  {
+   "id": "reagents-protecting-groups-02",
+   "what": "Added Sodium bromate",
+   "why": "It was on the reject list, but it is used to turn alcohols into ketones",
+   "source": "https://en.wikipedia.org/wiki/Sodium_bromate"
+  },
+  {
+   "id": "reagents-protecting-groups-03",
+   "what": "Renamed Silane to Silane (SiH4, or hydrosilanes as a class)",
+   "why": "Hydrosilanes are the class, not SiH4 alone",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-03",
+   "what": "Renamed Ammonia borane to Ammonia borane (or amine boranes as a class)",
+   "why": "Amine borane is the class name",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Prompt now reads: Name a functional group that lithium aluminum hydride (LiAlH4) reduces in ether or THF",
+   "why": "\"Can reduce\" left alkynes open to argument, since harsh conditions reduce them; naming the usual solvents settles it",
+   "source": "https://en.wikipedia.org/wiki/Lithium_aluminium_hydride"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Added Aryl halide (bromide or iodide)",
+   "why": "It was on the reject list, but aryl bromides and iodides react fast with LiAlH4 in THF",
+   "source": "Crossref record (title only) for J. Org. Chem. 1969, https://doi.org/10.1021/jo01264a037"
+  },
+  {
+   "id": "reagents-protecting-groups-05",
+   "what": "Renamed Enone to Enone or enal",
+   "why": "An enal is the aldehyde version, not an enone",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Prompt now reads: Name a reagent, catalyst, ligand or chiral auxiliary that chemists call by a person's surname",
+   "why": "\"Usual name\" was arguable for items with an equally common systematic name, such as BOP (Castro's reagent) or Rh-DIPAMP (Knowles catalyst)",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Rule for bare surnames: Fischer, Corey, Evans, Ellman, Schiff, Folin, Knochel and Brookhart each point to the best-known reagent",
+   "why": "Several reagents share these names, but the prompt asks for anything called by a surname, so every reading is correct and rejecting the surname would be worse",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "reagents-protecting-groups-11",
+   "what": "Added Dibutylboron triflate",
+   "why": "The standard Lewis acid of the Evans aldol reaction was missing",
+   "source": "General knowledge: Evans aldol reaction in organic synthesis courses"
+  },
+  {
+   "id": "reagents-protecting-groups-12",
+   "what": "Added DIFLUORPHOS",
+   "why": "Accepted as a ligand in prompt 28, so it has to count here too: it is a diphosphine",
+   "source": "Prompt 28 of this file; General knowledge: atropisomeric diphosphines"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Added DMDS",
+   "why": "It was on the reject list, but DMDS is its standard abbreviation",
+   "source": "https://en.wikipedia.org/wiki/Dimethyl_disulfide"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Added DEC",
+   "why": "It was on the reject list, while prompt 27 accepts DEC for the same compound",
+   "source": "General knowledge: standard abbreviations in organic synthesis papers"
+  },
+  {
+   "id": "reagents-protecting-groups-13",
+   "what": "Added DES",
+   "why": "It was on the reject list, but it is an ethylating agent abbreviated DES",
+   "source": "General knowledge: alkylating agents in synthesis and toxicology"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Renamed Aryl halide to Aryl or alkyl halide",
+   "why": "Alkyl bromide was on the reject list, but hydrogenolysis over palladium also removes alkyl iodides and bromides, as in making deoxy sugars",
+   "source": "https://patents.google.com/patent/US4415731 (names palladium catalysts for hydrogenolysis of a C-6 iodide)"
+  },
+  {
+   "id": "reagents-protecting-groups-15",
+   "what": "Added Fmoc",
+   "why": "Missing; hydrogenolysis over palladium also removes it, best in mild acid",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10809369/"
+  },
+  {
+   "id": "reagents-protecting-groups-18",
+   "what": "Prompt now reads: Name a substance used to start or help start radical reactions or polymerizations, by heat, light or redox",
+   "why": "Chlorine and bromine are elements, not compounds",
+   "source": "Rulebook: every answer must fit a strict reading of the prompt"
+  },
+  {
+   "id": "reagents-protecting-groups-18",
+   "what": "Renamed Iron(II) to Iron(II), as in Fenton's reagent",
+   "why": "Fenton's reagent is iron(II) plus hydrogen peroxide, not iron(II) alone",
+   "source": "General knowledge: Fenton chemistry"
+  },
+  {
+   "id": "reagents-protecting-groups-19",
+   "what": "Added EtLi",
+   "why": "It was on the reject list, but it is an organolithium base like the others listed",
+   "source": "General knowledge: organolithium bases"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Kept Arsine",
+   "why": "An earlier draft of this check removed it because PubChem hazard data give only H220, but silane, phosphine and germane carry the same code, and the cited page lists all of them as pyrophoric gases",
+   "source": "https://en.wikipedia.org/wiki/Pyrophoricity"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Added Europium",
+   "why": "Carries H250 in most notifications; was missing",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/23981/JSON?heading=GHS+Classification"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Added Xanthone",
+   "why": "It was on the reject list, but the cited review names it as a photodecarboxylation photocage chromophore beside benzophenone",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Added Quinone (benzoquinone or naphthoquinone)",
+   "why": "It was on the reject list, but the cited review describes both as photoremovable groups",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Added Cobalamin (vitamin B12)",
+   "why": "A well-known chemical biology photocage that was missing",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9727707"
+  },
+  {
+   "id": "reagents-protecting-groups-23",
+   "what": "Renamed Nitropiperonyl to Nitropiperonyl (including MeNPOC)",
+   "why": "MeNPOC is the alpha-methyl oxycarbonyl version",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557858/"
+  },
+  {
+   "id": "reagents-protecting-groups-25",
+   "what": "Removed alias(es) tetrahydropyran from Tetrahydropyranyl",
+   "why": "Tetrahydropyran is the parent ring, not the protecting group",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-26",
+   "what": "Renamed XtalFluor-E to XtalFluor (E or M)",
+   "why": "XtalFluor-M is the morpholine version, a different reagent",
+   "source": "General knowledge: aminodifluorosulfinium fluorinating salts"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Jacobsen catalyst to Jacobsen catalyst (chiral salen)",
+   "why": "Plain salen is achiral; the answer now says which salen is meant",
+   "source": "General knowledge: salen ligands in asymmetric epoxidation"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Phosphoramidite to Chiral phosphoramidite (MonoPhos, Feringa ligand)",
+   "why": "Most phosphoramidites, such as those for DNA synthesis, are not asymmetric-synthesis tools",
+   "source": "General knowledge: phosphoramidites in DNA synthesis and in asymmetric hydrogenation"
+  },
+  {
+   "id": "reagents-protecting-groups-28",
+   "what": "Renamed Isothiourea to Chiral isothiourea (BTM, HyperBTM)",
+   "why": "Plain isothiourea is achiral",
+   "source": "Rulebook: an alias must mean the same thing as its answer"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Removed PyFluor",
+   "why": "Sigma-Aldrich presents it as the common name of 2-pyridinesulfonyl fluoride; no evidence that it is a brand",
+   "source": "General knowledge: name coined in the 2015 paper that introduced the reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-29",
+   "what": "Removed AlkylFluor",
+   "why": "Trademark status could not be confirmed",
+   "source": "Web search of supplier pages: only PhenoFluor carries a trademark notice"
+  },
+  {
+   "id": "reagents-protecting-groups-06",
+   "what": "Removed diphenylphosphine from the reject list",
+   "why": "Secondary phosphines also cleave disulfides, so it is not a clear wrong answer",
+   "source": "General knowledge: phosphine-disulfide chemistry"
+  },
+  {
+   "id": "reagents-protecting-groups-19",
+   "what": "Added TEAF",
+   "why": "It was on the reject list while its neighbors TMAF and TBAF were accepted",
+   "source": "General knowledge: fluoride bases"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Danishefsky's diene",
+   "why": "Missing named reagent, confirmed as a name in use on Wikipedia",
+   "source": "https://en.wikipedia.org/w/index.php?search=Danishefsky%27s+diene"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Mander's reagent",
+   "why": "Missing named reagent, confirmed as a name in use on Wikipedia",
+   "source": "https://en.wikipedia.org/w/index.php?search=Mander%27s+reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Lugol's iodine",
+   "why": "Missing named reagent, confirmed as a name in use on Wikipedia",
+   "source": "https://en.wikipedia.org/w/index.php?search=Lugol%27s+iodine"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Kovac's reagent",
+   "why": "Missing named reagent, confirmed as a name in use on Wikipedia",
+   "source": "https://en.wikipedia.org/w/index.php?search=Kovac%27s+reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-07",
+   "what": "Added Swarts reagent",
+   "why": "Missing named reagent, confirmed as a name in use on Wikipedia",
+   "source": "https://en.wikipedia.org/w/index.php?search=Swarts+reagent"
+  },
+  {
+   "id": "reagents-protecting-groups-14",
+   "what": "Removed alias(es) Corey-Chaykovsky reagent from Trimethylsulfoxonium iodide",
+   "why": "The Corey-Chaykovsky reagent is the sulfur ylide made from this salt, and it contains no iodine",
+   "source": "General knowledge: sulfur ylides in organic synthesis"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Source replaced: PubChem GHS classification data, tert-butyllithium, https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/53628101/JSON?heading=GHS+Classification",
+   "why": "The human-readable page only showed a bot check when opened; this data record was read and lists H250",
+   "source": "PubChem GHS classification data, tert-butyllithium, https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/53628101/JSON?heading=GHS+Classification"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Source replaced: PubChem GHS classification data, nickel, https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/935/JSON?heading=GHS+Classification",
+   "why": "The human-readable page only showed a bot check when opened; this data record was read and lists H250",
+   "source": "PubChem GHS classification data, nickel, https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/935/JSON?heading=GHS+Classification"
+  },
+  {
+   "id": "reagents-protecting-groups-21",
+   "what": "Source replaced: PubChem GHS classification data, tributylphosphine, https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/13831/JSON?heading=GHS+Classification",
+   "why": "The human-readable page only showed a bot check when opened; this data record was read and lists H250",
+   "source": "PubChem GHS classification data, tributylphosphine, https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/13831/JSON?heading=GHS+Classification"
+  }
+ ]
+}

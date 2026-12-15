@@ -735,12 +735,11 @@
      "answer": "Archaeol phospholipid",
      "tier": "off",
      "aliases": [
-      "archaeal ether lipid",
       "archaetidylglycerol",
       "archaetidylserine",
       "archaetidylethanolamine",
       "caldarchaeol phospholipid",
-      "archaeol"
+      "archaeal phospholipid"
      ]
     },
     {
@@ -790,7 +789,7 @@
   },
   {
    "id": "lipids-membranes-03",
-   "text": "Name a steroid hormone made in the human body, or any steroid between cholesterol and one (cholesterol counts)",
+   "text": "Name a human steroid hormone or neurosteroid (secosteroids count), or any steroid on the path from cholesterol to one",
    "difficulty": "easy",
    "family": "sterols-steroids",
    "note": "To make sex and adrenal steroids, an enzyme inside mitochondria first clips six carbons off the tail of cholesterol.",
@@ -1082,11 +1081,13 @@
     },
     {
      "answer": "20,22-Dihydroxycholesterol",
-     "tier": "off",
+     "tier": "off"
+    },
+    {
+     "answer": "22R-Hydroxycholesterol",
+     "tier": "low",
      "aliases": [
-      "22-hydroxycholesterol",
-      "20-hydroxycholesterol",
-      "22R-hydroxycholesterol"
+      "22-hydroxycholesterol"
      ]
     }
    ],
@@ -1132,8 +1133,7 @@
      "tier": "well",
      "aliases": [
       "lipoproteins",
-      "lipoprotein(a)",
-      "lipoprotein lipase"
+      "lipoprotein(a)"
      ]
     },
     {
@@ -1417,10 +1417,7 @@
     },
     {
      "answer": "Lipoproteinemia",
-     "tier": "low",
-     "aliases": [
-      "lipoproteinosis"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Lipopenia",
@@ -1433,6 +1430,14 @@
     {
      "answer": "Lipostat",
      "tier": "low"
+    },
+    {
+     "answer": "Lipoprotein lipase",
+     "tier": "mid"
+    },
+    {
+     "answer": "Lipoproteinosis",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1443,8 +1448,7 @@
     "lipstatin",
     "lipidation",
     "lipemia",
-    "lipitor",
-    "liposomal doxorubicin hydrochloride"
+    "lipitor"
    ]
   },
   {
@@ -2314,7 +2318,7 @@
      ]
     },
     {
-     "answer": "Pumpkin",
+     "answer": "Pumpkin or squash",
      "tier": "mid",
      "aliases": [
       "pumpkin seed",
@@ -2324,7 +2328,8 @@
       "pepitas",
       "butternut squash",
       "squash",
-      "squash seed"
+      "squash seed",
+      "Pumpkin"
      ]
     },
     {
@@ -2711,13 +2716,6 @@
      ]
     },
     {
-     "answer": "Radish",
-     "tier": "low",
-     "aliases": [
-      "radish seed"
-     ]
-    },
-    {
      "answer": "Kapok",
      "tier": "low",
      "aliases": [
@@ -2766,8 +2764,7 @@
      "answer": "Sal",
      "tier": "low",
      "aliases": [
-      "sal seed",
-      "shorea"
+      "sal seed"
      ]
     },
     {
@@ -2934,18 +2931,6 @@
      "tier": "low"
     },
     {
-     "answer": "Grapefruit",
-     "tier": "low",
-     "aliases": [
-      "grapefruit seed",
-      "grapefruits"
-     ]
-    },
-    {
-     "answer": "Cape chestnut",
-     "tier": "low"
-    },
-    {
      "answer": "Lallemantia",
      "tier": "low"
     },
@@ -2954,23 +2939,12 @@
      "tier": "low"
     },
     {
-     "answer": "Meadowfoam",
-     "tier": "low",
-     "aliases": [
-      "meadowfoam seed"
-     ]
-    },
-    {
      "answer": "Seje",
      "tier": "low",
      "aliases": [
       "pataua",
       "patawa"
      ]
-    },
-    {
-     "answer": "Pracaxi",
-     "tier": "low"
     },
     {
      "answer": "Royle",
@@ -2994,7 +2968,7 @@
   },
   {
    "id": "lipids-membranes-07",
-   "text": "Name a condition, lipid or chemical that makes a lipid bilayer more or less fluid",
+   "text": "Name a condition, molecule or lipid feature that makes a lipid bilayer more or less fluid",
    "difficulty": "easy",
    "family": "bilayer-physics",
    "note": "Bacteria, plants and cold-blooded animals remodel their membrane lipids when the temperature shifts, which keeps fluidity steady.",
@@ -3021,9 +2995,7 @@
      "aliases": [
       "sterol",
       "sterols",
-      "cholesterol content",
-      "ergosterol",
-      "hopanoids"
+      "cholesterol content"
      ]
     },
     {
@@ -3174,28 +3146,27 @@
      ]
     },
     {
-     "answer": "Sphingomyelin",
+     "answer": "Sphingolipids (such as sphingomyelin)",
      "tier": "low",
      "aliases": [
       "sphingolipids",
-      "lipid rafts",
       "ceramide",
       "sphingolipid",
-      "rafts",
       "ceramides",
-      "lipidraft",
-      "sphingomyelins"
+      "sphingomyelins",
+      "Sphingomyelin"
      ]
     },
     {
-     "answer": "Calcium",
+     "answer": "Calcium or other divalent ions",
      "tier": "low",
      "aliases": [
       "Ca2+",
       "divalent cations",
       "magnesium",
       "calcium ions",
-      "calciumion"
+      "calciumion",
+      "Calcium"
      ]
     },
     {
@@ -3232,7 +3203,7 @@
      ]
     },
     {
-     "answer": "DMSO",
+     "answer": "Solvent or cryoprotectant (such as DMSO)",
      "tier": "low",
      "aliases": [
       "dimethyl sulfoxide",
@@ -3241,11 +3212,12 @@
       "organic solvents",
       "cryoprotectant",
       "glycerol",
-      "organicsolvent"
+      "organicsolvent",
+      "DMSO"
      ]
     },
     {
-     "answer": "Membrane tension",
+     "answer": "Membrane tension or curvature",
      "tier": "low",
      "aliases": [
       "tension",
@@ -3255,7 +3227,8 @@
       "stretching",
       "osmolarity",
       "stretch",
-      "lateral pressure"
+      "lateral pressure",
+      "Membrane tension"
      ]
     },
     {
@@ -3278,21 +3251,18 @@
      "aliases": [
       "tocopherol",
       "alpha-tocopherol",
-      "carotenoids",
-      "vitamin A",
-      "beta-carotene",
-      "carotenoid",
       "tocopherols"
      ]
     },
     {
-     "answer": "Trehalose",
+     "answer": "Sugars (such as trehalose)",
      "tier": "low",
      "aliases": [
       "sugars",
       "sucrose",
       "sugar",
-      "osmolytes"
+      "osmolytes",
+      "Trehalose"
      ]
     },
     {
@@ -3330,12 +3300,11 @@
      "aliases": [
       "cyclopropanation",
       "cyclopropane",
-      "cyclopropane rings",
-      "ladderanes"
+      "cyclopropane rings"
      ]
     },
     {
-     "answer": "Plasmalogens",
+     "answer": "Ether lipids (such as plasmalogens)",
      "tier": "off",
      "aliases": [
       "ether lipids",
@@ -3344,7 +3313,8 @@
       "tetraether lipids",
       "archaeal lipids",
       "etherlinkage",
-      "etherlipid"
+      "etherlipid",
+      "Plasmalogens"
      ]
     },
     {
@@ -3356,14 +3326,14 @@
      ]
     },
     {
-     "answer": "Phospholipase A2",
+     "answer": "Lysophospholipids (made by phospholipase A2)",
      "tier": "low",
      "aliases": [
       "phospholipase",
       "phospholipases",
       "lysophospholipids",
       "lysophospholipid",
-      "phospholipase C"
+      "Phospholipase A2"
      ]
     },
     {
@@ -3384,13 +3354,6 @@
      ]
     },
     {
-     "answer": "Statins",
-     "tier": "low",
-     "aliases": [
-      "statin"
-     ]
-    },
-    {
      "answer": "Sodium or other salts",
      "tier": "low",
      "aliases": [
@@ -3402,6 +3365,25 @@
       "salt concentration",
       "ions",
       "cations"
+     ]
+    },
+    {
+     "answer": "Hopanoids",
+     "tier": "low",
+     "aliases": [
+      "hopanoid"
+     ]
+    },
+    {
+     "answer": "Ergosterol",
+     "tier": "low"
+    },
+    {
+     "answer": "Carotenoids",
+     "tier": "low",
+     "aliases": [
+      "carotenoid",
+      "beta-carotene"
      ]
     }
    ]
@@ -3416,7 +3398,8 @@
     "Wikipedia: Lipid-lowering agent, https://en.wikipedia.org/wiki/Lipid-lowering_agent",
     "HCPLive, FDA approves lerodalcibep (December 2025), https://www.hcplive.com/view/fda-approves-lerodalcibep-liga-lerochol-for-ldl-c-reduction-in-hypercholesterolemia",
     "WebMD, FDA approves Redemplo (November 2025), https://www.webmd.com/drugs/updates/fda-approves-redemplo-lower-triglycerides",
-    "General knowledge: statins and other lipid drugs, taught in pharmacology courses"
+    "General knowledge: statins and other lipid drugs, taught in pharmacology courses",
+    "FDA, history paper on statins (triparanol approved 1959, withdrawn 1962), https://www.fda.gov/media/110452/download"
    ],
    "answers": [
     {
@@ -3571,7 +3554,6 @@
       "ethyl EPA",
       "EPA",
       "ethyl eicosapentaenoic acid",
-      "fish oil",
       "icosapent"
      ]
     },
@@ -3620,7 +3602,8 @@
       "Omacor",
       "omega-3 ethyl esters",
       "omega-3",
-      "omega-3 fatty acids"
+      "omega-3 fatty acids",
+      "fish oil"
      ]
     },
     {
@@ -3688,6 +3671,13 @@
      "aliases": [
       "Trilipix",
       "Fibricor"
+     ]
+    },
+    {
+     "answer": "Triparanol",
+     "tier": "off",
+     "aliases": [
+      "MER/29"
      ]
     }
    ],
@@ -3781,13 +3771,8 @@
       "all-trans-retinoic acid",
       "ATRA",
       "retinoate",
-      "isotretinoin",
-      "13-cis-retinoic acid",
       "vitamin A acid",
-      "9-cis-retinoic acid",
-      "alitretinoin",
-      "Retin-A",
-      "Accutane"
+      "Retin-A"
      ]
     },
     {
@@ -4024,6 +4009,21 @@
       "D5",
       "sitocalciferol"
      ]
+    },
+    {
+     "answer": "Isotretinoin",
+     "tier": "low",
+     "aliases": [
+      "13-cis-retinoic acid",
+      "Accutane"
+     ]
+    },
+    {
+     "answer": "Alitretinoin",
+     "tier": "low",
+     "aliases": [
+      "9-cis-retinoic acid"
+     ]
     }
    ],
    "reject": [
@@ -4051,7 +4051,9 @@
    "sources": [
     "Wikipedia: List of unsaturated fatty acids, https://en.wikipedia.org/wiki/List_of_unsaturated_fatty_acids",
     "Wikipedia: Docosapentaenoic acid, https://en.wikipedia.org/wiki/Docosapentaenoic_acid",
-    "General knowledge: essential fatty acids, taught in any biochemistry course"
+    "General knowledge: essential fatty acids, taught in any biochemistry course",
+    "PubChem compound names and structures for the rarer acids (vernolic, sterculic, malvalic, tariric, crepenynic, ximenynic, jacaric, nisinic and others), https://pubchem.ncbi.nlm.nih.gov/",
+    "LIPID MAPS classes sorbic, crotonic, angelic and tiglic acid as fatty acids, https://www.lipidmaps.org/databases/lmsd/LMFA01020030"
    ],
    "answers": [
     {
@@ -4600,17 +4602,14 @@
       "10-hydroxy-2-decenoic acid",
       "10-HDA",
       "queen bee acid",
-      "Royal jelly",
-      "10-hydroxy-2-decenoic",
-      "queen bee"
+      "10-hydroxy-2-decenoic"
      ]
     },
     {
      "answer": "Angelic acid",
      "tier": "low",
      "aliases": [
-      "Angelic",
-      "tiglic"
+      "Angelic"
      ]
     },
     {
@@ -4622,7 +4621,11 @@
     },
     {
      "answer": "Tiglic acid",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "tiglic",
+      "tiglate"
+     ]
     }
    ],
    "reject": [
@@ -4651,7 +4654,7 @@
   },
   {
    "id": "lipids-membranes-11",
-   "text": "Name an eicosanoid, an oxidized signaling molecule made from a 20-carbon fatty acid such as arachidonic acid",
+   "text": "Name an eicosanoid, an oxygenated molecule made from a 20-carbon fatty acid such as arachidonic acid",
    "difficulty": "medium",
    "family": "eicosanoids",
    "note": "The name comes from the Greek eikosi, twenty, for the 20 carbons in the starting fatty acid.",
@@ -5269,8 +5272,7 @@
       "peanut",
       "groundnut",
       "peanuts",
-      "arachis",
-      "legume"
+      "arachis"
      ]
     },
     {
@@ -5324,11 +5326,7 @@
       "cow",
       "cattle",
       "cows",
-      "bovine",
-      "rumen (rumenic)",
-      "rumen",
-      "ruminants",
-      "ruminant"
+      "bovine"
      ]
     },
     {
@@ -5477,8 +5475,7 @@
      "tier": "low",
      "aliases": [
       "wood",
-      "wood tar",
-      "lignin"
+      "wood tar"
      ]
     },
     {
@@ -5637,9 +5634,7 @@
      "tier": "off",
      "aliases": [
       "montan wax",
-      "mountain",
-      "lignite",
-      "coal"
+      "mountain"
      ]
     },
     {
@@ -5744,6 +5739,15 @@
      "aliases": [
       "royal jelly"
      ]
+    },
+    {
+     "answer": "Rumen (rumenic)",
+     "tier": "low",
+     "aliases": [
+      "rumen",
+      "ruminant",
+      "ruminants"
+     ]
     }
    ],
    "reject": [
@@ -5769,11 +5773,12 @@
    "text": "Name a two-tailed phospholipid by its four-letter abbreviation: two letters for the tails, two for the head",
    "difficulty": "medium",
    "family": "phospholipids",
-   "note": "DSPC, with two straight 18-carbon tails, is the helper phospholipid in both COVID-19 mRNA vaccines.",
+   "note": "DSPC, with two straight 18-carbon tails, is the helper phospholipid in both the Pfizer-BioNTech and Moderna COVID-19 vaccines.",
    "sources": [
     "Avanti Research, Phase Transition Temperatures for Glycerophospholipids, https://avantiresearch.com/tech-support/physical-properties/phase-transition-temps",
     "Pfizer Medical, COVID-19 vaccine description, https://www.pfizermedical.com/pfizer-biontech-covid-19-vaccine/description",
-    "General knowledge: lipid abbreviations used in membrane biophysics papers and supplier catalogs"
+    "General knowledge: lipid abbreviations used in membrane biophysics papers and supplier catalogs",
+    "MARTINI 2 lipidome (DIPC), https://cgmartini.nl/docs/downloads/force-field-parameters/martini2/lipidome.html"
    ],
    "answers": [
     {
@@ -6608,10 +6613,7 @@
      "answer": "Beeswax",
      "tier": "well",
      "aliases": [
-      "bee wax",
-      "honeycomb",
-      "bees",
-      "bee"
+      "bee wax"
      ]
     },
     {
@@ -6640,7 +6642,6 @@
      "aliases": [
       "carnauba",
       "car wax",
-      "palm wax",
       "brazil wax",
       "Copernicia wax",
       "carnuba"
@@ -6805,8 +6806,7 @@
      "answer": "Shellac wax",
      "tier": "low",
      "aliases": [
-      "lac wax",
-      "shellac"
+      "lac wax"
      ]
     },
     {
@@ -7000,7 +7000,8 @@
      "answer": "Palm oil wax",
      "tier": "low",
      "aliases": [
-      "palm kernel wax"
+      "palm kernel wax",
+      "palm wax"
      ]
     },
     {
@@ -7021,7 +7022,8 @@
     "cutin",
     "suberin",
     "polish",
-    "oil"
+    "oil",
+    "shellac"
    ]
   },
   {
@@ -7308,14 +7310,15 @@
      ]
     },
     {
-     "answer": "Zwittergent 3-12",
+     "answer": "Zwittergent (3-12 or 3-14)",
      "tier": "low",
      "aliases": [
       "Zwittergent",
       "Zwittergent 3-14",
       "sulfobetaine",
       "SB3-12",
-      "SB-12"
+      "SB-12",
+      "Zwittergent 3-12"
      ]
     },
     {
@@ -7451,11 +7454,12 @@
      "tier": "low"
     },
     {
-     "answer": "Facial amphiphile",
+     "answer": "Facial or tripod amphiphile",
      "tier": "low",
      "aliases": [
       "tripod amphiphile",
-      "facial amphiphiles"
+      "facial amphiphiles",
+      "Facial amphiphile"
      ]
     },
     {
@@ -7667,12 +7671,11 @@
       "LCP",
       "cubic phase",
       "lipid cubic phase",
-      "in meso",
-      "monoolein"
+      "in meso"
      ]
     },
     {
-     "answer": "SMALP",
+     "answer": "Polymer nanodisc (SMALP or DIBMA)",
      "tier": "mid",
      "aliases": [
       "SMA lipid particle",
@@ -7683,7 +7686,8 @@
       "SMA",
       "styrene maleic acid copolymer",
       "polymer nanodisc",
-      "DIBMA"
+      "DIBMA",
+      "SMALP"
      ]
     },
     {
@@ -7692,7 +7696,6 @@
      "aliases": [
       "monolayer",
       "Langmuir monolayer",
-      "Langmuir trough",
       "Langmuir film",
       "Langmuir-Blodgett film",
       "monolayers"
@@ -7776,7 +7779,7 @@
      ]
     },
     {
-     "answer": "Tethered bilayer",
+     "answer": "Tethered bilayer or vesicle",
      "tier": "low",
      "aliases": [
       "tethered lipid bilayer",
@@ -7784,7 +7787,8 @@
       "tBLM",
       "tethered vesicle",
       "tethered membrane",
-      "tethered vesicles"
+      "tethered vesicles",
+      "Tethered bilayer"
      ]
     },
     {
@@ -7842,8 +7846,7 @@
       "patch",
       "excised patch",
       "inside-out patch",
-      "outside-out patch",
-      "patch clamp"
+      "outside-out patch"
      ]
     },
     {
@@ -7937,8 +7940,7 @@
      "tier": "low",
      "aliases": [
       "rHDL",
-      "discoidal HDL",
-      "HDL"
+      "discoidal HDL"
      ]
     },
     {
@@ -8017,14 +8019,6 @@
     {
      "answer": "Purple membrane",
      "tier": "low"
-    },
-    {
-     "answer": "Bacterial minicell",
-     "tier": "low",
-     "aliases": [
-      "minicell",
-      "minicells"
-     ]
     },
     {
      "answer": "Polymersome",
@@ -8266,10 +8260,7 @@
       "lipoprotein lipase deficiency",
       "LPL deficiency",
       "chylomicronemia",
-      "familial hypertriglyceridemia",
-      "type I hyperlipoproteinemia",
-      "hyperlipoproteinemia",
-      "hypertriglyceridemia"
+      "type I hyperlipoproteinemia"
      ]
     },
     {
@@ -8412,14 +8403,6 @@
      ]
     },
     {
-     "answer": "Galactosialidosis",
-     "tier": "off",
-     "aliases": [
-      "Goldberg syndrome",
-      "cathepsin A deficiency"
-     ]
-    },
-    {
      "answer": "Fucosidosis",
      "tier": "off",
      "aliases": [
@@ -8458,13 +8441,6 @@
      "aliases": [
       "Schnyder crystalline corneal dystrophy",
       "Schnyder"
-     ]
-    },
-    {
-     "answer": "Familial combined hyperlipidemia",
-     "tier": "low",
-     "aliases": [
-      "combined hyperlipidemia"
      ]
     },
     {
@@ -8699,7 +8675,7 @@
      ]
     },
     {
-     "answer": "Rhodamine-PE",
+     "answer": "Rhodamine lipid (such as rhodamine-PE)",
      "tier": "mid",
      "aliases": [
       "lissamine rhodamine PE",
@@ -8710,8 +8686,7 @@
       "rhodamine-DHPE",
       "Texas Red DHPE",
       "rhodamine",
-      "Texas Red",
-      "rhodamine B"
+      "rhodamine-PE"
      ]
     },
     {
@@ -9386,13 +9361,13 @@
      ]
     },
     {
-     "answer": "Sphingosine phosphonolipid",
+     "answer": "Ceramide aminoethylphosphonate",
      "tier": "off",
      "aliases": [
-      "ceramide aminoethylphosphonate",
       "ceramide 2-aminoethylphosphonate",
       "phosphonosphingolipid",
-      "CAEP"
+      "CAEP",
+      "Sphingosine phosphonolipid"
      ]
     },
     {
@@ -9496,10 +9471,6 @@
      "aliases": [
       "Lc3"
      ]
-    },
-    {
-     "answer": "Trimethylsphingosine",
-     "tier": "low"
     },
     {
      "answer": "Digalactosylceramide",
@@ -9864,13 +9835,6 @@
     {
      "answer": "Beta-VLDL",
      "tier": "low"
-    },
-    {
-     "answer": "Haptoglobin-related protein",
-     "tier": "off",
-     "aliases": [
-      "HPR"
-     ]
     }
    ],
    "reject": [
@@ -9958,7 +9922,6 @@
      "aliases": [
       "hydrogenated soy phosphatidylcholine",
       "hydrogenated soy PC",
-      "soy PC",
       "phosphatidylcholine",
       "lecithin",
       "hydrogenated soybean phosphatidylcholine",
@@ -10079,7 +10042,6 @@
      "aliases": [
       "MPL",
       "MPLA",
-      "lipid A",
       "3-O-desacyl-4'-monophosphoryl lipid A"
      ]
     },
@@ -10098,7 +10060,8 @@
     "polysorbate 80",
     "triolean",
     "DLinDMA",
-    "tricaprin"
+    "tricaprin",
+    "lipid A"
    ]
   },
   {
@@ -11307,10 +11270,6 @@
      ]
     },
     {
-     "answer": "MDM34",
-     "tier": "low"
-    },
-    {
      "answer": "AlgE",
      "tier": "off",
      "aliases": [
@@ -11377,10 +11336,10 @@
      "tier": "low"
     },
     {
-     "answer": "Parasporin",
+     "answer": "Parasporin-2",
      "tier": "low",
      "aliases": [
-      "parasporin-2"
+      "parasporin"
      ]
     },
     {
@@ -11412,8 +11371,11 @@
      "tier": "low"
     },
     {
-     "answer": "Delta toxin",
-     "tier": "low"
+     "answer": "Clostridium perfringens delta toxin",
+     "tier": "low",
+     "aliases": [
+      "Delta toxin"
+     ]
     }
    ],
    "reject": [
@@ -11449,7 +11411,7 @@
    "text": "Name a prostaglandin or prostaglandin analog used as a medicine for people or animals",
    "difficulty": "hard",
    "family": "prostanoid-drugs",
-   "note": "Glaucoma patients on these eye drops grew longer lashes, and that side effect became its own cosmetic prescription.",
+   "note": "Some glaucoma patients on prostaglandin eye drops grew longer lashes, and that side effect became its own cosmetic prescription.",
    "sources": [
     "WHO ATC index, G02AD, S01EE, A02BB, B01AC and C01EA, https://atcddd.fhi.no/atc_ddd_index/?code=G02AD",
     "WHO ATCvet index, QG02AD, https://atcddd.fhi.no/atcvet/atcvet_index/?code=QG02AD",
@@ -11692,7 +11654,7 @@
   },
   {
    "id": "lipids-membranes-26",
-   "text": "Name a protein that flips, flops or scrambles lipids from one side of a membrane to the other",
+   "text": "Name a protein (partner subunits count) that flips, flops or scrambles lipids from one side of a membrane to the other",
    "difficulty": "hard",
    "family": "flippases",
    "note": "Most flippases and floppases burn ATP to build up lipid asymmetry; scramblases need none and simply let it run down.",
@@ -11985,10 +11947,6 @@
      "tier": "low"
     },
     {
-     "answer": "RFT1",
-     "tier": "low"
-    },
-    {
      "answer": "Xkr4",
      "tier": "low",
      "aliases": [
@@ -12217,13 +12175,6 @@
      ]
     },
     {
-     "answer": "PTCH2",
-     "tier": "low",
-     "aliases": [
-      "Patched-2"
-     ]
-    },
-    {
      "answer": "ATG9B",
      "tier": "low"
     },
@@ -12269,7 +12220,7 @@
    "text": "Name a human protein that can be held on the cell surface by a GPI anchor",
    "difficulty": "hard",
    "family": "gpi-anchored",
-   "note": "In the blood disease PNH, cells lose the enzyme PIGA and so every GPI anchor; complement then bursts the unprotected red cells.",
+   "note": "In the blood disease PNH, a clone of blood cells loses the enzyme PIGA and with it the GPI anchors; complement then bursts the unprotected red cells.",
    "sources": [
     "UniProt, reviewed human proteins annotated as GPI-anchored (keyword KW-0336), https://www.uniprot.org/keywords/KW-0336",
     "Wikipedia: Paroxysmal nocturnal hemoglobinuria, https://en.wikipedia.org/wiki/Paroxysmal_nocturnal_hemoglobinuria",
@@ -13067,7 +13018,6 @@
       "CNTN1",
       "contactin",
       "contactins",
-      "F3",
       "Glycoprotein gp135",
       "Neural cell surface protein F3"
      ]
@@ -13731,6 +13681,13 @@
       "CD58",
       "LFA-3"
      ]
+    },
+    {
+     "answer": "LY6S",
+     "tier": "low",
+     "aliases": [
+      "Lymphocyte antigen 6S"
+     ]
     }
    ],
    "reject": [
@@ -13893,7 +13850,7 @@
   },
   {
    "id": "lipids-membranes-29",
-   "text": "Name a protein marker, lipid, toxin, dye or drug used to label, isolate or break up lipid rafts",
+   "text": "Name a protein marker, lipid, toxin, dye or drug used to label, isolate or break up lipid rafts or caveolae",
    "difficulty": "hard",
    "family": "raft-tools",
    "note": "Rafts were long defined by what cold Triton X-100 failed to dissolve, and whether that reflects living cells is still argued.",
@@ -14225,10 +14182,6 @@
      ]
     },
     {
-     "answer": "U18666A",
-     "tier": "low"
-    },
-    {
      "answer": "Stomatin",
      "tier": "low"
     },
@@ -14388,13 +14341,6 @@
      "tier": "low",
      "aliases": [
       "PV-1"
-     ]
-    },
-    {
-     "answer": "Podocin",
-     "tier": "off",
-     "aliases": [
-      "NPHS2"
      ]
     },
     {

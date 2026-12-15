@@ -1,0 +1,448 @@
+{
+ "changes": [
+  {
+   "id": "lipids-membranes-02",
+   "what": "Archaeol phospholipid: removed alias(es) archaeol, archaeal ether lipid",
+   "why": "Archaeol is the diether core with no phosphate, so it is not a phospholipid; many archaeal ether lipids are glycolipids.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-03",
+   "what": "Reworded prompt from \"Name a steroid hormone made in the human body, or any steroid between cholesterol and one (cholesterol counts)\" to \"Name a human steroid hormone or neurosteroid (secosteroids count), or any steroid on the path from cholesterol to one\"",
+   "why": "Calcitriol is a secosteroid, and allopregnanolone, THDOC and pregnenolone sulfate are neurosteroids; experts could dispute all of them under \"steroid hormone\". Cholesterol is still included as the start of the path.",
+   "source": "General knowledge: question wording"
+  },
+  {
+   "id": "lipids-membranes-03",
+   "what": "20,22-Dihydroxycholesterol: removed alias(es) 22-hydroxycholesterol, 22R-hydroxycholesterol, 20-hydroxycholesterol; now a separate answer \"22R-Hydroxycholesterol\"",
+   "why": "The mono-hydroxy sterols are different compounds. P450scc makes 22R-hydroxycholesterol first, then the 20,22-diol; 20-hydroxycholesterol is not a normal intermediate.",
+   "source": "General knowledge: the P450scc (CYP11A1) reaction, taught with steroidogenesis"
+  },
+  {
+   "id": "lipids-membranes-04",
+   "what": "Lipoprotein: removed alias(es) lipoprotein lipase; now a separate answer \"Lipoprotein lipase\"",
+   "why": "An enzyme, not a lipoprotein particle; still a valid LIPO term.",
+   "source": "General knowledge: standard biochemistry vocabulary"
+  },
+  {
+   "id": "lipids-membranes-04",
+   "what": "Lipoproteinemia: removed alias(es) lipoproteinosis; now a separate answer \"Lipoproteinosis\"",
+   "why": "Surfactant build-up in the lung (alveolar lipoproteinosis), not a blood lipoprotein disorder.",
+   "source": "General knowledge: standard medical vocabulary"
+  },
+  {
+   "id": "lipids-membranes-04",
+   "what": "Took \"liposomal doxorubicin hydrochloride\" off the reject list",
+   "why": "It starts with LIPO, so it is not a wrong answer.",
+   "source": "General knowledge: spelling"
+  },
+  {
+   "id": "lipids-membranes-06",
+   "what": "Removed answer(s): Cape chestnut, Pracaxi, Grapefruit, Radish",
+   "why": "The list describes these for skin care, soap or fuel and gives no food use, so \"edible oil\" is not supported.",
+   "source": "Wikipedia: List of vegetable oils, https://en.wikipedia.org/wiki/List_of_vegetable_oils"
+  },
+  {
+   "id": "lipids-membranes-06",
+   "what": "Removed answer(s): Meadowfoam",
+   "why": "The unpurified oil is not suitable for eating; its uses are cosmetic and industrial.",
+   "source": "Wikipedia: Meadowfoam seed oil, https://en.wikipedia.org/wiki/Meadowfoam_seed_oil"
+  },
+  {
+   "id": "lipids-membranes-06",
+   "what": "Renamed \"Pumpkin\" to \"Pumpkin or squash\"",
+   "why": "Butternut squash seed oil was accepted as \"Pumpkin\" but is a different crop.",
+   "source": "Wikipedia: List of vegetable oils, https://en.wikipedia.org/wiki/List_of_vegetable_oils"
+  },
+  {
+   "id": "lipids-membranes-06",
+   "what": "Sal: removed alias(es) shorea",
+   "why": "Shorea is the genus of both sal and the illipe (Borneo tallow) nut, which is a separate answer.",
+   "source": "Wikipedia: List of vegetable oils, https://en.wikipedia.org/wiki/List_of_vegetable_oils"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Reworded prompt from \"Name a condition, lipid or chemical that makes a lipid bilayer more or less fluid\" to \"Name a condition, molecule or lipid feature that makes a lipid bilayer more or less fluid\"",
+   "why": "Chain length, unsaturation, branching and head groups were accepted but are features, not a \"condition, lipid or chemical\".",
+   "source": "General knowledge: question wording"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Removed answer(s): Statins",
+   "why": "Statins block cholesterol synthesis in cells; they are not an agent that changes a bilayer directly.",
+   "source": "General knowledge: statin mechanism"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Cholesterol: removed alias(es) hopanoids; now a separate answer \"Hopanoids\"",
+   "why": "Hopanoids are bacterial triterpenoids, not sterols.",
+   "source": "General knowledge: bacterial membrane lipids"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Cholesterol: removed alias(es) ergosterol; now a separate answer \"Ergosterol\"",
+   "why": "A different molecule: the fungal sterol.",
+   "source": "General knowledge: fungal membrane sterols"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Vitamin E: removed alias(es) carotenoids, vitamin A, beta-carotene, carotenoid; now a separate answer \"Carotenoids\"",
+   "why": "Carotenoids and vitamin A are not vitamin E.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Sphingomyelin: removed alias(es) lipid rafts, rafts, lipidraft",
+   "why": "A raft is an ordered region of a membrane, a result of composition and not a cause of it.",
+   "source": "General knowledge: membrane domains"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Renamed \"Sphingomyelin\" to \"Sphingolipids (such as sphingomyelin)\"",
+   "why": "Ceramide and sphingolipids were aliases of sphingomyelin.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Cyclopropane fatty acids: removed alias(es) ladderanes",
+   "why": "Ladderanes have fused cyclobutane rings, not cyclopropane.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Renamed \"Plasmalogens\" to \"Ether lipids (such as plasmalogens)\"",
+   "why": "Archaeal tetraether lipids are ether lipids but not plasmalogens.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Renamed \"Calcium\" to \"Calcium or other divalent ions\"",
+   "why": "Magnesium was an alias of calcium.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Renamed \"DMSO\" to \"Solvent or cryoprotectant (such as DMSO)\"",
+   "why": "Glycerol and organic solvents were aliases of DMSO.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Renamed \"Trehalose\" to \"Sugars (such as trehalose)\"",
+   "why": "Sucrose was an alias of trehalose.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Renamed \"Membrane tension\" to \"Membrane tension or curvature\"",
+   "why": "Curvature and osmotic pressure were aliases of tension.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Phospholipase A2: removed alias(es) phospholipase C",
+   "why": "Phospholipase C makes diacylglycerol, not lysolipids: a different enzyme.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-07",
+   "what": "Renamed \"Phospholipase A2\" to \"Lysophospholipids (made by phospholipase A2)\"",
+   "why": "The lysolipid is what loosens the packing; the enzyme only produces it.",
+   "source": "General knowledge: lipid biochemistry"
+  },
+  {
+   "id": "lipids-membranes-08",
+   "what": "Icosapent ethyl: removed alias(es) fish oil (moved to Omega-3-acid ethyl esters)",
+   "why": "Icosapent ethyl is purified EPA ester; prescription fish oil is the mixed omega-3 ester product.",
+   "source": "General knowledge: Lovaza and Vascepa compositions"
+  },
+  {
+   "id": "lipids-membranes-08",
+   "what": "Added answer: Triparanol",
+   "why": "The prompt counts withdrawn drugs, and FDA approved this cholesterol drug in 1959 and saw it withdrawn in 1962.",
+   "source": "FDA, history paper on statins (triparanol approved 1959, withdrawn 1962), https://www.fda.gov/media/110452/download"
+  },
+  {
+   "id": "lipids-membranes-09",
+   "what": "Retinoic acid: removed alias(es) isotretinoin, 13-cis-retinoic acid, Accutane; now a separate answer \"Isotretinoin\"",
+   "why": "A separate cis isomer with its own name and drug use; retinoic acid means the all-trans form.",
+   "source": "General knowledge: retinoid isomers"
+  },
+  {
+   "id": "lipids-membranes-09",
+   "what": "Retinoic acid: removed alias(es) alitretinoin, 9-cis-retinoic acid; now a separate answer \"Alitretinoin\"",
+   "why": "A separate cis isomer (the RXR ligand) with its own name and drug use.",
+   "source": "General knowledge: retinoid isomers"
+  },
+  {
+   "id": "lipids-membranes-10",
+   "what": "Angelic acid: removed alias(es) tiglic",
+   "why": "Tiglic acid is the trans isomer and already a separate answer.",
+   "source": "LIPID MAPS LMFA01020029 and LMFA01020030, https://www.lipidmaps.org/databases/lmsd/LMFA01020030"
+  },
+  {
+   "id": "lipids-membranes-10",
+   "what": "Royal jelly acid: removed alias(es) Royal jelly, queen bee",
+   "why": "The food and the insect are not fatty acids.",
+   "source": "General knowledge: 10-hydroxy-2-decenoic acid"
+  },
+  {
+   "id": "lipids-membranes-11",
+   "what": "Reworded prompt from \"Name an eicosanoid, an oxidized signaling molecule made from a 20-carbon fatty acid such as arachidonic acid\" to \"Name an eicosanoid, an oxygenated molecule made from a 20-carbon fatty acid such as arachidonic acid\"",
+   "why": "\"Signaling molecule\" excluded inactive products that are accepted, such as thromboxane B2, 6-keto-PGF1-alpha and the urinary metabolites.",
+   "source": "General knowledge: question wording"
+  },
+  {
+   "id": "lipids-membranes-12",
+   "what": "Peanut (arachidic, arachidonic): removed alias(es) legume",
+   "why": "The name comes from Arachis, the peanut, not from legumes in general.",
+   "source": "Wikipedia: Arachidic acid, https://en.wikipedia.org/wiki/Arachidic_acid"
+  },
+  {
+   "id": "lipids-membranes-12",
+   "what": "Cow (vaccenic): removed alias(es) rumen (rumenic), rumen, ruminants, ruminant; now a separate answer \"Rumen (rumenic)\"",
+   "why": "Vaccenic acid is named after the cow (vacca); rumenic acid is named after the rumen.",
+   "source": "Wikipedia: Vaccenic acid, https://en.wikipedia.org/wiki/Vaccenic_acid"
+  },
+  {
+   "id": "lipids-membranes-12",
+   "what": "Wood (lignoceric): removed alias(es) lignin",
+   "why": "Built from Latin lignum (wood) and cera (wax), not from the polymer lignin.",
+   "source": "Wiktionary: lignoceric, https://en.wiktionary.org/wiki/lignoceric"
+  },
+  {
+   "id": "lipids-membranes-12",
+   "what": "Montan wax (montanic): removed alias(es) lignite, coal",
+   "why": "Named after montan wax (Latin montanus, of the mountain), not the coal it is extracted from.",
+   "source": "Wiktionary: montanic, https://en.wiktionary.org/wiki/montanic"
+  },
+  {
+   "id": "lipids-membranes-13",
+   "what": "Rewrote note",
+   "why": "\"Both COVID-19 mRNA vaccines\" is out of date: more than two are licensed.",
+   "source": "Pfizer Medical, COVID-19 vaccine description, https://www.pfizermedical.com/pfizer-biontech-covid-19-vaccine/description"
+  },
+  {
+   "id": "lipids-membranes-15",
+   "what": "Carnauba wax: removed alias(es) palm wax (moved to Palm oil wax)",
+   "why": "Palm wax on a candle label means hydrogenated palm oil, not carnauba.",
+   "source": "General knowledge: candle waxes"
+  },
+  {
+   "id": "lipids-membranes-15",
+   "what": "Beeswax: removed alias(es) honeycomb, bees, bee",
+   "why": "A honeycomb is made of wax and a bee makes it; neither is a wax.",
+   "source": "General knowledge: beeswax"
+  },
+  {
+   "id": "lipids-membranes-15",
+   "what": "Shellac wax: removed alias(es) shellac",
+   "why": "Shellac is the resin; shellac wax is the minor wax fraction removed from it.",
+   "source": "General knowledge: shellac composition"
+  },
+  {
+   "id": "lipids-membranes-16",
+   "what": "Renamed \"Zwittergent 3-12\" to \"Zwittergent (3-12 or 3-14)\"",
+   "why": "The 3-14 homolog is a different detergent.",
+   "source": "General knowledge: detergent catalogs"
+  },
+  {
+   "id": "lipids-membranes-16",
+   "what": "Renamed \"Facial amphiphile\" to \"Facial or tripod amphiphile\"",
+   "why": "Tripod amphiphiles are a separate detergent design.",
+   "source": "General knowledge: novel amphiphiles for membrane proteins"
+  },
+  {
+   "id": "lipids-membranes-17",
+   "what": "Removed answer(s): Bacterial minicell",
+   "why": "Minicells are whole anucleate cells with cytoplasm, neither a membrane mimic nor a cell-free membrane preparation.",
+   "source": "General knowledge: bacterial minicells"
+  },
+  {
+   "id": "lipids-membranes-17",
+   "what": "Lipidic cubic phase: removed alias(es) monoolein",
+   "why": "Monoolein is the lipid used to make the phase, not the mimic itself.",
+   "source": "General knowledge: in meso crystallization"
+  },
+  {
+   "id": "lipids-membranes-17",
+   "what": "Lipid monolayer: removed alias(es) Langmuir trough",
+   "why": "The trough is the instrument.",
+   "source": "General knowledge: monolayer methods"
+  },
+  {
+   "id": "lipids-membranes-17",
+   "what": "Excised membrane patch: removed alias(es) patch clamp",
+   "why": "Patch clamp is the recording technique, not a membrane preparation.",
+   "source": "General knowledge: electrophysiology"
+  },
+  {
+   "id": "lipids-membranes-17",
+   "what": "Reconstituted HDL: removed alias(es) HDL",
+   "why": "Native HDL is a blood lipoprotein; the membrane mimic is the reconstituted particle.",
+   "source": "General knowledge: lipoproteins"
+  },
+  {
+   "id": "lipids-membranes-17",
+   "what": "Renamed \"SMALP\" to \"Polymer nanodisc (SMALP or DIBMA)\"",
+   "why": "DIBMA is a different polymer from SMA.",
+   "source": "General knowledge: polymer nanodiscs"
+  },
+  {
+   "id": "lipids-membranes-17",
+   "what": "Renamed \"Tethered bilayer\" to \"Tethered bilayer or vesicle\"",
+   "why": "Tethered vesicles were aliases of a tethered planar bilayer.",
+   "source": "General knowledge: model membranes"
+  },
+  {
+   "id": "lipids-membranes-18",
+   "what": "Removed answer(s): Familial combined hyperlipidemia",
+   "why": "A polygenic rise in blood lipids rather than a single inherited storage defect; build-up in cells or tissues is not a defining feature.",
+   "source": "General knowledge: lipoprotein disorders"
+  },
+  {
+   "id": "lipids-membranes-18",
+   "what": "Removed answer(s): Galactosialidosis",
+   "why": "Classed mainly as a glycoprotein storage disease (sialyl-oligosaccharides); the source consulted does not name a lipid.",
+   "source": "Wikipedia: Galactosialidosis, https://en.wikipedia.org/wiki/Galactosialidosis"
+  },
+  {
+   "id": "lipids-membranes-18",
+   "what": "Familial chylomicronemia syndrome: removed alias(es) familial hypertriglyceridemia, hyperlipoproteinemia, hypertriglyceridemia",
+   "why": "Familial hypertriglyceridemia (type IV) is a different disease and the other two are general lab findings.",
+   "source": "General knowledge: Fredrickson classification"
+  },
+  {
+   "id": "lipids-membranes-19",
+   "what": "Rhodamine-PE: removed alias(es) Texas Red, rhodamine B",
+   "why": "Bare Texas Red and rhodamine B are water-soluble dyes, not membrane lipids.",
+   "source": "General knowledge: fluorescent lipid probes"
+  },
+  {
+   "id": "lipids-membranes-19",
+   "what": "Renamed \"Rhodamine-PE\" to \"Rhodamine lipid (such as rhodamine-PE)\"",
+   "why": "Covers the DOPE, DHPE and Texas Red DHPE conjugates it accepts.",
+   "source": "General knowledge: fluorescent lipid probes"
+  },
+  {
+   "id": "lipids-membranes-20",
+   "what": "Removed answer(s): Trimethylsphingosine",
+   "why": "Known as a synthetic PKC inhibitor; I could not confirm it as a natural sphingoid base.",
+   "source": "General knowledge: sphingosine analogs"
+  },
+  {
+   "id": "lipids-membranes-20",
+   "what": "Renamed \"Sphingosine phosphonolipid\" to \"Ceramide aminoethylphosphonate\"",
+   "why": "Use the actual compound name.",
+   "source": "General knowledge: marine invertebrate sphingolipids"
+  },
+  {
+   "id": "lipids-membranes-21",
+   "what": "Removed answer(s): Haptoglobin-related protein",
+   "why": "A protein carried on a minor HDL fraction, described alongside the apolipoproteins apoA-I and apoL-I but not itself named one.",
+   "source": "Haptoglobin-related protein in HDL and trypanosome lytic factor, https://pmc.ncbi.nlm.nih.gov/articles/PMC3337153"
+  },
+  {
+   "id": "lipids-membranes-22",
+   "what": "HSPC: removed alias(es) soy PC",
+   "why": "Unhydrogenated soy PC is a different, unsaturated lipid.",
+   "source": "openFDA label for AmBisome (hydrogenated soy phosphatidylcholine), https://api.fda.gov/drug/label.json?search=openfda.brand_name:ambisome"
+  },
+  {
+   "id": "lipids-membranes-22",
+   "what": "Monophosphoryl lipid A: removed alias(es) lipid A",
+   "why": "Lipid A is the toxic diphosphoryl parent, not the detoxified MPL in the vaccine.",
+   "source": "A Review of Liposomes as a Drug Delivery System, https://pmc.ncbi.nlm.nih.gov/articles/PMC8879473/"
+  },
+  {
+   "id": "lipids-membranes-24",
+   "what": "Removed answer(s): MDM34",
+   "why": "UniProt only infers membrane beta strands from the absence of helices; its known barrel-like domain (SMP) carries lipids rather than crossing the membrane.",
+   "source": "UniProt MDM34 (P53083), https://www.uniprot.org/uniprotkb/P53083/entry"
+  },
+  {
+   "id": "lipids-membranes-24",
+   "what": "Renamed \"Parasporin\" to \"Parasporin-2\"",
+   "why": "Other parasporins are three-domain toxins that insert helices; parasporin-2 is the beta-barrel one.",
+   "source": "General knowledge: Bacillus thuringiensis parasporins"
+  },
+  {
+   "id": "lipids-membranes-24",
+   "what": "Renamed \"Delta toxin\" to \"Clostridium perfringens delta toxin\"",
+   "why": "Staphylococcal delta toxin is a small helical peptide; only the clostridial one is a beta barrel.",
+   "source": "General knowledge: bacterial pore-forming toxins"
+  },
+  {
+   "id": "lipids-membranes-25",
+   "what": "Rewrote note",
+   "why": "\"These eye drops\" had nothing to refer to.",
+   "source": "Wikipedia: Bimatoprost, https://en.wikipedia.org/wiki/Bimatoprost"
+  },
+  {
+   "id": "lipids-membranes-26",
+   "what": "Reworded prompt from \"Name a protein that flips, flops or scrambles lipids from one side of a membrane to the other\" to \"Name a protein (partner subunits count) that flips, flops or scrambles lipids from one side of a membrane to the other\"",
+   "why": "CDC50A, CDC50B and Lem3 are needed partner subunits that do not move lipid themselves.",
+   "source": "General knowledge: question wording"
+  },
+  {
+   "id": "lipids-membranes-26",
+   "what": "Removed answer(s): RFT1",
+   "why": "Its role is openly disputed: microsome and reconstitution work finds flipping without it, while a newer paper says it is the flippase.",
+   "source": "Rft1 papers for and against, https://pmc.ncbi.nlm.nih.gov/articles/PMC11182771/ and https://pubmed.ncbi.nlm.nih.gov/39025454/"
+  },
+  {
+   "id": "lipids-membranes-26",
+   "what": "Removed answer(s): PTCH2",
+   "why": "UniProt gives PTCH2 lipid-carrier activity only by similarity to PTCH1; the experiments are on PTCH1, which stays.",
+   "source": "UniProt PTCH2 (Q9Y6C5), https://www.uniprot.org/uniprotkb/Q9Y6C5/entry"
+  },
+  {
+   "id": "lipids-membranes-27",
+   "what": "Contactin-1: removed alias(es) F3",
+   "why": "F3 is the gene symbol of tissue factor, which has a transmembrane helix and no GPI anchor.",
+   "source": "General knowledge: gene symbol F3 (tissue factor)"
+  },
+  {
+   "id": "lipids-membranes-27",
+   "what": "Rewrote note",
+   "why": "Only the mutant clone loses its anchors, not all cells.",
+   "source": "Wikipedia: Paroxysmal nocturnal hemoglobinuria, https://en.wikipedia.org/wiki/Paroxysmal_nocturnal_hemoglobinuria"
+  },
+  {
+   "id": "lipids-membranes-29",
+   "what": "Reworded prompt from \"Name a protein marker, lipid, toxin, dye or drug used to label, isolate or break up lipid rafts\" to \"Name a protein marker, lipid, toxin, dye or drug used to label, isolate or break up lipid rafts or caveolae\"",
+   "why": "Cavins, EHD2, pacsin-2, PLVAP and eNOS are markers of caveolae; whether these count as rafts is disputed.",
+   "source": "General knowledge: question wording"
+  },
+  {
+   "id": "lipids-membranes-29",
+   "what": "Removed answer(s): Podocin, U18666A",
+   "why": "Neither is a standard raft tool, and the UniProt raft and caveola list does not include podocin. U18666A blocks lysosomal cholesterol export.",
+   "source": "UniProt, human proteins in membrane rafts or caveolae, https://www.uniprot.org/"
+  },
+  {
+   "id": "lipids-membranes-27",
+   "what": "Added answer: LY6S",
+   "why": "In the UniProt GPI-anchor list the prompt rests on, but missing here.",
+   "source": "UniProt LY6S (P0DTL4), https://www.uniprot.org/uniprotkb/P0DTL4/entry"
+  },
+  {
+   "id": "lipids-membranes-10",
+   "what": "Added source: PubChem compound names and structures for the rarer acids (vernolic, sterculic, malvalic, tariric, crepenynic, ximenynic, jacaric, nisinic and others), https://pubchem.ncbi.nlm.nih.gov/",
+   "why": "Covers answers the listed sources did not.",
+   "source": "PubChem compound names and structures for the rarer acids (vernolic, sterculic, malvalic, tariric, crepenynic, ximenynic, jacaric, nisinic and others), https://pubchem.ncbi.nlm.nih.gov/"
+  },
+  {
+   "id": "lipids-membranes-10",
+   "what": "Added source: LIPID MAPS classes sorbic, crotonic, angelic and tiglic acid as fatty acids, https://www.lipidmaps.org/databases/lmsd/LMFA01020030",
+   "why": "Covers answers the listed sources did not.",
+   "source": "LIPID MAPS classes sorbic, crotonic, angelic and tiglic acid as fatty acids, https://www.lipidmaps.org/databases/lmsd/LMFA01020030"
+  },
+  {
+   "id": "lipids-membranes-13",
+   "what": "Added source: MARTINI 2 lipidome (DIPC), https://cgmartini.nl/docs/downloads/force-field-parameters/martini2/lipidome.html",
+   "why": "Covers answers the listed sources did not.",
+   "source": "MARTINI 2 lipidome (DIPC), https://cgmartini.nl/docs/downloads/force-field-parameters/martini2/lipidome.html"
+  }
+ ]
+}

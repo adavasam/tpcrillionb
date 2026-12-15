@@ -68,7 +68,8 @@
       "Aspartate",
       "L-aspartic acid",
       "phosphoaspartate",
-      "pAsp"
+      "pAsp",
+      "aspartic"
      ]
     },
     {
@@ -102,7 +103,8 @@
       "Glutamate",
       "L-glutamic acid",
       "phosphoglutamate",
-      "pGlu"
+      "pGlu",
+      "glutamic"
      ]
     },
     {
@@ -125,7 +127,9 @@
     "homocysteine",
     "ornithine",
     "citrulline",
-    "selenocysteine"
+    "selenocysteine",
+    "asparagine",
+    "glutamine"
    ]
   },
   {
@@ -136,7 +140,8 @@
    "note": "UniProt's official vocabulary of protein modifications has about 750 entries, and bacteria and venoms keep adding more.",
    "sources": [
     "UniProt controlled vocabulary of posttranslational modifications (ptmlist.txt), https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/ptmlist.txt",
-    "Post-translational modification, https://en.wikipedia.org/wiki/Post-translational_modification"
+    "Post-translational modification, https://en.wikipedia.org/wiki/Post-translational_modification",
+    "Sensing and transmitting intracellular amino acid signals through reversible lysine aminoacylations, 2018, https://pubmed.ncbi.nlm.nih.gov/29198988/"
    ],
    "answers": [
     {
@@ -147,7 +152,10 @@
       "Phosphorylated",
       "Phosphorylate",
       "phospho",
-      "phosphate"
+      "phosphate",
+      "autophosphorylation",
+      "hyperphosphorylation",
+      "transphosphorylation"
      ]
     },
     {
@@ -329,7 +337,8 @@
      "aliases": [
       "Crotonyl",
       "Crotonylated",
-      "Crotonylate"
+      "Crotonylate",
+      "crotonoylation"
      ]
     },
     {
@@ -444,7 +453,9 @@
      "aliases": [
       "Alkyl",
       "Alkylated",
-      "Alkylate"
+      "Alkylate",
+      "carbamidomethylation",
+      "nitroalkylation"
      ]
     },
     {
@@ -733,7 +744,7 @@
     },
     {
      "answer": "Dephosphorylation",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "Dephosphoryl",
       "Dephosphorylated",
@@ -742,7 +753,7 @@
     },
     {
      "answer": "Deacetylation",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "Deacetyl",
       "Deacetylated",
@@ -751,7 +762,7 @@
     },
     {
      "answer": "Demethylation",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "Demethyl",
       "Demethylated",
@@ -785,6 +796,220 @@
       "Cholesterylated",
       "Cholesterylate",
       "cholesteroylation"
+     ]
+    },
+    {
+     "answer": "Depalmitoylation",
+     "tier": "low",
+     "aliases": [
+      "deacylation"
+     ]
+    },
+    {
+     "answer": "DeSUMOylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Deneddylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Deformylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Desuccinylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Demalonylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Decrotonylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Deglutarylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Delactylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Denitrosylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Deglutathionylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Demyristoylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Deglutamylation",
+     "tier": "low"
+    },
+    {
+     "answer": "DeISGylation",
+     "tier": "low"
+    },
+    {
+     "answer": "De-ADP-ribosylation",
+     "tier": "low",
+     "aliases": [
+      "dePARylation",
+      "deMARylation"
+     ]
+    },
+    {
+     "answer": "DeAMPylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Depupylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Desialylation",
+     "tier": "low"
+    },
+    {
+     "answer": "De-O-GlcNAcylation",
+     "tier": "low",
+     "aliases": [
+      "deGlcNAcylation"
+     ]
+    },
+    {
+     "answer": "Decarboxylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Isobutyrylation",
+     "tier": "low",
+     "aliases": [
+      "Kibu"
+     ]
+    },
+    {
+     "answer": "Acetoacetylation",
+     "tier": "low",
+     "aliases": [
+      "Kacac"
+     ]
+    },
+    {
+     "answer": "Aminoacylation",
+     "tier": "low",
+     "aliases": [
+      "leucylation"
+     ]
+    },
+    {
+     "answer": "Lysylation",
+     "tier": "low",
+     "aliases": [
+      "beta-lysylation"
+     ]
+    },
+    {
+     "answer": "Pyrophosphorylation",
+     "tier": "low",
+     "aliases": [
+      "diphosphorylation"
+     ]
+    },
+    {
+     "answer": "Polyphosphorylation",
+     "tier": "low",
+     "aliases": [
+      "lysine polyphosphorylation"
+     ]
+    },
+    {
+     "answer": "Phosphoribosylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Phosphoglycerylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Retinoylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Decanoylation",
+     "tier": "low",
+     "aliases": [
+      "n-decanoylation"
+     ]
+    },
+    {
+     "answer": "Carboxymethylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Carboxyethylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Itaconylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Ethylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Pyroglutamylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Rhamnosylation",
+     "tier": "low",
+     "aliases": [
+      "arginine rhamnosylation"
+     ]
+    },
+    {
+     "answer": "Arabinosylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Glucuronylation",
+     "tier": "low",
+     "aliases": [
+      "glucuronosylation"
+     ]
+    },
+    {
+     "answer": "Thiocarboxylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Arylation",
+     "tier": "low",
+     "aliases": [
+      "S-arylation"
+     ]
+    },
+    {
+     "answer": "Hydroxymethylglutarylation",
+     "tier": "low",
+     "aliases": [
+      "HMGylation"
+     ]
+    },
+    {
+     "answer": "Norepinephrinylation",
+     "tier": "low",
+     "aliases": [
+      "noradrenylation"
      ]
     },
     {
@@ -876,14 +1101,12 @@
      ]
     },
     {
-     "answer": "Phosphocholination",
+     "answer": "Phosphocholinylation",
      "tier": "off",
      "aliases": [
-      "Phosphocholin",
-      "Phosphocholinated",
-      "Phosphocholinate",
-      "phosphocholinylation",
-      "phosphorylcholination"
+      "phosphocholination",
+      "phosphorylcholination",
+      "phosphocholinylated"
      ]
     },
     {
@@ -914,7 +1137,8 @@
      "aliases": [
       "Flavinyl",
       "Flavinylated",
-      "Flavinylate"
+      "Flavinylate",
+      "FMNylation"
      ]
     },
     {
@@ -965,6 +1189,17 @@
       "methacrylation",
       "Kmea"
      ]
+    },
+    {
+     "answer": "Tryptophanylation",
+     "tier": "off"
+    },
+    {
+     "answer": "ATG8ylation",
+     "tier": "off",
+     "aliases": [
+      "LC3ylation"
+     ]
     }
    ],
    "reject": [
@@ -975,7 +1210,19 @@
     "translation",
     "polyadenylation",
     "sulfation",
-    "nitration"
+    "nitration",
+    "citrullination",
+    "deamidation",
+    "lipidation",
+    "iodination",
+    "bromination",
+    "chlorination",
+    "oxidation",
+    "amidation",
+    "hypusination",
+    "glypiation",
+    "succination",
+    "transamidation"
    ]
   },
   {
@@ -987,7 +1234,9 @@
    "sources": [
     "UniProt controlled vocabulary of posttranslational modifications (ptmlist.txt), https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/ptmlist.txt",
     "Post-translational modification, https://en.wikipedia.org/wiki/Post-translational_modification",
-    "General knowledge: ubiquitin-like proteins join lysines by isopeptide bonds, taught in graduate biochemistry"
+    "General knowledge: ubiquitin-like proteins join lysines by isopeptide bonds, taught in graduate biochemistry",
+    "Identification of a beta-lactoglobulin lactosylation site, 1998, https://pubmed.ncbi.nlm.nih.gov/9858753/",
+    "Identification of ATG7 as a protein ATG8ylation substrate, 2025, https://pubmed.ncbi.nlm.nih.gov/41187061/"
    ],
    "answers": [
     {
@@ -1117,7 +1366,8 @@
       "fructosyllysine",
       "amadori product",
       "AGE",
-      "advanced glycation end product"
+      "advanced glycation end product",
+      "hexose"
      ]
     },
     {
@@ -1159,7 +1409,8 @@
       "palmitate",
       "fatty acyl",
       "fatty acid",
-      "long-chain fatty acyl"
+      "long-chain fatty acyl",
+      "long-chain acyl"
      ]
     },
     {
@@ -1180,6 +1431,14 @@
      ]
     },
     {
+     "answer": "Acyl group",
+     "tier": "mid",
+     "aliases": [
+      "acyl",
+      "acylation"
+     ]
+    },
+    {
      "answer": "Propionyl",
      "tier": "low",
      "aliases": [
@@ -1194,9 +1453,7 @@
      "aliases": [
       "butyrylation",
       "butyrate",
-      "Kbu",
-      "isobutyryl",
-      "isobutyrylation"
+      "Kbu"
      ]
     },
     {
@@ -1215,7 +1472,9 @@
       "beta-hydroxybutyrate",
       "hydroxybutyrate",
       "Kbhb",
-      "BHB"
+      "BHB",
+      "hydroxybutyryl",
+      "3-hydroxybutyryl"
      ]
     },
     {
@@ -1224,7 +1483,8 @@
      "aliases": [
       "galactosyl",
       "galactosylation",
-      "glucosylgalactose"
+      "glucosylgalactose",
+      "glucosylgalactosyl"
      ]
     },
     {
@@ -1309,7 +1569,8 @@
      "aliases": [
       "transglutaminase crosslink",
       "isopeptide bond",
-      "isopeptide"
+      "isopeptide",
+      "glutamyl"
      ]
     },
     {
@@ -1347,6 +1608,140 @@
      ]
     },
     {
+     "answer": "Isobutyryl",
+     "tier": "low",
+     "aliases": [
+      "isobutyrylation",
+      "Kibu"
+     ]
+    },
+    {
+     "answer": "Acetoacetyl",
+     "tier": "low",
+     "aliases": [
+      "acetoacetylation",
+      "acetoacetate",
+      "Kacac"
+     ]
+    },
+    {
+     "answer": "Fructose",
+     "tier": "low",
+     "aliases": [
+      "fructation",
+      "fructosylation"
+     ]
+    },
+    {
+     "answer": "Ribose",
+     "tier": "low",
+     "aliases": [
+      "ribosylation"
+     ]
+    },
+    {
+     "answer": "Lactose",
+     "tier": "low",
+     "aliases": [
+      "lactosylation",
+      "lactulosyllysine"
+     ]
+    },
+    {
+     "answer": "Methylglyoxal",
+     "tier": "low",
+     "aliases": [
+      "MGO",
+      "carboxyethyl",
+      "carboxyethyllysine",
+      "CEL"
+     ]
+    },
+    {
+     "answer": "LC3",
+     "tier": "low",
+     "aliases": [
+      "ATG8",
+      "LC3B",
+      "GABARAP",
+      "ATG8ylation"
+     ]
+    },
+    {
+     "answer": "Aminoacyl",
+     "tier": "low",
+     "aliases": [
+      "amino acid",
+      "aminoacylation",
+      "leucyl",
+      "leucine"
+     ]
+    },
+    {
+     "answer": "Hydroxymethylglutaryl",
+     "tier": "low",
+     "aliases": [
+      "HMG",
+      "HMGylation",
+      "3-hydroxy-3-methylglutaryl"
+     ]
+    },
+    {
+     "answer": "Decanoyl",
+     "tier": "low",
+     "aliases": [
+      "decanoylation"
+     ]
+    },
+    {
+     "answer": "Polyphosphate",
+     "tier": "low",
+     "aliases": [
+      "polyP",
+      "polyphosphorylation"
+     ]
+    },
+    {
+     "answer": "Formaldehyde",
+     "tier": "low",
+     "aliases": [
+      "methylene bridge",
+      "methylol",
+      "hydroxymethyl"
+     ]
+    },
+    {
+     "answer": "Allysine",
+     "tier": "low",
+     "aliases": [
+      "lysinonorleucine",
+      "desmosine"
+     ]
+    },
+    {
+     "answer": "Penicillin",
+     "tier": "low",
+     "aliases": [
+      "penicilloyl",
+      "beta-lactam"
+     ]
+    },
+    {
+     "answer": "GMP",
+     "tier": "low",
+     "aliases": [
+      "guanylate",
+      "guanylylation"
+     ]
+    },
+    {
+     "answer": "Bilirubin",
+     "tier": "low",
+     "aliases": [
+      "delta-bilirubin"
+     ]
+    },
+    {
      "answer": "URM1",
      "tier": "off",
      "aliases": [
@@ -1363,7 +1758,10 @@
     },
     {
      "answer": "ATG12",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "autophagy protein 12"
+     ]
     },
     {
      "answer": "Aminobutyl",
@@ -1432,13 +1830,33 @@
       "stearoylation",
       "stearate"
      ]
+    },
+    {
+     "answer": "Isolevuglandin",
+     "tier": "off",
+     "aliases": [
+      "levuglandin",
+      "isoketal",
+      "LG"
+     ]
+    },
+    {
+     "answer": "Phosphoglyceryl",
+     "tier": "off",
+     "aliases": [
+      "phosphoglycerylation",
+      "pgK"
+     ]
+    },
+    {
+     "answer": "Acrolein",
+     "tier": "off"
     }
    ],
    "reject": [
     "methionine",
     "malate",
     "maleate",
-    "lactose",
     "lactam",
     "butyl",
     "ethyl",
@@ -1528,7 +1946,8 @@
       "E3 ubiquitin ligase",
       "E3",
       "ligase",
-      "ubiquitin E3 ligase"
+      "ubiquitin E3 ligase",
+      "ubiquitinase"
      ]
     },
     {
@@ -1541,14 +1960,24 @@
       "furin",
       "proprotein convertase",
       "signal peptidase",
-      "caspase"
+      "caspase",
+      "aminopeptidase",
+      "methionine aminopeptidase",
+      "trypsin",
+      "convertase"
      ]
     },
     {
      "answer": "Glycosyltransferase",
      "tier": "mid",
      "aliases": [
-      "glycotransferase"
+      "glycotransferase",
+      "sialyltransferase",
+      "fucosyltransferase",
+      "mannosyltransferase",
+      "galactosyltransferase",
+      "glucosyltransferase",
+      "xylosyltransferase"
      ]
     },
     {
@@ -1569,7 +1998,9 @@
       "DUB",
       "deubiquitylase",
       "deubiquitinating enzyme",
-      "USP"
+      "USP",
+      "ubiquitin hydrolase",
+      "UCH"
      ]
     },
     {
@@ -1632,7 +2063,14 @@
       "glycoside hydrolase",
       "glycosylase",
       "deglycosylase",
-      "PNGase"
+      "PNGase",
+      "sialidase",
+      "neuraminidase",
+      "mannosidase",
+      "galactosidase",
+      "fucosidase",
+      "PNGase F",
+      "Endo H"
      ]
     },
     {
@@ -1790,7 +2228,14 @@
     },
     {
      "answer": "Acyltransferase",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "succinyltransferase",
+      "crotonyltransferase",
+      "HHAT",
+      "PORCN",
+      "GOAT"
+     ]
     },
     {
      "answer": "Deacylase",
@@ -1848,6 +2293,68 @@
      ]
     },
     {
+     "answer": "Dioxygenase",
+     "tier": "low",
+     "aliases": [
+      "oxygenase",
+      "2OG oxygenase"
+     ]
+    },
+    {
+     "answer": "Writer",
+     "tier": "low",
+     "aliases": [
+      "writer enzyme"
+     ]
+    },
+    {
+     "answer": "Eraser",
+     "tier": "low",
+     "aliases": [
+      "eraser enzyme"
+     ]
+    },
+    {
+     "answer": "NEDD8 ligase",
+     "tier": "low",
+     "aliases": [
+      "neddylase",
+      "NEDD8 E3 ligase"
+     ]
+    },
+    {
+     "answer": "GPI transamidase",
+     "tier": "low",
+     "aliases": [
+      "transamidase",
+      "PIGK"
+     ]
+    },
+    {
+     "answer": "Sortase",
+     "tier": "low",
+     "aliases": [
+      "sortase A"
+     ]
+    },
+    {
+     "answer": "Peptide deformylase",
+     "tier": "low",
+     "aliases": [
+      "deformylase",
+      "PDF"
+     ]
+    },
+    {
+     "answer": "Deoxyhypusine synthase",
+     "tier": "low",
+     "aliases": [
+      "DHPS",
+      "DHS",
+      "synthase"
+     ]
+    },
+    {
      "answer": "Esterase",
      "tier": "off",
      "aliases": [
@@ -1856,7 +2363,8 @@
       "lipase",
       "phospholipase",
       "GPI-PLD",
-      "PME-1"
+      "PME-1",
+      "methylesterase"
      ]
     },
     {
@@ -1925,7 +2433,9 @@
      "answer": "Deamidase",
      "tier": "off",
      "aliases": [
-      "NTAN1"
+      "NTAN1",
+      "amidase",
+      "amidohydrolase"
      ]
     },
     {
@@ -1968,10 +2478,13 @@
     "polymerase",
     "helicase",
     "topoisomerase",
-    "synthase",
     "cyclin",
     "kinesin",
-    "amylase"
+    "amylase",
+    "phosphorylase",
+    "arginase",
+    "glutaminase",
+    "reader"
    ]
   },
   {
@@ -2128,7 +2641,10 @@
       "somatotropin",
       "GH",
       "human growth hormone",
-      "HGH"
+      "HGH",
+      "placental growth hormone",
+      "GH1",
+      "GH2"
      ]
     },
     {
@@ -2167,7 +2683,8 @@
      "tier": "mid",
      "aliases": [
       "human chorionic gonadotropin",
-      "chorionic gonadotropin"
+      "chorionic gonadotropin",
+      "gonadotropin"
      ]
     },
     {
@@ -2242,7 +2759,9 @@
      "tier": "mid",
      "aliases": [
       "RLN2",
-      "relaxin-2"
+      "relaxin-2",
+      "relaxin H2",
+      "relaxin-1"
      ]
     },
     {
@@ -2285,7 +2804,9 @@
      "answer": "CGRP",
      "tier": "low",
      "aliases": [
-      "calcitonin gene-related peptide"
+      "calcitonin gene-related peptide",
+      "alpha-CGRP",
+      "beta-CGRP"
      ]
     },
     {
@@ -2418,6 +2939,48 @@
      ]
     },
     {
+     "answer": "Orexin A",
+     "tier": "low",
+     "aliases": [
+      "orexin",
+      "hypocretin",
+      "hypocretin-1",
+      "orexin-A"
+     ]
+    },
+    {
+     "answer": "INSL4",
+     "tier": "low",
+     "aliases": [
+      "early placenta insulin-like peptide",
+      "EPIL",
+      "placentin"
+     ]
+    },
+    {
+     "answer": "INSL6",
+     "tier": "low",
+     "aliases": [
+      "insulin-like peptide 6"
+     ]
+    },
+    {
+     "answer": "Resistin-like beta",
+     "tier": "low",
+     "aliases": [
+      "RELMb",
+      "RETNLB"
+     ]
+    },
+    {
+     "answer": "LEAP-2",
+     "tier": "low",
+     "aliases": [
+      "LEAP2",
+      "liver-expressed antimicrobial peptide 2"
+     ]
+    },
+    {
      "answer": "Cortistatin",
      "tier": "off",
      "aliases": [
@@ -2430,7 +2993,10 @@
      "aliases": [
       "urotensin",
       "UTS2",
-      "urotensin 2"
+      "urotensin 2",
+      "urotensin 2B",
+      "urotensin II-related peptide",
+      "URP"
      ]
     },
     {
@@ -2494,6 +3060,15 @@
       "AgRP",
       "agouti-related protein"
      ]
+    },
+    {
+     "answer": "Meteorin-like",
+     "tier": "off",
+     "aliases": [
+      "METRNL",
+      "subfatin",
+      "meteorin-like protein"
+     ]
     }
    ],
    "reject": [
@@ -2507,7 +3082,6 @@
     "galanin",
     "thyroxine",
     "motilin",
-    "orexin",
     "ACTH",
     "GLP-1",
     "GIP",
@@ -2515,7 +3089,11 @@
     "TRH",
     "GnRH",
     "inulin",
-    "prostacyclin"
+    "prostacyclin",
+    "desmopressin",
+    "orexin B",
+    "copeptin",
+    "carbetocin"
    ]
   },
   {
@@ -2535,7 +3113,10 @@
      "aliases": [
       "Golgi",
       "Golgi body",
-      "Golgi complex"
+      "Golgi complex",
+      "cis-Golgi",
+      "medial Golgi",
+      "Golgi lumen"
      ]
     },
     {
@@ -2547,7 +3128,9 @@
       "rough endoplasmic reticulum",
       "RER",
       "ER lumen",
-      "sarcoplasmic reticulum"
+      "sarcoplasmic reticulum",
+      "ER membrane",
+      "smooth ER"
      ]
     },
     {
@@ -2562,7 +3145,13 @@
      "tier": "high",
      "aliases": [
       "nucleoplasm",
-      "chromatin"
+      "chromatin",
+      "nucleosome",
+      "nuclear speckle",
+      "PML body",
+      "nuclear body",
+      "nuclear lamina",
+      "chromosome"
      ]
     },
     {
@@ -2570,7 +3159,11 @@
      "tier": "mid",
      "aliases": [
       "mitochondrion",
-      "mitochondrial matrix"
+      "mitochondrial matrix",
+      "inner mitochondrial membrane",
+      "outer mitochondrial membrane",
+      "mitochondrial membrane",
+      "cristae"
      ]
     },
     {
@@ -2580,7 +3173,10 @@
       "cell membrane",
       "membrane",
       "cell surface",
-      "lipid raft"
+      "lipid raft",
+      "caveolae",
+      "caveola",
+      "clathrin-coated pit"
      ]
     },
     {
@@ -2601,14 +3197,18 @@
     },
     {
      "answer": "Extracellular matrix",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "ECM",
       "matrix",
       "extracellular space",
       "outside the cell",
       "interstitial space",
-      "collagen fibril"
+      "collagen fibril",
+      "basement membrane",
+      "interstitial fluid",
+      "glycocalyx",
+      "extracellular"
      ]
     },
     {
@@ -2668,7 +3268,9 @@
      "aliases": [
       "microtubules",
       "cytoskeleton",
-      "tubulin"
+      "tubulin",
+      "actin filament",
+      "actin cytoskeleton"
      ]
     },
     {
@@ -2678,7 +3280,8 @@
       "postsynaptic density",
       "synaptic cleft",
       "axon",
-      "dendrite"
+      "dendrite",
+      "synaptic vesicle"
      ]
     },
     {
@@ -2692,13 +3295,85 @@
      ]
     },
     {
+     "answer": "Proteasome",
+     "tier": "low",
+     "aliases": [
+      "26S proteasome"
+     ]
+    },
+    {
+     "answer": "Autophagosome",
+     "tier": "low",
+     "aliases": [
+      "phagophore",
+      "autophagic membrane"
+     ]
+    },
+    {
+     "answer": "Stress granule",
+     "tier": "low",
+     "aliases": [
+      "stress granules",
+      "P-body",
+      "processing body"
+     ]
+    },
+    {
+     "answer": "Lipid droplet",
+     "tier": "low",
+     "aliases": [
+      "lipid droplets"
+     ]
+    },
+    {
+     "answer": "Phagosome",
+     "tier": "low",
+     "aliases": [
+      "phagosomes"
+     ]
+    },
+    {
+     "answer": "Cell junction",
+     "tier": "low",
+     "aliases": [
+      "tight junction",
+      "adherens junction",
+      "gap junction",
+      "desmosome"
+     ]
+    },
+    {
+     "answer": "ERGIC",
+     "tier": "low",
+     "aliases": [
+      "ER-Golgi intermediate compartment",
+      "cis-Golgi network"
+     ]
+    },
+    {
+     "answer": "Melanosome",
+     "tier": "low",
+     "aliases": [
+      "melanosomes"
+     ]
+    },
+    {
+     "answer": "Inflammasome",
+     "tier": "low",
+     "aliases": [
+      "inflammasomes",
+      "apoptosome"
+     ]
+    },
+    {
      "answer": "Primary cilium",
      "tier": "off",
      "aliases": [
       "cilium",
       "cilia",
       "flagellum",
-      "axoneme"
+      "axoneme",
+      "basal body"
      ]
     },
     {
@@ -2757,7 +3432,8 @@
    "sources": [
     "UniProt controlled vocabulary of posttranslational modifications (ptmlist.txt), https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/ptmlist.txt",
     "Carboxyglutamic acid, https://en.wikipedia.org/wiki/Carboxyglutamic_acid",
-    "General knowledge: vitamin and metal cofactors of protein-modifying enzymes, as taught in graduate biochemistry"
+    "General knowledge: vitamin and metal cofactors of protein-modifying enzymes, as taught in graduate biochemistry",
+    "Peroxidasin-mediated bromine enrichment of basement membranes, 2020, https://pubmed.ncbi.nlm.nih.gov/32571911/"
    ],
    "answers": [
     {
@@ -2775,7 +3451,10 @@
       "phylloquinone",
       "menaquinone",
       "vitamin K1",
-      "vitamin K2"
+      "vitamin K2",
+      "K1",
+      "K2",
+      "vitamin K hydroquinone"
      ]
     },
     {
@@ -2914,7 +3593,18 @@
      "tier": "low",
      "aliases": [
       "retinal",
-      "retinol"
+      "retinol",
+      "11-cis-retinal",
+      "retinaldehyde"
+     ]
+    },
+    {
+     "answer": "Chloride",
+     "tier": "low",
+     "aliases": [
+      "chlorine",
+      "Cl",
+      "Cl-"
      ]
     },
     {
@@ -2934,6 +3624,15 @@
       "sulfate",
       "S",
       "sulphur"
+     ]
+    },
+    {
+     "answer": "Bromine",
+     "tier": "off",
+     "aliases": [
+      "bromide",
+      "Br",
+      "Br-"
      ]
     }
    ],
@@ -2963,7 +3662,9 @@
      "aliases": [
       "SH2 domain",
       "Src homology 2",
-      "Src homology 2 domain"
+      "Src homology 2 domain",
+      "STAT SH2",
+      "Grb2 SH2"
      ]
     },
     {
@@ -2973,7 +3674,9 @@
       "bromo",
       "BET bromodomain",
       "BRD4",
-      "BD"
+      "BD",
+      "double bromodomain",
+      "tandem bromodomain"
      ]
     },
     {
@@ -3028,7 +3731,8 @@
      "tier": "mid",
      "aliases": [
       "WW",
-      "Pin1 WW domain"
+      "Pin1 WW domain",
+      "PIN1"
      ]
     },
     {
@@ -3097,6 +3801,14 @@
      "aliases": [
       "ubiquitin-interacting motif",
       "ubiquitin interacting motif"
+     ]
+    },
+    {
+     "answer": "Zinc finger",
+     "tier": "mid",
+     "aliases": [
+      "zinc finger domain",
+      "ZnF"
      ]
     },
     {
@@ -3189,7 +3901,10 @@
      "aliases": [
       "lectin",
       "carbohydrate recognition domain",
-      "CRD"
+      "CRD",
+      "galectin",
+      "siglec",
+      "calnexin"
      ]
     },
     {
@@ -3219,6 +3934,108 @@
      "tier": "low",
      "aliases": [
       "chromoshadow"
+     ]
+    },
+    {
+     "answer": "Arrestin",
+     "tier": "low",
+     "aliases": [
+      "beta-arrestin",
+      "arrestin domain"
+     ]
+    },
+    {
+     "answer": "VHL beta domain",
+     "tier": "low",
+     "aliases": [
+      "VHL",
+      "pVHL",
+      "von Hippel-Lindau protein"
+     ]
+    },
+    {
+     "answer": "CW domain",
+     "tier": "low",
+     "aliases": [
+      "zf-CW",
+      "CW zinc finger"
+     ]
+    },
+    {
+     "answer": "Chromo barrel domain",
+     "tier": "low",
+     "aliases": [
+      "chromo barrel",
+      "MRG domain"
+     ]
+    },
+    {
+     "answer": "Agenet domain",
+     "tier": "low",
+     "aliases": [
+      "agenet"
+     ]
+    },
+    {
+     "answer": "GAT domain",
+     "tier": "low",
+     "aliases": [
+      "GAT"
+     ]
+    },
+    {
+     "answer": "UBZ domain",
+     "tier": "low",
+     "aliases": [
+      "UBZ",
+      "ubiquitin-binding zinc finger"
+     ]
+    },
+    {
+     "answer": "UEV domain",
+     "tier": "low",
+     "aliases": [
+      "UEV"
+     ]
+    },
+    {
+     "answer": "MIU",
+     "tier": "low",
+     "aliases": [
+      "motif interacting with ubiquitin",
+      "inverted UIM",
+      "IUIM"
+     ]
+    },
+    {
+     "answer": "UBM",
+     "tier": "low",
+     "aliases": [
+      "ubiquitin-binding motif"
+     ]
+    },
+    {
+     "answer": "PRU domain",
+     "tier": "low",
+     "aliases": [
+      "Pru",
+      "pleckstrin-like receptor for ubiquitin"
+     ]
+    },
+    {
+     "answer": "A20 zinc finger",
+     "tier": "low",
+     "aliases": [
+      "ZnF A20",
+      "A20-type zinc finger"
+     ]
+    },
+    {
+     "answer": "FBA domain",
+     "tier": "low",
+     "aliases": [
+      "F-box associated domain",
+      "FBXO2"
      ]
     },
     {
@@ -3280,7 +4097,10 @@
      "aliases": [
       "UBP zinc finger",
       "BUZ",
-      "ZnF UBP"
+      "ZnF UBP",
+      "UBP",
+      "UBP domain",
+      "HDAC6 zinc finger"
      ]
     },
     {
@@ -3288,6 +4108,23 @@
      "tier": "off",
      "aliases": [
       "GLUE"
+     ]
+    },
+    {
+     "answer": "UBR box",
+     "tier": "off",
+     "aliases": [
+      "UBR",
+      "UBR domain",
+      "N-recognin"
+     ]
+    },
+    {
+     "answer": "IRF association domain",
+     "tier": "off",
+     "aliases": [
+      "IAD",
+      "IRF3"
      ]
     }
    ],
@@ -3303,7 +4140,13 @@
     "homeodomain",
     "bZIP",
     "chromosome",
-    "DEP domain"
+    "DEP domain",
+    "F-box",
+    "RING",
+    "EVH1",
+    "MBD",
+    "EF hand",
+    "Gla domain"
    ]
   },
   {
@@ -3384,7 +4227,9 @@
       "vitamin K hydroquinone",
       "phylloquinone",
       "reduced vitamin K",
-      "menaquinone"
+      "menaquinone",
+      "KH2",
+      "vitamin KH2"
      ]
     },
     {
@@ -3447,7 +4292,7 @@
     },
     {
      "answer": "Iron",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "Fe2+",
       "Fe(II)",
@@ -3466,11 +4311,19 @@
     },
     {
      "answer": "Magnesium",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "Mg2+",
       "magnesium ion",
       "Mg"
+     ]
+    },
+    {
+     "answer": "Acyl-CoA",
+     "tier": "mid",
+     "aliases": [
+      "fatty acyl-CoA",
+      "long-chain acyl-CoA"
      ]
     },
     {
@@ -3506,7 +4359,9 @@
       "lipid-linked oligosaccharide",
       "LLO",
       "dolichol phosphate",
-      "dolichol-PP"
+      "dolichol-PP",
+      "dolichol pyrophosphate",
+      "dolichol diphosphate"
      ]
     },
     {
@@ -3615,13 +4470,148 @@
      ]
     },
     {
+     "answer": "GDP-mannose",
+     "tier": "low",
+     "aliases": [
+      "GDP-Man"
+     ]
+    },
+    {
+     "answer": "UDP-glucuronic acid",
+     "tier": "low",
+     "aliases": [
+      "UDP-GlcA",
+      "UDP-glucuronate"
+     ]
+    },
+    {
+     "answer": "Iodide",
+     "tier": "low",
+     "aliases": [
+      "iodine",
+      "I-"
+     ]
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "low",
+     "aliases": [
+      "glutamic acid",
+      "glutamyl"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "low"
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "low",
+     "aliases": [
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Heme",
+     "tier": "low",
+     "aliases": [
+      "haem"
+     ]
+    },
+    {
+     "answer": "Serotonin",
+     "tier": "low",
+     "aliases": [
+      "5-HT"
+     ]
+    },
+    {
+     "answer": "Dopamine",
+     "tier": "low"
+    },
+    {
+     "answer": "Histamine",
+     "tier": "low"
+    },
+    {
+     "answer": "Phosphatidylethanolamine",
+     "tier": "low",
+     "aliases": [
+      "PE"
+     ]
+    },
+    {
+     "answer": "GPI",
+     "tier": "low",
+     "aliases": [
+      "glycosylphosphatidylinositol",
+      "GPI anchor"
+     ]
+    },
+    {
+     "answer": "Octanoyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "octanoyl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Palmitoleoyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "palmitoleoyl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Stearoyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "stearoyl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Butyryl-CoA",
+     "tier": "low",
+     "aliases": [
+      "butyryl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Malonyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "malonyl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Glutaryl-CoA",
+     "tier": "low",
+     "aliases": [
+      "glutaryl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Lactate",
+     "tier": "low",
+     "aliases": [
+      "lactic acid",
+      "L-lactate"
+     ]
+    },
+    {
+     "answer": "Phosphatidylglycerol",
+     "tier": "low",
+     "aliases": [
+      "PG"
+     ]
+    },
+    {
      "answer": "Dolichol phosphate mannose",
      "tier": "off",
      "aliases": [
       "Dol-P-Man",
       "dolichyl phosphate mannose",
-      "mannose-P-dolichol",
-      "GDP-mannose"
+      "mannose-P-dolichol"
      ]
     },
     {
@@ -3664,7 +4654,12 @@
     },
     {
      "answer": "Spermidine",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "polyamine",
+      "putrescine",
+      "spermine"
+     ]
     },
     {
      "answer": "Hydrogen peroxide",
@@ -3685,8 +4680,36 @@
      "answer": "Lactyl-CoA",
      "tier": "off",
      "aliases": [
-      "lactoyl-CoA",
-      "lactate"
+      "lactoyl-CoA"
+     ]
+    },
+    {
+     "answer": "Phosphoenolpyruvate",
+     "tier": "off",
+     "aliases": [
+      "PEP"
+     ]
+    },
+    {
+     "answer": "CDP-ribitol",
+     "tier": "off"
+    },
+    {
+     "answer": "FMN",
+     "tier": "off",
+     "aliases": [
+      "flavin mononucleotide"
+     ]
+    },
+    {
+     "answer": "Cholesterol",
+     "tier": "off"
+    },
+    {
+     "answer": "Lysine tyrosylquinone",
+     "tier": "off",
+     "aliases": [
+      "LTQ"
      ]
     }
    ],
@@ -3753,12 +4776,17 @@
      "tier": "high",
      "aliases": [
       "S-glutathionylation",
-      "glutathione"
+      "glutathione",
+      "GSH",
+      "S-glutathiolation"
      ]
     },
     {
      "answer": "Oxidation",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "sulfoxidation"
+     ]
     },
     {
      "answer": "Farnesylation",
@@ -3818,7 +4846,9 @@
       "persulfide",
       "cysteine persulfide",
       "S-persulfidation",
-      "sulfhydrylation"
+      "sulfhydrylation",
+      "polysulfide",
+      "polysulfidation"
      ]
     },
     {
@@ -3837,7 +4867,12 @@
      "aliases": [
       "carbamidomethylation",
       "covalent inhibitor",
-      "iodoacetamide"
+      "iodoacetamide",
+      "maleimide",
+      "NEM",
+      "N-ethylmaleimide",
+      "nitroalkylation",
+      "arylation"
      ]
     },
     {
@@ -3909,7 +4944,8 @@
       "S-glycosylation",
       "S-GlcNAcylation",
       "S-linked glycosylation",
-      "GlcNAc"
+      "GlcNAc",
+      "GlcNAcylation"
      ]
     },
     {
@@ -3924,7 +4960,8 @@
      "tier": "low",
      "aliases": [
       "Dha",
-      "dehydration"
+      "dehydration",
+      "beta-elimination"
      ]
     },
     {
@@ -3964,7 +5001,8 @@
       "Michael adduct",
       "hydroxynonenal",
       "lipoxidation",
-      "carbonylation"
+      "carbonylation",
+      "Michael addition"
      ]
     },
     {
@@ -3992,6 +5030,65 @@
       "flavinylation",
       "flavin",
       "FMN"
+     ]
+    },
+    {
+     "answer": "Acetylation",
+     "tier": "low",
+     "aliases": [
+      "S-acetylation",
+      "acetyl"
+     ]
+    },
+    {
+     "answer": "Homocysteinylation",
+     "tier": "low",
+     "aliases": [
+      "S-homocysteinylation"
+     ]
+    },
+    {
+     "answer": "S-thiolation",
+     "tier": "low",
+     "aliases": [
+      "thiolation",
+      "protein thiolation",
+      "mixed disulfide"
+     ]
+    },
+    {
+     "answer": "Glycation",
+     "tier": "low",
+     "aliases": [
+      "carboxymethylation",
+      "carboxymethylcysteine",
+      "AGE",
+      "methylglyoxal"
+     ]
+    },
+    {
+     "answer": "Trisulfide",
+     "tier": "low",
+     "aliases": [
+      "trisulfide bond"
+     ]
+    },
+    {
+     "answer": "Dopamine quinone adduct",
+     "tier": "low",
+     "aliases": [
+      "dopamine",
+      "quinone adduct",
+      "cysteinyl-dopamine"
+     ]
+    },
+    {
+     "answer": "Thiazole formation",
+     "tier": "low",
+     "aliases": [
+      "thiazole",
+      "thiazoline",
+      "heterocyclization"
      ]
     },
     {
@@ -4070,12 +5167,21 @@
       "nitrogen-oxygen-sulfur bridge",
       "Lys-Cys NOS"
      ]
+    },
+    {
+     "answer": "15d-PGJ2 adduct",
+     "tier": "off",
+     "aliases": [
+      "15d-PGJ2",
+      "prostaglandin",
+      "prostaglandin adduct",
+      "cyclopentenone"
+     ]
     }
    ],
    "reject": [
     "cysteamine",
     "sulfation",
-    "acetylation",
     "nitration",
     "hydroxylation"
    ]
@@ -4111,7 +5217,8 @@
       "disulphide bond",
       "cystine formation",
       "disulfides",
-      "disulfide bonds"
+      "disulfide bonds",
+      "disulphide"
      ]
     },
     {
@@ -4123,7 +5230,12 @@
       "signal peptide cleavage",
       "proteolytic processing",
       "zymogen activation",
-      "proteolytic"
+      "proteolytic",
+      "autocleavage",
+      "autolysis",
+      "caspase cleavage",
+      "propeptide removal",
+      "trimming"
      ]
     },
     {
@@ -4136,14 +5248,22 @@
     },
     {
      "answer": "Lipidation",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "lipid anchor"
+     ]
     },
     {
      "answer": "Oxidation",
      "tier": "high",
      "aliases": [
       "methionine oxidation",
-      "redox"
+      "redox",
+      "sulfoxidation",
+      "methionine sulfoxide",
+      "sulfoxide",
+      "tryptophan oxidation",
+      "kynurenine"
      ]
     },
     {
@@ -4214,7 +5334,8 @@
      "tier": "mid",
      "aliases": [
       "halogenation",
-      "tyrosine iodination"
+      "tyrosine iodination",
+      "iodotyrosine"
      ]
     },
     {
@@ -4279,7 +5400,8 @@
       "isoaspartate",
       "isoaspartate formation",
       "isomerisation",
-      "proline isomerization"
+      "proline isomerization",
+      "prolyl isomerization"
      ]
     },
     {
@@ -4363,7 +5485,8 @@
      "aliases": [
       "deamination",
       "allysine",
-      "allysine formation"
+      "allysine formation",
+      "lysine oxidation"
      ]
     },
     {
@@ -4372,7 +5495,9 @@
      "aliases": [
       "trioxidation",
       "sulfinic acid",
-      "sulfonic acid"
+      "sulfonic acid",
+      "sulfination",
+      "S-sulfination"
      ]
     },
     {
@@ -4406,6 +5531,80 @@
       "Schiff base",
       "retinal",
       "imine formation"
+     ]
+    },
+    {
+     "answer": "Phosphocholination",
+     "tier": "low",
+     "aliases": [
+      "phosphorylcholination",
+      "AnkX"
+     ]
+    },
+    {
+     "answer": "Deubiquitination",
+     "tier": "low",
+     "aliases": [
+      "deubiquitinating"
+     ]
+    },
+    {
+     "answer": "S-thiolation",
+     "tier": "low",
+     "aliases": [
+      "thiolation",
+      "S-glutathiolation",
+      "mixed disulfide"
+     ]
+    },
+    {
+     "answer": "Carbamate formation",
+     "tier": "low",
+     "aliases": [
+      "carbamate",
+      "carbamination",
+      "carbaminohemoglobin"
+     ]
+    },
+    {
+     "answer": "Pyruvoyl formation",
+     "tier": "low",
+     "aliases": [
+      "pyruvoyl",
+      "pyruvate",
+      "serinolysis"
+     ]
+    },
+    {
+     "answer": "Selenation",
+     "tier": "low",
+     "aliases": [
+      "selenium modification"
+     ]
+    },
+    {
+     "answer": "Sulfilimine crosslink",
+     "tier": "low",
+     "aliases": [
+      "sulfilimine",
+      "sulfilimine bond"
+     ]
+    },
+    {
+     "answer": "Thioester bond formation",
+     "tier": "low",
+     "aliases": [
+      "thioester",
+      "internal thioester"
+     ]
+    },
+    {
+     "answer": "Thiazole formation",
+     "tier": "low",
+     "aliases": [
+      "thiazole",
+      "oxazole",
+      "heterocyclization"
      ]
     },
     {
@@ -4483,7 +5682,6 @@
      "answer": "Heme attachment",
      "tier": "off",
      "aliases": [
-      "hemylation",
       "heme"
      ]
     },
@@ -4551,7 +5749,10 @@
       "N-terminal methionine excision",
       "methionine aminopeptidase",
       "start methionine removal",
-      "demethionylation"
+      "demethionylation",
+      "initiator methionine",
+      "MetAP",
+      "N-terminal methionine"
      ]
     },
     {
@@ -4561,7 +5762,8 @@
       "N-myristoylation",
       "myristoyl",
       "myristate",
-      "fatty acylation"
+      "fatty acylation",
+      "acylation"
      ]
     },
     {
@@ -4577,7 +5779,16 @@
       "transit peptide cleavage",
       "mitochondrial targeting sequence cleavage",
       "propeptide removal",
-      "trimming"
+      "trimming",
+      "propeptide cleavage",
+      "prodomain removal",
+      "MTS removal",
+      "zymogen activation",
+      "caspase cleavage",
+      "aminopeptidase",
+      "DPP4 cleavage",
+      "leader peptide cleavage",
+      "presequence cleavage"
      ]
     },
     {
@@ -4609,7 +5820,8 @@
       "trimethylation",
       "dimethylation",
       "NTMT1",
-      "monomethylation"
+      "monomethylation",
+      "NMA"
      ]
     },
     {
@@ -4698,6 +5910,38 @@
      ]
     },
     {
+     "answer": "Succinylation",
+     "tier": "low",
+     "aliases": [
+      "succinyl",
+      "N-succinylation"
+     ]
+    },
+    {
+     "answer": "Glucuronylation",
+     "tier": "low",
+     "aliases": [
+      "glucuronoyl",
+      "glucuronidation"
+     ]
+    },
+    {
+     "answer": "Diketopiperazine formation",
+     "tier": "low",
+     "aliases": [
+      "diketopiperazine",
+      "DKP"
+     ]
+    },
+    {
+     "answer": "Edman degradation",
+     "tier": "low",
+     "aliases": [
+      "Edman",
+      "PITC"
+     ]
+    },
+    {
      "answer": "Carbamate formation",
      "tier": "off",
      "aliases": [
@@ -4722,7 +5966,9 @@
      "aliases": [
       "pyruvoyl",
       "pyruvate",
-      "pyruvoyl group"
+      "pyruvoyl group",
+      "deamination",
+      "transamination"
      ]
     },
     {
@@ -4732,7 +5978,16 @@
       "triacylation",
       "lipoprotein N-acylation",
       "Lnt",
-      "N-acylation"
+      "N-acylation",
+      "lipoprotein",
+      "diacylglycerol"
+     ]
+    },
+    {
+     "answer": "Thiazolidine formation",
+     "tier": "off",
+     "aliases": [
+      "thiazolidine"
      ]
     }
    ],
@@ -4747,7 +6002,7 @@
   },
   {
    "id": "protein-modifications-14",
-   "text": "Name a cofactor, chromophore or pigment that can be covalently attached to its protein",
+   "text": "Name a cofactor, chromophore or pigment that can be covalently attached to its protein (metal coordination does not count)",
    "difficulty": "medium",
    "family": "covalent-cofactors",
    "note": "In rhodopsin a single photon flips the bound pigment from its 11-cis form to all-trans, and that is the first step of vision.",
@@ -4843,7 +6098,10 @@
       "p-hydroxybenzylidene imidazolinone",
       "HBDI",
       "GFP",
-      "HBI"
+      "HBI",
+      "DsRed chromophore",
+      "fluorescent protein chromophore",
+      "mCherry chromophore"
      ]
     },
     {
@@ -4878,7 +6136,8 @@
      "answer": "Phycoerythrobilin",
      "tier": "low",
      "aliases": [
-      "PEB"
+      "PEB",
+      "phycoerythrin chromophore"
      ]
     },
     {
@@ -4903,7 +6162,8 @@
      "answer": "Lysine tyrosylquinone",
      "tier": "low",
      "aliases": [
-      "LTQ"
+      "LTQ",
+      "tyrosylquinone"
      ]
     },
     {
@@ -4919,6 +6179,37 @@
      "tier": "low",
      "aliases": [
       "TTQ"
+     ]
+    },
+    {
+     "answer": "Bilirubin",
+     "tier": "low",
+     "aliases": [
+      "delta-bilirubin",
+      "biliprotein"
+     ]
+    },
+    {
+     "answer": "Phycourobilin",
+     "tier": "low",
+     "aliases": [
+      "PUB"
+     ]
+    },
+    {
+     "answer": "Phycoviolobilin",
+     "tier": "low",
+     "aliases": [
+      "PVB"
+     ]
+    },
+    {
+     "answer": "Dehydroretinal",
+     "tier": "low",
+     "aliases": [
+      "3,4-didehydroretinal",
+      "vitamin A2",
+      "A2 retinal"
      ]
     },
     {
@@ -4957,12 +6248,12 @@
      "tier": "off",
      "aliases": [
       "citrate lyase cofactor",
-      "dephospho-CoA"
+      "dephospho-CoA",
+      "triphosphoribosyl-dephospho-CoA"
      ]
     }
    ],
    "reject": [
-    "bilirubin",
     "chlorophyll",
     "NAD",
     "NAD+",
@@ -4974,12 +6265,20 @@
     "flavone",
     "carotene",
     "thiamine",
-    "biocytin"
+    "biocytin",
+    "retinol",
+    "iron-sulfur cluster",
+    "copper",
+    "zinc",
+    "phycocyanin",
+    "PQQ",
+    "siroheme",
+    "NADP"
    ]
   },
   {
    "id": "protein-modifications-15",
-   "text": "Name a chemical change or kind of damage that can hit a protein without help from an enzyme",
+   "text": "Name a covalent chemical change that can hit a protein in the body or in storage without help from an enzyme",
    "difficulty": "medium",
    "family": "nonenzymatic-damage",
    "note": "Doctors track diabetes with HbA1c, hemoglobin that glucose has reacted with, because red cells keep the record for about three months.",
@@ -4998,7 +6297,20 @@
       "ROS damage",
       "oxidative damage",
       "sulfoxidation",
-      "methionine sulfoxide"
+      "methionine sulfoxide",
+      "tryptophan oxidation",
+      "histidine oxidation",
+      "ROS",
+      "reactive oxygen species",
+      "free radical",
+      "free radical damage",
+      "radical",
+      "sulfenylation",
+      "sulfenic acid",
+      "sulfonic acid",
+      "metal-catalyzed oxidation",
+      "radiation damage",
+      "radiation"
      ]
     },
     {
@@ -5011,7 +6323,8 @@
       "Maillard reaction",
       "amadori rearrangement",
       "HbA1c",
-      "browning"
+      "browning",
+      "glucose"
      ]
     },
     {
@@ -5044,7 +6357,10 @@
       "acid hydrolysis",
       "proteolysis",
       "clipping",
-      "autolysis"
+      "autolysis",
+      "peptide bond cleavage",
+      "backbone hydrolysis",
+      "chain cleavage"
      ]
     },
     {
@@ -5082,7 +6398,8 @@
       "isoaspartate formation",
       "succinimide formation",
       "aspartate isomerization",
-      "isomerisation"
+      "isomerisation",
+      "succinimide"
      ]
     },
     {
@@ -5166,7 +6483,9 @@
       "Michael addition",
       "lipid peroxidation adduct",
       "MDA",
-      "malondialdehyde"
+      "malondialdehyde",
+      "lipid peroxidation",
+      "lipid peroxidation adducts"
      ]
     },
     {
@@ -5176,7 +6495,10 @@
       "adduct formation",
       "covalent drug binding",
       "haptenation",
-      "arylation"
+      "arylation",
+      "adduct",
+      "drug adduct",
+      "quinone adduct"
      ]
     },
     {
@@ -5250,6 +6572,65 @@
      ]
     },
     {
+     "answer": "Acylation",
+     "tier": "low",
+     "aliases": [
+      "nonenzymatic acylation",
+      "penicilloylation",
+      "crotonylation",
+      "butyrylation",
+      "propionylation"
+     ]
+    },
+    {
+     "answer": "Glutarylation",
+     "tier": "low",
+     "aliases": [
+      "glutaryl-CoA"
+     ]
+    },
+    {
+     "answer": "Carboxymethylation",
+     "tier": "low",
+     "aliases": [
+      "carboxymethyllysine",
+      "CML"
+     ]
+    },
+    {
+     "answer": "Schiff base formation",
+     "tier": "low",
+     "aliases": [
+      "Schiff base",
+      "imine",
+      "imine formation",
+      "retinylidene"
+     ]
+    },
+    {
+     "answer": "Disulfide reduction",
+     "tier": "low",
+     "aliases": [
+      "reduction",
+      "disulfide cleavage"
+     ]
+    },
+    {
+     "answer": "Cysteinylation",
+     "tier": "low",
+     "aliases": [
+      "S-cysteinylation",
+      "S-thiolation"
+     ]
+    },
+    {
+     "answer": "Bromination",
+     "tier": "low",
+     "aliases": [
+      "bromotyrosine"
+     ]
+    },
+    {
      "answer": "S-guanylation",
      "tier": "off",
      "aliases": [
@@ -5292,9 +6673,7 @@
      "answer": "Malonylation",
      "tier": "off",
      "aliases": [
-      "malonyl-CoA",
-      "glutarylation",
-      "acylation"
+      "malonyl-CoA"
      ]
     },
     {
@@ -5316,6 +6695,13 @@
       "carboxylation",
       "carbaminohemoglobin"
      ]
+    },
+    {
+     "answer": "Trisulfide formation",
+     "tier": "off",
+     "aliases": [
+      "trisulfide"
+     ]
     }
    ],
    "reject": [
@@ -5325,7 +6711,10 @@
     "denaturation",
     "aggregation",
     "misfolding",
-    "SUMOylation"
+    "SUMOylation",
+    "unfolding",
+    "proteasome degradation",
+    "precipitation"
    ]
   },
   {
@@ -5348,7 +6737,8 @@
       "immunoblot",
       "western blotting",
       "western",
-      "blot"
+      "blot",
+      "dot blot"
      ]
     },
     {
@@ -5364,7 +6754,15 @@
       "tandem mass spectrometry",
       "proteomics",
       "MALDI",
-      "ESI-MS"
+      "ESI-MS",
+      "ETD",
+      "ECD",
+      "HCD",
+      "neutral loss",
+      "ICP-MS",
+      "native MS",
+      "electron transfer dissociation",
+      "Orbitrap"
      ]
     },
     {
@@ -5379,7 +6777,11 @@
       "4G10",
       "pY antibody",
       "anti-pY",
-      "pY1000"
+      "pY1000",
+      "pTyr antibody",
+      "phosphotyrosine antibody",
+      "pSer antibody",
+      "nanobody"
      ]
     },
     {
@@ -5448,7 +6850,10 @@
       "affinity chromatography",
       "metal affinity chromatography",
       "zirconium",
-      "Ga-IMAC"
+      "Ga-IMAC",
+      "gallium IMAC",
+      "iron IMAC",
+      "zirconium IMAC"
      ]
     },
     {
@@ -5458,7 +6863,10 @@
       "TiO2",
       "titania",
       "titanium",
-      "titanium oxide"
+      "titanium oxide",
+      "TiO2 beads",
+      "TiO2 column",
+      "titania beads"
      ]
     },
     {
@@ -5471,7 +6879,9 @@
       "IEF",
       "2D gel electrophoresis",
       "2D-PAGE",
-      "2D SDS-PAGE"
+      "2D SDS-PAGE",
+      "DIGE",
+      "2D-DIGE"
      ]
     },
     {
@@ -5493,7 +6903,9 @@
       "band shift",
       "gel",
       "gel electrophoresis",
-      "electrophoresis"
+      "electrophoresis",
+      "EMSA",
+      "electrophoretic mobility shift"
      ]
     },
     {
@@ -5504,7 +6916,8 @@
       "FACS",
       "CyTOF",
       "mass cytometry",
-      "phosphoflow"
+      "phosphoflow",
+      "phosflow"
      ]
     },
     {
@@ -5676,6 +7089,50 @@
      ]
     },
     {
+     "answer": "Lanthanide precipitation",
+     "tier": "low",
+     "aliases": [
+      "lanthanum",
+      "cerium",
+      "lanthanum precipitation",
+      "erbium"
+     ]
+    },
+    {
+     "answer": "Calcium phosphate precipitation",
+     "tier": "low",
+     "aliases": [
+      "calcium phosphate"
+     ]
+    },
+    {
+     "answer": "Beta-elimination and Michael addition",
+     "tier": "low",
+     "aliases": [
+      "beta elimination",
+      "BEMA",
+      "beta-elimination Michael addition"
+     ]
+    },
+    {
+     "answer": "Urea-glycerol PAGE",
+     "tier": "low",
+     "aliases": [
+      "urea PAGE",
+      "urea gel",
+      "acid-urea gel",
+      "AUT gel"
+     ]
+    },
+    {
+     "answer": "Analog-sensitive kinase",
+     "tier": "low",
+     "aliases": [
+      "bump and hole",
+      "Shokat method"
+     ]
+    },
+    {
      "answer": "ATP-gamma-S",
      "tier": "off",
      "aliases": [
@@ -5746,7 +7203,10 @@
     "Southern blot",
     "northern blot",
     "SEC",
-    "SYPRO Ruby"
+    "SYPRO Ruby",
+    "kinobeads",
+    "phosphatase inhibitor",
+    "Ponceau"
    ]
   },
   {
@@ -5810,7 +7270,9 @@
       "monoiodotyrosine",
       "triiodothyronine",
       "halogenation",
-      "thyroglobulin iodination"
+      "thyroglobulin iodination",
+      "coupling",
+      "iodide"
      ]
     },
     {
@@ -5823,7 +7285,10 @@
       "glycogenin",
       "GlcNAcylation",
       "O-GlcNAc",
-      "O-GalNAc"
+      "O-GalNAc",
+      "O-GlcNAcylation",
+      "galactosylation",
+      "GlcNAc"
      ]
     },
     {
@@ -5832,7 +7297,8 @@
      "aliases": [
       "adenylylation",
       "AMP",
-      "adenylation"
+      "adenylation",
+      "nucleotidylation"
      ]
     },
     {
@@ -5844,7 +7310,8 @@
       "3,4-dihydroxyphenylalanine",
       "hydroxy",
       "oxidation",
-      "hydroxyl"
+      "hydroxyl",
+      "dopaquinone"
      ]
     },
     {
@@ -5899,7 +7366,8 @@
       "phosphotyrosyl-DNA",
       "covalent DNA",
       "DNA linkage",
-      "topoisomerase"
+      "topoisomerase",
+      "phosphodiester"
      ]
     },
     {
@@ -5920,7 +7388,8 @@
       "dehydrotyrosine",
       "chromophore",
       "chromophore maturation",
-      "dehydrogenation"
+      "dehydrogenation",
+      "GFP chromophore"
      ]
     },
     {
@@ -5929,6 +7398,23 @@
      "aliases": [
       "LTQ",
       "lysine tyrosylquinone"
+     ]
+    },
+    {
+     "answer": "Histidine-tyrosine crosslink",
+     "tier": "low",
+     "aliases": [
+      "His-Tyr",
+      "His-Tyr crosslink",
+      "Tyr-His crosslink"
+     ]
+    },
+    {
+     "answer": "Tyrosyl radical",
+     "tier": "low",
+     "aliases": [
+      "radical",
+      "tyrosine radical"
      ]
     },
     {
@@ -5965,7 +7451,18 @@
       "Cys-Tyr cofactor",
       "thioether crosslink",
       "galactose oxidase cofactor",
-      "tyrosyl-cysteine"
+      "tyrosyl-cysteine",
+      "thioether",
+      "Cys-Tyr",
+      "Cys-Tyr crosslink"
+     ]
+    },
+    {
+     "answer": "Met-Tyr-Trp crosslink",
+     "tier": "off",
+     "aliases": [
+      "MYW cofactor",
+      "methionine-tyrosine-tryptophan crosslink"
      ]
     }
    ],
@@ -5996,14 +7493,17 @@
       "c-Src",
       "Src kinase",
       "proto-oncogene Src",
-      "v-Src"
+      "v-Src",
+      "Src family kinase",
+      "SFK"
      ]
     },
     {
      "answer": "Grb2",
      "tier": "well",
      "aliases": [
-      "growth factor receptor-bound protein 2"
+      "growth factor receptor-bound protein 2",
+      "GRB"
      ]
     },
     {
@@ -6011,7 +7511,9 @@
      "tier": "high",
      "aliases": [
       "STAT",
-      "signal transducer and activator of transcription 3"
+      "signal transducer and activator of transcription 3",
+      "STATs",
+      "STAT proteins"
      ]
     },
     {
@@ -6040,7 +7542,8 @@
      "tier": "high",
      "aliases": [
       "PTPN11",
-      "SHP-2"
+      "SHP-2",
+      "PTPN"
      ]
     },
     {
@@ -6106,7 +7609,9 @@
       "PLCG1",
       "PLC gamma",
       "phospholipase C gamma",
-      "PLCgamma"
+      "PLCgamma",
+      "PLCg",
+      "PLC"
      ]
     },
     {
@@ -6313,7 +7818,8 @@
      "tier": "low",
      "aliases": [
       "Arg kinase",
-      "Abl-related gene"
+      "Abl-related gene",
+      "ARG"
      ]
     },
     {
@@ -6363,7 +7869,9 @@
      "aliases": [
       "CHN1",
       "alpha-chimerin",
-      "chimerin"
+      "chimerin",
+      "chimaerin",
+      "n-chimaerin"
      ]
     },
     {
@@ -6705,7 +8213,15 @@
     "MAPK",
     "PTP1B",
     "AKT",
-    "EGFR"
+    "EGFR",
+    "FAK",
+    "Gab1",
+    "HER2",
+    "insulin receptor",
+    "BCR",
+    "paxillin",
+    "LAT",
+    "GAB2"
    ]
   },
   {
@@ -6716,7 +8232,8 @@
    "note": "Lonafarnib, a farnesyltransferase blocker first built to fight cancer, became the first approved treatment for progeria in 2020.",
    "sources": [
     "UniProtKB, reviewed human proteins with keyword Prenylation (KW-0636), https://rest.uniprot.org/uniprotkb/search?query=(reviewed:true)+AND+(organism_id:9606)+AND+(keyword:KW-0636)",
-    "Drugs@FDA record for Zokinvy via openFDA, https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:lonafarnib*"
+    "Drugs@FDA record for Zokinvy via openFDA, https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:lonafarnib*",
+    "Lipids beyond membranes; farnesylation targets Spindly to kinetochores, 2015, https://pubmed.ncbi.nlm.nih.gov/26029813/"
    ],
    "answers": [
     {
@@ -6732,7 +8249,13 @@
       "Ras GTPase",
       "small GTPase",
       "KRAS4B",
-      "KRAS4A"
+      "KRAS4A",
+      "Ras proteins",
+      "small GTPases",
+      "GTPase",
+      "CAAX protein",
+      "CAAX proteins",
+      "Ras superfamily"
      ]
     },
     {
@@ -6743,7 +8266,9 @@
       "RhoB",
       "RhoC",
       "Rho GTPase",
-      "Rho family"
+      "Rho family",
+      "Rho GTPases",
+      "Rho proteins"
      ]
     },
     {
@@ -6844,7 +8369,11 @@
       "Rab8",
       "Rab4",
       "Rab6",
-      "Rab9"
+      "Rab9",
+      "Rabs",
+      "Rab GTPases",
+      "Rab proteins",
+      "Rab2"
      ]
     },
     {
@@ -6894,7 +8423,11 @@
       "GNG7",
       "GNG3",
       "GNG8",
-      "GNG5B"
+      "GNG5B",
+      "GNG",
+      "transducin",
+      "G proteins",
+      "G protein gamma"
      ]
     },
     {
@@ -7044,7 +8577,8 @@
       "PTP4A3",
       "PRL-1",
       "PRL-2",
-      "PRL-3"
+      "PRL-3",
+      "PTP4A"
      ]
     },
     {
@@ -7198,7 +8732,9 @@
      "answer": "ZC3HAV1",
      "tier": "off",
      "aliases": [
-      "PARP13"
+      "PARP13",
+      "ZAP",
+      "zinc finger antiviral protein"
      ]
     },
     {
@@ -7235,7 +8771,10 @@
     },
     {
      "answer": "PRICKLE1",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "prickle"
+     ]
     },
     {
      "answer": "CAMK1G",
@@ -7243,7 +8782,10 @@
     },
     {
      "answer": "PPP1R16B",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "TIMAP"
+     ]
     },
     {
      "answer": "MIEN1",
@@ -7263,7 +8805,10 @@
     },
     {
      "answer": "UBL3",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "MUB"
+     ]
     },
     {
      "answer": "ERAS",
@@ -7284,6 +8829,13 @@
     {
      "answer": "RTL8C",
      "tier": "low"
+    },
+    {
+     "answer": "Spindly",
+     "tier": "low",
+     "aliases": [
+      "SPDL1"
+     ]
     }
    ],
    "reject": [
@@ -7296,7 +8848,10 @@
     "Sar1",
     "RAF",
     "transducin alpha",
-    "GAP-43"
+    "GAP-43",
+    "cGAS",
+    "HMG-CoA reductase",
+    "G alpha"
    ]
   },
   {
@@ -7456,7 +9011,9 @@
      "tier": "high",
      "aliases": [
       "Zejula",
-      "Akeega"
+      "Akeega",
+      "niraparib/abiraterone",
+      "abiraterone niraparib"
      ]
     },
     {
@@ -7512,7 +9069,9 @@
       "Depakene",
       "divalproex",
       "VPA",
-      "sodium valproate"
+      "sodium valproate",
+      "Depacon",
+      "valproate semisodium"
      ]
     },
     {
@@ -7545,7 +9104,10 @@
       "4-phenylbutyrate",
       "4-PBA",
       "glycerol phenylbutyrate",
-      "Ravicti"
+      "Ravicti",
+      "Relyvrio",
+      "Olpruva",
+      "Pheburane"
      ]
     }
    ],
@@ -7565,7 +9127,16 @@
     "quisinostat",
     "pracinostat",
     "desidustat",
-    "enarodustat"
+    "enarodustat",
+    "butyrate",
+    "tefinostat",
+    "abexinostat",
+    "ricolinostat",
+    "saruparib",
+    "fluzoparib",
+    "senaparib",
+    "molidustat",
+    "GSK126"
    ]
   },
   {
@@ -7588,7 +9159,9 @@
       "F2",
       "FII",
       "coagulation factor II",
-      "clotting factor II"
+      "clotting factor II",
+      "factor 2",
+      "factor two"
      ]
     },
     {
@@ -7601,7 +9174,9 @@
       "factor Xa",
       "coagulation factor X",
       "Stuart factor",
-      "clotting factor X"
+      "clotting factor X",
+      "Stuart-Prower factor",
+      "factor ten"
      ]
     },
     {
@@ -7614,7 +9189,8 @@
       "Christmas factor",
       "factor IXa",
       "coagulation factor IX",
-      "clotting factor IX"
+      "clotting factor IX",
+      "factor nine"
      ]
     },
     {
@@ -7627,7 +9203,8 @@
       "factor VIIa",
       "proconvertin",
       "coagulation factor VII",
-      "clotting factor VII"
+      "clotting factor VII",
+      "factor seven"
      ]
     },
     {
@@ -7737,7 +9314,12 @@
     "factor I",
     "factor IV",
     "factor VI",
-    "osteonectin"
+    "osteonectin",
+    "plasminogen",
+    "GGCX",
+    "VKORC1",
+    "calumenin",
+    "vitronectin"
    ]
   },
   {
@@ -7749,7 +9331,9 @@
    "sources": [
     "UniProtKB, reviewed human proteins with keyword Amidation (KW-0027), modified-residue features, https://rest.uniprot.org/uniprotkb/search?query=(reviewed:true)+AND+(organism_id:9606)+AND+(keyword:KW-0027)",
     "Peptidylglycine alpha-amidating monooxygenase as a therapeutic target or biomarker for human diseases, 2022 (PMC9177522), https://pmc.ncbi.nlm.nih.gov/articles/PMC9177522/",
-    "General knowledge: PAM uses copper, ascorbate and a C-terminal glycine, taught in graduate biochemistry"
+    "General knowledge: PAM uses copper, ascorbate and a C-terminal glycine, taught in graduate biochemistry",
+    "Isolation of endomorphin-1 and endomorphin-2 from human brain cortex, 1997, https://pubmed.ncbi.nlm.nih.gov/9437727/",
+    "Novel C-terminally amidated opioid peptide in human phaeochromocytoma tumour, 1983, https://pubmed.ncbi.nlm.nih.gov/6633641/"
    ],
    "answers": [
     {
@@ -7778,7 +9362,9 @@
       "LHRH",
       "GnRH-I",
       "GnRH-II",
-      "gonadoliberin"
+      "gonadoliberin",
+      "GnRH2",
+      "GnRH1"
      ]
     },
     {
@@ -7792,7 +9378,11 @@
     },
     {
      "answer": "Substance P",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "SP",
+      "tachykinin"
+     ]
     },
     {
      "answer": "GLP-1",
@@ -7835,7 +9425,9 @@
      "answer": "CGRP",
      "tier": "mid",
      "aliases": [
-      "calcitonin gene-related peptide"
+      "calcitonin gene-related peptide",
+      "alpha-CGRP",
+      "beta-CGRP"
      ]
     },
     {
@@ -7894,7 +9486,8 @@
      "answer": "Peptide YY",
      "tier": "mid",
      "aliases": [
-      "PYY"
+      "PYY",
+      "peptide tyrosine tyrosine"
      ]
     },
     {
@@ -7940,14 +9533,17 @@
      "tier": "low",
      "aliases": [
       "NKA",
-      "substance K"
+      "substance K",
+      "neurokinin",
+      "neuromedin L"
      ]
     },
     {
      "answer": "Neurokinin B",
      "tier": "low",
      "aliases": [
-      "NKB"
+      "NKB",
+      "neuromedin K"
      ]
     },
     {
@@ -8007,7 +9603,8 @@
      "answer": "Gamma-MSH",
      "tier": "low",
      "aliases": [
-      "gamma-melanocyte-stimulating hormone"
+      "gamma-melanocyte-stimulating hormone",
+      "gamma1-MSH"
      ]
     },
     {
@@ -8032,7 +9629,9 @@
      "aliases": [
       "NPFF",
       "NPSF",
-      "neuropeptide SF"
+      "neuropeptide SF",
+      "neuropeptide AF",
+      "NPAF"
      ]
     },
     {
@@ -8044,7 +9643,55 @@
       "NPVF",
       "neuropeptide VF",
       "RFRP-1",
-      "RFamide-related peptide"
+      "RFamide-related peptide",
+      "RFRP",
+      "RFamide",
+      "RF-amide peptide"
+     ]
+    },
+    {
+     "answer": "Endomorphin",
+     "tier": "low",
+     "aliases": [
+      "endomorphin-1",
+      "endomorphin-2"
+     ]
+    },
+    {
+     "answer": "Adrenorphin",
+     "tier": "low",
+     "aliases": [
+      "metorphamide"
+     ]
+    },
+    {
+     "answer": "Joining peptide",
+     "tier": "low",
+     "aliases": [
+      "POMC joining peptide",
+      "potential peptide"
+     ]
+    },
+    {
+     "answer": "Salusin-alpha",
+     "tier": "low",
+     "aliases": [
+      "salusin"
+     ]
+    },
+    {
+     "answer": "Osteocrin",
+     "tier": "low",
+     "aliases": [
+      "musclin",
+      "OSTN"
+     ]
+    },
+    {
+     "answer": "Pneumadin",
+     "tier": "low",
+     "aliases": [
+      "PNM"
      ]
     },
     {
@@ -8125,6 +9772,10 @@
       "NEI",
       "neuropeptide-glutamic acid-isoleucine"
      ]
+    },
+    {
+     "answer": "Sorbin",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -8153,7 +9804,17 @@
     "secretogranin",
     "melanin-concentrating hormone",
     "leptin",
-    "somatotropin"
+    "somatotropin",
+    "bombesin",
+    "apelin",
+    "CART",
+    "relaxin",
+    "oxyntomodulin",
+    "neuropeptide W",
+    "neuropeptide B",
+    "neuropeptide S",
+    "amidorphin",
+    "endorphin"
    ]
   },
   {
@@ -8165,7 +9826,9 @@
    "sources": [
     "Tipping the balance by manipulating post-translational modifications, 2010 (PMC3018334), https://pmc.ncbi.nlm.nih.gov/articles/PMC3018334/",
     "Subversion of cell signaling by pathogens, 2012 (PMC3428769), https://pmc.ncbi.nlm.nih.gov/articles/PMC3428769/",
-    "General knowledge: clostridial, diphtheria and Legionella toxins and effectors as protein-modifying enzymes, taught in microbial pathogenesis courses"
+    "General knowledge: clostridial, diphtheria and Legionella toxins and effectors as protein-modifying enzymes, taught in microbial pathogenesis courses",
+    "Proteolytic elimination of N-myristoyl modifications by the Shigella virulence factor IpaJ, 2013, https://pubmed.ncbi.nlm.nih.gov/23535599/",
+    "Photorhabdus luminescens toxins TccC3 and TccC5, 2015, https://pubmed.ncbi.nlm.nih.gov/24908144/"
    ],
    "answers": [
     {
@@ -8187,7 +9850,12 @@
       "botulinum neurotoxin",
       "botulinum",
       "BoNT/A",
-      "botulin"
+      "botulin",
+      "BoNT/B",
+      "BoNT/C",
+      "BoNT/D",
+      "BoNT/E",
+      "BoNT/F"
      ]
     },
     {
@@ -8226,7 +9894,8 @@
       "LF",
       "anthrax toxin",
       "anthrax lethal toxin",
-      "anthrax"
+      "anthrax",
+      "lethal toxin"
      ]
     },
     {
@@ -8234,7 +9903,10 @@
      "tier": "mid",
      "aliases": [
       "TcdB",
-      "toxin B"
+      "toxin B",
+      "large clostridial toxin",
+      "large clostridial toxins",
+      "LCT"
      ]
     },
     {
@@ -8255,7 +9927,8 @@
       "PE",
       "ToxA",
       "ETA",
-      "pseudomonas exotoxin"
+      "pseudomonas exotoxin",
+      "ExoA"
      ]
     },
     {
@@ -8265,7 +9938,8 @@
       "LT",
       "E. coli heat-labile toxin",
       "heat-labile toxin",
-      "ETEC toxin"
+      "ETEC toxin",
+      "ETEC LT"
      ]
     },
     {
@@ -8286,7 +9960,9 @@
       "C3 toxin",
       "C3 transferase",
       "C3 botulinum toxin",
-      "C3"
+      "C3",
+      "EDIN",
+      "epidermal cell differentiation inhibitor"
      ]
     },
     {
@@ -8340,7 +10016,9 @@
      "tier": "low",
      "aliases": [
       "SdeA",
-      "SidE family"
+      "SidE family",
+      "SdeB",
+      "SdeC"
      ]
     },
     {
@@ -8426,14 +10104,17 @@
      "tier": "low",
      "aliases": [
       "exfoliatin",
-      "exfoliative toxin A"
+      "exfoliative toxin A",
+      "staph exfoliative toxin",
+      "exfoliative toxin B"
      ]
     },
     {
      "answer": "Cif",
      "tier": "low",
      "aliases": [
-      "cycle inhibiting factor"
+      "cycle inhibiting factor",
+      "CHBP"
      ]
     },
     {
@@ -8464,6 +10145,321 @@
     },
     {
      "answer": "SidD",
+     "tier": "low"
+    },
+    {
+     "answer": "SidC",
+     "tier": "low",
+     "aliases": [
+      "SdcA"
+     ]
+    },
+    {
+     "answer": "SseL",
+     "tier": "low"
+    },
+    {
+     "answer": "SopA",
+     "tier": "low"
+    },
+    {
+     "answer": "NleL",
+     "tier": "low",
+     "aliases": [
+      "EspX7"
+     ]
+    },
+    {
+     "answer": "NleG",
+     "tier": "low"
+    },
+    {
+     "answer": "NleD",
+     "tier": "low"
+    },
+    {
+     "answer": "NleH",
+     "tier": "low",
+     "aliases": [
+      "NleH1"
+     ]
+    },
+    {
+     "answer": "EspJ",
+     "tier": "low"
+    },
+    {
+     "answer": "SspH1",
+     "tier": "low"
+    },
+    {
+     "answer": "SspH2",
+     "tier": "low"
+    },
+    {
+     "answer": "SlrP",
+     "tier": "low"
+    },
+    {
+     "answer": "SopF",
+     "tier": "low"
+    },
+    {
+     "answer": "SpvB",
+     "tier": "low"
+    },
+    {
+     "answer": "SteC",
+     "tier": "low"
+    },
+    {
+     "answer": "SseI",
+     "tier": "low",
+     "aliases": [
+      "SrfH"
+     ]
+    },
+    {
+     "answer": "GtgE",
+     "tier": "low"
+    },
+    {
+     "answer": "GtgA",
+     "tier": "low",
+     "aliases": [
+      "GogA",
+      "PipA"
+     ]
+    },
+    {
+     "answer": "OspG",
+     "tier": "low"
+    },
+    {
+     "answer": "OspC3",
+     "tier": "low",
+     "aliases": [
+      "OspC1"
+     ]
+    },
+    {
+     "answer": "OspI",
+     "tier": "low"
+    },
+    {
+     "answer": "IcsB",
+     "tier": "low"
+    },
+    {
+     "answer": "VopC",
+     "tier": "low"
+    },
+    {
+     "answer": "MARTX toxin",
+     "tier": "low",
+     "aliases": [
+      "RtxA",
+      "MARTX",
+      "actin crosslinking domain"
+     ]
+    },
+    {
+     "answer": "LegK1",
+     "tier": "low",
+     "aliases": [
+      "LegK",
+      "LegK7"
+     ]
+    },
+    {
+     "answer": "RomA",
+     "tier": "low",
+     "aliases": [
+      "LegAS4"
+     ]
+    },
+    {
+     "answer": "SetA",
+     "tier": "low"
+    },
+    {
+     "answer": "Lem3",
+     "tier": "low"
+    },
+    {
+     "answer": "MavC",
+     "tier": "low",
+     "aliases": [
+      "MvcA"
+     ]
+    },
+    {
+     "answer": "Bep1",
+     "tier": "low"
+    },
+    {
+     "answer": "AvrPtoB",
+     "tier": "low",
+     "aliases": [
+      "HopAB2"
+     ]
+    },
+    {
+     "answer": "AvrPphB",
+     "tier": "low",
+     "aliases": [
+      "HopAR1"
+     ]
+    },
+    {
+     "answer": "AvrRpt2",
+     "tier": "low"
+    },
+    {
+     "answer": "AvrRpm1",
+     "tier": "low"
+    },
+    {
+     "answer": "AvrB",
+     "tier": "low"
+    },
+    {
+     "answer": "AvrBsT",
+     "tier": "low"
+    },
+    {
+     "answer": "HopF2",
+     "tier": "low"
+    },
+    {
+     "answer": "HopAI1",
+     "tier": "low"
+    },
+    {
+     "answer": "HopU1",
+     "tier": "low"
+    },
+    {
+     "answer": "HopZ1a",
+     "tier": "low",
+     "aliases": [
+      "HopZ1"
+     ]
+    },
+    {
+     "answer": "XopD",
+     "tier": "low"
+    },
+    {
+     "answer": "ChlaDub1",
+     "tier": "low",
+     "aliases": [
+      "Cdu1",
+      "ChlaDub2"
+     ]
+    },
+    {
+     "answer": "PknG",
+     "tier": "low"
+    },
+    {
+     "answer": "PtpA",
+     "tier": "low"
+    },
+    {
+     "answer": "SpyA",
+     "tier": "low"
+    },
+    {
+     "answer": "SpyCEP",
+     "tier": "low",
+     "aliases": [
+      "IL-8 protease",
+      "ScpC"
+     ]
+    },
+    {
+     "answer": "SpeB",
+     "tier": "low",
+     "aliases": [
+      "streptopain"
+     ]
+    },
+    {
+     "answer": "C5a peptidase",
+     "tier": "low",
+     "aliases": [
+      "ScpA"
+     ]
+    },
+    {
+     "answer": "IdeS",
+     "tier": "low",
+     "aliases": [
+      "IdeZ",
+      "imlifidase",
+      "IgG-degrading enzyme"
+     ]
+    },
+    {
+     "answer": "EndoS",
+     "tier": "low"
+    },
+    {
+     "answer": "Pseudomonas elastase",
+     "tier": "low",
+     "aliases": [
+      "elastase",
+      "LasB",
+      "elastase B",
+      "pseudolysin"
+     ]
+    },
+    {
+     "answer": "Protease IV",
+     "tier": "low",
+     "aliases": [
+      "PrpL"
+     ]
+    },
+    {
+     "answer": "Gingipain",
+     "tier": "low",
+     "aliases": [
+      "gingipains",
+      "RgpA",
+      "Kgp",
+      "arginine gingipain"
+     ]
+    },
+    {
+     "answer": "Clostridial collagenase",
+     "tier": "low",
+     "aliases": [
+      "collagenase",
+      "ColG",
+      "ColH"
+     ]
+    },
+    {
+     "answer": "TpeL",
+     "tier": "low"
+    },
+    {
+     "answer": "TccC3",
+     "tier": "low",
+     "aliases": [
+      "TccC5",
+      "photorhabdus toxin",
+      "Tc toxin"
+     ]
+    },
+    {
+     "answer": "Certhrax",
+     "tier": "low"
+    },
+    {
+     "answer": "VIP2",
      "tier": "low"
     },
     {
@@ -8536,6 +10532,21 @@
       "fragilysin",
       "Bacteroides fragilis toxin"
      ]
+    },
+    {
+     "answer": "IpaJ",
+     "tier": "off"
+    },
+    {
+     "answer": "AvrAC",
+     "tier": "off",
+     "aliases": [
+      "XopAC"
+     ]
+    },
+    {
+     "answer": "AIP56",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -8553,7 +10564,17 @@
     "ExoY",
     "superantigen",
     "TSST-1",
-    "cytolethal distending toxin"
+    "cytolethal distending toxin",
+    "AvrPto",
+    "SopE",
+    "VacA",
+    "streptokinase",
+    "staphylokinase",
+    "adenylate cyclase toxin",
+    "Tir",
+    "pneumolysin",
+    "hemolysin",
+    "enterotoxin B"
    ]
   },
   {
@@ -8565,7 +10586,9 @@
    "sources": [
     "Sirtuin review, Frontiers in Pharmacology 2021, https://www.frontiersin.org/articles/10.3389/fphar.2021.735044/full",
     "Protein lysine four-carbon acylations in health and disease, 2024 (PMC10704440), https://pmc.ncbi.nlm.nih.gov/articles/PMC10704440/",
-    "General knowledge: sirtuins 1-3 also remove propionyl, lactyl and medium-chain acyl groups in vitro, taught in chromatin biology"
+    "General knowledge: sirtuins 1-3 also remove propionyl, lactyl and medium-chain acyl groups in vitro, taught in chromatin biology",
+    "Activation of SIRT6 by long-chain fatty acids and widespread deacylation by mammalian sirtuins, 2013 (PMC3829447), https://pmc.ncbi.nlm.nih.gov/articles/PMC3829447/",
+    "Histone lysine methacrylation is regulated by HAT1 and SIRT2, 2021, https://pubmed.ncbi.nlm.nih.gov/34961760/"
    ],
    "answers": [
     {
@@ -8709,7 +10732,8 @@
      "aliases": [
       "octanoylation",
       "octanoate",
-      "C8"
+      "C8",
+      "capryloyl"
      ]
     },
     {
@@ -8718,7 +10742,9 @@
      "aliases": [
       "decanoylation",
       "decanoate",
-      "C10"
+      "C10",
+      "caprinoyl",
+      "medium-chain acyl"
      ]
     },
     {
@@ -8728,6 +10754,25 @@
       "2-hydroxyisobutyrylation",
       "hydroxyisobutyryl",
       "Khib"
+     ]
+    },
+    {
+     "answer": "Hexanoyl",
+     "tier": "low",
+     "aliases": [
+      "caproyl",
+      "hexanoate",
+      "C6"
+     ]
+    },
+    {
+     "answer": "Methacryl",
+     "tier": "low",
+     "aliases": [
+      "methacrylyl",
+      "methacryloyl",
+      "methacrylation",
+      "Kmea"
      ]
     },
     {
@@ -8768,7 +10813,8 @@
      "aliases": [
       "dodecanoyl",
       "laurate",
-      "C12"
+      "C12",
+      "lauryl"
      ]
     }
    ],
@@ -8792,7 +10838,9 @@
     "Deciphering the Tubulin Language (PMC9917122), https://pmc.ncbi.nlm.nih.gov/articles/PMC9917122/",
     "The Tubulin Code in Mitosis and Cancer (PMC7692294), https://pmc.ncbi.nlm.nih.gov/articles/PMC7692294/",
     "Tubulin, https://en.wikipedia.org/wiki/Tubulin",
-    "General knowledge: redox, nitrotyrosine, lactyl and ADP-ribose modifications of tubulin reported in primary papers"
+    "General knowledge: redox, nitrotyrosine, lactyl and ADP-ribose modifications of tubulin reported in primary papers",
+    "Arginylation of alpha-tubulin at E77 regulates microtubule dynamics, 2025, https://pubmed.ncbi.nlm.nih.gov/39852692/",
+    "Residue-specific adduction of tubulin by 4-hydroxynonenal and 4-oxononenal, 2007, https://pubmed.ncbi.nlm.nih.gov/17630713/"
    ],
    "answers": [
     {
@@ -8820,7 +10868,8 @@
       "tyrosine removal",
       "detyrosinated",
       "glu-tubulin",
-      "detyrosinated tubulin"
+      "detyrosinated tubulin",
+      "C-terminal tyrosine removal"
      ]
     },
     {
@@ -8893,7 +10942,8 @@
       "transglutamination",
       "spermidine",
       "polyamine addition",
-      "transamidation"
+      "transamidation",
+      "polyaminylation"
      ]
     },
     {
@@ -8954,6 +11004,28 @@
      ]
     },
     {
+     "answer": "Succinylation",
+     "tier": "low",
+     "aliases": [
+      "succinyl"
+     ]
+    },
+    {
+     "answer": "Arginylation",
+     "tier": "low"
+    },
+    {
+     "answer": "4-Hydroxynonenal adduct",
+     "tier": "low",
+     "aliases": [
+      "HNE",
+      "4-HNE",
+      "carbonylation",
+      "lipoxidation",
+      "alkylation"
+     ]
+    },
+    {
      "answer": "Glutathionylation",
      "tier": "off",
      "aliases": [
@@ -8981,6 +11053,13 @@
      "aliases": [
       "lactyl"
      ]
+    },
+    {
+     "answer": "Sialylation",
+     "tier": "off",
+     "aliases": [
+      "sialic acid"
+     ]
     }
    ],
    "reject": [
@@ -9000,7 +11079,10 @@
    "sources": [
     "UniProtKB, reviewed human proteins with a myristoyl lipidation feature, https://rest.uniprot.org/uniprotkb/search?query=(reviewed:true)+AND+(organism_id:9606)+AND+(ft_lipid:myristoyl)",
     "N-terminal modifications of cellular proteins (PMC4692089), https://pmc.ncbi.nlm.nih.gov/articles/PMC4692089/",
-    "General knowledge: caspase-cut BID and gelsolin are myristoylated at their new N-termini, taught in apoptosis courses"
+    "General knowledge: caspase-cut BID and gelsolin are myristoylated at their new N-termini, taught in apoptosis courses",
+    "N-myristoylation of SAMM50, TOMM40, MIC19 and MIC25, 2018, https://pubmed.ncbi.nlm.nih.gov/30427857/",
+    "C-terminal 15 kDa fragment of actin is N-myristoylated after caspase cleavage, 2003, https://pubmed.ncbi.nlm.nih.gov/12650923/",
+    "Mutation of SHOC2 promotes aberrant protein N-myristoylation, 2009, https://pubmed.ncbi.nlm.nih.gov/19684605/"
    ],
    "answers": [
     {
@@ -9009,7 +11091,9 @@
      "aliases": [
       "c-Src",
       "Src kinase",
-      "Src family kinase"
+      "Src family kinase",
+      "Src family kinases",
+      "SFK"
      ]
     },
     {
@@ -9274,7 +11358,8 @@
      "tier": "low",
      "aliases": [
       "IL1A",
-      "interleukin-1 alpha"
+      "interleukin-1 alpha",
+      "IL-1"
      ]
     },
     {
@@ -9331,7 +11416,10 @@
     },
     {
      "answer": "LAMTOR1",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "p18"
+     ]
     },
     {
      "answer": "GRASP65",
@@ -9383,7 +11471,9 @@
      "answer": "Cytochrome b5 reductase",
      "tier": "low",
      "aliases": [
-      "CYB5R3"
+      "CYB5R3",
+      "CYB5R",
+      "NADH cytochrome b5 reductase"
      ]
     },
     {
@@ -9498,15 +11588,24 @@
     },
     {
      "answer": "RP2",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "XRP2"
+     ]
     },
     {
      "answer": "STK16",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "MPSK1"
+     ]
     },
     {
      "answer": "TUSC2",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "FUS1"
+     ]
     },
     {
      "answer": "NEURL1",
@@ -9514,7 +11613,11 @@
     },
     {
      "answer": "FMNL1",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "formin",
+      "formin-like 1"
+     ]
     },
     {
      "answer": "PSKH1",
@@ -9530,7 +11633,10 @@
     },
     {
      "answer": "ANXA13",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "annexin A13"
+     ]
     },
     {
      "answer": "OAS2",
@@ -9554,7 +11660,10 @@
     },
     {
      "answer": "ARL4A",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Arl4"
+     ]
     },
     {
      "answer": "MARCKSL1",
@@ -9578,7 +11687,11 @@
     },
     {
      "answer": "NCALD",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "neurocalcin",
+      "neurocalcin delta"
+     ]
     },
     {
      "answer": "RPS8",
@@ -9594,7 +11707,10 @@
     },
     {
      "answer": "RFTN1",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "raftlin"
+     ]
     },
     {
      "answer": "DIXDC1",
@@ -9706,7 +11822,10 @@
     },
     {
      "answer": "NKD2",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Naked2"
+     ]
     },
     {
      "answer": "NKD1",
@@ -9730,7 +11849,10 @@
     },
     {
      "answer": "PCMTD1",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "PCMTD"
+     ]
     },
     {
      "answer": "RNF157",
@@ -9754,7 +11876,10 @@
     },
     {
      "answer": "CHCHD6",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "MIC25"
+     ]
     },
     {
      "answer": "AKAP19",
@@ -9822,7 +11947,10 @@
     },
     {
      "answer": "CHCHD3",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "MIC19"
+     ]
     },
     {
      "answer": "CABP1",
@@ -9866,7 +11994,10 @@
     },
     {
      "answer": "CYS1",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "cystin"
+     ]
     },
     {
      "answer": "EEPD1",
@@ -9902,7 +12033,10 @@
     },
     {
      "answer": "ARL5A",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Arl5"
+     ]
     },
     {
      "answer": "ARL5C",
@@ -9921,8 +12055,53 @@
      "tier": "off"
     },
     {
+     "answer": "SHOC2",
+     "tier": "off"
+    },
+    {
      "answer": "ARL17B",
      "tier": "low"
+    },
+    {
+     "answer": "SAMM50",
+     "tier": "low",
+     "aliases": [
+      "SAM50"
+     ]
+    },
+    {
+     "answer": "TOMM40",
+     "tier": "low",
+     "aliases": [
+      "TOM40"
+     ]
+    },
+    {
+     "answer": "KChIP1",
+     "tier": "low",
+     "aliases": [
+      "KCNIP1"
+     ]
+    },
+    {
+     "answer": "Actin",
+     "tier": "low",
+     "aliases": [
+      "beta-actin",
+      "ACTB"
+     ]
+    },
+    {
+     "answer": "SHMT2",
+     "tier": "low"
+    },
+    {
+     "answer": "HERV-K Gag",
+     "tier": "low",
+     "aliases": [
+      "endogenous retrovirus Gag",
+      "HERV-K"
+     ]
     }
    ],
    "reject": [
@@ -9960,7 +12139,8 @@
       "Glu",
       "E",
       "Glutamate",
-      "L-glutamic acid"
+      "L-glutamic acid",
+      "glutamic"
      ]
     },
     {
@@ -9979,7 +12159,8 @@
       "Asp",
       "D",
       "Aspartate",
-      "L-aspartic acid"
+      "L-aspartic acid",
+      "aspartic"
      ]
     },
     {
@@ -10094,7 +12275,9 @@
       "adrenocorticotropic hormone",
       "corticotropin",
       "adrenocorticotropin",
-      "adrenocorticotrophin"
+      "adrenocorticotrophin",
+      "ACTH 1-39",
+      "ACTH(1-17)"
      ]
     },
     {
@@ -10103,7 +12286,11 @@
      "aliases": [
       "endorphin",
       "b-endorphin",
-      "endorphins"
+      "endorphins",
+      "beta-endorphin 1-31",
+      "beta-endorphin 1-27",
+      "N-acetyl-beta-endorphin",
+      "acetyl endorphin"
      ]
     },
     {
@@ -10115,7 +12302,10 @@
       "melanocyte-stimulating hormone",
       "melanotropin",
       "alpha-melanotropin",
-      "aMSH"
+      "aMSH",
+      "desacetyl-alpha-MSH",
+      "deacetyl-alpha-MSH",
+      "melanotropin alpha"
      ]
     },
     {
@@ -10123,7 +12313,8 @@
      "tier": "mid",
      "aliases": [
       "beta-melanocyte-stimulating hormone",
-      "beta-melanotropin"
+      "beta-melanotropin",
+      "melanotropin beta"
      ]
     },
     {
@@ -10131,7 +12322,11 @@
      "tier": "mid",
      "aliases": [
       "gamma-melanocyte-stimulating hormone",
-      "gamma-melanotropin"
+      "gamma-melanotropin",
+      "gamma1-MSH",
+      "gamma2-MSH",
+      "gamma3-MSH",
+      "melanotropin gamma"
      ]
     },
     {
@@ -10156,7 +12351,8 @@
      "aliases": [
       "corticotropin-like intermediate peptide",
       "corticotropin-like intermediary peptide",
-      "ACTH(18-39)"
+      "ACTH(18-39)",
+      "corticotropin-like intermediate lobe peptide"
      ]
     },
     {
@@ -10173,6 +12369,14 @@
      "tier": "low"
     },
     {
+     "answer": "Pro-ACTH",
+     "tier": "low",
+     "aliases": [
+      "ACTH precursor",
+      "22K ACTH"
+     ]
+    },
+    {
      "answer": "NPP",
      "tier": "off",
      "aliases": [
@@ -10181,7 +12385,11 @@
       "N-POMC",
       "big gamma-MSH",
       "N-terminal POMC peptide",
-      "pro-gamma-melanotropin"
+      "pro-gamma-melanotropin",
+      "NT-POMC",
+      "N-POC",
+      "16K fragment",
+      "16 kDa fragment"
      ]
     },
     {
@@ -10213,7 +12421,13 @@
     "oxytocin",
     "vasopressin",
     "delta-MSH",
-    "leptin"
+    "leptin",
+    "POMC",
+    "tetracosactide",
+    "ACTH 1-24",
+    "AgRP",
+    "CART",
+    "prolactin"
    ]
   }
  ]

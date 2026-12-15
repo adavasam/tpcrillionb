@@ -1,0 +1,544 @@
+{
+ "changes": [
+  {
+   "id": "solvents-buffers-01",
+   "what": "Removed aliases 1,3-butanediol, 1,2-butanediol from \"1,4-Butanediol\"",
+   "why": "They are different isomers, not names for 1,4-butanediol",
+   "source": "https://en.wikipedia.org/wiki/List_of_water-miscible_solvents"
+  },
+  {
+   "id": "solvents-buffers-01",
+   "what": "Added 1,3-Butanediol, 1,2-Butanediol",
+   "why": "Both are on the miscible list in their own right",
+   "source": "https://en.wikipedia.org/wiki/List_of_water-miscible_solvents"
+  },
+  {
+   "id": "solvents-buffers-02",
+   "what": "Prompt reworded from \"Name an ingredient in a classic recipe for PBS, TE, TAE, TBE, RIPA or SDS-PAGE sample or running buffer\"",
+   "why": "\"Classic\" excluded MOPS, MES, LDS and TCEP, which belong to current commercial SDS-PAGE systems, not classic Laemmli gels",
+   "source": "General knowledge: Bis-Tris gel systems"
+  },
+  {
+   "id": "solvents-buffers-02",
+   "what": "Renamed \"NP-40\" to \"NP-40 (or IGEPAL CA-630)\"",
+   "why": "IGEPAL CA-630 is the usual replacement for NP-40, not the same trade product",
+   "source": "https://en.wikipedia.org/wiki/Nonidet_P-40"
+  },
+  {
+   "id": "solvents-buffers-03",
+   "what": "Removed aliases disulfuric acid, pyrosulfuric acid, H2S2O7 from \"Oleum\"",
+   "why": "Oleum is SO3 dissolved in sulfuric acid; disulfuric acid is one compound in it",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-03",
+   "what": "Removed alias triphosphoric acid from \"Polyphosphoric acid\"",
+   "why": "Triphosphoric acid is one specific member, not a synonym",
+   "source": "General knowledge: phosphoric acid nomenclature"
+  },
+  {
+   "id": "solvents-buffers-03",
+   "what": "Added Disulfuric acid, Triphosphoric acid",
+   "why": "Split out from the aliases above",
+   "source": "General knowledge: inorganic acid nomenclature"
+  },
+  {
+   "id": "solvents-buffers-05",
+   "what": "Note corrected",
+   "why": "Skin is close to 35 °C, so \"enough to make it bubble\" was too certain",
+   "source": "https://organicchemistrydata.org/solvents/"
+  },
+  {
+   "id": "solvents-buffers-06",
+   "what": "Prompt reworded from \"Name something from a kitchen, bathroom or garage that is alkaline (pH above 7)\"",
+   "why": "Soaps, cleaners and toothpastes vary by brand; \"usually\" settles it",
+   "source": "General knowledge: product formulation"
+  },
+  {
+   "id": "solvents-buffers-06",
+   "what": "Removed alias hand soap from \"Soap\"",
+   "why": "Liquid hand soaps are mostly detergent based and near neutral or slightly acidic",
+   "source": "General knowledge: syndet cleansers"
+  },
+  {
+   "id": "solvents-buffers-06",
+   "what": "Removed aliases battery, batteries from \"Alkaline battery\"",
+   "why": "A car battery is acidic, and the prompt mentions a garage",
+   "source": "General knowledge: lead-acid batteries hold sulfuric acid"
+  },
+  {
+   "id": "solvents-buffers-06",
+   "what": "Removed aliases floor cleaner, household cleaner from \"Ammonia-based floor cleaner\"",
+   "why": "Many floor and household cleaners are neutral or acidic",
+   "source": "General knowledge: cleaning product chemistry"
+  },
+  {
+   "id": "solvents-buffers-07",
+   "what": "Prompt reworded from \"Name a lab solvent that people usually call by an abbreviation of two to five letters\"",
+   "why": "\"Usually call by\" was arguable for toluene (PhMe), benzene (PhH) or ethanol (EtOH)",
+   "source": "General knowledge: ACS-style abbreviations"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"Zombie Green\" to \"Zombie dyes (Green, Red, Violet, Yellow, Aqua)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: flow cytometry viability dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"CellMask Green\" to \"CellMask (Green, Orange, Deep Red)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: membrane dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"CellTrace Violet\" to \"CellTrace (Violet, Yellow, Far Red)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: proliferation dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"ER-Tracker Green\" to \"ER-Tracker (Green, Red, Blue-White)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: organelle dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"LysoTracker Red\" to \"LysoTracker (Red, Green, Blue)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: organelle dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"MitoTracker Red\" to \"MitoTracker (Red, Green, Orange, Deep Red)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: organelle dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"CellTracker Green\" to \"CellTracker (Green, Red, Orange, Blue, Deep Red)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: cell tracing dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"SYTOX Green\" to \"SYTOX (Green, Orange, Red, Blue)\"",
+   "why": "One string now stands for a product family, so the answer shows the family instead of one colour",
+   "source": "General knowledge: dead cell dyes"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Renamed \"Azure B\" to \"Azure A, B, C or II\"",
+   "why": "Azure A, B and C are different dyes and azure II is a mixture",
+   "source": "General knowledge: Romanowsky dye chemistry"
+  },
+  {
+   "id": "solvents-buffers-08",
+   "what": "Removed alias indigo from \"Indigo carmine\"",
+   "why": "Indigo is a different compound: the insoluble parent dye, without the sulfonates",
+   "source": "General knowledge: indigo dyes"
+  },
+  {
+   "id": "solvents-buffers-09",
+   "what": "Renamed \"1,2-Dichlorobenzene\" to \"Dichlorobenzene (1,2 or 1,3)\"",
+   "why": "1,3-dichlorobenzene was an alias of a different isomer; both are dense liquids",
+   "source": "https://depts.washington.edu/eooptic/linkfiles/dielectric_chart%5B1%5D.pdf"
+  },
+  {
+   "id": "solvents-buffers-09",
+   "what": "Renamed \"Perfluorohexane\" to \"Perfluorocarbons (perfluorohexane, FC-72, FC-40, perfluorodecalin)\"",
+   "why": "Perfluorodecalin and FC-40 are not perfluorohexane",
+   "source": "General knowledge: fluorous solvents"
+  },
+  {
+   "id": "solvents-buffers-09",
+   "what": "Renamed \"Phenol-chloroform\" to \"Phenol or phenol-chloroform\"",
+   "why": "Phenol alone was an alias of the mixture",
+   "source": "General knowledge: nucleic acid extraction"
+  },
+  {
+   "id": "solvents-buffers-10",
+   "what": "Prompt reworded from \"Name a Good's buffer: one of Norman Good's own set, or a later buffer usually sold under that name\"",
+   "why": "\"Usually sold under that name\" left the later sulfonates and bis-tris open to argument",
+   "source": "https://en.wikipedia.org/wiki/Good%27s_buffers"
+  },
+  {
+   "id": "solvents-buffers-12",
+   "what": "Removed aliases anisidine phthalate, p-anisidine phthalate from \"Aniline phthalate\"",
+   "why": "A different amine and a separate reagent",
+   "source": "https://www.epfl.ch/labs/lsci/wp-content/uploads/2018/09/TLC.pdf"
+  },
+  {
+   "id": "solvents-buffers-12",
+   "what": "Removed alias fluorescein from \"Dichlorofluorescein\"",
+   "why": "A different dye, also used as a spray",
+   "source": "General knowledge: TLC spray reagents"
+  },
+  {
+   "id": "solvents-buffers-12",
+   "what": "Added p-Anisidine phthalate, Fluorescein",
+   "why": "Split out from the aliases above",
+   "source": "https://www.epfl.ch/labs/lsci/wp-content/uploads/2018/09/TLC.pdf"
+  },
+  {
+   "id": "solvents-buffers-12",
+   "what": "Renamed \"Rhodamine 6G\" to \"Rhodamine 6G or B\"",
+   "why": "Rhodamine B was an alias of a different dye",
+   "source": "General knowledge: TLC spray reagents"
+  },
+  {
+   "id": "solvents-buffers-13",
+   "what": "Prompt reworded from \"Name a pH indicator: a dye, paper or natural pigment that changes color with acidity\"",
+   "why": "BCECF, pHrodo, LysoSensor and fluorescein report pH by fluorescence, not by a color change",
+   "source": "General knowledge: fluorescent pH probes"
+  },
+  {
+   "id": "solvents-buffers-13",
+   "what": "Removed answer \"Methylene blue\"",
+   "why": "It is a redox indicator and stays blue from acid to mild base; the Wikipedia table entry is wrong about it",
+   "source": "https://en.wikipedia.org/wiki/Redox_indicator"
+  },
+  {
+   "id": "solvents-buffers-13",
+   "what": "Renamed \"Alizarin red\" to \"Alizarin or alizarin red S\"",
+   "why": "Alizarin was an alias of its sulfonate; both are indicators",
+   "source": "General knowledge: titration indicators"
+  },
+  {
+   "id": "solvents-buffers-13",
+   "what": "Renamed \"Blueberry juice\" to \"Berry, cherry or grape juice\"",
+   "why": "Grape and cherry juice are not blueberry juice; all carry anthocyanins",
+   "source": "https://en.wikipedia.org/wiki/PH_indicator"
+  },
+  {
+   "id": "solvents-buffers-14",
+   "what": "Removed answer \"Rice\"",
+   "why": "Not something chemists use in a desiccator or on solvents; it is a kitchen tip",
+   "source": "https://en.wikipedia.org/wiki/List_of_desiccants"
+  },
+  {
+   "id": "solvents-buffers-14",
+   "what": "Removed alias benzophenone from \"Sodium benzophenone ketyl\"",
+   "why": "Benzophenone alone does not dry anything; the sodium does",
+   "source": "General knowledge: solvent stills"
+  },
+  {
+   "id": "solvents-buffers-14",
+   "what": "Removed alias soda lime from \"Sodium hydroxide\"",
+   "why": "Soda lime is mostly calcium hydroxide, a different material",
+   "source": "General knowledge: soda lime composition"
+  },
+  {
+   "id": "solvents-buffers-14",
+   "what": "Removed alias magnesium methoxide from \"Magnesium turnings\"",
+   "why": "A different compound, formed in the still",
+   "source": "General knowledge: drying of methanol"
+  },
+  {
+   "id": "solvents-buffers-14",
+   "what": "Renamed \"Triethylene glycol\" to \"Glycols (triethylene or diethylene glycol)\"",
+   "why": "Diethylene glycol was an alias of a different glycol",
+   "source": "General knowledge: gas dehydration"
+  },
+  {
+   "id": "solvents-buffers-14",
+   "what": "Renamed \"Triethyl orthoformate\" to \"Orthoformates (triethyl or trimethyl)\"",
+   "why": "Trimethyl orthoformate was an alias of a different ester",
+   "source": "General knowledge: chemical dehydrating agents"
+  },
+  {
+   "id": "solvents-buffers-15",
+   "what": "Renamed \"Divinyl ether\" to \"Vinyl ethers (such as divinyl ether)\"",
+   "why": "The lists name divinyl ether and vinyl ethers separately",
+   "source": "https://ehs.utexas.edu/environment-waste/chemical-waste/peroxide-formers"
+  },
+  {
+   "id": "solvents-buffers-16",
+   "what": "Added Triton X-200",
+   "why": "A real anionic Triton (octylphenol ether sulfonate) that was on the reject list",
+   "source": "General knowledge: Triton product range"
+  },
+  {
+   "id": "solvents-buffers-16",
+   "what": "Removed aliases fos-choline-16, FC-16 from \"Fos-choline-14\"",
+   "why": "A different chain length",
+   "source": "General knowledge: Fos-choline nomenclature"
+  },
+  {
+   "id": "solvents-buffers-16",
+   "what": "Added Fos-choline-16",
+   "why": "Split out from Fos-choline-14",
+   "source": "General knowledge: Fos-choline nomenclature"
+  },
+  {
+   "id": "solvents-buffers-16",
+   "what": "Renamed \"Genapol X-080\" to \"Genapol (X-080, X-100 or C-100)\"",
+   "why": "Three different products shared one name",
+   "source": "General knowledge: Genapol product range"
+  },
+  {
+   "id": "solvents-buffers-17",
+   "what": "Prompt reworded from \"Name something you should never mix with bleach\"",
+   "why": "\"Should never mix\" was arguable for thiosulfate and bisulfite, which labs use to quench bleach but guides list as incompatible",
+   "source": "https://researchsafety.northwestern.edu/docs/chemical-incompatibility-with-bleach-print-2019.pdf"
+  },
+  {
+   "id": "solvents-buffers-17",
+   "what": "Removed alias phenol from \"Trizol\"",
+   "why": "Phenol is one ingredient of Trizol",
+   "source": "General knowledge: Trizol is phenol plus guanidine thiocyanate"
+  },
+  {
+   "id": "solvents-buffers-17",
+   "what": "Added Phenol",
+   "why": "Split out from Trizol; it gives toxic chlorophenols",
+   "source": "General knowledge: chlorination of phenol"
+  },
+  {
+   "id": "solvents-buffers-17",
+   "what": "Renamed \"Aluminum chloride\" to \"Aluminum salts (chloride or sulfate)\"",
+   "why": "Aluminum sulfate and alum are different salts; guides list both",
+   "source": "https://researchsafety.northwestern.edu/docs/chemical-incompatibility-with-bleach-print-2019.pdf"
+  },
+  {
+   "id": "solvents-buffers-18",
+   "what": "Removed alias AcOD-d4 from \"Acetic acid-d4\"",
+   "why": "Not a real way to write it: the d4 already counts the acid deuterium",
+   "source": "https://www.bumc.bu.edu/ppb/files/2023/12/nmrchart.pdf"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed alias nickel from \"Nickel compounds\"",
+   "why": "Metallic nickel is Group 2B; only the compounds are Group 1",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_2B"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed alias chromium from \"Chromium(VI)\"",
+   "why": "Metallic chromium and chromium(III) are Group 3",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_3"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed alias silica from \"Silica dust\"",
+   "why": "Amorphous silica, such as silica gel, is Group 3; only the crystalline dust is Group 1",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_3"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed aliases mineral oil, mineral oils from \"Mineral oil (untreated)\"",
+   "why": "Highly refined mineral oil, the lab kind, is Group 3",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_3"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed alias coal from \"Coal smoke\"",
+   "why": "Coal dust is Group 3; only indoor coal smoke is Group 1",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_3"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed alias psoralen from \"Methoxsalen plus UVA\"",
+   "why": "Psoralen is the parent compound, not methoxsalen",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_1"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed alias coal gasification from \"Coke production\"",
+   "why": "A separate Group 1 entry",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_1"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Removed alias magenta production from \"Auramine production\"",
+   "why": "A separate Group 1 entry",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_1"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Added Coal gasification, Magenta production",
+   "why": "Split out from the aliases above",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_1"
+  },
+  {
+   "id": "solvents-buffers-19",
+   "what": "Renamed \"Areca nut\" to \"Areca nut or betel quid\"",
+   "why": "IARC lists the nut and the quid separately",
+   "source": "https://en.wikipedia.org/wiki/IARC_group_1"
+  },
+  {
+   "id": "solvents-buffers-21",
+   "what": "Prompt reworded from \"Name an acid whose first pKa in water falls between 3 and 5\"",
+   "why": "Tartaric acid is quoted at 2.89, 2.99 and 3.04, so a cut at 3 split its own sources; salicylic, phthalic, malonic and chloroacetic acid also crowded the old edge",
+   "source": "https://srd.nist.gov/jpcrdreprint/1.1416902.pdf"
+  },
+  {
+   "id": "solvents-buffers-21",
+   "what": "Added Salicylic acid, Malonic acid, Chloroacetic acid, Phthalic acid, Bromoacetic acid",
+   "why": "First pKa values 2.98, 2.83, 2.86, 2.95 and 2.86 fall inside the new window",
+   "source": "https://organicchemistrydata.org/hansreich/resources/pka/pka_data/pka-compilation-williams.pdf"
+  },
+  {
+   "id": "solvents-buffers-21",
+   "what": "Removed answer \"Lipoic acid\"",
+   "why": "Only a computed pKa (4.52) could be found",
+   "source": "https://t3db.ca/toxins/T3D2702"
+  },
+  {
+   "id": "solvents-buffers-21",
+   "what": "Note corrected",
+   "why": "\"Plain amino acids\" was wrong for beta-alanine and GABA, whose first pKa is about 3.6 to 4",
+   "source": "General knowledge: amino acid pKa tables"
+  },
+  {
+   "id": "solvents-buffers-22",
+   "what": "Prompt reworded from \"Name a lab buffer with a pKa between 6.9 and 8.1 at 25 °C, near the pH inside a cell\"",
+   "why": "NIST gives tricine 8.135, outside the old 6.9 to 8.1 window, and PIPES 7.14, which was rejected; the new edges fall in gaps between buffers",
+   "source": "https://srd.nist.gov/jpcrdreprint/1.1416902.pdf"
+  },
+  {
+   "id": "solvents-buffers-22",
+   "what": "Added PIPES, ACES, ADA, Bis-Tris propane, beta-Glycerophosphate",
+   "why": "NIST pKa values 7.14, 6.85, 6.84, 6.65 and 6.65",
+   "source": "https://srd.nist.gov/jpcrdreprint/1.1416902.pdf"
+  },
+  {
+   "id": "solvents-buffers-22",
+   "what": "Removed source PMC2465469",
+   "why": "It is an ITC review of RNA binding with a short buffer table; the NIST review already covers the values",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2465469/"
+  },
+  {
+   "id": "solvents-buffers-23",
+   "what": "Added Nitroethane",
+   "why": "Its dielectric constant is 29.1, so it was wrongly on the reject list",
+   "source": "https://www.engineeringtoolbox.com/liquid-dielectric-constants-d_1263.html"
+  },
+  {
+   "id": "solvents-buffers-25",
+   "what": "Prompt reworded from \"Name a solvent chemists mix with dry ice or liquid nitrogen to make a cooling bath\"",
+   "why": "Almost any solvent slushes in liquid nitrogen, so the set had no edge; published tables settle it",
+   "source": "https://people.uleth.ca/~p.hayes/Chem%204000%20Web%20Page%202022/Cooling%20Baths.pdf"
+  },
+  {
+   "id": "solvents-buffers-25",
+   "what": "Removed answer \"THF\"",
+   "why": "Not in any of the five cooling-bath tables checked",
+   "source": "https://people.uleth.ca/~p.hayes/Chem%204000%20Web%20Page%202022/Cooling%20Baths.pdf"
+  },
+  {
+   "id": "solvents-buffers-25",
+   "what": "Removed answer \"1,2-Dichloroethane\"",
+   "why": "Not in any of the five cooling-bath tables checked",
+   "source": "https://people.uleth.ca/~p.hayes/Chem%204000%20Web%20Page%202022/Cooling%20Baths.pdf"
+  },
+  {
+   "id": "solvents-buffers-25",
+   "what": "Renamed \"p-Xylene\" to \"Xylene (o-, m- or p-)\"",
+   "why": "The three isomers give baths at 13, -29 and -47 °C; all are on the tables",
+   "source": "https://people.uleth.ca/~p.hayes/Chem%204000%20Web%20Page%202022/Cooling%20Baths.pdf"
+  },
+  {
+   "id": "solvents-buffers-25",
+   "what": "Renamed \"1,3-Dichlorobenzene\" to \"Dichlorobenzene (1,2 or 1,3)\"",
+   "why": "Both isomers are on the tables",
+   "source": "https://people.uleth.ca/~p.hayes/Chem%204000%20Web%20Page%202022/Cooling%20Baths.pdf"
+  },
+  {
+   "id": "solvents-buffers-25",
+   "what": "Added Nitroethane, Diethylene glycol, Benzonitrile, Iodobenzene, Thiophene, Butylamine, Iodomethane, Iodoethane, Isopropyl acetate, Acrylonitrile, 2-Butanol, Propyl acetate, Cyclopentane, Ethylbenzene, Cumene, Isobutyl acetate, Isoamyl alcohol, tert-Butylamine, Methyl benzoate, Benzyl acetate, Acrolein, Nitropropane, Butyraldehyde, Cymene",
+   "why": "All are in Rondeau's 1966 table of 86 slush baths, the paper the other tables cite; nitroethane was on the reject list",
+   "source": "https://people.uleth.ca/~p.hayes/Chem%204000%20Web%20Page%202022/Cooling%20Baths.pdf"
+  },
+  {
+   "id": "solvents-buffers-26",
+   "what": "Prompt reworded from \"Name a base used in synthesis that textbook pKa tables rank as stronger than potassium tert-butoxide\"",
+   "why": "In DMSO, tert-butanol (about 32) outranks HMDS (30) and triphenylmethane (31), so the scale has to be stated",
+   "source": "General knowledge: water and DMSO pKa scales, taught in graduate organic chemistry"
+  },
+  {
+   "id": "solvents-buffers-26",
+   "what": "Renamed \"Trityllithium\" to \"Trityl anion (trityllithium or trityl potassium)\"",
+   "why": "Potassium triphenylmethide was an alias of the lithium compound",
+   "source": "General knowledge: triphenylmethyl bases"
+  },
+  {
+   "id": "solvents-buffers-27",
+   "what": "Removed answer \"Strontium\"",
+   "why": "Not in any version of the series I could open",
+   "source": "https://en.wikipedia.org/wiki/Hofmeister_series"
+  },
+  {
+   "id": "solvents-buffers-27",
+   "what": "Removed answer \"Trichloroacetate\"",
+   "why": "Not in any version of the series I could open",
+   "source": "https://en.wikipedia.org/wiki/Hofmeister_series"
+  },
+  {
+   "id": "solvents-buffers-27",
+   "what": "Added Chromate, Iodate, Bromate",
+   "why": "Chromate was in Hofmeister's own egg-white ranking; iodate and bromate have been placed in the series and were on the reject list",
+   "source": "https://web.archive.org/web/2020/http://www1.lsbu.ac.uk/water/hofmeister_series.html"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Prompt reworded from \"Name a superacid: an acid or acid mixture stronger than 100% sulfuric acid\"",
+   "why": "Without \"proton-donating\", Lewis acids were half in and half out",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Removed answer \"Antimony pentafluoride\"",
+   "why": "A Lewis acid with no proton to give",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Removed answer \"Nafion\"",
+   "why": "Its acidity function is quoted from -11 to -13, on both sides of sulfuric acid at -11.9",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Removed answer \"Sulfated zirconia\"",
+   "why": "Its superacidity is disputed, and no measured value was found",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Removed alias tantalum pentafluoride from \"HF-TaF5\"",
+   "why": "The fluoride alone is a Lewis acid",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Removed alias carborane from \"Carborane acid\"",
+   "why": "A carborane is the boron-carbon cage, not the acid",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Removed aliases disulfuric acid, pyrosulfuric acid, H2S2O7 from \"Oleum\"",
+   "why": "Oleum is SO3 dissolved in sulfuric acid; disulfuric acid is one compound in it",
+   "source": "https://en.wikipedia.org/wiki/Superacid"
+  },
+  {
+   "id": "solvents-buffers-28",
+   "what": "Added Disulfuric acid",
+   "why": "Split out from oleum",
+   "source": "General knowledge: sulfuric acid-SO3 system"
+  },
+  {
+   "id": "solvents-buffers-29",
+   "what": "Prompt reworded from \"Name a scientist whose surname is attached to a theory, scale, law, equation or base in acid, pH or solvent chemistry\"",
+   "why": "Grotthuss (mechanism), Hofmeister (series) and Pearson (HSAB) did not fit \"theory, scale, law, equation or base\"",
+   "source": "General knowledge: eponyms in acid-base chemistry"
+  },
+  {
+   "id": "solvents-buffers-29",
+   "what": "Removed answer \"Mayr\"",
+   "why": "The Mayr scale ranks nucleophiles and electrophiles, not acids or solvents",
+   "source": "General knowledge: Mayr reactivity parameters"
+  }
+ ]
+}

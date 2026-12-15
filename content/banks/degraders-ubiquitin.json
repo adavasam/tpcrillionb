@@ -1,0 +1,8890 @@
+{
+ "topic": "degraders-ubiquitin",
+ "prompts": [
+  {
+   "id": "degraders-ubiquitin-01",
+   "text": "Name one of the 18 standard amino acids found in human ubiquitin, the 76-residue tag",
+   "difficulty": "easy",
+   "family": "ubiquitin-structure",
+   "note": "Human ubiquitin is 76 residues long, starts with a methionine, ends in Gly-Gly and contains no cysteine or tryptophan at all.",
+   "sources": [
+    "UniProt P0CG47 (human polyubiquitin-B sequence), https://www.uniprot.org/uniprotkb/P0CG47/entry"
+   ],
+   "answers": [
+    {
+     "answer": "Lysine",
+     "tier": "well",
+     "aliases": [
+      "Lys",
+      "K"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "well",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "high",
+     "aliases": [
+      "Met",
+      "M"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "high",
+     "aliases": [
+      "Leu",
+      "L"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "high",
+     "aliases": [
+      "Ile",
+      "I"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "high",
+     "aliases": [
+      "Ser",
+      "S"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "mid",
+     "aliases": [
+      "Arg",
+      "R"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "mid",
+     "aliases": [
+      "Thr",
+      "T"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "mid",
+     "aliases": [
+      "Val",
+      "V"
+     ]
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "mid",
+     "aliases": [
+      "Glu",
+      "E",
+      "glutamic acid"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "mid",
+     "aliases": [
+      "Ala",
+      "A"
+     ]
+    },
+    {
+     "answer": "Aspartate",
+     "tier": "low",
+     "aliases": [
+      "Asp",
+      "D",
+      "aspartic acid"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "low",
+     "aliases": [
+      "Phe",
+      "F"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "low",
+     "aliases": [
+      "Pro",
+      "P"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "low",
+     "aliases": [
+      "Gln",
+      "Q"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "off",
+     "aliases": [
+      "Asn",
+      "N"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "off",
+     "aliases": [
+      "His",
+      "H"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "off",
+     "aliases": [
+      "Tyr",
+      "Y"
+     ]
+    }
+   ],
+   "reject": [
+    "cysteine",
+    "tryptophan",
+    "Cys",
+    "Trp"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-02",
+   "text": "Name a molecule or machine part inside the cell that takes part when a PROTAC gets its target destroyed",
+   "difficulty": "easy",
+   "family": "ubiquitin-cascade",
+   "note": "One PROTAC molecule can be reused: it is released when its target is destroyed and can bring the next copy to the ligase.",
+   "sources": [
+    "Review of protein degraders in oncology (mechanism section), Nat Rev Clin Oncol 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC11698446/",
+    "General knowledge: the ubiquitin-proteasome cascade, taught in biochemistry courses"
+   ],
+   "answers": [
+    {
+     "answer": "Proteasome",
+     "tier": "well",
+     "aliases": [
+      "26S proteasome",
+      "the proteasome",
+      "proteasomes"
+     ]
+    },
+    {
+     "answer": "E3 ubiquitin ligase",
+     "tier": "well",
+     "aliases": [
+      "E3",
+      "E3 ligase",
+      "ligase",
+      "ubiquitin ligase",
+      "E3 enzyme"
+     ]
+    },
+    {
+     "answer": "Ubiquitin",
+     "tier": "well",
+     "aliases": [
+      "Ub",
+      "polyubiquitin",
+      "ubiquitin chain",
+      "ubiquitin tag",
+      "polyubiquitin chain"
+     ]
+    },
+    {
+     "answer": "E2 conjugating enzyme",
+     "tier": "high",
+     "aliases": [
+      "E2",
+      "E2 enzyme",
+      "ubiquitin-conjugating enzyme",
+      "UBE2",
+      "ubiquitin conjugating enzyme E2"
+     ]
+    },
+    {
+     "answer": "E1 activating enzyme",
+     "tier": "high",
+     "aliases": [
+      "E1",
+      "E1 enzyme",
+      "ubiquitin-activating enzyme",
+      "UBA1",
+      "UAE",
+      "ubiquitin activating enzyme E1"
+     ]
+    },
+    {
+     "answer": "Cereblon",
+     "tier": "high",
+     "aliases": [
+      "CRBN"
+     ]
+    },
+    {
+     "answer": "VHL",
+     "tier": "high",
+     "aliases": [
+      "von Hippel-Lindau",
+      "pVHL",
+      "von Hippel Lindau protein"
+     ]
+    },
+    {
+     "answer": "ATP",
+     "tier": "high",
+     "aliases": [
+      "adenosine triphosphate"
+     ]
+    },
+    {
+     "answer": "The target protein",
+     "tier": "high",
+     "aliases": [
+      "target",
+      "protein of interest",
+      "POI",
+      "substrate",
+      "target protein",
+      "neosubstrate"
+     ]
+    },
+    {
+     "answer": "Cullin",
+     "tier": "mid",
+     "aliases": [
+      "CUL4",
+      "CUL2",
+      "CUL4A",
+      "CUL2 or CUL4",
+      "cullin RING ligase",
+      "CRL",
+      "cullin scaffold",
+      "cullin 4",
+      "cullin 2"
+     ]
+    },
+    {
+     "answer": "Lysine on the target",
+     "tier": "mid",
+     "aliases": [
+      "lysine",
+      "surface lysine",
+      "Lys",
+      "lysine residue"
+     ]
+    },
+    {
+     "answer": "NEDD8",
+     "tier": "mid",
+     "aliases": [
+      "neddylation",
+      "nedd8 tag"
+     ]
+    },
+    {
+     "answer": "19S regulatory particle",
+     "tier": "mid",
+     "aliases": [
+      "19S",
+      "19S cap",
+      "proteasome cap",
+      "lid",
+      "base",
+      "regulatory particle",
+      "proteasome lid"
+     ]
+    },
+    {
+     "answer": "20S core particle",
+     "tier": "mid",
+     "aliases": [
+      "20S",
+      "20S core",
+      "core particle",
+      "proteasome core"
+     ]
+    },
+    {
+     "answer": "MDM2",
+     "tier": "mid",
+     "aliases": [
+      "HDM2"
+     ]
+    },
+    {
+     "answer": "IAP",
+     "tier": "mid",
+     "aliases": [
+      "cIAP1",
+      "XIAP",
+      "inhibitor of apoptosis protein",
+      "BIRC2"
+     ]
+    },
+    {
+     "answer": "RBX1",
+     "tier": "low",
+     "aliases": [
+      "ROC1",
+      "RING box protein",
+      "RING finger protein",
+      "RBX"
+     ]
+    },
+    {
+     "answer": "DDB1",
+     "tier": "low",
+     "aliases": [
+      "damage-specific DNA binding protein 1"
+     ]
+    },
+    {
+     "answer": "Elongin B or C",
+     "tier": "low",
+     "aliases": [
+      "elongin",
+      "elongin C",
+      "elongin B",
+      "ELOB",
+      "ELOC",
+      "elongin BC"
+     ]
+    },
+    {
+     "answer": "p97",
+     "tier": "low",
+     "aliases": [
+      "VCP",
+      "valosin-containing protein",
+      "CDC48",
+      "segregase"
+     ]
+    },
+    {
+     "answer": "Deubiquitinase",
+     "tier": "low",
+     "aliases": [
+      "DUB",
+      "deubiquitinating enzyme",
+      "RPN11",
+      "PSMD14",
+      "DUBs"
+     ]
+    },
+    {
+     "answer": "Zinc",
+     "tier": "low",
+     "aliases": [
+      "Zn",
+      "Zn2+",
+      "zinc ion"
+     ]
+    },
+    {
+     "answer": "Magnesium",
+     "tier": "low",
+     "aliases": [
+      "Mg",
+      "Mg2+",
+      "magnesium ion"
+     ]
+    },
+    {
+     "answer": "Proteasomal ATPases",
+     "tier": "low",
+     "aliases": [
+      "ATPase",
+      "AAA ATPase",
+      "RPT subunits",
+      "AAA+ ATPase",
+      "unfoldase"
+     ]
+    },
+    {
+     "answer": "COP9 signalosome",
+     "tier": "off",
+     "aliases": [
+      "CSN",
+      "COP9",
+      "signalosome",
+      "CSN5"
+     ]
+    },
+    {
+     "answer": "NEDD8-activating enzyme",
+     "tier": "off",
+     "aliases": [
+      "NAE",
+      "NAE1",
+      "UBA3",
+      "NEDD8 E1"
+     ]
+    },
+    {
+     "answer": "Shuttle factor",
+     "tier": "off",
+     "aliases": [
+      "RAD23",
+      "RAD23A",
+      "RAD23B",
+      "ubiquilin",
+      "UBQLN2",
+      "ubiquitin receptor",
+      "RPN10",
+      "shuttle protein"
+     ]
+    },
+    {
+     "answer": "CAND1",
+     "tier": "off",
+     "aliases": [
+      "cullin exchange factor"
+     ]
+    },
+    {
+     "answer": "UBE2G1",
+     "tier": "off",
+     "aliases": [
+      "UBE2D3",
+      "UBE2R1",
+      "CDC34"
+     ]
+    },
+    {
+     "answer": "Water",
+     "tier": "off",
+     "aliases": [
+      "H2O"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-03",
+   "text": "Name a cellular process or pathway that ubiquitin helps to run or control",
+   "difficulty": "easy",
+   "family": "ubiquitin-functions",
+   "note": "Only some ubiquitin signals mean destruction: single ubiquitins and Lys63-linked chains often act as docking sites for other proteins.",
+   "sources": [
+    "Review of the ubiquitin-proteasome pathway in cancer, Int J Mol Sci 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8584958/",
+    "General knowledge: roles of ubiquitin as taught in Molecular Biology of the Cell-level courses"
+   ],
+   "answers": [
+    {
+     "answer": "Protein degradation",
+     "tier": "well",
+     "aliases": [
+      "proteolysis",
+      "proteasomal degradation",
+      "protein turnover",
+      "degradation",
+      "protein breakdown",
+      "protein destruction",
+      "UPS"
+     ]
+    },
+    {
+     "answer": "Cell cycle",
+     "tier": "well",
+     "aliases": [
+      "cell division",
+      "mitosis",
+      "cell cycle progression",
+      "cell cycle control"
+     ]
+    },
+    {
+     "answer": "DNA repair",
+     "tier": "high",
+     "aliases": [
+      "DNA damage response",
+      "double-strand break repair",
+      "DNA damage",
+      "DDR",
+      "Fanconi pathway",
+      "nucleotide excision repair"
+     ]
+    },
+    {
+     "answer": "Autophagy",
+     "tier": "high",
+     "aliases": [
+      "selective autophagy",
+      "macroautophagy"
+     ]
+    },
+    {
+     "answer": "Protein quality control",
+     "tier": "high",
+     "aliases": [
+      "misfolded protein clearance",
+      "proteostasis",
+      "protein homeostasis",
+      "unfolded protein clearance"
+     ]
+    },
+    {
+     "answer": "Apoptosis",
+     "tier": "high",
+     "aliases": [
+      "cell death",
+      "programmed cell death",
+      "necroptosis"
+     ]
+    },
+    {
+     "answer": "NF-kB signaling",
+     "tier": "high",
+     "aliases": [
+      "NF-kappaB",
+      "NF-kB",
+      "NFkB",
+      "NF-kappa B activation",
+      "NFkB signaling"
+     ]
+    },
+    {
+     "answer": "Endocytosis",
+     "tier": "high",
+     "aliases": [
+      "receptor internalization",
+      "receptor downregulation",
+      "internalization",
+      "endosomal sorting",
+      "receptor endocytosis",
+      "MVB sorting",
+      "multivesicular body sorting"
+     ]
+    },
+    {
+     "answer": "Transcription",
+     "tier": "mid",
+     "aliases": [
+      "gene expression",
+      "transcriptional regulation",
+      "gene regulation"
+     ]
+    },
+    {
+     "answer": "ER-associated degradation",
+     "tier": "mid",
+     "aliases": [
+      "ERAD",
+      "endoplasmic reticulum associated degradation",
+      "ER stress response",
+      "unfolded protein response"
+     ]
+    },
+    {
+     "answer": "Mitophagy",
+     "tier": "mid",
+     "aliases": [
+      "mitochondrial quality control",
+      "PINK1 parkin pathway"
+     ]
+    },
+    {
+     "answer": "Immune response",
+     "tier": "mid",
+     "aliases": [
+      "innate immunity",
+      "immunity",
+      "immune signaling",
+      "interferon response",
+      "antiviral response",
+      "inflammation"
+     ]
+    },
+    {
+     "answer": "Antigen presentation",
+     "tier": "mid",
+     "aliases": [
+      "MHC class I presentation",
+      "antigen processing",
+      "MHC presentation"
+     ]
+    },
+    {
+     "answer": "Hypoxia response",
+     "tier": "mid",
+     "aliases": [
+      "oxygen sensing",
+      "HIF pathway",
+      "HIF degradation",
+      "HIF-1 regulation"
+     ]
+    },
+    {
+     "answer": "p53 regulation",
+     "tier": "mid",
+     "aliases": [
+      "p53 pathway",
+      "p53 degradation",
+      "tumor suppression"
+     ]
+    },
+    {
+     "answer": "Protein trafficking",
+     "tier": "mid",
+     "aliases": [
+      "membrane trafficking",
+      "vesicle trafficking",
+      "protein sorting",
+      "protein localization",
+      "protein transport",
+      "lysosomal degradation"
+     ]
+    },
+    {
+     "answer": "Signal transduction",
+     "tier": "mid",
+     "aliases": [
+      "cell signaling",
+      "signaling",
+      "kinase signaling"
+     ]
+    },
+    {
+     "answer": "Histone modification",
+     "tier": "mid",
+     "aliases": [
+      "chromatin regulation",
+      "epigenetics",
+      "histone ubiquitination",
+      "gene silencing"
+     ]
+    },
+    {
+     "answer": "Wnt signaling",
+     "tier": "low",
+     "aliases": [
+      "beta-catenin degradation",
+      "Wnt pathway",
+      "Wnt"
+     ]
+    },
+    {
+     "answer": "Circadian clock",
+     "tier": "low",
+     "aliases": [
+      "circadian rhythm",
+      "circadian rhythms"
+     ]
+    },
+    {
+     "answer": "DNA replication",
+     "tier": "low",
+     "aliases": [
+      "translesion synthesis",
+      "replication licensing",
+      "PCNA ubiquitination",
+      "DNA damage tolerance"
+     ]
+    },
+    {
+     "answer": "Muscle wasting",
+     "tier": "low",
+     "aliases": [
+      "muscle atrophy",
+      "atrophy"
+     ]
+    },
+    {
+     "answer": "Notch signaling",
+     "tier": "low",
+     "aliases": [
+      "Notch"
+     ]
+    },
+    {
+     "answer": "TGF-beta signaling",
+     "tier": "low",
+     "aliases": [
+      "TGF-b",
+      "SMAD signaling",
+      "TGFbeta"
+     ]
+    },
+    {
+     "answer": "Oxidative stress response",
+     "tier": "low",
+     "aliases": [
+      "NRF2 pathway",
+      "KEAP1-NRF2",
+      "NRF2 degradation",
+      "antioxidant response"
+     ]
+    },
+    {
+     "answer": "Ribosome quality control",
+     "tier": "low",
+     "aliases": [
+      "translation",
+      "RQC",
+      "protein synthesis",
+      "translation quality control"
+     ]
+    },
+    {
+     "answer": "Hedgehog signaling",
+     "tier": "low",
+     "aliases": [
+      "Hedgehog"
+     ]
+    },
+    {
+     "answer": "Growth factor signaling",
+     "tier": "low",
+     "aliases": [
+      "EGFR signaling",
+      "receptor tyrosine kinase signaling",
+      "MAPK signaling",
+      "mTOR signaling",
+      "PI3K signaling"
+     ]
+    },
+    {
+     "answer": "Synaptic plasticity",
+     "tier": "low",
+     "aliases": [
+      "synapse function",
+      "neuronal function",
+      "learning and memory",
+      "synaptic transmission",
+      "neurodevelopment",
+      "axon guidance"
+     ]
+    },
+    {
+     "answer": "Pexophagy",
+     "tier": "off",
+     "aliases": [
+      "peroxisome import",
+      "peroxisomal protein import",
+      "peroxisome biogenesis"
+     ]
+    },
+    {
+     "answer": "Sperm development",
+     "tier": "off",
+     "aliases": [
+      "spermatogenesis",
+      "sperm mitochondria elimination",
+      "paternal mitochondria elimination",
+      "fertilization"
+     ]
+    },
+    {
+     "answer": "Plant hormone signaling",
+     "tier": "off",
+     "aliases": [
+      "auxin signaling",
+      "auxin response",
+      "jasmonate signaling"
+     ]
+    },
+    {
+     "answer": "Virus budding",
+     "tier": "off",
+     "aliases": [
+      "viral budding",
+      "viral infection",
+      "HIV budding",
+      "viral replication"
+     ]
+    },
+    {
+     "answer": "Xenophagy",
+     "tier": "off",
+     "aliases": [
+      "bacterial clearance"
+     ]
+    },
+    {
+     "answer": "X chromosome inactivation",
+     "tier": "off",
+     "aliases": [
+      "X inactivation"
+     ]
+    },
+    {
+     "answer": "Metabolism",
+     "tier": "off",
+     "aliases": [
+      "lipid metabolism",
+      "cholesterol synthesis",
+      "cholesterol regulation",
+      "glucose metabolism",
+      "HMG-CoA reductase degradation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-04",
+   "text": "Name a known advantage or drawback of PROTACs compared with ordinary small-molecule inhibitors",
+   "difficulty": "easy",
+   "family": "protac-properties",
+   "note": "At high doses a PROTAC can fill the target and the ligase separately, so degradation drops instead of rising: the hook effect.",
+   "sources": [
+    "PROTAC review with a modality comparison table, MedComm 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC12495453/",
+    "Review of protein degraders in oncology, Nat Rev Clin Oncol 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC11698446/"
+   ],
+   "answers": [
+    {
+     "answer": "They act catalytically",
+     "tier": "well",
+     "aliases": [
+      "catalytic",
+      "substoichiometric",
+      "sub-stoichiometric",
+      "recyclable",
+      "reusable",
+      "catalysis",
+      "turnover"
+     ]
+    },
+    {
+     "answer": "They are big",
+     "tier": "well",
+     "aliases": [
+      "large size",
+      "high molecular weight",
+      "too big",
+      "size",
+      "bulky",
+      "large",
+      "high MW",
+      "molecular weight",
+      "large molecular weight",
+      "big"
+     ]
+    },
+    {
+     "answer": "They reach undruggable targets",
+     "tier": "well",
+     "aliases": [
+      "undruggable targets",
+      "undruggable",
+      "target undruggable proteins",
+      "no active site needed",
+      "no functional pocket needed"
+     ]
+    },
+    {
+     "answer": "Hook effect",
+     "tier": "high",
+     "aliases": [
+      "hook",
+      "prozone effect"
+     ]
+    },
+    {
+     "answer": "They remove the whole protein",
+     "tier": "high",
+     "aliases": [
+      "eliminates the protein",
+      "degrades the target",
+      "removes protein",
+      "degradation",
+      "protein elimination",
+      "target removal"
+     ]
+    },
+    {
+     "answer": "Poor oral bioavailability",
+     "tier": "high",
+     "aliases": [
+      "low bioavailability",
+      "bioavailability",
+      "poor absorption",
+      "oral bioavailability",
+      "hard to take orally",
+      "poor oral absorption"
+     ]
+    },
+    {
+     "answer": "Poor cell permeability",
+     "tier": "high",
+     "aliases": [
+      "permeability",
+      "low permeability",
+      "cell penetration",
+      "membrane permeability",
+      "poor permeability",
+      "cell permeability"
+     ]
+    },
+    {
+     "answer": "Better selectivity",
+     "tier": "high",
+     "aliases": [
+      "selectivity",
+      "specificity",
+      "more selective",
+      "higher selectivity",
+      "more specific"
+     ]
+    },
+    {
+     "answer": "They break Lipinski's rules",
+     "tier": "high",
+     "aliases": [
+      "rule of five",
+      "violates rule of five",
+      "Lipinski",
+      "beyond rule of five",
+      "bRo5",
+      "violates Lipinski's rules",
+      "not drug-like"
+     ]
+    },
+    {
+     "answer": "They overcome resistance mutations",
+     "tier": "mid",
+     "aliases": [
+      "overcome resistance",
+      "beats drug resistance",
+      "works on mutants",
+      "overcome drug resistance",
+      "less resistance",
+      "resistance"
+     ]
+    },
+    {
+     "answer": "They hit scaffolding functions",
+     "tier": "mid",
+     "aliases": [
+      "scaffolding function",
+      "non-enzymatic functions",
+      "blocks scaffolding",
+      "scaffold function",
+      "nonenzymatic function"
+     ]
+    },
+    {
+     "answer": "Lower dose",
+     "tier": "mid",
+     "aliases": [
+      "low dose",
+      "potency",
+      "more potent",
+      "lower concentration",
+      "high potency",
+      "low concentrations",
+      "less drug needed"
+     ]
+    },
+    {
+     "answer": "Long-lasting effect",
+     "tier": "mid",
+     "aliases": [
+      "prolonged effect",
+      "durable effect",
+      "sustained effect",
+      "longer duration",
+      "effect outlasts the drug",
+      "duration of action",
+      "long duration"
+     ]
+    },
+    {
+     "answer": "Poor solubility",
+     "tier": "mid",
+     "aliases": [
+      "solubility",
+      "low solubility",
+      "aqueous solubility",
+      "insoluble"
+     ]
+    },
+    {
+     "answer": "Hard to synthesize",
+     "tier": "mid",
+     "aliases": [
+      "complex synthesis",
+      "synthetic complexity",
+      "difficult synthesis",
+      "synthesis",
+      "expensive to make",
+      "cost"
+     ]
+    },
+    {
+     "answer": "They depend on an E3 ligase",
+     "tier": "mid",
+     "aliases": [
+      "E3 ligase dependence",
+      "needs an E3 ligase",
+      "E3 expression",
+      "limited E3 ligases",
+      "few E3 ligands",
+      "requires E3",
+      "E3 availability"
+     ]
+    },
+    {
+     "answer": "Off-target degradation",
+     "tier": "mid",
+     "aliases": [
+      "off-target effects",
+      "off targets",
+      "neosubstrate degradation",
+      "degrades other proteins",
+      "off-target toxicity",
+      "toxicity",
+      "side effects"
+     ]
+    },
+    {
+     "answer": "Event-driven, not occupancy-driven",
+     "tier": "low",
+     "aliases": [
+      "event-driven pharmacology",
+      "event driven",
+      "not occupancy driven",
+      "no need for full occupancy",
+      "occupancy"
+     ]
+    },
+    {
+     "answer": "Tissue selectivity through the E3",
+     "tier": "low",
+     "aliases": [
+      "tissue-specific degradation",
+      "tissue selectivity",
+      "tissue specificity",
+      "tissue-specific E3 ligases",
+      "cell-type selectivity"
+     ]
+    },
+    {
+     "answer": "Linker optimization",
+     "tier": "low",
+     "aliases": [
+      "linker design",
+      "linker length",
+      "finding the right linker",
+      "linker"
+     ]
+    },
+    {
+     "answer": "Metabolic instability",
+     "tier": "low",
+     "aliases": [
+      "metabolic stability",
+      "linker metabolism",
+      "rapid clearance",
+      "unstable",
+      "fast metabolism",
+      "poor stability",
+      "poor pharmacokinetics",
+      "pharmacokinetics"
+     ]
+    },
+    {
+     "answer": "New resistance through E3 loss",
+     "tier": "low",
+     "aliases": [
+      "E3 ligase mutation",
+      "loss of cereblon",
+      "CRBN mutation",
+      "CRBN loss",
+      "E3 loss",
+      "mutations in the E3 ligase"
+     ]
+    },
+    {
+     "answer": "A weak binder is enough",
+     "tier": "low",
+     "aliases": [
+      "weak binding works",
+      "low affinity is enough",
+      "weak affinity tolerated",
+      "low-affinity ligands work"
+     ]
+    },
+    {
+     "answer": "Needs a ternary complex",
+     "tier": "low",
+     "aliases": [
+      "ternary complex",
+      "ternary complex formation",
+      "cooperativity"
+     ]
+    },
+    {
+     "answer": "Teratogenic neosubstrates such as SALL4",
+     "tier": "off",
+     "aliases": [
+      "teratogenicity",
+      "SALL4 degradation",
+      "birth defects",
+      "teratogenic"
+     ]
+    },
+    {
+     "answer": "Cannot reach extracellular proteins",
+     "tier": "off",
+     "aliases": [
+      "only intracellular targets",
+      "does not work on secreted proteins",
+      "limited to intracellular proteins",
+      "intracellular only"
+     ]
+    },
+    {
+     "answer": "Protein comes back by resynthesis",
+     "tier": "off",
+     "aliases": [
+      "protein resynthesis",
+      "resynthesis",
+      "recovery needs new protein",
+      "target resynthesis"
+     ]
+    },
+    {
+     "answer": "Needs a reachable lysine",
+     "tier": "off",
+     "aliases": [
+      "lysine accessibility",
+      "no accessible lysine",
+      "needs surface lysine"
+     ]
+    },
+    {
+     "answer": "Many hydrogen bond donors or rotatable bonds",
+     "tier": "off",
+     "aliases": [
+      "rotatable bonds",
+      "high polar surface area",
+      "too many hydrogen bond donors",
+      "too flexible",
+      "polar surface area",
+      "TPSA"
+     ]
+    },
+    {
+     "answer": "Poor brain penetration",
+     "tier": "off",
+     "aliases": [
+      "brain penetration",
+      "blood-brain barrier",
+      "poor BBB penetration",
+      "CNS penetration"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-05",
+   "text": "Name a tool, method or reagent that lab scientists use to lower the amount of a chosen protein in cells",
+   "difficulty": "easy",
+   "family": "protein-knockdown-tools",
+   "note": "The dTAG and auxin degron systems can clear a tagged protein within hours or less, while siRNA must wait for old protein to decay.",
+   "sources": [
+    "The dTAG system for immediate and target-specific protein degradation (2018), PubMed 29581585, https://pubmed.ncbi.nlm.nih.gov/29581585/",
+    "Trim-Away: acute and rapid degradation of endogenous proteins (2017), PubMed 29153837, https://pubmed.ncbi.nlm.nih.gov/29153837/",
+    "General knowledge: standard loss-of-function methods in cell biology"
+   ],
+   "answers": [
+    {
+     "answer": "siRNA",
+     "tier": "well",
+     "aliases": [
+      "small interfering RNA",
+      "RNAi",
+      "RNA interference",
+      "knockdown",
+      "siRNA knockdown"
+     ]
+    },
+    {
+     "answer": "CRISPR knockout",
+     "tier": "well",
+     "aliases": [
+      "CRISPR",
+      "CRISPR-Cas9",
+      "Cas9",
+      "knockout",
+      "gene knockout",
+      "CRISPR/Cas9",
+      "gene editing"
+     ]
+    },
+    {
+     "answer": "PROTAC",
+     "tier": "well",
+     "aliases": [
+      "PROTACs",
+      "bifunctional degrader",
+      "proteolysis targeting chimera",
+      "degrader",
+      "heterobifunctional degrader"
+     ]
+    },
+    {
+     "answer": "shRNA",
+     "tier": "high",
+     "aliases": [
+      "short hairpin RNA",
+      "small hairpin RNA"
+     ]
+    },
+    {
+     "answer": "Molecular glue",
+     "tier": "high",
+     "aliases": [
+      "molecular glues",
+      "glue degrader",
+      "molecular glue degrader",
+      "IMiD",
+      "lenalidomide",
+      "thalidomide"
+     ]
+    },
+    {
+     "answer": "dTAG",
+     "tier": "high",
+     "aliases": [
+      "dTAG system",
+      "degradation tag",
+      "FKBP12 F36V",
+      "dTAG-13"
+     ]
+    },
+    {
+     "answer": "Auxin-inducible degron",
+     "tier": "high",
+     "aliases": [
+      "AID",
+      "auxin degron",
+      "auxin",
+      "degron",
+      "degron tag",
+      "AID2",
+      "auxin inducible degradation",
+      "TIR1"
+     ]
+    },
+    {
+     "answer": "CRISPRi",
+     "tier": "high",
+     "aliases": [
+      "CRISPR interference",
+      "dCas9-KRAB",
+      "dCas9"
+     ]
+    },
+    {
+     "answer": "Antisense oligonucleotide",
+     "tier": "mid",
+     "aliases": [
+      "ASO",
+      "antisense",
+      "morpholino",
+      "gapmer",
+      "antisense oligo",
+      "antisense RNA"
+     ]
+    },
+    {
+     "answer": "Cre-lox",
+     "tier": "mid",
+     "aliases": [
+      "Cre recombinase",
+      "conditional knockout",
+      "Cre-loxP",
+      "Cre",
+      "floxed allele",
+      "loxP"
+     ]
+    },
+    {
+     "answer": "LYTAC",
+     "tier": "mid",
+     "aliases": [
+      "lysosome-targeting chimera",
+      "LYTACs"
+     ]
+    },
+    {
+     "answer": "Tet-off or Tet-on promoter",
+     "tier": "mid",
+     "aliases": [
+      "tetracycline-controlled expression",
+      "doxycycline",
+      "Tet-off",
+      "Tet-on",
+      "inducible promoter",
+      "tetracycline",
+      "dox"
+     ]
+    },
+    {
+     "answer": "HaloPROTAC",
+     "tier": "mid",
+     "aliases": [
+      "HaloTag degrader",
+      "HaloTag"
+     ]
+    },
+    {
+     "answer": "Trim-Away",
+     "tier": "mid",
+     "aliases": [
+      "TRIM21",
+      "trim away"
+     ]
+    },
+    {
+     "answer": "Cycloheximide",
+     "tier": "mid",
+     "aliases": [
+      "translation inhibitor",
+      "CHX",
+      "protein synthesis inhibitor",
+      "translation block"
+     ]
+    },
+    {
+     "answer": "miRNA",
+     "tier": "mid",
+     "aliases": [
+      "microRNA",
+      "miRNA mimic"
+     ]
+    },
+    {
+     "answer": "deGradFP",
+     "tier": "low",
+     "aliases": [
+      "nanobody degrader",
+      "anti-GFP nanobody fusion",
+      "nanobody-based degrader",
+      "bioPROTAC",
+      "AdPROM",
+      "nanobody"
+     ]
+    },
+    {
+     "answer": "TALEN or zinc-finger nuclease",
+     "tier": "low",
+     "aliases": [
+      "TALEN",
+      "zinc finger nuclease",
+      "ZFN",
+      "TALENs",
+      "homologous recombination"
+     ]
+    },
+    {
+     "answer": "Cas13",
+     "tier": "low",
+     "aliases": [
+      "CRISPR-Cas13",
+      "RNA-targeting CRISPR"
+     ]
+    },
+    {
+     "answer": "Transcription inhibitor",
+     "tier": "low",
+     "aliases": [
+      "actinomycin D",
+      "alpha-amanitin",
+      "triptolide"
+     ]
+    },
+    {
+     "answer": "SMASh tag",
+     "tier": "low",
+     "aliases": [
+      "small molecule-assisted shutoff",
+      "SMASh"
+     ]
+    },
+    {
+     "answer": "Destabilizing domain",
+     "tier": "low",
+     "aliases": [
+      "DD tag",
+      "Shield-1",
+      "destabilization domain",
+      "DD",
+      "ProteoTuner"
+     ]
+    },
+    {
+     "answer": "Temperature-sensitive mutant",
+     "tier": "low",
+     "aliases": [
+      "temperature-sensitive allele",
+      "ts allele",
+      "ts degron",
+      "heat-inducible degron",
+      "ts mutant"
+     ]
+    },
+    {
+     "answer": "RIBOTAC",
+     "tier": "low",
+     "aliases": [
+      "RNA degrader",
+      "RNase L recruiter"
+     ]
+    },
+    {
+     "answer": "Base editing",
+     "tier": "low",
+     "aliases": [
+      "base editor",
+      "prime editing",
+      "nonsense mutation",
+      "CRISPR-STOP"
+     ]
+    },
+    {
+     "answer": "Ribozyme",
+     "tier": "off",
+     "aliases": [
+      "hammerhead ribozyme",
+      "DNAzyme",
+      "deoxyribozyme"
+     ]
+    },
+    {
+     "answer": "Hydrophobic tagging",
+     "tier": "off",
+     "aliases": [
+      "hydrophobic tag",
+      "HyT",
+      "adamantane tag",
+      "HyT13"
+     ]
+    },
+    {
+     "answer": "SNIPER",
+     "tier": "off",
+     "aliases": [
+      "SNIPERs",
+      "IAP-based degrader"
+     ]
+    },
+    {
+     "answer": "AUTAC",
+     "tier": "off",
+     "aliases": [
+      "ATTEC",
+      "AUTOTAC",
+      "autophagy-targeting chimera"
+     ]
+    },
+    {
+     "answer": "TEV protease cleavage",
+     "tier": "off",
+     "aliases": [
+      "TEV protease",
+      "protease-cleavable degron",
+      "N-degron by TEV"
+     ]
+    },
+    {
+     "answer": "CRISPRoff",
+     "tier": "off",
+     "aliases": [
+      "CRISPR off",
+      "epigenetic silencing"
+     ]
+    },
+    {
+     "answer": "BromoTag",
+     "tier": "off",
+     "aliases": [
+      "bromotag",
+      "aTAG"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-06",
+   "text": "Name a disease or symptom that thalidomide, lenalidomide or pomalidomide has been sold, approved or prescribed to treat",
+   "difficulty": "easy",
+   "family": "imid-drugs",
+   "note": "The drug that harmed thousands of babies came back in 1998, when the FDA approved it for a painful skin complication of leprosy.",
+   "sources": [
+    "FDA labels for thalidomide, lenalidomide and pomalidomide via openFDA, https://open.fda.gov/apis/drug/label/",
+    "Thalidomide: 40 years on (2001), PubMed 11770361, https://pubmed.ncbi.nlm.nih.gov/11770361/",
+    "Thalidomide: the tragedy of birth defects and the effective treatment of disease (2011), PubMed 21507989, https://pubmed.ncbi.nlm.nih.gov/21507989/",
+    "Wikipedia, Thalidomide, https://en.wikipedia.org/wiki/Thalidomide"
+   ],
+   "answers": [
+    {
+     "answer": "Morning sickness",
+     "tier": "well",
+     "aliases": [
+      "nausea",
+      "pregnancy nausea",
+      "nausea in pregnancy",
+      "vomiting",
+      "pregnancy sickness"
+     ]
+    },
+    {
+     "answer": "Multiple myeloma",
+     "tier": "well",
+     "aliases": [
+      "myeloma",
+      "MM",
+      "plasma cell myeloma",
+      "plasma cell cancer",
+      "blood cancer"
+     ]
+    },
+    {
+     "answer": "Leprosy skin lesions (erythema nodosum leprosum)",
+     "tier": "high",
+     "aliases": [
+      "leprosy",
+      "ENL",
+      "erythema nodosum leprosum",
+      "Hansen's disease",
+      "Hansens disease"
+     ]
+    },
+    {
+     "answer": "Insomnia",
+     "tier": "high",
+     "aliases": [
+      "sleeplessness",
+      "trouble sleeping",
+      "sleep problems",
+      "sleep",
+      "poor sleep",
+      "sleeping problems"
+     ]
+    },
+    {
+     "answer": "Anxiety",
+     "tier": "high",
+     "aliases": [
+      "tension",
+      "nervousness",
+      "stress",
+      "nerves"
+     ]
+    },
+    {
+     "answer": "Myelodysplastic syndrome",
+     "tier": "mid",
+     "aliases": [
+      "MDS",
+      "del(5q) MDS",
+      "myelodysplasia",
+      "5q syndrome",
+      "myelodysplastic syndromes",
+      "5q minus syndrome"
+     ]
+    },
+    {
+     "answer": "Mantle cell lymphoma",
+     "tier": "mid",
+     "aliases": [
+      "MCL"
+     ]
+    },
+    {
+     "answer": "Follicular lymphoma",
+     "tier": "mid",
+     "aliases": [
+      "FL",
+      "lymphoma",
+      "non-Hodgkin lymphoma",
+      "NHL",
+      "B-cell lymphoma"
+     ]
+    },
+    {
+     "answer": "Kaposi sarcoma",
+     "tier": "mid",
+     "aliases": [
+      "Kaposi's sarcoma",
+      "KS",
+      "AIDS-related Kaposi sarcoma"
+     ]
+    },
+    {
+     "answer": "Flu",
+     "tier": "mid",
+     "aliases": [
+      "influenza",
+      "grippe",
+      "common flu"
+     ]
+    },
+    {
+     "answer": "Common cold",
+     "tier": "mid",
+     "aliases": [
+      "cold",
+      "colds",
+      "a cold"
+     ]
+    },
+    {
+     "answer": "Cough",
+     "tier": "mid",
+     "aliases": [
+      "coughs",
+      "coughing"
+     ]
+    },
+    {
+     "answer": "Headache",
+     "tier": "mid",
+     "aliases": [
+      "headaches",
+      "migraine"
+     ]
+    },
+    {
+     "answer": "Marginal zone lymphoma",
+     "tier": "low",
+     "aliases": [
+      "MZL"
+     ]
+    },
+    {
+     "answer": "Mouth ulcers (aphthous stomatitis)",
+     "tier": "low",
+     "aliases": [
+      "aphthous ulcers",
+      "mouth ulcers",
+      "canker sores",
+      "aphthous stomatitis",
+      "oral ulcers",
+      "oral ulcer"
+     ]
+    },
+    {
+     "answer": "Chronic lymphocytic leukemia",
+     "tier": "low",
+     "aliases": [
+      "CLL"
+     ]
+    },
+    {
+     "answer": "Graft-versus-host disease",
+     "tier": "low",
+     "aliases": [
+      "GVHD",
+      "graft vs host disease",
+      "graft versus host"
+     ]
+    },
+    {
+     "answer": "HIV wasting syndrome",
+     "tier": "low",
+     "aliases": [
+      "AIDS wasting",
+      "cachexia",
+      "wasting",
+      "weight loss",
+      "HIV wasting",
+      "wasting syndrome"
+     ]
+    },
+    {
+     "answer": "Anemia",
+     "tier": "low",
+     "aliases": [
+      "transfusion-dependent anemia",
+      "anaemia"
+     ]
+    },
+    {
+     "answer": "Behcet's disease",
+     "tier": "low",
+     "aliases": [
+      "Behcet disease",
+      "Behcet's syndrome",
+      "Behcet syndrome",
+      "Behcet"
+     ]
+    },
+    {
+     "answer": "Diffuse large B-cell lymphoma",
+     "tier": "low",
+     "aliases": [
+      "DLBCL",
+      "large B-cell lymphoma"
+     ]
+    },
+    {
+     "answer": "AL amyloidosis",
+     "tier": "low",
+     "aliases": [
+      "amyloidosis",
+      "light chain amyloidosis"
+     ]
+    },
+    {
+     "answer": "Lupus skin disease",
+     "tier": "low",
+     "aliases": [
+      "lupus",
+      "cutaneous lupus",
+      "SLE",
+      "discoid lupus",
+      "cutaneous lupus erythematosus",
+      "systemic lupus erythematosus"
+     ]
+    },
+    {
+     "answer": "Crohn's disease",
+     "tier": "off",
+     "aliases": [
+      "Crohn disease",
+      "inflammatory bowel disease",
+      "IBD",
+      "Crohns"
+     ]
+    },
+    {
+     "answer": "Hereditary hemorrhagic telangiectasia",
+     "tier": "off",
+     "aliases": [
+      "HHT",
+      "Osler-Weber-Rendu",
+      "bleeding",
+      "nosebleeds",
+      "GI bleeding"
+     ]
+    },
+    {
+     "answer": "Actinic prurigo",
+     "tier": "off",
+     "aliases": [
+      "prurigo nodularis",
+      "prurigo",
+      "itching"
+     ]
+    },
+    {
+     "answer": "Tuberculous meningitis",
+     "tier": "off",
+     "aliases": [
+      "tuberculosis",
+      "TB meningitis",
+      "brain TB"
+     ]
+    },
+    {
+     "answer": "POEMS syndrome",
+     "tier": "off",
+     "aliases": [
+      "POEMS"
+     ]
+    },
+    {
+     "answer": "Myelofibrosis",
+     "tier": "off",
+     "aliases": [
+      "primary myelofibrosis"
+     ]
+    },
+    {
+     "answer": "Epidermolysis bullosa",
+     "tier": "off",
+     "aliases": [
+      "EB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-07",
+   "text": "Name a number, value or measurement that scientists report to describe a PROTAC or how well it works",
+   "difficulty": "easy",
+   "family": "degrader-metrics",
+   "note": "Cooperativity (alpha) above 1 means the target and the ligase bind the PROTAC better together than each does alone.",
+   "sources": [
+    "Review of protein degraders in oncology (DC50, pharmacokinetics, cooperativity), Nat Rev Clin Oncol 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC11698446/",
+    "General knowledge: pharmacology and degrader characterization terms"
+   ],
+   "answers": [
+    {
+     "answer": "DC50",
+     "tier": "well",
+     "aliases": [
+      "half-maximal degradation concentration",
+      "DC 50"
+     ]
+    },
+    {
+     "answer": "Dmax",
+     "tier": "well",
+     "aliases": [
+      "maximum degradation",
+      "percent degradation",
+      "maximal degradation",
+      "% degradation",
+      "degradation percentage"
+     ]
+    },
+    {
+     "answer": "IC50",
+     "tier": "well",
+     "aliases": [
+      "half-maximal inhibitory concentration",
+      "IC 50"
+     ]
+    },
+    {
+     "answer": "Kd",
+     "tier": "high",
+     "aliases": [
+      "dissociation constant",
+      "binding affinity",
+      "affinity",
+      "binding constant"
+     ]
+    },
+    {
+     "answer": "EC50",
+     "tier": "high",
+     "aliases": [
+      "half-maximal effective concentration",
+      "EC 50",
+      "potency"
+     ]
+    },
+    {
+     "answer": "Molecular weight",
+     "tier": "high",
+     "aliases": [
+      "MW",
+      "molecular mass",
+      "size",
+      "mass"
+     ]
+    },
+    {
+     "answer": "Half-life",
+     "tier": "high",
+     "aliases": [
+      "t1/2",
+      "half life",
+      "drug half-life"
+     ]
+    },
+    {
+     "answer": "Cooperativity (alpha)",
+     "tier": "high",
+     "aliases": [
+      "alpha",
+      "cooperativity",
+      "cooperativity factor",
+      "alpha value"
+     ]
+    },
+    {
+     "answer": "Ki",
+     "tier": "mid",
+     "aliases": [
+      "inhibition constant"
+     ]
+    },
+    {
+     "answer": "Oral bioavailability (%F)",
+     "tier": "mid",
+     "aliases": [
+      "bioavailability",
+      "F",
+      "%F",
+      "oral bioavailability"
+     ]
+    },
+    {
+     "answer": "logP",
+     "tier": "mid",
+     "aliases": [
+      "logD",
+      "lipophilicity",
+      "cLogP",
+      "partition coefficient"
+     ]
+    },
+    {
+     "answer": "Permeability (Papp)",
+     "tier": "mid",
+     "aliases": [
+      "permeability",
+      "Papp",
+      "Caco-2 permeability",
+      "PAMPA",
+      "cell permeability"
+     ]
+    },
+    {
+     "answer": "Solubility",
+     "tier": "mid",
+     "aliases": [
+      "aqueous solubility"
+     ]
+    },
+    {
+     "answer": "Selectivity (off-targets degraded)",
+     "tier": "mid",
+     "aliases": [
+      "selectivity",
+      "number of off-targets",
+      "proteome selectivity",
+      "selectivity index",
+      "specificity"
+     ]
+    },
+    {
+     "answer": "Time to degradation",
+     "tier": "mid",
+     "aliases": [
+      "degradation rate",
+      "kdeg",
+      "rate of degradation",
+      "time course",
+      "degradation half-life",
+      "degradation kinetics",
+      "kinetics",
+      "time"
+     ]
+    },
+    {
+     "answer": "Linker length",
+     "tier": "mid",
+     "aliases": [
+      "number of linker atoms",
+      "linker atoms",
+      "number of PEG units"
+     ]
+    },
+    {
+     "answer": "Hydrogen bond donors",
+     "tier": "low",
+     "aliases": [
+      "HBD",
+      "HBD count",
+      "number of hydrogen bond donors",
+      "hydrogen bond acceptors",
+      "HBA"
+     ]
+    },
+    {
+     "answer": "Polar surface area",
+     "tier": "low",
+     "aliases": [
+      "TPSA",
+      "PSA",
+      "tPSA"
+     ]
+    },
+    {
+     "answer": "Ternary complex half-life",
+     "tier": "low",
+     "aliases": [
+      "residence time",
+      "koff",
+      "off rate",
+      "ternary complex stability",
+      "off-rate",
+      "dissociation rate",
+      "kon",
+      "on rate"
+     ]
+    },
+    {
+     "answer": "Cmax",
+     "tier": "low",
+     "aliases": [
+      "maximum plasma concentration",
+      "peak plasma concentration"
+     ]
+    },
+    {
+     "answer": "AUC",
+     "tier": "low",
+     "aliases": [
+      "area under the curve",
+      "exposure",
+      "drug exposure"
+     ]
+    },
+    {
+     "answer": "Clearance",
+     "tier": "low",
+     "aliases": [
+      "CL",
+      "intrinsic clearance",
+      "plasma clearance"
+     ]
+    },
+    {
+     "answer": "GI50",
+     "tier": "low",
+     "aliases": [
+      "CC50",
+      "LD50",
+      "growth inhibition",
+      "cytotoxicity",
+      "cell viability",
+      "GR50",
+      "TC50"
+     ]
+    },
+    {
+     "answer": "Dose",
+     "tier": "low",
+     "aliases": [
+      "dosage",
+      "mg/kg",
+      "maximum tolerated dose",
+      "MTD"
+     ]
+    },
+    {
+     "answer": "Rotatable bonds",
+     "tier": "off",
+     "aliases": [
+      "number of rotatable bonds",
+      "rotatable bond count"
+     ]
+    },
+    {
+     "answer": "Hook effect concentration",
+     "tier": "off",
+     "aliases": [
+      "Dmax concentration",
+      "hook effect onset",
+      "hook effect"
+     ]
+    },
+    {
+     "answer": "Melting temperature shift",
+     "tier": "off",
+     "aliases": [
+      "thermal shift",
+      "delta Tm",
+      "Tm"
+     ]
+    },
+    {
+     "answer": "Tmax",
+     "tier": "off",
+     "aliases": [
+      "time to peak concentration"
+     ]
+    },
+    {
+     "answer": "Target resynthesis rate",
+     "tier": "off",
+     "aliases": [
+      "protein half-life",
+      "ksyn",
+      "resynthesis rate",
+      "recovery time",
+      "protein turnover rate"
+     ]
+    },
+    {
+     "answer": "Efflux ratio",
+     "tier": "off",
+     "aliases": [
+      "efflux"
+     ]
+    },
+    {
+     "answer": "Buried surface area",
+     "tier": "off",
+     "aliases": [
+      "interface area",
+      "binding free energy",
+      "delta G",
+      "free energy of binding"
+     ]
+    },
+    {
+     "answer": "Plasma protein binding",
+     "tier": "off",
+     "aliases": [
+      "fraction unbound",
+      "fu",
+      "PPB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-08",
+   "text": "Name a disease or condition a PROTAC (a two-ended degrader) was tested against in patients by the end of 2025",
+   "difficulty": "easy",
+   "family": "clinical-degraders",
+   "note": "Bavdegalutamide (ARV-110), given to men with prostate cancer from March 2019, was the first PROTAC tested in people.",
+   "sources": [
+    "ClinicalTrials.gov trial records (conditions, sponsors, start dates), https://clinicaltrials.gov/",
+    "PROTAC review with a clinical trial table, MedComm 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC12495453/",
+    "Clinical Trials Arena, ARV-102 in people with Parkinson's disease (October 2025), https://www.clinicaltrialsarena.com/news/arvinas-data-phase-i-trial-arv102/"
+   ],
+   "answers": [
+    {
+     "answer": "Breast cancer",
+     "tier": "well",
+     "aliases": [
+      "ER-positive breast cancer",
+      "metastatic breast cancer",
+      "ER+ breast cancer",
+      "triple-negative breast cancer",
+      "TNBC"
+     ]
+    },
+    {
+     "answer": "Prostate cancer",
+     "tier": "well",
+     "aliases": [
+      "mCRPC",
+      "castration-resistant prostate cancer",
+      "metastatic prostate cancer",
+      "CRPC"
+     ]
+    },
+    {
+     "answer": "Chronic lymphocytic leukemia",
+     "tier": "high",
+     "aliases": [
+      "CLL",
+      "small lymphocytic lymphoma",
+      "SLL",
+      "leukemia",
+      "CLL/SLL"
+     ]
+    },
+    {
+     "answer": "Non-Hodgkin lymphoma",
+     "tier": "high",
+     "aliases": [
+      "lymphoma",
+      "NHL",
+      "B-cell lymphoma",
+      "B cell lymphoma",
+      "B-cell malignancies"
+     ]
+    },
+    {
+     "answer": "Non-small cell lung cancer",
+     "tier": "high",
+     "aliases": [
+      "NSCLC",
+      "lung cancer",
+      "non small cell lung carcinoma"
+     ]
+    },
+    {
+     "answer": "Eczema (atopic dermatitis)",
+     "tier": "high",
+     "aliases": [
+      "atopic dermatitis",
+      "eczema",
+      "dermatitis",
+      "AD"
+     ]
+    },
+    {
+     "answer": "Acute myeloid leukemia",
+     "tier": "mid",
+     "aliases": [
+      "AML"
+     ]
+    },
+    {
+     "answer": "Melanoma",
+     "tier": "mid",
+     "aliases": [
+      "skin cancer"
+     ]
+    },
+    {
+     "answer": "Pancreatic cancer",
+     "tier": "mid",
+     "aliases": [
+      "PDAC",
+      "pancreatic ductal adenocarcinoma",
+      "pancreas cancer"
+     ]
+    },
+    {
+     "answer": "Colorectal cancer",
+     "tier": "mid",
+     "aliases": [
+      "colon cancer",
+      "CRC",
+      "bowel cancer"
+     ]
+    },
+    {
+     "answer": "Diffuse large B-cell lymphoma",
+     "tier": "mid",
+     "aliases": [
+      "DLBCL",
+      "large B-cell lymphoma"
+     ]
+    },
+    {
+     "answer": "Hidradenitis suppurativa",
+     "tier": "mid",
+     "aliases": [
+      "HS",
+      "acne inversa"
+     ]
+    },
+    {
+     "answer": "Parkinson's disease",
+     "tier": "mid",
+     "aliases": [
+      "Parkinson disease",
+      "Parkinson's",
+      "Parkinsons",
+      "PD"
+     ]
+    },
+    {
+     "answer": "Rheumatoid arthritis",
+     "tier": "mid",
+     "aliases": [
+      "RA",
+      "arthritis"
+     ]
+    },
+    {
+     "answer": "Male pattern hair loss",
+     "tier": "mid",
+     "aliases": [
+      "alopecia",
+      "baldness",
+      "androgenetic alopecia",
+      "hair loss",
+      "balding"
+     ]
+    },
+    {
+     "answer": "Synovial sarcoma",
+     "tier": "mid",
+     "aliases": [
+      "sarcoma",
+      "soft tissue sarcoma"
+     ]
+    },
+    {
+     "answer": "Acne",
+     "tier": "low",
+     "aliases": [
+      "acne vulgaris"
+     ]
+    },
+    {
+     "answer": "Mantle cell lymphoma",
+     "tier": "low",
+     "aliases": [
+      "MCL"
+     ]
+    },
+    {
+     "answer": "Follicular lymphoma",
+     "tier": "low",
+     "aliases": [
+      "FL"
+     ]
+    },
+    {
+     "answer": "Marginal zone lymphoma",
+     "tier": "low",
+     "aliases": [
+      "MZL"
+     ]
+    },
+    {
+     "answer": "Waldenstrom macroglobulinemia",
+     "tier": "low",
+     "aliases": [
+      "Waldenstrom",
+      "WM",
+      "Waldenstrom's macroglobulinemia",
+      "Waldenstroms"
+     ]
+    },
+    {
+     "answer": "Ovarian cancer",
+     "tier": "low",
+     "aliases": [
+      "ovarian carcinoma"
+     ]
+    },
+    {
+     "answer": "Myelodysplastic syndrome",
+     "tier": "low",
+     "aliases": [
+      "MDS",
+      "myelodysplastic syndromes",
+      "myelodysplasia"
+     ]
+    },
+    {
+     "answer": "Acute lymphoblastic leukemia",
+     "tier": "low",
+     "aliases": [
+      "ALL",
+      "acute lymphocytic leukemia"
+     ]
+    },
+    {
+     "answer": "Peripheral T-cell lymphoma",
+     "tier": "low",
+     "aliases": [
+      "PTCL",
+      "T-cell lymphoma",
+      "T cell lymphoma",
+      "angioimmunoblastic T-cell lymphoma",
+      "AITL"
+     ]
+    },
+    {
+     "answer": "Cutaneous T-cell lymphoma",
+     "tier": "low",
+     "aliases": [
+      "CTCL",
+      "mycosis fungoides"
+     ]
+    },
+    {
+     "answer": "Stomach cancer",
+     "tier": "low",
+     "aliases": [
+      "gastric cancer",
+      "gastroesophageal cancer"
+     ]
+    },
+    {
+     "answer": "Esophageal cancer",
+     "tier": "low",
+     "aliases": [
+      "oesophageal cancer",
+      "esophageal carcinoma"
+     ]
+    },
+    {
+     "answer": "Endometrial cancer",
+     "tier": "low",
+     "aliases": [
+      "uterine cancer",
+      "endometrial carcinoma"
+     ]
+    },
+    {
+     "answer": "Cervical cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Bladder cancer",
+     "tier": "low",
+     "aliases": [
+      "urothelial carcinoma",
+      "urothelial cancer"
+     ]
+    },
+    {
+     "answer": "Head and neck cancer",
+     "tier": "low",
+     "aliases": [
+      "HNSCC",
+      "head and neck squamous cell carcinoma"
+     ]
+    },
+    {
+     "answer": "Small cell lung cancer",
+     "tier": "low",
+     "aliases": [
+      "SCLC"
+     ]
+    },
+    {
+     "answer": "Hives (chronic spontaneous urticaria)",
+     "tier": "low",
+     "aliases": [
+      "urticaria",
+      "hives",
+      "chronic spontaneous urticaria",
+      "CSU"
+     ]
+    },
+    {
+     "answer": "Anaplastic thyroid cancer",
+     "tier": "off",
+     "aliases": [
+      "thyroid cancer",
+      "ATC"
+     ]
+    },
+    {
+     "answer": "Fibrolamellar carcinoma",
+     "tier": "off",
+     "aliases": [
+      "fibrolamellar liver cancer",
+      "liver cancer"
+     ]
+    },
+    {
+     "answer": "CNS lymphoma",
+     "tier": "off",
+     "aliases": [
+      "primary CNS lymphoma",
+      "PCNSL",
+      "brain lymphoma"
+     ]
+    },
+    {
+     "answer": "Richter transformation",
+     "tier": "off",
+     "aliases": [
+      "Richter's transformation",
+      "Richter syndrome",
+      "Richter's syndrome",
+      "Richters"
+     ]
+    },
+    {
+     "answer": "Large granular lymphocytic leukemia",
+     "tier": "off",
+     "aliases": [
+      "LGL leukemia",
+      "LGLL",
+      "T-cell prolymphocytic leukemia",
+      "T-PLL"
+     ]
+    },
+    {
+     "answer": "Prurigo nodularis",
+     "tier": "off",
+     "aliases": [
+      "prurigo"
+     ]
+    },
+    {
+     "answer": "Brain tumor",
+     "tier": "off",
+     "aliases": [
+      "brain cancer",
+      "glioma",
+      "malignant brain tumor"
+     ]
+    },
+    {
+     "answer": "NUT carcinoma",
+     "tier": "off",
+     "aliases": [
+      "NUT midline carcinoma"
+     ]
+    },
+    {
+     "answer": "Neuroendocrine tumor",
+     "tier": "off",
+     "aliases": [
+      "neuroendocrine carcinoma",
+      "NET"
+     ]
+    },
+    {
+     "answer": "Bile duct cancer",
+     "tier": "off",
+     "aliases": [
+      "biliary tract cancer",
+      "cholangiocarcinoma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-09",
+   "text": "Name one of the 12 residues of ubiquitin where another ubiquitin has been found attached in cells, making a chain",
+   "difficulty": "medium",
+   "family": "ubiquitin-chains",
+   "note": "For years the list stopped at eight; in 2022, ester-linked chains on serine and threonine raised the count to twelve.",
+   "sources": [
+    "Identification of ester-linked ubiquitylation sites raises inter-ubiquitin linkages from 8 to 12 (2022), PubMed 36408944, https://pubmed.ncbi.nlm.nih.gov/36408944/"
+   ],
+   "answers": [
+    {
+     "answer": "Lys48",
+     "tier": "well",
+     "aliases": [
+      "K48",
+      "48",
+      "lysine 48",
+      "lysine-48",
+      "K48 linkage"
+     ]
+    },
+    {
+     "answer": "Lys63",
+     "tier": "well",
+     "aliases": [
+      "K63",
+      "63",
+      "lysine 63",
+      "lysine-63",
+      "K63 linkage"
+     ]
+    },
+    {
+     "answer": "Lys11",
+     "tier": "high",
+     "aliases": [
+      "K11",
+      "11",
+      "lysine 11",
+      "lysine-11",
+      "K11 linkage"
+     ]
+    },
+    {
+     "answer": "Met1",
+     "tier": "high",
+     "aliases": [
+      "M1",
+      "1",
+      "methionine 1",
+      "N-terminus",
+      "linear",
+      "Met 1",
+      "N-terminal methionine",
+      "linear chain",
+      "amino terminus",
+      "N terminus"
+     ]
+    },
+    {
+     "answer": "Lys6",
+     "tier": "mid",
+     "aliases": [
+      "K6",
+      "6",
+      "lysine 6",
+      "lysine-6",
+      "K6 linkage"
+     ]
+    },
+    {
+     "answer": "Lys27",
+     "tier": "mid",
+     "aliases": [
+      "K27",
+      "27",
+      "lysine 27",
+      "lysine-27",
+      "K27 linkage"
+     ]
+    },
+    {
+     "answer": "Lys29",
+     "tier": "low",
+     "aliases": [
+      "K29",
+      "29",
+      "lysine 29",
+      "lysine-29",
+      "K29 linkage"
+     ]
+    },
+    {
+     "answer": "Lys33",
+     "tier": "low",
+     "aliases": [
+      "K33",
+      "33",
+      "lysine 33",
+      "lysine-33",
+      "K33 linkage"
+     ]
+    },
+    {
+     "answer": "Thr12",
+     "tier": "low",
+     "aliases": [
+      "T12",
+      "12",
+      "threonine 12"
+     ]
+    },
+    {
+     "answer": "Ser20",
+     "tier": "off",
+     "aliases": [
+      "S20",
+      "20",
+      "serine 20"
+     ]
+    },
+    {
+     "answer": "Thr22",
+     "tier": "off",
+     "aliases": [
+      "T22",
+      "22",
+      "threonine 22"
+     ]
+    },
+    {
+     "answer": "Thr14",
+     "tier": "off",
+     "aliases": [
+      "T14",
+      "14",
+      "threonine 14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-10",
+   "text": "Name an induced-proximity molecule or technology whose short name ends in -TAC",
+   "difficulty": "medium",
+   "family": "proximity-acronyms",
+   "note": "TAC usually stands for targeting chimera: one molecule with two heads that drags a target to a new partner.",
+   "sources": [
+    "LYTACs that engage the asialoglycoprotein receptor (2021), PubMed 33767387, https://pubmed.ncbi.nlm.nih.gov/33767387/",
+    "AUTACs: cargo-specific degraders using selective autophagy (2019), PubMed 31606272, https://pubmed.ncbi.nlm.nih.gov/31606272/",
+    "Deubiquitinase-targeting chimeras (2022), PubMed 35210618, https://pubmed.ncbi.nlm.nih.gov/35210618/",
+    "Proximity-based modalities for biology and medicine, ACS Cent Sci 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10375889/",
+    "PubMed searches for each acronym, https://pubmed.ncbi.nlm.nih.gov/"
+   ],
+   "answers": [
+    {
+     "answer": "PROTAC",
+     "tier": "well",
+     "aliases": [
+      "PROTACs",
+      "proteolysis targeting chimera",
+      "proteolysis-targeting chimera"
+     ]
+    },
+    {
+     "answer": "LYTAC",
+     "tier": "high",
+     "aliases": [
+      "LYTACs",
+      "lysosome targeting chimera",
+      "lysosome-targeting chimera"
+     ]
+    },
+    {
+     "answer": "RIBOTAC",
+     "tier": "high",
+     "aliases": [
+      "RIBOTACs",
+      "ribonuclease targeting chimera"
+     ]
+    },
+    {
+     "answer": "AUTAC",
+     "tier": "high",
+     "aliases": [
+      "AUTACs",
+      "autophagy targeting chimera",
+      "autophagy-targeting chimera"
+     ]
+    },
+    {
+     "answer": "AbTAC",
+     "tier": "mid",
+     "aliases": [
+      "AbTACs",
+      "antibody-based PROTAC"
+     ]
+    },
+    {
+     "answer": "DUBTAC",
+     "tier": "mid",
+     "aliases": [
+      "DUBTACs",
+      "deubiquitinase targeting chimera",
+      "deubiquitinase-targeting chimera"
+     ]
+    },
+    {
+     "answer": "PhosTAC",
+     "tier": "mid",
+     "aliases": [
+      "PhosTACs",
+      "phosphatase targeting chimera",
+      "phosphorylation targeting chimera"
+     ]
+    },
+    {
+     "answer": "KineTAC",
+     "tier": "mid",
+     "aliases": [
+      "KineTACs",
+      "cytokine receptor targeting chimera"
+     ]
+    },
+    {
+     "answer": "AUTOTAC",
+     "tier": "mid",
+     "aliases": [
+      "AUTOTACs",
+      "autophagy-targeting chimera AUTOTAC"
+     ]
+    },
+    {
+     "answer": "HaloPROTAC",
+     "tier": "mid",
+     "aliases": [
+      "HaloPROTACs"
+     ]
+    },
+    {
+     "answer": "BacPROTAC",
+     "tier": "mid",
+     "aliases": [
+      "BacPROTACs",
+      "bacterial PROTAC"
+     ]
+    },
+    {
+     "answer": "RIPTAC",
+     "tier": "mid",
+     "aliases": [
+      "RIPTACs",
+      "regulated induced proximity targeting chimera"
+     ]
+    },
+    {
+     "answer": "PHOTAC",
+     "tier": "low",
+     "aliases": [
+      "PHOTACs",
+      "photochemically targeting chimera"
+     ]
+    },
+    {
+     "answer": "bioPROTAC",
+     "tier": "low",
+     "aliases": [
+      "bioPROTACs"
+     ]
+    },
+    {
+     "answer": "TF-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "TF-PROTACs"
+     ]
+    },
+    {
+     "answer": "RNA-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "RNA-PROTACs"
+     ]
+    },
+    {
+     "answer": "CLIPTAC",
+     "tier": "low",
+     "aliases": [
+      "CLIPTACs"
+     ]
+    },
+    {
+     "answer": "GlueTAC",
+     "tier": "low",
+     "aliases": [
+      "GlueTACs"
+     ]
+    },
+    {
+     "answer": "TransTAC",
+     "tier": "low",
+     "aliases": [
+      "TransTACs",
+      "transferrin receptor targeting chimera"
+     ]
+    },
+    {
+     "answer": "AceTAC",
+     "tier": "low",
+     "aliases": [
+      "AceTACs",
+      "acetylation targeting chimera"
+     ]
+    },
+    {
+     "answer": "HEMTAC",
+     "tier": "low",
+     "aliases": [
+      "HEMTACs"
+     ]
+    },
+    {
+     "answer": "Opto-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Opto-PROTACs"
+     ]
+    },
+    {
+     "answer": "Homo-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Homo-PROTACs"
+     ]
+    },
+    {
+     "answer": "Nano-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Nano-PROTACs",
+      "nanoPROTAC"
+     ]
+    },
+    {
+     "answer": "Pro-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Pro-PROTACs",
+      "prodrug PROTAC"
+     ]
+    },
+    {
+     "answer": "ImmTAC",
+     "tier": "low",
+     "aliases": [
+      "ImmTACs",
+      "immune-mobilizing monoclonal TCR against cancer"
+     ]
+    },
+    {
+     "answer": "Antibody-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Antibody-PROTACs",
+      "antibody-PROTAC conjugate"
+     ]
+    },
+    {
+     "answer": "Aptamer-PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Aptamer-PROTACs"
+     ]
+    },
+    {
+     "answer": "MultiTAC",
+     "tier": "low",
+     "aliases": [
+      "MultiTACs",
+      "multi-TAC"
+     ]
+    },
+    {
+     "answer": "Bridged PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Bridged PROTACs"
+     ]
+    },
+    {
+     "answer": "Trivalent PROTAC",
+     "tier": "low",
+     "aliases": [
+      "Trivalent PROTACs"
+     ]
+    },
+    {
+     "answer": "TRIMTAC",
+     "tier": "low",
+     "aliases": [
+      "TRIMTACs"
+     ]
+    },
+    {
+     "answer": "SignalTAC",
+     "tier": "low",
+     "aliases": [
+      "SignalTACs"
+     ]
+    },
+    {
+     "answer": "PepTAC",
+     "tier": "low",
+     "aliases": [
+      "PepTACs"
+     ]
+    },
+    {
+     "answer": "LIPTAC",
+     "tier": "low",
+     "aliases": [
+      "LIPTACs"
+     ]
+    },
+    {
+     "answer": "NbTAC",
+     "tier": "low",
+     "aliases": [
+      "NbTACs",
+      "nanobody-based PROTAC"
+     ]
+    },
+    {
+     "answer": "Nano-LYTAC",
+     "tier": "low",
+     "aliases": [
+      "Nano-LYTACs",
+      "NanoLYTAC"
+     ]
+    },
+    {
+     "answer": "ENDTAC",
+     "tier": "off",
+     "aliases": [
+      "ENDTACs",
+      "endosome targeting chimera"
+     ]
+    },
+    {
+     "answer": "MrTAC",
+     "tier": "off",
+     "aliases": [
+      "MrTACs",
+      "methylarginine targeting chimera"
+     ]
+    },
+    {
+     "answer": "LYMTAC",
+     "tier": "off",
+     "aliases": [
+      "LYMTACs"
+     ]
+    },
+    {
+     "answer": "ByeTAC",
+     "tier": "off",
+     "aliases": [
+      "ByeTACs"
+     ]
+    },
+    {
+     "answer": "DENTAC",
+     "tier": "off",
+     "aliases": [
+      "DENTACs"
+     ]
+    },
+    {
+     "answer": "TRAFTAC",
+     "tier": "off",
+     "aliases": [
+      "TRAFTACs"
+     ]
+    },
+    {
+     "answer": "FRTAC",
+     "tier": "off",
+     "aliases": [
+      "FRTACs",
+      "folate receptor targeting chimera"
+     ]
+    },
+    {
+     "answer": "GELYTAC",
+     "tier": "off",
+     "aliases": [
+      "GELYTACs"
+     ]
+    },
+    {
+     "answer": "DEPTAC",
+     "tier": "off",
+     "aliases": [
+      "DEPTACs",
+      "dephosphorylation targeting chimera"
+     ]
+    },
+    {
+     "answer": "VIPER-TAC",
+     "tier": "off",
+     "aliases": [
+      "VIPER-TACs"
+     ]
+    },
+    {
+     "answer": "TriTAC",
+     "tier": "off",
+     "aliases": [
+      "TriTACs"
+     ]
+    },
+    {
+     "answer": "MADTAC",
+     "tier": "off",
+     "aliases": [
+      "MADTACs"
+     ]
+    }
+   ],
+   "reject": [
+    "ATTEC",
+    "SNIPER",
+    "AbTEC",
+    "tic tac",
+    "ATAC",
+    "CUTAC"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-11",
+   "text": "Name a drug or lab compound that inhibits the proteasome",
+   "difficulty": "medium",
+   "family": "proteasome-inhibitors",
+   "note": "The boron atom in bortezomib grips the N-terminal threonine that the proteasome uses to cut proteins.",
+   "sources": [
+    "Proteasome inhibitors (2015 review), PubMed 25935605, https://pubmed.ncbi.nlm.nih.gov/25935605/",
+    "Review with tables of ubiquitin-proteasome inhibitors, Int J Mol Sci 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8584958/",
+    "Natural agents as novel potential source of proteasome inhibitors, Molecules 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC9919276/",
+    "Proteasome inhibitors: valuable new tools for cell biologists (1998), PubMed 9789328, https://pubmed.ncbi.nlm.nih.gov/9789328/",
+    "Clinical candidate LXE408, a kinetoplastid-selective proteasome inhibitor (2020), PubMed 32667203, https://pubmed.ncbi.nlm.nih.gov/32667203/"
+   ],
+   "answers": [
+    {
+     "answer": "Bortezomib",
+     "tier": "well",
+     "aliases": [
+      "Velcade",
+      "PS-341"
+     ]
+    },
+    {
+     "answer": "MG-132",
+     "tier": "well",
+     "aliases": [
+      "MG132"
+     ]
+    },
+    {
+     "answer": "Carfilzomib",
+     "tier": "high",
+     "aliases": [
+      "Kyprolis",
+      "PR-171"
+     ]
+    },
+    {
+     "answer": "Ixazomib",
+     "tier": "high",
+     "aliases": [
+      "Ninlaro",
+      "MLN9708",
+      "MLN2238",
+      "ixazomib citrate"
+     ]
+    },
+    {
+     "answer": "Lactacystin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Epoxomicin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Marizomib",
+     "tier": "mid",
+     "aliases": [
+      "salinosporamide A",
+      "salinosporamide",
+      "NPI-0052"
+     ]
+    },
+    {
+     "answer": "Oprozomib",
+     "tier": "mid",
+     "aliases": [
+      "ONX-0912",
+      "ONX 0912",
+      "PR-047"
+     ]
+    },
+    {
+     "answer": "Delanzomib",
+     "tier": "mid",
+     "aliases": [
+      "CEP-18770"
+     ]
+    },
+    {
+     "answer": "ONX-0914",
+     "tier": "low",
+     "aliases": [
+      "ONX 0914",
+      "PR-957"
+     ]
+    },
+    {
+     "answer": "Zetomipzomib",
+     "tier": "low",
+     "aliases": [
+      "KZR-616"
+     ]
+    },
+    {
+     "answer": "MG-115",
+     "tier": "low"
+    },
+    {
+     "answer": "Omuralide",
+     "tier": "low",
+     "aliases": [
+      "clasto-lactacystin beta-lactone",
+      "beta-lactone"
+     ]
+    },
+    {
+     "answer": "ALLN",
+     "tier": "low",
+     "aliases": [
+      "MG-101",
+      "calpain inhibitor I"
+     ]
+    },
+    {
+     "answer": "Disulfiram",
+     "tier": "low",
+     "aliases": [
+      "Antabuse",
+      "disulfiram copper"
+     ]
+    },
+    {
+     "answer": "Celastrol",
+     "tier": "low"
+    },
+    {
+     "answer": "Withaferin A",
+     "tier": "low",
+     "aliases": [
+      "withaferin"
+     ]
+    },
+    {
+     "answer": "EGCG",
+     "tier": "low",
+     "aliases": [
+      "epigallocatechin gallate",
+      "green tea catechin",
+      "green tea"
+     ]
+    },
+    {
+     "answer": "Curcumin",
+     "tier": "low",
+     "aliases": [
+      "turmeric"
+     ]
+    },
+    {
+     "answer": "b-AP15",
+     "tier": "low",
+     "aliases": [
+      "bAP15"
+     ]
+    },
+    {
+     "answer": "VLX1570",
+     "tier": "low"
+    },
+    {
+     "answer": "Capzimin",
+     "tier": "low"
+    },
+    {
+     "answer": "Ritonavir",
+     "tier": "low",
+     "aliases": [
+      "Norvir"
+     ]
+    },
+    {
+     "answer": "PSI",
+     "tier": "low",
+     "aliases": [
+      "proteasome inhibitor I"
+     ]
+    },
+    {
+     "answer": "Syringolin A",
+     "tier": "low",
+     "aliases": [
+      "syringolin"
+     ]
+    },
+    {
+     "answer": "TMC-95A",
+     "tier": "low",
+     "aliases": [
+      "TMC-95"
+     ]
+    },
+    {
+     "answer": "LXE408",
+     "tier": "low"
+    },
+    {
+     "answer": "Pristimerin",
+     "tier": "low"
+    },
+    {
+     "answer": "Glidobactin A",
+     "tier": "off",
+     "aliases": [
+      "glidobactin"
+     ]
+    },
+    {
+     "answer": "Eponemycin",
+     "tier": "off"
+    },
+    {
+     "answer": "PS-519",
+     "tier": "off",
+     "aliases": [
+      "MLN-519"
+     ]
+    },
+    {
+     "answer": "GNF6702",
+     "tier": "off"
+    },
+    {
+     "answer": "M3258",
+     "tier": "off"
+    },
+    {
+     "answer": "RA190",
+     "tier": "off"
+    },
+    {
+     "answer": "Physalin B",
+     "tier": "off",
+     "aliases": [
+      "physalin"
+     ]
+    },
+    {
+     "answer": "PI-1840",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "vorinostat",
+    "MLN4924"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-12",
+   "text": "Name an E3 ligase or ligase subunit that scientists have hijacked by the end of 2025 with a PROTAC or molecular glue",
+   "difficulty": "medium",
+   "family": "recruited-e3-ligases",
+   "note": "Humans have over 600 ubiquitin ligases, but nearly every degrader that has reached patients uses cereblon or VHL.",
+   "sources": [
+    "Electrophilic PROTACs that engage DCAF16 (2019), PubMed 31209349, https://pubmed.ncbi.nlm.nih.gov/31209349/",
+    "DCAF11 supports targeted protein degradation (2021), PubMed 33783207, https://pubmed.ncbi.nlm.nih.gov/33783207/",
+    "Discovery of a covalent FEM1B recruiter (2022), PubMed 34994556, https://pubmed.ncbi.nlm.nih.gov/34994556/",
+    "Recruitment of FBXO22 for targeted degradation of NSD2 (2024), PubMed 38965384, https://pubmed.ncbi.nlm.nih.gov/38965384/",
+    "PROTACs using the E3 ligase GID4 (2025), PubMed 40295770, https://pubmed.ncbi.nlm.nih.gov/40295770/",
+    "Protacs: chimeric molecules that target proteins to the Skp1-Cullin-F box complex (2001), PubMed 11438690, https://pubmed.ncbi.nlm.nih.gov/11438690/",
+    "Chimeras that recruit AhR (2019), PubMed 31580635, https://pubmed.ncbi.nlm.nih.gov/31580635/",
+    "Review of E3 ligases and neosubstrates for molecular glue degraders, with representative ligase-substrate table, https://pmc.ncbi.nlm.nih.gov/articles/PMC13220090/"
+   ],
+   "answers": [
+    {
+     "answer": "Cereblon",
+     "tier": "well",
+     "aliases": [
+      "CRBN",
+      "CRL4-CRBN",
+      "CRL4CRBN"
+     ]
+    },
+    {
+     "answer": "VHL",
+     "tier": "well",
+     "aliases": [
+      "von Hippel-Lindau",
+      "pVHL",
+      "CRL2VHL",
+      "von Hippel Lindau"
+     ]
+    },
+    {
+     "answer": "MDM2",
+     "tier": "high",
+     "aliases": [
+      "HDM2"
+     ]
+    },
+    {
+     "answer": "cIAP1",
+     "tier": "high",
+     "aliases": [
+      "IAP",
+      "BIRC2",
+      "cIAP",
+      "inhibitor of apoptosis protein",
+      "cellular IAP"
+     ]
+    },
+    {
+     "answer": "DCAF15",
+     "tier": "mid"
+    },
+    {
+     "answer": "XIAP",
+     "tier": "mid",
+     "aliases": [
+      "BIRC4",
+      "X-linked IAP"
+     ]
+    },
+    {
+     "answer": "DCAF16",
+     "tier": "mid"
+    },
+    {
+     "answer": "KEAP1",
+     "tier": "mid"
+    },
+    {
+     "answer": "Beta-TrCP",
+     "tier": "mid",
+     "aliases": [
+      "BTRC",
+      "b-TrCP",
+      "beta TrCP",
+      "FBXW1",
+      "SCF beta-TrCP",
+      "SCF"
+     ]
+    },
+    {
+     "answer": "RNF4",
+     "tier": "low"
+    },
+    {
+     "answer": "RNF114",
+     "tier": "low"
+    },
+    {
+     "answer": "DCAF11",
+     "tier": "low"
+    },
+    {
+     "answer": "DCAF1",
+     "tier": "low",
+     "aliases": [
+      "VPRBP"
+     ]
+    },
+    {
+     "answer": "FEM1B",
+     "tier": "low"
+    },
+    {
+     "answer": "AhR",
+     "tier": "low",
+     "aliases": [
+      "aryl hydrocarbon receptor"
+     ]
+    },
+    {
+     "answer": "KLHDC2",
+     "tier": "low"
+    },
+    {
+     "answer": "TRIM21",
+     "tier": "low"
+    },
+    {
+     "answer": "SIAH1",
+     "tier": "low"
+    },
+    {
+     "answer": "FBXO22",
+     "tier": "low"
+    },
+    {
+     "answer": "DDB1",
+     "tier": "low"
+    },
+    {
+     "answer": "RNF43",
+     "tier": "low"
+    },
+    {
+     "answer": "KLHL20",
+     "tier": "low"
+    },
+    {
+     "answer": "KBTBD4",
+     "tier": "low"
+    },
+    {
+     "answer": "CHIP",
+     "tier": "low",
+     "aliases": [
+      "STUB1"
+     ]
+    },
+    {
+     "answer": "UBR7",
+     "tier": "low"
+    },
+    {
+     "answer": "ZNRF3",
+     "tier": "low"
+    },
+    {
+     "answer": "GID4",
+     "tier": "low"
+    },
+    {
+     "answer": "SPOP",
+     "tier": "off"
+    },
+    {
+     "answer": "RNF126",
+     "tier": "off"
+    },
+    {
+     "answer": "DCAF2",
+     "tier": "off",
+     "aliases": [
+      "DTL"
+     ]
+    },
+    {
+     "answer": "UBR1",
+     "tier": "off",
+     "aliases": [
+      "UBR box ligase",
+      "UBR ligase"
+     ]
+    },
+    {
+     "answer": "L3MBTL3",
+     "tier": "off"
+    },
+    {
+     "answer": "TIR1",
+     "tier": "off",
+     "aliases": [
+      "AFB2"
+     ]
+    },
+    {
+     "answer": "RNF149",
+     "tier": "off"
+    },
+    {
+     "answer": "NEDD4",
+     "tier": "off"
+    },
+    {
+     "answer": "cIAP2",
+     "tier": "off",
+     "aliases": [
+      "BIRC3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-13",
+   "text": "Name a human or yeast ubiquitin-like modifier, one of ubiquitin's small look-alikes",
+   "difficulty": "medium",
+   "family": "ubiquitin-like-proteins",
+   "note": "FAT10 and ISG15 each look like two ubiquitins strung together, and both are switched on by interferon.",
+   "sources": [
+    "Chemical approaches to explore ubiquitin-like proteins, RSC Chem Biol 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC11817102/",
+    "UniProt entries for UBL5, UBD (FAT10), URM1 and ISG15, https://www.uniprot.org/"
+   ],
+   "answers": [
+    {
+     "answer": "SUMO1",
+     "tier": "well",
+     "aliases": [
+      "SUMO",
+      "SUMO-1",
+      "Smt3",
+      "small ubiquitin-like modifier",
+      "sentrin",
+      "small ubiquitin-related modifier"
+     ]
+    },
+    {
+     "answer": "NEDD8",
+     "tier": "high",
+     "aliases": [
+      "Rub1",
+      "NEDD-8"
+     ]
+    },
+    {
+     "answer": "ISG15",
+     "tier": "high",
+     "aliases": [
+      "interferon-stimulated gene 15",
+      "UCRP"
+     ]
+    },
+    {
+     "answer": "SUMO2",
+     "tier": "high",
+     "aliases": [
+      "SUMO-2",
+      "SUMO2/3",
+      "SUMO 2/3"
+     ]
+    },
+    {
+     "answer": "SUMO3",
+     "tier": "mid",
+     "aliases": [
+      "SUMO-3"
+     ]
+    },
+    {
+     "answer": "ATG8 / LC3",
+     "tier": "mid",
+     "aliases": [
+      "LC3",
+      "LC3B",
+      "ATG8",
+      "MAP1LC3B",
+      "MAP1LC3",
+      "LC3-II",
+      "LC3A",
+      "MAP1LC3A"
+     ]
+    },
+    {
+     "answer": "UFM1",
+     "tier": "mid",
+     "aliases": [
+      "ubiquitin-fold modifier 1"
+     ]
+    },
+    {
+     "answer": "ATG12",
+     "tier": "mid",
+     "aliases": [
+      "APG12"
+     ]
+    },
+    {
+     "answer": "FAT10",
+     "tier": "low",
+     "aliases": [
+      "UBD"
+     ]
+    },
+    {
+     "answer": "URM1",
+     "tier": "low"
+    },
+    {
+     "answer": "GABARAP",
+     "tier": "low"
+    },
+    {
+     "answer": "SUMO4",
+     "tier": "low",
+     "aliases": [
+      "SUMO-4"
+     ]
+    },
+    {
+     "answer": "LC3C",
+     "tier": "low",
+     "aliases": [
+      "MAP1LC3C"
+     ]
+    },
+    {
+     "answer": "GABARAPL2",
+     "tier": "low",
+     "aliases": [
+      "GATE-16",
+      "GATE16"
+     ]
+    },
+    {
+     "answer": "UBL5",
+     "tier": "off",
+     "aliases": [
+      "Hub1",
+      "HUB-1"
+     ]
+    },
+    {
+     "answer": "FUBI",
+     "tier": "off",
+     "aliases": [
+      "FAU",
+      "FUB1",
+      "MNSFbeta"
+     ]
+    },
+    {
+     "answer": "SUMO5",
+     "tier": "off",
+     "aliases": [
+      "SUMO-5"
+     ]
+    },
+    {
+     "answer": "GABARAPL1",
+     "tier": "off",
+     "aliases": [
+      "GEC1"
+     ]
+    }
+   ],
+   "reject": [
+    "ubiquitin",
+    "UBQLN2"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-14",
+   "text": "Name a molecular glue: a natural product, hormone, drug or compound that works by sticking two proteins together",
+   "difficulty": "medium",
+   "family": "molecular-glues",
+   "note": "Plants got there first: the hormone auxin glues a ubiquitin ligase to its target and leaves the rest to the proteasome.",
+   "sources": [
+    "Mechanism of auxin perception by the TIR1 ubiquitin ligase (2007), PubMed 17410169, https://pubmed.ncbi.nlm.nih.gov/17410169/",
+    "Molecular glues derived from natural product scaffolds (2025 review), PubMed 40256709, https://pubmed.ncbi.nlm.nih.gov/40256709/",
+    "Review of molecular glue degraders with compound-ligase-target table, https://pmc.ncbi.nlm.nih.gov/articles/PMC13220090/",
+    "Pan-RAF-MEK nondegrading molecular glue NST-628 (2024), PubMed 38588399, https://pubmed.ncbi.nlm.nih.gov/38588399/",
+    "WDB002, FKBP12 and CEP250 (2020), PubMed 32606248, https://pubmed.ncbi.nlm.nih.gov/32606248/",
+    "14-3-3 interactions stabilized by fusicoccin A (2020), PubMed 33043180, https://pubmed.ncbi.nlm.nih.gov/33043180/",
+    "PDE3A modulators act as molecular glues for SLFN12 (2022), PubMed 35104454, https://pubmed.ncbi.nlm.nih.gov/35104454/",
+    "CR8 acts as a molecular glue degrader of cyclin K (2020), PubMed 32494016, https://pubmed.ncbi.nlm.nih.gov/32494016/"
+   ],
+   "answers": [
+    {
+     "answer": "Thalidomide",
+     "tier": "well",
+     "aliases": [
+      "Thalomid"
+     ]
+    },
+    {
+     "answer": "Lenalidomide",
+     "tier": "well",
+     "aliases": [
+      "Revlimid"
+     ]
+    },
+    {
+     "answer": "Rapamycin",
+     "tier": "well",
+     "aliases": [
+      "sirolimus",
+      "Rapamune"
+     ]
+    },
+    {
+     "answer": "Pomalidomide",
+     "tier": "high",
+     "aliases": [
+      "Pomalyst"
+     ]
+    },
+    {
+     "answer": "FK506",
+     "tier": "high",
+     "aliases": [
+      "tacrolimus",
+      "Prograf"
+     ]
+    },
+    {
+     "answer": "Cyclosporin A",
+     "tier": "high",
+     "aliases": [
+      "cyclosporine",
+      "ciclosporin",
+      "cyclosporin",
+      "CsA"
+     ]
+    },
+    {
+     "answer": "Indisulam",
+     "tier": "mid",
+     "aliases": [
+      "E7070"
+     ]
+    },
+    {
+     "answer": "Auxin",
+     "tier": "mid",
+     "aliases": [
+      "indole-3-acetic acid",
+      "IAA",
+      "indole acetic acid"
+     ]
+    },
+    {
+     "answer": "CC-885",
+     "tier": "mid",
+     "aliases": [
+      "CC885"
+     ]
+    },
+    {
+     "answer": "Everolimus",
+     "tier": "mid",
+     "aliases": [
+      "RAD001",
+      "Afinitor",
+      "rapalog"
+     ]
+    },
+    {
+     "answer": "Iberdomide",
+     "tier": "mid",
+     "aliases": [
+      "CC-220"
+     ]
+    },
+    {
+     "answer": "Mezigdomide",
+     "tier": "mid",
+     "aliases": [
+      "CC-92480",
+      "CELMoD"
+     ]
+    },
+    {
+     "answer": "Daraxonrasib",
+     "tier": "mid",
+     "aliases": [
+      "RMC-6236",
+      "tri-complex RAS inhibitor"
+     ]
+    },
+    {
+     "answer": "CR8",
+     "tier": "mid"
+    },
+    {
+     "answer": "Fusicoccin",
+     "tier": "mid",
+     "aliases": [
+      "fusicoccin A"
+     ]
+    },
+    {
+     "answer": "Jasmonate",
+     "tier": "low",
+     "aliases": [
+      "jasmonic acid",
+      "jasmonoyl-isoleucine",
+      "JA-Ile",
+      "jasmonate isoleucine"
+     ]
+    },
+    {
+     "answer": "Eragidomide",
+     "tier": "low",
+     "aliases": [
+      "CC-90009"
+     ]
+    },
+    {
+     "answer": "E7820",
+     "tier": "low"
+    },
+    {
+     "answer": "BI-3802",
+     "tier": "low"
+    },
+    {
+     "answer": "Temsirolimus",
+     "tier": "low",
+     "aliases": [
+      "Torisel"
+     ]
+    },
+    {
+     "answer": "Elironrasib",
+     "tier": "low",
+     "aliases": [
+      "RMC-6291"
+     ]
+    },
+    {
+     "answer": "Zoldonrasib",
+     "tier": "low",
+     "aliases": [
+      "RMC-9805"
+     ]
+    },
+    {
+     "answer": "Golcadomide",
+     "tier": "low",
+     "aliases": [
+      "CC-99282"
+     ]
+    },
+    {
+     "answer": "Avadomide",
+     "tier": "low",
+     "aliases": [
+      "CC-122"
+     ]
+    },
+    {
+     "answer": "Cemsidomide",
+     "tier": "low",
+     "aliases": [
+      "CFT7455"
+     ]
+    },
+    {
+     "answer": "Tasisulam",
+     "tier": "low",
+     "aliases": [
+      "LY573636"
+     ]
+    },
+    {
+     "answer": "Paclitaxel",
+     "tier": "low",
+     "aliases": [
+      "Taxol"
+     ]
+    },
+    {
+     "answer": "Trametinib",
+     "tier": "low",
+     "aliases": [
+      "Mekinist"
+     ]
+    },
+    {
+     "answer": "Brefeldin A",
+     "tier": "low",
+     "aliases": [
+      "brefeldin"
+     ]
+    },
+    {
+     "answer": "Gibberellin",
+     "tier": "low",
+     "aliases": [
+      "gibberellic acid",
+      "GA3"
+     ]
+    },
+    {
+     "answer": "MRT-2359",
+     "tier": "low"
+    },
+    {
+     "answer": "MRT-6160",
+     "tier": "low"
+    },
+    {
+     "answer": "MRT-8102",
+     "tier": "low"
+    },
+    {
+     "answer": "Asukamycin",
+     "tier": "low"
+    },
+    {
+     "answer": "Manumycin A",
+     "tier": "low",
+     "aliases": [
+      "manumycin"
+     ]
+    },
+    {
+     "answer": "Sanglifehrin A",
+     "tier": "low",
+     "aliases": [
+      "sanglifehrin"
+     ]
+    },
+    {
+     "answer": "UM171",
+     "tier": "low"
+    },
+    {
+     "answer": "NRX-252114",
+     "tier": "low"
+    },
+    {
+     "answer": "DNMDP",
+     "tier": "low"
+    },
+    {
+     "answer": "Anagrelide",
+     "tier": "low",
+     "aliases": [
+      "Agrylin"
+     ]
+    },
+    {
+     "answer": "Voclosporin",
+     "tier": "low",
+     "aliases": [
+      "Lupkynis"
+     ]
+    },
+    {
+     "answer": "Pimecrolimus",
+     "tier": "low",
+     "aliases": [
+      "Elidel"
+     ]
+    },
+    {
+     "answer": "Forskolin",
+     "tier": "low"
+    },
+    {
+     "answer": "Tafamidis",
+     "tier": "low",
+     "aliases": [
+      "Vyndaqel",
+      "Vyndamax"
+     ]
+    },
+    {
+     "answer": "SJ6986",
+     "tier": "low"
+    },
+    {
+     "answer": "NST-628",
+     "tier": "off"
+    },
+    {
+     "answer": "HQ461",
+     "tier": "off"
+    },
+    {
+     "answer": "WDB002",
+     "tier": "off"
+    },
+    {
+     "answer": "dCeMM2",
+     "tier": "off"
+    },
+    {
+     "answer": "EN450",
+     "tier": "off"
+    },
+    {
+     "answer": "Strigolactone",
+     "tier": "off",
+     "aliases": [
+      "strigolactones"
+     ]
+    },
+    {
+     "answer": "DKY709",
+     "tier": "off"
+    },
+    {
+     "answer": "RMC-7977",
+     "tier": "off"
+    },
+    {
+     "answer": "WBC100",
+     "tier": "off"
+    },
+    {
+     "answer": "Brassinolide",
+     "tier": "off",
+     "aliases": [
+      "brassinosteroid",
+      "brassinosteroids"
+     ]
+    },
+    {
+     "answer": "SRI-41315",
+     "tier": "off"
+    },
+    {
+     "answer": "SJ3149",
+     "tier": "off"
+    },
+    {
+     "answer": "dWIZ-2",
+     "tier": "off",
+     "aliases": [
+      "dWIZ",
+      "dWIZ-1"
+     ]
+    },
+    {
+     "answer": "BMS-986470",
+     "tier": "off"
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-15",
+   "text": "Name a protein that a PROTAC or molecular glue tested in people by the end of 2025 was built to destroy",
+   "difficulty": "medium",
+   "family": "clinical-degraders",
+   "note": "BTK became a crowded target because degraders can still remove mutant forms that resist drugs such as ibrutinib.",
+   "sources": [
+    "PROTAC review with a clinical trial table listing targets, MedComm 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC12495453/",
+    "Review with a table of clinical molecular glue degraders, https://pmc.ncbi.nlm.nih.gov/articles/PMC13220090/",
+    "ClinicalTrials.gov trial records (conditions, sponsors, start dates), https://clinicaltrials.gov/"
+   ],
+   "answers": [
+    {
+     "answer": "Estrogen receptor",
+     "tier": "well",
+     "aliases": [
+      "ER",
+      "ER alpha",
+      "ESR1",
+      "ERa",
+      "oestrogen receptor",
+      "estrogen receptor alpha"
+     ]
+    },
+    {
+     "answer": "Androgen receptor",
+     "tier": "well",
+     "aliases": [
+      "AR"
+     ]
+    },
+    {
+     "answer": "BTK",
+     "tier": "high",
+     "aliases": [
+      "Bruton's tyrosine kinase",
+      "Bruton tyrosine kinase"
+     ]
+    },
+    {
+     "answer": "IKZF1",
+     "tier": "high",
+     "aliases": [
+      "Ikaros",
+      "IKZF1/3"
+     ]
+    },
+    {
+     "answer": "IKZF3",
+     "tier": "high",
+     "aliases": [
+      "Aiolos"
+     ]
+    },
+    {
+     "answer": "IRAK4",
+     "tier": "high"
+    },
+    {
+     "answer": "BRD9",
+     "tier": "mid"
+    },
+    {
+     "answer": "GSPT1",
+     "tier": "mid",
+     "aliases": [
+      "eRF3a",
+      "eRF3"
+     ]
+    },
+    {
+     "answer": "STAT3",
+     "tier": "mid"
+    },
+    {
+     "answer": "STAT6",
+     "tier": "mid"
+    },
+    {
+     "answer": "BCL-XL",
+     "tier": "mid",
+     "aliases": [
+      "BCL-xL",
+      "BCL2L1",
+      "BCL-X",
+      "BCLXL"
+     ]
+    },
+    {
+     "answer": "KRAS G12D",
+     "tier": "mid",
+     "aliases": [
+      "KRAS",
+      "K-Ras",
+      "G12D"
+     ]
+    },
+    {
+     "answer": "EGFR",
+     "tier": "mid",
+     "aliases": [
+      "mutant EGFR",
+      "EGFR L858R"
+     ]
+    },
+    {
+     "answer": "BRAF V600E",
+     "tier": "mid",
+     "aliases": [
+      "BRAF",
+      "B-Raf",
+      "BRAF V600"
+     ]
+    },
+    {
+     "answer": "BCL6",
+     "tier": "mid"
+    },
+    {
+     "answer": "SMARCA2",
+     "tier": "mid",
+     "aliases": [
+      "BRM"
+     ]
+    },
+    {
+     "answer": "BRD4",
+     "tier": "mid",
+     "aliases": [
+      "BET proteins",
+      "BET",
+      "BRD2",
+      "BRD3"
+     ]
+    },
+    {
+     "answer": "MDM2",
+     "tier": "mid",
+     "aliases": [
+      "HDM2"
+     ]
+    },
+    {
+     "answer": "CDK2",
+     "tier": "low"
+    },
+    {
+     "answer": "CDK4/6",
+     "tier": "low",
+     "aliases": [
+      "CDK4",
+      "CDK6",
+      "CDK4 and CDK6"
+     ]
+    },
+    {
+     "answer": "LRRK2",
+     "tier": "low"
+    },
+    {
+     "answer": "RBM39",
+     "tier": "low"
+    },
+    {
+     "answer": "TRK (NTRK)",
+     "tier": "low",
+     "aliases": [
+      "NTRK",
+      "TRK",
+      "TRKA",
+      "NTRK1",
+      "tropomyosin receptor kinase"
+     ]
+    },
+    {
+     "answer": "VAV1",
+     "tier": "low"
+    },
+    {
+     "answer": "NEK7",
+     "tier": "low"
+    },
+    {
+     "answer": "CK1 alpha",
+     "tier": "low",
+     "aliases": [
+      "CK1a",
+      "CSNK1A1",
+      "casein kinase 1 alpha"
+     ]
+    },
+    {
+     "answer": "IKZF2",
+     "tier": "low",
+     "aliases": [
+      "Helios"
+     ]
+    },
+    {
+     "answer": "WIZ",
+     "tier": "low"
+    },
+    {
+     "answer": "KAT2A/KAT2B",
+     "tier": "off",
+     "aliases": [
+      "KAT2A",
+      "KAT2B",
+      "GCN5",
+      "PCAF"
+     ]
+    },
+    {
+     "answer": "EZH2",
+     "tier": "off"
+    },
+    {
+     "answer": "HuR",
+     "tier": "off",
+     "aliases": [
+      "ELAVL1"
+     ]
+    },
+    {
+     "answer": "c-Myc",
+     "tier": "off",
+     "aliases": [
+      "MYC",
+      "cMyc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-16",
+   "text": "Name a company that had a PROTAC or molecular glue degrader in clinical trials by the end of 2025",
+   "difficulty": "medium",
+   "family": "degrader-companies",
+   "note": "Craig Crews of Yale, a co-author of the first PROTAC paper in 2001, founded Arvinas in 2013 to turn the idea into drugs.",
+   "sources": [
+    "ClinicalTrials.gov trial records (conditions, sponsors, start dates), https://clinicaltrials.gov/",
+    "PROTAC review with a clinical trial table, MedComm 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC12495453/",
+    "Protacs: chimeric molecules that target proteins to the Skp1-Cullin-F box complex (2001), PubMed 11438690, https://pubmed.ncbi.nlm.nih.gov/11438690/",
+    "General knowledge: the founding of Arvinas"
+   ],
+   "answers": [
+    {
+     "answer": "Arvinas",
+     "tier": "well"
+    },
+    {
+     "answer": "Bristol Myers Squibb",
+     "tier": "well",
+     "aliases": [
+      "BMS",
+      "Bristol-Myers Squibb",
+      "Bristol Myers"
+     ]
+    },
+    {
+     "answer": "Kymera Therapeutics",
+     "tier": "high",
+     "aliases": [
+      "Kymera"
+     ]
+    },
+    {
+     "answer": "C4 Therapeutics",
+     "tier": "high",
+     "aliases": [
+      "C4"
+     ]
+    },
+    {
+     "answer": "Pfizer",
+     "tier": "high"
+    },
+    {
+     "answer": "Nurix Therapeutics",
+     "tier": "high",
+     "aliases": [
+      "Nurix"
+     ]
+    },
+    {
+     "answer": "Novartis",
+     "tier": "mid"
+    },
+    {
+     "answer": "Celgene",
+     "tier": "mid"
+    },
+    {
+     "answer": "Monte Rosa Therapeutics",
+     "tier": "mid",
+     "aliases": [
+      "Monte Rosa"
+     ]
+    },
+    {
+     "answer": "Roche / Genentech",
+     "tier": "mid",
+     "aliases": [
+      "Genentech",
+      "Roche",
+      "Hoffmann-La Roche"
+     ]
+    },
+    {
+     "answer": "BeOne (BeiGene)",
+     "tier": "mid",
+     "aliases": [
+      "BeiGene",
+      "BeOne",
+      "BeOne Medicines"
+     ]
+    },
+    {
+     "answer": "Foghorn Therapeutics",
+     "tier": "mid",
+     "aliases": [
+      "Foghorn"
+     ]
+    },
+    {
+     "answer": "Sanofi",
+     "tier": "low"
+    },
+    {
+     "answer": "AbbVie",
+     "tier": "low"
+    },
+    {
+     "answer": "Astellas",
+     "tier": "low",
+     "aliases": [
+      "Astellas Pharma"
+     ]
+    },
+    {
+     "answer": "Prelude Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Prelude"
+     ]
+    },
+    {
+     "answer": "Biotheryx",
+     "tier": "low",
+     "aliases": [
+      "BioTheryx"
+     ]
+    },
+    {
+     "answer": "Eisai",
+     "tier": "low"
+    },
+    {
+     "answer": "Eli Lilly",
+     "tier": "low",
+     "aliases": [
+      "Lilly"
+     ]
+    },
+    {
+     "answer": "Captor Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Captor"
+     ]
+    },
+    {
+     "answer": "NiKang Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "NiKang"
+     ]
+    },
+    {
+     "answer": "Cullgen",
+     "tier": "low"
+    },
+    {
+     "answer": "Hengrui",
+     "tier": "low",
+     "aliases": [
+      "Jiangsu Hengrui",
+      "Hengrui Medicine",
+      "Suncadia"
+     ]
+    },
+    {
+     "answer": "Accutar Biotechnology",
+     "tier": "low",
+     "aliases": [
+      "Accutar"
+     ]
+    },
+    {
+     "answer": "Kintor Pharmaceutical",
+     "tier": "low",
+     "aliases": [
+      "Kintor"
+     ]
+    },
+    {
+     "answer": "Haisco",
+     "tier": "low",
+     "aliases": [
+      "Haisco Pharmaceutical"
+     ]
+    },
+    {
+     "answer": "Hinova Pharmaceuticals",
+     "tier": "low",
+     "aliases": [
+      "Hinova"
+     ]
+    },
+    {
+     "answer": "Dialectic Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Dialectic"
+     ]
+    },
+    {
+     "answer": "Plexium",
+     "tier": "low"
+    },
+    {
+     "answer": "Neomorph",
+     "tier": "low"
+    },
+    {
+     "answer": "SEED Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "SEED"
+     ]
+    },
+    {
+     "answer": "Degron Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Degron"
+     ]
+    },
+    {
+     "answer": "Ranok Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Ranok"
+     ]
+    },
+    {
+     "answer": "Orum Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "Orum"
+     ]
+    },
+    {
+     "answer": "Tanabe Pharma",
+     "tier": "low",
+     "aliases": [
+      "Mitsubishi Tanabe",
+      "Mitsubishi Tanabe Pharma"
+     ]
+    },
+    {
+     "answer": "Betta Pharmaceuticals",
+     "tier": "low",
+     "aliases": [
+      "Betta"
+     ]
+    },
+    {
+     "answer": "InnoCare",
+     "tier": "low",
+     "aliases": [
+      "InnoCare Pharma"
+     ]
+    },
+    {
+     "answer": "Salarius Pharmaceuticals",
+     "tier": "low",
+     "aliases": [
+      "Salarius"
+     ]
+    },
+    {
+     "answer": "Auron Therapeutics",
+     "tier": "off",
+     "aliases": [
+      "Auron"
+     ]
+    },
+    {
+     "answer": "Leadingtac",
+     "tier": "off",
+     "aliases": [
+      "Leadingtac Pharmaceutical"
+     ]
+    },
+    {
+     "answer": "PAQ Therapeutics",
+     "tier": "off",
+     "aliases": [
+      "PAQ"
+     ]
+    },
+    {
+     "answer": "AnHorn Medicines",
+     "tier": "off",
+     "aliases": [
+      "AnHorn"
+     ]
+    },
+    {
+     "answer": "Axter Therapeutics",
+     "tier": "off",
+     "aliases": [
+      "Axter"
+     ]
+    },
+    {
+     "answer": "Ubix Therapeutics",
+     "tier": "off",
+     "aliases": [
+      "Ubix"
+     ]
+    },
+    {
+     "answer": "Kangpu Biopharmaceuticals",
+     "tier": "off",
+     "aliases": [
+      "Kangpu"
+     ]
+    },
+    {
+     "answer": "Chia Tai Tianqing",
+     "tier": "off",
+     "aliases": [
+      "CTTQ",
+      "Sino Biopharmaceutical",
+      "Sino Biopharm"
+     ]
+    },
+    {
+     "answer": "Qilu Pharmaceutical",
+     "tier": "off",
+     "aliases": [
+      "Qilu"
+     ]
+    },
+    {
+     "answer": "Cynogen",
+     "tier": "off",
+     "aliases": [
+      "Chengdu Cynogen"
+     ]
+    }
+   ],
+   "reject": [
+    "Merck"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-17",
+   "text": "Name a functional group, ring or structural feature found in thalidomide, lenalidomide or pomalidomide",
+   "difficulty": "medium",
+   "family": "imid-structure",
+   "note": "The mirror-image forms of thalidomide swap in the body, so giving only one of them would not have made it safe.",
+   "sources": [
+    "General knowledge: the structures of thalidomide, lenalidomide and pomalidomide as taught in medicinal chemistry",
+    "PubChem compound records for thalidomide (CID 5426), https://pubchem.ncbi.nlm.nih.gov/compound/5426"
+   ],
+   "answers": [
+    {
+     "answer": "Glutarimide",
+     "tier": "well",
+     "aliases": [
+      "glutarimide ring",
+      "piperidine-2,6-dione",
+      "piperidinedione",
+      "2,6-dioxopiperidine"
+     ]
+    },
+    {
+     "answer": "Phthalimide",
+     "tier": "well",
+     "aliases": [
+      "phthalimide ring",
+      "isoindoline-1,3-dione",
+      "phthaloyl",
+      "isoindolinedione"
+     ]
+    },
+    {
+     "answer": "Imide",
+     "tier": "high",
+     "aliases": [
+      "cyclic imide",
+      "dicarboximide"
+     ]
+    },
+    {
+     "answer": "Amide",
+     "tier": "high",
+     "aliases": [
+      "amide bond",
+      "carboxamide"
+     ]
+    },
+    {
+     "answer": "Benzene ring",
+     "tier": "high",
+     "aliases": [
+      "benzene",
+      "phenyl",
+      "phenyl ring",
+      "aromatic ring",
+      "aryl",
+      "arene",
+      "aryl ring"
+     ]
+    },
+    {
+     "answer": "Carbonyl",
+     "tier": "high",
+     "aliases": [
+      "C=O",
+      "carbonyl group",
+      "carbonyls"
+     ]
+    },
+    {
+     "answer": "Stereocenter",
+     "tier": "high",
+     "aliases": [
+      "chiral center",
+      "chirality",
+      "chiral carbon",
+      "stereogenic center",
+      "asymmetric carbon",
+      "racemic center"
+     ]
+    },
+    {
+     "answer": "Aniline",
+     "tier": "mid",
+     "aliases": [
+      "aromatic amine",
+      "aryl amine",
+      "primary amine",
+      "amine",
+      "amino group",
+      "NH2",
+      "arylamine"
+     ]
+    },
+    {
+     "answer": "Lactam",
+     "tier": "mid",
+     "aliases": [
+      "gamma-lactam",
+      "cyclic amide"
+     ]
+    },
+    {
+     "answer": "Isoindolinone",
+     "tier": "mid",
+     "aliases": [
+      "isoindolin-1-one",
+      "isoindoline",
+      "isoindole"
+     ]
+    },
+    {
+     "answer": "N-H hydrogen bond donor",
+     "tier": "mid",
+     "aliases": [
+      "NH",
+      "imide NH",
+      "N-H",
+      "hydrogen bond donor"
+     ]
+    },
+    {
+     "answer": "Nitrogen heterocycle",
+     "tier": "mid",
+     "aliases": [
+      "heterocycle",
+      "N-heterocycle",
+      "nitrogen ring"
+     ]
+    },
+    {
+     "answer": "Six-membered ring",
+     "tier": "low",
+     "aliases": [
+      "6-membered ring",
+      "six membered ring",
+      "piperidine",
+      "piperidine ring"
+     ]
+    },
+    {
+     "answer": "Five-membered ring",
+     "tier": "low",
+     "aliases": [
+      "5-membered ring",
+      "five membered ring",
+      "pyrrolidine",
+      "pyrrolidine ring"
+     ]
+    },
+    {
+     "answer": "Fused bicycle",
+     "tier": "low",
+     "aliases": [
+      "fused ring",
+      "bicyclic ring",
+      "fused rings",
+      "bicycle",
+      "bicyclic"
+     ]
+    },
+    {
+     "answer": "Hydrogen bond acceptor",
+     "tier": "low",
+     "aliases": [
+      "H-bond acceptor",
+      "hydrogen bond acceptors"
+     ]
+    },
+    {
+     "answer": "Methylene",
+     "tier": "low",
+     "aliases": [
+      "CH2",
+      "methylene group"
+     ]
+    },
+    {
+     "answer": "Acidic alpha proton",
+     "tier": "off",
+     "aliases": [
+      "acidic proton",
+      "epimerizable carbon",
+      "alpha hydrogen",
+      "epimerizable center",
+      "alpha proton"
+     ]
+    },
+    {
+     "answer": "N-substituted ring nitrogen",
+     "tier": "off",
+     "aliases": [
+      "C-N bond",
+      "tertiary nitrogen",
+      "tertiary amide",
+      "N-alkyl group"
+     ]
+    },
+    {
+     "answer": "Ortho-disubstituted ring",
+     "tier": "off",
+     "aliases": [
+      "ortho substitution",
+      "1,2-disubstituted benzene",
+      "disubstituted benzene"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-18",
+   "text": "Name an experiment, control or assay used to show that a compound really degrades its target through the proteasome",
+   "difficulty": "medium",
+   "family": "degrader-validation",
+   "note": "A favorite control flips one stereocenter of the VHL ligand: the molecule still binds its target but cannot call the ligase.",
+   "sources": [
+    "Review of methods to identify and verify E3 ligases used by degraders, J Med Chem, https://pmc.ncbi.nlm.nih.gov/articles/PMC12912787/",
+    "General knowledge: standard degrader validation experiments"
+   ],
+   "answers": [
+    {
+     "answer": "Western blot",
+     "tier": "well",
+     "aliases": [
+      "immunoblot",
+      "western",
+      "western blotting",
+      "immunoblotting"
+     ]
+    },
+    {
+     "answer": "Proteasome inhibitor rescue (MG-132)",
+     "tier": "well",
+     "aliases": [
+      "MG132",
+      "proteasome inhibitor",
+      "bortezomib",
+      "MG-132 rescue",
+      "add MG132",
+      "carfilzomib",
+      "bortezomib rescue",
+      "proteasome inhibition"
+     ]
+    },
+    {
+     "answer": "E3 ligase knockout",
+     "tier": "high",
+     "aliases": [
+      "CRBN knockout",
+      "VHL knockout",
+      "knock out the E3",
+      "CRBN knockout cells",
+      "knock out cereblon",
+      "E3 knockdown",
+      "CRISPR knockout",
+      "CRISPR",
+      "knockout cells",
+      "siRNA of the E3"
+     ]
+    },
+    {
+     "answer": "Neddylation inhibitor (MLN4924)",
+     "tier": "high",
+     "aliases": [
+      "MLN4924",
+      "pevonedistat",
+      "neddylation inhibition",
+      "NAE inhibitor"
+     ]
+    },
+    {
+     "answer": "Inactive control compound",
+     "tier": "high",
+     "aliases": [
+      "negative control",
+      "inactive epimer",
+      "epimer",
+      "negative control PROTAC",
+      "N-methyl glutarimide",
+      "methylated control",
+      "stereoisomer control",
+      "non-binding E3 ligand",
+      "diastereomer"
+     ]
+    },
+    {
+     "answer": "Global proteomics",
+     "tier": "high",
+     "aliases": [
+      "mass spectrometry",
+      "proteomics",
+      "quantitative proteomics",
+      "TMT proteomics",
+      "mass spec",
+      "TMT",
+      "DIA"
+     ]
+    },
+    {
+     "answer": "Dose response",
+     "tier": "high",
+     "aliases": [
+      "dose-response curve",
+      "DC50 curve",
+      "dose titration",
+      "concentration curve",
+      "DC50"
+     ]
+    },
+    {
+     "answer": "Time course",
+     "tier": "mid",
+     "aliases": [
+      "time-course",
+      "kinetics",
+      "degradation kinetics"
+     ]
+    },
+    {
+     "answer": "Competition with free E3 ligand",
+     "tier": "mid",
+     "aliases": [
+      "excess thalidomide",
+      "competition assay",
+      "excess pomalidomide",
+      "excess VHL ligand",
+      "ligand competition",
+      "add free ligand",
+      "VH298",
+      "excess lenalidomide",
+      "competition"
+     ]
+    },
+    {
+     "answer": "qPCR of the mRNA",
+     "tier": "mid",
+     "aliases": [
+      "RT-qPCR",
+      "qPCR",
+      "mRNA level",
+      "RNA-seq",
+      "RT-PCR",
+      "check mRNA",
+      "mRNA levels"
+     ]
+    },
+    {
+     "answer": "HiBiT or NanoLuc reporter",
+     "tier": "mid",
+     "aliases": [
+      "HiBiT",
+      "NanoLuc",
+      "luciferase reporter",
+      "Nano-Glo",
+      "HiBiT assay",
+      "luciferase assay"
+     ]
+    },
+    {
+     "answer": "Ubiquitination assay",
+     "tier": "mid",
+     "aliases": [
+      "in-cell ubiquitination",
+      "in vitro ubiquitination",
+      "ubiquitin immunoprecipitation",
+      "ubiquitylation assay",
+      "TUBE pulldown",
+      "TUBE",
+      "ubiquitination",
+      "ubiquitin western"
+     ]
+    },
+    {
+     "answer": "Ternary complex assay",
+     "tier": "mid",
+     "aliases": [
+      "AlphaLISA",
+      "TR-FRET",
+      "ternary complex formation",
+      "AlphaScreen",
+      "HTRF",
+      "ternary complex",
+      "FRET"
+     ]
+    },
+    {
+     "answer": "Hook effect at high dose",
+     "tier": "low",
+     "aliases": [
+      "hook effect",
+      "bell-shaped curve"
+     ]
+    },
+    {
+     "answer": "Cycloheximide chase",
+     "tier": "low",
+     "aliases": [
+      "CHX chase",
+      "cycloheximide"
+     ]
+    },
+    {
+     "answer": "Washout experiment",
+     "tier": "low",
+     "aliases": [
+      "washout",
+      "recovery after washout"
+     ]
+    },
+    {
+     "answer": "NanoBRET",
+     "tier": "low",
+     "aliases": [
+      "BRET"
+     ]
+    },
+    {
+     "answer": "Fluorescent protein reporter",
+     "tier": "low",
+     "aliases": [
+      "GFP reporter",
+      "flow cytometry",
+      "FACS",
+      "GFP fusion",
+      "eGFP-mCherry reporter",
+      "fluorescent reporter",
+      "live-cell imaging",
+      "microscopy",
+      "immunofluorescence"
+     ]
+    },
+    {
+     "answer": "E1 inhibitor (TAK-243)",
+     "tier": "low",
+     "aliases": [
+      "TAK-243",
+      "MLN7243",
+      "E1 inhibitor",
+      "UBA1 inhibitor"
+     ]
+    },
+    {
+     "answer": "Rescue with a resistant target",
+     "tier": "low",
+     "aliases": [
+      "degradation-resistant mutant",
+      "degron mutant",
+      "target mutant",
+      "point mutant",
+      "lysine mutant",
+      "mutant rescue"
+     ]
+    },
+    {
+     "answer": "Surface plasmon resonance",
+     "tier": "low",
+     "aliases": [
+      "SPR",
+      "biolayer interferometry",
+      "BLI",
+      "ITC",
+      "isothermal titration calorimetry",
+      "binding assay"
+     ]
+    },
+    {
+     "answer": "Lysosome inhibitor control",
+     "tier": "off",
+     "aliases": [
+      "bafilomycin",
+      "chloroquine",
+      "bafilomycin A1",
+      "lysosome inhibitor",
+      "autophagy inhibitor",
+      "hydroxychloroquine"
+     ]
+    },
+    {
+     "answer": "K-GG ubiquitin remnant proteomics",
+     "tier": "off",
+     "aliases": [
+      "K-GG",
+      "diGly proteomics",
+      "ubiquitin remnant profiling",
+      "diGly",
+      "ubiquitinomics",
+      "di-gly"
+     ]
+    },
+    {
+     "answer": "Structure of the ternary complex",
+     "tier": "off",
+     "aliases": [
+      "crystal structure",
+      "cryo-EM",
+      "X-ray crystallography",
+      "cryo-EM structure",
+      "co-crystal structure"
+     ]
+    },
+    {
+     "answer": "Pulse-chase labeling",
+     "tier": "off",
+     "aliases": [
+      "pulse-chase",
+      "pulse chase",
+      "SILAC pulse"
+     ]
+    },
+    {
+     "answer": "Genome-wide CRISPR screen",
+     "tier": "off",
+     "aliases": [
+      "CRISPR screen",
+      "CRISPR resistance screen"
+     ]
+    },
+    {
+     "answer": "Co-immunoprecipitation",
+     "tier": "off",
+     "aliases": [
+      "co-IP",
+      "pulldown",
+      "pull-down",
+      "immunoprecipitation"
+     ]
+    },
+    {
+     "answer": "Size exclusion chromatography",
+     "tier": "off",
+     "aliases": [
+      "SEC",
+      "analytical ultracentrifugation",
+      "native mass spectrometry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-19",
+   "text": "Name a human disease or syndrome that UniProt links to variants in a ubiquitin-system or proteasome gene",
+   "difficulty": "medium",
+   "family": "ubiquitin-diseases",
+   "note": "VEXAS syndrome, named in 2020, comes from acquired mutations in UBA1, the main enzyme that switches ubiquitin on.",
+   "sources": [
+    "UniProt disease annotations for about 150 human ubiquitin-system genes, https://www.uniprot.org/",
+    "E3 ubiquitin ligases in neurodevelopmental disorders (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC13605030/"
+   ],
+   "answers": [
+    {
+     "answer": "Parkinson's disease",
+     "tier": "well",
+     "aliases": [
+      "Parkinson disease",
+      "Parkinson's",
+      "Parkinsons",
+      "PD",
+      "early-onset Parkinson's"
+     ]
+    },
+    {
+     "answer": "Von Hippel-Lindau disease",
+     "tier": "well",
+     "aliases": [
+      "VHL disease",
+      "VHL",
+      "VHL syndrome",
+      "von Hippel Lindau syndrome"
+     ]
+    },
+    {
+     "answer": "Angelman syndrome",
+     "tier": "high",
+     "aliases": [
+      "Angelman"
+     ]
+    },
+    {
+     "answer": "Breast cancer",
+     "tier": "high",
+     "aliases": [
+      "hereditary breast cancer",
+      "hereditary breast and ovarian cancer",
+      "BRCA1 cancer",
+      "HBOC"
+     ]
+    },
+    {
+     "answer": "Amyotrophic lateral sclerosis",
+     "tier": "high",
+     "aliases": [
+      "ALS",
+      "Lou Gehrig's disease",
+      "motor neuron disease"
+     ]
+    },
+    {
+     "answer": "Fanconi anemia",
+     "tier": "mid",
+     "aliases": [
+      "Fanconi anaemia",
+      "Fanconi"
+     ]
+    },
+    {
+     "answer": "VEXAS syndrome",
+     "tier": "mid",
+     "aliases": [
+      "VEXAS"
+     ]
+    },
+    {
+     "answer": "Ovarian cancer",
+     "tier": "mid",
+     "aliases": [
+      "hereditary ovarian cancer"
+     ]
+    },
+    {
+     "answer": "Spinocerebellar ataxia type 3",
+     "tier": "mid",
+     "aliases": [
+      "Machado-Joseph disease",
+      "SCA3",
+      "spinocerebellar ataxia",
+      "ataxia",
+      "MJD",
+      "spinocerebellar ataxia 3"
+     ]
+    },
+    {
+     "answer": "Kidney cancer",
+     "tier": "mid",
+     "aliases": [
+      "renal cell carcinoma",
+      "clear cell renal cell carcinoma",
+      "RCC",
+      "ccRCC"
+     ]
+    },
+    {
+     "answer": "Intellectual disability",
+     "tier": "mid",
+     "aliases": [
+      "X-linked intellectual disability",
+      "intellectual developmental disorder",
+      "neurodevelopmental disorder",
+      "mental retardation"
+     ]
+    },
+    {
+     "answer": "Frontotemporal dementia",
+     "tier": "mid",
+     "aliases": [
+      "FTD",
+      "dementia"
+     ]
+    },
+    {
+     "answer": "Mesothelioma",
+     "tier": "mid",
+     "aliases": [
+      "malignant mesothelioma"
+     ]
+    },
+    {
+     "answer": "Uveal melanoma",
+     "tier": "mid",
+     "aliases": [
+      "eye melanoma",
+      "ocular melanoma",
+      "BAP1 tumor predisposition syndrome",
+      "melanoma"
+     ]
+    },
+    {
+     "answer": "Autism",
+     "tier": "low",
+     "aliases": [
+      "autism spectrum disorder",
+      "ASD"
+     ]
+    },
+    {
+     "answer": "CYLD cutaneous syndrome",
+     "tier": "low",
+     "aliases": [
+      "cylindromatosis",
+      "Brooke-Spiegler syndrome",
+      "turban tumor syndrome",
+      "cylindroma",
+      "CYLD"
+     ]
+    },
+    {
+     "answer": "Xeroderma pigmentosum",
+     "tier": "low",
+     "aliases": [
+      "XP",
+      "xeroderma pigmentosum group E"
+     ]
+    },
+    {
+     "answer": "Cockayne syndrome",
+     "tier": "low",
+     "aliases": [
+      "Cockayne"
+     ]
+    },
+    {
+     "answer": "Spinal muscular atrophy, X-linked",
+     "tier": "low",
+     "aliases": [
+      "spinal muscular atrophy",
+      "SMA",
+      "XL-SMA"
+     ]
+    },
+    {
+     "answer": "Noonan syndrome",
+     "tier": "low",
+     "aliases": [
+      "Noonan"
+     ]
+    },
+    {
+     "answer": "3-M syndrome",
+     "tier": "low",
+     "aliases": [
+      "3M syndrome",
+      "three M syndrome"
+     ]
+    },
+    {
+     "answer": "Gordon hypertension syndrome",
+     "tier": "low",
+     "aliases": [
+      "pseudohypoaldosteronism type 2",
+      "Gordon syndrome",
+      "PHAII",
+      "familial hyperkalemic hypertension",
+      "pseudohypoaldosteronism"
+     ]
+    },
+    {
+     "answer": "Lafora disease",
+     "tier": "low",
+     "aliases": [
+      "Lafora",
+      "Lafora epilepsy",
+      "myoclonic epilepsy of Lafora"
+     ]
+    },
+    {
+     "answer": "CANDLE syndrome / PRAAS",
+     "tier": "low",
+     "aliases": [
+      "CANDLE",
+      "PRAAS",
+      "proteasome-associated autoinflammatory syndrome",
+      "Nakajo-Nishimura syndrome"
+     ]
+    },
+    {
+     "answer": "Spastic paraplegia",
+     "tier": "low",
+     "aliases": [
+      "hereditary spastic paraplegia",
+      "HSP"
+     ]
+    },
+    {
+     "answer": "Schwannomatosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Pancreatic cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Dystonia",
+     "tier": "low",
+     "aliases": [
+      "myoclonic dystonia"
+     ]
+    },
+    {
+     "answer": "Leukodystrophy",
+     "tier": "low",
+     "aliases": [
+      "hypomyelinating leukodystrophy"
+     ]
+    },
+    {
+     "answer": "Leber congenital amaurosis",
+     "tier": "low",
+     "aliases": [
+      "LCA"
+     ]
+    },
+    {
+     "answer": "Progressive familial intrahepatic cholestasis",
+     "tier": "low",
+     "aliases": [
+      "PFIC",
+      "cholestasis"
+     ]
+    },
+    {
+     "answer": "X-linked lymphoproliferative disease",
+     "tier": "low",
+     "aliases": [
+      "XLP",
+      "X-linked lymphoproliferative syndrome"
+     ]
+    },
+    {
+     "answer": "Primary immunodeficiency",
+     "tier": "low",
+     "aliases": [
+      "immunodeficiency"
+     ]
+    },
+    {
+     "answer": "Epidermolysis bullosa simplex",
+     "tier": "low",
+     "aliases": [
+      "epidermolysis bullosa",
+      "EB"
+     ]
+    },
+    {
+     "answer": "Familial erythrocytosis",
+     "tier": "low",
+     "aliases": [
+      "erythrocytosis",
+      "Chuvash polycythemia",
+      "polycythemia"
+     ]
+    },
+    {
+     "answer": "Juvenile myelomonocytic leukemia",
+     "tier": "low",
+     "aliases": [
+      "JMML"
+     ]
+    },
+    {
+     "answer": "Aniridia",
+     "tier": "low"
+    },
+    {
+     "answer": "Pheochromocytoma",
+     "tier": "low",
+     "aliases": [
+      "phaeochromocytoma"
+     ]
+    },
+    {
+     "answer": "A20 haploinsufficiency (HA20)",
+     "tier": "low",
+     "aliases": [
+      "A20 haploinsufficiency",
+      "HA20",
+      "Behcet-like disease"
+     ]
+    },
+    {
+     "answer": "OTULIN-related autoinflammatory syndrome",
+     "tier": "low",
+     "aliases": [
+      "ORAS",
+      "otulipenia"
+     ]
+    },
+    {
+     "answer": "Paget disease of bone",
+     "tier": "low",
+     "aliases": [
+      "Paget's disease",
+      "Paget disease"
+     ]
+    },
+    {
+     "answer": "Limb-girdle muscular dystrophy",
+     "tier": "low",
+     "aliases": [
+      "muscular dystrophy",
+      "LGMD"
+     ]
+    },
+    {
+     "answer": "Cushing's disease",
+     "tier": "low",
+     "aliases": [
+      "ACTH-secreting pituitary adenoma",
+      "pituitary adenoma",
+      "Cushing disease"
+     ]
+    },
+    {
+     "answer": "Retinitis pigmentosa",
+     "tier": "low"
+    },
+    {
+     "answer": "Charcot-Marie-Tooth disease",
+     "tier": "low",
+     "aliases": [
+      "CMT",
+      "Charcot Marie Tooth"
+     ]
+    },
+    {
+     "answer": "Epilepsy",
+     "tier": "low",
+     "aliases": [
+      "progressive myoclonic epilepsy",
+      "epileptic encephalopathy"
+     ]
+    },
+    {
+     "answer": "Moyamoya disease",
+     "tier": "low",
+     "aliases": [
+      "moyamoya"
+     ]
+    },
+    {
+     "answer": "Giant axonal neuropathy",
+     "tier": "low",
+     "aliases": [
+      "GAN"
+     ]
+    },
+    {
+     "answer": "Nemaline myopathy",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypertrophic cardiomyopathy",
+     "tier": "low",
+     "aliases": [
+      "cardiomyopathy"
+     ]
+    },
+    {
+     "answer": "Inclusion body myopathy with Paget disease",
+     "tier": "low",
+     "aliases": [
+      "inclusion body myopathy",
+      "multisystem proteinopathy",
+      "IBMPFD"
+     ]
+    },
+    {
+     "answer": "RIDDLE syndrome",
+     "tier": "off",
+     "aliases": [
+      "RIDDLE"
+     ]
+    },
+    {
+     "answer": "Johanson-Blizzard syndrome",
+     "tier": "off",
+     "aliases": [
+      "Johanson Blizzard"
+     ]
+    },
+    {
+     "answer": "Opitz syndrome",
+     "tier": "off",
+     "aliases": [
+      "Opitz G/BBB syndrome",
+      "Opitz GBBB syndrome"
+     ]
+    },
+    {
+     "answer": "Mulibrey nanism",
+     "tier": "off",
+     "aliases": [
+      "mulibrey"
+     ]
+    },
+    {
+     "answer": "Hao-Fountain syndrome",
+     "tier": "off",
+     "aliases": [
+      "Hao Fountain"
+     ]
+    },
+    {
+     "answer": "Central precocious puberty",
+     "tier": "off",
+     "aliases": [
+      "precocious puberty",
+      "early puberty"
+     ]
+    },
+    {
+     "answer": "Gordon Holmes syndrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Woodhouse-Sakati syndrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Bardet-Biedl syndrome",
+     "tier": "off",
+     "aliases": [
+      "Bardet Biedl"
+     ]
+    },
+    {
+     "answer": "Zellweger spectrum disorder",
+     "tier": "off",
+     "aliases": [
+      "Zellweger syndrome",
+      "peroxisome biogenesis disorder"
+     ]
+    },
+    {
+     "answer": "Kaufman oculocerebrofacial syndrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Rothmund-Thomson syndrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Nabais Sa-de Vries syndrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Stankiewicz-Isidor syndrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Glaucoma",
+     "tier": "off"
+    },
+    {
+     "answer": "Serrated polyposis syndrome",
+     "tier": "off",
+     "aliases": [
+      "sessile serrated polyposis cancer syndrome",
+      "serrated polyposis"
+     ]
+    },
+    {
+     "answer": "Polyglucosan body myopathy",
+     "tier": "off"
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-20",
+   "text": "Name a virus (animal or plant) whose own protein hijacks, copies, blocks or reverses the host's ubiquitin system",
+   "difficulty": "medium",
+   "family": "viral-hijackers",
+   "note": "Human papillomavirus was running its own targeted degradation long before chemists: its E6 protein hands p53 to a host ligase.",
+   "sources": [
+    "Structure of the E6/E6AP/p53 complex (2016), PubMed 26789255, https://pubmed.ncbi.nlm.nih.gov/26789255/",
+    "HIV-1 antagonism of APOBEC3G via a Cullin E3 ligase (2023), PubMed 36598981, https://pubmed.ncbi.nlm.nih.gov/36598981/",
+    "Hepatitis B virus X protein and the Smc5/6 complex (2016), PubMed 26983541, https://pubmed.ncbi.nlm.nih.gov/26983541/",
+    "Simian virus 5 V protein links DDB1 to STAT2 (2005), PubMed 16227264, https://pubmed.ncbi.nlm.nih.gov/16227264/",
+    "Rotavirus NSP1 hijacks a Cullin-3-Rbx1 complex (2016), PubMed 27706223, https://pubmed.ncbi.nlm.nih.gov/27706223/",
+    "RSV NS1 degrades STAT2 using an Elongin-Cullin ligase (2007), PubMed 17251292, https://pubmed.ncbi.nlm.nih.gov/17251292/",
+    "Dengue virus co-opts UBR4 to degrade STAT2 (2013), PubMed 23555265, https://pubmed.ncbi.nlm.nih.gov/23555265/",
+    "The role of the host ubiquitin system in promoting replication of emergent viruses, Viruses 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC7996891/",
+    "Orthopoxviruses and the cellular ubiquitin-ligase system (2010), PubMed 20703935, https://pubmed.ncbi.nlm.nih.gov/20703935/",
+    "PubMed searches for each virus, https://pubmed.ncbi.nlm.nih.gov/"
+   ],
+   "answers": [
+    {
+     "answer": "HIV",
+     "tier": "well",
+     "aliases": [
+      "HIV-1",
+      "human immunodeficiency virus",
+      "AIDS virus",
+      "HIV-2"
+     ]
+    },
+    {
+     "answer": "Human papillomavirus",
+     "tier": "well",
+     "aliases": [
+      "HPV",
+      "papillomavirus",
+      "HPV16",
+      "HPV-16",
+      "HPV18"
+     ]
+    },
+    {
+     "answer": "SARS-CoV-2",
+     "tier": "high",
+     "aliases": [
+      "COVID-19 virus",
+      "coronavirus",
+      "COVID",
+      "COVID-19",
+      "SARS-CoV2",
+      "SARS2"
+     ]
+    },
+    {
+     "answer": "Herpes simplex virus",
+     "tier": "high",
+     "aliases": [
+      "HSV",
+      "HSV-1",
+      "herpesvirus",
+      "herpes",
+      "herpes simplex",
+      "HSV1",
+      "HSV-2"
+     ]
+    },
+    {
+     "answer": "Adenovirus",
+     "tier": "high",
+     "aliases": [
+      "adenoviruses"
+     ]
+    },
+    {
+     "answer": "Epstein-Barr virus",
+     "tier": "high",
+     "aliases": [
+      "EBV",
+      "Epstein Barr",
+      "HHV-4"
+     ]
+    },
+    {
+     "answer": "Hepatitis B virus",
+     "tier": "high",
+     "aliases": [
+      "HBV",
+      "hepatitis B"
+     ]
+    },
+    {
+     "answer": "Influenza A virus",
+     "tier": "high",
+     "aliases": [
+      "influenza",
+      "flu",
+      "influenza virus",
+      "flu virus",
+      "IAV"
+     ]
+    },
+    {
+     "answer": "Cytomegalovirus",
+     "tier": "mid",
+     "aliases": [
+      "CMV",
+      "HCMV",
+      "human cytomegalovirus",
+      "HHV-5"
+     ]
+    },
+    {
+     "answer": "Kaposi's sarcoma herpesvirus",
+     "tier": "mid",
+     "aliases": [
+      "KSHV",
+      "HHV-8",
+      "Kaposi sarcoma-associated herpesvirus",
+      "HHV8"
+     ]
+    },
+    {
+     "answer": "Ebola virus",
+     "tier": "mid",
+     "aliases": [
+      "Ebola"
+     ]
+    },
+    {
+     "answer": "SARS-CoV",
+     "tier": "mid",
+     "aliases": [
+      "SARS",
+      "SARS coronavirus",
+      "SARS-CoV-1"
+     ]
+    },
+    {
+     "answer": "Zika virus",
+     "tier": "mid",
+     "aliases": [
+      "Zika"
+     ]
+    },
+    {
+     "answer": "Dengue virus",
+     "tier": "mid",
+     "aliases": [
+      "dengue"
+     ]
+    },
+    {
+     "answer": "SIV",
+     "tier": "mid",
+     "aliases": [
+      "simian immunodeficiency virus"
+     ]
+    },
+    {
+     "answer": "Respiratory syncytial virus",
+     "tier": "mid",
+     "aliases": [
+      "RSV"
+     ]
+    },
+    {
+     "answer": "MERS-CoV",
+     "tier": "low",
+     "aliases": [
+      "MERS",
+      "MERS coronavirus"
+     ]
+    },
+    {
+     "answer": "Rotavirus",
+     "tier": "low"
+    },
+    {
+     "answer": "Vaccinia virus",
+     "tier": "low",
+     "aliases": [
+      "vaccinia",
+      "poxvirus",
+      "smallpox vaccine virus"
+     ]
+    },
+    {
+     "answer": "Mumps virus",
+     "tier": "low",
+     "aliases": [
+      "mumps"
+     ]
+    },
+    {
+     "answer": "Parainfluenza virus 5",
+     "tier": "low",
+     "aliases": [
+      "PIV5",
+      "simian virus 5",
+      "SV5",
+      "parainfluenza virus",
+      "paramyxovirus"
+     ]
+    },
+    {
+     "answer": "Varicella-zoster virus",
+     "tier": "low",
+     "aliases": [
+      "VZV",
+      "chickenpox virus",
+      "chickenpox",
+      "shingles virus",
+      "HHV-3"
+     ]
+    },
+    {
+     "answer": "HTLV-1",
+     "tier": "low",
+     "aliases": [
+      "human T-cell leukemia virus",
+      "HTLV",
+      "human T-lymphotropic virus"
+     ]
+    },
+    {
+     "answer": "Cowpox virus",
+     "tier": "low",
+     "aliases": [
+      "cowpox"
+     ]
+    },
+    {
+     "answer": "Rift Valley fever virus",
+     "tier": "low",
+     "aliases": [
+      "Rift Valley fever",
+      "RVFV",
+      "bunyavirus"
+     ]
+    },
+    {
+     "answer": "Myxoma virus",
+     "tier": "low",
+     "aliases": [
+      "myxoma"
+     ]
+    },
+    {
+     "answer": "Foot-and-mouth disease virus",
+     "tier": "low",
+     "aliases": [
+      "FMDV",
+      "foot and mouth disease virus"
+     ]
+    },
+    {
+     "answer": "Chikungunya virus",
+     "tier": "low",
+     "aliases": [
+      "chikungunya",
+      "alphavirus"
+     ]
+    },
+    {
+     "answer": "African swine fever virus",
+     "tier": "low",
+     "aliases": [
+      "ASFV",
+      "African swine fever"
+     ]
+    },
+    {
+     "answer": "Classical swine fever virus",
+     "tier": "low",
+     "aliases": [
+      "CSFV",
+      "pestivirus",
+      "bovine viral diarrhea virus",
+      "BVDV",
+      "hog cholera virus"
+     ]
+    },
+    {
+     "answer": "Newcastle disease virus",
+     "tier": "low",
+     "aliases": [
+      "NDV"
+     ]
+    },
+    {
+     "answer": "Marburg virus",
+     "tier": "low",
+     "aliases": [
+      "Marburg"
+     ]
+    },
+    {
+     "answer": "Hepatitis C virus",
+     "tier": "low",
+     "aliases": [
+      "HCV",
+      "hepatitis C"
+     ]
+    },
+    {
+     "answer": "Smallpox virus",
+     "tier": "low",
+     "aliases": [
+      "variola",
+      "smallpox",
+      "variola virus"
+     ]
+    },
+    {
+     "answer": "Mpox virus",
+     "tier": "low",
+     "aliases": [
+      "monkeypox",
+      "mpox",
+      "monkeypox virus"
+     ]
+    },
+    {
+     "answer": "Crimean-Congo hemorrhagic fever virus",
+     "tier": "off",
+     "aliases": [
+      "CCHFV",
+      "Crimean-Congo",
+      "nairovirus"
+     ]
+    },
+    {
+     "answer": "Polerovirus",
+     "tier": "off",
+     "aliases": [
+      "beet western yellows virus",
+      "turnip yellows virus",
+      "cucurbit aphid-borne yellows virus"
+     ]
+    },
+    {
+     "answer": "Turnip yellow mosaic virus",
+     "tier": "off",
+     "aliases": [
+      "TYMV"
+     ]
+    },
+    {
+     "answer": "Arterivirus",
+     "tier": "off",
+     "aliases": [
+      "equine arteritis virus",
+      "PRRSV",
+      "EAV"
+     ]
+    },
+    {
+     "answer": "Geminivirus",
+     "tier": "off",
+     "aliases": [
+      "tomato yellow leaf curl virus",
+      "beet curly top virus"
+     ]
+    },
+    {
+     "answer": "Murine gammaherpesvirus 68",
+     "tier": "off",
+     "aliases": [
+      "MHV68",
+      "MHV-68"
+     ]
+    },
+    {
+     "answer": "Simian virus 40",
+     "tier": "off",
+     "aliases": [
+      "SV40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-21",
+   "text": "Name an amino acid that marks a protein for destruction when it sits at the N-terminus, by the classic N-end rule (Arg/N-degron)",
+   "difficulty": "medium",
+   "family": "n-degron",
+   "note": "In plants and animals, oxygen can oxidize an N-terminal cysteine and so mark its protein for destruction: a built-in oxygen sensor.",
+   "sources": [
+    "Varshavsky, N-degron pathways, PNAS 2024, PubMed 39264755, https://pubmed.ncbi.nlm.nih.gov/39264755/",
+    "Full text of the same review, https://pmc.ncbi.nlm.nih.gov/articles/PMC11441550/"
+   ],
+   "answers": [
+    {
+     "answer": "Arginine",
+     "tier": "well",
+     "aliases": [
+      "Arg",
+      "R"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "high",
+     "aliases": [
+      "Lys",
+      "K"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "high",
+     "aliases": [
+      "Leu",
+      "L"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "high",
+     "aliases": [
+      "Phe",
+      "F"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "mid",
+     "aliases": [
+      "His",
+      "H"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "mid",
+     "aliases": [
+      "Trp",
+      "W"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "mid",
+     "aliases": [
+      "Tyr",
+      "Y"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "mid",
+     "aliases": [
+      "Ile",
+      "I"
+     ]
+    },
+    {
+     "answer": "Aspartate",
+     "tier": "low",
+     "aliases": [
+      "Asp",
+      "D",
+      "aspartic acid"
+     ]
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "low",
+     "aliases": [
+      "Glu",
+      "E",
+      "glutamic acid"
+     ]
+    },
+    {
+     "answer": "Cysteine",
+     "tier": "low",
+     "aliases": [
+      "Cys",
+      "C"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "off",
+     "aliases": [
+      "Asn",
+      "N"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "off",
+     "aliases": [
+      "Gln",
+      "Q"
+     ]
+    },
+    {
+     "answer": "Methionine (before a bulky hydrophobic residue)",
+     "tier": "off",
+     "aliases": [
+      "methionine",
+      "Met",
+      "M"
+     ]
+    }
+   ],
+   "reject": [
+    "valine",
+    "glycine",
+    "proline",
+    "alanine",
+    "serine",
+    "threonine"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-22",
+   "text": "Name a human HECT-type E3 ubiquitin ligase, the family named after E6AP's C-terminal domain",
+   "difficulty": "hard",
+   "family": "hect-ligases",
+   "note": "HECT ligases carry ubiquitin on their own cysteine before passing it on; most RING ligases only introduce the E2 to the target.",
+   "sources": [
+    "UniProt reviewed human proteins with a HECT domain (28 entries), https://www.uniprot.org/uniprotkb?query=organism_id:9606+AND+reviewed:true+AND+ft_domain:HECT"
+   ],
+   "answers": [
+    {
+     "answer": "E6AP (UBE3A)",
+     "tier": "well",
+     "aliases": [
+      "UBE3A",
+      "E6AP",
+      "E6-AP",
+      "E6 associated protein"
+     ]
+    },
+    {
+     "answer": "NEDD4",
+     "tier": "high",
+     "aliases": [
+      "NEDD4-1"
+     ]
+    },
+    {
+     "answer": "HUWE1",
+     "tier": "high",
+     "aliases": [
+      "MULE",
+      "ARF-BP1",
+      "LASU1",
+      "UREB1"
+     ]
+    },
+    {
+     "answer": "SMURF1",
+     "tier": "mid"
+    },
+    {
+     "answer": "SMURF2",
+     "tier": "mid"
+    },
+    {
+     "answer": "ITCH",
+     "tier": "mid",
+     "aliases": [
+      "AIP4",
+      "Itchy"
+     ]
+    },
+    {
+     "answer": "NEDD4L",
+     "tier": "mid",
+     "aliases": [
+      "NEDD4-2",
+      "NEDD4.2"
+     ]
+    },
+    {
+     "answer": "WWP1",
+     "tier": "mid",
+     "aliases": [
+      "TIUL1"
+     ]
+    },
+    {
+     "answer": "WWP2",
+     "tier": "low",
+     "aliases": [
+      "AIP2"
+     ]
+    },
+    {
+     "answer": "HERC1",
+     "tier": "low",
+     "aliases": [
+      "p532"
+     ]
+    },
+    {
+     "answer": "HERC2",
+     "tier": "low"
+    },
+    {
+     "answer": "UBR5",
+     "tier": "low",
+     "aliases": [
+      "EDD",
+      "EDD1",
+      "HYD"
+     ]
+    },
+    {
+     "answer": "TRIP12",
+     "tier": "low",
+     "aliases": [
+      "ULF"
+     ]
+    },
+    {
+     "answer": "UBE3C",
+     "tier": "low",
+     "aliases": [
+      "KIAA10",
+      "RAUL"
+     ]
+    },
+    {
+     "answer": "UBE3B",
+     "tier": "low"
+    },
+    {
+     "answer": "HECTD1",
+     "tier": "low",
+     "aliases": [
+      "EULIR"
+     ]
+    },
+    {
+     "answer": "HACE1",
+     "tier": "low"
+    },
+    {
+     "answer": "HERC5",
+     "tier": "low",
+     "aliases": [
+      "CEB1"
+     ]
+    },
+    {
+     "answer": "HECW1",
+     "tier": "low",
+     "aliases": [
+      "NEDL1"
+     ]
+    },
+    {
+     "answer": "HECW2",
+     "tier": "low",
+     "aliases": [
+      "NEDL2"
+     ]
+    },
+    {
+     "answer": "HERC3",
+     "tier": "low"
+    },
+    {
+     "answer": "HERC4",
+     "tier": "low"
+    },
+    {
+     "answer": "HECTD3",
+     "tier": "off"
+    },
+    {
+     "answer": "HECTD2",
+     "tier": "off"
+    },
+    {
+     "answer": "HECTD4",
+     "tier": "off"
+    },
+    {
+     "answer": "HERC6",
+     "tier": "off"
+    },
+    {
+     "answer": "AREL1",
+     "tier": "off",
+     "aliases": [
+      "KIAA0317"
+     ]
+    },
+    {
+     "answer": "G2E3",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "MDM2",
+    "parkin",
+    "HOIP",
+    "cereblon"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-23",
+   "text": "Name a human deubiquitinase (DUB), an enzyme that takes ubiquitin off proteins or cuts ubiquitin chains",
+   "difficulty": "hard",
+   "family": "deubiquitinases",
+   "note": "Humans have about 100 deubiquitinases, and the largest family, the USPs, is numbered up past 50.",
+   "sources": [
+    "UniProt reviewed human proteins with EC 3.4.19.12 (101 entries), https://www.uniprot.org/uniprotkb?query=organism_id:9606+AND+reviewed:true+AND+ec:3.4.19.12",
+    "General knowledge: the JAMM-family DUBs BRCC36, AMSH, AMSH-LP and MYSM1"
+   ],
+   "answers": [
+    {
+     "answer": "USP7",
+     "tier": "well",
+     "aliases": [
+      "HAUSP"
+     ]
+    },
+    {
+     "answer": "UCHL1",
+     "tier": "high",
+     "aliases": [
+      "UCH-L1",
+      "PGP9.5",
+      "PGP 9.5",
+      "PARK5"
+     ]
+    },
+    {
+     "answer": "BAP1",
+     "tier": "high"
+    },
+    {
+     "answer": "RPN11 (PSMD14)",
+     "tier": "mid",
+     "aliases": [
+      "RPN11",
+      "PSMD14",
+      "POH1"
+     ]
+    },
+    {
+     "answer": "USP12",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP2",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP1",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP19",
+     "tier": "mid"
+    },
+    {
+     "answer": "A20 (TNFAIP3)",
+     "tier": "mid",
+     "aliases": [
+      "A20",
+      "TNFAIP3",
+      "TNF alpha-induced protein 3"
+     ]
+    },
+    {
+     "answer": "USP11",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP14",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP46",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP49",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP34",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP30",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP31",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP51",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP45",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP43",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP37",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP38",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP32",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP33",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP13",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP9X",
+     "tier": "mid",
+     "aliases": [
+      "FAM",
+      "USP9"
+     ]
+    },
+    {
+     "answer": "OTUB1",
+     "tier": "mid",
+     "aliases": [
+      "otubain 1",
+      "otubain-1"
+     ]
+    },
+    {
+     "answer": "USP47",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP28",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP26",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP44",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP42",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP29",
+     "tier": "mid"
+    },
+    {
+     "answer": "CYLD",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP40",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP35",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP21",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP24",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP20",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP15",
+     "tier": "mid"
+    },
+    {
+     "answer": "UCH37 (UCHL5)",
+     "tier": "mid",
+     "aliases": [
+      "UCH37",
+      "UCHL5",
+      "UCH-L5"
+     ]
+    },
+    {
+     "answer": "USP16",
+     "tier": "mid"
+    },
+    {
+     "answer": "USP3",
+     "tier": "mid"
+    },
+    {
+     "answer": "UCHL3",
+     "tier": "low",
+     "aliases": [
+      "UCH-L3"
+     ]
+    },
+    {
+     "answer": "USP6",
+     "tier": "low",
+     "aliases": [
+      "TRE17",
+      "TRE2"
+     ]
+    },
+    {
+     "answer": "USP8",
+     "tier": "low",
+     "aliases": [
+      "UBPY"
+     ]
+    },
+    {
+     "answer": "USP5",
+     "tier": "low",
+     "aliases": [
+      "isopeptidase T",
+      "IsoT"
+     ]
+    },
+    {
+     "answer": "Ataxin-3 (ATXN3)",
+     "tier": "low",
+     "aliases": [
+      "ataxin-3",
+      "ATXN3",
+      "ataxin 3"
+     ]
+    },
+    {
+     "answer": "OTUD4",
+     "tier": "low"
+    },
+    {
+     "answer": "USP4",
+     "tier": "low"
+    },
+    {
+     "answer": "USP10",
+     "tier": "low"
+    },
+    {
+     "answer": "USP39",
+     "tier": "low"
+    },
+    {
+     "answer": "OTUD3",
+     "tier": "low"
+    },
+    {
+     "answer": "Cezanne (OTUD7B)",
+     "tier": "low",
+     "aliases": [
+      "Cezanne",
+      "OTUD7B"
+     ]
+    },
+    {
+     "answer": "USP53",
+     "tier": "low"
+    },
+    {
+     "answer": "USP48",
+     "tier": "low"
+    },
+    {
+     "answer": "MINDY1",
+     "tier": "low"
+    },
+    {
+     "answer": "OTUD6B",
+     "tier": "low"
+    },
+    {
+     "answer": "OTULIN",
+     "tier": "low",
+     "aliases": [
+      "FAM105B",
+      "gumby"
+     ]
+    },
+    {
+     "answer": "OTUB2",
+     "tier": "low",
+     "aliases": [
+      "otubain 2",
+      "otubain-2"
+     ]
+    },
+    {
+     "answer": "OTUD5",
+     "tier": "low",
+     "aliases": [
+      "DUBA"
+     ]
+    },
+    {
+     "answer": "USP36",
+     "tier": "low"
+    },
+    {
+     "answer": "TRABID (ZRANB1)",
+     "tier": "low",
+     "aliases": [
+      "TRABID",
+      "ZRANB1"
+     ]
+    },
+    {
+     "answer": "USP25",
+     "tier": "low"
+    },
+    {
+     "answer": "USP18",
+     "tier": "low",
+     "aliases": [
+      "UBP43"
+     ]
+    },
+    {
+     "answer": "USP22",
+     "tier": "low"
+    },
+    {
+     "answer": "OTUD1",
+     "tier": "low"
+    },
+    {
+     "answer": "USP17 (DUB3)",
+     "tier": "low",
+     "aliases": [
+      "USP17",
+      "DUB3",
+      "USP17L2"
+     ]
+    },
+    {
+     "answer": "BRCC36 (BRCC3)",
+     "tier": "low",
+     "aliases": [
+      "BRCC36",
+      "BRCC3"
+     ]
+    },
+    {
+     "answer": "AMSH (STAMBP)",
+     "tier": "low",
+     "aliases": [
+      "AMSH",
+      "STAMBP"
+     ]
+    },
+    {
+     "answer": "MYSM1",
+     "tier": "low",
+     "aliases": [
+      "2A-DUB",
+      "KIAA1915"
+     ]
+    },
+    {
+     "answer": "USP27X",
+     "tier": "off"
+    },
+    {
+     "answer": "eIF3f",
+     "tier": "off",
+     "aliases": [
+      "EIF3F"
+     ]
+    },
+    {
+     "answer": "USP9Y",
+     "tier": "off"
+    },
+    {
+     "answer": "JOSD1",
+     "tier": "off"
+    },
+    {
+     "answer": "YOD1",
+     "tier": "off",
+     "aliases": [
+      "OTUD2",
+      "OTU1"
+     ]
+    },
+    {
+     "answer": "USP54",
+     "tier": "off"
+    },
+    {
+     "answer": "USP50",
+     "tier": "off"
+    },
+    {
+     "answer": "OTUD6A",
+     "tier": "off"
+    },
+    {
+     "answer": "MINDY2",
+     "tier": "off"
+    },
+    {
+     "answer": "JOSD2",
+     "tier": "off"
+    },
+    {
+     "answer": "OTUD7A",
+     "tier": "off",
+     "aliases": [
+      "Cezanne 2"
+     ]
+    },
+    {
+     "answer": "ZUP1",
+     "tier": "off",
+     "aliases": [
+      "ZUFSP"
+     ]
+    },
+    {
+     "answer": "VCPIP1",
+     "tier": "off",
+     "aliases": [
+      "VCIP135"
+     ]
+    },
+    {
+     "answer": "DESI2",
+     "tier": "off"
+    },
+    {
+     "answer": "ATXN3L",
+     "tier": "off"
+    },
+    {
+     "answer": "MINDY3",
+     "tier": "off"
+    },
+    {
+     "answer": "MINDY4",
+     "tier": "off"
+    },
+    {
+     "answer": "AMSH-LP (STAMBPL1)",
+     "tier": "off",
+     "aliases": [
+      "AMSH-LP",
+      "STAMBPL1",
+      "AMSHLP"
+     ]
+    }
+   ],
+   "reject": [
+    "SENP1",
+    "SENP8",
+    "CSN5",
+    "USPL1"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-24",
+   "text": "Name a protein that thalidomide-type drugs or other cereblon glues make cells destroy (a neosubstrate reported by the end of 2025)",
+   "difficulty": "hard",
+   "family": "cereblon-neosubstrates",
+   "note": "Loss of SALL4 and related proteins helps explain the birth defects: people born with SALL4 mutations have similar limb changes.",
+   "sources": [
+    "Lenalidomide causes selective degradation of IKZF1 and IKZF3 (2014), PubMed 24292625, https://pubmed.ncbi.nlm.nih.gov/24292625/",
+    "Thalidomide promotes degradation of SALL4, eLife 2018, https://pmc.ncbi.nlm.nih.gov/articles/PMC6156078/",
+    "C2H2 zinc-finger degrome targeted by thalidomide analogs, Science 2018, https://pmc.ncbi.nlm.nih.gov/articles/PMC6326779/",
+    "Unbiased mapping of cereblon neosubstrates, Nat Commun 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC12368047/",
+    "PLZF as a cereblon neosubstrate (2021), PubMed 33470442, https://pubmed.ncbi.nlm.nih.gov/33470442/",
+    "A molecular glue degrader of WIZ (2024), PubMed 38963839, https://pubmed.ncbi.nlm.nih.gov/38963839/",
+    "Mining the CRBN target space (2025), PubMed 40608931, https://pubmed.ncbi.nlm.nih.gov/40608931/",
+    "A cereblon-based glue degrader of NEK7 (2025), PubMed 40639372, https://pubmed.ncbi.nlm.nih.gov/40639372/",
+    "ARID2 is a pomalidomide-dependent substrate (2020), PubMed 32958952, https://pubmed.ncbi.nlm.nih.gov/32958952/"
+   ],
+   "answers": [
+    {
+     "answer": "Ikaros (IKZF1)",
+     "tier": "well",
+     "aliases": [
+      "IKZF1",
+      "Ikaros",
+      "IKZF1/3"
+     ]
+    },
+    {
+     "answer": "Aiolos (IKZF3)",
+     "tier": "well",
+     "aliases": [
+      "IKZF3",
+      "Aiolos"
+     ]
+    },
+    {
+     "answer": "CK1 alpha",
+     "tier": "high",
+     "aliases": [
+      "CK1a",
+      "CSNK1A1",
+      "casein kinase 1 alpha",
+      "CK1",
+      "casein kinase 1"
+     ]
+    },
+    {
+     "answer": "GSPT1",
+     "tier": "high",
+     "aliases": [
+      "eRF3a",
+      "eRF3"
+     ]
+    },
+    {
+     "answer": "SALL4",
+     "tier": "high"
+    },
+    {
+     "answer": "Helios (IKZF2)",
+     "tier": "mid",
+     "aliases": [
+      "IKZF2",
+      "Helios"
+     ]
+    },
+    {
+     "answer": "ZFP91",
+     "tier": "mid"
+    },
+    {
+     "answer": "PLZF (ZBTB16)",
+     "tier": "mid",
+     "aliases": [
+      "PLZF",
+      "ZBTB16"
+     ]
+    },
+    {
+     "answer": "VAV1",
+     "tier": "mid"
+    },
+    {
+     "answer": "NEK7",
+     "tier": "mid"
+    },
+    {
+     "answer": "WIZ",
+     "tier": "mid"
+    },
+    {
+     "answer": "p63 (TP63)",
+     "tier": "mid",
+     "aliases": [
+      "p63",
+      "TP63"
+     ]
+    },
+    {
+     "answer": "Eos (IKZF4)",
+     "tier": "low",
+     "aliases": [
+      "IKZF4",
+      "Eos"
+     ]
+    },
+    {
+     "answer": "ARID2",
+     "tier": "low"
+    },
+    {
+     "answer": "CDK2",
+     "tier": "low"
+    },
+    {
+     "answer": "WEE1",
+     "tier": "low"
+    },
+    {
+     "answer": "PLK1",
+     "tier": "low",
+     "aliases": [
+      "Polo-like kinase 1"
+     ]
+    },
+    {
+     "answer": "HuR (ELAVL1)",
+     "tier": "low",
+     "aliases": [
+      "HuR",
+      "ELAVL1"
+     ]
+    },
+    {
+     "answer": "ZNF692",
+     "tier": "low"
+    },
+    {
+     "answer": "ZMYM2",
+     "tier": "low"
+    },
+    {
+     "answer": "PDE6D",
+     "tier": "low",
+     "aliases": [
+      "PDE delta"
+     ]
+    },
+    {
+     "answer": "GSPT2",
+     "tier": "low",
+     "aliases": [
+      "eRF3b"
+     ]
+    },
+    {
+     "answer": "Cyclin E1",
+     "tier": "low",
+     "aliases": [
+      "CCNE1",
+      "cyclin E"
+     ]
+    },
+    {
+     "answer": "RNF166",
+     "tier": "low"
+    },
+    {
+     "answer": "ZNF276",
+     "tier": "low"
+    },
+    {
+     "answer": "MDM2",
+     "tier": "low",
+     "aliases": [
+      "HDM2"
+     ]
+    },
+    {
+     "answer": "FAM83F",
+     "tier": "low"
+    },
+    {
+     "answer": "CK1 epsilon",
+     "tier": "low",
+     "aliases": [
+      "CSNK1E",
+      "casein kinase 1 epsilon"
+     ]
+    },
+    {
+     "answer": "RAB28",
+     "tier": "off"
+    },
+    {
+     "answer": "DTWD1",
+     "tier": "off"
+    },
+    {
+     "answer": "KDM4B",
+     "tier": "off"
+    },
+    {
+     "answer": "G3BP2",
+     "tier": "off"
+    },
+    {
+     "answer": "ZNF653",
+     "tier": "off"
+    },
+    {
+     "answer": "ZNF827",
+     "tier": "off"
+    },
+    {
+     "answer": "ZBTB39",
+     "tier": "off"
+    },
+    {
+     "answer": "GZF1",
+     "tier": "off"
+    },
+    {
+     "answer": "Vinculin",
+     "tier": "off",
+     "aliases": [
+      "VCL"
+     ]
+    }
+   ],
+   "reject": [
+    "RBM39",
+    "cyclin K",
+    "MEIS2",
+    "cereblon"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-25",
+   "text": "Name a PROTAC or other protein degrader tested in people by the end of 2025, by code or name (thalidomide and kin count)",
+   "difficulty": "hard",
+   "family": "clinical-degraders",
+   "note": "Degrader names carry clues: PROTACs against the androgen receptor end in -lutamide, like the older prostate cancer drugs.",
+   "sources": [
+    "ClinicalTrials.gov trial records (conditions, sponsors, start dates), https://clinicaltrials.gov/",
+    "PROTAC review with a clinical trial table, MedComm 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC12495453/",
+    "Review with a table of clinical molecular glue degraders, https://pmc.ncbi.nlm.nih.gov/articles/PMC13220090/"
+   ],
+   "answers": [
+    {
+     "answer": "Thalidomide",
+     "tier": "well",
+     "aliases": [
+      "Thalomid"
+     ]
+    },
+    {
+     "answer": "Lenalidomide",
+     "tier": "well",
+     "aliases": [
+      "Revlimid"
+     ]
+    },
+    {
+     "answer": "Vepdegestrant",
+     "tier": "well",
+     "aliases": [
+      "ARV-471"
+     ]
+    },
+    {
+     "answer": "Pomalidomide",
+     "tier": "high",
+     "aliases": [
+      "Pomalyst"
+     ]
+    },
+    {
+     "answer": "Bavdegalutamide",
+     "tier": "high",
+     "aliases": [
+      "ARV-110"
+     ]
+    },
+    {
+     "answer": "Fulvestrant",
+     "tier": "high",
+     "aliases": [
+      "Faslodex"
+     ]
+    },
+    {
+     "answer": "KT-474",
+     "tier": "mid",
+     "aliases": [
+      "SAR444656"
+     ]
+    },
+    {
+     "answer": "Iberdomide",
+     "tier": "mid",
+     "aliases": [
+      "CC-220"
+     ]
+    },
+    {
+     "answer": "Mezigdomide",
+     "tier": "mid",
+     "aliases": [
+      "CC-92480"
+     ]
+    },
+    {
+     "answer": "Luxdegalutamide",
+     "tier": "mid",
+     "aliases": [
+      "ARV-766",
+      "JSB462"
+     ]
+    },
+    {
+     "answer": "BGB-16673",
+     "tier": "mid",
+     "aliases": [
+      "tacabrutideg",
+      "catadegbrutinib"
+     ]
+    },
+    {
+     "answer": "NX-5948",
+     "tier": "mid",
+     "aliases": [
+      "bexobrutideg"
+     ]
+    },
+    {
+     "answer": "NX-2127",
+     "tier": "mid",
+     "aliases": [
+      "zelebrudomide"
+     ]
+    },
+    {
+     "answer": "KT-621",
+     "tier": "mid"
+    },
+    {
+     "answer": "ARV-102",
+     "tier": "mid"
+    },
+    {
+     "answer": "CC-90009",
+     "tier": "low",
+     "aliases": [
+      "eragidomide"
+     ]
+    },
+    {
+     "answer": "Cemsidomide",
+     "tier": "low",
+     "aliases": [
+      "CFT7455"
+     ]
+    },
+    {
+     "answer": "Golcadomide",
+     "tier": "low",
+     "aliases": [
+      "CC-99282",
+      "BMS-986369"
+     ]
+    },
+    {
+     "answer": "Avadomide",
+     "tier": "low",
+     "aliases": [
+      "CC-122"
+     ]
+    },
+    {
+     "answer": "BMS-986365",
+     "tier": "low",
+     "aliases": [
+      "CC-94676",
+      "gridegalutamide"
+     ]
+    },
+    {
+     "answer": "Indisulam",
+     "tier": "low",
+     "aliases": [
+      "E7070"
+     ]
+    },
+    {
+     "answer": "E7820",
+     "tier": "low"
+    },
+    {
+     "answer": "Elacestrant",
+     "tier": "low",
+     "aliases": [
+      "Orserdu"
+     ]
+    },
+    {
+     "answer": "DT2216",
+     "tier": "low"
+    },
+    {
+     "answer": "KT-333",
+     "tier": "low"
+    },
+    {
+     "answer": "KT-413",
+     "tier": "low"
+    },
+    {
+     "answer": "KT-253",
+     "tier": "low"
+    },
+    {
+     "answer": "ASP3082",
+     "tier": "low",
+     "aliases": [
+      "setidegrasib"
+     ]
+    },
+    {
+     "answer": "ARV-393",
+     "tier": "low"
+    },
+    {
+     "answer": "ARV-806",
+     "tier": "low"
+    },
+    {
+     "answer": "CFT8634",
+     "tier": "low"
+    },
+    {
+     "answer": "FHD-609",
+     "tier": "low"
+    },
+    {
+     "answer": "CFT1946",
+     "tier": "low"
+    },
+    {
+     "answer": "MRT-2359",
+     "tier": "low"
+    },
+    {
+     "answer": "MRT-6160",
+     "tier": "low"
+    },
+    {
+     "answer": "MRT-8102",
+     "tier": "low"
+    },
+    {
+     "answer": "PRT3789",
+     "tier": "low"
+    },
+    {
+     "answer": "PRT7732",
+     "tier": "low"
+    },
+    {
+     "answer": "BMS-986458",
+     "tier": "low"
+    },
+    {
+     "answer": "BMS-986470",
+     "tier": "low"
+    },
+    {
+     "answer": "Tasisulam",
+     "tier": "low",
+     "aliases": [
+      "LY573636"
+     ]
+    },
+    {
+     "answer": "GT20029",
+     "tier": "low"
+    },
+    {
+     "answer": "DKY709",
+     "tier": "low"
+    },
+    {
+     "answer": "Imlunestrant",
+     "tier": "low",
+     "aliases": [
+      "Inluriyo"
+     ]
+    },
+    {
+     "answer": "Camizestrant",
+     "tier": "low",
+     "aliases": [
+      "AZD9833"
+     ]
+    },
+    {
+     "answer": "Giredestrant",
+     "tier": "low"
+    },
+    {
+     "answer": "Amcenestrant",
+     "tier": "low",
+     "aliases": [
+      "SAR439859"
+     ]
+    },
+    {
+     "answer": "SP-3164",
+     "tier": "low"
+    },
+    {
+     "answer": "ICP-490",
+     "tier": "low"
+    },
+    {
+     "answer": "CT-01",
+     "tier": "low"
+    },
+    {
+     "answer": "AH-001",
+     "tier": "low"
+    },
+    {
+     "answer": "BTX-9341",
+     "tier": "low"
+    },
+    {
+     "answer": "BGB-45035",
+     "tier": "low"
+    },
+    {
+     "answer": "CFT8919",
+     "tier": "off"
+    },
+    {
+     "answer": "HSK29116",
+     "tier": "off"
+    },
+    {
+     "answer": "HP518",
+     "tier": "off"
+    },
+    {
+     "answer": "HRS-5041",
+     "tier": "off"
+    },
+    {
+     "answer": "HRS-1358",
+     "tier": "off"
+    },
+    {
+     "answer": "ASP4396",
+     "tier": "off"
+    },
+    {
+     "answer": "AC682",
+     "tier": "off"
+    },
+    {
+     "answer": "AC176",
+     "tier": "off"
+    },
+    {
+     "answer": "AC699",
+     "tier": "off"
+    },
+    {
+     "answer": "AC676",
+     "tier": "off"
+    },
+    {
+     "answer": "CG001419",
+     "tier": "off"
+    },
+    {
+     "answer": "HSK40118",
+     "tier": "off"
+    },
+    {
+     "answer": "LT-002-158",
+     "tier": "off"
+    },
+    {
+     "answer": "RNK05047",
+     "tier": "off"
+    },
+    {
+     "answer": "ABBV-101",
+     "tier": "off"
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-26",
+   "text": "Name a human protein that is part of the SUMO system: a SUMO, or an enzyme that attaches or removes it",
+   "difficulty": "hard",
+   "family": "sumo-system",
+   "note": "SUMO has a single E2 enzyme, UBC9, while human ubiquitin has around 40.",
+   "sources": [
+    "UniProt reviewed human entries for SUMO proteins and enzymes, https://www.uniprot.org/uniprotkb?query=organism_id:9606+AND+reviewed:true+AND+cc_pathway:sumoylation",
+    "Chemical approaches to explore ubiquitin-like proteins, RSC Chem Biol 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC11817102/"
+   ],
+   "answers": [
+    {
+     "answer": "SUMO1",
+     "tier": "well",
+     "aliases": [
+      "SUMO",
+      "SUMO-1",
+      "sentrin"
+     ]
+    },
+    {
+     "answer": "UBC9 (UBE2I)",
+     "tier": "well",
+     "aliases": [
+      "UBC9",
+      "UBE2I"
+     ]
+    },
+    {
+     "answer": "SENP1",
+     "tier": "high",
+     "aliases": [
+      "SENP",
+      "SUMO protease"
+     ]
+    },
+    {
+     "answer": "SUMO2",
+     "tier": "high",
+     "aliases": [
+      "SUMO-2",
+      "SUMO2/3"
+     ]
+    },
+    {
+     "answer": "SUMO3",
+     "tier": "high",
+     "aliases": [
+      "SUMO-3"
+     ]
+    },
+    {
+     "answer": "PIAS1",
+     "tier": "high",
+     "aliases": [
+      "PIAS"
+     ]
+    },
+    {
+     "answer": "SAE1",
+     "tier": "mid",
+     "aliases": [
+      "AOS1",
+      "SUMO E1",
+      "SUMO-activating enzyme",
+      "SAE"
+     ]
+    },
+    {
+     "answer": "UBA2 (SAE2)",
+     "tier": "mid",
+     "aliases": [
+      "UBA2",
+      "SAE2"
+     ]
+    },
+    {
+     "answer": "SENP2",
+     "tier": "mid"
+    },
+    {
+     "answer": "RanBP2 (NUP358)",
+     "tier": "mid",
+     "aliases": [
+      "RanBP2",
+      "NUP358"
+     ]
+    },
+    {
+     "answer": "PIAS3",
+     "tier": "mid"
+    },
+    {
+     "answer": "PIASy (PIAS4)",
+     "tier": "mid",
+     "aliases": [
+      "PIAS4",
+      "PIASy"
+     ]
+    },
+    {
+     "answer": "SENP3",
+     "tier": "low"
+    },
+    {
+     "answer": "SENP5",
+     "tier": "low"
+    },
+    {
+     "answer": "SENP6",
+     "tier": "low"
+    },
+    {
+     "answer": "SENP7",
+     "tier": "low"
+    },
+    {
+     "answer": "PIAS2",
+     "tier": "low",
+     "aliases": [
+      "PIASx"
+     ]
+    },
+    {
+     "answer": "SUMO4",
+     "tier": "low",
+     "aliases": [
+      "SUMO-4"
+     ]
+    },
+    {
+     "answer": "CBX4",
+     "tier": "low",
+     "aliases": [
+      "Pc2",
+      "polycomb 2"
+     ]
+    },
+    {
+     "answer": "PML",
+     "tier": "low",
+     "aliases": [
+      "TRIM19"
+     ]
+    },
+    {
+     "answer": "KAP1 (TRIM28)",
+     "tier": "low",
+     "aliases": [
+      "TRIM28",
+      "KAP1",
+      "TIF1 beta"
+     ]
+    },
+    {
+     "answer": "NSE2 (MMS21)",
+     "tier": "low",
+     "aliases": [
+      "NSMCE2",
+      "MMS21",
+      "NSE2"
+     ]
+    },
+    {
+     "answer": "TOPORS",
+     "tier": "low"
+    },
+    {
+     "answer": "ZBED1",
+     "tier": "low",
+     "aliases": [
+      "hDREF"
+     ]
+    },
+    {
+     "answer": "USPL1",
+     "tier": "off"
+    },
+    {
+     "answer": "ZNF451",
+     "tier": "off",
+     "aliases": [
+      "ZATT"
+     ]
+    },
+    {
+     "answer": "SUMO5",
+     "tier": "off",
+     "aliases": [
+      "SUMO-5"
+     ]
+    },
+    {
+     "answer": "DESI1",
+     "tier": "off",
+     "aliases": [
+      "DeSI-1"
+     ]
+    },
+    {
+     "answer": "RNF212",
+     "tier": "off"
+    },
+    {
+     "answer": "MUL1",
+     "tier": "off",
+     "aliases": [
+      "MAPL",
+      "MULAN"
+     ]
+    },
+    {
+     "answer": "EGR2",
+     "tier": "off",
+     "aliases": [
+      "KROX20"
+     ]
+    }
+   ],
+   "reject": [
+    "SENP8",
+    "NEDD8",
+    "UBC12"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-27",
+   "text": "Name a compound that inhibits a ubiquitin, NEDD8 or SUMO enzyme, an E3 ligase, or p97, rather than the proteasome core",
+   "difficulty": "hard",
+   "family": "ubiquitin-system-inhibitors",
+   "note": "Pevonedistat freezes cullin ligases by blocking NEDD8, so PROTAC makers use it to prove their compound needs a cullin.",
+   "sources": [
+    "Review with tables of ubiquitin-system inhibitors, Int J Mol Sci 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8584958/",
+    "TAK-243, an inhibitor of UBA1 (2022), PubMed 35090310, https://pubmed.ncbi.nlm.nih.gov/35090310/",
+    "USP7 inhibition by selective small molecules (2017), PubMed 29045389, https://pubmed.ncbi.nlm.nih.gov/29045389/",
+    "KSQ-4279, a USP1 inhibitor (2024), PubMed 39402989, https://pubmed.ncbi.nlm.nih.gov/39402989/",
+    "NX-1607, a Cbl-b inhibitor (2025), PubMed 40447319, https://pubmed.ncbi.nlm.nih.gov/40447319/",
+    "Inhibitors of the ATPase p97/VCP (2023), PubMed 36640759, https://pubmed.ncbi.nlm.nih.gov/36640759/",
+    "Inhibitors of HECT-type ubiquitin ligases, including heclin (2014), PubMed 25385595, https://pubmed.ncbi.nlm.nih.gov/25385595/",
+    "PubMed searches for each compound, https://pubmed.ncbi.nlm.nih.gov/"
+   ],
+   "answers": [
+    {
+     "answer": "Pevonedistat",
+     "tier": "well",
+     "aliases": [
+      "MLN4924",
+      "TAK-924"
+     ]
+    },
+    {
+     "answer": "Nutlin-3",
+     "tier": "high",
+     "aliases": [
+      "nutlin",
+      "nutlin-3a",
+      "nutlins"
+     ]
+    },
+    {
+     "answer": "TAK-243",
+     "tier": "high",
+     "aliases": [
+      "MLN7243"
+     ]
+    },
+    {
+     "answer": "VH298",
+     "tier": "high",
+     "aliases": [
+      "VHL inhibitor VH298"
+     ]
+    },
+    {
+     "answer": "Idasanutlin",
+     "tier": "mid",
+     "aliases": [
+      "RG7388",
+      "RO5503781"
+     ]
+    },
+    {
+     "answer": "PYR-41",
+     "tier": "mid"
+    },
+    {
+     "answer": "Subasumstat",
+     "tier": "mid",
+     "aliases": [
+      "TAK-981"
+     ]
+    },
+    {
+     "answer": "P5091",
+     "tier": "mid"
+    },
+    {
+     "answer": "CB-5083",
+     "tier": "mid"
+    },
+    {
+     "answer": "PR-619",
+     "tier": "mid"
+    },
+    {
+     "answer": "NMS-873",
+     "tier": "mid"
+    },
+    {
+     "answer": "Birinapant",
+     "tier": "mid",
+     "aliases": [
+      "TL32711"
+     ]
+    },
+    {
+     "answer": "LCL161",
+     "tier": "mid",
+     "aliases": [
+      "SMAC mimetic"
+     ]
+    },
+    {
+     "answer": "ML-792",
+     "tier": "mid",
+     "aliases": [
+      "ML792"
+     ]
+    },
+    {
+     "answer": "VH032",
+     "tier": "low"
+    },
+    {
+     "answer": "FT671",
+     "tier": "low"
+    },
+    {
+     "answer": "FT827",
+     "tier": "low"
+    },
+    {
+     "answer": "GNE-6640",
+     "tier": "low"
+    },
+    {
+     "answer": "GNE-6776",
+     "tier": "low"
+    },
+    {
+     "answer": "KSQ-4279",
+     "tier": "low",
+     "aliases": [
+      "RO7623066"
+     ]
+    },
+    {
+     "answer": "ML323",
+     "tier": "low"
+    },
+    {
+     "answer": "b-AP15",
+     "tier": "low",
+     "aliases": [
+      "bAP15"
+     ]
+    },
+    {
+     "answer": "VLX1570",
+     "tier": "low"
+    },
+    {
+     "answer": "IU1",
+     "tier": "low"
+    },
+    {
+     "answer": "NSC697923",
+     "tier": "low"
+    },
+    {
+     "answer": "BAY 11-7082",
+     "tier": "low",
+     "aliases": [
+      "BAY11-7082"
+     ]
+    },
+    {
+     "answer": "CSN5i-3",
+     "tier": "low"
+    },
+    {
+     "answer": "NX-1607",
+     "tier": "low"
+    },
+    {
+     "answer": "Navtemadlin",
+     "tier": "low",
+     "aliases": [
+      "AMG 232",
+      "KRT-232"
+     ]
+    },
+    {
+     "answer": "Milademetan",
+     "tier": "low",
+     "aliases": [
+      "DS-3032"
+     ]
+    },
+    {
+     "answer": "Siremadlin",
+     "tier": "low",
+     "aliases": [
+      "HDM201"
+     ]
+    },
+    {
+     "answer": "Xevinapant",
+     "tier": "low",
+     "aliases": [
+      "Debio 1143",
+      "AT-406"
+     ]
+    },
+    {
+     "answer": "TAS4464",
+     "tier": "low"
+    },
+    {
+     "answer": "LDN-57444",
+     "tier": "low"
+    },
+    {
+     "answer": "P22077",
+     "tier": "low"
+    },
+    {
+     "answer": "WP1130",
+     "tier": "low",
+     "aliases": [
+      "degrasyn"
+     ]
+    },
+    {
+     "answer": "Ginkgolic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "2-D08",
+     "tier": "low"
+    },
+    {
+     "answer": "Bardoxolone methyl",
+     "tier": "low",
+     "aliases": [
+      "bardoxolone",
+      "CDDO-Me"
+     ]
+    },
+    {
+     "answer": "Omaveloxolone",
+     "tier": "low",
+     "aliases": [
+      "Skyclarys"
+     ]
+    },
+    {
+     "answer": "Dimethyl fumarate",
+     "tier": "low",
+     "aliases": [
+      "Tecfidera",
+      "DMF"
+     ]
+    },
+    {
+     "answer": "Sulforaphane",
+     "tier": "low"
+    },
+    {
+     "answer": "N-ethylmaleimide",
+     "tier": "low",
+     "aliases": [
+      "NEM"
+     ]
+    },
+    {
+     "answer": "GRL0617",
+     "tier": "low"
+    },
+    {
+     "answer": "Apcin",
+     "tier": "low"
+    },
+    {
+     "answer": "proTAME",
+     "tier": "low",
+     "aliases": [
+      "TAME"
+     ]
+    },
+    {
+     "answer": "Eeyarestatin",
+     "tier": "low",
+     "aliases": [
+      "eeyarestatin I"
+     ]
+    },
+    {
+     "answer": "CB-5339",
+     "tier": "low"
+    },
+    {
+     "answer": "DBeQ",
+     "tier": "low"
+    },
+    {
+     "answer": "GDC-0152",
+     "tier": "low"
+    },
+    {
+     "answer": "Serdemetan",
+     "tier": "low",
+     "aliases": [
+      "JNJ-26854165"
+     ]
+    },
+    {
+     "answer": "Spautin-1",
+     "tier": "low"
+    },
+    {
+     "answer": "TNG348",
+     "tier": "low"
+    },
+    {
+     "answer": "Brigimadlin",
+     "tier": "low",
+     "aliases": [
+      "BI 907828"
+     ]
+    },
+    {
+     "answer": "XL188",
+     "tier": "low"
+    },
+    {
+     "answer": "CC0651",
+     "tier": "off"
+    },
+    {
+     "answer": "Heclin",
+     "tier": "off"
+    },
+    {
+     "answer": "HOIPIN-8",
+     "tier": "off",
+     "aliases": [
+      "HOIPIN"
+     ]
+    },
+    {
+     "answer": "BI8622",
+     "tier": "off"
+    },
+    {
+     "answer": "Ubiquitin aldehyde",
+     "tier": "off",
+     "aliases": [
+      "ubiquitin vinyl sulfone"
+     ]
+    },
+    {
+     "answer": "SMER3",
+     "tier": "off"
+    },
+    {
+     "answer": "SKPin C1",
+     "tier": "off",
+     "aliases": [
+      "SKPin"
+     ]
+    },
+    {
+     "answer": "SZL P1-41",
+     "tier": "off"
+    },
+    {
+     "answer": "Suramin",
+     "tier": "off"
+    },
+    {
+     "answer": "Momordin Ic",
+     "tier": "off",
+     "aliases": [
+      "momordin"
+     ]
+    },
+    {
+     "answer": "Streptonigrin",
+     "tier": "off"
+    },
+    {
+     "answer": "MF-094",
+     "tier": "off"
+    },
+    {
+     "answer": "Largazole",
+     "tier": "off"
+    },
+    {
+     "answer": "NAcM-OPT",
+     "tier": "off"
+    },
+    {
+     "answer": "DI-591",
+     "tier": "off"
+    },
+    {
+     "answer": "Pimozide",
+     "tier": "off"
+    },
+    {
+     "answer": "Menadione",
+     "tier": "off",
+     "aliases": [
+      "vitamin K3"
+     ]
+    }
+   ],
+   "reject": [
+    "bortezomib",
+    "MG-132",
+    "carfilzomib"
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-28",
+   "text": "Name an enzyme, receptor or cell part, other than an E3 ligase, that a two-ended molecule has been built to recruit to a target",
+   "difficulty": "hard",
+   "family": "proximity-effectors",
+   "note": "Antibodies can do induced proximity too: bispecific T-cell engagers hold a T cell against a cancer cell.",
+   "sources": [
+    "Proximity-based modalities for biology and medicine, ACS Cent Sci 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10375889/",
+    "Deubiquitinase-targeting chimeras (2022), PubMed 35210618, https://pubmed.ncbi.nlm.nih.gov/35210618/",
+    "Phosphorylation-inducing chimeric small molecules (2020), PubMed 32787262, https://pubmed.ncbi.nlm.nih.gov/32787262/",
+    "LYTACs that engage the asialoglycoprotein receptor (2021), PubMed 33767387, https://pubmed.ncbi.nlm.nih.gov/33767387/",
+    "Rewiring cancer drivers to activate apoptosis, TCIPs (2023), PubMed 37495688, https://pubmed.ncbi.nlm.nih.gov/37495688/",
+    "Targeted protein O-GlcNAcylation using bifunctional small molecules (2024), PubMed 38561350, https://pubmed.ncbi.nlm.nih.gov/38561350/",
+    "Transferrin receptor targeting chimeras (2025), PubMed 39322661, https://pubmed.ncbi.nlm.nih.gov/39322661/",
+    "Integrin-facilitated targeted protein degradation (2022), PubMed 36417563, https://pubmed.ncbi.nlm.nih.gov/36417563/",
+    "The AUTOTAC platform (2022), PubMed 35173167, https://pubmed.ncbi.nlm.nih.gov/35173167/",
+    "ByeTAC: direct proteasome degradation (2025), PubMed 40252035, https://pubmed.ncbi.nlm.nih.gov/40252035/"
+   ],
+   "answers": [
+    {
+     "answer": "Phosphatase",
+     "tier": "well",
+     "aliases": [
+      "PP2A",
+      "protein phosphatase 2A",
+      "PP1",
+      "protein phosphatase",
+      "PP5"
+     ]
+    },
+    {
+     "answer": "Lysosome receptor (mannose-6-phosphate receptor)",
+     "tier": "well",
+     "aliases": [
+      "mannose-6-phosphate receptor",
+      "M6PR",
+      "CI-M6PR",
+      "IGF2R",
+      "lysosome",
+      "lysosome-targeting receptor",
+      "lysosomal receptor",
+      "mannose 6-phosphate receptor"
+     ]
+    },
+    {
+     "answer": "Deubiquitinase",
+     "tier": "high",
+     "aliases": [
+      "DUB",
+      "OTUB1",
+      "USP7",
+      "deubiquitinating enzyme"
+     ]
+    },
+    {
+     "answer": "RNase L",
+     "tier": "high",
+     "aliases": [
+      "RNase",
+      "ribonuclease",
+      "ribonuclease L"
+     ]
+    },
+    {
+     "answer": "Kinase",
+     "tier": "high",
+     "aliases": [
+      "PKC",
+      "AMPK",
+      "protein kinase",
+      "PKA"
+     ]
+    },
+    {
+     "answer": "T cell receptor (CD3)",
+     "tier": "high",
+     "aliases": [
+      "CD3",
+      "T cell",
+      "T cells",
+      "T-cell receptor",
+      "TCR"
+     ]
+    },
+    {
+     "answer": "Autophagy machinery (LC3)",
+     "tier": "high",
+     "aliases": [
+      "LC3",
+      "autophagosome",
+      "autophagy",
+      "p62",
+      "SQSTM1",
+      "GABARAP",
+      "ATG8"
+     ]
+    },
+    {
+     "answer": "Acetyltransferase",
+     "tier": "mid",
+     "aliases": [
+      "p300",
+      "CBP",
+      "histone acetyltransferase",
+      "p300/CBP",
+      "HAT",
+      "PCAF",
+      "lysine acetyltransferase"
+     ]
+    },
+    {
+     "answer": "Asialoglycoprotein receptor",
+     "tier": "mid",
+     "aliases": [
+      "ASGPR",
+      "ASGR1"
+     ]
+    },
+    {
+     "answer": "Proteasome (directly)",
+     "tier": "mid",
+     "aliases": [
+      "proteasome",
+      "26S proteasome",
+      "PSMD2",
+      "RPN1",
+      "RPN13",
+      "proteasome subunit"
+     ]
+    },
+    {
+     "answer": "Transferrin receptor",
+     "tier": "mid",
+     "aliases": [
+      "TfR1",
+      "TfR",
+      "CD71",
+      "TFRC"
+     ]
+    },
+    {
+     "answer": "Chaperone (HSP90 or HSP70)",
+     "tier": "mid",
+     "aliases": [
+      "HSP90",
+      "HSP70",
+      "chaperone",
+      "heat shock protein"
+     ]
+    },
+    {
+     "answer": "FKBP12",
+     "tier": "mid",
+     "aliases": [
+      "FKBP",
+      "FK506-binding protein"
+     ]
+    },
+    {
+     "answer": "BRD4",
+     "tier": "mid",
+     "aliases": [
+      "bromodomain protein",
+      "transcriptional activator BRD4",
+      "transcription machinery",
+      "BET protein",
+      "CDK9",
+      "P-TEFb"
+     ]
+    },
+    {
+     "answer": "O-GlcNAc transferase",
+     "tier": "low",
+     "aliases": [
+      "OGT"
+     ]
+    },
+    {
+     "answer": "O-GlcNAcase",
+     "tier": "low",
+     "aliases": [
+      "OGA"
+     ]
+    },
+    {
+     "answer": "Cytokine receptor CXCR7",
+     "tier": "low",
+     "aliases": [
+      "CXCR7",
+      "ACKR3"
+     ]
+    },
+    {
+     "answer": "Integrin",
+     "tier": "low",
+     "aliases": [
+      "integrins",
+      "alpha v beta 3 integrin"
+     ]
+    },
+    {
+     "answer": "E2 enzyme",
+     "tier": "low",
+     "aliases": [
+      "E2",
+      "UBE2D",
+      "ubiquitin-conjugating enzyme"
+     ]
+    },
+    {
+     "answer": "Methyltransferase",
+     "tier": "low",
+     "aliases": [
+      "PRMT5",
+      "PRMT1",
+      "protein arginine methyltransferase",
+      "arginine methyltransferase"
+     ]
+    },
+    {
+     "answer": "Cyclophilin A",
+     "tier": "low",
+     "aliases": [
+      "cyclophilin"
+     ]
+    },
+    {
+     "answer": "Immune cell receptor (Fc receptor, CD16)",
+     "tier": "low",
+     "aliases": [
+      "Fc receptor",
+      "CD16",
+      "natural killer cell",
+      "NK cell",
+      "macrophage",
+      "antibody"
+     ]
+    },
+    {
+     "answer": "Deacetylase",
+     "tier": "low",
+     "aliases": [
+      "HDAC",
+      "histone deacetylase",
+      "HDAC3",
+      "sirtuin"
+     ]
+    },
+    {
+     "answer": "ClpP protease",
+     "tier": "off",
+     "aliases": [
+      "ClpP",
+      "ClpC",
+      "ClpCP",
+      "Clp protease"
+     ]
+    },
+    {
+     "answer": "Folate receptor",
+     "tier": "off",
+     "aliases": [
+      "FOLR1"
+     ]
+    },
+    {
+     "answer": "Scavenger receptor",
+     "tier": "off",
+     "aliases": [
+      "scavenger receptors"
+     ]
+    },
+    {
+     "answer": "LAMP2A or HSC70 (chaperone-mediated autophagy)",
+     "tier": "off",
+     "aliases": [
+      "LAMP2A",
+      "HSC70",
+      "chaperone-mediated autophagy"
+     ]
+    },
+    {
+     "answer": "LDL receptor",
+     "tier": "off",
+     "aliases": [
+      "LDLR",
+      "LRP1",
+      "low-density lipoprotein receptor"
+     ]
+    },
+    {
+     "answer": "Glycosidase (sialidase)",
+     "tier": "off",
+     "aliases": [
+      "sialidase",
+      "neuraminidase"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "degraders-ubiquitin-29",
+   "text": "Name a subunit or named part of the human proteasome, its caps and activators included (subunit, gene or sub-complex name)",
+   "difficulty": "hard",
+   "family": "proteasome-parts",
+   "note": "In immune cells and under interferon, three cutting subunits are swapped for versions that make better peptides for MHC class I.",
+   "sources": [
+    "UniProt reviewed human proteins with the Proteasome keyword, https://www.uniprot.org/uniprotkb?query=organism_id:9606+AND+reviewed:true+AND+keyword:KW-0647"
+   ],
+   "answers": [
+    {
+     "answer": "20S core particle",
+     "tier": "well",
+     "aliases": [
+      "20S",
+      "core particle",
+      "20S core",
+      "20S proteasome",
+      "core",
+      "CP"
+     ]
+    },
+    {
+     "answer": "19S regulatory particle",
+     "tier": "well",
+     "aliases": [
+      "19S",
+      "19S cap",
+      "regulatory particle",
+      "cap",
+      "PA700",
+      "RP",
+      "19S lid and base"
+     ]
+    },
+    {
+     "answer": "Beta 5 (PSMB5)",
+     "tier": "high",
+     "aliases": [
+      "PSMB5",
+      "b5",
+      "beta 5 subunit",
+      "beta5",
+      "chymotrypsin-like subunit"
+     ]
+    },
+    {
+     "answer": "Lid",
+     "tier": "high",
+     "aliases": [
+      "19S lid",
+      "lid subcomplex"
+     ]
+    },
+    {
+     "answer": "Base",
+     "tier": "high",
+     "aliases": [
+      "19S base",
+      "base subcomplex"
+     ]
+    },
+    {
+     "answer": "RPN11 (PSMD14)",
+     "tier": "high",
+     "aliases": [
+      "RPN11",
+      "PSMD14",
+      "POH1"
+     ]
+    },
+    {
+     "answer": "RPN10 (PSMD4)",
+     "tier": "high",
+     "aliases": [
+      "RPN10",
+      "PSMD4",
+      "S5a"
+     ]
+    },
+    {
+     "answer": "Alpha ring",
+     "tier": "high",
+     "aliases": [
+      "alpha subunit",
+      "alpha subunits",
+      "alpha rings",
+      "gate"
+     ]
+    },
+    {
+     "answer": "Beta ring",
+     "tier": "high",
+     "aliases": [
+      "beta subunit",
+      "beta subunits",
+      "beta rings",
+      "catalytic subunit"
+     ]
+    },
+    {
+     "answer": "Beta 1 (PSMB6)",
+     "tier": "mid",
+     "aliases": [
+      "PSMB6",
+      "beta 1 subunit",
+      "beta1",
+      "b1",
+      "caspase-like subunit"
+     ]
+    },
+    {
+     "answer": "Beta 2 (PSMB7)",
+     "tier": "mid",
+     "aliases": [
+      "PSMB7",
+      "beta 2 subunit",
+      "beta2",
+      "b2",
+      "trypsin-like subunit"
+     ]
+    },
+    {
+     "answer": "RPN13 (ADRM1)",
+     "tier": "mid",
+     "aliases": [
+      "RPN13",
+      "ADRM1"
+     ]
+    },
+    {
+     "answer": "AAA ATPase ring",
+     "tier": "mid",
+     "aliases": [
+      "ATPase ring",
+      "RPT ring",
+      "Rpt subunits",
+      "AAA+ ATPase",
+      "ATPase",
+      "AAA ATPase"
+     ]
+    },
+    {
+     "answer": "LMP7 (PSMB8)",
+     "tier": "mid",
+     "aliases": [
+      "PSMB8",
+      "LMP7",
+      "beta 5i",
+      "b5i"
+     ]
+    },
+    {
+     "answer": "LMP2 (PSMB9)",
+     "tier": "mid",
+     "aliases": [
+      "PSMB9",
+      "LMP2",
+      "beta 1i",
+      "b1i"
+     ]
+    },
+    {
+     "answer": "11S activator (PA28)",
+     "tier": "mid",
+     "aliases": [
+      "PA28",
+      "11S",
+      "11S cap",
+      "PA28 alpha",
+      "REG",
+      "PSME1"
+     ]
+    },
+    {
+     "answer": "RPN1 (PSMD2)",
+     "tier": "mid",
+     "aliases": [
+      "RPN1",
+      "PSMD2"
+     ]
+    },
+    {
+     "answer": "USP14",
+     "tier": "mid",
+     "aliases": [
+      "UBP6"
+     ]
+    },
+    {
+     "answer": "MECL1 (PSMB10)",
+     "tier": "low",
+     "aliases": [
+      "PSMB10",
+      "MECL-1",
+      "MECL1",
+      "beta 2i",
+      "b2i",
+      "LMP10"
+     ]
+    },
+    {
+     "answer": "PA200 (PSME4)",
+     "tier": "low",
+     "aliases": [
+      "PSME4",
+      "PA200",
+      "BLM10"
+     ]
+    },
+    {
+     "answer": "PSMA1",
+     "tier": "low",
+     "aliases": [
+      "alpha 6"
+     ]
+    },
+    {
+     "answer": "PSMA2",
+     "tier": "low",
+     "aliases": [
+      "alpha 2"
+     ]
+    },
+    {
+     "answer": "PSMA3",
+     "tier": "low",
+     "aliases": [
+      "alpha 7"
+     ]
+    },
+    {
+     "answer": "PSMA4",
+     "tier": "low",
+     "aliases": [
+      "alpha 3"
+     ]
+    },
+    {
+     "answer": "PSMA5",
+     "tier": "low",
+     "aliases": [
+      "alpha 5"
+     ]
+    },
+    {
+     "answer": "PSMA6",
+     "tier": "low",
+     "aliases": [
+      "alpha 1"
+     ]
+    },
+    {
+     "answer": "PSMA7",
+     "tier": "low",
+     "aliases": [
+      "alpha 4"
+     ]
+    },
+    {
+     "answer": "PSMB1",
+     "tier": "low",
+     "aliases": [
+      "beta 6"
+     ]
+    },
+    {
+     "answer": "PSMB2",
+     "tier": "low",
+     "aliases": [
+      "beta 4"
+     ]
+    },
+    {
+     "answer": "PSMB3",
+     "tier": "low",
+     "aliases": [
+      "beta 3"
+     ]
+    },
+    {
+     "answer": "PSMB4",
+     "tier": "low",
+     "aliases": [
+      "beta 7"
+     ]
+    },
+    {
+     "answer": "RPT1 (PSMC2)",
+     "tier": "low",
+     "aliases": [
+      "PSMC2",
+      "RPT1"
+     ]
+    },
+    {
+     "answer": "RPT2 (PSMC1)",
+     "tier": "low",
+     "aliases": [
+      "PSMC1",
+      "RPT2"
+     ]
+    },
+    {
+     "answer": "RPT3 (PSMC4)",
+     "tier": "low",
+     "aliases": [
+      "PSMC4",
+      "RPT3"
+     ]
+    },
+    {
+     "answer": "RPT4 (PSMC6)",
+     "tier": "low",
+     "aliases": [
+      "PSMC6",
+      "RPT4"
+     ]
+    },
+    {
+     "answer": "RPT5 (PSMC3)",
+     "tier": "low",
+     "aliases": [
+      "PSMC3",
+      "RPT5"
+     ]
+    },
+    {
+     "answer": "RPT6 (PSMC5)",
+     "tier": "low",
+     "aliases": [
+      "PSMC5",
+      "RPT6"
+     ]
+    },
+    {
+     "answer": "RPN2 (PSMD1)",
+     "tier": "low",
+     "aliases": [
+      "PSMD1",
+      "RPN2"
+     ]
+    },
+    {
+     "answer": "RPN3 (PSMD3)",
+     "tier": "low",
+     "aliases": [
+      "PSMD3",
+      "RPN3"
+     ]
+    },
+    {
+     "answer": "UCH37 (UCHL5)",
+     "tier": "low",
+     "aliases": [
+      "UCHL5",
+      "UCH37",
+      "UCH-L5"
+     ]
+    },
+    {
+     "answer": "PA28 gamma (PSME3)",
+     "tier": "low",
+     "aliases": [
+      "PSME3",
+      "PA28 gamma",
+      "REG gamma"
+     ]
+    },
+    {
+     "answer": "RPN5 (PSMD12)",
+     "tier": "off",
+     "aliases": [
+      "PSMD12",
+      "RPN5"
+     ]
+    },
+    {
+     "answer": "RPN6 (PSMD11)",
+     "tier": "off",
+     "aliases": [
+      "PSMD11",
+      "RPN6"
+     ]
+    },
+    {
+     "answer": "RPN7 (PSMD6)",
+     "tier": "off",
+     "aliases": [
+      "PSMD6",
+      "RPN7"
+     ]
+    },
+    {
+     "answer": "RPN8 (PSMD7)",
+     "tier": "off",
+     "aliases": [
+      "PSMD7",
+      "RPN8"
+     ]
+    },
+    {
+     "answer": "RPN9 (PSMD13)",
+     "tier": "off",
+     "aliases": [
+      "PSMD13",
+      "RPN9"
+     ]
+    },
+    {
+     "answer": "RPN12 (PSMD8)",
+     "tier": "off",
+     "aliases": [
+      "PSMD8",
+      "RPN12"
+     ]
+    },
+    {
+     "answer": "RPN15 (SEM1)",
+     "tier": "off",
+     "aliases": [
+      "SEM1",
+      "DSS1",
+      "RPN15"
+     ]
+    },
+    {
+     "answer": "Beta 5t (PSMB11)",
+     "tier": "off",
+     "aliases": [
+      "PSMB11",
+      "beta 5t",
+      "b5t",
+      "thymoproteasome subunit"
+     ]
+    },
+    {
+     "answer": "PA28 beta (PSME2)",
+     "tier": "off",
+     "aliases": [
+      "PSME2",
+      "PA28 beta"
+     ]
+    },
+    {
+     "answer": "PSMA8",
+     "tier": "off",
+     "aliases": [
+      "alpha 4s"
+     ]
+    },
+    {
+     "answer": "PSMF1",
+     "tier": "off",
+     "aliases": [
+      "PI31"
+     ]
+    },
+    {
+     "answer": "ECM29",
+     "tier": "off",
+     "aliases": [
+      "ECPAS"
+     ]
+    }
+   ],
+   "reject": [
+    "p97",
+    "ribosome"
+   ]
+  }
+ ]
+}

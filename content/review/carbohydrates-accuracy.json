@@ -1,0 +1,610 @@
+{
+ "changes": [
+  {
+   "id": "carbohydrates-01",
+   "what": "Reworded prompt from \"Name a hexose: a plain six-carbon aldose or ketose with the formula C6H12O6\" to \"Name a hexose: a straight-chain six-carbon aldose or ketose with the formula C6H12O6\"",
+   "why": "\"Plain\" did not rule out branched hexoses such as hamamelose (2-C-hydroxymethyl-D-ribose), which has the same formula.",
+   "source": "https://en.wiktionary.org/wiki/hamamelose"
+  },
+  {
+   "id": "carbohydrates-02",
+   "what": "Cellulose: removed alias(es) cotton",
+   "why": "Cotton is a fibre that is mostly cellulose, not a name for the polymer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-02",
+   "what": "Dextran: removed alias(es) Sephadex",
+   "why": "Sephadex is dextran cross-linked with epichlorohydrin, a different material.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-02",
+   "what": "Sources: added https://en.wikipedia.org/wiki/Zymosan; https://en.wikipedia.org/wiki/Polydextrose",
+   "why": "Two arguable members confirmed as glucose polymers.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-04",
+   "what": "Locust bean gum: removed alias(es) carob",
+   "why": "Carob is the pod or its powder; the gum comes only from the seed.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-04",
+   "what": "Beta-glucan: removed alias(es) glucans",
+   "why": "Starch, cellulose and curdlan are glucans too.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-04",
+   "what": "Fenugreek gum: removed alias(es) fenugreek",
+   "why": "Fenugreek is the spice, not the gum.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-04",
+   "what": "Sources: added https://en.wikipedia.org/wiki/Allene_Jeanes",
+   "why": "Supports the Peoria lab in the note.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-05",
+   "what": "Glycogen synthase kinase: removed alias(es) GSK-3",
+   "why": "Does not start with \"glyco\", which is the whole constraint (checked by code).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-05",
+   "what": "Glycosylphosphatidylinositol: removed alias(es) GPI anchor",
+   "why": "Does not start with \"glyco\" (checked by code).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Glucose: removed alias(es) L-glucose",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Galactose: removed alias(es) L-galactose",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Mannose: removed alias(es) L-mannose",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Fucose: removed alias(es) D-fucose",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Xylose: removed alias(es) L-xylose",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Glucosamine: removed alias(es) L-glucosamine",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Glucuronic acid: removed alias(es) L-glucuronic acid",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-06",
+   "what": "Iduronic acid: removed alias(es) D-iduronic acid",
+   "why": "Wrong mirror image: human glycans contain only D-Glc, D-Gal, D-Man, L-Fuc, D-Xyl, D-GlcN, D-GlcA and L-IdoA.",
+   "source": "https://www.ncbi.nlm.nih.gov/glycans/snfg.html"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Fructose: removed alias(es) L-fructose",
+   "why": "The L form is not a food ingredient; dextrose means the D form by definition.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Dextrose: removed alias(es) L-glucose",
+   "why": "The L form is not a food ingredient; dextrose means the D form by definition.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Galactose: removed alias(es) L-galactose",
+   "why": "The L form is not a food ingredient; dextrose means the D form by definition.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Malt syrup: removed alias(es) malted barley, diastatic malt, malt",
+   "why": "Malted barley and diastatic malt are grain or flour ingredients, not the syrup or an added sugar.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Coconut sugar: removed alias(es) palm sugar",
+   "why": "Palm sugar comes from other palms; now its own answer.",
+   "source": "https://sugarscience.ucsf.edu/hidden-in-plain-sight/"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Evaporated cane juice: removed alias(es) cane syrup",
+   "why": "A different product; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Maple syrup: removed alias(es) maple sugar",
+   "why": "A different product; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Date sugar: removed alias(es) date syrup, date paste",
+   "why": "Date syrup is a different product (now its own answer); date paste is mashed fruit.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Glucose syrup: removed alias(es) corn syrup solids",
+   "why": "These are dried corn syrup; moved to Corn syrup.",
+   "source": "https://sugarscience.ucsf.edu/hidden-in-plain-sight/"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Cane sugar: removed alias(es) sugar cane",
+   "why": "Sugar cane is the plant.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Sorghum syrup: removed alias(es) sorghum",
+   "why": "Sorghum alone is the grain.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Added answer(s): Palm sugar, Cane syrup, Maple sugar, Date syrup",
+   "why": "Split out of aliases that pointed at a different product.",
+   "source": "https://sugarscience.ucsf.edu/hidden-in-plain-sight/"
+  },
+  {
+   "id": "carbohydrates-07",
+   "what": "Rewrote note: The common HFCS 55 is about 55% fructose with nearly all the rest glucose, not far from the even split you get by digesting table sugar.",
+   "why": "The source gives 55% fructose and the rest glucose; the 42% glucose figure was not in it.",
+   "source": "https://en.wikipedia.org/wiki/High-fructose_corn_syrup"
+  },
+  {
+   "id": "carbohydrates-08",
+   "what": "O-GlcNAcase: removed alias(es) GlcNAcase",
+   "why": "GlcNAcase means beta-N-acetylglucosaminidase; moved to Hexosaminidase, matching prompt 20.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-08",
+   "what": "Rhamnosidase: removed alias(es) naringinase",
+   "why": "Naringinase is a mix of rhamnosidase and beta-glucosidase that acts on a flavonoid glycoside, outside this prompt.",
+   "source": "https://en.wikipedia.org/wiki/Naringinase"
+  },
+  {
+   "id": "carbohydrates-08",
+   "what": "Arabinofuranosidase: removed alias(es) arabinanase",
+   "why": "Arabinanase is a different (endo) enzyme; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-08",
+   "what": "Pectinase: removed alias(es) pectate lyase, pectin lyase",
+   "why": "Lyases, not the polygalacturonase hydrolase; now their own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-08",
+   "what": "Endoglycosidase S: removed alias(es) EndoS2",
+   "why": "EndoS2 is a separate enzyme with a different substrate range; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-08",
+   "what": "Added answer(s): Arabinanase, Pectate lyase, EndoS2",
+   "why": "Split out of aliases that named a different enzyme.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-09",
+   "what": "Removed answer(s): 1,5-Anhydroglucitol",
+   "why": "It is a cyclic anhydro sugar, the same kind of compound as sorbitan and mannitan, which this prompt rejects; its own page calls it a monosaccharide.",
+   "source": "https://en.wikipedia.org/wiki/1,5-Anhydroglucitol"
+  },
+  {
+   "id": "carbohydrates-09",
+   "what": "Sources: added https://en.wikipedia.org/wiki/Inositol; https://en.wikipedia.org/wiki/Erythritol; https://pubchem.ncbi.nlm.nih.gov/compound/151263",
+   "why": "Inositol is called a sugar alcohol; erythritol cooling effect in the note; altritol and talitol are one compound.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-10",
+   "what": "Reworded prompt from \"Name a monosaccharide with five or fewer carbon atoms\" to \"Name a monosaccharide with three to five carbon atoms\"",
+   "why": "\"Five or fewer\" let in two-carbon glycolaldehyde, while IUPAC defines parent monosaccharides as having three or more carbon atoms.",
+   "source": "https://iupac.qmul.ac.uk/2carb/00n01.html"
+  },
+  {
+   "id": "carbohydrates-10",
+   "what": "Removed answer(s): Glycolaldehyde",
+   "why": "Two carbons: outside the reworded prompt, and \"not strictly a saccharide\".",
+   "source": "https://en.wikipedia.org/wiki/Glycolaldehyde"
+  },
+  {
+   "id": "carbohydrates-10",
+   "what": "Sources: added IUPAC carbohydrate nomenclature 1996, https://iupac.qmul.ac.uk/2carb/00n01.html; https://en.wikipedia.org/wiki/Glycolaldehyde; https://pubchem.ncbi.nlm.nih.gov/compound/18647752",
+   "why": "Supports the new lower limit, and cordycepose = 3-deoxyribose.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-12",
+   "what": "Removed carrier-protein or gene aliases from 24 systems: glycophorin A, ACKR1, DARC, BCAM, band 3, FUT1, ACHE, aquaporin 1, ICAM4, glycophorin C, CD55, DAF, CR1, CD35, CD44, ABCG2, ABCB6, SMIM1, SEMA7A, CD108, ENT1, basigin, CD151, aquaporin 3, PRNP, ABCC4, EMP3, PIEZO1",
+   "why": "These are the molecules that carry the antigens, not names of the blood group systems. Systems that are themselves named after the protein (CD59, CD36, RHAG, ABCC1, ATP11C, PIGZ, CTL2) are unchanged.",
+   "source": "https://en.wikipedia.org/wiki/Human_blood_group_systems"
+  },
+  {
+   "id": "carbohydrates-12",
+   "what": "Sources: added https://isbtweb.foleon.com/annual-report/annual-report-2025/isbt-rci-working-party",
+   "why": "States that PIGZ is the 48th system and that 48 are registered; no 49th by the end of 2025.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-13",
+   "what": "Sources: added UniProt human reviewed proteins with keyword Proteoglycan (KW-0654), https://rest.uniprot.org/uniprotkb/search?query=keyword:KW-0654+AND+organism_id:9606+AND+reviewed:true",
+   "why": "Every protein answer is in this list.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-14",
+   "what": "Wheat germ agglutinin: removed alias(es) wheat germ",
+   "why": "Wheat germ is the food, not the lectin.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-14",
+   "what": "Sambucus nigra agglutinin: removed alias(es) elderberry",
+   "why": "Elderberry is the plant.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-14",
+   "what": "Snowdrop lectin: removed alias(es) snowdrop",
+   "why": "Snowdrop is the plant.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-14",
+   "what": "Sources: added Sumner Nobel lecture, https://www.nobelprize.org/uploads/2018/06/sumner-lecture.pdf",
+   "why": "Supports the note: concanavalin A was isolated in crystalline form before the urease work succeeded.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Bial's test: removed alias(es) orcinol-sulfurate",
+   "why": "Not a word: a machine-made acid-to-ate form.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Phenol-sulfuric acid: removed alias(es) Phenol-sulfurate, phenol-sulphurate",
+   "why": "Not a word: a machine-made acid-to-ate form.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Anthrone: removed alias(es) anthrone-sulfurate",
+   "why": "Not a word: a machine-made acid-to-ate form.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Mucic acid test: removed alias(es) mucate",
+   "why": "A salt, not the test.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Glucose oxidase: removed alias(es) glucose meter, glucometer, glucose strip, glucose test strip, dipstick, urine dipstick",
+   "why": "Some meters use glucose dehydrogenase instead, and a dipstick tests many analytes; devices now have their own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Added answer(s): Glucose meter or test strip",
+   "why": "Split from Glucose oxidase.",
+   "source": "https://en.wikipedia.org/wiki/Glucose_meter"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Elson-Morgan: removed alias(es) Morgan-Elson, Ehrlich's reagent",
+   "why": "Two different assays: Elson-Morgan reads free hexosamines, Morgan-Elson reads N-acetylhexosamines; both finish with Ehrlich's reagent.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Added answer(s): Morgan-Elson",
+   "why": "Split from Elson-Morgan.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-15",
+   "what": "Sources: added https://en.wikipedia.org/wiki/Glucose_meter",
+   "why": "Supports the new answer.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-16",
+   "what": "Carboxymethylcellulose: removed alias(es) CMC",
+   "why": "The abbreviation does not end in \"ulose\" (checked by code).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-16",
+   "what": "Methyl hydroxyethylcellulose: removed alias(es) MHEC",
+   "why": "The abbreviation does not end in \"ulose\" (checked by code).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-16",
+   "what": "Hexulose: removed alias(es) ketohexulose",
+   "why": "Not a real term; the synonym is ketohexose.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-16",
+   "what": "Acetylcellulose: removed alias(es) triacetylcellulose",
+   "why": "A specific fully acetylated grade; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-16",
+   "what": "Added answer(s): Triacetylcellulose",
+   "why": "Split from Acetylcellulose.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-18",
+   "what": "Reworded prompt from \"Name a carbohydrate named after a living thing, body part, food or natural material\" to \"Name a carbohydrate ending in \"-ose\" whose name comes from a plant, animal, food or natural material\"",
+   "why": "The original set had no edge: any gum, polymer or derivative could be argued in or out. The ending plus a stated origin makes each answer checkable.",
+   "source": "Wiktionary etymologies"
+  },
+  {
+   "id": "carbohydrates-18",
+   "what": "Removed answer(s): Cellulose, Psyllium, Gum arabic",
+   "why": "Cellulose is named for the cell, psyllium is a seed husk rather than a carbohydrate name, and gum arabic is named for a place.",
+   "source": "https://en.wiktionary.org/wiki/cellulose"
+  },
+  {
+   "id": "carbohydrates-18",
+   "what": "Removed answer(s): Heparin, Heparan sulfate, Hyaluronic acid, Sialic acid, Sorbitol, Xylitol, Mannitol, Alginate, Carrageenan, Guar gum, Xanthan gum, Inulin, Agar, Chondroitin sulfate, Keratan sulfate, Amylopectin, Locust bean gum, Konjac glucomannan, Laminarin, Fucoidan, Porphyran, Lichenin, Lentinan, Pullulan, Mannan, Xylan, Arabinan, Tamarind gum, Cassia gum, Ulvan, Schizophyllan, Maltitol, Lactitol, Tara gum, Dermatan sulfate, Neuraminic acid",
+   "why": "Do not end in -ose, so outside the reworded prompt (not wrong under the old wording).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-18",
+   "what": "Added answer(s): Melibiose, Isomaltose, Maltulose, Isomaltulose, Allolactose, Xylulose, Xylobiose, Galactobiose, Mannobiose, Sedoheptulose, Laminaribiose, Rhamnulose, Fuculose",
+   "why": "Sugars named through the same roots (malt, milk, wood, manna, honey, stonecrop, kelp), needed for a complete -ose list.",
+   "source": "https://en.wiktionary.org/wiki/sedoheptulose"
+  },
+  {
+   "id": "carbohydrates-18",
+   "what": "Sources rebuilt around etymology pages that were opened",
+   "why": "Carrageenan and Arabinose pages no longer bear on the set.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-19",
+   "what": "Reworded prompt from \"Name a sugar acid, such as a uronic, aldonic, aldaric or sialic-type acid\" to \"Name a sugar acid: a mono- or disaccharide with a carboxylic acid group (its lactones and phosphates count)\"",
+   "why": "\"Such as\" left ascorbic acid, muramic acid, phosphoglycerates and lactobionic acid open to argument. The new wording settles each one.",
+   "source": "MeSH tree, Sugar Acids (D09.811), https://id.nlm.nih.gov/mesh/"
+  },
+  {
+   "id": "carbohydrates-19",
+   "what": "Tartaric acid: removed alias(es) Tartarate",
+   "why": "Misspelling; the word is tartrate.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-19",
+   "what": "Added answer(s): Tartronic acid",
+   "why": "It was on the reject list, but it is the three-carbon aldaric acid and MeSH lists tartronates under Sugar Acids.",
+   "source": "MeSH tree, Sugar Acids (D09.811), https://id.nlm.nih.gov/mesh/"
+  },
+  {
+   "id": "carbohydrates-19",
+   "what": "Added answer(s): Gluconolactone, Glucuronolactone, 6-Phosphogluconolactone, 2-Phosphoglyceric acid, 2,3-Bisphosphoglyceric acid, 1,3-Bisphosphoglyceric acid, Cellobionic acid",
+   "why": "Lactones, phosphates and disaccharide acids a student would type under the settled wording.",
+   "source": "MeSH tree, Sugar Acids (D09.811), https://id.nlm.nih.gov/mesh/"
+  },
+  {
+   "id": "carbohydrates-19",
+   "what": "Sources: dropped wikipedia.org/wiki/Ketose; added MeSH tree, Sugar Acids (D09.811), https://id.nlm.nih.gov/mesh/; https://en.wikipedia.org/wiki/Muramic_acid; https://en.wikipedia.org/wiki/Lactobionic_acid; General knowledge: aldonic, uronic and aldaric acids named systematically from each aldose, taught in carbohydrate chemistry",
+   "why": "The Ketose page supports none of the acids.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-20",
+   "what": "Endo S: removed alias(es) EndoS2",
+   "why": "A separate enzyme with a different substrate range; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-20",
+   "what": "Added answer(s): EndoS2",
+   "why": "Split from Endo S.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Reworded prompt from \"Name an inherited disorder caused by a missing or faulty glycosidase\" to \"Name an inherited condition caused by a missing, low or faulty glycosidase\"",
+   "why": "Lets in adult lactose intolerance, which is inherited low lactase rather than a disorder of a broken enzyme.",
+   "source": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Congenital lactase deficiency: removed alias(es) lactose intolerance, lactase deficiency, lactase non-persistence",
+   "why": "Congenital deficiency is a rare infant disorder; ordinary lactose intolerance is the common adult trait. Now separate answers.",
+   "source": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Added answer(s): Lactose intolerance",
+   "why": "Split from Congenital lactase deficiency.",
+   "source": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Sanfilippo syndrome type B: removed alias(es) Sanfilippo, Sanfilippo syndrome, MPS III",
+   "why": "Only type B is a glycosidase defect; type A (the best known) and D are sulfatases and C is an acetyltransferase.",
+   "source": "https://en.wikipedia.org/wiki/Sanfilippo_syndrome"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Morquio syndrome type B: removed alias(es) Morquio, Morquio syndrome, MPS IV",
+   "why": "Only type B is a glycosidase defect; the common type A is a sulfatase.",
+   "source": "https://en.wikipedia.org/wiki/Mucopolysaccharidosis"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Hurler syndrome: removed alias(es) mucopolysaccharidosis, MPS",
+   "why": "The whole family, several of whose members are not glycosidase defects.",
+   "source": "https://en.wikipedia.org/wiki/Mucopolysaccharidosis"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Polycystic liver disease renamed to GANAB polycystic kidney and liver disease; alias PCLD removed",
+   "why": "Polycystic liver disease has several genes, most of them not glycosidases; GANAB is the catalytic subunit of glucosidase II.",
+   "source": "PubMed title search: \"Novel GANAB variants associated with polycystic liver disease\", https://pubmed.ncbi.nlm.nih.gov/33097077/"
+  },
+  {
+   "id": "carbohydrates-21",
+   "what": "Sources: added https://medlineplus.gov/genetics/condition/lactose-intolerance/; https://en.wikipedia.org/wiki/Sanfilippo_syndrome; General knowledge: MOGS-CDG, trehalase deficiency and GANAB disease, taught in human genetics and glycobiology courses",
+   "why": "Supports the new split.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-22",
+   "what": "Added answer(s): Heparin",
+   "why": "It was on the reject list, but heparin inhibits heparanase, an endo-beta-glucuronidase.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6548846"
+  },
+  {
+   "id": "carbohydrates-22",
+   "what": "Sources: added https://pmc.ncbi.nlm.nih.gov/articles/PMC6548846",
+   "why": "Supports heparin, pixatimod and roneparstat.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-23",
+   "what": "Rewrote note: Wilhelm Koenigs and his student Edward Knorr published their glycosyl bromide method in 1901; a century on, no single donor works for every linkage.",
+   "why": "The old note said they opened the field; Arthur Michael made glycosides from a glycosyl chloride in 1879.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675295"
+  },
+  {
+   "id": "carbohydrates-23",
+   "what": "Thioglycoside: removed alias(es) thioether, thiol, thiophenol",
+   "why": "Neither the donor nor the leaving group: a free thiol is what you add to make the donor.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-23",
+   "what": "Sources: added https://en.wikipedia.org/wiki/Koenigs%E2%80%93Knorr_reaction; https://pmc.ncbi.nlm.nih.gov/articles/PMC7675295",
+   "why": "Support the rewritten note.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-24",
+   "what": "Reworded prompt from \"Name an activated sugar (nucleotide-linked or dolichol-linked) that human cells use to build glycans\" to \"Name an activated sugar or sugar alcohol (nucleotide- or dolichol-linked) that human cells use to build glycans\"",
+   "why": "CDP-ribitol is an accepted answer, but ribitol is a sugar alcohol, not a sugar.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-25",
+   "what": "Removed answer(s): Olivomose",
+   "why": "No PubChem record and no PubMed hit, so it could not be confirmed.",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/"
+  },
+  {
+   "id": "carbohydrates-25",
+   "what": "Sources: added PubChem structure records for oliose, olivose, nogalose, chalcose, ravidosamine, evernitrose, boivinose, sarmentose, cymarose, amicetose, rhodinose, ristosamine, acosamine, noviose and forosamine, https://pubchem.ncbi.nlm.nih.gov/",
+   "why": "Formulas confirm the missing oxygen.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-27",
+   "what": "Reworded prompt from \"Name a human lectin or a family of human lectins\" to \"Name a human lectin or lectin family (proteins with a C-type lectin domain count)\"",
+   "why": "CD69, CD93, LOX-1, DEC-205 and similar have the fold but little or no proven sugar binding, so an expert would have disputed them.",
+   "source": "UniProt domain annotations and the HumanLectome confidence grades"
+  },
+  {
+   "id": "carbohydrates-27",
+   "what": "Rewrote note: Gilbert Ashwell and Anatol Morell met the liver's lectin by chasing why blood proteins stripped of sialic acid vanish so quickly from the circulation.",
+   "why": "\"Within minutes\" could not be confirmed in a source.",
+   "source": "https://en.wikipedia.org/wiki/Asialoglycoprotein_receptor"
+  },
+  {
+   "id": "carbohydrates-27",
+   "what": "Sources: added https://en.wikipedia.org/wiki/Asialoglycoprotein_receptor; https://www.imperial.ac.uk/research/animallectins/ctld/classes/M-type1.html; UniProt C-type lectin domain annotations for LY75, OLR1, PLA2R1 and CLEC1B, https://rest.uniprot.org/",
+   "why": "Cover the five answers missing from HumanLectome (EDEM1, DEC-205, LOX-1, PLA2R, CLEC-2).",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-28",
+   "what": "Removed answer(s): GM1",
+   "why": "Plain GM1 is a normal ganglioside; the sources list only fucosyl-GM1 and asialo-GM1 as tumor antigens.",
+   "source": "https://www.kegg.jp/kegg/disease/br08441.html"
+  },
+  {
+   "id": "carbohydrates-28",
+   "what": "Removed answer(s): Disialyl Lewis a",
+   "why": "It is the normal colon form, lost (not gained) as sialyl Lewis a rises in cancer.",
+   "source": "Search results for PMC8582462 figure 6 and PMC4033451"
+  },
+  {
+   "id": "carbohydrates-28",
+   "what": "Sialyl-Tn: removed alias(es) CA72-4, TAG-72",
+   "why": "TAG-72 is a mucin-type glycoprotein and CA72-4 is the assay for it; the sugar is only its epitope.",
+   "source": "https://en.wikipedia.org/wiki/Tumor-associated_glycoprotein_72"
+  },
+  {
+   "id": "carbohydrates-28",
+   "what": "Polysialic acid: removed alias(es) PSA-NCAM",
+   "why": "That is the protein NCAM carrying the sugar.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "carbohydrates-28",
+   "what": "Rewrote note: The CA19-9 blood test can miss tumors in the roughly 10% of people who lack the fucosyltransferase needed to make its sugar, sialyl Lewis a.",
+   "why": "The figure in the source is about 10%; the old range was not sourced.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/30275214/"
+  },
+  {
+   "id": "carbohydrates-28",
+   "what": "Sources: added KEGG Cancer-associated Carbohydrates, https://www.kegg.jp/kegg/disease/br08441.html; https://pmc.ncbi.nlm.nih.gov/articles/PMC3878310; https://pubmed.ncbi.nlm.nih.gov/30275214/",
+   "why": "Cover Lewis a, b and x, sialyl-T, Gb3, CA50, O-acetyl-GD2 and the note.",
+   "source": "Opened during this check"
+  },
+  {
+   "id": "carbohydrates-29",
+   "what": "Removed answer(s): Petasis-Ferrier rearrangement",
+   "why": "A tetrahydropyranone synthesis named after the Ferrier reaction, not a carbohydrate reaction.",
+   "source": "General knowledge"
+  }
+ ]
+}

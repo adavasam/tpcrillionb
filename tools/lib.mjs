@@ -1,0 +1,60 @@
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { normalize, keysOf, TIER_ORDER, distance, allowanceFor, encodeDay } from '../site/js/rules.mjs';
+export const DIFFICULTIES = ['easy', 'medium', 'hard'];
+export const readJson = path => JSON.parse(readFileSync(path, 'utf8'));
+export const MIN_ANSWERS = 8;
+/** Returns { errors, warnings } for one prompt. */
+export function checkPrompt(p) {
+  const errors = [], warnings = [], at = p.id || p.text || '(no id)', err = m => errors.push(`${at}: ${m}`), warn = m => warnings.push(`${at}: ${m}`);
+  if (!/^[a-z0-9-]+-\d{2}$/.test(p.id || '')) err('id must look like topic-slug-01');
+  if (typeof p.text !== 'string' || !/^Name /.test(p.text)) err('text must start with "Name "');
+  if ((p.text || '').length > 130) err(`text is ${p.text.length} characters (limit 130)`);
+  if (/\.$/.test(p.text || '')) err('text must not end with a period');
+  if (!DIFFICULTIES.includes(p.difficulty)) err('difficulty must be easy, medium or hard');
+  if (!/^[a-z0-9-]+$/.test(p.family || '')) err('family must be a kebab-case slug');
+  if (typeof p.note !== 'string' || p.note.length < 20 || p.note.length > 220) err('note must be 20 to 220 characters');
+  if (!Array.isArray(p.sources) || !p.sources.length || p.sources.some(s => typeof s !== 'string' || s.length < 6)) err('needs at least one source');
+  const answers = Array.isArray(p.answers) ? p.answers : [];
+  if (answers.length < MIN_ANSWERS) err(`only ${answers.length} answers (need ${MIN_ANSWERS})`);
+  const owner = new Map(), counts = Object.fromEntries(TIER_ORDER.map(t => [t, 0]));
+  for (const a of answers) {
+    if (typeof a.answer !== 'string' || !normalize(a.answer)) { err('blank answer'); continue; }
+    if (!(a.tier in counts)) err(`"${a.answer}" has unknown tier ${a.tier}`); else counts[a.tier]++;
+    if (a.aliases && (!Array.isArray(a.aliases) || a.aliases.some(x => typeof x !== 'string' || !normalize(x)))) err(`"${a.answer}" has a bad alias`);
+    for (const k of keysOf(a)) {
+      if (owner.has(k) && owner.get(k) !== a.answer) err(`"${k}" points to both "${owner.get(k)}" and "${a.answer}"`);
+      else if (owner.has(k)) err(`"${a.answer}" is listed twice`);
+      owner.set(k, a.answer);
+    }
+  }
+  for (const t of TIER_ORDER) if (answers.length && !counts[t]) err(`no answer in tier "${t}"`);
+  if (counts.well > 5) warn(`${counts.well} answers in "well"`);
+  if (counts.off > Math.max(4, answers.length * .35)) warn(`${counts.off} of ${answers.length} answers in "off"`);
+  for (const r of p.reject || []) if (owner.has(normalize(r))) err(`"${r}" is both accepted and rejected`);
+  return { errors, warnings };
+}
+export function checkBank(bank) {
+  const errors = [], warnings = [], ids = new Set(), texts = new Map();
+  if (!bank || !/^[a-z0-9-]+$/.test(bank.topic || '') || !Array.isArray(bank.prompts)) return { errors: ['bank needs a topic slug and a prompts array'], warnings };
+  for (const p of bank.prompts) {
+    const r = checkPrompt(p); errors.push(...r.errors); warnings.push(...r.warnings);
+    if (ids.has(p.id)) errors.push(`${p.id}: duplicate id`); ids.add(p.id);
+    if (p.id && !p.id.startsWith(bank.topic + '-')) errors.push(`${p.id}: id must start with ${bank.topic}-`);
+    const t = normalize(p.text || ''); if (texts.has(t)) errors.push(`${p.id}: same text as ${texts.get(t)}`); texts.set(t, p.id);
+  }
+  return { errors, warnings };
+}
+export function loadBanks(dir) {
+  return existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => ({ file: f, ...readJson(`${dir}/${f}`) })) : [];
+}
+/** Real terms within typo range of an accepted answer, so the game never "corrects" into a different molecule. */
+export function nearTerms(prompt, lexicon) {
+  const keys = [...new Set(prompt.answers.flatMap(keysOf))], own = new Set(keys), near = new Set((prompt.reject || []).map(normalize));
+  for (const term of lexicon) {
+    if (own.has(term) || !allowanceFor(term)) continue;
+    if (keys.some(k => distance(term, k, allowanceFor(term)) <= allowanceFor(term))) near.add(term);
+  }
+  return [...near].filter(k => k && !own.has(k)).sort();
+}
+export const buildLexicon = (banks, lookalikes) => new Set([...banks.flatMap(b => b.prompts.flatMap(p => [...p.answers.flatMap(keysOf), ...(p.reject || []).map(normalize)])), ...lookalikes.map(normalize)]);
+export const dayPayload = (prompts, lexicon) => JSON.stringify(encodeDay({ prompts: prompts.map(p => ({ id: p.id, text: p.text, note: p.note, answers: p.answers.map(({ answer, tier, aliases }) => ({ answer, tier, ...(aliases?.length ? { aliases } : {}) })), near: nearTerms(p, lexicon) })) }));

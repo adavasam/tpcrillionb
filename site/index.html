@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>TPCrillionB: a new gel every day</title>
+<meta name="description" content="A daily chemical biology game for TPCB students. Seven prompts, 25 seconds each. The rarer your answer, the farther it runs down the gel.">
+<meta name="theme-color" content="#0d0818">
+<meta property="og:title" content="TPCrillionB">
+<meta property="og:description" content="Seven lanes, 25 seconds each. Rarer answers run farther.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-phase="intro">
+<main id="game">
+  <section id="rig" aria-hidden="true">
+    <canvas id="gel"></canvas>
+    <div id="lane-tags"><span>kb</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+    <div id="tier-lines"></div>
+  </section>
+
+  <section id="bench">
+    <header id="bar">
+      <span id="brand">TPCrillionB</span>
+      <span id="lane-label"></span>
+      <span id="score-wrap"><b id="score">0</b><small>/700</small></span>
+      <button id="mute-btn" class="icon" type="button" aria-label="Turn sound off" aria-pressed="false"></button>
+      <button id="help-btn" class="icon" type="button" aria-label="How to play">?</button>
+    </header>
+
+    <div id="intro" class="stage">
+      <h1><span>TPC</span><span>rillion</span><span>B</span></h1>
+      <p class="tagline">A new gel every day. Run it like nobody else would.</p>
+      <ul class="protocol">
+        <li><b>Load</b> seven lanes: one prompt each, one answer each.</li>
+        <li><b>Hurry.</b> You get 25 seconds per lane.</li>
+        <li><b>Think small.</b> The answer everyone gives is stuck in the well. Rare ones run to the bottom.</li>
+      </ul>
+      <button id="start-btn" class="primary" type="button">Run today’s gel</button>
+      <p id="day-line" class="fine"></p>
+      <p id="boot-error" class="error" role="alert" hidden></p>
+    </div>
+
+    <div id="prompt-card" class="stage" hidden>
+      <div class="tape"><p id="prompt-number"></p><h2 id="prompt-text"></h2></div>
+      <div id="supply" aria-hidden="true"><span id="timer-number">25</span><i><b></b></i></div>
+      <form id="answer-form" autocomplete="off">
+        <label for="answer" class="sr">Your answer</label>
+        <input id="answer" type="text" maxlength="128" placeholder="pipette one answer" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+        <button id="submit-btn" class="primary" type="submit">Load</button>
+      </form>
+      <p id="answer-status" role="status"></p>
+    </div>
+
+    <div id="running" class="stage" hidden><p id="running-answer"></p><p class="fine">running at 120 V</p></div>
+
+    <div id="landing" class="stage" hidden aria-live="polite">
+      <p id="land-tier"></p><p id="land-answer"></p><p id="land-points"></p><p id="land-quip"></p>
+      <p id="land-note" class="note"></p>
+      <button id="next-btn" class="primary" type="button">Next lane</button>
+    </div>
+
+    <div id="results" class="stage" hidden></div>
+  </section>
+</main>
+
+<dialog id="help-dialog" aria-labelledby="help-title">
+  <h2 id="help-title">Protocol</h2>
+  <p>Everyone gets the same seven prompts each day. A new set is ready at midnight in New York.</p>
+  <p>Type one answer per lane. If it isn’t accepted, keep trying until the 25 seconds are up. If it looks like a typo, the game shows its reading and you press Load again to accept.</p>
+  <ul id="help-tiers"></ul>
+  <p>Band positions are our best guess at how often chemical biologists would give each answer. Refreshing the page starts the day over.</p>
+  <p class="fine">An unofficial game made for TPCB students. Not affiliated with Krillion, TPCB or its institutions. Built on the open-source <a href="https://github.com/VulcanEon/openkrillion.com-service" rel="noopener">OpenKrillion</a> code (MIT). <a href="https://github.com/adavasam/tpcrillionb" rel="noopener">Source and questions</a></p>
+  <button class="primary" type="button" data-close>Back to the bench</button>
+</dialog>
+<script type="module" src="js/app.mjs"></script>
+<noscript>TPCrillionB needs JavaScript to run the gel.</noscript>
+</body>
+</html>

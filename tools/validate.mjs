@@ -1,0 +1,36 @@
+#!/usr/bin/env node
+// Checks everything that ships: banks, day files, spacing and the site itself.
+import { readdirSync, readFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { loadBanks, checkBank, readJson } from './lib.mjs';
+import { decodeDay, normalize, matchAnswer, keysOf } from '../site/js/rules.mjs';
+const root = fileURLToPath(new URL('..', import.meta.url)), errors = [], fail = m => errors.push(m);
+const banks = loadBanks(root + 'content/banks'); for (const b of banks) errors.push(...checkBank(b).errors);
+const byId = new Map(banks.flatMap(b => b.prompts.map(p => [p.id, p])));
+const config = readJson(root + 'site/data/config.json'), files = readdirSync(root + 'site/data/days').sort();
+if (!/^\d{4}-\d\d-\d\d$/.test(config.start)) fail('config.start is not a date');
+if (files.length !== config.days) fail(`${files.length} day files, config says ${config.days}`);
+const ids = new Map(), texts = new Map(), lastFamily = new Map(); let answers = 0, close = 0;
+for (let d = 1; d <= config.days; d++) {
+  const path = `${root}site/data/days/${String(d).padStart(3, '0')}.json`; if (!existsSync(path)) { fail(`missing day ${d}`); continue; }
+  const { prompts } = decodeDay(readJson(path)); if (prompts.length !== 7) fail(`day ${d} has ${prompts.length} prompts`);
+  const mix = prompts.map(p => byId.get(p.id)?.difficulty[0]).join(''); if (mix !== 'eemmmhh') fail(`day ${d} difficulty order is ${mix}`);
+  for (const p of prompts) {
+    const src = byId.get(p.id); if (!src) { fail(`day ${d}: ${p.id} is not in the banks`); continue; }
+    if (src.text !== p.text || src.answers.length !== p.answers.length) fail(`day ${d}: ${p.id} is out of date, run tools/schedule.mjs`);
+    if (ids.has(p.id)) fail(`${p.id} is used on days ${ids.get(p.id)} and ${d}`); ids.set(p.id, d);
+    const t = normalize(p.text); if (texts.has(t)) fail(`days ${texts.get(t)} and ${d} share a prompt`); texts.set(t, d);
+    if (lastFamily.has(src.family) && d - lastFamily.get(src.family) < 21) close++; lastFamily.set(src.family, d);
+    for (const a of p.answers) { answers++; for (const k of [a.answer, ...(a.aliases || [])]) if (matchAnswer(k, p.answers, p.near)?.answer !== a.answer) fail(`${p.id}: typing "${k}" does not give "${a.answer}"`); }
+    for (const n of p.near) if (p.answers.some(a => keysOf(a).includes(n))) fail(`${p.id}: near term "${n}" is also an answer`);
+  }
+}
+const walk = dir => readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? (e.name === 'days' ? [] : walk(`${dir}/${e.name}`)) : [`${dir}/${e.name}`]);
+for (const f of walk(root + 'site')) {
+  if (!/\.(html|css|mjs|svg|json)$/.test(f)) continue; const text = readFileSync(f, 'utf8');
+  if (/krillion\.io|plausible|googletagmanager|clarity\.ms/i.test(text)) fail(`${f}: refers to krillion.io or analytics`);
+  if (/(?:src|href)="\/|url\(['"]?\/|fetch\(['"`]\//.test(text)) fail(`${f}: has a root-absolute path, which breaks on project Pages`);
+}
+errors.slice(0, 60).forEach(e => console.log('ERROR ' + e));
+console.log(`${config.days} days, ${ids.size} prompts, ${answers} answers, ${close} same-family repeats under 21 days, ${errors.length} errors`);
+process.exit(errors.length ? 1 : 0);

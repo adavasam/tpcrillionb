@@ -1,0 +1,82 @@
+// Scoring, dates and answer matching.
+// etDate, resetAt and distance come from OpenKrillion (MIT, see LICENSE).
+export const TIERS = {
+  well: { name: 'Stuck in the well', score: 10, emoji: '🟫', color: '#b9a78f', blurb: 'Too big to move. Everyone loads this one.' },
+  high: { name: 'High band', score: 25, emoji: '🟨', color: '#f6d743', blurb: 'It entered the gel, at least.' },
+  mid: { name: 'Mid-gel', score: 50, emoji: '🟧', color: '#ff9a3c', blurb: 'A clean band, right where you hoped.' },
+  low: { name: 'Low band', score: 75, emoji: '🟥', color: '#ff5a36', blurb: 'Small, fast and rarely seen.' },
+  off: { name: 'Ran off the gel', score: 100, emoji: '🟪', color: '#c77dff', blurb: 'It is in the buffer now. Perfect.' },
+};
+export const TIER_ORDER = ['well', 'high', 'mid', 'low', 'off'];
+export const BANDS = [
+  { min: 0, max: 140, tier: 'well', name: 'Check the leads', text: 'Was the power supply on?' },
+  { min: 141, max: 260, tier: 'high', name: 'Rotation student', text: 'A respectable first gel.' },
+  { min: 261, max: 400, tier: 'mid', name: 'Publishable', text: 'Supplementary figure, but publishable.' },
+  { min: 401, max: 550, tier: 'low', name: 'Main-text figure', text: 'Crisp lanes. Reviewer 2 has no notes.' },
+  { min: 551, max: 700, tier: 'off', name: 'Cover art', text: 'Frame this gel.' },
+];
+export const ROUND_MS = 25000;
+export const PREVIEW_MS = 3000;
+export const ROUNDS = 7;
+export const SITE_URL = 'https://adavasam.github.io/tpcrillionb/';
+export const REPO_URL = 'https://github.com/adavasam/tpcrillionb';
+export const bandFor = score => [...BANDS].reverse().find(b => score >= b.min) || BANDS[0];
+
+const GREEK = { α: 'alpha', β: 'beta', γ: 'gamma', δ: 'delta', ε: 'epsilon', ϵ: 'epsilon', ζ: 'zeta', η: 'eta', θ: 'theta', ι: 'iota', κ: 'kappa', λ: 'lambda', μ: 'mu', ν: 'nu', ξ: 'xi', π: 'pi', ρ: 'rho', σ: 'sigma', ς: 'sigma', τ: 'tau', φ: 'phi', ϕ: 'phi', χ: 'chi', ψ: 'psi', ω: 'omega' };
+export const normalize = value => String(value).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/[Ͱ-Ͽ]/g, c => GREEK[c] || '').replace(/ø/g, 'o').replace(/ß/g, 'ss').replace(/æ/g, 'ae').replace(/ł/g, 'l')
+  .replace(/&/g, 'and').replace(/^\s*(the|an|a)\s+(?=\S)/, '').replace(/[^a-z0-9]/g, '');
+
+export function etDate(now = Date.now()) {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(now));
+}
+export function resetAt(date) {
+  const next = new Date(date + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
+  const day = next.toISOString().slice(0, 10);
+  const probe = new Date(day + 'T04:00:00Z');
+  return etDate(probe) === day ? probe.getTime() : Date.parse(day + 'T05:00:00Z');
+}
+// Day 1 is config.start. After the last day the set repeats; the number keeps counting.
+export function dayFor(date, config) {
+  const index = Math.max(0, Math.round((Date.parse(date) - Date.parse(config.start)) / 86400000));
+  return { dayNumber: index + 1, file: String(index % config.days + 1).padStart(3, '0') };
+}
+export function distance(a, b, limit = Infinity) {
+  if (Math.abs(a.length - b.length) > limit) return limit + 1;
+  let row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++) next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (Math.min(...next) > limit) return limit + 1;
+    row = next;
+  }
+  return row[b.length];
+}
+// One or two letters separate many real molecules, so typo forgiveness is tight.
+export const allowanceFor = key => key.length < 6 ? 0 : key.length < 12 ? 1 : 2;
+const digits = key => key.replace(/[^0-9]/g, '');
+export const keysOf = answer => [...new Set([answer.answer, ...(answer.aliases || [])].map(normalize))].filter(Boolean);
+/** near: normalized real terms that are close to an accepted answer but are not one. */
+export function matchAnswer(input, answers, near = []) {
+  const key = normalize(input);
+  if (!key || key.length > 128) return null;
+  const entries = answers.flatMap(a => keysOf(a).map(k => ({ a, key: k })));
+  const exact = entries.find(e => e.key === key);
+  if (exact) return { ...exact.a, correction: false };
+  if (near.includes(key)) return null;
+  const allowance = allowanceFor(key);
+  if (!allowance) return null;
+  const close = entries.filter(e => digits(e.key) === digits(key) && allowanceFor(e.key) > 0)
+    .map(e => ({ ...e, d: distance(key, e.key, allowance) })).filter(e => e.d <= allowance).sort((x, y) => x.d - y.d);
+  if (!close.length) return null;
+  const tied = close.filter(e => e.d === close[0].d);
+  if (tied.some(e => e.a.answer !== tied[0].a.answer)) return null;
+  return { ...tied[0].a, correction: true };
+}
+export function shareText(dayNumber, results) {
+  const score = results.reduce((s, r) => s + r.score, 0);
+  return `TPCrillionB gel #${dayNumber} 🧬\n${score}/700\n${results.map(r => TIERS[r.tier]?.emoji || '⬛').join('')}\n${SITE_URL}`;
+}
+export const encodeDay = day => ({ v: 1, d: bytesToBase64(new TextEncoder().encode(JSON.stringify(day))) });
+export const decodeDay = file => JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.d), c => c.charCodeAt(0))));
+function bytesToBase64(bytes) { let s = ''; for (const b of bytes) s += String.fromCharCode(b); return btoa(s); }

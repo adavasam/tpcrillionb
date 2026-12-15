@@ -1,0 +1,298 @@
+{
+ "changes": [
+  {
+   "id": "kinase-inhibitors-01",
+   "what": "Added clinic shorthand (tofa, bari, upa, ruxo where relevant) and CTP-543 for deuruxolitinib",
+   "why": "Students and clinicians type these short forms",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-10",
+   "what": "Added clinic shorthand (tofa, bari, upa, ruxo where relevant) and CTP-543 for deuruxolitinib",
+   "why": "Students and clinicians type these short forms",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-28",
+   "what": "Added clinic shorthand (tofa, bari, upa, ruxo where relevant) and CTP-543 for deuruxolitinib",
+   "why": "Students and clinicians type these short forms",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Prompt narrowed from \"a small-molecule drug\" to \"an approved kinase inhibitor\"",
+   "why": "Under the old wording pyruvate kinase (mitapivat label: \"binding to the pyruvate kinase tetramer\") and viral thymidine kinase (acyclovir) were arguably right but missing; all remaining answers come from kinase inhibitor labels",
+   "source": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:mitapivat"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Added CMV UL97 kinase",
+   "why": "Maribavir (Livtencity, approved November 2021) is labeled as a CMV pUL97 protein kinase inhibitor",
+   "source": "openFDA label, Livtencity (maribavir), https://api.fda.gov/drug/label.json?search=openfda.brand_name:Livtencity"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Added LTK",
+   "why": "The lorlatinib label lists activity against TYK1, which is the UniProt synonym of LTK",
+   "source": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:lorlatinib and https://www.uniprot.org/uniprotkb/P29376"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "DDR2, RON, IRAK1, TYRO3, ACK1 to low; NEK11, MAP4K5, STK36, MEK4 to off",
+   "why": "The second group is far less likely to be typed",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-03",
+   "what": "Added SuRTK106 for STYK1 and the full name of AATK",
+   "why": "Older kinome names",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Added T-cell lymphoma as an alias of anaplastic large cell lymphoma",
+   "why": "ALCL (crizotinib) is the T-cell lymphoma with an approved kinase inhibitor; before, the term was auto-corrected to B-cell lymphoma",
+   "source": "General knowledge: ALCL is a mature T-cell lymphoma (WHO classification)"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Tissue-agnostic answer now also covers RET fusion and BRAF V600E solid tumors",
+   "why": "Selpercatinib and dabrafenib plus trametinib have tissue-agnostic indications too",
+   "source": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:selpercatinib"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Histiocytic neoplasm answer now displays the labeled group and accepts Langerhans cell histiocytosis and Rosai-Dorfman disease",
+   "why": "Cobimetinib is labeled for histiocytic neoplasms as a group",
+   "source": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:cobimetinib"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Added aliases: dermatofibrosarcoma, giant cell tumor of the tendon sheath, aggressive systemic mastocytosis, HR/ER-positive breast cancer, ccRCC",
+   "why": "Same disease or the labeled subtype",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Rejected adrenal cancer",
+   "why": "It was auto-corrected to renal cancer",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-05",
+   "what": "Added cytomegalovirus infection",
+   "why": "Maribavir, a CMV pUL97 kinase inhibitor, is approved for refractory post-transplant CMV",
+   "source": "openFDA label, Livtencity (maribavir), https://api.fda.gov/drug/label.json?search=openfda.brand_name:Livtencity"
+  },
+  {
+   "id": "kinase-inhibitors-05",
+   "what": "Added aliases: immunodeficiency (APDS), baldness, dermatitis, angiofibroma, seizure, acute and chronic GVHD, graft rejection",
+   "why": "Plausible wordings of listed conditions that were refused",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-05",
+   "what": "Added coronary artery disease / restenosis",
+   "why": "Stents eluting everolimus, sirolimus or zotarolimus are FDA-approved for it, and prompt 17 already counts stents",
+   "source": "https://www.fda.gov/medical-devices/recently-approved-devices/elunirr-ridaforolimus-eluting-coronary-stent-system-p170008"
+  },
+  {
+   "id": "kinase-inhibitors-06",
+   "what": "Added maribavir under M",
+   "why": "Approved CMV kinase inhibitor missing from the example names; no new letter is opened",
+   "source": "openFDA label, Livtencity (maribavir), https://api.fda.gov/drug/label.json?search=openfda.brand_name:Livtencity"
+  },
+  {
+   "id": "kinase-inhibitors-07",
+   "what": "Added thiamine pyrophosphokinase, ribose-phosphate pyrophosphokinase and D-ribulokinase (FGGY)",
+   "why": "Human small-molecule kinases by name and EC class (2.7.6.2, 2.7.6.1, 2.7.1.47) that were missing",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-07",
+   "what": "Added generic names (lipid kinase, phosphatidylinositol kinase, inositol kinase, galactose kinase) and missing isoforms (HKDC1, AK3 to AK9, CKMT1/2, PGK2, PI3KC2)",
+   "why": "Correct terms that were refused",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-08",
+   "what": "Added D for deuterium and two very common misspellings",
+   "why": "flourine was too far off in a short word to be reliably forgiven",
+   "source": "General knowledge: element names"
+  },
+  {
+   "id": "kinase-inhibitors-09",
+   "what": "Added parent stems -dil and -imod",
+   "why": "Both are official USAN stems found in netarsudil and dormapimod, as -imus already was for -rolimus",
+   "source": "https://www.ama-assn.org/system/files/stem-list-cumulative.xlsx"
+  },
+  {
+   "id": "kinase-inhibitors-09",
+   "what": "Rejected fitinib, atinib, zertinib, xertinib and ibrutinib",
+   "why": "Not current stems (or a drug, not a stem) but auto-corrected to -citinib, -batinib, -ertinib or -brutinib",
+   "source": "https://www.ama-assn.org/system/files/stem-list-cumulative.xlsx"
+  },
+  {
+   "id": "kinase-inhibitors-12",
+   "what": "Added exon 21, gatekeeper mutation, C797N, G724A and the recurrent named exon 19 deletions and exon 20 insertions as aliases",
+   "why": "Label wording and the most frequent variants in 43 lung cohorts were refused",
+   "source": "https://www.cbioportal.org/"
+  },
+  {
+   "id": "kinase-inhibitors-12",
+   "what": "Added V834L, V843I, V769L/M, E884K, T725M, V802F and restored L844V",
+   "why": "Each is reported in lung cancer with altered signaling or EGFR inhibitor response; L844V appears among on-target osimertinib resistance mutations in current reviews",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11632430/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10236141/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12427748/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2633425/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7716156/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13563458/"
+  },
+  {
+   "id": "kinase-inhibitors-13",
+   "what": "Added development codes and Chinese brand names",
+   "why": "Same drugs; codes are common in papers and vendor catalogs",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-14",
+   "what": "Added BAZ1B (WSTF) and PKDCC (VLK); WEE1 moved to low",
+   "why": "UniProt gives both EC 2.7.10.2, non-receptor protein tyrosine kinase; WEE1 is a well-known drug target",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-14",
+   "what": "Added synonyms p60src, EMT, RAFTK, KOS1, HYL and ZAP",
+   "why": "UniProt synonyms of listed kinases",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-14",
+   "what": "Rejected SLK",
+   "why": "Official symbol of a serine/threonine kinase, though also an old synonym of FYN",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-16",
+   "what": "Added Livtencity",
+   "why": "Maribavir is labeled a CMV pUL97 kinase inhibitor",
+   "source": "openFDA label, Livtencity (maribavir), https://api.fda.gov/drug/label.json?search=openfda.brand_name:Livtencity"
+  },
+  {
+   "id": "kinase-inhibitors-16",
+   "what": "Exkivity moved from off to low",
+   "why": "Keeps off within a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-16",
+   "what": "Added full US product names (Xeljanz XR, Afinitor Disperz, Rinvoq LQ, Kisqali Femara Co-Pack, Avmapki Fakzynja Co-Pack) and near-identical EU spellings",
+   "why": "Listed as separate brand names in Drugs@FDA but refused",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-17",
+   "what": "Added stent brands (Cypher, Xience, Promus, Synergy, Resolute Onyx), nab-sirolimus and development codes",
+   "why": "Endeavor, EluNIR and BioFreedom were accepted but the better-known stents were not",
+   "source": "General knowledge: drug coatings of the FDA-approved Cypher, Xience, Promus, Synergy and Resolute stents"
+  },
+  {
+   "id": "kinase-inhibitors-18",
+   "what": "Added maribavir",
+   "why": "FDA-approved 23 November 2021 and labeled a pUL97 kinase inhibitor; name does not end in -tinib",
+   "source": "openFDA label, Livtencity (maribavir), https://api.fda.gov/drug/label.json?search=openfda.brand_name:Livtencity"
+  },
+  {
+   "id": "kinase-inhibitors-27",
+   "what": "Added maribavir",
+   "why": "Formula C15H19Cl2N3O4, a 5,6-dichlorobenzimidazole",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/compound/maribavir"
+  },
+  {
+   "id": "kinase-inhibitors-19",
+   "what": "Added the solvent front, the conserved αC glutamate and the individual N-lobe β strands",
+   "why": "Named parts of nearly every kinase domain that were refused",
+   "source": "General knowledge: kinase domain anatomy as used in inhibitor design; KLIFS pocket regions"
+  },
+  {
+   "id": "kinase-inhibitors-19",
+   "what": "Added residue names (Lys72, Asp166, Asp184, xDFG, AXK), cleft, catalytic site, ribose pocket and similar as aliases",
+   "why": "Same features under their PKA numbering or looser names; \"catalytic site\" was auto-corrected to \"catalytic spine\"",
+   "source": "General knowledge: PKA residue numbering, taught with the kinase fold"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Added FER, FRK, AKT2, INSR, IGF1R, JAK1, FGFR4, TEK, MERTK, MAP3K3, KDR and PRKCE",
+   "why": "Each has a published fusion in human tumors or leukemia that was refused",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5009513/ (FER); https://pubmed.ncbi.nlm.nih.gov/15611931/ (FRK); https://pmc.ncbi.nlm.nih.gov/articles/PMC4371965/ (AKT2); https://pubmed.ncbi.nlm.nih.gov/37156213/ (INSR); https://pubmed.ncbi.nlm.nih.gov/30735274/ (IGF1R); https://pubmed.ncbi.nlm.nih.gov/39494835/ (JAK1); https://pmc.ncbi.nlm.nih.gov/articles/PMC13239132/ (FGFR4); https://pubmed.ncbi.nlm.nih.gov/39016330/ (TEK); https://pubmed.ncbi.nlm.nih.gov/40139500/ (MERTK); https://pubmed.ncbi.nlm.nih.gov/33264134/ (MAP3K3); https://pmc.ncbi.nlm.nih.gov/articles/PMC2947772/ (KDR); https://pmc.ncbi.nlm.nih.gov/articles/PMC12546167/ (PRKCE)"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Moved PIK3CB from the reject list to the answers",
+   "why": "PIK3CB fusions are reported in metastatic prostate cancer (PMID 26000489)",
+   "source": "https://jim-bo.github.io/cbio-kb/genes/PIK3CB.html"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Restored AKT3",
+   "why": "An SDCCAG8-AKT3 fusion was published in 2022, independent of the disputed MAGI3-AKT3",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459619/"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Added BCR",
+   "why": "UniProt gives BCR its own kinase activity (EC 2.7.11.1) and prompt 25 already counts it",
+   "source": "https://www.uniprot.org/uniprotkb/P11274"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "Added in vitro kinase assay as a 10-point general answer",
+   "why": "Many players will type just \"kinase assay\", which is right and was refused",
+   "source": "General knowledge: standard name of the method"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "Added cryo-EM, competition binding, malachite green, in-gel kinase assay, in-cell western, immunofluorescence, stopped flow, washout or jump dilution, general fluorescence assay, Luminex, TLC, photoaffinity labeling, DARTS and DSC",
+   "why": "All are in routine use for kinase activity or inhibitor binding",
+   "source": "General knowledge: kinase enzymology and binding methods, taught in chemical biology methods courses"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "Added wording variants (filter binding, KdELECT, nanoDSF, chemical proteomics, pull-down, phospho-specific antibody, kinome array and others)",
+   "why": "Same methods under another common name",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "Rejected yeast two-hybrid",
+   "why": "Close to yeast three-hybrid but it detects protein-protein interactions, not inhibitor binding",
+   "source": "General knowledge: yeast hybrid methods"
+  },
+  {
+   "id": "kinase-inhibitors-22",
+   "what": "Added L387M, L248R, V289F, F317R and T315V/L/M to their residues, and G251E and N368S",
+   "why": "Reported in TKI-resistant patients but refused",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/24456693/ ; https://pubmed.ncbi.nlm.nih.gov/23044928/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7765866/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12304016/"
+  },
+  {
+   "id": "kinase-inhibitors-24",
+   "what": "Added titin, STYK1, STK31, RPS6KL1 and PSKH2",
+   "why": "Reviews and primary papers list them as human pseudokinases",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7813639/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9988210/"
+  },
+  {
+   "id": "kinase-inhibitors-24",
+   "what": "Added generic guanylyl cyclase names and SgK numbers as aliases",
+   "why": "Manning kinome names and family names of listed proteins",
+   "source": "General knowledge: standard synonym, abbreviation or development code"
+  },
+  {
+   "id": "kinase-inhibitors-26",
+   "what": "Added RSKR (current symbol of SGK494), RSKL, DMPK1, DMPK2, Warts and ROK",
+   "why": "Synonyms of listed kinases; RSKR confirmed in UniProt",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-29",
+   "what": "Added plural and spelled-out group names",
+   "why": "Written-out forms of the same groups were refused",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/12471243/"
+  }
+ ]
+}

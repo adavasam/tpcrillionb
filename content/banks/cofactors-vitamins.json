@@ -1,0 +1,8278 @@
+{
+ "topic": "cofactors-vitamins",
+ "prompts": [
+  {
+   "id": "cofactors-vitamins-01",
+   "text": "Name one of the 13 vitamins that humans need",
+   "difficulty": "easy",
+   "family": "vitamin-list",
+   "note": "The alphabet jumps from E to K because candidates F through J were dropped as false leads or absorbed into the B vitamins.",
+   "sources": [
+    "Wikipedia, Vitamin (list of vitamins; naming), https://en.wikipedia.org/wiki/Vitamin"
+   ],
+   "answers": [
+    {
+     "answer": "Vitamin C",
+     "tier": "well",
+     "aliases": [
+      "C",
+      "ascorbic acid",
+      "ascorbate",
+      "L-ascorbic acid",
+      "vit C"
+     ]
+    },
+    {
+     "answer": "Vitamin D",
+     "tier": "well",
+     "aliases": [
+      "D",
+      "calciferol",
+      "cholecalciferol",
+      "ergocalciferol",
+      "vitamin D3",
+      "vitamin D2",
+      "D3",
+      "D2",
+      "calcitriol",
+      "vit D"
+     ]
+    },
+    {
+     "answer": "Vitamin A",
+     "tier": "high",
+     "aliases": [
+      "A",
+      "retinol",
+      "retinal",
+      "retinoic acid",
+      "retinoids",
+      "retinoid",
+      "vit A",
+      "retinaldehyde"
+     ]
+    },
+    {
+     "answer": "Vitamin B12",
+     "tier": "high",
+     "aliases": [
+      "B12",
+      "cobalamin",
+      "cyanocobalamin",
+      "methylcobalamin",
+      "hydroxocobalamin",
+      "vit B12",
+      "adenosylcobalamin"
+     ]
+    },
+    {
+     "answer": "Vitamin K",
+     "tier": "high",
+     "aliases": [
+      "K",
+      "phylloquinone",
+      "menaquinone",
+      "vitamin K1",
+      "vitamin K2",
+      "K1",
+      "K2",
+      "phytonadione",
+      "phytomenadione",
+      "vit K"
+     ]
+    },
+    {
+     "answer": "Vitamin E",
+     "tier": "mid",
+     "aliases": [
+      "E",
+      "tocopherol",
+      "alpha-tocopherol",
+      "tocopherols",
+      "tocotrienol",
+      "vit E"
+     ]
+    },
+    {
+     "answer": "Vitamin B6",
+     "tier": "mid",
+     "aliases": [
+      "B6",
+      "pyridoxine",
+      "pyridoxal",
+      "pyridoxamine",
+      "pyridoxal phosphate",
+      "PLP",
+      "vit B6",
+      "pyridoxol"
+     ]
+    },
+    {
+     "answer": "Folate",
+     "tier": "mid",
+     "aliases": [
+      "B9",
+      "vitamin B9",
+      "folic acid",
+      "folacin",
+      "vit B9",
+      "vitamin B9 (folate)"
+     ]
+    },
+    {
+     "answer": "Niacin",
+     "tier": "mid",
+     "aliases": [
+      "B3",
+      "vitamin B3",
+      "nicotinic acid",
+      "nicotinamide",
+      "niacinamide",
+      "vit B3",
+      "vitamin PP"
+     ]
+    },
+    {
+     "answer": "Vitamin B1",
+     "tier": "mid",
+     "aliases": [
+      "B1",
+      "thiamine",
+      "thiamin",
+      "vit B1",
+      "aneurin"
+     ]
+    },
+    {
+     "answer": "Biotin",
+     "tier": "low",
+     "aliases": [
+      "B7",
+      "vitamin B7",
+      "vitamin H",
+      "vit B7"
+     ]
+    },
+    {
+     "answer": "Riboflavin",
+     "tier": "low",
+     "aliases": [
+      "B2",
+      "vitamin B2",
+      "vit B2",
+      "vitamin G"
+     ]
+    },
+    {
+     "answer": "Pantothenic acid",
+     "tier": "off",
+     "aliases": [
+      "B5",
+      "vitamin B5",
+      "pantothenate",
+      "vit B5",
+      "pantothenol"
+     ]
+    }
+   ],
+   "reject": [
+    "rutin",
+    "vitamin F",
+    "vitamin B4",
+    "vitamin B8",
+    "vitamin P",
+    "nicotine",
+    "cortisol",
+    "calcitonin",
+    "carotenoid"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-02",
+   "text": "Name a disease or medical condition that can be caused by getting too little of a vitamin or mineral",
+   "difficulty": "easy",
+   "family": "deficiency-diseases",
+   "note": "Pellagra's classic triad is the three Ds: dermatitis, diarrhea and dementia.",
+   "sources": [
+    "Wikipedia, Vitamin deficiency, https://en.wikipedia.org/wiki/Vitamin_deficiency",
+    "Wikipedia, Food fortification (iodine, folate and niacin sections), https://en.wikipedia.org/wiki/Food_fortification",
+    "General knowledge: vitamin and mineral deficiency syndromes, taught in introductory biochemistry and nutrition"
+   ],
+   "answers": [
+    {
+     "answer": "Scurvy",
+     "tier": "well",
+     "aliases": [
+      "Barlow disease",
+      "Barlow's disease",
+      "scorbutus"
+     ]
+    },
+    {
+     "answer": "Rickets",
+     "tier": "well",
+     "aliases": [
+      "vitamin D deficiency rickets",
+      "rachitis"
+     ]
+    },
+    {
+     "answer": "Anemia",
+     "tier": "well",
+     "aliases": [
+      "anaemia",
+      "iron deficiency anemia",
+      "iron-deficiency anemia",
+      "iron deficiency anaemia",
+      "IDA"
+     ]
+    },
+    {
+     "answer": "Beriberi",
+     "tier": "high",
+     "aliases": [
+      "beri-beri",
+      "wet beriberi",
+      "dry beriberi",
+      "infantile beriberi"
+     ]
+    },
+    {
+     "answer": "Pellagra",
+     "tier": "high"
+    },
+    {
+     "answer": "Goiter",
+     "tier": "high",
+     "aliases": [
+      "goitre",
+      "endemic goiter",
+      "thyroid goiter"
+     ]
+    },
+    {
+     "answer": "Night blindness",
+     "tier": "high",
+     "aliases": [
+      "nyctalopia"
+     ]
+    },
+    {
+     "answer": "Osteoporosis",
+     "tier": "high",
+     "aliases": [
+      "brittle bones",
+      "osteopenia",
+      "bone loss",
+      "weak bones",
+      "bone fractures"
+     ]
+    },
+    {
+     "answer": "Pernicious anemia",
+     "tier": "mid",
+     "aliases": [
+      "pernicious anaemia",
+      "Addison-Biermer anemia",
+      "Biermer disease"
+     ]
+    },
+    {
+     "answer": "Megaloblastic anemia",
+     "tier": "mid",
+     "aliases": [
+      "megaloblastic anaemia",
+      "macrocytic anemia"
+     ]
+    },
+    {
+     "answer": "Osteomalacia",
+     "tier": "mid",
+     "aliases": [
+      "soft bones"
+     ]
+    },
+    {
+     "answer": "Neural tube defects",
+     "tier": "mid",
+     "aliases": [
+      "neural tube defect",
+      "spina bifida",
+      "anencephaly",
+      "NTD",
+      "NTDs",
+      "birth defects",
+      "birth defect"
+     ]
+    },
+    {
+     "answer": "Wernicke-Korsakoff syndrome",
+     "tier": "mid",
+     "aliases": [
+      "Wernicke encephalopathy",
+      "Wernicke's encephalopathy",
+      "Korsakoff syndrome",
+      "Korsakoff's syndrome",
+      "wet brain",
+      "Wernicke's",
+      "Korsakoff",
+      "Wernicke",
+      "Korsakoff psychosis",
+      "Wernicke-Korsakoff"
+     ]
+    },
+    {
+     "answer": "Hypothyroidism",
+     "tier": "mid",
+     "aliases": [
+      "underactive thyroid"
+     ]
+    },
+    {
+     "answer": "Blindness",
+     "tier": "mid",
+     "aliases": [
+      "vision loss"
+     ]
+    },
+    {
+     "answer": "Peripheral neuropathy",
+     "tier": "mid",
+     "aliases": [
+      "neuropathy",
+      "nerve damage"
+     ]
+    },
+    {
+     "answer": "Dermatitis",
+     "tier": "mid",
+     "aliases": [
+      "skin rash",
+      "rash",
+      "eczema",
+      "acrodermatitis"
+     ]
+    },
+    {
+     "answer": "Vitamin K deficiency bleeding",
+     "tier": "mid",
+     "aliases": [
+      "hemorrhagic disease of the newborn",
+      "haemorrhagic disease of the newborn",
+      "VKDB",
+      "bleeding disorder",
+      "coagulopathy",
+      "hemorrhage",
+      "bleeding"
+     ]
+    },
+    {
+     "answer": "Hair loss",
+     "tier": "mid",
+     "aliases": [
+      "alopecia"
+     ]
+    },
+    {
+     "answer": "Cretinism",
+     "tier": "low",
+     "aliases": [
+      "congenital iodine deficiency syndrome",
+      "congenital hypothyroidism",
+      "intellectual disability"
+     ]
+    },
+    {
+     "answer": "Xerophthalmia",
+     "tier": "low",
+     "aliases": [
+      "dry eye",
+      "dry eyes",
+      "Bitot spots",
+      "Bitot's spots",
+      "xerosis"
+     ]
+    },
+    {
+     "answer": "Keratomalacia",
+     "tier": "low"
+    },
+    {
+     "answer": "Angular cheilitis",
+     "tier": "low",
+     "aliases": [
+      "cheilitis",
+      "cheilosis",
+      "angular stomatitis",
+      "perleche"
+     ]
+    },
+    {
+     "answer": "Glossitis",
+     "tier": "low",
+     "aliases": [
+      "inflamed tongue"
+     ]
+    },
+    {
+     "answer": "Stomatitis",
+     "tier": "low",
+     "aliases": [
+      "mouth sores",
+      "mouth ulcers"
+     ]
+    },
+    {
+     "answer": "Tetany",
+     "tier": "low",
+     "aliases": [
+      "muscle cramps",
+      "muscle spasms",
+      "cramps"
+     ]
+    },
+    {
+     "answer": "Stunted growth",
+     "tier": "low",
+     "aliases": [
+      "dwarfism",
+      "growth retardation",
+      "stunting",
+      "nutritional dwarfism"
+     ]
+    },
+    {
+     "answer": "Ataxia",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypocalcemia",
+     "tier": "low",
+     "aliases": [
+      "hypocalcaemia"
+     ]
+    },
+    {
+     "answer": "Immune deficiency",
+     "tier": "low",
+     "aliases": [
+      "immunodeficiency",
+      "weakened immunity"
+     ]
+    },
+    {
+     "answer": "Pica",
+     "tier": "low",
+     "aliases": [
+      "pagophagia"
+     ]
+    },
+    {
+     "answer": "Restless legs syndrome",
+     "tier": "low",
+     "aliases": [
+      "restless legs"
+     ]
+    },
+    {
+     "answer": "Dementia",
+     "tier": "low",
+     "aliases": [
+      "memory loss",
+      "cognitive decline",
+      "cognitive impairment"
+     ]
+    },
+    {
+     "answer": "Fatigue",
+     "tier": "low",
+     "aliases": [
+      "tiredness",
+      "weakness"
+     ]
+    },
+    {
+     "answer": "Depression",
+     "tier": "low"
+    },
+    {
+     "answer": "Tooth decay",
+     "tier": "low",
+     "aliases": [
+      "dental caries",
+      "cavities",
+      "caries"
+     ]
+    },
+    {
+     "answer": "Cardiomyopathy",
+     "tier": "low",
+     "aliases": [
+      "heart failure",
+      "dilated cardiomyopathy"
+     ]
+    },
+    {
+     "answer": "Arrhythmia",
+     "tier": "low",
+     "aliases": [
+      "irregular heartbeat",
+      "cardiac arrhythmia"
+     ]
+    },
+    {
+     "answer": "Loss of taste",
+     "tier": "low",
+     "aliases": [
+      "dysgeusia",
+      "ageusia",
+      "anosmia",
+      "loss of smell"
+     ]
+    },
+    {
+     "answer": "Hypophosphatemia",
+     "tier": "low",
+     "aliases": [
+      "hypophosphataemia"
+     ]
+    },
+    {
+     "answer": "Hyperhomocysteinemia",
+     "tier": "low",
+     "aliases": [
+      "high homocysteine"
+     ]
+    },
+    {
+     "answer": "Diarrhea",
+     "tier": "low",
+     "aliases": [
+      "diarrhoea"
+     ]
+    },
+    {
+     "answer": "Poor wound healing",
+     "tier": "low",
+     "aliases": [
+      "slow wound healing"
+     ]
+    },
+    {
+     "answer": "Hypokalemia",
+     "tier": "low",
+     "aliases": [
+      "hypokalaemia"
+     ]
+    },
+    {
+     "answer": "Hyponatremia",
+     "tier": "low",
+     "aliases": [
+      "hyponatraemia"
+     ]
+    },
+    {
+     "answer": "Hypomagnesemia",
+     "tier": "low",
+     "aliases": [
+      "hypomagnesaemia",
+      "hypomagnesium"
+     ]
+    },
+    {
+     "answer": "Koilonychia",
+     "tier": "low",
+     "aliases": [
+      "spoon nails"
+     ]
+    },
+    {
+     "answer": "Brittle nails",
+     "tier": "low"
+    },
+    {
+     "answer": "Seizures",
+     "tier": "low",
+     "aliases": [
+      "epilepsy",
+      "convulsions"
+     ]
+    },
+    {
+     "answer": "Keshan disease",
+     "tier": "off",
+     "aliases": [
+      "Keshan cardiomyopathy"
+     ]
+    },
+    {
+     "answer": "Kashin-Beck disease",
+     "tier": "off",
+     "aliases": [
+      "Kashin-Bek disease",
+      "Kaschin-Beck disease"
+     ]
+    },
+    {
+     "answer": "Ariboflavinosis",
+     "tier": "off"
+    },
+    {
+     "answer": "Subacute combined degeneration",
+     "tier": "off",
+     "aliases": [
+      "subacute combined degeneration of the spinal cord",
+      "Lichtheim disease",
+      "SACD",
+      "myelopathy"
+     ]
+    },
+    {
+     "answer": "Burning feet syndrome",
+     "tier": "off",
+     "aliases": [
+      "Grierson-Gopalan syndrome"
+     ]
+    },
+    {
+     "answer": "Neutropenia",
+     "tier": "off"
+    },
+    {
+     "answer": "Hemolytic anemia",
+     "tier": "off",
+     "aliases": [
+      "haemolytic anaemia",
+      "hemolytic anaemia"
+     ]
+    },
+    {
+     "answer": "Sideroblastic anemia",
+     "tier": "off",
+     "aliases": [
+      "sideroblastic anaemia"
+     ]
+    }
+   ],
+   "reject": [
+    "rabies",
+    "silicosis",
+    "osteoarthritis",
+    "hypercalcemia",
+    "hyperkalemia",
+    "hypernatremia",
+    "hyperthyroidism",
+    "aplastic anemia"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-03",
+   "text": "Name a mineral or element with an official FDA Daily Value on US nutrition and supplement labels",
+   "difficulty": "easy",
+   "family": "mineral-nutrients",
+   "note": "Fluoride is famous for protecting teeth, yet the FDA's Daily Value table leaves it out.",
+   "sources": [
+    "US FDA, Daily Value on the Nutrition and Supplement Facts Labels, https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+   ],
+   "answers": [
+    {
+     "answer": "Iron",
+     "tier": "well",
+     "aliases": [
+      "Fe"
+     ]
+    },
+    {
+     "answer": "Calcium",
+     "tier": "well",
+     "aliases": [
+      "Ca"
+     ]
+    },
+    {
+     "answer": "Zinc",
+     "tier": "high",
+     "aliases": [
+      "Zn"
+     ]
+    },
+    {
+     "answer": "Magnesium",
+     "tier": "high",
+     "aliases": [
+      "Mg"
+     ]
+    },
+    {
+     "answer": "Potassium",
+     "tier": "high",
+     "aliases": [
+      "K"
+     ]
+    },
+    {
+     "answer": "Sodium",
+     "tier": "high",
+     "aliases": [
+      "Na"
+     ]
+    },
+    {
+     "answer": "Iodine",
+     "tier": "mid",
+     "aliases": [
+      "I",
+      "iodide"
+     ]
+    },
+    {
+     "answer": "Copper",
+     "tier": "mid",
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "answer": "Phosphorus",
+     "tier": "mid",
+     "aliases": [
+      "P",
+      "phosphate"
+     ]
+    },
+    {
+     "answer": "Selenium",
+     "tier": "low",
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "answer": "Manganese",
+     "tier": "low",
+     "aliases": [
+      "Mn"
+     ]
+    },
+    {
+     "answer": "Chloride",
+     "tier": "low",
+     "aliases": [
+      "chlorine",
+      "Cl"
+     ]
+    },
+    {
+     "answer": "Chromium",
+     "tier": "off",
+     "aliases": [
+      "Cr",
+      "chromium(III)"
+     ]
+    },
+    {
+     "answer": "Molybdenum",
+     "tier": "off",
+     "aliases": [
+      "Mo",
+      "molybdate"
+     ]
+    }
+   ],
+   "reject": [
+    "bromine",
+    "bromide",
+    "fluorine",
+    "fluoride"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-04",
+   "text": "Name a fruit or vegetable that typically has at least 25 mg of vitamin C per 100 g when raw",
+   "difficulty": "easy",
+   "family": "vitamin-c",
+   "note": "A raw potato holds about 20 mg per 100 g, just short of the cut, while a raw apple has only about 5.",
+   "sources": [
+    "USDA FoodData Central, SR Legacy dataset, vitamin C in raw foods (API search), https://fdc.nal.usda.gov/",
+    "Wikipedia, Vitamin C, plant sources table, https://en.wikipedia.org/wiki/Vitamin_C",
+    "General knowledge: high vitamin C of fresh herbs (parsley, dill, thyme) and of baobab fruit pulp, from food composition tables"
+   ],
+   "answers": [
+    {
+     "answer": "Orange",
+     "tier": "well",
+     "aliases": [
+      "oranges",
+      "navel orange",
+      "blood orange"
+     ]
+    },
+    {
+     "answer": "Lemon",
+     "tier": "well",
+     "aliases": [
+      "lemons"
+     ]
+    },
+    {
+     "answer": "Strawberry",
+     "tier": "high",
+     "aliases": [
+      "strawberries"
+     ]
+    },
+    {
+     "answer": "Kiwi",
+     "tier": "high",
+     "aliases": [
+      "kiwifruit",
+      "kiwis",
+      "kiwi fruit",
+      "golden kiwi"
+     ]
+    },
+    {
+     "answer": "Bell pepper",
+     "tier": "high",
+     "aliases": [
+      "bell peppers",
+      "red pepper",
+      "green pepper",
+      "yellow pepper",
+      "capsicum",
+      "sweet pepper",
+      "red bell pepper",
+      "peppers",
+      "pepper",
+      "paprika pepper",
+      "yellow bell pepper",
+      "green bell pepper"
+     ]
+    },
+    {
+     "answer": "Lime",
+     "tier": "high",
+     "aliases": [
+      "limes"
+     ]
+    },
+    {
+     "answer": "Grapefruit",
+     "tier": "high",
+     "aliases": [
+      "grapefruits"
+     ]
+    },
+    {
+     "answer": "Broccoli",
+     "tier": "high"
+    },
+    {
+     "answer": "Guava",
+     "tier": "mid",
+     "aliases": [
+      "guavas"
+     ]
+    },
+    {
+     "answer": "Papaya",
+     "tier": "mid",
+     "aliases": [
+      "papayas",
+      "pawpaw"
+     ]
+    },
+    {
+     "answer": "Mango",
+     "tier": "mid",
+     "aliases": [
+      "mangoes",
+      "mangos"
+     ]
+    },
+    {
+     "answer": "Pineapple",
+     "tier": "mid",
+     "aliases": [
+      "pineapples"
+     ]
+    },
+    {
+     "answer": "Chili pepper",
+     "tier": "mid",
+     "aliases": [
+      "chilli",
+      "chile",
+      "chili",
+      "jalapeno",
+      "hot pepper",
+      "habanero",
+      "Thai chili",
+      "cayenne pepper",
+      "chile pepper",
+      "chilli pepper",
+      "poblano",
+      "serrano",
+      "serrano pepper",
+      "chilies",
+      "chillies",
+      "jalapeno pepper",
+      "banana pepper",
+      "Hungarian wax pepper"
+     ]
+    },
+    {
+     "answer": "Kale",
+     "tier": "mid"
+    },
+    {
+     "answer": "Spinach",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cabbage",
+     "tier": "mid",
+     "aliases": [
+      "red cabbage",
+      "savoy cabbage",
+      "green cabbage",
+      "white cabbage"
+     ]
+    },
+    {
+     "answer": "Brussels sprouts",
+     "tier": "mid",
+     "aliases": [
+      "brussel sprouts",
+      "Brussels sprout"
+     ]
+    },
+    {
+     "answer": "Cauliflower",
+     "tier": "mid",
+     "aliases": [
+      "romanesco"
+     ]
+    },
+    {
+     "answer": "Tangerine",
+     "tier": "mid",
+     "aliases": [
+      "mandarin",
+      "mandarin orange",
+      "tangerines",
+      "satsuma"
+     ]
+    },
+    {
+     "answer": "Clementine",
+     "tier": "mid",
+     "aliases": [
+      "clementines",
+      "cuties"
+     ]
+    },
+    {
+     "answer": "Cantaloupe",
+     "tier": "mid",
+     "aliases": [
+      "cantaloup",
+      "muskmelon",
+      "rockmelon"
+     ]
+    },
+    {
+     "answer": "Blackcurrant",
+     "tier": "mid",
+     "aliases": [
+      "black currant",
+      "blackcurrants",
+      "currants",
+      "currant"
+     ]
+    },
+    {
+     "answer": "Peas",
+     "tier": "mid",
+     "aliases": [
+      "green peas",
+      "pea",
+      "garden peas"
+     ]
+    },
+    {
+     "answer": "Raspberry",
+     "tier": "low",
+     "aliases": [
+      "raspberries"
+     ]
+    },
+    {
+     "answer": "Lychee",
+     "tier": "low",
+     "aliases": [
+      "litchi",
+      "lychees"
+     ]
+    },
+    {
+     "answer": "Pomelo",
+     "tier": "low",
+     "aliases": [
+      "pummelo",
+      "pomelos"
+     ]
+    },
+    {
+     "answer": "Parsley",
+     "tier": "low"
+    },
+    {
+     "answer": "Acerola",
+     "tier": "low",
+     "aliases": [
+      "Barbados cherry",
+      "acerola cherry",
+      "West Indian cherry"
+     ]
+    },
+    {
+     "answer": "Rose hip",
+     "tier": "low",
+     "aliases": [
+      "rose hips",
+      "rosehip",
+      "rosehips"
+     ]
+    },
+    {
+     "answer": "Passion fruit",
+     "tier": "low",
+     "aliases": [
+      "passionfruit",
+      "granadilla",
+      "maracuja"
+     ]
+    },
+    {
+     "answer": "Star fruit",
+     "tier": "low",
+     "aliases": [
+      "starfruit",
+      "carambola"
+     ]
+    },
+    {
+     "answer": "Kumquat",
+     "tier": "low",
+     "aliases": [
+      "kumquats"
+     ]
+    },
+    {
+     "answer": "Collard greens",
+     "tier": "low",
+     "aliases": [
+      "collards",
+      "collard"
+     ]
+    },
+    {
+     "answer": "Mustard greens",
+     "tier": "low",
+     "aliases": [
+      "mustard green"
+     ]
+    },
+    {
+     "answer": "Turnip greens",
+     "tier": "low"
+    },
+    {
+     "answer": "Swiss chard",
+     "tier": "low",
+     "aliases": [
+      "chard"
+     ]
+    },
+    {
+     "answer": "Bok choy",
+     "tier": "low",
+     "aliases": [
+      "pak choi",
+      "pak choy"
+     ]
+    },
+    {
+     "answer": "Napa cabbage",
+     "tier": "low",
+     "aliases": [
+      "Chinese cabbage",
+      "napa"
+     ]
+    },
+    {
+     "answer": "Snow peas",
+     "tier": "low",
+     "aliases": [
+      "sugar snap peas",
+      "snap peas",
+      "snow pea",
+      "mangetout"
+     ]
+    },
+    {
+     "answer": "Cilantro",
+     "tier": "low",
+     "aliases": [
+      "coriander",
+      "coriander leaves"
+     ]
+    },
+    {
+     "answer": "Watercress",
+     "tier": "low"
+    },
+    {
+     "answer": "Garden cress",
+     "tier": "low",
+     "aliases": [
+      "cress"
+     ]
+    },
+    {
+     "answer": "Redcurrant",
+     "tier": "low",
+     "aliases": [
+      "red currant",
+      "redcurrants"
+     ]
+    },
+    {
+     "answer": "Gooseberry",
+     "tier": "low",
+     "aliases": [
+      "gooseberries"
+     ]
+    },
+    {
+     "answer": "Elderberry",
+     "tier": "low",
+     "aliases": [
+      "elderberries"
+     ]
+    },
+    {
+     "answer": "Mulberry",
+     "tier": "low",
+     "aliases": [
+      "mulberries"
+     ]
+    },
+    {
+     "answer": "Garlic",
+     "tier": "low"
+    },
+    {
+     "answer": "Chives",
+     "tier": "low",
+     "aliases": [
+      "chive"
+     ]
+    },
+    {
+     "answer": "Kohlrabi",
+     "tier": "low"
+    },
+    {
+     "answer": "Dandelion greens",
+     "tier": "low",
+     "aliases": [
+      "dandelion"
+     ]
+    },
+    {
+     "answer": "Beet greens",
+     "tier": "low",
+     "aliases": [
+      "beetroot greens"
+     ]
+    },
+    {
+     "answer": "Edamame",
+     "tier": "low",
+     "aliases": [
+      "green soybeans"
+     ]
+    },
+    {
+     "answer": "Longan",
+     "tier": "low",
+     "aliases": [
+      "longans"
+     ]
+    },
+    {
+     "answer": "Jujube",
+     "tier": "low",
+     "aliases": [
+      "jujubes",
+      "Chinese date",
+      "red date"
+     ]
+    },
+    {
+     "answer": "Rutabaga",
+     "tier": "low",
+     "aliases": [
+      "swede"
+     ]
+    },
+    {
+     "answer": "Lotus root",
+     "tier": "low"
+    },
+    {
+     "answer": "Dill",
+     "tier": "low",
+     "aliases": [
+      "dill weed"
+     ]
+    },
+    {
+     "answer": "Thyme",
+     "tier": "low"
+    },
+    {
+     "answer": "Gai lan",
+     "tier": "low",
+     "aliases": [
+      "Chinese broccoli",
+      "kai-lan"
+     ]
+    },
+    {
+     "answer": "Breadfruit",
+     "tier": "low"
+    },
+    {
+     "answer": "Feijoa",
+     "tier": "low",
+     "aliases": [
+      "pineapple guava"
+     ]
+    },
+    {
+     "answer": "Bitter melon",
+     "tier": "low",
+     "aliases": [
+      "bitter gourd",
+      "balsam pear"
+     ]
+    },
+    {
+     "answer": "American persimmon",
+     "tier": "low",
+     "aliases": [
+      "native persimmon"
+     ]
+    },
+    {
+     "answer": "Taro leaves",
+     "tier": "low"
+    },
+    {
+     "answer": "Amaranth leaves",
+     "tier": "low",
+     "aliases": [
+      "amaranth greens",
+      "callaloo"
+     ]
+    },
+    {
+     "answer": "Sorrel",
+     "tier": "low",
+     "aliases": [
+      "dock"
+     ]
+    },
+    {
+     "answer": "Fava beans",
+     "tier": "low",
+     "aliases": [
+      "broad beans",
+      "fava bean",
+      "broad bean"
+     ]
+    },
+    {
+     "answer": "Kakadu plum",
+     "tier": "off",
+     "aliases": [
+      "gubinge"
+     ]
+    },
+    {
+     "answer": "Camu camu",
+     "tier": "off",
+     "aliases": [
+      "camu-camu"
+     ]
+    },
+    {
+     "answer": "Indian gooseberry",
+     "tier": "off",
+     "aliases": [
+      "amla"
+     ]
+    },
+    {
+     "answer": "Sea buckthorn",
+     "tier": "off",
+     "aliases": [
+      "seabuckthorn",
+      "sea-buckthorn"
+     ]
+    },
+    {
+     "answer": "Moringa",
+     "tier": "off",
+     "aliases": [
+      "drumstick pods",
+      "drumstick leaves"
+     ]
+    },
+    {
+     "answer": "Sugar apple",
+     "tier": "off",
+     "aliases": [
+      "sweetsop",
+      "sugar-apple"
+     ]
+    },
+    {
+     "answer": "Baobab",
+     "tier": "off",
+     "aliases": [
+      "baobab fruit"
+     ]
+    },
+    {
+     "answer": "Cloudberry",
+     "tier": "off",
+     "aliases": [
+      "cloudberries"
+     ]
+    },
+    {
+     "answer": "Loganberry",
+     "tier": "off",
+     "aliases": [
+      "loganberries"
+     ]
+    },
+    {
+     "answer": "Surinam cherry",
+     "tier": "off",
+     "aliases": [
+      "pitanga"
+     ]
+    },
+    {
+     "answer": "Wasabi",
+     "tier": "off",
+     "aliases": [
+      "wasabi root"
+     ]
+    },
+    {
+     "answer": "Fiddleheads",
+     "tier": "off",
+     "aliases": [
+      "fiddlehead ferns",
+      "fiddlehead"
+     ]
+    }
+   ],
+   "reject": [
+    "turnip",
+    "dates",
+    "tomatillo",
+    "capers",
+    "pear",
+    "peach",
+    "plum",
+    "cherry",
+    "blueberry",
+    "cranberry",
+    "boysenberry"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-05",
+   "text": "Name a sign or symptom of scurvy",
+   "difficulty": "easy",
+   "family": "scurvy",
+   "note": "In 1747 ship's surgeon James Lind split 12 scurvy patients into six pairs on different remedies; the pair given citrus recovered best.",
+   "sources": [
+    "Wikipedia, Scurvy (signs and symptoms), https://en.wikipedia.org/wiki/Scurvy",
+    "General knowledge: clinical features of vitamin C deficiency (including orbital hemorrhage with proptosis in children) and the Lind trial, taught in nutrition and medical biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Bleeding gums",
+     "tier": "well",
+     "aliases": [
+      "swollen gums",
+      "gum disease",
+      "gum bleeding",
+      "sore gums",
+      "gingivitis",
+      "gums bleeding",
+      "spongy gums",
+      "bad gums",
+      "inflamed gums",
+      "rotting gums",
+      "red gums",
+      "gum swelling",
+      "receding gums",
+      "purple gums"
+     ]
+    },
+    {
+     "answer": "Loose teeth",
+     "tier": "well",
+     "aliases": [
+      "tooth loss",
+      "teeth falling out",
+      "losing teeth",
+      "teeth loss",
+      "teeth loosening",
+      "lost teeth",
+      "loosening of teeth",
+      "missing teeth"
+     ]
+    },
+    {
+     "answer": "Fatigue",
+     "tier": "high",
+     "aliases": [
+      "tiredness",
+      "lethargy",
+      "exhaustion",
+      "weakness",
+      "malaise",
+      "tired",
+      "weak",
+      "lassitude",
+      "muscle weakness"
+     ]
+    },
+    {
+     "answer": "Bruising",
+     "tier": "high",
+     "aliases": [
+      "easy bruising",
+      "bruises",
+      "ecchymosis",
+      "ecchymoses",
+      "bruise easily"
+     ]
+    },
+    {
+     "answer": "Poor wound healing",
+     "tier": "high",
+     "aliases": [
+      "slow wound healing",
+      "wounds reopening",
+      "impaired wound healing",
+      "wounds not healing",
+      "slow healing",
+      "old wounds reopening",
+      "poor healing",
+      "open wounds",
+      "reopened scars",
+      "scars reopening",
+      "old scars opening",
+      "delayed wound healing"
+     ]
+    },
+    {
+     "answer": "Joint pain",
+     "tier": "mid",
+     "aliases": [
+      "arthralgia",
+      "sore joints",
+      "swollen joints",
+      "aching joints",
+      "joint swelling",
+      "hemarthrosis"
+     ]
+    },
+    {
+     "answer": "Anemia",
+     "tier": "mid",
+     "aliases": [
+      "anaemia",
+      "pallor",
+      "paleness",
+      "pale skin"
+     ]
+    },
+    {
+     "answer": "Skin spots",
+     "tier": "mid",
+     "aliases": [
+      "petechiae",
+      "petechia",
+      "red spots",
+      "purpura",
+      "rash",
+      "skin lesions",
+      "spots",
+      "perifollicular hemorrhage",
+      "perifollicular hemorrhages",
+      "skin rash",
+      "spots on skin",
+      "skin bleeding",
+      "bleeding under the skin"
+     ]
+    },
+    {
+     "answer": "Bleeding",
+     "tier": "mid",
+     "aliases": [
+      "hemorrhage",
+      "haemorrhage",
+      "internal bleeding",
+      "hemorrhaging",
+      "nosebleed",
+      "nosebleeds",
+      "easy bleeding"
+     ]
+    },
+    {
+     "answer": "Leg pain",
+     "tier": "mid",
+     "aliases": [
+      "limb pain",
+      "sore legs",
+      "sore arms and legs",
+      "aching limbs",
+      "bone pain",
+      "leg swelling"
+     ]
+    },
+    {
+     "answer": "Muscle aches",
+     "tier": "mid",
+     "aliases": [
+      "muscle pain",
+      "myalgia",
+      "body aches"
+     ]
+    },
+    {
+     "answer": "Death",
+     "tier": "mid",
+     "aliases": [
+      "dying"
+     ]
+    },
+    {
+     "answer": "Depression",
+     "tier": "mid",
+     "aliases": [
+      "irritability",
+      "mood changes",
+      "personality changes",
+      "emotional changes",
+      "sadness",
+      "apathy"
+     ]
+    },
+    {
+     "answer": "Corkscrew hairs",
+     "tier": "low",
+     "aliases": [
+      "corkscrew hair",
+      "coiled hairs",
+      "coiled hair",
+      "curly hair",
+      "corkscrew body hair",
+      "brittle hair",
+      "hair changes",
+      "hair loss"
+     ]
+    },
+    {
+     "answer": "Shortness of breath",
+     "tier": "low",
+     "aliases": [
+      "dyspnea",
+      "dyspnoea",
+      "breathlessness"
+     ]
+    },
+    {
+     "answer": "Swelling",
+     "tier": "low",
+     "aliases": [
+      "edema",
+      "oedema"
+     ]
+    },
+    {
+     "answer": "Rough skin",
+     "tier": "low",
+     "aliases": [
+      "dry skin",
+      "hyperkeratosis",
+      "follicular hyperkeratosis",
+      "scaly skin",
+      "rough bumpy skin",
+      "goosebump skin"
+     ]
+    },
+    {
+     "answer": "Fever",
+     "tier": "low"
+    },
+    {
+     "answer": "Loss of appetite",
+     "tier": "low",
+     "aliases": [
+      "anorexia",
+      "poor appetite"
+     ]
+    },
+    {
+     "answer": "Weight loss",
+     "tier": "low"
+    },
+    {
+     "answer": "Bad breath",
+     "tier": "low",
+     "aliases": [
+      "halitosis",
+      "foul breath"
+     ]
+    },
+    {
+     "answer": "Bulging eyes",
+     "tier": "low",
+     "aliases": [
+      "proptosis",
+      "exophthalmos"
+     ]
+    },
+    {
+     "answer": "Dry mouth",
+     "tier": "low",
+     "aliases": [
+      "dry eyes",
+      "xerostomia"
+     ]
+    },
+    {
+     "answer": "Jaundice",
+     "tier": "off",
+     "aliases": [
+      "yellow skin"
+     ]
+    },
+    {
+     "answer": "Seizures",
+     "tier": "off",
+     "aliases": [
+      "convulsions",
+      "seizure"
+     ]
+    },
+    {
+     "answer": "Scorbutic rosary",
+     "tier": "off",
+     "aliases": [
+      "rosary ribs",
+      "costochondral beading"
+     ]
+    },
+    {
+     "answer": "Nerve damage",
+     "tier": "off",
+     "aliases": [
+      "neuropathy",
+      "peripheral neuropathy"
+     ]
+    },
+    {
+     "answer": "Splinter hemorrhages",
+     "tier": "off",
+     "aliases": [
+      "splinter haemorrhages"
+     ]
+    },
+    {
+     "answer": "Heart failure",
+     "tier": "off",
+     "aliases": [
+      "enlarged heart",
+      "cardiomegaly",
+      "pulmonary hypertension"
+     ]
+    },
+    {
+     "answer": "Low blood pressure",
+     "tier": "off",
+     "aliases": [
+      "hypotension",
+      "fainting"
+     ]
+    }
+   ],
+   "reject": [
+    "hypertension"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-06",
+   "text": "Name a metal that at least one natural enzyme needs for its activity",
+   "difficulty": "easy",
+   "family": "enzyme-metals",
+   "note": "A marine diatom's carbonic anhydrase can run on cadmium, a metal better known as a poison, when zinc is scarce.",
+   "sources": [
+    "UniProt keyword searches for nickel, molybdenum, tungsten, vanadium and cobalt proteins, https://www.uniprot.org/",
+    "General knowledge: metalloenzymes, the cadmium carbonic anhydrase of Thalassiosira and lanthanide-dependent methanol dehydrogenases (XoxF), taught in bioinorganic chemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Zinc",
+     "tier": "well",
+     "aliases": [
+      "Zn",
+      "Zn2+",
+      "Zn(II)"
+     ]
+    },
+    {
+     "answer": "Iron",
+     "tier": "well",
+     "aliases": [
+      "Fe",
+      "Fe2+",
+      "Fe3+"
+     ]
+    },
+    {
+     "answer": "Magnesium",
+     "tier": "well",
+     "aliases": [
+      "Mg",
+      "Mg2+"
+     ]
+    },
+    {
+     "answer": "Copper",
+     "tier": "high",
+     "aliases": [
+      "Cu",
+      "Cu2+",
+      "Cu+"
+     ]
+    },
+    {
+     "answer": "Manganese",
+     "tier": "high",
+     "aliases": [
+      "Mn",
+      "Mn2+"
+     ]
+    },
+    {
+     "answer": "Calcium",
+     "tier": "high",
+     "aliases": [
+      "Ca",
+      "Ca2+"
+     ]
+    },
+    {
+     "answer": "Cobalt",
+     "tier": "mid",
+     "aliases": [
+      "Co",
+      "Co2+"
+     ]
+    },
+    {
+     "answer": "Nickel",
+     "tier": "mid",
+     "aliases": [
+      "Ni",
+      "Ni2+"
+     ]
+    },
+    {
+     "answer": "Molybdenum",
+     "tier": "mid",
+     "aliases": [
+      "Mo"
+     ]
+    },
+    {
+     "answer": "Potassium",
+     "tier": "mid",
+     "aliases": [
+      "K",
+      "K+"
+     ]
+    },
+    {
+     "answer": "Sodium",
+     "tier": "low",
+     "aliases": [
+      "Na",
+      "Na+"
+     ]
+    },
+    {
+     "answer": "Vanadium",
+     "tier": "low",
+     "aliases": [
+      "V"
+     ]
+    },
+    {
+     "answer": "Tungsten",
+     "tier": "low",
+     "aliases": [
+      "W",
+      "wolfram"
+     ]
+    },
+    {
+     "answer": "Lanthanides",
+     "tier": "low",
+     "aliases": [
+      "lanthanide",
+      "rare earths",
+      "rare earth metals",
+      "rare earth elements"
+     ]
+    },
+    {
+     "answer": "Praseodymium",
+     "tier": "low",
+     "aliases": [
+      "Pr"
+     ]
+    },
+    {
+     "answer": "Samarium",
+     "tier": "low",
+     "aliases": [
+      "Sm"
+     ]
+    },
+    {
+     "answer": "Europium",
+     "tier": "low",
+     "aliases": [
+      "Eu"
+     ]
+    },
+    {
+     "answer": "Gadolinium",
+     "tier": "low",
+     "aliases": [
+      "Gd"
+     ]
+    },
+    {
+     "answer": "Cadmium",
+     "tier": "off",
+     "aliases": [
+      "Cd",
+      "Cd2+"
+     ]
+    },
+    {
+     "answer": "Lanthanum",
+     "tier": "off",
+     "aliases": [
+      "La"
+     ]
+    },
+    {
+     "answer": "Cerium",
+     "tier": "off",
+     "aliases": [
+      "Ce"
+     ]
+    },
+    {
+     "answer": "Neodymium",
+     "tier": "off",
+     "aliases": [
+      "Nd"
+     ]
+    }
+   ],
+   "reject": [
+    "technetium",
+    "magnetite"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-07",
+   "text": "Name a food or drink that is commonly fortified or enriched with vitamins or minerals in at least one country",
+   "difficulty": "easy",
+   "family": "food-fortification",
+   "note": "Across national vitamin programs, folate is the vitamin most often added to food, and wheat flour is its most common carrier.",
+   "sources": [
+    "Wikipedia, Food fortification, https://en.wikipedia.org/wiki/Food_fortification",
+    "General knowledge: US enrichment standards and supermarket labels for fortified foods"
+   ],
+   "answers": [
+    {
+     "answer": "Milk",
+     "tier": "well",
+     "aliases": [
+      "cow's milk",
+      "dairy milk",
+      "skim milk",
+      "chocolate milk",
+      "dairy"
+     ]
+    },
+    {
+     "answer": "Breakfast cereal",
+     "tier": "well",
+     "aliases": [
+      "cereal",
+      "cereals",
+      "corn flakes",
+      "cornflakes",
+      "Cheerios",
+      "Total",
+      "Special K",
+      "bran flakes",
+      "fortified cereal"
+     ]
+    },
+    {
+     "answer": "Salt",
+     "tier": "high",
+     "aliases": [
+      "table salt",
+      "iodized salt",
+      "iodised salt"
+     ]
+    },
+    {
+     "answer": "Bread",
+     "tier": "high",
+     "aliases": [
+      "white bread",
+      "bagel",
+      "bagels",
+      "buns",
+      "enriched bread",
+      "toast"
+     ]
+    },
+    {
+     "answer": "Flour",
+     "tier": "high",
+     "aliases": [
+      "wheat flour",
+      "white flour",
+      "enriched flour",
+      "wheat"
+     ]
+    },
+    {
+     "answer": "Orange juice",
+     "tier": "high",
+     "aliases": [
+      "OJ",
+      "juice",
+      "fruit juice",
+      "apple juice"
+     ]
+    },
+    {
+     "answer": "Rice",
+     "tier": "mid",
+     "aliases": [
+      "white rice",
+      "enriched rice"
+     ]
+    },
+    {
+     "answer": "Pasta",
+     "tier": "mid",
+     "aliases": [
+      "noodles",
+      "macaroni",
+      "spaghetti",
+      "instant noodles",
+      "ramen"
+     ]
+    },
+    {
+     "answer": "Plant milk",
+     "tier": "mid",
+     "aliases": [
+      "soy milk",
+      "almond milk",
+      "oat milk",
+      "soymilk",
+      "rice milk",
+      "nondairy milk",
+      "plant-based milk",
+      "coconut milk",
+      "nut milk"
+     ]
+    },
+    {
+     "answer": "Infant formula",
+     "tier": "mid",
+     "aliases": [
+      "baby formula",
+      "formula"
+     ]
+    },
+    {
+     "answer": "Margarine",
+     "tier": "mid",
+     "aliases": [
+      "vegan butter"
+     ]
+    },
+    {
+     "answer": "Yogurt",
+     "tier": "mid",
+     "aliases": [
+      "yoghurt"
+     ]
+    },
+    {
+     "answer": "Energy drinks",
+     "tier": "mid",
+     "aliases": [
+      "energy drink",
+      "Red Bull",
+      "Monster"
+     ]
+    },
+    {
+     "answer": "Water",
+     "tier": "mid",
+     "aliases": [
+      "tap water",
+      "drinking water",
+      "vitamin water",
+      "vitaminwater",
+      "bottled water",
+      "fluoridated water"
+     ]
+    },
+    {
+     "answer": "Energy bar",
+     "tier": "low",
+     "aliases": [
+      "protein bar",
+      "granola bar",
+      "nutrition bar",
+      "cereal bar",
+      "energy bars",
+      "protein bars",
+      "granola bars",
+      "Clif bar"
+     ]
+    },
+    {
+     "answer": "Cornmeal",
+     "tier": "low",
+     "aliases": [
+      "corn flour",
+      "corn meal",
+      "maize flour",
+      "grits",
+      "masa",
+      "masa harina",
+      "maize meal",
+      "corn masa flour",
+      "polenta"
+     ]
+    },
+    {
+     "answer": "Meal replacement shake",
+     "tier": "low",
+     "aliases": [
+      "protein shake",
+      "Soylent",
+      "Ensure",
+      "Huel",
+      "meal replacement",
+      "meal replacements",
+      "protein powder",
+      "nutrition shake"
+     ]
+    },
+    {
+     "answer": "Nutritional yeast",
+     "tier": "low"
+    },
+    {
+     "answer": "Baby food",
+     "tier": "low",
+     "aliases": [
+      "infant cereal",
+      "baby cereal",
+      "rice cereal"
+     ]
+    },
+    {
+     "answer": "Cooking oil",
+     "tier": "low",
+     "aliases": [
+      "vegetable oil",
+      "oil"
+     ]
+    },
+    {
+     "answer": "Sports drink",
+     "tier": "low",
+     "aliases": [
+      "sports drinks",
+      "Gatorade"
+     ]
+    },
+    {
+     "answer": "Oatmeal",
+     "tier": "low",
+     "aliases": [
+      "instant oatmeal",
+      "porridge",
+      "oats"
+     ]
+    },
+    {
+     "answer": "Crackers",
+     "tier": "low",
+     "aliases": [
+      "cookies",
+      "biscuits",
+      "biscuit",
+      "cookie",
+      "cracker"
+     ]
+    },
+    {
+     "answer": "Sugar",
+     "tier": "low"
+    },
+    {
+     "answer": "Cheese",
+     "tier": "low"
+    },
+    {
+     "answer": "Tofu",
+     "tier": "low"
+    },
+    {
+     "answer": "Milk powder",
+     "tier": "low",
+     "aliases": [
+      "powdered milk",
+      "evaporated milk",
+      "condensed milk",
+      "dry milk"
+     ]
+    },
+    {
+     "answer": "Tortillas",
+     "tier": "low",
+     "aliases": [
+      "corn tortillas",
+      "tortilla"
+     ]
+    },
+    {
+     "answer": "Hot chocolate mix",
+     "tier": "low",
+     "aliases": [
+      "Ovaltine",
+      "Milo",
+      "malted drink",
+      "cocoa powder",
+      "malted milk",
+      "Horlicks",
+      "hot chocolate"
+     ]
+    },
+    {
+     "answer": "Fruit drinks",
+     "tier": "low",
+     "aliases": [
+      "fruit punch",
+      "Tang",
+      "Kool-Aid",
+      "Hi-C",
+      "SunnyD",
+      "Sunny Delight",
+      "Capri Sun",
+      "fruit drink"
+     ]
+    },
+    {
+     "answer": "Peanut butter",
+     "tier": "low"
+    },
+    {
+     "answer": "Eggs",
+     "tier": "low",
+     "aliases": [
+      "egg"
+     ]
+    },
+    {
+     "answer": "Pancake mix",
+     "tier": "low",
+     "aliases": [
+      "pancakes",
+      "cake mix"
+     ]
+    },
+    {
+     "answer": "Meat substitutes",
+     "tier": "low",
+     "aliases": [
+      "veggie burger",
+      "plant-based meat",
+      "meat substitute",
+      "Impossible Burger",
+      "veggie burgers",
+      "Beyond Burger"
+     ]
+    },
+    {
+     "answer": "Fish sauce",
+     "tier": "off"
+    },
+    {
+     "answer": "Soy sauce",
+     "tier": "off"
+    },
+    {
+     "answer": "Bouillon cubes",
+     "tier": "off",
+     "aliases": [
+      "bouillon",
+      "stock cubes",
+      "Maggi cube",
+      "seasoning powder",
+      "bouillon cube"
+     ]
+    },
+    {
+     "answer": "Marmite",
+     "tier": "off",
+     "aliases": [
+      "Vegemite",
+      "yeast extract"
+     ]
+    },
+    {
+     "answer": "Tea",
+     "tier": "off"
+    },
+    {
+     "answer": "Pop-Tarts",
+     "tier": "off",
+     "aliases": [
+      "toaster pastry",
+      "toaster pastries",
+      "pop tart"
+     ]
+    },
+    {
+     "answer": "Butter",
+     "tier": "off"
+    },
+    {
+     "answer": "Ready-to-use therapeutic food",
+     "tier": "off",
+     "aliases": [
+      "Plumpy'Nut",
+      "RUTF",
+      "therapeutic food",
+      "Plumpynut"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-08",
+   "text": "Name a mammal, other than a human, that cannot make its own vitamin C",
+   "difficulty": "easy",
+   "family": "vitamin-c-synthesis",
+   "note": "Humans carry a dead copy of GULO, the gene for the last enzyme of vitamin C synthesis; a rat's copy still works.",
+   "sources": [
+    "Wikipedia, Vitamin C (synthesis and evolution), https://en.wikipedia.org/wiki/Vitamin_C",
+    "Drouin et al. 2011, The Genetics of Vitamin C Loss in Vertebrates (bats, flying foxes, primates, guinea pigs), https://pmc.ncbi.nlm.nih.gov/articles/PMC3145266/"
+   ],
+   "answers": [
+    {
+     "answer": "Guinea pig",
+     "tier": "well",
+     "aliases": [
+      "guinea pigs",
+      "cavy",
+      "Cavia porcellus"
+     ]
+    },
+    {
+     "answer": "Monkey",
+     "tier": "well",
+     "aliases": [
+      "monkeys",
+      "Old World monkey",
+      "New World monkey",
+      "simian",
+      "simians"
+     ]
+    },
+    {
+     "answer": "Chimpanzee",
+     "tier": "well",
+     "aliases": [
+      "chimp",
+      "chimpanzees",
+      "chimps"
+     ]
+    },
+    {
+     "answer": "Gorilla",
+     "tier": "high",
+     "aliases": [
+      "gorillas"
+     ]
+    },
+    {
+     "answer": "Bat",
+     "tier": "high",
+     "aliases": [
+      "bats",
+      "little brown bat",
+      "big brown bat",
+      "brown bat"
+     ]
+    },
+    {
+     "answer": "Ape",
+     "tier": "high",
+     "aliases": [
+      "apes",
+      "great ape",
+      "great apes"
+     ]
+    },
+    {
+     "answer": "Orangutan",
+     "tier": "high",
+     "aliases": [
+      "orangutans",
+      "orang-utan"
+     ]
+    },
+    {
+     "answer": "Capybara",
+     "tier": "mid",
+     "aliases": [
+      "capybaras"
+     ]
+    },
+    {
+     "answer": "Macaque",
+     "tier": "mid",
+     "aliases": [
+      "rhesus macaque",
+      "rhesus monkey",
+      "cynomolgus",
+      "cynomolgus monkey",
+      "crab-eating macaque",
+      "Japanese macaque",
+      "snow monkey",
+      "macaques",
+      "rhesus",
+      "Barbary macaque"
+     ]
+    },
+    {
+     "answer": "Baboon",
+     "tier": "mid",
+     "aliases": [
+      "baboons",
+      "hamadryas baboon"
+     ]
+    },
+    {
+     "answer": "Bonobo",
+     "tier": "mid",
+     "aliases": [
+      "bonobos",
+      "pygmy chimpanzee"
+     ]
+    },
+    {
+     "answer": "Gibbon",
+     "tier": "mid",
+     "aliases": [
+      "gibbons",
+      "siamang"
+     ]
+    },
+    {
+     "answer": "Marmoset",
+     "tier": "mid",
+     "aliases": [
+      "marmosets",
+      "common marmoset"
+     ]
+    },
+    {
+     "answer": "Capuchin",
+     "tier": "mid",
+     "aliases": [
+      "capuchin monkey",
+      "capuchins"
+     ]
+    },
+    {
+     "answer": "Flying fox",
+     "tier": "mid",
+     "aliases": [
+      "fruit bat",
+      "fruit bats",
+      "flying foxes",
+      "Pteropus"
+     ]
+    },
+    {
+     "answer": "Spider monkey",
+     "tier": "low",
+     "aliases": [
+      "spider monkeys"
+     ]
+    },
+    {
+     "answer": "Squirrel monkey",
+     "tier": "low",
+     "aliases": [
+      "squirrel monkeys"
+     ]
+    },
+    {
+     "answer": "Howler monkey",
+     "tier": "low",
+     "aliases": [
+      "howler",
+      "howler monkeys"
+     ]
+    },
+    {
+     "answer": "Tamarin",
+     "tier": "low",
+     "aliases": [
+      "tamarins",
+      "cotton-top tamarin",
+      "golden lion tamarin"
+     ]
+    },
+    {
+     "answer": "Mandrill",
+     "tier": "low",
+     "aliases": [
+      "mandrills"
+     ]
+    },
+    {
+     "answer": "Vervet monkey",
+     "tier": "low",
+     "aliases": [
+      "vervet",
+      "green monkey",
+      "African green monkey"
+     ]
+    },
+    {
+     "answer": "Colobus monkey",
+     "tier": "low",
+     "aliases": [
+      "colobus"
+     ]
+    },
+    {
+     "answer": "Proboscis monkey",
+     "tier": "low"
+    },
+    {
+     "answer": "Langur",
+     "tier": "low",
+     "aliases": [
+      "langurs",
+      "leaf monkey"
+     ]
+    },
+    {
+     "answer": "Saki monkey",
+     "tier": "low",
+     "aliases": [
+      "saki",
+      "titi monkey",
+      "uakari"
+     ]
+    },
+    {
+     "answer": "Tarsier",
+     "tier": "off",
+     "aliases": [
+      "tarsiers"
+     ]
+    },
+    {
+     "answer": "Owl monkey",
+     "tier": "off",
+     "aliases": [
+      "night monkey",
+      "douroucouli"
+     ]
+    },
+    {
+     "answer": "Gelada",
+     "tier": "off",
+     "aliases": [
+      "gelada baboon"
+     ]
+    },
+    {
+     "answer": "Snub-nosed monkey",
+     "tier": "off",
+     "aliases": [
+      "golden snub-nosed monkey"
+     ]
+    },
+    {
+     "answer": "Mangabey",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "lemur",
+    "slow loris",
+    "loris",
+    "galago"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-09",
+   "text": "Name a coenzyme that is, or is made in the human body from, a B vitamin",
+   "difficulty": "medium",
+   "family": "b-vitamin-coenzymes",
+   "note": "A neat piece of thrift: FAD, NAD and coenzyme A each bolt a B vitamin piece onto the same adenosine handle.",
+   "sources": [
+    "Wikipedia, B vitamins (molecular functions), https://en.wikipedia.org/wiki/B_vitamins",
+    "General knowledge: coenzyme forms of the B vitamins, taught in introductory biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "NAD+",
+     "tier": "well",
+     "aliases": [
+      "NAD",
+      "NADH",
+      "nicotinamide adenine dinucleotide",
+      "NAD(H)",
+      "niacinamide adenine dinucleotide",
+      "DPN"
+     ]
+    },
+    {
+     "answer": "FAD",
+     "tier": "well",
+     "aliases": [
+      "FADH2",
+      "flavin adenine dinucleotide",
+      "FADH"
+     ]
+    },
+    {
+     "answer": "Coenzyme A",
+     "tier": "high",
+     "aliases": [
+      "CoA",
+      "CoASH",
+      "CoA-SH",
+      "HSCoA"
+     ]
+    },
+    {
+     "answer": "Thiamine pyrophosphate",
+     "tier": "high",
+     "aliases": [
+      "TPP",
+      "ThDP",
+      "thiamine diphosphate",
+      "thiamin pyrophosphate",
+      "thiamin diphosphate",
+      "TDP",
+      "cocarboxylase"
+     ]
+    },
+    {
+     "answer": "NADP+",
+     "tier": "high",
+     "aliases": [
+      "NADP",
+      "NADPH",
+      "nicotinamide adenine dinucleotide phosphate",
+      "TPN"
+     ]
+    },
+    {
+     "answer": "Pyridoxal phosphate",
+     "tier": "high",
+     "aliases": [
+      "PLP",
+      "P5P",
+      "pyridoxal 5'-phosphate",
+      "pyridoxal-5-phosphate"
+     ]
+    },
+    {
+     "answer": "FMN",
+     "tier": "mid",
+     "aliases": [
+      "flavin mononucleotide",
+      "riboflavin 5'-phosphate",
+      "riboflavin phosphate",
+      "riboflavin monophosphate",
+      "FMNH2"
+     ]
+    },
+    {
+     "answer": "Tetrahydrofolate",
+     "tier": "mid",
+     "aliases": [
+      "THF",
+      "folate",
+      "H4folate",
+      "tetrahydrofolic acid",
+      "FH4",
+      "H4F"
+     ]
+    },
+    {
+     "answer": "Biotin",
+     "tier": "mid",
+     "aliases": [
+      "biocytin",
+      "biotinyl-lysine",
+      "B7",
+      "vitamin B7",
+      "vitamin H"
+     ]
+    },
+    {
+     "answer": "Methylcobalamin",
+     "tier": "mid",
+     "aliases": [
+      "MeCbl",
+      "methyl-B12",
+      "methyl B12",
+      "mecobalamin"
+     ]
+    },
+    {
+     "answer": "Adenosylcobalamin",
+     "tier": "mid",
+     "aliases": [
+      "AdoCbl",
+      "coenzyme B12",
+      "5'-deoxyadenosylcobalamin",
+      "cobamamide",
+      "deoxyadenosylcobalamin",
+      "dibencozide"
+     ]
+    },
+    {
+     "answer": "Acetyl-CoA",
+     "tier": "mid",
+     "aliases": [
+      "acetyl coenzyme A",
+      "AcCoA"
+     ]
+    },
+    {
+     "answer": "Cobalamin",
+     "tier": "mid",
+     "aliases": [
+      "vitamin B12",
+      "B12",
+      "cob(II)alamin"
+     ]
+    },
+    {
+     "answer": "5-Methyltetrahydrofolate",
+     "tier": "low",
+     "aliases": [
+      "5-MTHF",
+      "methyl-THF",
+      "methyltetrahydrofolate",
+      "L-methylfolate",
+      "methylfolate",
+      "5-methyl-THF",
+      "levomefolic acid",
+      "5-CH3-THF"
+     ]
+    },
+    {
+     "answer": "5,10-Methylenetetrahydrofolate",
+     "tier": "low",
+     "aliases": [
+      "methylene-THF",
+      "methylenetetrahydrofolate",
+      "5,10-methylene-THF",
+      "CH2-THF"
+     ]
+    },
+    {
+     "answer": "10-Formyltetrahydrofolate",
+     "tier": "low",
+     "aliases": [
+      "formyl-THF",
+      "10-formyl-THF",
+      "formyltetrahydrofolate",
+      "10-CHO-THF"
+     ]
+    },
+    {
+     "answer": "4'-Phosphopantetheine",
+     "tier": "low",
+     "aliases": [
+      "phosphopantetheine",
+      "Ppant",
+      "pantetheine phosphate",
+      "phosphopantetheine arm"
+     ]
+    },
+    {
+     "answer": "Pyridoxamine phosphate",
+     "tier": "off",
+     "aliases": [
+      "PMP",
+      "pyridoxamine 5'-phosphate"
+     ]
+    },
+    {
+     "answer": "5,10-Methenyltetrahydrofolate",
+     "tier": "off",
+     "aliases": [
+      "methenyl-THF",
+      "methenyltetrahydrofolate",
+      "5,10-methenyl-THF"
+     ]
+    },
+    {
+     "answer": "Acyl-CoA",
+     "tier": "off",
+     "aliases": [
+      "succinyl-CoA",
+      "malonyl-CoA",
+      "propionyl-CoA",
+      "fatty acyl-CoA",
+      "HMG-CoA",
+      "succinyl coenzyme A",
+      "malonyl coenzyme A"
+     ]
+    }
+   ],
+   "reject": [
+    "vitamin A",
+    "vitamin B",
+    "vitamin C",
+    "vitamin D",
+    "vitamin E",
+    "vitamin K",
+    "folic acid",
+    "thiamine",
+    "pyridoxine phosphate",
+    "hydroxocobalamin",
+    "cyanocobalamin",
+    "thiamine triphosphate",
+    "thiamine monophosphate",
+    "dihydrofolate"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-10",
+   "text": "Name a vitamin, coenzyme or prosthetic group with at least one sulfur atom in its structure",
+   "difficulty": "medium",
+   "family": "coenzyme-structures",
+   "note": "Vitamin B1 wears its sulfur in its name: thiamine is thio-vitamine, built on Casimir Funk's 1912 word vitamine.",
+   "sources": [
+    "Wikipedia, Cofactor (biochemistry), https://en.wikipedia.org/wiki/Cofactor_(biochemistry)",
+    "General knowledge: structures of sulfur-containing coenzymes, taught in biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Coenzyme A",
+     "tier": "well",
+     "aliases": [
+      "CoA",
+      "CoASH",
+      "CoA-SH",
+      "HSCoA"
+     ]
+    },
+    {
+     "answer": "Biotin",
+     "tier": "well",
+     "aliases": [
+      "B7",
+      "vitamin B7",
+      "vitamin H",
+      "biocytin"
+     ]
+    },
+    {
+     "answer": "Acetyl-CoA",
+     "tier": "high",
+     "aliases": [
+      "acetyl coenzyme A",
+      "AcCoA"
+     ]
+    },
+    {
+     "answer": "Thiamine",
+     "tier": "high",
+     "aliases": [
+      "thiamin",
+      "B1",
+      "vitamin B1",
+      "aneurin"
+     ]
+    },
+    {
+     "answer": "Thiamine pyrophosphate",
+     "tier": "high",
+     "aliases": [
+      "TPP",
+      "ThDP",
+      "thiamine diphosphate",
+      "thiamin pyrophosphate",
+      "TDP",
+      "thiamin diphosphate",
+      "cocarboxylase"
+     ]
+    },
+    {
+     "answer": "Iron-sulfur cluster",
+     "tier": "high",
+     "aliases": [
+      "iron-sulfur clusters",
+      "FeS cluster",
+      "Fe-S cluster",
+      "Fe-S",
+      "4Fe-4S",
+      "2Fe-2S",
+      "4Fe-4S cluster",
+      "2Fe-2S cluster",
+      "iron-sulphur cluster",
+      "Rieske cluster",
+      "[4Fe-4S]",
+      "[2Fe-2S]",
+      "iron sulfur",
+      "3Fe-4S",
+      "FeS clusters"
+     ]
+    },
+    {
+     "answer": "S-Adenosylmethionine",
+     "tier": "high",
+     "aliases": [
+      "SAM",
+      "AdoMet",
+      "SAMe",
+      "S-adenosyl-L-methionine",
+      "ademetionine"
+     ]
+    },
+    {
+     "answer": "Lipoic acid",
+     "tier": "high",
+     "aliases": [
+      "lipoate",
+      "lipoamide",
+      "alpha-lipoic acid",
+      "ALA",
+      "dihydrolipoamide",
+      "dihydrolipoic acid",
+      "thioctic acid",
+      "lipoyllysine",
+      "lipoyl"
+     ]
+    },
+    {
+     "answer": "Glutathione",
+     "tier": "high",
+     "aliases": [
+      "GSH",
+      "GSSG"
+     ]
+    },
+    {
+     "answer": "Molybdenum cofactor",
+     "tier": "mid",
+     "aliases": [
+      "Moco",
+      "molybdopterin",
+      "molybdopterin cofactor",
+      "pyranopterin",
+      "MPT"
+     ]
+    },
+    {
+     "answer": "FeMo-cofactor",
+     "tier": "mid",
+     "aliases": [
+      "FeMoco",
+      "iron-molybdenum cofactor",
+      "FeMo cofactor",
+      "M-cluster"
+     ]
+    },
+    {
+     "answer": "Coenzyme M",
+     "tier": "mid",
+     "aliases": [
+      "CoM",
+      "2-mercaptoethanesulfonate",
+      "mesna"
+     ]
+    },
+    {
+     "answer": "Phosphopantetheine",
+     "tier": "mid",
+     "aliases": [
+      "4'-phosphopantetheine",
+      "Ppant",
+      "pantetheine"
+     ]
+    },
+    {
+     "answer": "PAPS",
+     "tier": "mid",
+     "aliases": [
+      "3'-phosphoadenosine-5'-phosphosulfate",
+      "phosphoadenosine phosphosulfate",
+      "adenosine 3'-phosphate 5'-phosphosulfate"
+     ]
+    },
+    {
+     "answer": "Acyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "succinyl-CoA",
+      "malonyl-CoA",
+      "propionyl-CoA",
+      "HMG-CoA",
+      "fatty acyl-CoA"
+     ]
+    },
+    {
+     "answer": "Coenzyme B",
+     "tier": "low",
+     "aliases": [
+      "CoB",
+      "7-mercaptoheptanoylthreonine phosphate"
+     ]
+    },
+    {
+     "answer": "P-cluster",
+     "tier": "low",
+     "aliases": [
+      "P cluster",
+      "8Fe-7S cluster"
+     ]
+    },
+    {
+     "answer": "Mycothiol",
+     "tier": "low",
+     "aliases": [
+      "MSH"
+     ]
+    },
+    {
+     "answer": "Trypanothione",
+     "tier": "low"
+    },
+    {
+     "answer": "Heme c",
+     "tier": "low",
+     "aliases": [
+      "haem c"
+     ]
+    },
+    {
+     "answer": "Bacillithiol",
+     "tier": "low",
+     "aliases": [
+      "BSH"
+     ]
+    },
+    {
+     "answer": "Tungsten cofactor",
+     "tier": "low",
+     "aliases": [
+      "tungstopterin",
+      "Wco"
+     ]
+    },
+    {
+     "answer": "FeV-cofactor",
+     "tier": "off",
+     "aliases": [
+      "FeVco",
+      "iron-vanadium cofactor",
+      "vanadium-iron cofactor"
+     ]
+    },
+    {
+     "answer": "H-cluster",
+     "tier": "off",
+     "aliases": [
+      "hydrogenase H-cluster"
+     ]
+    },
+    {
+     "answer": "Cysteine tryptophylquinone",
+     "tier": "off",
+     "aliases": [
+      "CTQ"
+     ]
+    },
+    {
+     "answer": "CuZ cluster",
+     "tier": "off",
+     "aliases": [
+      "CuZ",
+      "tetranuclear copper-sulfide cluster"
+     ]
+    }
+   ],
+   "reject": [
+    "vitamin A",
+    "vitamin B",
+    "vitamin C",
+    "vitamin D",
+    "vitamin E",
+    "vitamin K",
+    "desthiobiotin",
+    "biopterin",
+    "coenzyme Q",
+    "molybdenum"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-11",
+   "text": "Name a coenzyme or activated carrier molecule whose structure contains adenine",
+   "difficulty": "medium",
+   "family": "coenzyme-structures",
+   "note": "In many of these the adenine does no chemistry at all; some biochemists see it as a fossil handle from an RNA world.",
+   "sources": [
+    "General knowledge: adenine nucleotide coenzymes, activated carriers and the RNA-world argument, taught in introductory biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "ATP",
+     "tier": "well",
+     "aliases": [
+      "adenosine triphosphate",
+      "adenosine 5'-triphosphate"
+     ]
+    },
+    {
+     "answer": "NAD+",
+     "tier": "well",
+     "aliases": [
+      "NAD",
+      "NADH",
+      "nicotinamide adenine dinucleotide",
+      "NAD(H)",
+      "DPN"
+     ]
+    },
+    {
+     "answer": "FAD",
+     "tier": "high",
+     "aliases": [
+      "FADH2",
+      "flavin adenine dinucleotide",
+      "FADH"
+     ]
+    },
+    {
+     "answer": "NADP+",
+     "tier": "high",
+     "aliases": [
+      "NADP",
+      "NADPH",
+      "nicotinamide adenine dinucleotide phosphate",
+      "TPN"
+     ]
+    },
+    {
+     "answer": "Coenzyme A",
+     "tier": "high",
+     "aliases": [
+      "CoA",
+      "CoASH",
+      "CoA-SH",
+      "HSCoA"
+     ]
+    },
+    {
+     "answer": "S-Adenosylmethionine",
+     "tier": "mid",
+     "aliases": [
+      "SAM",
+      "AdoMet",
+      "SAMe",
+      "S-adenosyl-L-methionine",
+      "ademetionine"
+     ]
+    },
+    {
+     "answer": "Acetyl-CoA",
+     "tier": "mid",
+     "aliases": [
+      "acetyl coenzyme A",
+      "AcCoA"
+     ]
+    },
+    {
+     "answer": "ADP",
+     "tier": "mid",
+     "aliases": [
+      "adenosine diphosphate"
+     ]
+    },
+    {
+     "answer": "Adenosylcobalamin",
+     "tier": "low",
+     "aliases": [
+      "coenzyme B12",
+      "AdoCbl",
+      "5'-deoxyadenosylcobalamin",
+      "cobamamide"
+     ]
+    },
+    {
+     "answer": "PAPS",
+     "tier": "low",
+     "aliases": [
+      "3'-phosphoadenosine-5'-phosphosulfate",
+      "phosphoadenosine phosphosulfate",
+      "adenosine 3'-phosphate 5'-phosphosulfate"
+     ]
+    },
+    {
+     "answer": "Malonyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "malonyl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Succinyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "succinyl coenzyme A"
+     ]
+    },
+    {
+     "answer": "Acyl-CoA",
+     "tier": "low",
+     "aliases": [
+      "fatty acyl-CoA",
+      "palmitoyl-CoA",
+      "acyl coenzyme A",
+      "propionyl-CoA",
+      "HMG-CoA"
+     ]
+    },
+    {
+     "answer": "Aminoacyl-tRNA",
+     "tier": "low",
+     "aliases": [
+      "charged tRNA",
+      "aminoacylated tRNA"
+     ]
+    },
+    {
+     "answer": "ADP-glucose",
+     "tier": "off",
+     "aliases": [
+      "ADPG",
+      "adenosine diphosphate glucose",
+      "ADP glucose"
+     ]
+    },
+    {
+     "answer": "Adenosine 5'-phosphosulfate",
+     "tier": "off",
+     "aliases": [
+      "APS",
+      "adenylyl sulfate"
+     ]
+    },
+    {
+     "answer": "Decarboxylated SAM",
+     "tier": "off",
+     "aliases": [
+      "dcSAM",
+      "decarboxylated S-adenosylmethionine",
+      "dcAdoMet"
+     ]
+    },
+    {
+     "answer": "Aminoacyl-AMP",
+     "tier": "off",
+     "aliases": [
+      "aminoacyl adenylate"
+     ]
+    }
+   ],
+   "reject": [
+    "S-adenosylhomocysteine",
+    "adenosine",
+    "GTP",
+    "UDP-glucose",
+    "GDP-glucose"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-12",
+   "text": "Name a coenzyme or enzyme cofactor whose usual abbreviation is exactly three letters, no digits",
+   "difficulty": "medium",
+   "family": "coenzyme-abbreviations",
+   "note": "NAD was once called DPN, for diphosphopyridine nucleotide, so older papers hide a familiar cofactor behind another three letters.",
+   "sources": [
+    "Klinman and Bonnot review of quinocofactors (PQQ, TTQ, CTQ, TPQ, LTQ), https://pmc.ncbi.nlm.nih.gov/articles/PMC3999297",
+    "General knowledge: standard abbreviations of coenzymes, taught in biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "NAD",
+     "tier": "well",
+     "aliases": [
+      "nicotinamide adenine dinucleotide",
+      "NAD+",
+      "DPN"
+     ]
+    },
+    {
+     "answer": "FAD",
+     "tier": "well",
+     "aliases": [
+      "flavin adenine dinucleotide"
+     ]
+    },
+    {
+     "answer": "ATP",
+     "tier": "well",
+     "aliases": [
+      "adenosine triphosphate"
+     ]
+    },
+    {
+     "answer": "FMN",
+     "tier": "high",
+     "aliases": [
+      "flavin mononucleotide",
+      "riboflavin phosphate"
+     ]
+    },
+    {
+     "answer": "SAM",
+     "tier": "high",
+     "aliases": [
+      "S-adenosylmethionine"
+     ]
+    },
+    {
+     "answer": "PLP",
+     "tier": "high",
+     "aliases": [
+      "pyridoxal phosphate",
+      "pyridoxal 5'-phosphate"
+     ]
+    },
+    {
+     "answer": "CoA",
+     "tier": "high",
+     "aliases": [
+      "coenzyme A"
+     ]
+    },
+    {
+     "answer": "TPP",
+     "tier": "high",
+     "aliases": [
+      "thiamine pyrophosphate",
+      "thiamin pyrophosphate"
+     ]
+    },
+    {
+     "answer": "THF",
+     "tier": "mid",
+     "aliases": [
+      "tetrahydrofolate"
+     ]
+    },
+    {
+     "answer": "GSH",
+     "tier": "mid",
+     "aliases": [
+      "glutathione"
+     ]
+    },
+    {
+     "answer": "PQQ",
+     "tier": "mid",
+     "aliases": [
+      "pyrroloquinoline quinone",
+      "methoxatin"
+     ]
+    },
+    {
+     "answer": "CoQ",
+     "tier": "mid",
+     "aliases": [
+      "coenzyme Q",
+      "ubiquinone"
+     ]
+    },
+    {
+     "answer": "TDP",
+     "tier": "mid",
+     "aliases": [
+      "thiamine diphosphate",
+      "thiamin diphosphate"
+     ]
+    },
+    {
+     "answer": "PMP",
+     "tier": "low",
+     "aliases": [
+      "pyridoxamine phosphate"
+     ]
+    },
+    {
+     "answer": "CoM",
+     "tier": "low",
+     "aliases": [
+      "coenzyme M"
+     ]
+    },
+    {
+     "answer": "TPQ",
+     "tier": "low",
+     "aliases": [
+      "topaquinone",
+      "topa quinone",
+      "trihydroxyphenylalanine quinone"
+     ]
+    },
+    {
+     "answer": "TTQ",
+     "tier": "low",
+     "aliases": [
+      "tryptophan tryptophylquinone"
+     ]
+    },
+    {
+     "answer": "LTQ",
+     "tier": "low",
+     "aliases": [
+      "lysine tyrosylquinone",
+      "lysyl tyrosine quinone"
+     ]
+    },
+    {
+     "answer": "CoB",
+     "tier": "low",
+     "aliases": [
+      "coenzyme B"
+     ]
+    },
+    {
+     "answer": "MPT",
+     "tier": "low",
+     "aliases": [
+      "molybdopterin"
+     ]
+    },
+    {
+     "answer": "MIO",
+     "tier": "low",
+     "aliases": [
+      "methylideneimidazolone",
+      "4-methylideneimidazole-5-one"
+     ]
+    },
+    {
+     "answer": "Cbl",
+     "tier": "low",
+     "aliases": [
+      "cobalamin"
+     ]
+    },
+    {
+     "answer": "CTQ",
+     "tier": "off",
+     "aliases": [
+      "cysteine tryptophylquinone"
+     ]
+    },
+    {
+     "answer": "MGD",
+     "tier": "off",
+     "aliases": [
+      "molybdopterin guanine dinucleotide"
+     ]
+    },
+    {
+     "answer": "MFR",
+     "tier": "off",
+     "aliases": [
+      "methanofuran"
+     ]
+    },
+    {
+     "answer": "MSH",
+     "tier": "off",
+     "aliases": [
+      "mycothiol"
+     ]
+    },
+    {
+     "answer": "BSH",
+     "tier": "off",
+     "aliases": [
+      "bacillithiol"
+     ]
+    },
+    {
+     "answer": "CTP",
+     "tier": "off",
+     "aliases": [
+      "cytidine triphosphate"
+     ]
+    }
+   ],
+   "reject": [
+    "FADH2",
+    "NADP",
+    "NADH",
+    "NADPH",
+    "PAPS"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-13",
+   "text": "Name a chemical group, atom or particle that a coenzyme or activated carrier hands from one molecule to another",
+   "difficulty": "medium",
+   "family": "carried-groups",
+   "note": "ATP is the household name, but phosphoenolpyruvate actually has the higher phosphoryl-transfer potential.",
+   "sources": [
+    "General knowledge: the table of activated carriers and coenzymes in introductory biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Electron",
+     "tier": "well",
+     "aliases": [
+      "electrons",
+      "e-",
+      "a pair of electrons"
+     ]
+    },
+    {
+     "answer": "Phosphate",
+     "tier": "well",
+     "aliases": [
+      "phosphoryl",
+      "phosphoryl group",
+      "phosphate group",
+      "Pi",
+      "PO3",
+      "inorganic phosphate"
+     ]
+    },
+    {
+     "answer": "Methyl",
+     "tier": "high",
+     "aliases": [
+      "methyl group",
+      "CH3"
+     ]
+    },
+    {
+     "answer": "Acetyl",
+     "tier": "high",
+     "aliases": [
+      "acetyl group",
+      "acetate"
+     ]
+    },
+    {
+     "answer": "Hydride",
+     "tier": "high",
+     "aliases": [
+      "hydride ion"
+     ]
+    },
+    {
+     "answer": "Carbon dioxide",
+     "tier": "high",
+     "aliases": [
+      "CO2",
+      "carboxyl",
+      "carboxylate",
+      "carboxyl group",
+      "carboxy",
+      "bicarbonate"
+     ]
+    },
+    {
+     "answer": "Amino",
+     "tier": "mid",
+     "aliases": [
+      "amino group",
+      "amine",
+      "NH2",
+      "ammonia"
+     ]
+    },
+    {
+     "answer": "Proton",
+     "tier": "mid",
+     "aliases": [
+      "protons",
+      "hydrogen ion"
+     ]
+    },
+    {
+     "answer": "Hydrogen",
+     "tier": "mid",
+     "aliases": [
+      "hydrogen atom",
+      "hydrogens",
+      "H",
+      "hydrogen radical"
+     ]
+    },
+    {
+     "answer": "Acyl",
+     "tier": "mid",
+     "aliases": [
+      "acyl group",
+      "fatty acyl",
+      "fatty acid",
+      "fatty acids",
+      "acyl groups"
+     ]
+    },
+    {
+     "answer": "Glucose",
+     "tier": "mid",
+     "aliases": [
+      "sugar",
+      "glycosyl",
+      "glucosyl",
+      "sugars",
+      "monosaccharide",
+      "galactose"
+     ]
+    },
+    {
+     "answer": "Formyl",
+     "tier": "mid",
+     "aliases": [
+      "formyl group",
+      "CHO",
+      "formate"
+     ]
+    },
+    {
+     "answer": "Aldehyde",
+     "tier": "low",
+     "aliases": [
+      "aldehydes",
+      "acetaldehyde",
+      "activated aldehyde",
+      "hydroxyethyl",
+      "acetaldehyde group"
+     ]
+    },
+    {
+     "answer": "One-carbon unit",
+     "tier": "low",
+     "aliases": [
+      "one-carbon group",
+      "one carbon unit",
+      "C1 unit",
+      "single carbon",
+      "one-carbon units",
+      "one carbon",
+      "1-carbon unit"
+     ]
+    },
+    {
+     "answer": "Methylene",
+     "tier": "low",
+     "aliases": [
+      "methylene group",
+      "CH2",
+      "hydroxymethyl"
+     ]
+    },
+    {
+     "answer": "Sulfate",
+     "tier": "low",
+     "aliases": [
+      "sulfuryl",
+      "sulfonate",
+      "sulfo",
+      "sulfate group",
+      "sulphate",
+      "sulfuryl group",
+      "SO3",
+      "sulfonyl"
+     ]
+    },
+    {
+     "answer": "Adenylyl",
+     "tier": "low",
+     "aliases": [
+      "AMP",
+      "adenylate",
+      "nucleotidyl",
+      "nucleotide",
+      "adenylyl group",
+      "adenyl"
+     ]
+    },
+    {
+     "answer": "Amino acid",
+     "tier": "low",
+     "aliases": [
+      "aminoacyl",
+      "amino acids"
+     ]
+    },
+    {
+     "answer": "Malonyl",
+     "tier": "low",
+     "aliases": [
+      "malonyl group"
+     ]
+    },
+    {
+     "answer": "ADP-ribose",
+     "tier": "low",
+     "aliases": [
+      "ADP-ribosyl",
+      "ADP-ribosyl group"
+     ]
+    },
+    {
+     "answer": "Glucuronic acid",
+     "tier": "low",
+     "aliases": [
+      "glucuronate",
+      "glucuronyl",
+      "glucuronosyl"
+     ]
+    },
+    {
+     "answer": "Prenyl",
+     "tier": "low",
+     "aliases": [
+      "isoprenyl",
+      "farnesyl",
+      "isopentenyl",
+      "geranylgeranyl",
+      "prenyl group"
+     ]
+    },
+    {
+     "answer": "Choline",
+     "tier": "low",
+     "aliases": [
+      "phosphocholine"
+     ]
+    },
+    {
+     "answer": "Glycolaldehyde",
+     "tier": "off",
+     "aliases": [
+      "glycoaldehyde",
+      "ketol",
+      "two-carbon unit",
+      "two-carbon",
+      "two carbon unit",
+      "ketose fragment"
+     ]
+    },
+    {
+     "answer": "Aminopropyl",
+     "tier": "off",
+     "aliases": [
+      "aminopropyl group",
+      "propylamine"
+     ]
+    },
+    {
+     "answer": "Formimino",
+     "tier": "off",
+     "aliases": [
+      "formimino group",
+      "formimidoyl"
+     ]
+    },
+    {
+     "answer": "Methenyl",
+     "tier": "off",
+     "aliases": [
+      "methenyl group"
+     ]
+    },
+    {
+     "answer": "Pyrophosphate",
+     "tier": "off",
+     "aliases": [
+      "diphosphate",
+      "diphosphoryl",
+      "PPi",
+      "pyrophosphoryl"
+     ]
+    },
+    {
+     "answer": "Succinyl",
+     "tier": "off",
+     "aliases": [
+      "succinyl group"
+     ]
+    }
+   ],
+   "reject": [
+    "methyne",
+    "ethyl",
+    "butyl",
+    "propyl"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-14",
+   "text": "Name a human enzyme that uses pyridoxal phosphate (PLP, vitamin B6) as a cofactor",
+   "difficulty": "medium",
+   "family": "plp-enzymes",
+   "note": "Most PLP enzymes use its aldehyde as an electron sink, but glycogen phosphorylase works mainly through its phosphate instead.",
+   "sources": [
+    "UniProt, reviewed human proteins with keyword Pyridoxal phosphate (KW-0663), https://www.uniprot.org/uniprotkb?query=keyword:KW-0663+AND+organism_id:9606+AND+reviewed:true"
+   ],
+   "answers": [
+    {
+     "answer": "Alanine aminotransferase",
+     "tier": "well",
+     "aliases": [
+      "ALT",
+      "alanine transaminase",
+      "GPT",
+      "SGPT",
+      "GPT2",
+      "ALT1",
+      "ALT2",
+      "glutamate pyruvate transaminase",
+      "transaminase",
+      "aminotransferase",
+      "transaminases",
+      "aminotransferases",
+      "ALAT"
+     ]
+    },
+    {
+     "answer": "Aspartate aminotransferase",
+     "tier": "well",
+     "aliases": [
+      "AST",
+      "aspartate transaminase",
+      "GOT",
+      "SGOT",
+      "GOT1",
+      "GOT2",
+      "glutamate oxaloacetate transaminase",
+      "ASAT"
+     ]
+    },
+    {
+     "answer": "Glycogen phosphorylase",
+     "tier": "high",
+     "aliases": [
+      "PYGL",
+      "PYGM",
+      "PYGB",
+      "myophosphorylase",
+      "phosphorylase",
+      "glycogen phosphorylase b",
+      "glycogen phosphorylase a"
+     ]
+    },
+    {
+     "answer": "Aromatic L-amino acid decarboxylase",
+     "tier": "high",
+     "aliases": [
+      "DOPA decarboxylase",
+      "AADC",
+      "DDC",
+      "aromatic amino acid decarboxylase",
+      "L-DOPA decarboxylase",
+      "5-HTP decarboxylase"
+     ]
+    },
+    {
+     "answer": "Glutamate decarboxylase",
+     "tier": "high",
+     "aliases": [
+      "GAD",
+      "GAD65",
+      "GAD67",
+      "GAD1",
+      "GAD2",
+      "glutamic acid decarboxylase"
+     ]
+    },
+    {
+     "answer": "Serine hydroxymethyltransferase",
+     "tier": "high",
+     "aliases": [
+      "SHMT",
+      "SHMT1",
+      "SHMT2",
+      "serine hydroxymethyl transferase"
+     ]
+    },
+    {
+     "answer": "Ornithine decarboxylase",
+     "tier": "mid",
+     "aliases": [
+      "ODC",
+      "ODC1"
+     ]
+    },
+    {
+     "answer": "Histidine decarboxylase",
+     "tier": "mid",
+     "aliases": [
+      "HDC"
+     ]
+    },
+    {
+     "answer": "Cystathionine beta-synthase",
+     "tier": "mid",
+     "aliases": [
+      "CBS",
+      "cystathionine synthase"
+     ]
+    },
+    {
+     "answer": "Cystathionine gamma-lyase",
+     "tier": "mid",
+     "aliases": [
+      "CSE",
+      "CTH",
+      "CGL",
+      "cystathionase",
+      "cystathionine lyase",
+      "gamma-cystathionase"
+     ]
+    },
+    {
+     "answer": "ALA synthase",
+     "tier": "mid",
+     "aliases": [
+      "ALAS",
+      "ALAS1",
+      "ALAS2",
+      "aminolevulinic acid synthase",
+      "5-aminolevulinate synthase",
+      "delta-aminolevulinate synthase",
+      "aminolevulinate synthase",
+      "ALA synthetase"
+     ]
+    },
+    {
+     "answer": "Serine palmitoyltransferase",
+     "tier": "mid",
+     "aliases": [
+      "SPT",
+      "SPTLC1",
+      "SPTLC2",
+      "SPTLC3"
+     ]
+    },
+    {
+     "answer": "GABA transaminase",
+     "tier": "mid",
+     "aliases": [
+      "ABAT",
+      "GABA-T",
+      "GABA aminotransferase",
+      "4-aminobutyrate aminotransferase"
+     ]
+    },
+    {
+     "answer": "Serine racemase",
+     "tier": "mid",
+     "aliases": [
+      "SRR"
+     ]
+    },
+    {
+     "answer": "Branched-chain aminotransferase",
+     "tier": "mid",
+     "aliases": [
+      "BCAT",
+      "BCAT1",
+      "BCAT2",
+      "branched-chain amino acid transaminase",
+      "branched chain aminotransferase",
+      "branched-chain amino acid aminotransferase"
+     ]
+    },
+    {
+     "answer": "Tyrosine aminotransferase",
+     "tier": "mid",
+     "aliases": [
+      "TAT",
+      "tyrosine transaminase"
+     ]
+    },
+    {
+     "answer": "Kynureninase",
+     "tier": "mid",
+     "aliases": [
+      "KYNU"
+     ]
+    },
+    {
+     "answer": "Ornithine aminotransferase",
+     "tier": "low",
+     "aliases": [
+      "OAT",
+      "ornithine transaminase"
+     ]
+    },
+    {
+     "answer": "Kynurenine aminotransferase",
+     "tier": "low",
+     "aliases": [
+      "KAT",
+      "KAT1",
+      "KAT2",
+      "KAT3",
+      "KYAT1",
+      "KYAT3",
+      "AADAT",
+      "kynurenine transaminase",
+      "KAT II",
+      "glutamine transaminase K"
+     ]
+    },
+    {
+     "answer": "Glycine decarboxylase",
+     "tier": "low",
+     "aliases": [
+      "GLDC",
+      "glycine cleavage system P protein",
+      "glycine dehydrogenase",
+      "P protein",
+      "glycine cleavage system"
+     ]
+    },
+    {
+     "answer": "Phosphoserine aminotransferase",
+     "tier": "low",
+     "aliases": [
+      "PSAT1",
+      "PSAT",
+      "phosphoserine transaminase"
+     ]
+    },
+    {
+     "answer": "Cysteine desulfurase",
+     "tier": "low",
+     "aliases": [
+      "NFS1"
+     ]
+    },
+    {
+     "answer": "Sphingosine-1-phosphate lyase",
+     "tier": "low",
+     "aliases": [
+      "SGPL1",
+      "S1P lyase",
+      "sphingosine phosphate lyase"
+     ]
+    },
+    {
+     "answer": "Serine dehydratase",
+     "tier": "low",
+     "aliases": [
+      "SDS",
+      "threonine deaminase",
+      "L-serine dehydratase",
+      "threonine dehydratase",
+      "SDH",
+      "SDSL"
+     ]
+    },
+    {
+     "answer": "Alanine-glyoxylate aminotransferase",
+     "tier": "low",
+     "aliases": [
+      "AGXT",
+      "AGT",
+      "AGXT2",
+      "AGT1",
+      "alanine glyoxylate aminotransferase",
+      "serine-pyruvate aminotransferase",
+      "AGT2"
+     ]
+    },
+    {
+     "answer": "Cysteine sulfinic acid decarboxylase",
+     "tier": "low",
+     "aliases": [
+      "CSAD",
+      "cysteine sulfinate decarboxylase"
+     ]
+    },
+    {
+     "answer": "Selenocysteine lyase",
+     "tier": "low",
+     "aliases": [
+      "SCLY"
+     ]
+    },
+    {
+     "answer": "Selenocysteine synthase",
+     "tier": "off",
+     "aliases": [
+      "SEPSECS",
+      "Sep-tRNA:Sec-tRNA synthase"
+     ]
+    },
+    {
+     "answer": "Glycine C-acetyltransferase",
+     "tier": "off",
+     "aliases": [
+      "GCAT",
+      "2-amino-3-ketobutyrate CoA ligase"
+     ]
+    },
+    {
+     "answer": "Molybdenum cofactor sulfurase",
+     "tier": "off",
+     "aliases": [
+      "MOCOS",
+      "Moco sulfurase"
+     ]
+    },
+    {
+     "answer": "Ethanolamine-phosphate phospho-lyase",
+     "tier": "off",
+     "aliases": [
+      "ETNPPL",
+      "AGXT2L1",
+      "phosphoethanolamine phospho-lyase"
+     ]
+    },
+    {
+     "answer": "Phosphohydroxylysine phospho-lyase",
+     "tier": "off",
+     "aliases": [
+      "PHYKPL",
+      "AGXT2L2"
+     ]
+    },
+    {
+     "answer": "GADL1",
+     "tier": "off",
+     "aliases": [
+      "glutamate decarboxylase-like protein 1",
+      "aspartate 1-decarboxylase"
+     ]
+    }
+   ],
+   "reject": [
+    "glycerate dehydrogenase",
+    "glucose phosphorylase",
+    "arginine decarboxylase",
+    "lysine decarboxylase"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-15",
+   "text": "Name a human protein that holds a heme group",
+   "difficulty": "medium",
+   "family": "heme-proteins",
+   "note": "Heme b, heme a and heme c share one iron-porphyrin core; heme c differs by being stitched to its protein through cysteine thioethers.",
+   "sources": [
+    "UniProt, reviewed human proteins with keyword Heme (KW-0349), https://www.uniprot.org/uniprotkb?query=keyword:KW-0349+AND+organism_id:9606+AND+reviewed:true"
+   ],
+   "answers": [
+    {
+     "answer": "Hemoglobin",
+     "tier": "well",
+     "aliases": [
+      "haemoglobin",
+      "Hb",
+      "HBB",
+      "HBA",
+      "HBA1",
+      "HBA2",
+      "fetal hemoglobin",
+      "beta-globin",
+      "alpha-globin",
+      "HbA",
+      "HbF",
+      "HBG1",
+      "HBG2",
+      "globin",
+      "sickle hemoglobin"
+     ]
+    },
+    {
+     "answer": "Myoglobin",
+     "tier": "well",
+     "aliases": [
+      "Mb"
+     ]
+    },
+    {
+     "answer": "Cytochrome c",
+     "tier": "high",
+     "aliases": [
+      "CYCS",
+      "cyt c"
+     ]
+    },
+    {
+     "answer": "Cytochrome P450",
+     "tier": "high",
+     "aliases": [
+      "P450",
+      "CYP",
+      "CYP450",
+      "CYPs",
+      "CYP3A4",
+      "CYP2D6",
+      "CYP2C9",
+      "CYP2C19",
+      "CYP1A2",
+      "CYP2E1",
+      "CYP1A1",
+      "CYP1B1",
+      "CYP2B6",
+      "CYP2C8",
+      "CYP3A5",
+      "CYP2A6",
+      "CYP17A1",
+      "CYP11A1",
+      "CYP11B1",
+      "CYP11B2",
+      "CYP21A2",
+      "CYP51A1",
+      "CYP51",
+      "CYP27A1",
+      "CYP27B1",
+      "CYP24A1",
+      "CYP26A1",
+      "CYP7A1",
+      "CYP4F2",
+      "CYP46A1",
+      "aromatase",
+      "CYP19A1",
+      "CYP19",
+      "CYP2R1",
+      "CYP3A7",
+      "CYP4A11",
+      "CYP2J2",
+      "CYP8B1",
+      "P450s",
+      "cytochrome P450s"
+     ]
+    },
+    {
+     "answer": "Catalase",
+     "tier": "high",
+     "aliases": [
+      "CAT"
+     ]
+    },
+    {
+     "answer": "Cytochrome c oxidase",
+     "tier": "mid",
+     "aliases": [
+      "complex IV",
+      "cytochrome oxidase",
+      "cytochrome aa3",
+      "MT-CO1",
+      "COX I",
+      "CcO",
+      "cytochrome a3",
+      "cytochrome a"
+     ]
+    },
+    {
+     "answer": "Nitric oxide synthase",
+     "tier": "mid",
+     "aliases": [
+      "NOS",
+      "eNOS",
+      "iNOS",
+      "nNOS",
+      "NOS1",
+      "NOS2",
+      "NOS3",
+      "NO synthase"
+     ]
+    },
+    {
+     "answer": "Myeloperoxidase",
+     "tier": "mid",
+     "aliases": [
+      "MPO",
+      "peroxidase"
+     ]
+    },
+    {
+     "answer": "Cyclooxygenase",
+     "tier": "mid",
+     "aliases": [
+      "COX",
+      "COX-1",
+      "COX-2",
+      "PTGS1",
+      "PTGS2",
+      "prostaglandin H synthase",
+      "prostaglandin synthase",
+      "PGHS",
+      "COX1",
+      "COX2",
+      "cyclooxygenase-2",
+      "cyclooxygenase-1"
+     ]
+    },
+    {
+     "answer": "Soluble guanylate cyclase",
+     "tier": "mid",
+     "aliases": [
+      "sGC",
+      "guanylate cyclase",
+      "guanylyl cyclase",
+      "soluble guanylyl cyclase",
+      "GUCY1B1"
+     ]
+    },
+    {
+     "answer": "Cytochrome b",
+     "tier": "mid",
+     "aliases": [
+      "complex III",
+      "MT-CYB",
+      "cytochrome bc1",
+      "cytochrome bc1 complex",
+      "bc1 complex",
+      "cyt b"
+     ]
+    },
+    {
+     "answer": "Cytochrome b5",
+     "tier": "mid",
+     "aliases": [
+      "CYB5A",
+      "CYB5B",
+      "CYB5",
+      "cyt b5"
+     ]
+    },
+    {
+     "answer": "IDO1",
+     "tier": "mid",
+     "aliases": [
+      "IDO",
+      "indoleamine 2,3-dioxygenase",
+      "IDO2"
+     ]
+    },
+    {
+     "answer": "NADPH oxidase",
+     "tier": "mid",
+     "aliases": [
+      "NOX2",
+      "CYBB",
+      "gp91phox",
+      "NOX",
+      "NOX1",
+      "NOX4",
+      "NOX3",
+      "NOX5",
+      "cytochrome b558",
+      "CYBA",
+      "p22phox",
+      "NOX family"
+     ]
+    },
+    {
+     "answer": "Neuroglobin",
+     "tier": "mid",
+     "aliases": [
+      "NGB"
+     ]
+    },
+    {
+     "answer": "Cytochrome c1",
+     "tier": "mid",
+     "aliases": [
+      "CYC1"
+     ]
+    },
+    {
+     "answer": "Thyroid peroxidase",
+     "tier": "low",
+     "aliases": [
+      "TPO",
+      "thyroperoxidase"
+     ]
+    },
+    {
+     "answer": "Cytoglobin",
+     "tier": "low",
+     "aliases": [
+      "CYGB"
+     ]
+    },
+    {
+     "answer": "Heme oxygenase",
+     "tier": "low",
+     "aliases": [
+      "HO-1",
+      "HMOX1",
+      "HO-2",
+      "HMOX2",
+      "haem oxygenase",
+      "heme oxygenase 1",
+      "HO1"
+     ]
+    },
+    {
+     "answer": "Tryptophan 2,3-dioxygenase",
+     "tier": "low",
+     "aliases": [
+      "TDO",
+      "TDO2"
+     ]
+    },
+    {
+     "answer": "Lactoperoxidase",
+     "tier": "low",
+     "aliases": [
+      "LPO"
+     ]
+    },
+    {
+     "answer": "Eosinophil peroxidase",
+     "tier": "low",
+     "aliases": [
+      "EPX"
+     ]
+    },
+    {
+     "answer": "Cystathionine beta-synthase",
+     "tier": "low",
+     "aliases": [
+      "CBS"
+     ]
+    },
+    {
+     "answer": "Sulfite oxidase",
+     "tier": "low",
+     "aliases": [
+      "SUOX"
+     ]
+    },
+    {
+     "answer": "Succinate dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "complex II",
+      "SDH",
+      "SDHC",
+      "SDHD"
+     ]
+    },
+    {
+     "answer": "Hemopexin",
+     "tier": "low",
+     "aliases": [
+      "haemopexin",
+      "HPX"
+     ]
+    },
+    {
+     "answer": "Thromboxane synthase",
+     "tier": "low",
+     "aliases": [
+      "TBXAS1",
+      "thromboxane A synthase",
+      "CYP5A1"
+     ]
+    },
+    {
+     "answer": "Prostacyclin synthase",
+     "tier": "low",
+     "aliases": [
+      "PTGIS",
+      "CYP8A1",
+      "PGIS"
+     ]
+    },
+    {
+     "answer": "REV-ERB",
+     "tier": "low",
+     "aliases": [
+      "REV-ERB alpha",
+      "NR1D1",
+      "REV-ERB beta",
+      "NR1D2",
+      "Rev-Erbalpha"
+     ]
+    },
+    {
+     "answer": "DGCR8",
+     "tier": "low",
+     "aliases": [
+      "Pasha"
+     ]
+    },
+    {
+     "answer": "Peroxidasin",
+     "tier": "low",
+     "aliases": [
+      "PXDN"
+     ]
+    },
+    {
+     "answer": "Dual oxidase",
+     "tier": "low",
+     "aliases": [
+      "DUOX",
+      "DUOX1",
+      "DUOX2"
+     ]
+    },
+    {
+     "answer": "Cytochrome b561",
+     "tier": "low",
+     "aliases": [
+      "CYB561",
+      "duodenal cytochrome b",
+      "DCYTB",
+      "CYBRD1"
+     ]
+    },
+    {
+     "answer": "BACH1",
+     "tier": "off"
+    },
+    {
+     "answer": "STEAP metalloreductases",
+     "tier": "off",
+     "aliases": [
+      "STEAP",
+      "STEAP1",
+      "STEAP2",
+      "STEAP3",
+      "STEAP4"
+     ]
+    },
+    {
+     "answer": "Nitrobindin",
+     "tier": "off",
+     "aliases": [
+      "THAP4"
+     ]
+    },
+    {
+     "answer": "Androglobin",
+     "tier": "off",
+     "aliases": [
+      "ADGB"
+     ]
+    },
+    {
+     "answer": "NPAS2",
+     "tier": "off"
+    },
+    {
+     "answer": "PGRMC1",
+     "tier": "off",
+     "aliases": [
+      "progesterone receptor membrane component 1"
+     ]
+    },
+    {
+     "answer": "HRI",
+     "tier": "off",
+     "aliases": [
+      "EIF2AK1",
+      "heme-regulated inhibitor",
+      "heme-regulated eIF2alpha kinase"
+     ]
+    },
+    {
+     "answer": "Fatty acid 2-hydroxylase",
+     "tier": "off",
+     "aliases": [
+      "FA2H"
+     ]
+    }
+   ],
+   "reject": [
+    "complex I",
+    "complex V",
+    "hemocyanin",
+    "hemosiderin",
+    "leghemoglobin",
+    "hemerythrin",
+    "haptoglobin",
+    "globulin",
+    "cytochrome f",
+    "glutathione peroxidase",
+    "horseradish peroxidase"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-16",
+   "text": "Name an antifolate drug (sulfa antibiotics count) or a vitamin K antagonist (rat poisons count)",
+   "difficulty": "medium",
+   "family": "vitamin-antagonists",
+   "note": "Warfarin is named for the Wisconsin Alumni Research Foundation, which funded the work that began with cattle bleeding on spoiled sweet clover.",
+   "sources": [
+    "Wikipedia, Antifolate, https://en.wikipedia.org/wiki/Antifolate",
+    "Wikipedia, Vitamin K antagonist, https://en.wikipedia.org/wiki/Vitamin_K_antagonist",
+    "General knowledge: sulfonamides as dihydropteroate synthase inhibitors, taught in pharmacology"
+   ],
+   "answers": [
+    {
+     "answer": "Methotrexate",
+     "tier": "well",
+     "aliases": [
+      "MTX",
+      "amethopterin",
+      "Trexall",
+      "Rheumatrex",
+      "Otrexup"
+     ]
+    },
+    {
+     "answer": "Warfarin",
+     "tier": "well",
+     "aliases": [
+      "Coumadin",
+      "Jantoven"
+     ]
+    },
+    {
+     "answer": "Trimethoprim",
+     "tier": "high",
+     "aliases": [
+      "TMP",
+      "Primsol"
+     ]
+    },
+    {
+     "answer": "Sulfamethoxazole",
+     "tier": "high",
+     "aliases": [
+      "SMX",
+      "sulphamethoxazole",
+      "sulfa",
+      "sulfa drug",
+      "sulfa drugs",
+      "sulfonamide",
+      "sulfonamides",
+      "Gantanol"
+     ]
+    },
+    {
+     "answer": "Pemetrexed",
+     "tier": "high",
+     "aliases": [
+      "Alimta",
+      "Pemfexy"
+     ]
+    },
+    {
+     "answer": "Co-trimoxazole",
+     "tier": "high",
+     "aliases": [
+      "Bactrim",
+      "TMP-SMX",
+      "Septra",
+      "cotrimoxazole",
+      "trimethoprim-sulfamethoxazole"
+     ]
+    },
+    {
+     "answer": "Pyrimethamine",
+     "tier": "mid",
+     "aliases": [
+      "Daraprim"
+     ]
+    },
+    {
+     "answer": "Sulfadiazine",
+     "tier": "mid",
+     "aliases": [
+      "silver sulfadiazine",
+      "Silvadene",
+      "sulphadiazine"
+     ]
+    },
+    {
+     "answer": "Aminopterin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Dapsone",
+     "tier": "mid",
+     "aliases": [
+      "diaminodiphenyl sulfone",
+      "DDS",
+      "Aczone"
+     ]
+    },
+    {
+     "answer": "Brodifacoum",
+     "tier": "mid",
+     "aliases": [
+      "d-CON",
+      "superwarfarin"
+     ]
+    },
+    {
+     "answer": "Dicoumarol",
+     "tier": "mid",
+     "aliases": [
+      "dicumarol",
+      "bishydroxycoumarin"
+     ]
+    },
+    {
+     "answer": "Raltitrexed",
+     "tier": "mid",
+     "aliases": [
+      "Tomudex"
+     ]
+    },
+    {
+     "answer": "Sulfanilamide",
+     "tier": "mid",
+     "aliases": [
+      "sulphanilamide"
+     ]
+    },
+    {
+     "answer": "Acenocoumarol",
+     "tier": "mid",
+     "aliases": [
+      "Sintrom",
+      "nicoumalone"
+     ]
+    },
+    {
+     "answer": "Prontosil",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sulfadoxine",
+     "tier": "mid",
+     "aliases": [
+      "sulphadoxine",
+      "Fansidar",
+      "sulfadoxine-pyrimethamine"
+     ]
+    },
+    {
+     "answer": "Pralatrexate",
+     "tier": "low",
+     "aliases": [
+      "Folotyn"
+     ]
+    },
+    {
+     "answer": "Proguanil",
+     "tier": "low",
+     "aliases": [
+      "cycloguanil",
+      "chloroguanide",
+      "Paludrine",
+      "Malarone",
+      "chlorproguanil"
+     ]
+    },
+    {
+     "answer": "Phenprocoumon",
+     "tier": "low",
+     "aliases": [
+      "Marcumar",
+      "Marcoumar",
+      "Falithrom"
+     ]
+    },
+    {
+     "answer": "Trimetrexate",
+     "tier": "low",
+     "aliases": [
+      "Neutrexin"
+     ]
+    },
+    {
+     "answer": "Sulfisoxazole",
+     "tier": "low",
+     "aliases": [
+      "sulfafurazole",
+      "Gantrisin"
+     ]
+    },
+    {
+     "answer": "Sulfacetamide",
+     "tier": "low",
+     "aliases": [
+      "sulphacetamide"
+     ]
+    },
+    {
+     "answer": "Bromadiolone",
+     "tier": "low"
+    },
+    {
+     "answer": "Difenacoum",
+     "tier": "low"
+    },
+    {
+     "answer": "Phenindione",
+     "tier": "low"
+    },
+    {
+     "answer": "Fluindione",
+     "tier": "low",
+     "aliases": [
+      "Previscan"
+     ]
+    },
+    {
+     "answer": "Sulfapyridine",
+     "tier": "low",
+     "aliases": [
+      "sulphapyridine"
+     ]
+    },
+    {
+     "answer": "Sulfadimethoxine",
+     "tier": "low",
+     "aliases": [
+      "Albon"
+     ]
+    },
+    {
+     "answer": "Sulfamethazine",
+     "tier": "low",
+     "aliases": [
+      "sulfadimidine"
+     ]
+    },
+    {
+     "answer": "Sulfathiazole",
+     "tier": "low",
+     "aliases": [
+      "sulphathiazole"
+     ]
+    },
+    {
+     "answer": "Lometrexol",
+     "tier": "low"
+    },
+    {
+     "answer": "Nolatrexed",
+     "tier": "low"
+    },
+    {
+     "answer": "Edatrexate",
+     "tier": "low"
+    },
+    {
+     "answer": "Difethialone",
+     "tier": "low"
+    },
+    {
+     "answer": "Flocoumafen",
+     "tier": "low"
+    },
+    {
+     "answer": "Coumatetralyl",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulfaquinoxaline",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulfamerazine",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulfalene",
+     "tier": "low",
+     "aliases": [
+      "sulfametopyrazine"
+     ]
+    },
+    {
+     "answer": "Iclaprim",
+     "tier": "low"
+    },
+    {
+     "answer": "Diphacinone",
+     "tier": "low",
+     "aliases": [
+      "diphenadione"
+     ]
+    },
+    {
+     "answer": "Chlorophacinone",
+     "tier": "low"
+    },
+    {
+     "answer": "Piritrexim",
+     "tier": "off"
+    },
+    {
+     "answer": "Tioclomarol",
+     "tier": "off"
+    },
+    {
+     "answer": "Pindone",
+     "tier": "off"
+    },
+    {
+     "answer": "Anisindione",
+     "tier": "off"
+    },
+    {
+     "answer": "Para-aminosalicylic acid",
+     "tier": "off",
+     "aliases": [
+      "PAS",
+      "aminosalicylic acid",
+      "4-aminosalicylic acid"
+     ]
+    },
+    {
+     "answer": "Ormetoprim",
+     "tier": "off"
+    },
+    {
+     "answer": "Sulfamethizole",
+     "tier": "off"
+    },
+    {
+     "answer": "Tecarfarin",
+     "tier": "off"
+    },
+    {
+     "answer": "Ethyl biscoumacetate",
+     "tier": "off",
+     "aliases": [
+      "Tromexan"
+     ]
+    },
+    {
+     "answer": "Mafenide",
+     "tier": "off",
+     "aliases": [
+      "Sulfamylon"
+     ]
+    },
+    {
+     "answer": "Coumafuryl",
+     "tier": "off",
+     "aliases": [
+      "fumarin"
+     ]
+    },
+    {
+     "answer": "Plevitrexed",
+     "tier": "off"
+    },
+    {
+     "answer": "Brodimoprim",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "coumarin",
+    "pemetrexate",
+    "sulfanilic acid",
+    "folinic acid",
+    "leucovorin",
+    "sulfasalazine",
+    "mesalamine",
+    "5-aminosalicylic acid",
+    "coumaric acid",
+    "umbelliferone",
+    "pyrazinamide",
+    "quinine",
+    "furosemide"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-17",
+   "text": "Name a drug that is a retinoid, or a form or analog of vitamin D, approved somewhere by the end of 2025",
+   "difficulty": "medium",
+   "family": "vitamin-derived-drugs",
+   "note": "All-trans retinoic acid pushes acute promyelocytic leukemia cells to mature, turning a deadly leukemia into a highly curable one.",
+   "sources": [
+    "Wikipedia, Retinoid (generations and uses), https://en.wikipedia.org/wiki/Retinoid",
+    "General knowledge: retinoid and vitamin D analog drugs used in dermatology, oncology and kidney disease, taught in pharmacology"
+   ],
+   "answers": [
+    {
+     "answer": "Tretinoin",
+     "tier": "well",
+     "aliases": [
+      "ATRA",
+      "all-trans retinoic acid",
+      "Retin-A",
+      "retinoic acid",
+      "Vesanoid",
+      "Renova",
+      "Altreno"
+     ]
+    },
+    {
+     "answer": "Isotretinoin",
+     "tier": "well",
+     "aliases": [
+      "Accutane",
+      "13-cis-retinoic acid",
+      "Roaccutane",
+      "Absorica",
+      "Claravis"
+     ]
+    },
+    {
+     "answer": "Calcitriol",
+     "tier": "high",
+     "aliases": [
+      "Rocaltrol",
+      "1,25-dihydroxyvitamin D",
+      "1,25-dihydroxycholecalciferol",
+      "1,25-dihydroxyvitamin D3",
+      "Vectical",
+      "Calcijex"
+     ]
+    },
+    {
+     "answer": "Adapalene",
+     "tier": "high",
+     "aliases": [
+      "Differin",
+      "Epiduo"
+     ]
+    },
+    {
+     "answer": "Cholecalciferol",
+     "tier": "high",
+     "aliases": [
+      "vitamin D3",
+      "D3",
+      "colecalciferol",
+      "vitamin D"
+     ]
+    },
+    {
+     "answer": "Ergocalciferol",
+     "tier": "mid",
+     "aliases": [
+      "vitamin D2",
+      "D2",
+      "Drisdol",
+      "calciferol"
+     ]
+    },
+    {
+     "answer": "Tazarotene",
+     "tier": "mid",
+     "aliases": [
+      "Tazorac",
+      "Arazlo",
+      "Fabior"
+     ]
+    },
+    {
+     "answer": "Bexarotene",
+     "tier": "mid",
+     "aliases": [
+      "Targretin"
+     ]
+    },
+    {
+     "answer": "Acitretin",
+     "tier": "mid",
+     "aliases": [
+      "Soriatane",
+      "Neotigason"
+     ]
+    },
+    {
+     "answer": "Vitamin A",
+     "tier": "mid",
+     "aliases": [
+      "retinol",
+      "retinyl palmitate",
+      "vitamin A palmitate",
+      "Aquasol A"
+     ]
+    },
+    {
+     "answer": "Calcipotriene",
+     "tier": "mid",
+     "aliases": [
+      "calcipotriol",
+      "Dovonex",
+      "Daivonex",
+      "Enstilar",
+      "Taclonex",
+      "Daivobet"
+     ]
+    },
+    {
+     "answer": "Paricalcitol",
+     "tier": "mid",
+     "aliases": [
+      "Zemplar"
+     ]
+    },
+    {
+     "answer": "Calcifediol",
+     "tier": "mid",
+     "aliases": [
+      "calcidiol",
+      "25-hydroxyvitamin D",
+      "Rayaldee",
+      "25-hydroxycholecalciferol",
+      "25-hydroxyvitamin D3"
+     ]
+    },
+    {
+     "answer": "Trifarotene",
+     "tier": "low",
+     "aliases": [
+      "Aklief"
+     ]
+    },
+    {
+     "answer": "Alitretinoin",
+     "tier": "low",
+     "aliases": [
+      "Panretin",
+      "9-cis-retinoic acid",
+      "Toctino"
+     ]
+    },
+    {
+     "answer": "Etretinate",
+     "tier": "low",
+     "aliases": [
+      "Tegison",
+      "Tigason"
+     ]
+    },
+    {
+     "answer": "Doxercalciferol",
+     "tier": "low",
+     "aliases": [
+      "Hectorol"
+     ]
+    },
+    {
+     "answer": "Palovarotene",
+     "tier": "low",
+     "aliases": [
+      "Sohonos"
+     ]
+    },
+    {
+     "answer": "Alfacalcidol",
+     "tier": "low",
+     "aliases": [
+      "One-Alpha",
+      "1-alpha-hydroxycholecalciferol",
+      "alphacalcidol",
+      "1-alpha-hydroxyvitamin D3"
+     ]
+    },
+    {
+     "answer": "Tacalcitol",
+     "tier": "low",
+     "aliases": [
+      "Curatoderm"
+     ]
+    },
+    {
+     "answer": "Tamibarotene",
+     "tier": "off",
+     "aliases": [
+      "Amnolake",
+      "Am80"
+     ]
+    },
+    {
+     "answer": "Maxacalcitol",
+     "tier": "off",
+     "aliases": [
+      "Oxarol"
+     ]
+    },
+    {
+     "answer": "Eldecalcitol",
+     "tier": "off",
+     "aliases": [
+      "Edirol"
+     ]
+    },
+    {
+     "answer": "Dihydrotachysterol",
+     "tier": "off"
+    },
+    {
+     "answer": "Falecalcitriol",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "calcitonin",
+    "cinacalcet",
+    "peretinoin",
+    "fenretinide"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-18",
+   "text": "Name a letter or B code once given to a supposed vitamin but missing from today's standard list of 13",
+   "difficulty": "medium",
+   "family": "retired-vitamins",
+   "note": "Vitamin H was biotin: the letter stood for Haar und Haut, German for hair and skin.",
+   "sources": [
+    "Wikipedia, Vitamin (nomenclature of reclassified vitamins), https://en.wikipedia.org/wiki/Vitamin",
+    "Wikipedia, B vitamins (related compounds; biotin naming), https://en.wikipedia.org/wiki/B_vitamins",
+    "Wikipedia, Biotin (history), https://en.wikipedia.org/wiki/Biotin",
+    "The Straight Dope (Connect Savannah), vitamins F to T, https://www.connectsavannah.com/extras/what-the-heck-happened-to-vitamins-f-g-h-i-and-j-2520789",
+    "DrugFuture, Vitamin T, https://www.drugfuture.com/chemdata/vitamin-t.html"
+   ],
+   "answers": [
+    {
+     "answer": "Vitamin B4",
+     "tier": "well",
+     "aliases": [
+      "B4"
+     ]
+    },
+    {
+     "answer": "Vitamin F",
+     "tier": "well",
+     "aliases": [
+      "F"
+     ]
+    },
+    {
+     "answer": "Vitamin B8",
+     "tier": "well",
+     "aliases": [
+      "B8"
+     ]
+    },
+    {
+     "answer": "Vitamin H",
+     "tier": "high",
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "answer": "Vitamin G",
+     "tier": "high",
+     "aliases": [
+      "G"
+     ]
+    },
+    {
+     "answer": "Vitamin B17",
+     "tier": "high",
+     "aliases": [
+      "B17",
+      "laetrile",
+      "amygdalin"
+     ]
+    },
+    {
+     "answer": "Vitamin B10",
+     "tier": "high",
+     "aliases": [
+      "B10",
+      "PABA",
+      "para-aminobenzoic acid"
+     ]
+    },
+    {
+     "answer": "Vitamin B11",
+     "tier": "high",
+     "aliases": [
+      "B11"
+     ]
+    },
+    {
+     "answer": "Vitamin P",
+     "tier": "mid",
+     "aliases": [
+      "P",
+      "bioflavonoids",
+      "flavonoids"
+     ]
+    },
+    {
+     "answer": "Vitamin J",
+     "tier": "mid",
+     "aliases": [
+      "J"
+     ]
+    },
+    {
+     "answer": "Vitamin M",
+     "tier": "mid",
+     "aliases": [
+      "M"
+     ]
+    },
+    {
+     "answer": "Vitamin L",
+     "tier": "mid",
+     "aliases": [
+      "L",
+      "vitamin L1",
+      "vitamin L2",
+      "L1",
+      "L2"
+     ]
+    },
+    {
+     "answer": "Vitamin U",
+     "tier": "mid",
+     "aliases": [
+      "U",
+      "S-methylmethionine"
+     ]
+    },
+    {
+     "answer": "Vitamin B13",
+     "tier": "mid",
+     "aliases": [
+      "B13",
+      "orotic acid"
+     ]
+    },
+    {
+     "answer": "Vitamin B15",
+     "tier": "mid",
+     "aliases": [
+      "B15",
+      "pangamic acid",
+      "pangamate"
+     ]
+    },
+    {
+     "answer": "Vitamin B14",
+     "tier": "mid",
+     "aliases": [
+      "B14"
+     ]
+    },
+    {
+     "answer": "Vitamin PP",
+     "tier": "low",
+     "aliases": [
+      "PP"
+     ]
+    },
+    {
+     "answer": "Vitamin S",
+     "tier": "low",
+     "aliases": [
+      "S",
+      "salicylic acid"
+     ]
+    },
+    {
+     "answer": "Vitamin B16",
+     "tier": "low",
+     "aliases": [
+      "B16",
+      "dimethylglycine"
+     ]
+    },
+    {
+     "answer": "Vitamin B20",
+     "tier": "low",
+     "aliases": [
+      "B20"
+     ]
+    },
+    {
+     "answer": "Vitamin Bc",
+     "tier": "low",
+     "aliases": [
+      "Bc"
+     ]
+    },
+    {
+     "answer": "Vitamin Q",
+     "tier": "low",
+     "aliases": [
+      "Q"
+     ]
+    },
+    {
+     "answer": "Vitamin T",
+     "tier": "low",
+     "aliases": [
+      "T"
+     ]
+    },
+    {
+     "answer": "Vitamin N",
+     "tier": "low",
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "answer": "Vitamin I",
+     "tier": "low",
+     "aliases": [
+      "I"
+     ]
+    },
+    {
+     "answer": "Vitamin BT",
+     "tier": "off",
+     "aliases": [
+      "BT"
+     ]
+    },
+    {
+     "answer": "Vitamin Bx",
+     "tier": "off",
+     "aliases": [
+      "Bx"
+     ]
+    },
+    {
+     "answer": "Vitamin Bw",
+     "tier": "off",
+     "aliases": [
+      "Bw"
+     ]
+    },
+    {
+     "answer": "Vitamin Bm",
+     "tier": "off",
+     "aliases": [
+      "Bm"
+     ]
+    },
+    {
+     "answer": "Vitamin Bp",
+     "tier": "off",
+     "aliases": [
+      "Bp"
+     ]
+    },
+    {
+     "answer": "Vitamin Bf",
+     "tier": "off",
+     "aliases": [
+      "Bf"
+     ]
+    },
+    {
+     "answer": "Vitamin Bv",
+     "tier": "off",
+     "aliases": [
+      "Bv"
+     ]
+    }
+   ],
+   "reject": [
+    "vitamin A",
+    "vitamin B",
+    "vitamin C",
+    "vitamin D",
+    "vitamin E",
+    "vitamin K",
+    "vitamin B1",
+    "vitamin B2",
+    "vitamin B3",
+    "vitamin B5",
+    "vitamin B6",
+    "vitamin B7",
+    "vitamin B9",
+    "vitamin B12"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-19",
+   "text": "Name a vitamin or vitamin-like nutrient in the standard recipe for RPMI 1640 cell culture medium",
+   "difficulty": "medium",
+   "family": "culture-medium-vitamins",
+   "note": "RPMI stands for Roswell Park Memorial Institute, the cancer center in Buffalo where the medium was developed in 1966.",
+   "sources": [
+    "Thermo Fisher (Gibco), RPMI 1640 media formulation, https://www.thermofisher.com/us/en/home/technical-resources/media-formulation.114.html",
+    "Wikipedia, RPMI 1640, https://en.wikipedia.org/wiki/RPMI_1640"
+   ],
+   "answers": [
+    {
+     "answer": "Vitamin B12",
+     "tier": "well",
+     "aliases": [
+      "B12",
+      "cobalamin",
+      "cyanocobalamin"
+     ]
+    },
+    {
+     "answer": "Biotin",
+     "tier": "well",
+     "aliases": [
+      "B7",
+      "vitamin B7",
+      "vitamin H"
+     ]
+    },
+    {
+     "answer": "Folic acid",
+     "tier": "high",
+     "aliases": [
+      "folate",
+      "B9",
+      "vitamin B9"
+     ]
+    },
+    {
+     "answer": "Riboflavin",
+     "tier": "high",
+     "aliases": [
+      "B2",
+      "vitamin B2"
+     ]
+    },
+    {
+     "answer": "Thiamine",
+     "tier": "high",
+     "aliases": [
+      "B1",
+      "vitamin B1",
+      "thiamin",
+      "thiamine hydrochloride"
+     ]
+    },
+    {
+     "answer": "Niacinamide",
+     "tier": "mid",
+     "aliases": [
+      "nicotinamide",
+      "niacin",
+      "B3",
+      "vitamin B3"
+     ]
+    },
+    {
+     "answer": "Pyridoxine",
+     "tier": "mid",
+     "aliases": [
+      "B6",
+      "vitamin B6",
+      "pyridoxine hydrochloride",
+      "pyridoxine HCl"
+     ]
+    },
+    {
+     "answer": "Choline",
+     "tier": "mid",
+     "aliases": [
+      "choline chloride",
+      "vitamin B4"
+     ]
+    },
+    {
+     "answer": "Pantothenate",
+     "tier": "low",
+     "aliases": [
+      "pantothenic acid",
+      "B5",
+      "vitamin B5",
+      "calcium pantothenate",
+      "D-calcium pantothenate"
+     ]
+    },
+    {
+     "answer": "Inositol",
+     "tier": "low",
+     "aliases": [
+      "myo-inositol",
+      "i-inositol",
+      "vitamin B8"
+     ]
+    },
+    {
+     "answer": "Para-aminobenzoic acid",
+     "tier": "off",
+     "aliases": [
+      "PABA",
+      "p-aminobenzoic acid",
+      "4-aminobenzoic acid",
+      "aminobenzoic acid",
+      "vitamin B10"
+     ]
+    }
+   ],
+   "reject": [
+    "nicotine",
+    "pyridoxal",
+    "pyridoxamine",
+    "creatine",
+    "vitamin A",
+    "vitamin B",
+    "vitamin C",
+    "vitamin D",
+    "vitamin E",
+    "vitamin K"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-20",
+   "text": "Name an inherited disorder of making heme, or of absorbing, transporting or using a vitamin or a trace metal",
+   "difficulty": "medium",
+   "family": "vitamin-metal-disorders",
+   "note": "Menkes and Wilson diseases hit sister copper pumps, ATP7A and ATP7B: one leaves the body starved of copper, the other overloaded.",
+   "sources": [
+    "UniProt entries for ATP7A (Menkes) and ATP7B (Wilson) from the human copper protein list, https://www.uniprot.org/uniprotkb?query=keyword:KW-0186+AND+organism_id:9606+AND+reviewed:true",
+    "General knowledge: inborn errors of vitamin, heme and metal metabolism, taught in medical biochemistry and genetics"
+   ],
+   "answers": [
+    {
+     "answer": "Wilson disease",
+     "tier": "well",
+     "aliases": [
+      "Wilson's disease",
+      "Wilsons disease",
+      "hepatolenticular degeneration",
+      "Wilson's",
+      "Wilson"
+     ]
+    },
+    {
+     "answer": "Hemochromatosis",
+     "tier": "well",
+     "aliases": [
+      "haemochromatosis",
+      "hereditary hemochromatosis",
+      "HFE hemochromatosis",
+      "juvenile hemochromatosis",
+      "bronze diabetes"
+     ]
+    },
+    {
+     "answer": "Porphyria",
+     "tier": "well",
+     "aliases": [
+      "porphyrias"
+     ]
+    },
+    {
+     "answer": "Menkes disease",
+     "tier": "high",
+     "aliases": [
+      "Menkes syndrome",
+      "Menkes",
+      "kinky hair disease",
+      "Menkes kinky hair disease"
+     ]
+    },
+    {
+     "answer": "Acute intermittent porphyria",
+     "tier": "high",
+     "aliases": [
+      "AIP"
+     ]
+    },
+    {
+     "answer": "Porphyria cutanea tarda",
+     "tier": "high",
+     "aliases": [
+      "PCT"
+     ]
+    },
+    {
+     "answer": "MTHFR deficiency",
+     "tier": "mid",
+     "aliases": [
+      "methylenetetrahydrofolate reductase deficiency",
+      "MTHFR"
+     ]
+    },
+    {
+     "answer": "Methylmalonic acidemia",
+     "tier": "mid",
+     "aliases": [
+      "methylmalonic aciduria",
+      "MMA",
+      "methylmalonic acidaemia"
+     ]
+    },
+    {
+     "answer": "Biotinidase deficiency",
+     "tier": "mid",
+     "aliases": [
+      "biotinidase"
+     ]
+    },
+    {
+     "answer": "Acrodermatitis enteropathica",
+     "tier": "mid",
+     "aliases": [
+      "inherited zinc deficiency"
+     ]
+    },
+    {
+     "answer": "Friedreich ataxia",
+     "tier": "mid",
+     "aliases": [
+      "Friedreich's ataxia",
+      "FRDA",
+      "Friedrich's ataxia"
+     ]
+    },
+    {
+     "answer": "Congenital erythropoietic porphyria",
+     "tier": "mid",
+     "aliases": [
+      "Gunther disease",
+      "Gunther's disease",
+      "CEP"
+     ]
+    },
+    {
+     "answer": "Sideroblastic anemia",
+     "tier": "mid",
+     "aliases": [
+      "X-linked sideroblastic anemia",
+      "XLSA",
+      "sideroblastic anaemia",
+      "congenital sideroblastic anemia"
+     ]
+    },
+    {
+     "answer": "Erythropoietic protoporphyria",
+     "tier": "mid",
+     "aliases": [
+      "EPP",
+      "protoporphyria",
+      "X-linked protoporphyria"
+     ]
+    },
+    {
+     "answer": "Vitamin D-dependent rickets",
+     "tier": "mid",
+     "aliases": [
+      "hereditary vitamin D-resistant rickets",
+      "VDDR",
+      "hereditary rickets"
+     ]
+    },
+    {
+     "answer": "Variegate porphyria",
+     "tier": "low",
+     "aliases": [
+      "VP"
+     ]
+    },
+    {
+     "answer": "Hereditary coproporphyria",
+     "tier": "low",
+     "aliases": [
+      "HCP",
+      "coproporphyria"
+     ]
+    },
+    {
+     "answer": "ALA dehydratase deficiency porphyria",
+     "tier": "low",
+     "aliases": [
+      "ALAD porphyria",
+      "Doss porphyria",
+      "ALAD deficiency"
+     ]
+    },
+    {
+     "answer": "Holocarboxylase synthetase deficiency",
+     "tier": "low",
+     "aliases": [
+      "multiple carboxylase deficiency",
+      "HLCS deficiency"
+     ]
+    },
+    {
+     "answer": "Molybdenum cofactor deficiency",
+     "tier": "low",
+     "aliases": [
+      "MoCD",
+      "Moco deficiency"
+     ]
+    },
+    {
+     "answer": "Aceruloplasminemia",
+     "tier": "low",
+     "aliases": [
+      "aceruloplasminaemia"
+     ]
+    },
+    {
+     "answer": "Abetalipoproteinemia",
+     "tier": "low",
+     "aliases": [
+      "Bassen-Kornzweig syndrome",
+      "abetalipoproteinaemia"
+     ]
+    },
+    {
+     "answer": "Ataxia with vitamin E deficiency",
+     "tier": "low",
+     "aliases": [
+      "AVED",
+      "familial isolated vitamin E deficiency"
+     ]
+    },
+    {
+     "answer": "Pantothenate kinase-associated neurodegeneration",
+     "tier": "low",
+     "aliases": [
+      "PKAN",
+      "Hallervorden-Spatz",
+      "NBIA",
+      "neurodegeneration with brain iron accumulation",
+      "Hallervorden-Spatz disease"
+     ]
+    },
+    {
+     "answer": "Transcobalamin deficiency",
+     "tier": "low",
+     "aliases": [
+      "transcobalamin II deficiency"
+     ]
+    },
+    {
+     "answer": "Congenital pernicious anemia",
+     "tier": "low",
+     "aliases": [
+      "intrinsic factor deficiency",
+      "hereditary intrinsic factor deficiency"
+     ]
+    },
+    {
+     "answer": "Hereditary folate malabsorption",
+     "tier": "low",
+     "aliases": [
+      "PCFT deficiency",
+      "congenital folate malabsorption"
+     ]
+    },
+    {
+     "answer": "Iron-refractory iron deficiency anemia",
+     "tier": "low",
+     "aliases": [
+      "IRIDA"
+     ]
+    },
+    {
+     "answer": "Occipital horn syndrome",
+     "tier": "low"
+    },
+    {
+     "answer": "Homocystinuria",
+     "tier": "low"
+    },
+    {
+     "answer": "Neuroferritinopathy",
+     "tier": "low",
+     "aliases": [
+      "hereditary ferritinopathy"
+     ]
+    },
+    {
+     "answer": "Pyridoxine-dependent epilepsy",
+     "tier": "low",
+     "aliases": [
+      "pyridoxine dependency",
+      "pyridoxine-dependent seizures"
+     ]
+    },
+    {
+     "answer": "Imerslund-Grasbeck syndrome",
+     "tier": "off",
+     "aliases": [
+      "Imerslund-Gräsbeck",
+      "Grasbeck-Imerslund"
+     ]
+    },
+    {
+     "answer": "Brown-Vialetto-Van Laere syndrome",
+     "tier": "off",
+     "aliases": [
+      "riboflavin transporter deficiency",
+      "BVVL",
+      "Fazio-Londe",
+      "Fazio-Londe disease"
+     ]
+    },
+    {
+     "answer": "Thiamine-responsive megaloblastic anemia",
+     "tier": "off",
+     "aliases": [
+      "TRMA",
+      "Rogers syndrome"
+     ]
+    },
+    {
+     "answer": "Atransferrinemia",
+     "tier": "off",
+     "aliases": [
+      "hypotransferrinemia",
+      "atransferrinaemia"
+     ]
+    },
+    {
+     "answer": "Cobalamin C disease",
+     "tier": "off",
+     "aliases": [
+      "cblC",
+      "cobalamin C deficiency",
+      "cblC deficiency"
+     ]
+    },
+    {
+     "answer": "Biotin-thiamine-responsive basal ganglia disease",
+     "tier": "off",
+     "aliases": [
+      "biotin-responsive basal ganglia disease",
+      "BTBGD",
+      "SLC19A3 deficiency"
+     ]
+    },
+    {
+     "answer": "Ferroportin disease",
+     "tier": "off"
+    },
+    {
+     "answer": "Cerebral folate deficiency",
+     "tier": "off"
+    },
+    {
+     "answer": "Vitamin K-dependent clotting factor deficiency",
+     "tier": "off",
+     "aliases": [
+      "VKCFD",
+      "combined deficiency of vitamin K-dependent clotting factors"
+     ]
+    },
+    {
+     "answer": "Hypermanganesemia with dystonia",
+     "tier": "off",
+     "aliases": [
+      "manganese transporter disease",
+      "SLC30A10 deficiency"
+     ]
+    }
+   ],
+   "reject": [
+    "pernicious anemia",
+    "hypolipoproteinemia",
+    "thalassemia",
+    "hemophilia",
+    "porphyrin"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-21",
+   "text": "Name a human protein reported to carry Gla (gamma-carboxyglutamate), the modification that requires vitamin K",
+   "difficulty": "medium",
+   "family": "gla-proteins",
+   "note": "Gla residues grip calcium, which is what lets clotting factors dock on cell membranes; warfarin blocks the vitamin K recycling they depend on.",
+   "sources": [
+    "UniProt, reviewed human proteins with keyword Gamma-carboxyglutamic acid (KW-0301), https://www.uniprot.org/uniprotkb?query=keyword:KW-0301+AND+organism_id:9606+AND+reviewed:true",
+    "General knowledge: vitamin K-dependent proteins of clotting and bone, taught in medical biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Prothrombin",
+     "tier": "well",
+     "aliases": [
+      "factor II",
+      "F2",
+      "coagulation factor II",
+      "FII",
+      "factor 2",
+      "clotting factor II"
+     ]
+    },
+    {
+     "answer": "Factor X",
+     "tier": "well",
+     "aliases": [
+      "F10",
+      "FX",
+      "coagulation factor X",
+      "Stuart-Prower factor",
+      "factor 10",
+      "factor Xa",
+      "FXa",
+      "Stuart factor"
+     ]
+    },
+    {
+     "answer": "Factor VII",
+     "tier": "high",
+     "aliases": [
+      "F7",
+      "FVII",
+      "coagulation factor VII",
+      "proconvertin",
+      "factor 7",
+      "factor VIIa"
+     ]
+    },
+    {
+     "answer": "Factor IX",
+     "tier": "high",
+     "aliases": [
+      "F9",
+      "FIX",
+      "Christmas factor",
+      "coagulation factor IX",
+      "factor 9",
+      "factor IXa"
+     ]
+    },
+    {
+     "answer": "Protein C",
+     "tier": "high",
+     "aliases": [
+      "PROC",
+      "activated protein C"
+     ]
+    },
+    {
+     "answer": "Protein S",
+     "tier": "mid",
+     "aliases": [
+      "PROS1"
+     ]
+    },
+    {
+     "answer": "Osteocalcin",
+     "tier": "mid",
+     "aliases": [
+      "BGLAP",
+      "bone Gla protein",
+      "BGP"
+     ]
+    },
+    {
+     "answer": "Matrix Gla protein",
+     "tier": "low",
+     "aliases": [
+      "MGP"
+     ]
+    },
+    {
+     "answer": "Protein Z",
+     "tier": "low",
+     "aliases": [
+      "PROZ"
+     ]
+    },
+    {
+     "answer": "GAS6",
+     "tier": "low",
+     "aliases": [
+      "growth arrest-specific protein 6",
+      "growth arrest specific 6"
+     ]
+    },
+    {
+     "answer": "Transthyretin",
+     "tier": "low",
+     "aliases": [
+      "TTR",
+      "prealbumin"
+     ]
+    },
+    {
+     "answer": "TGFBI",
+     "tier": "low",
+     "aliases": [
+      "beta ig-h3",
+      "transforming growth factor beta-induced protein",
+      "keratoepithelin"
+     ]
+    },
+    {
+     "answer": "Inter-alpha-trypsin inhibitor heavy chain H2",
+     "tier": "low",
+     "aliases": [
+      "ITIH2"
+     ]
+    },
+    {
+     "answer": "PRRG proteins",
+     "tier": "off",
+     "aliases": [
+      "proline-rich Gla protein",
+      "PRRG1",
+      "PRRG2",
+      "PRRG3",
+      "PRRG4",
+      "transmembrane Gla protein",
+      "TMG3",
+      "TMG4",
+      "PRGP1",
+      "PRGP2"
+     ]
+    },
+    {
+     "answer": "Periostin",
+     "tier": "off",
+     "aliases": [
+      "POSTN"
+     ]
+    },
+    {
+     "answer": "Gla-rich protein",
+     "tier": "off",
+     "aliases": [
+      "GRP",
+      "UCMA",
+      "upper zone of growth plate and cartilage matrix associated protein"
+     ]
+    }
+   ],
+   "reject": [
+    "thrombin",
+    "factor I",
+    "factor III",
+    "factor IV",
+    "factor V",
+    "factor VI",
+    "factor XIV",
+    "factor VIII",
+    "factor XI",
+    "factor XII",
+    "factor XIII",
+    "osteopontin",
+    "osteonectin",
+    "protein A",
+    "protein G"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-22",
+   "text": "Name a Nobel laureate whose official prize citation names a vitamin, vitamins or a coenzyme",
+   "difficulty": "hard",
+   "family": "nobel-vitamins",
+   "note": "Dorothy Hodgkin solved the structure of vitamin B12, but her 1964 citation says only \"important biochemical substances\".",
+   "sources": [
+    "Nobel Prize API, motivations of all laureates (searched for vitamin and enzyme), https://api.nobelprize.org/2.1/laureates"
+   ],
+   "answers": [
+    {
+     "answer": "Albert Szent-Györgyi",
+     "tier": "well",
+     "aliases": [
+      "Szent-Györgyi",
+      "Szent-Gyorgyi",
+      "Szent Gyorgyi",
+      "Albert von Szent-Györgyi",
+      "Szent-Georgyi"
+     ]
+    },
+    {
+     "answer": "Christiaan Eijkman",
+     "tier": "well",
+     "aliases": [
+      "Eijkman"
+     ]
+    },
+    {
+     "answer": "Frederick Gowland Hopkins",
+     "tier": "high",
+     "aliases": [
+      "Hopkins",
+      "Gowland Hopkins",
+      "Sir Frederick Hopkins",
+      "Frederick Hopkins"
+     ]
+    },
+    {
+     "answer": "Fritz Lipmann",
+     "tier": "high",
+     "aliases": [
+      "Lipmann",
+      "Fritz Albert Lipmann"
+     ]
+    },
+    {
+     "answer": "Paul Karrer",
+     "tier": "mid",
+     "aliases": [
+      "Karrer"
+     ]
+    },
+    {
+     "answer": "Richard Kuhn",
+     "tier": "mid",
+     "aliases": [
+      "Kuhn"
+     ]
+    },
+    {
+     "answer": "Henrik Dam",
+     "tier": "mid",
+     "aliases": [
+      "Dam",
+      "Carl Peter Henrik Dam"
+     ]
+    },
+    {
+     "answer": "Edward Doisy",
+     "tier": "low",
+     "aliases": [
+      "Doisy",
+      "Edward Adelbert Doisy"
+     ]
+    },
+    {
+     "answer": "Norman Haworth",
+     "tier": "low",
+     "aliases": [
+      "Haworth",
+      "Walter Haworth",
+      "Walter Norman Haworth"
+     ]
+    },
+    {
+     "answer": "Adolf Windaus",
+     "tier": "low",
+     "aliases": [
+      "Windaus"
+     ]
+    },
+    {
+     "answer": "Alexander Todd",
+     "tier": "off",
+     "aliases": [
+      "Todd",
+      "Lord Todd",
+      "Alexander R. Todd",
+      "Baron Todd"
+     ]
+    }
+   ],
+   "reject": [
+    "Hodgkin"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-23",
+   "text": "Name a human enzyme with copper in its active site",
+   "difficulty": "hard",
+   "family": "copper-enzymes",
+   "note": "Copper leaves clues in plain sight: tyrosinase makes melanin, so copper-starved cattle and sheep can turn visibly pale.",
+   "sources": [
+    "UniProt, reviewed human proteins with keyword Copper (KW-0186) and an EC number, https://www.uniprot.org/uniprotkb?query=keyword:KW-0186+AND+organism_id:9606+AND+reviewed:true",
+    "General knowledge: copper enzymes and signs of copper deficiency in livestock, taught in bioinorganic chemistry and nutrition"
+   ],
+   "answers": [
+    {
+     "answer": "Cytochrome c oxidase",
+     "tier": "well",
+     "aliases": [
+      "complex IV",
+      "cytochrome oxidase",
+      "COX",
+      "CcO",
+      "MT-CO1",
+      "MT-CO2",
+      "cytochrome aa3"
+     ]
+    },
+    {
+     "answer": "Superoxide dismutase 1",
+     "tier": "well",
+     "aliases": [
+      "SOD1",
+      "SOD",
+      "superoxide dismutase",
+      "Cu/Zn superoxide dismutase",
+      "CuZn SOD",
+      "Cu/Zn SOD",
+      "Cu-Zn superoxide dismutase"
+     ]
+    },
+    {
+     "answer": "Tyrosinase",
+     "tier": "high",
+     "aliases": [
+      "TYR"
+     ]
+    },
+    {
+     "answer": "Lysyl oxidase",
+     "tier": "high",
+     "aliases": [
+      "LOX",
+      "protein-lysine 6-oxidase"
+     ]
+    },
+    {
+     "answer": "Ceruloplasmin",
+     "tier": "high",
+     "aliases": [
+      "CP",
+      "caeruloplasmin",
+      "ferroxidase"
+     ]
+    },
+    {
+     "answer": "Dopamine beta-hydroxylase",
+     "tier": "mid",
+     "aliases": [
+      "DBH",
+      "dopamine beta-monooxygenase",
+      "dopamine hydroxylase"
+     ]
+    },
+    {
+     "answer": "Extracellular superoxide dismutase",
+     "tier": "mid",
+     "aliases": [
+      "SOD3",
+      "EC-SOD",
+      "ecSOD"
+     ]
+    },
+    {
+     "answer": "LOXL2",
+     "tier": "mid",
+     "aliases": [
+      "lysyl oxidase-like 2"
+     ]
+    },
+    {
+     "answer": "Diamine oxidase",
+     "tier": "mid",
+     "aliases": [
+      "DAO",
+      "AOC1",
+      "histaminase",
+      "ABP1"
+     ]
+    },
+    {
+     "answer": "Hephaestin",
+     "tier": "mid",
+     "aliases": [
+      "HEPH"
+     ]
+    },
+    {
+     "answer": "Peptidylglycine alpha-amidating monooxygenase",
+     "tier": "low",
+     "aliases": [
+      "PAM",
+      "PHM",
+      "peptidylglycine alpha-hydroxylating monooxygenase",
+      "peptidyl-glycine alpha-amidating monooxygenase",
+      "peptidylglycine monooxygenase"
+     ]
+    },
+    {
+     "answer": "AOC3",
+     "tier": "low",
+     "aliases": [
+      "VAP-1",
+      "vascular adhesion protein 1",
+      "semicarbazide-sensitive amine oxidase",
+      "SSAO",
+      "copper amine oxidase",
+      "primary amine oxidase",
+      "VAP1"
+     ]
+    },
+    {
+     "answer": "LOXL1",
+     "tier": "low",
+     "aliases": [
+      "lysyl oxidase-like 1"
+     ]
+    },
+    {
+     "answer": "LOXL3",
+     "tier": "low",
+     "aliases": [
+      "lysyl oxidase-like 3"
+     ]
+    },
+    {
+     "answer": "LOXL4",
+     "tier": "low",
+     "aliases": [
+      "lysyl oxidase-like 4"
+     ]
+    },
+    {
+     "answer": "AOC2",
+     "tier": "off",
+     "aliases": [
+      "retina-specific copper amine oxidase"
+     ]
+    },
+    {
+     "answer": "Zyklopen",
+     "tier": "off",
+     "aliases": [
+      "HEPHL1",
+      "hephaestin-like 1"
+     ]
+    },
+    {
+     "answer": "MOXD1",
+     "tier": "off",
+     "aliases": [
+      "monooxygenase X"
+     ]
+    },
+    {
+     "answer": "Formylglycine-generating enzyme",
+     "tier": "off",
+     "aliases": [
+      "FGE",
+      "SUMF1",
+      "sulfatase-modifying factor 1"
+     ]
+    }
+   ],
+   "reject": [
+    "complex I",
+    "complex II",
+    "complex III",
+    "complex V",
+    "SOD2",
+    "thyroxine",
+    "lysyl hydroxylase",
+    "monoamine oxidase"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-24",
+   "text": "Name an enzyme, from any organism, that uses nickel, molybdenum, tungsten or vanadium",
+   "difficulty": "hard",
+   "family": "rare-metal-enzymes",
+   "note": "When James Sumner crystallized urease in 1926 he proved enzymes could be proteins; its nickel went unnoticed until 1975.",
+   "sources": [
+    "UniProt, reviewed proteins with keywords Nickel, Molybdenum, Tungsten and Vanadium, https://www.uniprot.org/uniprotkb?query=keyword:KW-0533+AND+reviewed:true",
+    "Boer, Mulrooney and Hausinger, Nickel-Dependent Metalloenzymes (the nine nickel enzymes), https://pmc.ncbi.nlm.nih.gov/articles/PMC3946514",
+    "Wikipedia, Molybdenum in biology, https://en.wikipedia.org/wiki/Molybdenum_in_biology",
+    "General knowledge: history of urease (Sumner 1926; nickel found in 1975), taught in bioinorganic chemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Nitrogenase",
+     "tier": "well",
+     "aliases": [
+      "molybdenum nitrogenase",
+      "vanadium nitrogenase",
+      "MoFe protein",
+      "dinitrogenase"
+     ]
+    },
+    {
+     "answer": "Urease",
+     "tier": "well"
+    },
+    {
+     "answer": "Xanthine oxidase",
+     "tier": "high",
+     "aliases": [
+      "xanthine dehydrogenase",
+      "XDH",
+      "xanthine oxidoreductase",
+      "XO",
+      "XOR"
+     ]
+    },
+    {
+     "answer": "Hydrogenase",
+     "tier": "high",
+     "aliases": [
+      "NiFe hydrogenase",
+      "nickel-iron hydrogenase",
+      "[NiFe] hydrogenase",
+      "NiFeSe hydrogenase",
+      "F420-reducing hydrogenase"
+     ]
+    },
+    {
+     "answer": "Sulfite oxidase",
+     "tier": "high",
+     "aliases": [
+      "SUOX",
+      "sulphite oxidase"
+     ]
+    },
+    {
+     "answer": "Nitrate reductase",
+     "tier": "mid",
+     "aliases": [
+      "NapA",
+      "NarG",
+      "periplasmic nitrate reductase"
+     ]
+    },
+    {
+     "answer": "Carbon monoxide dehydrogenase",
+     "tier": "mid",
+     "aliases": [
+      "CODH",
+      "CO dehydrogenase"
+     ]
+    },
+    {
+     "answer": "Aldehyde oxidase",
+     "tier": "mid",
+     "aliases": [
+      "AOX1",
+      "AOX"
+     ]
+    },
+    {
+     "answer": "Formate dehydrogenase",
+     "tier": "mid",
+     "aliases": [
+      "FDH"
+     ]
+    },
+    {
+     "answer": "DMSO reductase",
+     "tier": "mid",
+     "aliases": [
+      "dimethyl sulfoxide reductase",
+      "DMSOR"
+     ]
+    },
+    {
+     "answer": "Methyl-coenzyme M reductase",
+     "tier": "mid",
+     "aliases": [
+      "MCR",
+      "methyl-CoM reductase",
+      "coenzyme M reductase"
+     ]
+    },
+    {
+     "answer": "Acetyl-CoA synthase",
+     "tier": "mid",
+     "aliases": [
+      "ACS",
+      "CODH/ACS",
+      "acetyl-CoA decarbonylase/synthase"
+     ]
+    },
+    {
+     "answer": "Nickel superoxide dismutase",
+     "tier": "low",
+     "aliases": [
+      "NiSOD",
+      "Ni-SOD",
+      "nickel SOD"
+     ]
+    },
+    {
+     "answer": "mARC",
+     "tier": "low",
+     "aliases": [
+      "mitochondrial amidoxime reducing component",
+      "MTARC1",
+      "MTARC2",
+      "mitochondrial amidoxime-reducing component",
+      "amidoxime reductase"
+     ]
+    },
+    {
+     "answer": "Vanadium haloperoxidase",
+     "tier": "low",
+     "aliases": [
+      "vanadium bromoperoxidase",
+      "vanadium chloroperoxidase",
+      "bromoperoxidase",
+      "chloroperoxidase",
+      "haloperoxidase",
+      "iodoperoxidase",
+      "VBPO",
+      "vanadium-dependent haloperoxidase"
+     ]
+    },
+    {
+     "answer": "Glyoxalase I",
+     "tier": "low",
+     "aliases": [
+      "glyoxalase",
+      "GloA",
+      "glyoxalase 1",
+      "lactoylglutathione lyase"
+     ]
+    },
+    {
+     "answer": "Acireductone dioxygenase",
+     "tier": "low",
+     "aliases": [
+      "ARD",
+      "ADI1",
+      "MtnD"
+     ]
+    },
+    {
+     "answer": "Arsenite oxidase",
+     "tier": "low"
+    },
+    {
+     "answer": "Arsenate reductase",
+     "tier": "low",
+     "aliases": [
+      "respiratory arsenate reductase",
+      "ArrA"
+     ]
+    },
+    {
+     "answer": "TMAO reductase",
+     "tier": "low",
+     "aliases": [
+      "trimethylamine N-oxide reductase",
+      "TorA"
+     ]
+    },
+    {
+     "answer": "Biotin sulfoxide reductase",
+     "tier": "low",
+     "aliases": [
+      "BisC"
+     ]
+    },
+    {
+     "answer": "Aldehyde ferredoxin oxidoreductase",
+     "tier": "low",
+     "aliases": [
+      "AOR",
+      "aldehyde:ferredoxin oxidoreductase",
+      "tungsten aldehyde oxidoreductase"
+     ]
+    },
+    {
+     "answer": "Methionine sulfoxide reductase MsrP",
+     "tier": "low",
+     "aliases": [
+      "MsrP",
+      "YedY"
+     ]
+    },
+    {
+     "answer": "Perchlorate reductase",
+     "tier": "low"
+    },
+    {
+     "answer": "Chlorate reductase",
+     "tier": "low"
+    },
+    {
+     "answer": "Selenate reductase",
+     "tier": "low"
+    },
+    {
+     "answer": "Tetrathionate reductase",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiosulfate reductase",
+     "tier": "low"
+    },
+    {
+     "answer": "Polysulfide reductase",
+     "tier": "low"
+    },
+    {
+     "answer": "Aldehyde oxidoreductase",
+     "tier": "low",
+     "aliases": [
+      "Mop"
+     ]
+    },
+    {
+     "answer": "Lactate racemase",
+     "tier": "off",
+     "aliases": [
+      "LarA"
+     ]
+    },
+    {
+     "answer": "Acetylene hydratase",
+     "tier": "off"
+    },
+    {
+     "answer": "Formylmethanofuran dehydrogenase",
+     "tier": "off",
+     "aliases": [
+      "Fmd",
+      "Fwd"
+     ]
+    },
+    {
+     "answer": "Ethylbenzene dehydrogenase",
+     "tier": "off"
+    },
+    {
+     "answer": "Pyrogallol transhydroxylase",
+     "tier": "off",
+     "aliases": [
+      "pyrogallol hydroxytransferase",
+      "transhydroxylase"
+     ]
+    },
+    {
+     "answer": "Benzoyl-CoA reductase",
+     "tier": "off",
+     "aliases": [
+      "BamB"
+     ]
+    },
+    {
+     "answer": "Glyceraldehyde-3-phosphate ferredoxin oxidoreductase",
+     "tier": "off",
+     "aliases": [
+      "GAPOR"
+     ]
+    },
+    {
+     "answer": "Formaldehyde ferredoxin oxidoreductase",
+     "tier": "off"
+    },
+    {
+     "answer": "Quercetinase",
+     "tier": "off",
+     "aliases": [
+      "quercetin dioxygenase",
+      "quercetin 2,4-dioxygenase"
+     ]
+    }
+   ],
+   "reject": [
+    "nitrite reductase",
+    "selenite reductase",
+    "chlorite reductase",
+    "arsenite reductase",
+    "arsenate oxidase",
+    "xanthine oxygenase",
+    "carbonic anhydrase",
+    "acetylcholine hydrolase",
+    "lactate dehydrogenase"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-25",
+   "text": "Name a human protein or complex that contains an iron-sulfur cluster",
+   "difficulty": "hard",
+   "family": "iron-sulfur-proteins",
+   "note": "The cytosolic twin of aconitase leads a double life: when iron runs low it sheds its cluster and binds mRNA to regulate iron genes.",
+   "sources": [
+    "UniProt, reviewed human proteins with keyword Iron-sulfur (KW-0411), https://www.uniprot.org/uniprotkb?query=keyword:KW-0411+AND+organism_id:9606+AND+reviewed:true"
+   ],
+   "answers": [
+    {
+     "answer": "Complex I",
+     "tier": "well",
+     "aliases": [
+      "NADH dehydrogenase",
+      "NADH:ubiquinone oxidoreductase",
+      "NADH-ubiquinone oxidoreductase",
+      "NDUFS1",
+      "NDUFS2",
+      "NDUFS7",
+      "NDUFS8",
+      "NDUFV1",
+      "NDUFV2",
+      "NDUFS3",
+      "respiratory complex I",
+      "NADH-Q oxidoreductase",
+      "NADH-coenzyme Q oxidoreductase"
+     ]
+    },
+    {
+     "answer": "Aconitase",
+     "tier": "well",
+     "aliases": [
+      "ACO2",
+      "aconitate hydratase",
+      "mitochondrial aconitase"
+     ]
+    },
+    {
+     "answer": "Ferredoxin",
+     "tier": "well",
+     "aliases": [
+      "FDX1",
+      "adrenodoxin",
+      "ferredoxin 1"
+     ]
+    },
+    {
+     "answer": "Complex II",
+     "tier": "high",
+     "aliases": [
+      "succinate dehydrogenase",
+      "SDHB",
+      "SDH",
+      "succinate-Q reductase",
+      "succinate-coenzyme Q reductase"
+     ]
+    },
+    {
+     "answer": "Complex III",
+     "tier": "high",
+     "aliases": [
+      "Rieske protein",
+      "UQCRFS1",
+      "Rieske iron-sulfur protein",
+      "cytochrome bc1",
+      "cytochrome bc1 complex",
+      "Rieske",
+      "bc1 complex",
+      "RISP",
+      "cytochrome b-c1 complex"
+     ]
+    },
+    {
+     "answer": "IRP1",
+     "tier": "mid",
+     "aliases": [
+      "ACO1",
+      "iron regulatory protein 1",
+      "cytosolic aconitase",
+      "IREB1"
+     ]
+    },
+    {
+     "answer": "MUTYH",
+     "tier": "mid",
+     "aliases": [
+      "MutY homolog",
+      "MYH",
+      "adenine DNA glycosylase",
+      "MutY"
+     ]
+    },
+    {
+     "answer": "DNA polymerase delta",
+     "tier": "mid",
+     "aliases": [
+      "POLD1",
+      "Pol delta"
+     ]
+    },
+    {
+     "answer": "DNA polymerase epsilon",
+     "tier": "mid",
+     "aliases": [
+      "POLE",
+      "Pol epsilon"
+     ]
+    },
+    {
+     "answer": "XPD",
+     "tier": "mid",
+     "aliases": [
+      "ERCC2",
+      "TFIIH"
+     ]
+    },
+    {
+     "answer": "Primase",
+     "tier": "mid",
+     "aliases": [
+      "PRIM2",
+      "DNA primase",
+      "DNA primase large subunit"
+     ]
+    },
+    {
+     "answer": "Ferrochelatase",
+     "tier": "mid",
+     "aliases": [
+      "FECH"
+     ]
+    },
+    {
+     "answer": "Lipoyl synthase",
+     "tier": "mid",
+     "aliases": [
+      "LIAS",
+      "lipoic acid synthase",
+      "lipoate synthase"
+     ]
+    },
+    {
+     "answer": "Xanthine oxidase",
+     "tier": "mid",
+     "aliases": [
+      "xanthine dehydrogenase",
+      "XDH",
+      "xanthine oxidoreductase"
+     ]
+    },
+    {
+     "answer": "Viperin",
+     "tier": "mid",
+     "aliases": [
+      "RSAD2"
+     ]
+    },
+    {
+     "answer": "MitoNEET",
+     "tier": "mid",
+     "aliases": [
+      "CISD1"
+     ]
+    },
+    {
+     "answer": "Glutaredoxin 5",
+     "tier": "mid",
+     "aliases": [
+      "GLRX5",
+      "GRX5"
+     ]
+    },
+    {
+     "answer": "NTHL1",
+     "tier": "mid",
+     "aliases": [
+      "NTH1",
+      "endonuclease III homolog",
+      "endonuclease III-like protein 1",
+      "endonuclease III"
+     ]
+    },
+    {
+     "answer": "Ferredoxin 2",
+     "tier": "low",
+     "aliases": [
+      "FDX2"
+     ]
+    },
+    {
+     "answer": "ISCU",
+     "tier": "low",
+     "aliases": [
+      "iron-sulfur cluster assembly enzyme"
+     ]
+    },
+    {
+     "answer": "Aldehyde oxidase",
+     "tier": "low",
+     "aliases": [
+      "AOX1"
+     ]
+    },
+    {
+     "answer": "Dihydropyrimidine dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "DPYD",
+      "DPD"
+     ]
+    },
+    {
+     "answer": "ETF-ubiquinone oxidoreductase",
+     "tier": "low",
+     "aliases": [
+      "ETFDH",
+      "ETF-QO",
+      "electron transfer flavoprotein dehydrogenase",
+      "ETF dehydrogenase"
+     ]
+    },
+    {
+     "answer": "Amidophosphoribosyltransferase",
+     "tier": "low",
+     "aliases": [
+      "PPAT",
+      "PRPP amidotransferase",
+      "GPAT"
+     ]
+    },
+    {
+     "answer": "FANCJ",
+     "tier": "low",
+     "aliases": [
+      "BRIP1",
+      "BACH1 helicase"
+     ]
+    },
+    {
+     "answer": "RTEL1",
+     "tier": "low"
+    },
+    {
+     "answer": "DNA2",
+     "tier": "low"
+    },
+    {
+     "answer": "ABCE1",
+     "tier": "low",
+     "aliases": [
+      "RLI1",
+      "RNase L inhibitor"
+     ]
+    },
+    {
+     "answer": "DNA polymerase zeta",
+     "tier": "low",
+     "aliases": [
+      "REV3L",
+      "REV3",
+      "Pol zeta"
+     ]
+    },
+    {
+     "answer": "IRP2",
+     "tier": "low",
+     "aliases": [
+      "IREB2",
+      "iron regulatory protein 2"
+     ]
+    },
+    {
+     "answer": "FBXL5",
+     "tier": "low"
+    },
+    {
+     "answer": "NCOA4",
+     "tier": "low"
+    },
+    {
+     "answer": "ELP3",
+     "tier": "low",
+     "aliases": [
+      "elongator",
+      "Elongator complex protein 3"
+     ]
+    },
+    {
+     "answer": "MOCS1",
+     "tier": "low"
+    },
+    {
+     "answer": "ISCA1",
+     "tier": "low"
+    },
+    {
+     "answer": "ISCA2",
+     "tier": "low"
+    },
+    {
+     "answer": "NFU1",
+     "tier": "low"
+    },
+    {
+     "answer": "DDX11",
+     "tier": "low",
+     "aliases": [
+      "CHLR1"
+     ]
+    },
+    {
+     "answer": "CISD2",
+     "tier": "low",
+     "aliases": [
+      "NAF-1",
+      "Miner1"
+     ]
+    },
+    {
+     "answer": "NUBP1",
+     "tier": "low"
+    },
+    {
+     "answer": "NUBP2",
+     "tier": "low"
+    },
+    {
+     "answer": "CIAPIN1",
+     "tier": "low",
+     "aliases": [
+      "anamorsin"
+     ]
+    },
+    {
+     "answer": "CDKAL1",
+     "tier": "low"
+    },
+    {
+     "answer": "CDK5RAP1",
+     "tier": "low"
+    },
+    {
+     "answer": "Glutaredoxin 3",
+     "tier": "low",
+     "aliases": [
+      "GLRX3",
+      "PICOT"
+     ]
+    },
+    {
+     "answer": "Glutaredoxin 2",
+     "tier": "low",
+     "aliases": [
+      "GLRX2"
+     ]
+    },
+    {
+     "answer": "EXO5",
+     "tier": "off",
+     "aliases": [
+      "exonuclease 5"
+     ]
+    },
+    {
+     "answer": "TYW1",
+     "tier": "off"
+    },
+    {
+     "answer": "Diphthamide synthase",
+     "tier": "off",
+     "aliases": [
+      "DPH1",
+      "DPH2",
+      "DPH1-DPH2"
+     ]
+    },
+    {
+     "answer": "CISD3",
+     "tier": "off",
+     "aliases": [
+      "MiNT"
+     ]
+    },
+    {
+     "answer": "NUBPL",
+     "tier": "off",
+     "aliases": [
+      "IND1"
+     ]
+    },
+    {
+     "answer": "CIAO3",
+     "tier": "off",
+     "aliases": [
+      "NARFL",
+      "IOP1"
+     ]
+    },
+    {
+     "answer": "KIF4A",
+     "tier": "off",
+     "aliases": [
+      "kinesin KIF4A"
+     ]
+    },
+    {
+     "answer": "METTL17",
+     "tier": "off"
+    },
+    {
+     "answer": "AIFM3",
+     "tier": "off"
+    },
+    {
+     "answer": "GABA transaminase",
+     "tier": "off",
+     "aliases": [
+      "ABAT",
+      "4-aminobutyrate aminotransferase"
+     ]
+    }
+   ],
+   "reject": [
+    "complex IV",
+    "complex V",
+    "DNA polymerase alpha",
+    "DNA polymerase beta",
+    "DNA polymerase eta",
+    "DNA polymerase theta",
+    "DNA polymerase iota",
+    "DNA polymerase kappa",
+    "DNA polymerase gamma",
+    "pol beta",
+    "pol theta",
+    "pol eta",
+    "pol alpha",
+    "ferritin",
+    "frataxin",
+    "rubredoxin",
+    "nitrogenase"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-26",
+   "text": "Name a quinone that acts in living things as a vitamin, an electron carrier or an enzyme cofactor",
+   "difficulty": "hard",
+   "family": "quinone-cofactors",
+   "note": "Several enzymes skip the vitamin supply entirely and build a quinone cofactor out of their own tyrosine or tryptophan side chains.",
+   "sources": [
+    "Klinman and Bonnot, Intrigues and Intricacies of the Biosynthetic Pathways for the Enzymatic Quinocofactors, https://pmc.ncbi.nlm.nih.gov/articles/PMC3999297",
+    "General knowledge: ubiquinone, plastoquinone, menaquinone and archaeal quinones as electron carriers, taught in bioenergetics"
+   ],
+   "answers": [
+    {
+     "answer": "Ubiquinone",
+     "tier": "well",
+     "aliases": [
+      "coenzyme Q",
+      "CoQ10",
+      "CoQ",
+      "coenzyme Q10",
+      "Q10",
+      "ubiquinol",
+      "ubidecarenone",
+      "UQ",
+      "CoQ9",
+      "coenzyme Q9",
+      "CoQ8"
+     ]
+    },
+    {
+     "answer": "Vitamin K1",
+     "tier": "high",
+     "aliases": [
+      "phylloquinone",
+      "K1",
+      "phytonadione",
+      "phytomenadione",
+      "vitamin K",
+      "vit K"
+     ]
+    },
+    {
+     "answer": "Plastoquinone",
+     "tier": "high",
+     "aliases": [
+      "PQ",
+      "plastoquinol",
+      "plastoquinone-9"
+     ]
+    },
+    {
+     "answer": "Vitamin K2",
+     "tier": "mid",
+     "aliases": [
+      "menaquinone",
+      "K2",
+      "MK-7",
+      "MK-4",
+      "MK7",
+      "MK4",
+      "menatetrenone",
+      "menaquinone-7",
+      "menaquinone-4",
+      "menaquinol"
+     ]
+    },
+    {
+     "answer": "Pyrroloquinoline quinone",
+     "tier": "mid",
+     "aliases": [
+      "PQQ",
+      "methoxatin"
+     ]
+    },
+    {
+     "answer": "Vitamin K3",
+     "tier": "mid",
+     "aliases": [
+      "menadione",
+      "K3",
+      "2-methyl-1,4-naphthoquinone"
+     ]
+    },
+    {
+     "answer": "Topaquinone",
+     "tier": "low",
+     "aliases": [
+      "TPQ",
+      "topa quinone",
+      "trihydroxyphenylalanine quinone",
+      "2,4,5-trihydroxyphenylalanine quinone"
+     ]
+    },
+    {
+     "answer": "Tryptophan tryptophylquinone",
+     "tier": "low",
+     "aliases": [
+      "TTQ",
+      "tryptophan tryptophyl quinone"
+     ]
+    },
+    {
+     "answer": "Lysine tyrosylquinone",
+     "tier": "low",
+     "aliases": [
+      "LTQ",
+      "lysyl tyrosine quinone",
+      "lysine tyrosyl quinone"
+     ]
+    },
+    {
+     "answer": "Demethylmenaquinone",
+     "tier": "low",
+     "aliases": [
+      "DMK",
+      "demethylmenaquinone-8"
+     ]
+    },
+    {
+     "answer": "Cysteine tryptophylquinone",
+     "tier": "off",
+     "aliases": [
+      "CTQ",
+      "cysteine tryptophyl quinone"
+     ]
+    },
+    {
+     "answer": "Rhodoquinone",
+     "tier": "off",
+     "aliases": [
+      "RQ",
+      "rhodoquinol"
+     ]
+    },
+    {
+     "answer": "Caldariellaquinone",
+     "tier": "off",
+     "aliases": [
+      "caldariella quinone"
+     ]
+    }
+   ],
+   "reject": [
+    "vitamin A",
+    "vitamin B",
+    "vitamin C",
+    "vitamin D",
+    "vitamin E",
+    "hydroquinone",
+    "benzoquinone",
+    "idebenone",
+    "anthraquinone",
+    "plastocyanin",
+    "ubiquitin"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-27",
+   "text": "Name a food, organ or other natural material from which a vitamin was discovered, concentrated or first isolated",
+   "difficulty": "hard",
+   "family": "vitamin-sources",
+   "note": "Szent-Györgyi switched from animal glands to Szeged's local paprika and soon had vitamin C in bulk.",
+   "sources": [
+    "Wikipedia, Thiamine (history; rice bran), https://en.wikipedia.org/wiki/Thiamine",
+    "Wikipedia, Riboflavin (history; whey, yeast, egg white), https://en.wikipedia.org/wiki/Riboflavin",
+    "Wikipedia, Biotin (history; egg yolk), https://en.wikipedia.org/wiki/Biotin",
+    "Wikipedia, Folate (history; yeast, spinach), https://en.wikipedia.org/wiki/Folate",
+    "Wikipedia, Vitamin B12 (history; liver), https://en.wikipedia.org/wiki/Vitamin_B12",
+    "Wikipedia, Vitamin C (discovery; adrenal glands), https://en.wikipedia.org/wiki/Vitamin_C",
+    "Wikipedia, Vitamin D (history; cod liver oil), https://en.wikipedia.org/wiki/Vitamin_D",
+    "NLM Profiles in Science, Szent-Györgyi in Szeged (paprika), https://profiles.nlm.nih.gov/spotlight/wg/feature/szeged",
+    "MDPI Agriculture review on vitamin E (lettuce, wheat germ oil), https://mdpi.com/2077-0472/13/8/1526",
+    "General knowledge: vitamin K1 from alfalfa and K2 from putrefied fish meal, vitamin A from butterfat and egg yolk, vitamin C from lemon, orange and cabbage, taught in history of nutrition"
+   ],
+   "answers": [
+    {
+     "answer": "Liver",
+     "tier": "well",
+     "aliases": [
+      "raw liver",
+      "liver extract",
+      "beef liver",
+      "cow liver"
+     ]
+    },
+    {
+     "answer": "Rice bran",
+     "tier": "well",
+     "aliases": [
+      "rice polishings",
+      "rice husks",
+      "rice hulls",
+      "rice",
+      "brown rice",
+      "bran",
+      "rice husk",
+      "unpolished rice"
+     ]
+    },
+    {
+     "answer": "Cod liver oil",
+     "tier": "high",
+     "aliases": [
+      "fish liver oil",
+      "fish oil",
+      "cod liver",
+      "cod"
+     ]
+    },
+    {
+     "answer": "Yeast",
+     "tier": "high",
+     "aliases": [
+      "brewer's yeast",
+      "brewers yeast",
+      "Marmite",
+      "yeast extract"
+     ]
+    },
+    {
+     "answer": "Lemon",
+     "tier": "high",
+     "aliases": [
+      "lemon juice",
+      "lemons",
+      "citrus",
+      "citrus fruit"
+     ]
+    },
+    {
+     "answer": "Spinach",
+     "tier": "high",
+     "aliases": [
+      "spinach leaves"
+     ]
+    },
+    {
+     "answer": "Egg yolk",
+     "tier": "mid",
+     "aliases": [
+      "egg",
+      "eggs",
+      "egg yolks",
+      "yolk"
+     ]
+    },
+    {
+     "answer": "Paprika",
+     "tier": "mid",
+     "aliases": [
+      "paprika peppers",
+      "red pepper",
+      "red peppers",
+      "Hungarian peppers",
+      "pepper",
+      "peppers",
+      "bell pepper"
+     ]
+    },
+    {
+     "answer": "Milk",
+     "tier": "mid",
+     "aliases": [
+      "whey",
+      "milk whey",
+      "cow's milk"
+     ]
+    },
+    {
+     "answer": "Butter",
+     "tier": "mid",
+     "aliases": [
+      "butterfat",
+      "butter fat"
+     ]
+    },
+    {
+     "answer": "Orange",
+     "tier": "mid",
+     "aliases": [
+      "oranges",
+      "orange juice"
+     ]
+    },
+    {
+     "answer": "Adrenal glands",
+     "tier": "low",
+     "aliases": [
+      "adrenal gland",
+      "adrenals",
+      "adrenal cortex",
+      "suprarenal glands",
+      "ox adrenal glands"
+     ]
+    },
+    {
+     "answer": "Wheat germ",
+     "tier": "low",
+     "aliases": [
+      "wheat germ oil"
+     ]
+    },
+    {
+     "answer": "Alfalfa",
+     "tier": "low",
+     "aliases": [
+      "lucerne",
+      "alfalfa meal"
+     ]
+    },
+    {
+     "answer": "Cabbage",
+     "tier": "low",
+     "aliases": [
+      "cabbage juice"
+     ]
+    },
+    {
+     "answer": "Fish meal",
+     "tier": "off",
+     "aliases": [
+      "putrefied fish meal",
+      "rotten fish",
+      "fishmeal",
+      "putrefied sardines",
+      "sardine meal",
+      "rotten fish meal"
+     ]
+    },
+    {
+     "answer": "Egg white",
+     "tier": "off",
+     "aliases": [
+      "egg whites",
+      "egg albumen"
+     ]
+    },
+    {
+     "answer": "Lettuce",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "codeine"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-28",
+   "text": "Name a natural tetrapyrrole, either a closed ring (porphyrin-like) or an open chain",
+   "difficulty": "hard",
+   "family": "tetrapyrroles",
+   "note": "The color changes of a healing bruise are tetrapyrroles at work: purple heme is opened to green biliverdin, then reduced to yellow bilirubin.",
+   "sources": [
+    "Wikipedia, Tetrapyrrole, https://en.wikipedia.org/wiki/Tetrapyrrole",
+    "General knowledge: heme, chlorophyll, cobalamin, F430 and bilin biosynthesis, taught in biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Heme",
+     "tier": "well",
+     "aliases": [
+      "haem",
+      "heme b",
+      "haem b",
+      "heme B",
+      "protoheme",
+      "hemin",
+      "haemin",
+      "hematin"
+     ]
+    },
+    {
+     "answer": "Chlorophyll",
+     "tier": "well",
+     "aliases": [
+      "chlorophyll a",
+      "chlorophylls"
+     ]
+    },
+    {
+     "answer": "Vitamin B12",
+     "tier": "high",
+     "aliases": [
+      "B12",
+      "cobalamin",
+      "corrin",
+      "cyanocobalamin",
+      "methylcobalamin",
+      "adenosylcobalamin",
+      "hydroxocobalamin",
+      "coenzyme B12"
+     ]
+    },
+    {
+     "answer": "Chlorophyll b",
+     "tier": "high"
+    },
+    {
+     "answer": "Bilirubin",
+     "tier": "high"
+    },
+    {
+     "answer": "Protoporphyrin IX",
+     "tier": "high",
+     "aliases": [
+      "PPIX",
+      "protoporphyrin",
+      "porphyrin"
+     ]
+    },
+    {
+     "answer": "Biliverdin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Heme a",
+     "tier": "mid",
+     "aliases": [
+      "haem a"
+     ]
+    },
+    {
+     "answer": "Heme c",
+     "tier": "mid",
+     "aliases": [
+      "haem c"
+     ]
+    },
+    {
+     "answer": "Uroporphyrinogen III",
+     "tier": "mid",
+     "aliases": [
+      "uroporphyrinogen",
+      "uro'gen III",
+      "urogen III",
+      "uroporphyrinogen I"
+     ]
+    },
+    {
+     "answer": "Coproporphyrinogen III",
+     "tier": "mid",
+     "aliases": [
+      "coproporphyrinogen",
+      "coproporphyrinogen I"
+     ]
+    },
+    {
+     "answer": "Coenzyme F430",
+     "tier": "mid",
+     "aliases": [
+      "F430",
+      "cofactor F430",
+      "factor F430"
+     ]
+    },
+    {
+     "answer": "Siroheme",
+     "tier": "mid",
+     "aliases": [
+      "sirohaem"
+     ]
+    },
+    {
+     "answer": "Bacteriochlorophyll",
+     "tier": "mid",
+     "aliases": [
+      "bacteriochlorophyll a",
+      "BChl",
+      "bacteriochlorophyll b"
+     ]
+    },
+    {
+     "answer": "Urobilin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Urobilinogen",
+     "tier": "mid"
+    },
+    {
+     "answer": "Stercobilin",
+     "tier": "low"
+    },
+    {
+     "answer": "Stercobilinogen",
+     "tier": "low"
+    },
+    {
+     "answer": "Phycocyanobilin",
+     "tier": "low",
+     "aliases": [
+      "PCB",
+      "phycobilin",
+      "phycobilins"
+     ]
+    },
+    {
+     "answer": "Phycoerythrobilin",
+     "tier": "low",
+     "aliases": [
+      "PEB"
+     ]
+    },
+    {
+     "answer": "Phytochromobilin",
+     "tier": "low",
+     "aliases": [
+      "phytochrome chromophore"
+     ]
+    },
+    {
+     "answer": "Hydroxymethylbilane",
+     "tier": "low",
+     "aliases": [
+      "HMB",
+      "preuroporphyrinogen"
+     ]
+    },
+    {
+     "answer": "Protoporphyrinogen IX",
+     "tier": "low",
+     "aliases": [
+      "protoporphyrinogen",
+      "protogen"
+     ]
+    },
+    {
+     "answer": "Pheophytin",
+     "tier": "low",
+     "aliases": [
+      "phaeophytin",
+      "pheophytin a"
+     ]
+    },
+    {
+     "answer": "Uroporphyrin",
+     "tier": "low",
+     "aliases": [
+      "uroporphyrin III",
+      "uroporphyrin I"
+     ]
+    },
+    {
+     "answer": "Coproporphyrin",
+     "tier": "low",
+     "aliases": [
+      "coproporphyrin III",
+      "coproporphyrin I"
+     ]
+    },
+    {
+     "answer": "Protochlorophyllide",
+     "tier": "low"
+    },
+    {
+     "answer": "Chlorophyllide",
+     "tier": "low",
+     "aliases": [
+      "chlorophyllide a"
+     ]
+    },
+    {
+     "answer": "Magnesium protoporphyrin IX",
+     "tier": "low",
+     "aliases": [
+      "Mg-protoporphyrin",
+      "Mg-protoporphyrin IX"
+     ]
+    },
+    {
+     "answer": "Zinc protoporphyrin",
+     "tier": "low",
+     "aliases": [
+      "ZPP",
+      "zinc protoporphyrin IX"
+     ]
+    },
+    {
+     "answer": "Chlorophyll d",
+     "tier": "low"
+    },
+    {
+     "answer": "Chlorophyll f",
+     "tier": "low"
+    },
+    {
+     "answer": "Chlorophyll c",
+     "tier": "low"
+    },
+    {
+     "answer": "Heme d",
+     "tier": "low",
+     "aliases": [
+      "haem d"
+     ]
+    },
+    {
+     "answer": "Heme o",
+     "tier": "low",
+     "aliases": [
+      "haem o"
+     ]
+    },
+    {
+     "answer": "Heme d1",
+     "tier": "off",
+     "aliases": [
+      "haem d1"
+     ]
+    },
+    {
+     "answer": "Sirohydrochlorin",
+     "tier": "off"
+    },
+    {
+     "answer": "Phycourobilin",
+     "tier": "off",
+     "aliases": [
+      "PUB"
+     ]
+    },
+    {
+     "answer": "Phycoviolobilin",
+     "tier": "off",
+     "aliases": [
+      "PVB"
+     ]
+    },
+    {
+     "answer": "Pheophorbide",
+     "tier": "off",
+     "aliases": [
+      "pheophorbide a",
+      "phaeophorbide"
+     ]
+    },
+    {
+     "answer": "Turacin",
+     "tier": "off"
+    },
+    {
+     "answer": "Bonellin",
+     "tier": "off"
+    },
+    {
+     "answer": "Precorrin",
+     "tier": "off",
+     "aliases": [
+      "precorrin-2"
+     ]
+    },
+    {
+     "answer": "Dinoflagellate luciferin",
+     "tier": "off",
+     "aliases": [
+      "krill luciferin"
+     ]
+    }
+   ],
+   "reject": [
+    "porphobilinogen",
+    "carotene",
+    "xanthophyll",
+    "corrole",
+    "phthalocyanine",
+    "dipyrromethane"
+   ]
+  },
+  {
+   "id": "cofactors-vitamins-29",
+   "text": "Name a human enzyme that uses iron(II) and 2-oxoglutarate (alpha-ketoglutarate) to oxidize its substrate",
+   "difficulty": "hard",
+   "family": "two-og-oxygenases",
+   "note": "Scurvy is this family failing: without vitamin C to keep the iron reduced, the collagen prolyl hydroxylases stall.",
+   "sources": [
+    "UniProt, reviewed human proteins with keyword Dioxygenase (KW-0223; EC 1.14.11 entries), https://www.uniprot.org/uniprotkb?query=keyword:KW-0223+AND+organism_id:9606+AND+reviewed:true"
+   ],
+   "answers": [
+    {
+     "answer": "TET2",
+     "tier": "well",
+     "aliases": [
+      "TET",
+      "TET enzyme",
+      "ten-eleven translocation",
+      "TET enzymes",
+      "TET dioxygenase",
+      "ten-eleven translocation 2"
+     ]
+    },
+    {
+     "answer": "PHD2",
+     "tier": "well",
+     "aliases": [
+      "EGLN1",
+      "HIF prolyl hydroxylase",
+      "PHD",
+      "prolyl hydroxylase",
+      "HIF prolyl hydroxylase 2",
+      "prolyl hydroxylase domain protein 2",
+      "HIF-PHD"
+     ]
+    },
+    {
+     "answer": "TET1",
+     "tier": "high"
+    },
+    {
+     "answer": "FTO",
+     "tier": "high",
+     "aliases": [
+      "fat mass and obesity-associated protein"
+     ]
+    },
+    {
+     "answer": "Collagen prolyl 4-hydroxylase",
+     "tier": "high",
+     "aliases": [
+      "P4HA1",
+      "prolyl 4-hydroxylase",
+      "collagen prolyl hydroxylase",
+      "P4H",
+      "P4HA2",
+      "P4HA3",
+      "procollagen proline 4-hydroxylase",
+      "C-P4H"
+     ]
+    },
+    {
+     "answer": "KDM4A",
+     "tier": "high",
+     "aliases": [
+      "JMJD2A",
+      "JmjC demethylase",
+      "Jumonji demethylase",
+      "JmjC histone demethylase",
+      "KDM4",
+      "jumonji",
+      "JMJD2"
+     ]
+    },
+    {
+     "answer": "TET3",
+     "tier": "mid"
+    },
+    {
+     "answer": "PHD3",
+     "tier": "mid",
+     "aliases": [
+      "EGLN3"
+     ]
+    },
+    {
+     "answer": "PHD1",
+     "tier": "mid",
+     "aliases": [
+      "EGLN2"
+     ]
+    },
+    {
+     "answer": "FIH",
+     "tier": "mid",
+     "aliases": [
+      "HIF1AN",
+      "factor inhibiting HIF",
+      "FIH-1",
+      "FIH1",
+      "asparaginyl hydroxylase",
+      "HIF asparaginyl hydroxylase"
+     ]
+    },
+    {
+     "answer": "ALKBH5",
+     "tier": "mid"
+    },
+    {
+     "answer": "KDM6A",
+     "tier": "mid",
+     "aliases": [
+      "KDM6",
+      "UTX"
+     ]
+    },
+    {
+     "answer": "KDM6B",
+     "tier": "mid",
+     "aliases": [
+      "JMJD3"
+     ]
+    },
+    {
+     "answer": "KDM5A",
+     "tier": "mid",
+     "aliases": [
+      "KDM5",
+      "JARID1A",
+      "RBP2",
+      "JARID1"
+     ]
+    },
+    {
+     "answer": "KDM5B",
+     "tier": "mid",
+     "aliases": [
+      "JARID1B",
+      "PLU-1"
+     ]
+    },
+    {
+     "answer": "KDM5C",
+     "tier": "mid",
+     "aliases": [
+      "JARID1C",
+      "SMCX"
+     ]
+    },
+    {
+     "answer": "Lysyl hydroxylase",
+     "tier": "mid",
+     "aliases": [
+      "PLOD1",
+      "procollagen lysyl hydroxylase",
+      "LH1",
+      "collagen lysyl hydroxylase",
+      "PLOD",
+      "PLOD2",
+      "PLOD3",
+      "LH2",
+      "LH3",
+      "procollagen-lysine 5-dioxygenase"
+     ]
+    },
+    {
+     "answer": "KDM4C",
+     "tier": "mid",
+     "aliases": [
+      "JMJD2C",
+      "GASC1"
+     ]
+    },
+    {
+     "answer": "KDM2A",
+     "tier": "mid",
+     "aliases": [
+      "FBXL11",
+      "JHDM1A"
+     ]
+    },
+    {
+     "answer": "KDM2B",
+     "tier": "mid",
+     "aliases": [
+      "FBXL10",
+      "JHDM1B"
+     ]
+    },
+    {
+     "answer": "KDM3A",
+     "tier": "mid",
+     "aliases": [
+      "KDM3",
+      "JMJD1A",
+      "JHDM2A"
+     ]
+    },
+    {
+     "answer": "KDM4B",
+     "tier": "low",
+     "aliases": [
+      "JMJD2B"
+     ]
+    },
+    {
+     "answer": "KDM4D",
+     "tier": "low",
+     "aliases": [
+      "JMJD2D"
+     ]
+    },
+    {
+     "answer": "KDM4E",
+     "tier": "low"
+    },
+    {
+     "answer": "KDM5D",
+     "tier": "low",
+     "aliases": [
+      "JARID1D",
+      "SMCY"
+     ]
+    },
+    {
+     "answer": "KDM3B",
+     "tier": "low",
+     "aliases": [
+      "JMJD1B"
+     ]
+    },
+    {
+     "answer": "JMJD1C",
+     "tier": "low",
+     "aliases": [
+      "KDM3C"
+     ]
+    },
+    {
+     "answer": "KDM7A",
+     "tier": "low",
+     "aliases": [
+      "JHDM1D"
+     ]
+    },
+    {
+     "answer": "PHF8",
+     "tier": "low"
+    },
+    {
+     "answer": "PHF2",
+     "tier": "low"
+    },
+    {
+     "answer": "UTY",
+     "tier": "low",
+     "aliases": [
+      "KDM6C"
+     ]
+    },
+    {
+     "answer": "ALKBH1",
+     "tier": "low"
+    },
+    {
+     "answer": "ALKBH2",
+     "tier": "low"
+    },
+    {
+     "answer": "ALKBH3",
+     "tier": "low"
+    },
+    {
+     "answer": "JMJD6",
+     "tier": "low"
+    },
+    {
+     "answer": "KDM8",
+     "tier": "low",
+     "aliases": [
+      "JMJD5"
+     ]
+    },
+    {
+     "answer": "Phytanoyl-CoA hydroxylase",
+     "tier": "low",
+     "aliases": [
+      "PHYH",
+      "phytanoyl-CoA dioxygenase",
+      "PAHX"
+     ]
+    },
+    {
+     "answer": "Gamma-butyrobetaine hydroxylase",
+     "tier": "low",
+     "aliases": [
+      "BBOX1",
+      "gamma-butyrobetaine dioxygenase",
+      "BBOX",
+      "GBBH"
+     ]
+    },
+    {
+     "answer": "Trimethyllysine hydroxylase",
+     "tier": "low",
+     "aliases": [
+      "TMLHE",
+      "trimethyllysine dioxygenase",
+      "TMLH"
+     ]
+    },
+    {
+     "answer": "Aspartyl beta-hydroxylase",
+     "tier": "low",
+     "aliases": [
+      "ASPH",
+      "aspartate beta-hydroxylase",
+      "AspH",
+      "aspartyl/asparaginyl beta-hydroxylase"
+     ]
+    },
+    {
+     "answer": "Prolyl 3-hydroxylase",
+     "tier": "low",
+     "aliases": [
+      "P3H1",
+      "leprecan",
+      "LEPRE1",
+      "P3H2",
+      "P3H3"
+     ]
+    },
+    {
+     "answer": "Hairless",
+     "tier": "low",
+     "aliases": [
+      "HR",
+      "lysine demethylase hairless"
+     ]
+    },
+    {
+     "answer": "ALKBH4",
+     "tier": "off"
+    },
+    {
+     "answer": "ALKBH6",
+     "tier": "off"
+    },
+    {
+     "answer": "ALKBH7",
+     "tier": "off"
+    },
+    {
+     "answer": "ALKBH8",
+     "tier": "off"
+    },
+    {
+     "answer": "P4HTM",
+     "tier": "off",
+     "aliases": [
+      "PHD4",
+      "P4H-TM",
+      "transmembrane prolyl 4-hydroxylase"
+     ]
+    },
+    {
+     "answer": "OGFOD1",
+     "tier": "off"
+    },
+    {
+     "answer": "RIOX1",
+     "tier": "off",
+     "aliases": [
+      "NO66"
+     ]
+    },
+    {
+     "answer": "RIOX2",
+     "tier": "off",
+     "aliases": [
+      "MINA53",
+      "MINA",
+      "MINA53 ribosomal oxygenase"
+     ]
+    },
+    {
+     "answer": "TYW5",
+     "tier": "off"
+    },
+    {
+     "answer": "JMJD4",
+     "tier": "off"
+    },
+    {
+     "answer": "JMJD7",
+     "tier": "off"
+    },
+    {
+     "answer": "PHYHD1",
+     "tier": "off"
+    },
+    {
+     "answer": "OGFOD2",
+     "tier": "off"
+    },
+    {
+     "answer": "OGFOD3",
+     "tier": "off"
+    }
+   ],
+   "reject": [
+    "LSD1",
+    "KDM1A",
+    "KDM1B",
+    "lysyl oxidase",
+    "tyrosine hydroxylase",
+    "phenylalanine hydroxylase",
+    "proline dehydrogenase"
+   ]
+  }
+ ]
+}

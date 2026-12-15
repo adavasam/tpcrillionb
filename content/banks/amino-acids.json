@@ -1,0 +1,8949 @@
+{
+ "topic": "amino-acids",
+ "prompts": [
+  {
+   "id": "amino-acids-01",
+   "text": "Name one of the 20 standard amino acids whose one-letter code is not the first letter of its name",
+   "difficulty": "easy",
+   "family": "amino-acid-letter-codes",
+   "note": "Margaret Dayhoff developed the one-letter code in the 1960s to shrink protein sequence files in the punch-card era.",
+   "sources": [
+    "IUPAC-IUB nomenclature and symbolism for amino acids and peptides, https://iupac.qmul.ac.uk/AminoAcid/",
+    "Wikipedia: Margaret Oakley Dayhoff, https://en.wikipedia.org/wiki/Margaret_Oakley_Dayhoff"
+   ],
+   "answers": [
+    {
+     "answer": "Tryptophan",
+     "tier": "well",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "high",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "high",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "high",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "mid",
+     "aliases": [
+      "Glu",
+      "E",
+      "Glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "low",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "low",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Aspartic acid",
+     "tier": "off",
+     "aliases": [
+      "Asp",
+      "D",
+      "Aspartate",
+      "L-aspartic acid",
+      "L-aspartate",
+      "aspartic"
+     ]
+    }
+   ],
+   "reject": [
+    "aspartame",
+    "D-aspartic acid",
+    "D-aspartate",
+    "glutarate",
+    "glutaric acid",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "D-phenylalanine",
+    "DL-phenylalanine",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "allysine"
+   ]
+  },
+  {
+   "id": "amino-acids-02",
+   "text": "Name one of the 9 amino acids that are essential in the diet of healthy adult humans",
+   "difficulty": "easy",
+   "family": "amino-acid-nutrition",
+   "note": "William C. Rose worked out human needs in the 1940s and 50s by feeding student volunteers diets built from purified amino acids.",
+   "sources": [
+    "Wikipedia: Essential amino acid, https://en.wikipedia.org/wiki/Essential_amino_acid",
+    "Wikipedia: William Cumming Rose, https://en.wikipedia.org/wiki/William_Cumming_Rose"
+   ],
+   "answers": [
+    {
+     "answer": "Leucine",
+     "tier": "well",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "well",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "high",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "high",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "mid",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "mid",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "low",
+     "aliases": [
+      "Met",
+      "M",
+      "L-methionine"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "low",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "off",
+     "aliases": [
+      "His",
+      "H",
+      "L-histidine"
+     ]
+    }
+   ],
+   "reject": [
+    "ethionine",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "D-phenylalanine",
+    "DL-phenylalanine",
+    "allysine"
+   ]
+  },
+  {
+   "id": "amino-acids-03",
+   "text": "Name one of the 20 standard amino acids with the letter L somewhere in its full name",
+   "difficulty": "easy",
+   "family": "amino-acid-names",
+   "note": "All but three of the 20 standard names end in -ine; the exceptions are the two acids and tryptophan.",
+   "sources": [
+    "IUPAC-IUB nomenclature and symbolism for amino acids and peptides, https://iupac.qmul.ac.uk/AminoAcid/"
+   ],
+   "answers": [
+    {
+     "answer": "Leucine",
+     "tier": "well",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "high",
+     "aliases": [
+      "Ala",
+      "A",
+      "L-alanine"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "high",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "high",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "mid",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "mid",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "low",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "low",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "off",
+     "aliases": [
+      "Glu",
+      "E",
+      "Glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    }
+   ],
+   "reject": [
+    "glutarate",
+    "glutaric acid",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "D-phenylalanine",
+    "DL-phenylalanine",
+    "allysine",
+    "beta-alanine",
+    "b-alanine",
+    "D-alanine"
+   ]
+  },
+  {
+   "id": "amino-acids-04",
+   "text": "Name one of the 22 genetically encoded amino acids whose one-letter code is also a chemical element's symbol",
+   "difficulty": "easy",
+   "family": "amino-acid-letter-codes",
+   "note": "Argon's symbol was plain A until 1957, when it became Ar; had it stayed, alanine would make this list too.",
+   "sources": [
+    "IUPAC-IUB nomenclature and symbolism for amino acids and peptides, https://iupac.qmul.ac.uk/AminoAcid/",
+    "IUPAC Periodic Table of the Elements, https://iupac.org/what-we-do/periodic-table-of-elements/",
+    "Wikipedia: Argon, https://en.wikipedia.org/wiki/Argon"
+   ],
+   "answers": [
+    {
+     "answer": "Cysteine",
+     "tier": "well",
+     "aliases": [
+      "Cys",
+      "C",
+      "L-cysteine"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "high",
+     "aliases": [
+      "His",
+      "H",
+      "L-histidine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "high",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "high",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "high",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "mid",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "mid",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "low",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "low",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "low",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Selenocysteine",
+     "tier": "off",
+     "aliases": [
+      "Sec",
+      "U",
+      "L-selenocysteine",
+      "SeCys"
+     ]
+    },
+    {
+     "answer": "Pyrrolysine",
+     "tier": "off",
+     "aliases": [
+      "Pyl",
+      "O",
+      "L-pyrrolysine"
+     ]
+    }
+   ],
+   "reject": [
+    "cystine",
+    "L-cystine",
+    "selenocystine",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "D-phenylalanine",
+    "DL-phenylalanine",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "allysine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-05",
+   "text": "Name one of the 20 standard amino acids with a nitrogen or oxygen atom in its side chain",
+   "difficulty": "easy",
+   "family": "amino-acid-structure",
+   "note": "Proline misses out: the nitrogen in its ring is the backbone nitrogen, not a side-chain one.",
+   "sources": [
+    "General knowledge: side-chain structures of the 20 standard amino acids"
+   ],
+   "answers": [
+    {
+     "answer": "Lysine",
+     "tier": "well",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "well",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "high",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Aspartic acid",
+     "tier": "high",
+     "aliases": [
+      "Asp",
+      "D",
+      "Aspartate",
+      "L-aspartic acid",
+      "L-aspartate",
+      "aspartic"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "high",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "mid",
+     "aliases": [
+      "Glu",
+      "E",
+      "Glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "mid",
+     "aliases": [
+      "His",
+      "H",
+      "L-histidine"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "mid",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "low",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "low",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "off",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    }
+   ],
+   "reject": [
+    "aspartame",
+    "D-aspartic acid",
+    "D-aspartate",
+    "glutarate",
+    "glutaric acid",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "allysine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-06",
+   "text": "Name one of the 20 standard amino acids that is lighter than aspartic acid (133 Da)",
+   "difficulty": "easy",
+   "family": "amino-acid-mass",
+   "note": "An average residue inside a protein weighs about 110 Da, which is how biochemists turn kilodaltons into chain length.",
+   "sources": [
+    "General knowledge: molecular weights of the 20 standard amino acids; average residue mass of about 110 Da"
+   ],
+   "answers": [
+    {
+     "answer": "Glycine",
+     "tier": "well",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "well",
+     "aliases": [
+      "Ala",
+      "A",
+      "L-alanine"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "high",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "high",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "mid",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine"
+     ]
+    },
+    {
+     "answer": "Cysteine",
+     "tier": "mid",
+     "aliases": [
+      "Cys",
+      "C",
+      "L-cysteine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "mid",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "low",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "low",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "off",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    }
+   ],
+   "reject": [
+    "cystine",
+    "L-cystine",
+    "beta-alanine",
+    "b-alanine",
+    "D-alanine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-07",
+   "text": "Name a dietary supplement that is an amino acid, a modified one (nitrogen and acid intact), or a di/tripeptide",
+   "difficulty": "easy",
+   "family": "amino-acid-supplements",
+   "note": "Taurine was first isolated from ox bile in 1827, and its name comes from the Latin for bull.",
+   "sources": [
+    "NIH Dietary Supplement Label Database, https://dsld.od.nih.gov/",
+    "Wikipedia: Taurine, https://en.wikipedia.org/wiki/Taurine"
+   ],
+   "answers": [
+    {
+     "answer": "Creatine",
+     "tier": "well",
+     "aliases": [
+      "creatine monohydrate",
+      "creatine HCl",
+      "creatine hydrochloride",
+      "creatine nitrate"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "high",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine",
+      "BCAA",
+      "BCAAs",
+      "branched-chain amino acid",
+      "branched-chain amino acids",
+      "EAA",
+      "EAAs",
+      "essential amino acids"
+     ]
+    },
+    {
+     "answer": "Taurine",
+     "tier": "high",
+     "aliases": [
+      "L-taurine",
+      "2-aminoethanesulfonic acid",
+      "magnesium taurate"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "high",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "high",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "high",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "high",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine",
+      "arginine alpha-ketoglutarate",
+      "AAKG",
+      "arginine AKG"
+     ]
+    },
+    {
+     "answer": "Beta-alanine",
+     "tier": "high",
+     "aliases": [
+      "b-alanine",
+      "3-aminopropanoic acid"
+     ]
+    },
+    {
+     "answer": "N-acetylcysteine",
+     "tier": "high",
+     "aliases": [
+      "NAC",
+      "acetylcysteine",
+      "N-acetyl-L-cysteine",
+      "N-acetyl cysteine"
+     ]
+    },
+    {
+     "answer": "Citrulline",
+     "tier": "mid",
+     "aliases": [
+      "L-citrulline",
+      "citrulline malate"
+     ]
+    },
+    {
+     "answer": "Theanine",
+     "tier": "mid",
+     "aliases": [
+      "L-theanine"
+     ]
+    },
+    {
+     "answer": "5-HTP",
+     "tier": "mid",
+     "aliases": [
+      "5-hydroxytryptophan",
+      "hydroxytryptophan",
+      "oxitriptan"
+     ]
+    },
+    {
+     "answer": "GABA",
+     "tier": "mid",
+     "aliases": [
+      "gamma-aminobutyric acid",
+      "gamma aminobutyrate",
+      "4-aminobutanoic acid"
+     ]
+    },
+    {
+     "answer": "Carnitine",
+     "tier": "mid",
+     "aliases": [
+      "L-carnitine",
+      "levocarnitine",
+      "carnitine tartrate",
+      "L-carnitine L-tartrate"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "mid",
+     "aliases": [
+      "Gly",
+      "G",
+      "magnesium glycinate",
+      "magnesium bisglycinate",
+      "glycinate"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "mid",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Glutathione",
+     "tier": "mid",
+     "aliases": [
+      "GSH",
+      "reduced glutathione",
+      "L-glutathione"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "mid",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "mid",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "mid",
+     "aliases": [
+      "Met",
+      "M",
+      "L-methionine"
+     ]
+    },
+    {
+     "answer": "SAMe",
+     "tier": "low",
+     "aliases": [
+      "SAM",
+      "S-adenosylmethionine",
+      "S-adenosyl-L-methionine",
+      "ademetionine",
+      "AdoMet",
+      "S-adenosyl methionine"
+     ]
+    },
+    {
+     "answer": "Betaine",
+     "tier": "low",
+     "aliases": [
+      "trimethylglycine",
+      "TMG",
+      "glycine betaine",
+      "betaine anhydrous",
+      "betaine HCl",
+      "betaine hydrochloride"
+     ]
+    },
+    {
+     "answer": "Carnosine",
+     "tier": "low",
+     "aliases": [
+      "L-carnosine",
+      "beta-alanyl-histidine",
+      "zinc carnosine",
+      "zinc L-carnosine"
+     ]
+    },
+    {
+     "answer": "Ornithine",
+     "tier": "low",
+     "aliases": [
+      "Orn",
+      "L-ornithine",
+      "ornithine alpha-ketoglutarate",
+      "OKG"
+     ]
+    },
+    {
+     "answer": "Acetylcarnitine",
+     "tier": "low",
+     "aliases": [
+      "acetyl-L-carnitine",
+      "ALCAR"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "low",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "low",
+     "aliases": [
+      "His",
+      "H",
+      "L-histidine"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "low",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "low",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "low",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "low",
+     "aliases": [
+      "Ala",
+      "A",
+      "L-alanine"
+     ]
+    },
+    {
+     "answer": "Cysteine",
+     "tier": "low",
+     "aliases": [
+      "Cys",
+      "C",
+      "L-cysteine"
+     ]
+    },
+    {
+     "answer": "Aspartic acid",
+     "tier": "low",
+     "aliases": [
+      "Asp",
+      "D",
+      "aspartate",
+      "L-aspartic acid",
+      "aspartic",
+      "magnesium aspartate",
+      "potassium aspartate"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "low",
+     "aliases": [
+      "Glu",
+      "E",
+      "glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    },
+    {
+     "answer": "L-DOPA",
+     "tier": "off",
+     "aliases": [
+      "levodopa",
+      "dopa",
+      "L-3,4-dihydroxyphenylalanine"
+     ]
+    },
+    {
+     "answer": "Sarcosine",
+     "tier": "off",
+     "aliases": [
+      "N-methylglycine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "off",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Selenomethionine",
+     "tier": "off",
+     "aliases": [
+      "SeMet",
+      "L-selenomethionine"
+     ]
+    },
+    {
+     "answer": "Dimethylglycine",
+     "tier": "off",
+     "aliases": [
+      "DMG",
+      "N,N-dimethylglycine"
+     ]
+    },
+    {
+     "answer": "Norvaline",
+     "tier": "off",
+     "aliases": [
+      "L-norvaline"
+     ]
+    },
+    {
+     "answer": "Cystine",
+     "tier": "off",
+     "aliases": [
+      "L-cystine"
+     ]
+    },
+    {
+     "answer": "Anserine",
+     "tier": "off"
+    },
+    {
+     "answer": "DL-Phenylalanine",
+     "tier": "low",
+     "aliases": [
+      "DLPA"
+     ]
+    },
+    {
+     "answer": "D-Phenylalanine",
+     "tier": "low"
+    },
+    {
+     "answer": "D-Aspartic acid",
+     "tier": "low",
+     "aliases": [
+      "DAA",
+      "D-aspartate",
+      "D-Asp"
+     ]
+    },
+    {
+     "answer": "N-Acetyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "N-acetyl-L-tyrosine",
+      "NALT",
+      "N-acetyl tyrosine"
+     ]
+    },
+    {
+     "answer": "Ergothioneine",
+     "tier": "low",
+     "aliases": [
+      "L-ergothioneine",
+      "EGT"
+     ]
+    },
+    {
+     "answer": "Pyroglutamic acid",
+     "tier": "low",
+     "aliases": [
+      "pyroglutamate",
+      "L-pyroglutamic acid",
+      "5-oxoproline",
+      "pidolic acid"
+     ]
+    },
+    {
+     "answer": "Hydroxyproline",
+     "tier": "low",
+     "aliases": [
+      "4-hydroxyproline",
+      "L-hydroxyproline",
+      "Hyp"
+     ]
+    },
+    {
+     "answer": "Alanylglutamine",
+     "tier": "low",
+     "aliases": [
+      "alanyl-glutamine",
+      "L-alanyl-L-glutamine",
+      "Sustamine",
+      "Ala-Gln"
+     ]
+    },
+    {
+     "answer": "Propionylcarnitine",
+     "tier": "low",
+     "aliases": [
+      "propionyl-L-carnitine",
+      "GPLC",
+      "glycine propionyl-L-carnitine",
+      "PLCAR"
+     ]
+    },
+    {
+     "answer": "S-Allylcysteine",
+     "tier": "low",
+     "aliases": [
+      "S-allyl cysteine",
+      "S-allyl-L-cysteine"
+     ]
+    },
+    {
+     "answer": "Creatine phosphate",
+     "tier": "low",
+     "aliases": [
+      "phosphocreatine",
+      "creatine-P"
+     ]
+    },
+    {
+     "answer": "Guanidinoacetic acid",
+     "tier": "low",
+     "aliases": [
+      "guanidinoacetate",
+      "GAA",
+      "glycocyamine"
+     ]
+    },
+    {
+     "answer": "S-Acetylglutathione",
+     "tier": "low",
+     "aliases": [
+      "S-acetyl glutathione",
+      "acetyl glutathione",
+      "S-acetyl-L-glutathione"
+     ]
+    },
+    {
+     "answer": "Phenibut",
+     "tier": "low",
+     "aliases": [
+      "beta-phenyl-GABA"
+     ]
+    },
+    {
+     "answer": "Picamilon",
+     "tier": "low",
+     "aliases": [
+      "nicotinoyl-GABA",
+      "pikamilone"
+     ]
+    },
+    {
+     "answer": "Homotaurine",
+     "tier": "off",
+     "aliases": [
+      "3-aminopropanesulfonic acid"
+     ]
+    },
+    {
+     "answer": "Dileucine",
+     "tier": "off",
+     "aliases": [
+      "leucyl-leucine",
+      "L-leucyl-L-leucine",
+      "Leu-Leu",
+      "DL185"
+     ]
+    },
+    {
+     "answer": "N-Acetylglutamine",
+     "tier": "low",
+     "aliases": [
+      "acetylglutamine",
+      "N-acetyl-L-glutamine"
+     ]
+    },
+    {
+     "answer": "Se-Methylselenocysteine",
+     "tier": "low",
+     "aliases": [
+      "methylselenocysteine",
+      "selenium methylselenocysteine",
+      "Se-methyl-L-selenocysteine"
+     ]
+    }
+   ],
+   "reject": [
+    "creatinine",
+    "tyramine",
+    "tryptamine",
+    "keratin",
+    "carotene",
+    "trimethyllysine",
+    "dimethyllysine",
+    "N-methyllysine",
+    "Aldomet",
+    "eflornithine",
+    "ethionine",
+    "aspartame",
+    "glutarate",
+    "glutaric acid",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "allysine",
+    "D-alanine",
+    "D-serine",
+    "agmatine",
+    "melatonin"
+   ]
+  },
+  {
+   "id": "amino-acids-08",
+   "text": "Name a US state whose postal abbreviation cannot be spelled with the 20 standard one-letter amino acid codes",
+   "difficulty": "easy",
+   "family": "amino-acid-word-games",
+   "note": "The standard code skips B, J, O, U, X and Z; O and U went to pyrrolysine and selenocysteine, the 22nd and 21st amino acids.",
+   "sources": [
+    "IUPAC-IUB nomenclature and symbolism for amino acids and peptides, https://iupac.qmul.ac.uk/AminoAcid/",
+    "USPS Publication 28, Appendix B: Two-Letter State Abbreviations, https://pe.usps.com/text/pub28/28apb.htm"
+   ],
+   "answers": [
+    {
+     "answer": "Texas",
+     "tier": "well",
+     "aliases": [
+      "TX"
+     ]
+    },
+    {
+     "answer": "New Jersey",
+     "tier": "well",
+     "aliases": [
+      "NJ"
+     ]
+    },
+    {
+     "answer": "Ohio",
+     "tier": "high",
+     "aliases": [
+      "OH"
+     ]
+    },
+    {
+     "answer": "Colorado",
+     "tier": "high",
+     "aliases": [
+      "CO"
+     ]
+    },
+    {
+     "answer": "Oregon",
+     "tier": "mid",
+     "aliases": [
+      "OR"
+     ]
+    },
+    {
+     "answer": "Utah",
+     "tier": "mid",
+     "aliases": [
+      "UT"
+     ]
+    },
+    {
+     "answer": "Oklahoma",
+     "tier": "low",
+     "aliases": [
+      "OK"
+     ]
+    },
+    {
+     "answer": "Arizona",
+     "tier": "low",
+     "aliases": [
+      "AZ"
+     ]
+    },
+    {
+     "answer": "Missouri",
+     "tier": "off",
+     "aliases": [
+      "MO"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amino-acids-09",
+   "text": "Name one of the 20 standard amino acids encoded by four or more codons in the standard genetic code",
+   "difficulty": "medium",
+   "family": "codon-degeneracy",
+   "note": "Together these eight amino acids take up 38 of the 61 sense codons.",
+   "sources": [
+    "NCBI, The Genetic Codes, translation table 1, https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi"
+   ],
+   "answers": [
+    {
+     "answer": "Leucine",
+     "tier": "well",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "high",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "high",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "mid",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "mid",
+     "aliases": [
+      "Ala",
+      "A",
+      "L-alanine"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "low",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "low",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "off",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    }
+   ],
+   "reject": [
+    "beta-alanine",
+    "b-alanine",
+    "D-alanine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-10",
+   "text": "Name an amino acid with a codon that one base change can turn into a stop codon (standard genetic code)",
+   "difficulty": "medium",
+   "family": "codon-neighbors",
+   "note": "Of the 61 sense codons, 18 sit a single base change away from a stop.",
+   "sources": [
+    "NCBI, The Genetic Codes, translation table 1, https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi"
+   ],
+   "answers": [
+    {
+     "answer": "Tryptophan",
+     "tier": "well",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "high",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "high",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "high",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "mid",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "mid",
+     "aliases": [
+      "Glu",
+      "E",
+      "Glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "low",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Cysteine",
+     "tier": "low",
+     "aliases": [
+      "Cys",
+      "C",
+      "L-cysteine"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "low",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "off",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    }
+   ],
+   "reject": [
+    "cystine",
+    "L-cystine",
+    "glutarate",
+    "glutaric acid",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "allysine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-11",
+   "text": "Name a three-letter codon that differs from the start codon AUG by exactly one base",
+   "difficulty": "medium",
+   "family": "codon-start",
+   "note": "Several of these near-cognate codons can start translation; CUG is usually the most efficient of them in mammalian cells.",
+   "sources": [
+    "NCBI, The Genetic Codes, translation table 1, https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+    "Kearse & Wilusz, Non-AUG translation, Genes Dev 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5666671/"
+   ],
+   "answers": [
+    {
+     "answer": "CUG",
+     "tier": "well",
+     "aliases": [
+      "CTG"
+     ]
+    },
+    {
+     "answer": "GUG",
+     "tier": "high",
+     "aliases": [
+      "GTG"
+     ]
+    },
+    {
+     "answer": "UUG",
+     "tier": "high",
+     "aliases": [
+      "TTG"
+     ]
+    },
+    {
+     "answer": "AUA",
+     "tier": "mid",
+     "aliases": [
+      "ATA"
+     ]
+    },
+    {
+     "answer": "AUC",
+     "tier": "mid",
+     "aliases": [
+      "ATC"
+     ]
+    },
+    {
+     "answer": "AUU",
+     "tier": "mid",
+     "aliases": [
+      "ATT"
+     ]
+    },
+    {
+     "answer": "ACG",
+     "tier": "low"
+    },
+    {
+     "answer": "AAG",
+     "tier": "low"
+    },
+    {
+     "answer": "AGG",
+     "tier": "off"
+    }
+   ]
+  },
+  {
+   "id": "amino-acids-12",
+   "text": "Name one of the 20 standard amino acids found in human oxytocin or human vasopressin",
+   "difficulty": "medium",
+   "family": "peptide-hormone-residues",
+   "note": "Vincent du Vigneaud won the 1955 chemistry Nobel after synthesizing oxytocin at Cornell's medical college in Manhattan.",
+   "sources": [
+    "UniProt P01178, oxytocin-neurophysin 1, https://www.uniprot.org/uniprotkb/P01178",
+    "UniProt P01185, vasopressin-neurophysin 2-copeptin, https://www.uniprot.org/uniprotkb/P01185",
+    "Wikipedia: Vincent du Vigneaud, https://en.wikipedia.org/wiki/Vincent_du_Vigneaud"
+   ],
+   "answers": [
+    {
+     "answer": "Cysteine",
+     "tier": "well",
+     "aliases": [
+      "Cys",
+      "C",
+      "L-cysteine"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "high",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "high",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "mid",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "mid",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "mid",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "low",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "low",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "low",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "off",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    }
+   ],
+   "reject": [
+    "L-cystine",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "D-phenylalanine",
+    "DL-phenylalanine",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "cystine"
+   ]
+  },
+  {
+   "id": "amino-acids-13",
+   "text": "Name a ring-containing molecule that the human body or its gut microbes make from tryptophan",
+   "difficulty": "medium",
+   "family": "tryptophan-metabolites",
+   "note": "About 95% of the tryptophan humans break down goes through the kynurenine pathway; serotonin and melatonin are a minor branch.",
+   "sources": [
+    "Wikipedia: Tryptophan, https://en.wikipedia.org/wiki/Tryptophan",
+    "Wikipedia: Kynurenine pathway, https://en.wikipedia.org/wiki/Kynurenine_pathway",
+    "Badawy, Tryptophan availability for kynurenine pathway metabolism, https://pmc.ncbi.nlm.nih.gov/articles/PMC5398323/",
+    "Roager & Licht, Microbial tryptophan catabolites in health and disease, Nat Commun 2018, https://pmc.ncbi.nlm.nih.gov/articles/PMC6098093/",
+    "Wikipedia: 5-Methoxytryptamine, https://en.wikipedia.org/wiki/5-Methoxytryptamine",
+    "Wikipedia: 1-Methylnicotinamide, https://en.wikipedia.org/wiki/1-Methylnicotinamide",
+    "General knowledge: minor serotonin, melatonin, niacin and indole metabolites in humans, covered in tryptophan metabolism reviews",
+    "PubChem cross-references to Human Metabolome Database records, https://pubchem.ncbi.nlm.nih.gov/",
+    "PubMed 22371425, review of endogenous DMT, bufotenine and 5-MeO-DMT in humans, https://pubmed.ncbi.nlm.nih.gov/22371425/"
+   ],
+   "answers": [
+    {
+     "answer": "Serotonin",
+     "tier": "well",
+     "aliases": [
+      "5-HT",
+      "5-hydroxytryptamine"
+     ]
+    },
+    {
+     "answer": "Melatonin",
+     "tier": "well",
+     "aliases": [
+      "N-acetyl-5-methoxytryptamine"
+     ]
+    },
+    {
+     "answer": "Niacin",
+     "tier": "high",
+     "aliases": [
+      "vitamin B3",
+      "B3",
+      "nicotinic acid",
+      "nicotinate",
+      "nicotinamide",
+      "niacinamide",
+      "NAM"
+     ]
+    },
+    {
+     "answer": "NAD+",
+     "tier": "high",
+     "aliases": [
+      "NAD",
+      "NADH",
+      "nicotinamide adenine dinucleotide"
+     ]
+    },
+    {
+     "answer": "Kynurenine",
+     "tier": "high",
+     "aliases": [
+      "L-kynurenine"
+     ]
+    },
+    {
+     "answer": "5-HTP",
+     "tier": "high",
+     "aliases": [
+      "5-hydroxytryptophan",
+      "hydroxytryptophan"
+     ]
+    },
+    {
+     "answer": "Indole",
+     "tier": "high"
+    },
+    {
+     "answer": "Tryptamine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Kynurenic acid",
+     "tier": "mid",
+     "aliases": [
+      "kynurenate",
+      "KYNA"
+     ]
+    },
+    {
+     "answer": "Quinolinic acid",
+     "tier": "mid",
+     "aliases": [
+      "quinolinate",
+      "QUIN",
+      "QUINA"
+     ]
+    },
+    {
+     "answer": "Indole-3-acetic acid",
+     "tier": "mid",
+     "aliases": [
+      "auxin",
+      "IAA",
+      "indoleacetic acid",
+      "indole acetic acid",
+      "indole-3-acetate",
+      "indole acetate",
+      "indoleacetate"
+     ]
+    },
+    {
+     "answer": "5-HIAA",
+     "tier": "mid",
+     "aliases": [
+      "5-hydroxyindoleacetic acid",
+      "5-hydroxyindole-3-acetic acid",
+      "hydroxyindoleacetic acid"
+     ]
+    },
+    {
+     "answer": "Skatole",
+     "tier": "mid",
+     "aliases": [
+      "3-methylindole"
+     ]
+    },
+    {
+     "answer": "DMT",
+     "tier": "mid",
+     "aliases": [
+      "N,N-dimethyltryptamine",
+      "dimethyltryptamine"
+     ]
+    },
+    {
+     "answer": "Picolinic acid",
+     "tier": "low",
+     "aliases": [
+      "picolinate"
+     ]
+    },
+    {
+     "answer": "3-Hydroxykynurenine",
+     "tier": "low",
+     "aliases": [
+      "3-HK",
+      "hydroxykynurenine"
+     ]
+    },
+    {
+     "answer": "Anthranilic acid",
+     "tier": "low",
+     "aliases": [
+      "anthranilate",
+      "2-aminobenzoic acid"
+     ]
+    },
+    {
+     "answer": "3-Hydroxyanthranilic acid",
+     "tier": "low",
+     "aliases": [
+      "3-hydroxyanthranilate",
+      "3-HAA",
+      "hydroxyanthranilic acid"
+     ]
+    },
+    {
+     "answer": "N-formylkynurenine",
+     "tier": "low",
+     "aliases": [
+      "formylkynurenine"
+     ]
+    },
+    {
+     "answer": "Xanthurenic acid",
+     "tier": "low",
+     "aliases": [
+      "xanthurenate"
+     ]
+    },
+    {
+     "answer": "N-acetylserotonin",
+     "tier": "low",
+     "aliases": [
+      "normelatonin",
+      "NAS"
+     ]
+    },
+    {
+     "answer": "Indoxyl sulfate",
+     "tier": "low",
+     "aliases": [
+      "indoxyl sulphate",
+      "3-indoxyl sulfate",
+      "indican"
+     ]
+    },
+    {
+     "answer": "Indole-3-propionic acid",
+     "tier": "low",
+     "aliases": [
+      "IPA",
+      "indolepropionic acid",
+      "indole-3-propionate",
+      "indole propionate",
+      "indolepropionate"
+     ]
+    },
+    {
+     "answer": "Indole-3-aldehyde",
+     "tier": "low",
+     "aliases": [
+      "indole-3-carboxaldehyde",
+      "indole-3-carbaldehyde",
+      "I3A",
+      "IAld"
+     ]
+    },
+    {
+     "answer": "Indole-3-lactic acid",
+     "tier": "off",
+     "aliases": [
+      "ILA",
+      "indolelactic acid",
+      "indole-3-lactate",
+      "indolelactate"
+     ]
+    },
+    {
+     "answer": "Indoleacrylic acid",
+     "tier": "off",
+     "aliases": [
+      "IA",
+      "indole-3-acrylic acid"
+     ]
+    },
+    {
+     "answer": "Indole-3-pyruvate",
+     "tier": "off",
+     "aliases": [
+      "indolepyruvate",
+      "indole-3-pyruvic acid",
+      "IPyA"
+     ]
+    },
+    {
+     "answer": "Indole-3-acetaldehyde",
+     "tier": "off",
+     "aliases": [
+      "indoleacetaldehyde"
+     ]
+    },
+    {
+     "answer": "6-Hydroxymelatonin",
+     "tier": "off",
+     "aliases": []
+    },
+    {
+     "answer": "Bufotenin",
+     "tier": "off",
+     "aliases": [
+      "5-OH-DMT",
+      "bufotenine"
+     ]
+    },
+    {
+     "answer": "Nicotinamide mononucleotide",
+     "tier": "off",
+     "aliases": [
+      "NMN"
+     ]
+    },
+    {
+     "answer": "NADP+",
+     "tier": "low",
+     "aliases": [
+      "NADP",
+      "NADPH",
+      "nicotinamide adenine dinucleotide phosphate"
+     ]
+    },
+    {
+     "answer": "Indoxyl",
+     "tier": "low",
+     "aliases": [
+      "3-hydroxyindole"
+     ]
+    },
+    {
+     "answer": "6-Sulfatoxymelatonin",
+     "tier": "low",
+     "aliases": [
+      "aMT6s",
+      "6-hydroxymelatonin sulfate"
+     ]
+    },
+    {
+     "answer": "Nicotinic acid mononucleotide",
+     "tier": "off",
+     "aliases": [
+      "NaMN",
+      "nicotinate mononucleotide"
+     ]
+    },
+    {
+     "answer": "Tryptophol",
+     "tier": "low",
+     "aliases": [
+      "indole-3-ethanol",
+      "indoleethanol"
+     ]
+    },
+    {
+     "answer": "5-Methoxytryptamine",
+     "tier": "low",
+     "aliases": [
+      "5-MT",
+      "5-MeO-T",
+      "mexamine",
+      "O-methylserotonin"
+     ]
+    },
+    {
+     "answer": "1-Methylnicotinamide",
+     "tier": "low",
+     "aliases": [
+      "N1-methylnicotinamide",
+      "N-methylnicotinamide",
+      "1-MNA",
+      "MNA"
+     ]
+    },
+    {
+     "answer": "5-Hydroxytryptophol",
+     "tier": "low",
+     "aliases": [
+      "5-HTOL",
+      "hydroxytryptophol"
+     ]
+    },
+    {
+     "answer": "Isatin",
+     "tier": "low",
+     "aliases": [
+      "indole-2,3-dione"
+     ]
+    },
+    {
+     "answer": "FICZ",
+     "tier": "low",
+     "aliases": [
+      "6-formylindolo[3,2-b]carbazole",
+      "formylindolocarbazole"
+     ]
+    },
+    {
+     "answer": "Oxindole",
+     "tier": "low",
+     "aliases": [
+      "2-oxindole"
+     ]
+    },
+    {
+     "answer": "Indole-3-acetamide",
+     "tier": "low",
+     "aliases": [
+      "indoleacetamide",
+      "IAM"
+     ]
+    },
+    {
+     "answer": "ITE",
+     "tier": "off",
+     "aliases": [
+      "2-(1'H-indole-3'-carbonyl)-thiazole-4-carboxylic acid methyl ester"
+     ]
+    },
+    {
+     "answer": "Nicotinamide riboside",
+     "tier": "low",
+     "aliases": [
+      "NR"
+     ]
+    },
+    {
+     "answer": "Indigo",
+     "tier": "low",
+     "aliases": [
+      "indigotin"
+     ]
+    },
+    {
+     "answer": "Indirubin",
+     "tier": "off"
+    },
+    {
+     "answer": "Cinnabarinic acid",
+     "tier": "low",
+     "aliases": [
+      "cinnabarinate",
+      "cinnabaric acid"
+     ]
+    },
+    {
+     "answer": "5-Methoxytryptophan",
+     "tier": "low",
+     "aliases": [
+      "5-MTP"
+     ]
+    },
+    {
+     "answer": "Indoleacetylglutamine",
+     "tier": "low",
+     "aliases": [
+      "indole-3-acetylglutamine",
+      "IAGln"
+     ]
+    },
+    {
+     "answer": "Nicotinuric acid",
+     "tier": "low",
+     "aliases": [
+      "nicotinoylglycine",
+      "nicotinurate"
+     ]
+    },
+    {
+     "answer": "Quinaldic acid",
+     "tier": "off",
+     "aliases": [
+      "quinaldate",
+      "quinoline-2-carboxylic acid"
+     ]
+    },
+    {
+     "answer": "AFMK",
+     "tier": "low",
+     "aliases": [
+      "N1-acetyl-N2-formyl-5-methoxykynuramine",
+      "acetyl-formyl-methoxykynuramine"
+     ]
+    },
+    {
+     "answer": "AMK",
+     "tier": "off",
+     "aliases": [
+      "N1-acetyl-5-methoxykynuramine"
+     ]
+    },
+    {
+     "answer": "Kynuramine",
+     "tier": "low",
+     "aliases": [
+      "kynurenamine"
+     ]
+    },
+    {
+     "answer": "5-Hydroxyindoleacetaldehyde",
+     "tier": "low",
+     "aliases": [
+      "5-HIAL",
+      "5-hydroxyindole-3-acetaldehyde"
+     ]
+    },
+    {
+     "answer": "N-Methyltryptamine",
+     "tier": "low",
+     "aliases": [
+      "NMT",
+      "methyltryptamine"
+     ]
+    },
+    {
+     "answer": "5-MeO-DMT",
+     "tier": "low",
+     "aliases": [
+      "5-methoxy-N,N-dimethyltryptamine",
+      "5-methoxy-DMT"
+     ]
+    },
+    {
+     "answer": "Serotonin sulfate",
+     "tier": "low",
+     "aliases": [
+      "5-HT sulfate"
+     ]
+    },
+    {
+     "answer": "5-Hydroxyindole",
+     "tier": "low",
+     "aliases": [
+      "hydroxyindole"
+     ]
+    },
+    {
+     "answer": "Indole-3-carboxylic acid",
+     "tier": "low",
+     "aliases": [
+      "ICA",
+      "indole-3-carboxylate",
+      "indolecarboxylic acid"
+     ]
+    },
+    {
+     "answer": "NAAD",
+     "tier": "low",
+     "aliases": [
+      "nicotinic acid adenine dinucleotide",
+      "deamido-NAD"
+     ]
+    }
+   ],
+   "reject": [
+    "picolinamide",
+    "beta-alanine",
+    "b-alanine",
+    "D-alanine"
+   ]
+  },
+  {
+   "id": "amino-acids-14",
+   "text": "Name a hormone, pigment or other molecule, made in the body or by gut microbes, that keeps tyrosine's ring",
+   "difficulty": "medium",
+   "family": "tyrosine-metabolites",
+   "note": "Thyroid hormone is made by joining two iodinated tyrosines while they are still part of the protein thyroglobulin.",
+   "sources": [
+    "Wikipedia: Tyrosine, https://en.wikipedia.org/wiki/Tyrosine",
+    "Wikipedia: Catecholamine, https://en.wikipedia.org/wiki/Catecholamine",
+    "Wikipedia: Synephrine, https://en.wikipedia.org/wiki/Synephrine",
+    "Wikipedia: Adrenochrome, https://en.wikipedia.org/wiki/Adrenochrome",
+    "Wikipedia: Coenzyme Q10, https://en.wikipedia.org/wiki/Coenzyme_Q10",
+    "General knowledge: tyrosine breakdown and thyroid hormone synthesis, taught in first-year biochemistry",
+    "PubMed abstracts 42815966 (3-chlorotyrosine), 42507910 (phenol and p-cresol sulfate), 42123554 (DHI and DHICA), 41228449 (aminochrome), https://pubmed.ncbi.nlm.nih.gov/42815966/",
+    "UniProt Q16853, AOC3 topaquinone, https://www.uniprot.org/uniprotkb/Q16853",
+    "General knowledge: minor human tyrosine, dopamine and thyroid hormone metabolites",
+    "PubChem cross-references to Human Metabolome Database records, https://pubchem.ncbi.nlm.nih.gov/"
+   ],
+   "answers": [
+    {
+     "answer": "Dopamine",
+     "tier": "well",
+     "aliases": [
+      "DA",
+      "catecholamine",
+      "catecholamines"
+     ]
+    },
+    {
+     "answer": "Epinephrine",
+     "tier": "high",
+     "aliases": [
+      "adrenaline",
+      "adrenalin",
+      "epi"
+     ]
+    },
+    {
+     "answer": "Norepinephrine",
+     "tier": "high",
+     "aliases": [
+      "noradrenaline",
+      "noradrenalin",
+      "norepi",
+      "NE"
+     ]
+    },
+    {
+     "answer": "L-DOPA",
+     "tier": "high",
+     "aliases": [
+      "levodopa",
+      "dopa",
+      "L-3,4-dihydroxyphenylalanine",
+      "dihydroxyphenylalanine"
+     ]
+    },
+    {
+     "answer": "Melanin",
+     "tier": "high",
+     "aliases": [
+      "eumelanin",
+      "pheomelanin",
+      "neuromelanin"
+     ]
+    },
+    {
+     "answer": "Thyroxine",
+     "tier": "mid",
+     "aliases": [
+      "T4",
+      "tetraiodothyronine",
+      "levothyroxine",
+      "thyroid hormone"
+     ]
+    },
+    {
+     "answer": "Triiodothyronine",
+     "tier": "mid",
+     "aliases": [
+      "T3",
+      "liothyronine"
+     ]
+    },
+    {
+     "answer": "Tyramine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Homogentisic acid",
+     "tier": "mid",
+     "aliases": [
+      "homogentisate",
+      "alkapton",
+      "HGA"
+     ]
+    },
+    {
+     "answer": "Homovanillic acid",
+     "tier": "mid",
+     "aliases": [
+      "HVA",
+      "homovanillate"
+     ]
+    },
+    {
+     "answer": "Vanillylmandelic acid",
+     "tier": "mid",
+     "aliases": [
+      "VMA",
+      "vanilmandelic acid",
+      "vanillylmandelate"
+     ]
+    },
+    {
+     "answer": "Metanephrine",
+     "tier": "low",
+     "aliases": [
+      "metadrenaline"
+     ]
+    },
+    {
+     "answer": "Normetanephrine",
+     "tier": "low",
+     "aliases": [
+      "normetadrenaline"
+     ]
+    },
+    {
+     "answer": "DOPAC",
+     "tier": "low",
+     "aliases": [
+      "3,4-dihydroxyphenylacetic acid",
+      "dihydroxyphenylacetic acid"
+     ]
+    },
+    {
+     "answer": "Octopamine",
+     "tier": "low",
+     "aliases": [
+      "norsynephrine"
+     ]
+    },
+    {
+     "answer": "4-Hydroxyphenylpyruvate",
+     "tier": "low",
+     "aliases": [
+      "HPP",
+      "4-HPP",
+      "p-hydroxyphenylpyruvate",
+      "4-hydroxyphenylpyruvic acid",
+      "hydroxyphenylpyruvate"
+     ]
+    },
+    {
+     "answer": "Phosphotyrosine",
+     "tier": "mid",
+     "aliases": [
+      "pTyr",
+      "pY",
+      "O-phosphotyrosine"
+     ]
+    },
+    {
+     "answer": "Monoiodotyrosine",
+     "tier": "low",
+     "aliases": [
+      "MIT",
+      "3-iodotyrosine",
+      "iodotyrosine"
+     ]
+    },
+    {
+     "answer": "Diiodotyrosine",
+     "tier": "low",
+     "aliases": [
+      "DIT",
+      "3,5-diiodotyrosine"
+     ]
+    },
+    {
+     "answer": "3-Methoxytyramine",
+     "tier": "low",
+     "aliases": [
+      "3-MT"
+     ]
+    },
+    {
+     "answer": "4-Hydroxyphenylacetic acid",
+     "tier": "low",
+     "aliases": [
+      "4-hydroxyphenylacetate",
+      "p-hydroxyphenylacetic acid",
+      "hydroxyphenylacetic acid"
+     ]
+    },
+    {
+     "answer": "DOPAL",
+     "tier": "low",
+     "aliases": [
+      "3,4-dihydroxyphenylacetaldehyde"
+     ]
+    },
+    {
+     "answer": "Coenzyme Q10",
+     "tier": "low",
+     "aliases": [
+      "ubiquinone",
+      "CoQ10",
+      "CoQ",
+      "ubiquinol",
+      "coenzyme Q",
+      "Q10",
+      "ubiquinone-10"
+     ]
+    },
+    {
+     "answer": "MHPG",
+     "tier": "low",
+     "aliases": [
+      "3-methoxy-4-hydroxyphenylglycol",
+      "MOPEG"
+     ]
+    },
+    {
+     "answer": "Dopaquinone",
+     "tier": "low"
+    },
+    {
+     "answer": "Reverse T3",
+     "tier": "low",
+     "aliases": [
+      "rT3",
+      "reverse triiodothyronine"
+     ]
+    },
+    {
+     "answer": "p-Cresol",
+     "tier": "off",
+     "aliases": [
+      "4-cresol",
+      "cresol",
+      "para-cresol"
+     ]
+    },
+    {
+     "answer": "3-Iodothyronamine",
+     "tier": "off",
+     "aliases": [
+      "T1AM"
+     ]
+    },
+    {
+     "answer": "Tyrosine sulfate",
+     "tier": "off",
+     "aliases": [
+      "sulfotyrosine",
+      "tyrosine O-sulfate"
+     ]
+    },
+    {
+     "answer": "Dopachrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Synephrine",
+     "tier": "off"
+    },
+    {
+     "answer": "Adrenochrome",
+     "tier": "off"
+    },
+    {
+     "answer": "Diiodothyronine",
+     "tier": "low",
+     "aliases": [
+      "T2",
+      "3,5-diiodothyronine"
+     ]
+    },
+    {
+     "answer": "Nitrotyrosine",
+     "tier": "off",
+     "aliases": [
+      "3-nitrotyrosine"
+     ]
+    },
+    {
+     "answer": "p-Cresyl sulfate",
+     "tier": "low",
+     "aliases": [
+      "p-cresol sulfate",
+      "PCS",
+      "cresyl sulfate"
+     ]
+    },
+    {
+     "answer": "3-Chlorotyrosine",
+     "tier": "low",
+     "aliases": [
+      "chlorotyrosine",
+      "3-Cl-Tyr"
+     ]
+    },
+    {
+     "answer": "3-Bromotyrosine",
+     "tier": "off",
+     "aliases": [
+      "bromotyrosine"
+     ]
+    },
+    {
+     "answer": "Desaminotyrosine",
+     "tier": "low",
+     "aliases": [
+      "DAT",
+      "4-hydroxyphenylpropionic acid",
+      "3-(4-hydroxyphenyl)propionic acid",
+      "phloretic acid"
+     ]
+    },
+    {
+     "answer": "Phenol",
+     "tier": "low",
+     "aliases": [
+      "carbolic acid"
+     ]
+    },
+    {
+     "answer": "5,6-Dihydroxyindole",
+     "tier": "low",
+     "aliases": [
+      "DHI",
+      "dihydroxyindole"
+     ]
+    },
+    {
+     "answer": "DHICA",
+     "tier": "off",
+     "aliases": [
+      "5,6-dihydroxyindole-2-carboxylic acid",
+      "dihydroxyindole carboxylic acid"
+     ]
+    },
+    {
+     "answer": "Aminochrome",
+     "tier": "low"
+    },
+    {
+     "answer": "3-O-Methyldopa",
+     "tier": "low",
+     "aliases": [
+      "3-OMD",
+      "3-methoxytyrosine",
+      "O-methyldopa"
+     ]
+    },
+    {
+     "answer": "DHPG",
+     "tier": "low",
+     "aliases": [
+      "3,4-dihydroxyphenylglycol",
+      "dihydroxyphenylglycol",
+      "DOPEG"
+     ]
+    },
+    {
+     "answer": "Dopamine sulfate",
+     "tier": "low",
+     "aliases": [
+      "dopamine sulphate"
+     ]
+    },
+    {
+     "answer": "Topaquinone",
+     "tier": "off",
+     "aliases": [
+      "TPQ",
+      "TOPA quinone",
+      "trihydroxyphenylalanine quinone"
+     ]
+    },
+    {
+     "answer": "Lysine tyrosylquinone",
+     "tier": "off",
+     "aliases": [
+      "LTQ"
+     ]
+    },
+    {
+     "answer": "4-Hydroxyphenyllactic acid",
+     "tier": "low",
+     "aliases": [
+      "hydroxyphenyllactic acid",
+      "4-hydroxyphenyllactate",
+      "p-hydroxyphenyllactic acid",
+      "HPLA"
+     ]
+    },
+    {
+     "answer": "Hydroxytyrosol",
+     "tier": "low",
+     "aliases": [
+      "DOPET",
+      "3,4-dihydroxyphenylethanol"
+     ]
+    },
+    {
+     "answer": "Tyrosol",
+     "tier": "low",
+     "aliases": [
+      "4-hydroxyphenylethanol"
+     ]
+    },
+    {
+     "answer": "Salsolinol",
+     "tier": "low"
+    },
+    {
+     "answer": "Dityrosine",
+     "tier": "low",
+     "aliases": [
+      "di-tyrosine",
+      "bityrosine"
+     ]
+    },
+    {
+     "answer": "N-Acetyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "N-acetyl-L-tyrosine",
+      "acetyltyrosine"
+     ]
+    },
+    {
+     "answer": "p-Cresyl glucuronide",
+     "tier": "low",
+     "aliases": [
+      "p-cresol glucuronide",
+      "cresyl glucuronide"
+     ]
+    },
+    {
+     "answer": "4-Hydroxyphenylacetaldehyde",
+     "tier": "low",
+     "aliases": [
+      "hydroxyphenylacetaldehyde",
+      "4-HPAA"
+     ]
+    },
+    {
+     "answer": "Cysteinyldopa",
+     "tier": "off",
+     "aliases": [
+      "5-S-cysteinyldopa",
+      "cysteinyl-DOPA"
+     ]
+    },
+    {
+     "answer": "Thyronamine",
+     "tier": "low",
+     "aliases": [
+      "T0AM"
+     ]
+    },
+    {
+     "answer": "Thyronine",
+     "tier": "off",
+     "aliases": [
+      "T0"
+     ]
+    },
+    {
+     "answer": "4-Hydroxybenzoic acid",
+     "tier": "low",
+     "aliases": [
+      "4-hydroxybenzoate",
+      "p-hydroxybenzoic acid",
+      "4-HB",
+      "PHBA"
+     ]
+    },
+    {
+     "answer": "Glucosyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "glucosylated tyrosine",
+      "tyrosine glucoside"
+     ]
+    },
+    {
+     "answer": "Vanillic acid",
+     "tier": "low",
+     "aliases": [
+      "vanillate"
+     ]
+    },
+    {
+     "answer": "4-Ethylphenol",
+     "tier": "low",
+     "aliases": [
+      "p-ethylphenol",
+      "ethylphenol"
+     ]
+    },
+    {
+     "answer": "Phenyl sulfate",
+     "tier": "low",
+     "aliases": [
+      "phenol sulfate",
+      "phenylsulfate"
+     ]
+    },
+    {
+     "answer": "Homovanillyl alcohol",
+     "tier": "low",
+     "aliases": [
+      "3-methoxytyrosol",
+      "MOPET"
+     ]
+    },
+    {
+     "answer": "Tetrac",
+     "tier": "low",
+     "aliases": [
+      "tetraiodothyroacetic acid"
+     ]
+    },
+    {
+     "answer": "Tyramine sulfate",
+     "tier": "low",
+     "aliases": [
+      "tyramine sulphate"
+     ]
+    },
+    {
+     "answer": "Leucodopachrome",
+     "tier": "low",
+     "aliases": [
+      "cyclodopa"
+     ]
+    },
+    {
+     "answer": "Epinine",
+     "tier": "low",
+     "aliases": [
+      "N-methyldopamine",
+      "deoxyepinephrine"
+     ]
+    },
+    {
+     "answer": "N-Acetyldopamine",
+     "tier": "low"
+    },
+    {
+     "answer": "3,4-Dihydroxymandelic acid",
+     "tier": "low",
+     "aliases": [
+      "DOMA",
+      "DHMA",
+      "dihydroxymandelic acid"
+     ]
+    },
+    {
+     "answer": "Norlaudanosoline",
+     "tier": "off",
+     "aliases": [
+      "tetrahydropapaveroline"
+     ]
+    }
+   ],
+   "reject": [
+    "threonine",
+    "thiamine",
+    "histamine",
+    "dopamide",
+    "fumarase",
+    "m-tyramine",
+    "D-thyroxine",
+    "p-hydroxyphenylalanine"
+   ]
+  },
+  {
+   "id": "amino-acids-15",
+   "text": "Name the product when an enzyme, in any living thing, removes only CO2 from a natural amino acid",
+   "difficulty": "medium",
+   "family": "amino-acid-decarboxylation",
+   "note": "Most amino acid decarboxylases rely on PLP, but a few, such as the one for S-adenosylmethionine, use a built-in pyruvoyl group.",
+   "sources": [
+    "IUBMB Enzyme Nomenclature, carboxy-lyases EC 4.1.1 (entries 11, 12, 14, 15, 17-20, 22, 25, 28, 29, 50, 86), https://iubmb.qmul.ac.uk/enzyme/EC4/1/1/",
+    "Rizhsky et al., branched-chain amino acid decarboxylase of Echinacea, Plant J 2016, https://pubmed.ncbi.nlm.nih.gov/27497272/",
+    "Wikipedia: meta-Tyramine, https://en.wikipedia.org/wiki/Meta-Tyramine",
+    "General knowledge: tea alanine decarboxylase makes ethylamine and plant serine decarboxylase makes ethanolamine",
+    "Jiang & Wu, a decarboxylase that makes cysteamine from L-cysteine, BBRC 2007 (abstract), https://pubmed.ncbi.nlm.nih.gov/17420004/",
+    "IUBMB EC 4.1.1.96, carboxynorspermidine decarboxylase, https://iubmb.qmul.ac.uk/enzyme/EC4/1/1/96.html",
+    "IUBMB EC 4.1.1.57, methionine decarboxylase, https://iubmb.qmul.ac.uk/enzyme/EC4/1/1/57.html",
+    "Wikipedia: Kynuramine, https://en.wikipedia.org/wiki/Kynuramine",
+    "Akamatsu et al., N-carbamyl putrescine from citrulline in E. coli, 1978 (abstract), https://pubmed.ncbi.nlm.nih.gov/338592/"
+   ],
+   "answers": [
+    {
+     "answer": "Histamine",
+     "tier": "well"
+    },
+    {
+     "answer": "Dopamine",
+     "tier": "well",
+     "aliases": [
+      "DA"
+     ]
+    },
+    {
+     "answer": "Serotonin",
+     "tier": "high",
+     "aliases": [
+      "5-HT",
+      "5-hydroxytryptamine"
+     ]
+    },
+    {
+     "answer": "GABA",
+     "tier": "high",
+     "aliases": [
+      "gamma-aminobutyric acid",
+      "gamma-aminobutyrate",
+      "4-aminobutanoic acid",
+      "4-aminobutyrate",
+      "aminobutyrate",
+      "aminobutyric acid"
+     ]
+    },
+    {
+     "answer": "Tyramine",
+     "tier": "high"
+    },
+    {
+     "answer": "Tryptamine",
+     "tier": "high"
+    },
+    {
+     "answer": "Putrescine",
+     "tier": "high",
+     "aliases": [
+      "1,4-diaminobutane",
+      "butane-1,4-diamine",
+      "diaminobutane"
+     ]
+    },
+    {
+     "answer": "Cadaverine",
+     "tier": "high",
+     "aliases": [
+      "1,5-diaminopentane",
+      "pentane-1,5-diamine",
+      "diaminopentane"
+     ]
+    },
+    {
+     "answer": "Phenethylamine",
+     "tier": "mid",
+     "aliases": [
+      "phenylethylamine",
+      "PEA",
+      "2-phenylethylamine",
+      "beta-phenylethylamine"
+     ]
+    },
+    {
+     "answer": "Ethanolamine",
+     "tier": "mid",
+     "aliases": [
+      "2-aminoethanol",
+      "monoethanolamine"
+     ]
+    },
+    {
+     "answer": "Agmatine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Beta-alanine",
+     "tier": "mid",
+     "aliases": [
+      "b-alanine",
+      "3-aminopropanoic acid",
+      "3-aminopropanoate"
+     ]
+    },
+    {
+     "answer": "Taurine",
+     "tier": "low",
+     "aliases": [
+      "2-aminoethanesulfonic acid"
+     ]
+    },
+    {
+     "answer": "Hypotaurine",
+     "tier": "low"
+    },
+    {
+     "answer": "Isoamylamine",
+     "tier": "low",
+     "aliases": [
+      "3-methylbutylamine",
+      "isopentylamine"
+     ]
+    },
+    {
+     "answer": "Isobutylamine",
+     "tier": "low",
+     "aliases": [
+      "2-methylpropylamine"
+     ]
+    },
+    {
+     "answer": "Decarboxylated S-adenosylmethionine",
+     "tier": "low",
+     "aliases": [
+      "decarboxylated SAM",
+      "dcSAM",
+      "dcAdoMet",
+      "S-adenosylmethioninamine"
+     ]
+    },
+    {
+     "answer": "Ethylamine",
+     "tier": "low",
+     "aliases": [
+      "ethanamine"
+     ]
+    },
+    {
+     "answer": "2-Methylbutylamine",
+     "tier": "off"
+    },
+    {
+     "answer": "1,3-Diaminopropane",
+     "tier": "off",
+     "aliases": [
+      "propane-1,3-diamine",
+      "trimethylenediamine",
+      "diaminopropane"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "off",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "off",
+     "aliases": [
+      "Ala",
+      "A",
+      "L-alanine"
+     ]
+    },
+    {
+     "answer": "m-Tyramine",
+     "tier": "off",
+     "aliases": [
+      "meta-tyramine",
+      "3-tyramine"
+     ]
+    },
+    {
+     "answer": "3-Methylthiopropylamine",
+     "tier": "low",
+     "aliases": [
+      "3-(methylthio)propylamine",
+      "3-methylsulfanylpropanamine",
+      "methylthiopropylamine",
+      "decarboxylated methionine"
+     ]
+    },
+    {
+     "answer": "Spermidine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Norspermidine",
+     "tier": "low",
+     "aliases": [
+      "bis(3-aminopropyl)amine"
+     ]
+    },
+    {
+     "answer": "4-Amino-3-hydroxybutanoic acid",
+     "tier": "off",
+     "aliases": [
+      "GABOB",
+      "4-amino-3-hydroxybutyric acid",
+      "beta-hydroxy-GABA"
+     ]
+    },
+    {
+     "answer": "Cysteamine",
+     "tier": "low",
+     "aliases": [
+      "2-mercaptoethylamine",
+      "mercaptamine",
+      "2-aminoethanethiol"
+     ]
+    },
+    {
+     "answer": "Kynuramine",
+     "tier": "off",
+     "aliases": [
+      "kynurenamine"
+     ]
+    },
+    {
+     "answer": "N-Carbamoylputrescine",
+     "tier": "low",
+     "aliases": [
+      "carbamoylputrescine"
+     ]
+    }
+   ],
+   "reject": [
+    "thiamine",
+    "histidine",
+    "glutamine",
+    "methylamine",
+    "melamine",
+    "dopamide",
+    "D-alanine",
+    "meta-tyrosine",
+    "m-tyrosine",
+    "allysine",
+    "cystamine"
+   ]
+  },
+  {
+   "id": "amino-acids-16",
+   "text": "Name a nonstandard or modified amino acid found free in the human body, not just in proteins, acid group intact",
+   "difficulty": "medium",
+   "family": "noncanonical-human",
+   "note": "D-serine, made by the enzyme serine racemase, is a natural co-agonist of NMDA receptors in the brain.",
+   "sources": [
+    "Wikipedia: Non-proteinogenic amino acids, https://en.wikipedia.org/wiki/Non-proteinogenic_amino_acids",
+    "Wikipedia: Serine racemase, https://en.wikipedia.org/wiki/Serine_racemase",
+    "General knowledge: human amino acid metabolism and protein modifications, taught in first-year biochemistry",
+    "General knowledge: N-acyl amino acids, collagen and elastin crosslinks, and glycation products measured in human blood and urine",
+    "PubChem cross-references to Human Metabolome Database records, https://pubchem.ncbi.nlm.nih.gov/"
+   ],
+   "answers": [
+    {
+     "answer": "Ornithine",
+     "tier": "well",
+     "aliases": [
+      "Orn",
+      "L-ornithine"
+     ]
+    },
+    {
+     "answer": "Selenocysteine",
+     "tier": "well",
+     "aliases": [
+      "Sec",
+      "U",
+      "L-selenocysteine",
+      "SeCys"
+     ]
+    },
+    {
+     "answer": "Citrulline",
+     "tier": "high",
+     "aliases": [
+      "Cit",
+      "L-citrulline"
+     ]
+    },
+    {
+     "answer": "GABA",
+     "tier": "high",
+     "aliases": [
+      "gamma-aminobutyric acid",
+      "gamma-aminobutyrate",
+      "4-aminobutanoic acid",
+      "4-aminobutyric acid",
+      "4-aminobutyrate"
+     ]
+    },
+    {
+     "answer": "Hydroxyproline",
+     "tier": "high",
+     "aliases": [
+      "Hyp",
+      "4-hydroxyproline",
+      "trans-4-hydroxyproline"
+     ]
+    },
+    {
+     "answer": "Homocysteine",
+     "tier": "high",
+     "aliases": [
+      "Hcy",
+      "L-homocysteine"
+     ]
+    },
+    {
+     "answer": "Taurine",
+     "tier": "high",
+     "aliases": [
+      "2-aminoethanesulfonic acid"
+     ]
+    },
+    {
+     "answer": "L-DOPA",
+     "tier": "high",
+     "aliases": [
+      "dopa",
+      "levodopa",
+      "dihydroxyphenylalanine",
+      "L-3,4-dihydroxyphenylalanine"
+     ]
+    },
+    {
+     "answer": "Beta-alanine",
+     "tier": "mid",
+     "aliases": [
+      "b-alanine",
+      "3-aminopropanoic acid"
+     ]
+    },
+    {
+     "answer": "D-serine",
+     "tier": "mid",
+     "aliases": [
+      "D-Ser"
+     ]
+    },
+    {
+     "answer": "Phosphoserine",
+     "tier": "mid",
+     "aliases": [
+      "pSer",
+      "pS",
+      "O-phosphoserine",
+      "SEP"
+     ]
+    },
+    {
+     "answer": "Phosphotyrosine",
+     "tier": "mid",
+     "aliases": [
+      "pTyr",
+      "pY",
+      "O-phosphotyrosine"
+     ]
+    },
+    {
+     "answer": "Phosphothreonine",
+     "tier": "mid",
+     "aliases": [
+      "pThr",
+      "pT",
+      "O-phosphothreonine"
+     ]
+    },
+    {
+     "answer": "Thyroxine",
+     "tier": "mid",
+     "aliases": [
+      "T4",
+      "levothyroxine",
+      "tetraiodothyronine",
+      "thyroid hormone"
+     ]
+    },
+    {
+     "answer": "Cystine",
+     "tier": "mid",
+     "aliases": [
+      "L-cystine"
+     ]
+    },
+    {
+     "answer": "Creatine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Hydroxylysine",
+     "tier": "mid",
+     "aliases": [
+      "Hyl",
+      "5-hydroxylysine"
+     ]
+    },
+    {
+     "answer": "Selenomethionine",
+     "tier": "mid",
+     "aliases": [
+      "SeMet",
+      "MSE"
+     ]
+    },
+    {
+     "answer": "5-Hydroxytryptophan",
+     "tier": "mid",
+     "aliases": [
+      "5-HTP",
+      "hydroxytryptophan"
+     ]
+    },
+    {
+     "answer": "S-Adenosylmethionine",
+     "tier": "mid",
+     "aliases": [
+      "SAM",
+      "SAMe",
+      "AdoMet",
+      "S-adenosyl methionine"
+     ]
+    },
+    {
+     "answer": "Gamma-carboxyglutamate",
+     "tier": "mid",
+     "aliases": [
+      "gamma-carboxyglutamic acid",
+      "Gla",
+      "carboxyglutamate",
+      "carboxyglutamic acid"
+     ]
+    },
+    {
+     "answer": "Methyllysine",
+     "tier": "mid",
+     "aliases": [
+      "monomethyllysine",
+      "N-methyllysine",
+      "Kme1"
+     ]
+    },
+    {
+     "answer": "Acetyllysine",
+     "tier": "mid",
+     "aliases": [
+      "N-acetyllysine",
+      "N6-acetyllysine",
+      "Kac"
+     ]
+    },
+    {
+     "answer": "Triiodothyronine",
+     "tier": "low",
+     "aliases": [
+      "T3",
+      "liothyronine"
+     ]
+    },
+    {
+     "answer": "Sarcosine",
+     "tier": "low",
+     "aliases": [
+      "N-methylglycine"
+     ]
+    },
+    {
+     "answer": "Cystathionine",
+     "tier": "low",
+     "aliases": [
+      "L-cystathionine"
+     ]
+    },
+    {
+     "answer": "D-aspartate",
+     "tier": "low",
+     "aliases": [
+      "D-aspartic acid",
+      "D-Asp"
+     ]
+    },
+    {
+     "answer": "Argininosuccinate",
+     "tier": "low",
+     "aliases": [
+      "arginosuccinate",
+      "argininosuccinic acid"
+     ]
+    },
+    {
+     "answer": "Aminolevulinic acid",
+     "tier": "low",
+     "aliases": [
+      "5-aminolevulinic acid",
+      "5-ALA",
+      "delta-aminolevulinic acid",
+      "aminolevulinate"
+     ]
+    },
+    {
+     "answer": "Kynurenine",
+     "tier": "low",
+     "aliases": [
+      "L-kynurenine"
+     ]
+    },
+    {
+     "answer": "S-Adenosylhomocysteine",
+     "tier": "low",
+     "aliases": [
+      "SAH",
+      "AdoHcy"
+     ]
+    },
+    {
+     "answer": "Betaine",
+     "tier": "low",
+     "aliases": [
+      "trimethylglycine",
+      "glycine betaine",
+      "TMG"
+     ]
+    },
+    {
+     "answer": "Carnitine",
+     "tier": "low",
+     "aliases": [
+      "L-carnitine"
+     ]
+    },
+    {
+     "answer": "Asymmetric dimethylarginine",
+     "tier": "low",
+     "aliases": [
+      "ADMA",
+      "dimethylarginine"
+     ]
+    },
+    {
+     "answer": "Symmetric dimethylarginine",
+     "tier": "low",
+     "aliases": [
+      "SDMA"
+     ]
+    },
+    {
+     "answer": "3-Methylhistidine",
+     "tier": "low",
+     "aliases": [
+      "methylhistidine",
+      "N-methylhistidine"
+     ]
+    },
+    {
+     "answer": "Pyroglutamic acid",
+     "tier": "low",
+     "aliases": [
+      "pyroglutamate",
+      "5-oxoproline",
+      "pGlu",
+      "oxoproline"
+     ]
+    },
+    {
+     "answer": "Desmosine",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Homoarginine",
+     "tier": "low"
+    },
+    {
+     "answer": "N-acetylaspartate",
+     "tier": "low",
+     "aliases": [
+      "NAA",
+      "N-acetylaspartic acid"
+     ]
+    },
+    {
+     "answer": "Formylmethionine",
+     "tier": "low",
+     "aliases": [
+      "fMet",
+      "N-formylmethionine"
+     ]
+    },
+    {
+     "answer": "Methionine sulfoxide",
+     "tier": "low",
+     "aliases": [
+      "MetO"
+     ]
+    },
+    {
+     "answer": "Cysteine sulfinic acid",
+     "tier": "low",
+     "aliases": [
+      "cysteinesulfinic acid",
+      "cysteine sulfinate"
+     ]
+    },
+    {
+     "answer": "Cysteic acid",
+     "tier": "low",
+     "aliases": [
+      "cysteate",
+      "cysteine sulfonic acid"
+     ]
+    },
+    {
+     "answer": "N-acetylglutamate",
+     "tier": "low",
+     "aliases": [
+      "NAG",
+      "N-acetylglutamic acid"
+     ]
+    },
+    {
+     "answer": "D-alanine",
+     "tier": "low",
+     "aliases": [
+      "D-Ala"
+     ]
+    },
+    {
+     "answer": "Hypusine",
+     "tier": "off",
+     "aliases": []
+    },
+    {
+     "answer": "Saccharopine",
+     "tier": "off"
+    },
+    {
+     "answer": "Dimethylglycine",
+     "tier": "low",
+     "aliases": [
+      "DMG",
+      "N,N-dimethylglycine"
+     ]
+    },
+    {
+     "answer": "Pipecolic acid",
+     "tier": "off",
+     "aliases": [
+      "pipecolate",
+      "L-pipecolic acid",
+      "homoproline"
+     ]
+    },
+    {
+     "answer": "Aminoadipic acid",
+     "tier": "off",
+     "aliases": [
+      "2-aminoadipic acid",
+      "alpha-aminoadipic acid",
+      "aminoadipate"
+     ]
+    },
+    {
+     "answer": "Alpha-aminobutyric acid",
+     "tier": "low",
+     "aliases": [
+      "2-aminobutyric acid",
+      "AABA",
+      "Abu",
+      "homoalanine",
+      "2-aminobutyrate"
+     ]
+    },
+    {
+     "answer": "Beta-aminoisobutyric acid",
+     "tier": "off",
+     "aliases": [
+      "BAIBA",
+      "3-aminoisobutyric acid",
+      "beta-aminoisobutyrate",
+      "3-aminoisobutyrate",
+      "aminoisobutyric acid",
+      "aminoisobutyrate"
+     ]
+    },
+    {
+     "answer": "Monoiodotyrosine",
+     "tier": "low",
+     "aliases": [
+      "MIT",
+      "iodotyrosine",
+      "3-iodotyrosine"
+     ]
+    },
+    {
+     "answer": "Diiodotyrosine",
+     "tier": "low",
+     "aliases": [
+      "DIT",
+      "3,5-diiodotyrosine"
+     ]
+    },
+    {
+     "answer": "Diiodothyronine",
+     "tier": "off",
+     "aliases": [
+      "T2",
+      "3,5-diiodothyronine"
+     ]
+    },
+    {
+     "answer": "3-Hydroxykynurenine",
+     "tier": "off",
+     "aliases": [
+      "hydroxykynurenine",
+      "3-HK"
+     ]
+    },
+    {
+     "answer": "Hypotaurine",
+     "tier": "off"
+    },
+    {
+     "answer": "Alloisoleucine",
+     "tier": "off",
+     "aliases": [
+      "allo-isoleucine",
+      "L-alloisoleucine"
+     ]
+    },
+    {
+     "answer": "Homocitrulline",
+     "tier": "off",
+     "aliases": [
+      "carbamoyllysine",
+      "N6-carbamoyllysine",
+      "carbamylated lysine"
+     ]
+    },
+    {
+     "answer": "Allysine",
+     "tier": "off"
+    },
+    {
+     "answer": "Sulfotyrosine",
+     "tier": "low",
+     "aliases": [
+      "tyrosine sulfate"
+     ]
+    },
+    {
+     "answer": "Nitrotyrosine",
+     "tier": "low",
+     "aliases": [
+      "3-nitrotyrosine"
+     ]
+    },
+    {
+     "answer": "Lanthionine",
+     "tier": "off"
+    },
+    {
+     "answer": "S-nitrosocysteine",
+     "tier": "off"
+    },
+    {
+     "answer": "Dehydroalanine",
+     "tier": "off",
+     "aliases": [
+      "Dha"
+     ]
+    },
+    {
+     "answer": "Guanidinoacetic acid",
+     "tier": "off",
+     "aliases": [
+      "guanidinoacetate",
+      "glycocyamine"
+     ]
+    },
+    {
+     "answer": "3-Hydroxyproline",
+     "tier": "low",
+     "aliases": [
+      "trans-3-hydroxyproline"
+     ]
+    },
+    {
+     "answer": "Reverse T3",
+     "tier": "low",
+     "aliases": [
+      "rT3",
+      "reverse triiodothyronine"
+     ]
+    },
+    {
+     "answer": "1-Methylhistidine",
+     "tier": "low",
+     "aliases": [
+      "1-MH"
+     ]
+    },
+    {
+     "answer": "Isodesmosine",
+     "tier": "off"
+    },
+    {
+     "answer": "Deoxyhypusine",
+     "tier": "off"
+    },
+    {
+     "answer": "Monomethylarginine",
+     "tier": "low",
+     "aliases": [
+      "NMMA",
+      "L-NMMA",
+      "methylarginine"
+     ]
+    },
+    {
+     "answer": "Dimethyllysine",
+     "tier": "low",
+     "aliases": [
+      "Kme2"
+     ]
+    },
+    {
+     "answer": "Trimethyllysine",
+     "tier": "low",
+     "aliases": [
+      "Kme3",
+      "TML"
+     ]
+    },
+    {
+     "answer": "N-Acetylcysteine",
+     "tier": "mid",
+     "aliases": [
+      "NAC",
+      "acetylcysteine"
+     ]
+    },
+    {
+     "answer": "Homocystine",
+     "tier": "low",
+     "aliases": [
+      "L-homocystine"
+     ]
+    },
+    {
+     "answer": "S-Sulfocysteine",
+     "tier": "low",
+     "aliases": [
+      "sulfocysteine"
+     ]
+    },
+    {
+     "answer": "Phosphocreatine",
+     "tier": "low",
+     "aliases": [
+      "creatine phosphate"
+     ]
+    },
+    {
+     "answer": "Hippuric acid",
+     "tier": "low",
+     "aliases": [
+      "hippurate",
+      "benzoylglycine"
+     ]
+    },
+    {
+     "answer": "Phenylacetylglutamine",
+     "tier": "low",
+     "aliases": [
+      "PAGln",
+      "phenylacetyl-L-glutamine"
+     ]
+    },
+    {
+     "answer": "Ergothioneine",
+     "tier": "low",
+     "aliases": [
+      "L-ergothioneine"
+     ]
+    },
+    {
+     "answer": "Carboxymethyllysine",
+     "tier": "low",
+     "aliases": [
+      "CML",
+      "N6-carboxymethyllysine"
+     ]
+    },
+    {
+     "answer": "Pyridinoline",
+     "tier": "low"
+    },
+    {
+     "answer": "Deoxypyridinoline",
+     "tier": "off"
+    },
+    {
+     "answer": "Pentosidine",
+     "tier": "off"
+    },
+    {
+     "answer": "Dityrosine",
+     "tier": "low",
+     "aliases": [
+      "di-tyrosine",
+      "bityrosine"
+     ]
+    },
+    {
+     "answer": "Chlorotyrosine",
+     "tier": "low",
+     "aliases": [
+      "3-chlorotyrosine"
+     ]
+    },
+    {
+     "answer": "3-O-Methyldopa",
+     "tier": "low",
+     "aliases": [
+      "3-OMD",
+      "O-methyldopa"
+     ]
+    },
+    {
+     "answer": "Glutamate semialdehyde",
+     "tier": "low",
+     "aliases": [
+      "glutamic semialdehyde",
+      "glutamate-5-semialdehyde"
+     ]
+    },
+    {
+     "answer": "S-Methylcysteine",
+     "tier": "low",
+     "aliases": [
+      "methylcysteine"
+     ]
+    },
+    {
+     "answer": "C-Mannosyltryptophan",
+     "tier": "off",
+     "aliases": [
+      "mannosyltryptophan",
+      "mannosylated tryptophan"
+     ]
+    },
+    {
+     "answer": "Thyronine",
+     "tier": "off",
+     "aliases": [
+      "T0"
+     ]
+    },
+    {
+     "answer": "S-Glutathionylcysteine",
+     "tier": "off",
+     "aliases": [
+      "cysteine-glutathione disulfide",
+      "glutathionylcysteine"
+     ]
+    },
+    {
+     "answer": "Cysteine persulfide",
+     "tier": "low",
+     "aliases": [
+      "thiocysteine"
+     ]
+    },
+    {
+     "answer": "Biocytin",
+     "tier": "low",
+     "aliases": [
+      "biotinyllysine",
+      "biotinylated lysine"
+     ]
+    },
+    {
+     "answer": "N-Acetylmethionine",
+     "tier": "low",
+     "aliases": [
+      "acetylmethionine"
+     ]
+    },
+    {
+     "answer": "N-Acetylserine",
+     "tier": "low",
+     "aliases": [
+      "acetylserine"
+     ]
+    },
+    {
+     "answer": "N-Acetylalanine",
+     "tier": "low",
+     "aliases": [
+      "acetylalanine"
+     ]
+    },
+    {
+     "answer": "N-Acetylglycine",
+     "tier": "low",
+     "aliases": [
+      "acetylglycine",
+      "aceturic acid"
+     ]
+    },
+    {
+     "answer": "N-Acetylglutamine",
+     "tier": "low",
+     "aliases": [
+      "acetylglutamine"
+     ]
+    },
+    {
+     "answer": "N-Acetyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "acetyltyrosine"
+     ]
+    },
+    {
+     "answer": "N-Acetylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "acetylphenylalanine"
+     ]
+    },
+    {
+     "answer": "N-Acetyltryptophan",
+     "tier": "low",
+     "aliases": [
+      "acetyltryptophan"
+     ]
+    },
+    {
+     "answer": "N-Acetylleucine",
+     "tier": "low",
+     "aliases": [
+      "acetylleucine"
+     ]
+    },
+    {
+     "answer": "N-Acetylisoleucine",
+     "tier": "low",
+     "aliases": [
+      "acetylisoleucine"
+     ]
+    },
+    {
+     "answer": "N-Acetylvaline",
+     "tier": "low",
+     "aliases": [
+      "acetylvaline"
+     ]
+    },
+    {
+     "answer": "N-Acetylthreonine",
+     "tier": "low",
+     "aliases": [
+      "acetylthreonine"
+     ]
+    },
+    {
+     "answer": "N-Acetylproline",
+     "tier": "low",
+     "aliases": [
+      "acetylproline"
+     ]
+    },
+    {
+     "answer": "N-Acetylasparagine",
+     "tier": "low",
+     "aliases": [
+      "acetylasparagine"
+     ]
+    },
+    {
+     "answer": "N-Acetylarginine",
+     "tier": "low",
+     "aliases": [
+      "acetylarginine"
+     ]
+    },
+    {
+     "answer": "N-Acetylhistidine",
+     "tier": "low",
+     "aliases": [
+      "acetylhistidine"
+     ]
+    },
+    {
+     "answer": "Homoserine",
+     "tier": "low",
+     "aliases": [
+      "L-homoserine"
+     ]
+    },
+    {
+     "answer": "Norleucine",
+     "tier": "low",
+     "aliases": [
+      "L-norleucine"
+     ]
+    },
+    {
+     "answer": "Methionine sulfone",
+     "tier": "low"
+    },
+    {
+     "answer": "1-Pyrroline-5-carboxylate",
+     "tier": "low",
+     "aliases": [
+      "P5C",
+      "pyrroline-5-carboxylate",
+      "pyrroline-5-carboxylic acid"
+     ]
+    },
+    {
+     "answer": "Farnesylcysteine",
+     "tier": "low",
+     "aliases": [
+      "S-farnesylcysteine"
+     ]
+    },
+    {
+     "answer": "Formylkynurenine",
+     "tier": "low",
+     "aliases": [
+      "N-formylkynurenine"
+     ]
+    }
+   ],
+   "reject": [
+    "creatinine",
+    "pyrrolysine",
+    "canavanine",
+    "selenocystine",
+    "methylhistamine",
+    "serine",
+    "L-serine",
+    "cysteine",
+    "L-cysteine",
+    "L-lysine",
+    "aspartic acid",
+    "aspartate",
+    "L-aspartic acid",
+    "L-aspartate",
+    "Aldomet",
+    "eflornithine",
+    "D-thyroxine",
+    "p-hydroxyphenylalanine",
+    "lactyllysine"
+   ]
+  },
+  {
+   "id": "amino-acids-17",
+   "text": "Name a drug that is one amino acid with a free acid group and a free, methylated or acylated amine (no aminobenzoic acids)",
+   "difficulty": "medium",
+   "family": "amino-acid-drugs",
+   "note": "Gabapentin was designed to mimic GABA, yet it works by binding the alpha-2-delta subunit of voltage-gated calcium channels.",
+   "sources": [
+    "Wikipedia: Gabapentin, https://en.wikipedia.org/wiki/Gabapentin",
+    "Wikipedia: Captopril, https://en.wikipedia.org/wiki/Captopril",
+    "Wikipedia: Crisugabalin, https://en.wikipedia.org/wiki/Crisugabalin",
+    "Wikipedia: Cilastatin, https://en.wikipedia.org/wiki/Cilastatin",
+    "General knowledge: structures of the listed drugs, taught in medicinal chemistry",
+    "WHO ATC index, https://atcddd.fhi.no/atc_ddd_index/",
+    "Wikipedia: Aceglutamide, https://en.wikipedia.org/wiki/Aceglutamide",
+    "Wikipedia: Bucillamine, https://en.wikipedia.org/wiki/Bucillamine"
+   ],
+   "answers": [
+    {
+     "answer": "Levodopa",
+     "tier": "well",
+     "aliases": [
+      "L-DOPA",
+      "dopa",
+      "Inbrija"
+     ]
+    },
+    {
+     "answer": "Gabapentin",
+     "tier": "well",
+     "aliases": [
+      "Neurontin",
+      "Gralise"
+     ]
+    },
+    {
+     "answer": "Pregabalin",
+     "tier": "high",
+     "aliases": [
+      "Lyrica"
+     ]
+    },
+    {
+     "answer": "Baclofen",
+     "tier": "high",
+     "aliases": [
+      "Lioresal"
+     ]
+    },
+    {
+     "answer": "Levothyroxine",
+     "tier": "high",
+     "aliases": [
+      "Synthroid",
+      "thyroxine",
+      "T4",
+      "L-thyroxine",
+      "Levoxyl",
+      "Tirosint",
+      "Unithroid",
+      "Euthyrox"
+     ]
+    },
+    {
+     "answer": "Melphalan",
+     "tier": "high",
+     "aliases": [
+      "Alkeran",
+      "Evomela",
+      "L-PAM",
+      "phenylalanine mustard"
+     ]
+    },
+    {
+     "answer": "Acetylcysteine",
+     "tier": "high",
+     "aliases": [
+      "NAC",
+      "N-acetylcysteine",
+      "Mucomyst",
+      "Acetadote",
+      "N-acetyl-L-cysteine"
+     ]
+    },
+    {
+     "answer": "Methyldopa",
+     "tier": "mid",
+     "aliases": [
+      "Aldomet",
+      "alpha-methyldopa"
+     ]
+    },
+    {
+     "answer": "Carbidopa",
+     "tier": "mid",
+     "aliases": [
+      "Lodosyn"
+     ]
+    },
+    {
+     "answer": "Penicillamine",
+     "tier": "mid",
+     "aliases": [
+      "D-penicillamine",
+      "Cuprimine",
+      "Depen"
+     ]
+    },
+    {
+     "answer": "Vigabatrin",
+     "tier": "mid",
+     "aliases": [
+      "Sabril",
+      "gamma-vinyl-GABA",
+      "vinyl-GABA"
+     ]
+    },
+    {
+     "answer": "Tranexamic acid",
+     "tier": "mid",
+     "aliases": [
+      "TXA",
+      "Lysteda",
+      "Cyklokapron"
+     ]
+    },
+    {
+     "answer": "Aminolevulinic acid",
+     "tier": "mid",
+     "aliases": [
+      "5-ALA",
+      "5-aminolevulinic acid",
+      "Levulan",
+      "Gleolan",
+      "Ameluz"
+     ]
+    },
+    {
+     "answer": "Eflornithine",
+     "tier": "mid",
+     "aliases": [
+      "DFMO",
+      "Vaniqa",
+      "difluoromethylornithine",
+      "alpha-difluoromethylornithine",
+      "Iwilfin"
+     ]
+    },
+    {
+     "answer": "Liothyronine",
+     "tier": "mid",
+     "aliases": [
+      "T3",
+      "triiodothyronine",
+      "Cytomel"
+     ]
+    },
+    {
+     "answer": "Aminocaproic acid",
+     "tier": "mid",
+     "aliases": [
+      "epsilon-aminocaproic acid",
+      "Amicar",
+      "6-aminohexanoic acid",
+      "EACA"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "mid",
+     "aliases": [
+      "L-glutamine",
+      "Endari",
+      "Gln",
+      "NutreStore"
+     ]
+    },
+    {
+     "answer": "Droxidopa",
+     "tier": "low",
+     "aliases": [
+      "Northera",
+      "L-DOPS"
+     ]
+    },
+    {
+     "answer": "Levocarnitine",
+     "tier": "low",
+     "aliases": [
+      "carnitine",
+      "Carnitor",
+      "L-carnitine"
+     ]
+    },
+    {
+     "answer": "Phenibut",
+     "tier": "low",
+     "aliases": [
+      "beta-phenyl-GABA"
+     ]
+    },
+    {
+     "answer": "Carbocisteine",
+     "tier": "low",
+     "aliases": [
+      "carbocysteine",
+      "S-carboxymethylcysteine"
+     ]
+    },
+    {
+     "answer": "Metyrosine",
+     "tier": "low",
+     "aliases": [
+      "Demser",
+      "alpha-methyltyrosine",
+      "alpha-methyl-p-tyrosine",
+      "metirosine",
+      "AMPT"
+     ]
+    },
+    {
+     "answer": "Nateglinide",
+     "tier": "low",
+     "aliases": [
+      "Starlix"
+     ]
+    },
+    {
+     "answer": "GABA",
+     "tier": "low",
+     "aliases": [
+      "gamma-aminobutyric acid",
+      "Gammalon"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "low",
+     "aliases": [
+      "L-arginine",
+      "Arg",
+      "R-Gene"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "low",
+     "aliases": [
+      "Gly"
+     ]
+    },
+    {
+     "answer": "Betaine",
+     "tier": "low",
+     "aliases": [
+      "Cystadane",
+      "trimethylglycine"
+     ]
+    },
+    {
+     "answer": "Fluorodopa F-18",
+     "tier": "low",
+     "aliases": [
+      "fluorodopa",
+      "F-DOPA",
+      "18F-DOPA",
+      "FDOPA",
+      "6-fluoro-DOPA"
+     ]
+    },
+    {
+     "answer": "Fluciclovine F-18",
+     "tier": "low",
+     "aliases": [
+      "fluciclovine",
+      "Axumin",
+      "FACBC"
+     ]
+    },
+    {
+     "answer": "Taurine",
+     "tier": "low"
+    },
+    {
+     "answer": "Mirogabalin",
+     "tier": "low",
+     "aliases": [
+      "Tarlige"
+     ]
+    },
+    {
+     "answer": "Cysteine",
+     "tier": "low",
+     "aliases": [
+      "L-cysteine",
+      "Elcys",
+      "Cys"
+     ]
+    },
+    {
+     "answer": "Carglumic acid",
+     "tier": "off",
+     "aliases": [
+      "Carbaglu",
+      "N-carbamylglutamate",
+      "N-carbamoylglutamate",
+      "carglumate"
+     ]
+    },
+    {
+     "answer": "Cilastatin",
+     "tier": "off"
+    },
+    {
+     "answer": "Acamprosate",
+     "tier": "off",
+     "aliases": [
+      "Campral",
+      "N-acetylhomotaurine"
+     ]
+    },
+    {
+     "answer": "Tiopronin",
+     "tier": "off",
+     "aliases": [
+      "Thiola"
+     ]
+    },
+    {
+     "answer": "Fenclonine",
+     "tier": "off",
+     "aliases": [
+      "PCPA",
+      "p-chlorophenylalanine",
+      "para-chlorophenylalanine"
+     ]
+    },
+    {
+     "answer": "Selenomethionine Se-75",
+     "tier": "off",
+     "aliases": [
+      "selenomethionine"
+     ]
+    },
+    {
+     "answer": "5-HTP",
+     "tier": "low",
+     "aliases": [
+      "oxitriptan",
+      "5-hydroxytryptophan"
+     ]
+    },
+    {
+     "answer": "Dextrothyroxine",
+     "tier": "off",
+     "aliases": [
+      "D-thyroxine"
+     ]
+    },
+    {
+     "answer": "Acetylleucine",
+     "tier": "off",
+     "aliases": [
+      "levacetylleucine",
+      "Aqneursa",
+      "N-acetyl-L-leucine",
+      "Tanganil"
+     ]
+    },
+    {
+     "answer": "Crisugabalin",
+     "tier": "off"
+    },
+    {
+     "answer": "Captopril",
+     "tier": "low",
+     "aliases": [
+      "Capoten"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "low",
+     "aliases": [
+      "L-methionine",
+      "Met",
+      "racemethionine",
+      "DL-methionine"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "low",
+     "aliases": [
+      "L-tryptophan",
+      "Trp",
+      "Tryp",
+      "Tryptan"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "low",
+     "aliases": [
+      "L-lysine",
+      "Lys"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "low",
+     "aliases": [
+      "Glu",
+      "glutamate",
+      "glutamic acid hydrochloride"
+     ]
+    },
+    {
+     "answer": "Ademetionine",
+     "tier": "low",
+     "aliases": [
+      "SAMe",
+      "SAM",
+      "AdoMet",
+      "S-adenosylmethionine"
+     ]
+    },
+    {
+     "answer": "Acetylcarnitine",
+     "tier": "low",
+     "aliases": [
+      "acetyl-L-carnitine",
+      "ALCAR"
+     ]
+    },
+    {
+     "answer": "Valsartan",
+     "tier": "low",
+     "aliases": [
+      "Diovan"
+     ]
+    },
+    {
+     "answer": "Lifitegrast",
+     "tier": "off",
+     "aliases": [
+      "Xiidra"
+     ]
+    },
+    {
+     "answer": "Bucillamine",
+     "tier": "off",
+     "aliases": [
+      "Rimatil"
+     ]
+    },
+    {
+     "answer": "Stepronin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pivagabine",
+     "tier": "off",
+     "aliases": [
+      "N-pivaloyl-GABA"
+     ]
+    },
+    {
+     "answer": "Oxaceprol",
+     "tier": "low",
+     "aliases": [
+      "N-acetylhydroxyproline"
+     ]
+    },
+    {
+     "answer": "Fosinopril",
+     "tier": "low",
+     "aliases": [
+      "Monopril"
+     ]
+    },
+    {
+     "answer": "Aceglutamide",
+     "tier": "off",
+     "aliases": [
+      "acetylglutamine",
+      "N-acetylglutamine"
+     ]
+    },
+    {
+     "answer": "Boronophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "borofalan",
+      "BPA",
+      "4-boronophenylalanine",
+      "Steboronine"
+     ]
+    },
+    {
+     "answer": "Fluoroethyltyrosine F-18",
+     "tier": "low",
+     "aliases": [
+      "FET",
+      "fluoroethyltyrosine",
+      "18F-FET",
+      "FET-PET",
+      "Pixclara"
+     ]
+    },
+    {
+     "answer": "DON",
+     "tier": "low",
+     "aliases": [
+      "6-diazo-5-oxo-L-norleucine",
+      "6-diazo-5-oxonorleucine"
+     ]
+    },
+    {
+     "answer": "Azaserine",
+     "tier": "low",
+     "aliases": [
+      "O-diazoacetylserine"
+     ]
+    },
+    {
+     "answer": "Buthionine sulfoximine",
+     "tier": "low",
+     "aliases": [
+      "BSO"
+     ]
+    },
+    {
+     "answer": "Tilarginine",
+     "tier": "low",
+     "aliases": [
+      "L-NMMA",
+      "NG-monomethyl-L-arginine",
+      "methylarginine"
+     ]
+    },
+    {
+     "answer": "Homotaurine",
+     "tier": "low",
+     "aliases": [
+      "tramiprosate",
+      "Alzhemed"
+     ]
+    },
+    {
+     "answer": "Gabapentin enacarbil",
+     "tier": "low",
+     "aliases": [
+      "Horizant",
+      "XP13512"
+     ]
+    },
+    {
+     "answer": "Arbaclofen",
+     "tier": "low",
+     "aliases": [
+      "R-baclofen"
+     ]
+    },
+    {
+     "answer": "Acivicin",
+     "tier": "off"
+    },
+    {
+     "answer": "Alanosine",
+     "tier": "off",
+     "aliases": [
+      "L-alanosine"
+     ]
+    },
+    {
+     "answer": "Proglumide",
+     "tier": "low"
+    },
+    {
+     "answer": "Nanvuranlat",
+     "tier": "low",
+     "aliases": [
+      "JPH203",
+      "KYT-0353"
+     ]
+    },
+    {
+     "answer": "Eglumegad",
+     "tier": "low",
+     "aliases": [
+      "LY354740",
+      "eglumetad"
+     ]
+    },
+    {
+     "answer": "Zofenopril",
+     "tier": "off"
+    },
+    {
+     "answer": "Methotrexate",
+     "tier": "low",
+     "aliases": [
+      "MTX",
+      "amethopterin",
+      "Trexall"
+     ]
+    },
+    {
+     "answer": "Pemetrexed",
+     "tier": "low",
+     "aliases": [
+      "Alimta"
+     ]
+    },
+    {
+     "answer": "Folic acid",
+     "tier": "low",
+     "aliases": [
+      "folate",
+      "vitamin B9"
+     ]
+    },
+    {
+     "answer": "Leucovorin",
+     "tier": "low",
+     "aliases": [
+      "folinic acid",
+      "levoleucovorin"
+     ]
+    },
+    {
+     "answer": "Pralatrexate",
+     "tier": "off",
+     "aliases": [
+      "Folotyn"
+     ]
+    },
+    {
+     "answer": "Raltitrexed",
+     "tier": "off",
+     "aliases": [
+      "Tomudex"
+     ]
+    },
+    {
+     "answer": "Thiorphan",
+     "tier": "low"
+    },
+    {
+     "answer": "Sacubitrilat",
+     "tier": "low",
+     "aliases": [
+      "LBQ657"
+     ]
+    },
+    {
+     "answer": "Rebamipide",
+     "tier": "off",
+     "aliases": [
+      "Mucosta"
+     ]
+    }
+   ],
+   "reject": [
+    "penicillin",
+    "carbamazepine",
+    "cystine",
+    "L-cystine",
+    "thyronine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "dimethylglycine",
+    "diiodothyronine",
+    "trimethyllysine",
+    "cyclosporine"
+   ]
+  },
+  {
+   "id": "amino-acids-18",
+   "text": "Name an inherited human disorder of amino acid metabolism or transport",
+   "difficulty": "medium",
+   "family": "amino-acid-disorders",
+   "note": "Robert Guthrie's bacterial test for phenylalanine in dried blood spots launched mass newborn screening in the early 1960s.",
+   "sources": [
+    "IMD Scotland condition list based on the SSIEM classification, https://www.ims.scot.nhs.uk/wp-content/uploads/2016-14-12-IMD-CAS-Condition-List-final-2015.pdf",
+    "ICD-10-CM codes E70-E72, https://clinicaltables.nlm.nih.gov/",
+    "Wikipedia template: Amino acid metabolic pathology, https://en.wikipedia.org/wiki/Template:Amino_acid_metabolic_pathology",
+    "Wikipedia: Robert Guthrie (microbiologist), https://en.wikipedia.org/wiki/Robert_Guthrie_(microbiologist)",
+    "General knowledge: rarer inborn errors of GABA, cobalamin and branched-chain amino acid metabolism"
+   ],
+   "answers": [
+    {
+     "answer": "Phenylketonuria",
+     "tier": "well",
+     "aliases": [
+      "PKU",
+      "phenylalanine hydroxylase deficiency",
+      "PAH deficiency",
+      "hyperphenylalaninemia"
+     ]
+    },
+    {
+     "answer": "Maple syrup urine disease",
+     "tier": "well",
+     "aliases": [
+      "MSUD",
+      "maple syrup disease",
+      "branched-chain ketoaciduria",
+      "BCKDH deficiency",
+      "BCKD deficiency",
+      "branched-chain ketoacid dehydrogenase deficiency",
+      "branched-chain alpha-keto acid dehydrogenase deficiency",
+      "maple syrup",
+      "DLD deficiency",
+      "dihydrolipoamide dehydrogenase deficiency",
+      "E3 deficiency"
+     ]
+    },
+    {
+     "answer": "Homocystinuria",
+     "tier": "high",
+     "aliases": [
+      "CBS deficiency",
+      "cystathionine beta-synthase deficiency",
+      "homocysteinuria",
+      "classical homocystinuria"
+     ]
+    },
+    {
+     "answer": "Alkaptonuria",
+     "tier": "high",
+     "aliases": [
+      "black urine disease",
+      "AKU",
+      "homogentisate oxidase deficiency"
+     ]
+    },
+    {
+     "answer": "Albinism",
+     "tier": "high",
+     "aliases": [
+      "oculocutaneous albinism",
+      "OCA",
+      "OCA1",
+      "OCA2",
+      "ocular albinism",
+      "Hermansky-Pudlak syndrome",
+      "Hermansky-Pudlak",
+      "albino"
+     ]
+    },
+    {
+     "answer": "Tyrosinemia",
+     "tier": "high",
+     "aliases": [
+      "tyrosinaemia",
+      "hereditary tyrosinemia",
+      "tyrosinemia type I",
+      "tyrosinemia type II",
+      "tyrosinemia type III",
+      "Richner-Hanhart syndrome",
+      "tyrosinemia type 1",
+      "tyrosinemia type 2",
+      "tyrosinemia type 3",
+      "fumarylacetoacetase deficiency",
+      "FAH deficiency",
+      "tyrosine aminotransferase deficiency",
+      "TAT deficiency",
+      "HPD deficiency"
+     ]
+    },
+    {
+     "answer": "Cystinuria",
+     "tier": "high"
+    },
+    {
+     "answer": "Hartnup disease",
+     "tier": "mid",
+     "aliases": [
+      "Hartnup disorder",
+      "Hartnup"
+     ]
+    },
+    {
+     "answer": "OTC deficiency",
+     "tier": "mid",
+     "aliases": [
+      "ornithine transcarbamylase deficiency",
+      "ornithine carbamoyltransferase deficiency",
+      "urea cycle disorder",
+      "urea cycle defect",
+      "OTC",
+      "UCD"
+     ]
+    },
+    {
+     "answer": "Citrullinemia",
+     "tier": "mid",
+     "aliases": [
+      "citrullinuria",
+      "citrullinaemia",
+      "argininosuccinate synthetase deficiency",
+      "ASS1 deficiency",
+      "citrin deficiency",
+      "citrullinemia type 1",
+      "citrullinemia type 2",
+      "citrullinemia type I",
+      "citrullinemia type II"
+     ]
+    },
+    {
+     "answer": "Methylmalonic acidemia",
+     "tier": "mid",
+     "aliases": [
+      "MMA",
+      "methylmalonic aciduria",
+      "methylmalonic acidaemia"
+     ]
+    },
+    {
+     "answer": "Propionic acidemia",
+     "tier": "mid",
+     "aliases": [
+      "propionic acidaemia",
+      "propionyl-CoA carboxylase deficiency",
+      "propionic aciduria"
+     ]
+    },
+    {
+     "answer": "Isovaleric acidemia",
+     "tier": "mid",
+     "aliases": [
+      "isovaleric acidaemia",
+      "IVA",
+      "sweaty feet syndrome",
+      "isovaleric aciduria"
+     ]
+    },
+    {
+     "answer": "Cystinosis",
+     "tier": "mid",
+     "aliases": [
+      "nephropathic cystinosis"
+     ]
+    },
+    {
+     "answer": "Nonketotic hyperglycinemia",
+     "tier": "mid",
+     "aliases": [
+      "NKH",
+      "glycine encephalopathy",
+      "hyperglycinemia"
+     ]
+    },
+    {
+     "answer": "Argininosuccinic aciduria",
+     "tier": "low",
+     "aliases": [
+      "argininosuccinate lyase deficiency",
+      "ASL deficiency",
+      "argininosuccinic acidemia"
+     ]
+    },
+    {
+     "answer": "Arginase deficiency",
+     "tier": "low",
+     "aliases": [
+      "argininemia",
+      "hyperargininemia",
+      "arginase 1 deficiency"
+     ]
+    },
+    {
+     "answer": "CPS1 deficiency",
+     "tier": "low",
+     "aliases": [
+      "carbamoyl phosphate synthetase I deficiency",
+      "carbamoyl phosphate synthetase deficiency"
+     ]
+    },
+    {
+     "answer": "Glutaric acidemia type I",
+     "tier": "low",
+     "aliases": [
+      "glutaric aciduria",
+      "GA1",
+      "glutaric acidemia",
+      "glutaryl-CoA dehydrogenase deficiency",
+      "glutaric aciduria type 1",
+      "glutaric aciduria type I",
+      "glutaric acidemia type 1",
+      "GA-I"
+     ]
+    },
+    {
+     "answer": "Histidinemia",
+     "tier": "low",
+     "aliases": [
+      "histidinuria",
+      "histidinaemia"
+     ]
+    },
+    {
+     "answer": "Gyrate atrophy",
+     "tier": "low",
+     "aliases": [
+      "gyrate atrophy of the choroid and retina",
+      "ornithine aminotransferase deficiency",
+      "OAT deficiency",
+      "hyperornithinemia",
+      "ornithinemia"
+     ]
+    },
+    {
+     "answer": "Hyperprolinemia",
+     "tier": "low",
+     "aliases": [
+      "prolinemia",
+      "hyperprolinaemia",
+      "hyperprolinemia type 1",
+      "hyperprolinemia type 2",
+      "hyperprolinemia type I",
+      "hyperprolinemia type II"
+     ]
+    },
+    {
+     "answer": "Canavan disease",
+     "tier": "low",
+     "aliases": [
+      "aspartoacylase deficiency"
+     ]
+    },
+    {
+     "answer": "BH4 deficiency",
+     "tier": "low",
+     "aliases": [
+      "tetrahydrobiopterin deficiency",
+      "Segawa disease",
+      "Segawa syndrome",
+      "dopa-responsive dystonia",
+      "GTP cyclohydrolase deficiency",
+      "GCH1 deficiency",
+      "PTPS deficiency",
+      "DHPR deficiency",
+      "sepiapterin reductase deficiency",
+      "SPR deficiency"
+     ]
+    },
+    {
+     "answer": "AADC deficiency",
+     "tier": "low",
+     "aliases": [
+      "aromatic L-amino acid decarboxylase deficiency"
+     ]
+    },
+    {
+     "answer": "Lysinuric protein intolerance",
+     "tier": "low",
+     "aliases": [
+      "LPI"
+     ]
+    },
+    {
+     "answer": "Hypermethioninemia",
+     "tier": "low",
+     "aliases": [
+      "MAT deficiency",
+      "MAT I/III deficiency"
+     ]
+    },
+    {
+     "answer": "HHH syndrome",
+     "tier": "low",
+     "aliases": [
+      "hyperornithinemia-hyperammonemia-homocitrullinuria",
+      "ORNT1 deficiency"
+     ]
+    },
+    {
+     "answer": "NAGS deficiency",
+     "tier": "low",
+     "aliases": [
+      "N-acetylglutamate synthase deficiency"
+     ]
+    },
+    {
+     "answer": "Prolidase deficiency",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulfite oxidase deficiency",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Serine deficiency",
+     "tier": "low",
+     "aliases": [
+      "PHGDH deficiency",
+      "3-phosphoglycerate dehydrogenase deficiency",
+      "Neu-Laxova syndrome",
+      "Neu-Laxova",
+      "PSAT1 deficiency",
+      "PSPH deficiency",
+      "phosphoserine aminotransferase deficiency",
+      "phosphoserine phosphatase deficiency",
+      "serine biosynthesis disorder"
+     ]
+    },
+    {
+     "answer": "Hyperlysinemia",
+     "tier": "low",
+     "aliases": [
+      "saccharopinuria",
+      "hyperlysinemia type I",
+      "hyperlysinemia type II",
+      "AASS deficiency"
+     ]
+    },
+    {
+     "answer": "Primary hyperoxaluria",
+     "tier": "low",
+     "aliases": [
+      "primary hyperoxaluria type 1"
+     ]
+    },
+    {
+     "answer": "Cystathioninuria",
+     "tier": "off",
+     "aliases": [
+      "cystathionine gamma-lyase deficiency"
+     ]
+    },
+    {
+     "answer": "Sarcosinemia",
+     "tier": "off",
+     "aliases": [
+      "sarcosine dehydrogenase deficiency"
+     ]
+    },
+    {
+     "answer": "Iminoglycinuria",
+     "tier": "low"
+    },
+    {
+     "answer": "Hawkinsinuria",
+     "tier": "off"
+    },
+    {
+     "answer": "HMG-CoA lyase deficiency",
+     "tier": "off",
+     "aliases": [
+      "HMGCL deficiency",
+      "3-hydroxy-3-methylglutaryl-CoA lyase deficiency"
+     ]
+    },
+    {
+     "answer": "Beta-ketothiolase deficiency",
+     "tier": "off",
+     "aliases": [
+      "ketothiolase deficiency"
+     ]
+    },
+    {
+     "answer": "SSADH deficiency",
+     "tier": "off",
+     "aliases": [
+      "succinic semialdehyde dehydrogenase deficiency"
+     ]
+    },
+    {
+     "answer": "Asparagine synthetase deficiency",
+     "tier": "off"
+    },
+    {
+     "answer": "3-MCC deficiency",
+     "tier": "off",
+     "aliases": [
+      "3-methylcrotonyl-CoA carboxylase deficiency",
+      "methylcrotonylglycinuria",
+      "MCC deficiency"
+     ]
+    },
+    {
+     "answer": "Pyridoxine-dependent epilepsy",
+     "tier": "off",
+     "aliases": [
+      "ALDH7A1 deficiency"
+     ]
+    },
+    {
+     "answer": "Dicarboxylic aminoaciduria",
+     "tier": "off"
+    },
+    {
+     "answer": "Tyrosine hydroxylase deficiency",
+     "tier": "off",
+     "aliases": [
+      "TH deficiency",
+      "autosomal recessive Segawa syndrome",
+      "recessive Segawa syndrome"
+     ]
+    },
+    {
+     "answer": "Glutathione synthetase deficiency",
+     "tier": "low",
+     "aliases": [
+      "GSS deficiency"
+     ]
+    },
+    {
+     "answer": "5-Oxoprolinuria",
+     "tier": "low",
+     "aliases": [
+      "oxoprolinuria",
+      "pyroglutamic aciduria",
+      "oxoprolinase deficiency",
+      "pyroglutamic acidemia"
+     ]
+    },
+    {
+     "answer": "Glutathionuria",
+     "tier": "off",
+     "aliases": [
+      "GGT deficiency",
+      "gamma-glutamyl transpeptidase deficiency"
+     ]
+    },
+    {
+     "answer": "Hyperinsulinism-hyperammonemia syndrome",
+     "tier": "low",
+     "aliases": [
+      "hyperinsulinism hyperammonemia",
+      "HIHA syndrome",
+      "GLUD1 hyperinsulinism",
+      "HI/HA syndrome"
+     ]
+    },
+    {
+     "answer": "Glutamine synthetase deficiency",
+     "tier": "low",
+     "aliases": [
+      "congenital glutamine deficiency",
+      "glutamine deficiency",
+      "GLUL deficiency"
+     ]
+    },
+    {
+     "answer": "2-Methylbutyryl-CoA dehydrogenase deficiency",
+     "tier": "low",
+     "aliases": [
+      "SBCAD deficiency",
+      "2-methylbutyric aciduria",
+      "short/branched-chain acyl-CoA dehydrogenase deficiency"
+     ]
+    },
+    {
+     "answer": "Isobutyryl-CoA dehydrogenase deficiency",
+     "tier": "low",
+     "aliases": [
+      "isobutyric aciduria",
+      "IBD deficiency"
+     ]
+    },
+    {
+     "answer": "HIBCH deficiency",
+     "tier": "off",
+     "aliases": [
+      "methacrylic aciduria",
+      "3-hydroxyisobutyryl-CoA hydrolase deficiency"
+     ]
+    },
+    {
+     "answer": "3-Methylglutaconic aciduria",
+     "tier": "low",
+     "aliases": [
+      "methylglutaconic aciduria",
+      "AUH deficiency",
+      "3-methylglutaconic aciduria type I"
+     ]
+    },
+    {
+     "answer": "HSD10 deficiency",
+     "tier": "off",
+     "aliases": [
+      "HSD10 disease"
+     ]
+    },
+    {
+     "answer": "Aminoacylase 1 deficiency",
+     "tier": "low",
+     "aliases": [
+      "ACY1 deficiency"
+     ]
+    },
+    {
+     "answer": "Hypervalinemia",
+     "tier": "low",
+     "aliases": [
+      "BCAT2 deficiency",
+      "branched-chain aminotransferase deficiency",
+      "valinemia"
+     ]
+    },
+    {
+     "answer": "SAHH deficiency",
+     "tier": "low",
+     "aliases": [
+      "S-adenosylhomocysteine hydrolase deficiency",
+      "AHCY deficiency"
+     ]
+    },
+    {
+     "answer": "GNMT deficiency",
+     "tier": "low",
+     "aliases": [
+      "glycine N-methyltransferase deficiency"
+     ]
+    },
+    {
+     "answer": "Methionine synthase deficiency",
+     "tier": "low",
+     "aliases": [
+      "cblG",
+      "cblG deficiency",
+      "MTR deficiency",
+      "methylcobalamin deficiency"
+     ]
+    },
+    {
+     "answer": "Urocanase deficiency",
+     "tier": "low",
+     "aliases": [
+      "urocanic aciduria"
+     ]
+    },
+    {
+     "answer": "Formiminotransferase deficiency",
+     "tier": "off",
+     "aliases": [
+      "glutamate formiminotransferase deficiency",
+      "FIGLU-uria",
+      "formiminoglutamic aciduria"
+     ]
+    },
+    {
+     "answer": "Tryptophanemia",
+     "tier": "low",
+     "aliases": [
+      "hypertryptophanemia",
+      "tryptophanuria"
+     ]
+    },
+    {
+     "answer": "Kynureninase deficiency",
+     "tier": "low",
+     "aliases": [
+      "xanthurenic aciduria",
+      "hydroxykynureninuria",
+      "KYNU deficiency"
+     ]
+    },
+    {
+     "answer": "2-Aminoadipic aciduria",
+     "tier": "low",
+     "aliases": [
+      "alpha-aminoadipic aciduria",
+      "2-oxoadipic aciduria",
+      "2-ketoadipic aciduria",
+      "aminoadipic aciduria"
+     ]
+    },
+    {
+     "answer": "Carnosinemia",
+     "tier": "low",
+     "aliases": [
+      "carnosinase deficiency"
+     ]
+    },
+    {
+     "answer": "Homocarnosinosis",
+     "tier": "off"
+    },
+    {
+     "answer": "P5CS deficiency",
+     "tier": "low",
+     "aliases": [
+      "hypoprolinemia",
+      "pyrroline-5-carboxylate synthase deficiency",
+      "ALDH18A1 deficiency"
+     ]
+    },
+    {
+     "answer": "MTHFR deficiency",
+     "tier": "low",
+     "aliases": [
+      "methylenetetrahydrofolate reductase deficiency"
+     ]
+    },
+    {
+     "answer": "Lowe syndrome",
+     "tier": "low",
+     "aliases": [
+      "oculocerebrorenal syndrome",
+      "Lowe's syndrome",
+      "OCRL"
+     ]
+    },
+    {
+     "answer": "GABA transaminase deficiency",
+     "tier": "low",
+     "aliases": [
+      "ABAT deficiency",
+      "GABA-T deficiency",
+      "GABA aminotransferase deficiency"
+     ]
+    },
+    {
+     "answer": "BCKDK deficiency",
+     "tier": "low",
+     "aliases": [
+      "branched-chain ketoacid dehydrogenase kinase deficiency"
+     ]
+    },
+    {
+     "answer": "Blue diaper syndrome",
+     "tier": "low",
+     "aliases": [
+      "Drummond syndrome"
+     ]
+    },
+    {
+     "answer": "Hydroxyprolinemia",
+     "tier": "low",
+     "aliases": [
+      "hyperhydroxyprolinemia"
+     ]
+    },
+    {
+     "answer": "Cobalamin C deficiency",
+     "tier": "low",
+     "aliases": [
+      "cblC",
+      "cblC deficiency",
+      "cobalamin C disease",
+      "methylmalonic acidemia with homocystinuria"
+     ]
+    },
+    {
+     "answer": "Fanconi syndrome",
+     "tier": "low",
+     "aliases": [
+      "Fanconi renotubular syndrome",
+      "de Toni-Debre-Fanconi syndrome"
+     ]
+    },
+    {
+     "answer": "3-Hydroxyisobutyric aciduria",
+     "tier": "low",
+     "aliases": [
+      "HIBADH deficiency"
+     ]
+    },
+    {
+     "answer": "Hyper-beta-alaninemia",
+     "tier": "low",
+     "aliases": [
+      "beta-alaninemia"
+     ]
+    },
+    {
+     "answer": "Oasthouse syndrome",
+     "tier": "low",
+     "aliases": [
+      "oasthouse urine disease",
+      "oasthouse disease",
+      "oasthouse",
+      "Smith-Strang disease",
+      "methionine malabsorption"
+     ]
+    }
+   ],
+   "reject": [
+    "cystic fibrosis",
+    "hyperglycemia",
+    "ethylmalonic aciduria",
+    "ethylmalonic acidemia",
+    "glutaric acidemia type II",
+    "glutaric aciduria type II",
+    "GAMT deficiency",
+    "PDH deficiency",
+    "SCAD deficiency",
+    "VLCAD deficiency",
+    "CPT1 deficiency",
+    "CPT2 deficiency",
+    "MAO-A deficiency",
+    "MAOA deficiency",
+    "AGAT deficiency",
+    "UMPS deficiency",
+    "ASM deficiency",
+    "COX deficiency",
+    "PFK deficiency",
+    "AMH deficiency",
+    "GH deficiency",
+    "MTP deficiency"
+   ]
+  },
+  {
+   "id": "amino-acids-19",
+   "text": "Name one of the 20 standard amino acids with a negative score on the Kyte-Doolittle hydropathy scale",
+   "difficulty": "medium",
+   "family": "amino-acid-hydropathy",
+   "note": "Averaged over 19 residues, a Kyte-Doolittle score above about 1.6 flags a likely membrane-spanning helix.",
+   "sources": [
+    "Kyte & Doolittle, J Mol Biol 1982, values at Expasy ProtScale, https://web.expasy.org/protscale/pscale/Hphob.Doolittle.html",
+    "Expasy ProtScale documentation, https://web.expasy.org/protscale/protscale-doc.html"
+   ],
+   "answers": [
+    {
+     "answer": "Arginine",
+     "tier": "well",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "well",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Aspartic acid",
+     "tier": "high",
+     "aliases": [
+      "Asp",
+      "D",
+      "Aspartate",
+      "L-aspartic acid",
+      "L-aspartate",
+      "aspartic"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "high",
+     "aliases": [
+      "Glu",
+      "E",
+      "Glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "high",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "mid",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "mid",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "mid",
+     "aliases": [
+      "His",
+      "H",
+      "L-histidine"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "mid",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "low",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "low",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "off",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "off",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    }
+   ],
+   "reject": [
+    "aspartame",
+    "D-aspartic acid",
+    "D-aspartate",
+    "glutarate",
+    "glutaric acid",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "allysine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-20",
+   "text": "Name an amino acid whose one-letter code is also an IUPAC ambiguity code for DNA bases, like R for purine",
+   "difficulty": "medium",
+   "family": "amino-acid-letter-codes",
+   "note": "Only one IUPAC ambiguity letter is not also the code of a standard amino acid: B, which means any base except A.",
+   "sources": [
+    "NC-IUB, Nomenclature for incompletely specified bases in nucleic acid sequences, 1984, https://iubmb.qmul.ac.uk/misc/naseq.html",
+    "IUPAC-IUB nomenclature and symbolism for amino acids and peptides, https://iupac.qmul.ac.uk/AminoAcid/"
+   ],
+   "answers": [
+    {
+     "answer": "Arginine",
+     "tier": "well",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "well",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "high",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "high",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "mid",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "mid",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "low",
+     "aliases": [
+      "Met",
+      "M",
+      "L-methionine"
+     ]
+    },
+    {
+     "answer": "Aspartic acid",
+     "tier": "low",
+     "aliases": [
+      "Asp",
+      "D",
+      "Aspartate",
+      "L-aspartic acid",
+      "L-aspartate",
+      "aspartic"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "off",
+     "aliases": [
+      "His",
+      "H",
+      "L-histidine"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "off",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    }
+   ],
+   "reject": [
+    "ethionine",
+    "aspartame",
+    "D-aspartic acid",
+    "D-aspartate",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "allysine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-21",
+   "text": "Name a peptide drug approved anywhere by the end of 2025, or a peptide antibiotic, that contains a D-amino acid",
+   "difficulty": "medium",
+   "family": "d-amino-acids",
+   "note": "Ribosomes build with L-amino acids; bacteria slip in D-residues with epimerases, and drug designers add them to block proteases.",
+   "sources": [
+    "PubChem names and stereochemical structures of the listed peptides, https://pubchem.ncbi.nlm.nih.gov/",
+    "Wikipedia: Tyrothricin, https://en.wikipedia.org/wiki/Tyrothricin",
+    "General knowledge: D-residues of vancomycin-type glycopeptides, polymyxins and actinomycin",
+    "FDA, accelerated approval of Forzinity (elamipretide), September 2025, https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome",
+    "Wikipedia: Plitidepsin, https://en.wikipedia.org/wiki/Plitidepsin",
+    "Wikipedia: Deslorelin, https://en.wikipedia.org/wiki/Deslorelin",
+    "Lacticin 3147 contains D-alanine (abstract), https://pubmed.ncbi.nlm.nih.gov/10608807/"
+   ],
+   "answers": [
+    {
+     "answer": "Vancomycin",
+     "tier": "well",
+     "aliases": [
+      "Vancocin",
+      "vanco"
+     ]
+    },
+    {
+     "answer": "Daptomycin",
+     "tier": "high",
+     "aliases": [
+      "Cubicin",
+      "dapto"
+     ]
+    },
+    {
+     "answer": "Octreotide",
+     "tier": "high",
+     "aliases": [
+      "Sandostatin",
+      "Mycapssa"
+     ]
+    },
+    {
+     "answer": "Leuprolide",
+     "tier": "high",
+     "aliases": [
+      "leuprorelin",
+      "Lupron",
+      "Eligard"
+     ]
+    },
+    {
+     "answer": "Cyclosporine",
+     "tier": "high",
+     "aliases": [
+      "ciclosporin",
+      "cyclosporin",
+      "cyclosporin A",
+      "cyclosporine A",
+      "CsA",
+      "Neoral",
+      "Sandimmune"
+     ]
+    },
+    {
+     "answer": "Gramicidin",
+     "tier": "high",
+     "aliases": [
+      "gramicidin A",
+      "gramicidin D"
+     ]
+    },
+    {
+     "answer": "Desmopressin",
+     "tier": "high",
+     "aliases": [
+      "DDAVP",
+      "dDAVP",
+      "Minirin",
+      "Nocdurna",
+      "Stimate"
+     ]
+    },
+    {
+     "answer": "Bacitracin",
+     "tier": "high",
+     "aliases": [
+      "bacitracin A"
+     ]
+    },
+    {
+     "answer": "Colistin",
+     "tier": "mid",
+     "aliases": [
+      "polymyxin E",
+      "colistimethate"
+     ]
+    },
+    {
+     "answer": "Polymyxin B",
+     "tier": "mid",
+     "aliases": [
+      "polymyxin",
+      "Polymyxins"
+     ]
+    },
+    {
+     "answer": "Goserelin",
+     "tier": "mid",
+     "aliases": [
+      "Zoladex"
+     ]
+    },
+    {
+     "answer": "Dactinomycin",
+     "tier": "mid",
+     "aliases": [
+      "actinomycin D",
+      "actinomycin",
+      "Cosmegen"
+     ]
+    },
+    {
+     "answer": "Lanreotide",
+     "tier": "mid",
+     "aliases": [
+      "Somatuline"
+     ]
+    },
+    {
+     "answer": "Degarelix",
+     "tier": "mid",
+     "aliases": [
+      "Firmagon"
+     ]
+    },
+    {
+     "answer": "Triptorelin",
+     "tier": "mid",
+     "aliases": [
+      "Trelstar",
+      "Decapeptyl"
+     ]
+    },
+    {
+     "answer": "Bivalirudin",
+     "tier": "mid",
+     "aliases": [
+      "Angiomax"
+     ]
+    },
+    {
+     "answer": "Teicoplanin",
+     "tier": "mid",
+     "aliases": [
+      "Targocid"
+     ]
+    },
+    {
+     "answer": "Icatibant",
+     "tier": "mid",
+     "aliases": [
+      "Firazyr"
+     ]
+    },
+    {
+     "answer": "Teixobactin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Romidepsin",
+     "tier": "mid",
+     "aliases": [
+      "Istodax",
+      "FK228"
+     ]
+    },
+    {
+     "answer": "Bremelanotide",
+     "tier": "mid",
+     "aliases": [
+      "Vyleesi",
+      "PT-141"
+     ]
+    },
+    {
+     "answer": "Dotatate",
+     "tier": "mid",
+     "aliases": [
+      "Lutathera",
+      "lutetium dotatate",
+      "gallium dotatate",
+      "Netspot",
+      "Detectnet",
+      "Lu-177 dotatate",
+      "DOTA-TATE",
+      "octreotate",
+      "copper dotatate",
+      "Cu-64 dotatate"
+     ]
+    },
+    {
+     "answer": "Cetrorelix",
+     "tier": "low",
+     "aliases": [
+      "Cetrotide"
+     ]
+    },
+    {
+     "answer": "Ganirelix",
+     "tier": "low",
+     "aliases": [
+      "Orgalutran",
+      "Antagon"
+     ]
+    },
+    {
+     "answer": "Dalbavancin",
+     "tier": "low",
+     "aliases": [
+      "Dalvance"
+     ]
+    },
+    {
+     "answer": "Oritavancin",
+     "tier": "low",
+     "aliases": [
+      "Orbactiv"
+     ]
+    },
+    {
+     "answer": "Telavancin",
+     "tier": "low",
+     "aliases": [
+      "Vibativ"
+     ]
+    },
+    {
+     "answer": "Setmelanotide",
+     "tier": "low",
+     "aliases": [
+      "Imcivree"
+     ]
+    },
+    {
+     "answer": "Difelikefalin",
+     "tier": "low",
+     "aliases": [
+      "Korsuva"
+     ]
+    },
+    {
+     "answer": "Etelcalcetide",
+     "tier": "low",
+     "aliases": [
+      "Parsabiv"
+     ]
+    },
+    {
+     "answer": "Afamelanotide",
+     "tier": "low",
+     "aliases": [
+      "Scenesse"
+     ]
+    },
+    {
+     "answer": "Pasireotide",
+     "tier": "low",
+     "aliases": [
+      "Signifor"
+     ]
+    },
+    {
+     "answer": "Nafarelin",
+     "tier": "low",
+     "aliases": [
+      "Synarel"
+     ]
+    },
+    {
+     "answer": "Buserelin",
+     "tier": "low",
+     "aliases": [
+      "Suprefact"
+     ]
+    },
+    {
+     "answer": "Histrelin",
+     "tier": "low",
+     "aliases": [
+      "Supprelin",
+      "Vantas"
+     ]
+    },
+    {
+     "answer": "Voclosporin",
+     "tier": "low",
+     "aliases": [
+      "Lupkynis"
+     ]
+    },
+    {
+     "answer": "Atosiban",
+     "tier": "low",
+     "aliases": [
+      "Tractocile"
+     ]
+    },
+    {
+     "answer": "Tyrocidine",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Edotreotide",
+     "tier": "low",
+     "aliases": [
+      "dotatoc",
+      "DOTA-TOC"
+     ]
+    },
+    {
+     "answer": "Quinupristin",
+     "tier": "low",
+     "aliases": [
+      "Synercid",
+      "quinupristin/dalfopristin"
+     ]
+    },
+    {
+     "answer": "Valinomycin",
+     "tier": "low"
+    },
+    {
+     "answer": "Elamipretide",
+     "tier": "off",
+     "aliases": [
+      "Forzinity",
+      "SS-31"
+     ]
+    },
+    {
+     "answer": "Abarelix",
+     "tier": "low",
+     "aliases": [
+      "Plenaxis"
+     ]
+    },
+    {
+     "answer": "Motixafortide",
+     "tier": "off",
+     "aliases": [
+      "Aphexda"
+     ]
+    },
+    {
+     "answer": "Deslorelin",
+     "tier": "low",
+     "aliases": [
+      "Suprelorin"
+     ]
+    },
+    {
+     "answer": "Macimorelin",
+     "tier": "off",
+     "aliases": [
+      "Macrilen"
+     ]
+    },
+    {
+     "answer": "Plitidepsin",
+     "tier": "off",
+     "aliases": [
+      "Aplidin"
+     ]
+    },
+    {
+     "answer": "Vapreotide",
+     "tier": "off",
+     "aliases": [
+      "Sanvar",
+      "RC-160",
+      "Octastatin"
+     ]
+    },
+    {
+     "answer": "Depreotide",
+     "tier": "off",
+     "aliases": [
+      "NeoTect"
+     ]
+    },
+    {
+     "answer": "Ramoplanin",
+     "tier": "off"
+    },
+    {
+     "answer": "Murepavadin",
+     "tier": "off"
+    },
+    {
+     "answer": "Pralmorelin",
+     "tier": "off",
+     "aliases": [
+      "GHRP-2"
+     ]
+    },
+    {
+     "answer": "Surfactin",
+     "tier": "off"
+    },
+    {
+     "answer": "Echinomycin",
+     "tier": "off",
+     "aliases": [
+      "quinomycin A"
+     ]
+    },
+    {
+     "answer": "Lugdunin",
+     "tier": "off"
+    },
+    {
+     "answer": "Gramicidin S",
+     "tier": "low",
+     "aliases": [
+      "gramicidin soviet"
+     ]
+    },
+    {
+     "answer": "Tyrothricin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pristinamycin",
+     "tier": "low",
+     "aliases": [
+      "pristinamycin IA",
+      "Pyostacine"
+     ]
+    },
+    {
+     "answer": "Virginiamycin",
+     "tier": "low",
+     "aliases": [
+      "virginiamycin S1",
+      "virginiamycin S"
+     ]
+    },
+    {
+     "answer": "Ristocetin",
+     "tier": "low",
+     "aliases": [
+      "ristomycin",
+      "ristocetin A"
+     ]
+    },
+    {
+     "answer": "Avoparcin",
+     "tier": "low"
+    },
+    {
+     "answer": "Iturin",
+     "tier": "low",
+     "aliases": [
+      "iturin A"
+     ]
+    },
+    {
+     "answer": "Fengycin",
+     "tier": "low",
+     "aliases": [
+      "plipastatin"
+     ]
+    },
+    {
+     "answer": "Mycosubtilin",
+     "tier": "off"
+    },
+    {
+     "answer": "Lysobactin",
+     "tier": "off",
+     "aliases": [
+      "katanosin B"
+     ]
+    },
+    {
+     "answer": "Friulimicin",
+     "tier": "off",
+     "aliases": [
+      "friulimicin B"
+     ]
+    },
+    {
+     "answer": "Clovibactin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cefilavancin",
+     "tier": "low"
+    },
+    {
+     "answer": "Mannopeptimycin",
+     "tier": "off"
+    },
+    {
+     "answer": "Surotomycin",
+     "tier": "low",
+     "aliases": [
+      "CB-183,315"
+     ]
+    },
+    {
+     "answer": "Lecirelin",
+     "tier": "low",
+     "aliases": [
+      "Dalmarelin"
+     ]
+    },
+    {
+     "answer": "Pentetreotide",
+     "tier": "low",
+     "aliases": [
+      "Octreoscan",
+      "indium pentetreotide",
+      "In-111 pentetreotide"
+     ]
+    },
+    {
+     "answer": "Syringomycin",
+     "tier": "off",
+     "aliases": [
+      "syringomycin E"
+     ]
+    },
+    {
+     "answer": "Amphomycin",
+     "tier": "off"
+    },
+    {
+     "answer": "Malacidin",
+     "tier": "low",
+     "aliases": [
+      "malacidin A"
+     ]
+    },
+    {
+     "answer": "Tridecaptin",
+     "tier": "low",
+     "aliases": [
+      "tridecaptin A1"
+     ]
+    },
+    {
+     "answer": "Lacticin 3147",
+     "tier": "low",
+     "aliases": [
+      "lacticin"
+     ]
+    }
+   ],
+   "reject": [
+    "vasopressin",
+    "lypressin",
+    "felypressin",
+    "terlipressin",
+    "somatostatin",
+    "gonadorelin"
+   ]
+  },
+  {
+   "id": "amino-acids-22",
+   "text": "Name an amino acid that is phenylalanine with one extra group at the para position of its ring",
+   "difficulty": "hard",
+   "family": "para-phenylalanines",
+   "note": "When phenylalanine hydroxylase adds its para OH, the displaced hydrogen hops to the next carbon, a move called the NIH shift.",
+   "sources": [
+    "Wikipedia: NIH shift, https://en.wikipedia.org/wiki/NIH_shift",
+    "General knowledge: 4-substituted phenylalanines used in genetic code expansion and peptide synthesis"
+   ],
+   "answers": [
+    {
+     "answer": "Tyrosine",
+     "tier": "well",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine",
+      "4-hydroxyphenylalanine",
+      "p-hydroxyphenylalanine",
+      "para-tyrosine",
+      "p-tyrosine",
+      "hydroxyphenylalanine"
+     ]
+    },
+    {
+     "answer": "p-Azidophenylalanine",
+     "tier": "high",
+     "aliases": [
+      "azidophenylalanine",
+      "4-azidophenylalanine",
+      "pAzF",
+      "AzF",
+      "para-azidophenylalanine",
+      "p-azido-L-phenylalanine",
+      "4-azido-L-phenylalanine",
+      "azF",
+      "p-Azido-Phe",
+      "4-Azido-Phe",
+      "Azido-Phe",
+      "4-AzF"
+     ]
+    },
+    {
+     "answer": "p-Benzoylphenylalanine",
+     "tier": "high",
+     "aliases": [
+      "benzoylphenylalanine",
+      "4-benzoylphenylalanine",
+      "pBpa",
+      "pBpF",
+      "p-benzoyl-L-phenylalanine",
+      "para-benzoylphenylalanine",
+      "benzophenone alanine",
+      "Phe(Bz)",
+      "p-Benzoyl-Phe",
+      "4-Benzoyl-Phe",
+      "Benzoyl-Phe",
+      "BzF"
+     ]
+    },
+    {
+     "answer": "p-Acetylphenylalanine",
+     "tier": "high",
+     "aliases": [
+      "acetylphenylalanine",
+      "4-acetylphenylalanine",
+      "pAcF",
+      "AcF",
+      "para-acetylphenylalanine",
+      "p-acetyl-L-phenylalanine",
+      "p-Acetyl-Phe",
+      "4-Acetyl-Phe",
+      "Acetyl-Phe"
+     ]
+    },
+    {
+     "answer": "Phosphotyrosine",
+     "tier": "high",
+     "aliases": [
+      "pTyr",
+      "pY",
+      "O-phosphotyrosine",
+      "phosphotyrosine"
+     ]
+    },
+    {
+     "answer": "p-Fluorophenylalanine",
+     "tier": "high",
+     "aliases": [
+      "fluorophenylalanine",
+      "4-fluorophenylalanine",
+      "para-fluorophenylalanine",
+      "pFF",
+      "4-F-Phe",
+      "p-fluoro-L-phenylalanine",
+      "p-Fluoro-Phe",
+      "4-Fluoro-Phe",
+      "Fluoro-Phe"
+     ]
+    },
+    {
+     "answer": "p-Iodophenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "iodophenylalanine",
+      "4-iodophenylalanine",
+      "para-iodophenylalanine",
+      "pIF",
+      "IodoF",
+      "p-Iodo-Phe",
+      "4-Iodo-Phe",
+      "Iodo-Phe",
+      "4-I-Phe",
+      "pIPhe"
+     ]
+    },
+    {
+     "answer": "p-Chlorophenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "chlorophenylalanine",
+      "4-chlorophenylalanine",
+      "fenclonine",
+      "PCPA",
+      "para-chlorophenylalanine",
+      "p-Chloro-Phe",
+      "4-Chloro-Phe",
+      "Chloro-Phe",
+      "4-Cl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Bromophenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "bromophenylalanine",
+      "4-bromophenylalanine",
+      "para-bromophenylalanine",
+      "p-Bromo-Phe",
+      "4-Bromo-Phe",
+      "Bromo-Phe",
+      "4-Br-Phe"
+     ]
+    },
+    {
+     "answer": "p-Nitrophenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "nitrophenylalanine",
+      "4-nitrophenylalanine",
+      "para-nitrophenylalanine",
+      "p-Nitro-Phe",
+      "4-Nitro-Phe",
+      "Nitro-Phe",
+      "4-NO2-Phe",
+      "NO2-Phe"
+     ]
+    },
+    {
+     "answer": "p-Cyanophenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "cyanophenylalanine",
+      "4-cyanophenylalanine",
+      "para-cyanophenylalanine",
+      "pCNF",
+      "p-Cyano-Phe",
+      "4-Cyano-Phe",
+      "Cyano-Phe",
+      "4-CN-Phe",
+      "CN-Phe"
+     ]
+    },
+    {
+     "answer": "O-Methyltyrosine",
+     "tier": "mid",
+     "aliases": [
+      "4-methoxyphenylalanine",
+      "p-methoxyphenylalanine",
+      "OMeY",
+      "methoxyphenylalanine",
+      "O-methyl-L-tyrosine",
+      "OMe-Tyr",
+      "Tyr(OMe)",
+      "Tyr(Me)"
+     ]
+    },
+    {
+     "answer": "p-Aminophenylalanine",
+     "tier": "mid",
+     "aliases": [
+      "aminophenylalanine",
+      "4-aminophenylalanine",
+      "pAF",
+      "para-aminophenylalanine",
+      "p-amino-L-phenylalanine",
+      "p-Amino-Phe",
+      "4-Amino-Phe",
+      "Amino-Phe"
+     ]
+    },
+    {
+     "answer": "Melphalan",
+     "tier": "mid",
+     "aliases": [
+      "Alkeran",
+      "phenylalanine mustard",
+      "L-PAM"
+     ]
+    },
+    {
+     "answer": "p-Boronophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "boronophenylalanine",
+      "4-boronophenylalanine",
+      "borylphenylalanine",
+      "para-boronophenylalanine",
+      "borofalan",
+      "p-Borono-Phe",
+      "4-Borono-Phe",
+      "Borono-Phe"
+     ]
+    },
+    {
+     "answer": "p-Propargyloxyphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "O-propargyltyrosine",
+      "propargyltyrosine",
+      "pPrF",
+      "pPaF",
+      "propargyloxyphenylalanine",
+      "O-propargyl-L-tyrosine",
+      "4-propargyloxyphenylalanine",
+      "PrF",
+      "Tyr(propargyl)",
+      "p-Propargyloxy-Phe",
+      "4-Propargyloxy-Phe",
+      "Propargyloxy-Phe"
+     ]
+    },
+    {
+     "answer": "p-Ethynylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "ethynylphenylalanine",
+      "4-ethynylphenylalanine",
+      "para-ethynylphenylalanine",
+      "p-Ethynyl-Phe",
+      "4-Ethynyl-Phe",
+      "Ethynyl-Phe"
+     ]
+    },
+    {
+     "answer": "Sulfotyrosine",
+     "tier": "low",
+     "aliases": [
+      "tyrosine sulfate",
+      "O-sulfotyrosine",
+      "sTyr",
+      "tyrosine O-sulfate"
+     ]
+    },
+    {
+     "answer": "p-Methylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "4-methylphenylalanine",
+      "para-methylphenylalanine",
+      "methylphenylalanine",
+      "p-Methyl-Phe",
+      "4-Methyl-Phe",
+      "Methyl-Phe"
+     ]
+    },
+    {
+     "answer": "Biphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "4-phenylphenylalanine",
+      "p-phenylphenylalanine",
+      "Bip",
+      "4,4'-biphenylalanine",
+      "BiPhe"
+     ]
+    },
+    {
+     "answer": "p-Trifluoromethylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "4-trifluoromethylphenylalanine",
+      "trifluoromethylphenylalanine",
+      "tfmF",
+      "4-(trifluoromethyl)phenylalanine",
+      "p-Trifluoromethyl-Phe",
+      "4-Trifluoromethyl-Phe",
+      "Trifluoromethyl-Phe",
+      "CF3-Phe",
+      "4-CF3-Phe"
+     ]
+    },
+    {
+     "answer": "p-Carboxyphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "4-carboxyphenylalanine",
+      "carboxyphenylalanine",
+      "p-Carboxy-Phe",
+      "4-Carboxy-Phe",
+      "Carboxy-Phe"
+     ]
+    },
+    {
+     "answer": "Fluorosulfate-L-tyrosine",
+     "tier": "low",
+     "aliases": [
+      "FSY",
+      "fluorosulfate tyrosine",
+      "fluorosulfotyrosine",
+      "tyrosine fluorosulfate"
+     ]
+    },
+    {
+     "answer": "O-Nitrobenzyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "ONBY",
+      "caged tyrosine",
+      "photocaged tyrosine",
+      "O-(2-nitrobenzyl)tyrosine",
+      "o-nitrobenzyl-O-tyrosine",
+      "nitrobenzyltyrosine"
+     ]
+    },
+    {
+     "answer": "O-Fluoroethyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "FET",
+      "O-(2-fluoroethyl)-L-tyrosine",
+      "fluoroethyltyrosine",
+      "18F-FET"
+     ]
+    },
+    {
+     "answer": "Phosphonomethylphenylalanine",
+     "tier": "off",
+     "aliases": [
+      "Pmp",
+      "4-phosphonomethylphenylalanine",
+      "p-phosphonomethylphenylalanine"
+     ]
+    },
+    {
+     "answer": "p-Carboxymethylphenylalanine",
+     "tier": "off",
+     "aliases": [
+      "4-carboxymethylphenylalanine",
+      "pCMF",
+      "carboxymethylphenylalanine",
+      "p-Carboxymethyl-Phe",
+      "4-Carboxymethyl-Phe",
+      "Carboxymethyl-Phe"
+     ]
+    },
+    {
+     "answer": "O-tert-Butyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "Tyr(tBu)",
+      "O-tert-butyl-L-tyrosine",
+      "tert-butyltyrosine"
+     ]
+    },
+    {
+     "answer": "p-tert-Butylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "4-tert-butylphenylalanine",
+      "tert-butylphenylalanine",
+      "tBu-Phe",
+      "Phe(tBu)",
+      "p-tert-Butyl-Phe",
+      "4-tert-Butyl-Phe",
+      "tert-Butyl-Phe"
+     ]
+    },
+    {
+     "answer": "O-Allyltyrosine",
+     "tier": "off",
+     "aliases": [
+      "allyltyrosine",
+      "O-allyl-L-tyrosine"
+     ]
+    },
+    {
+     "answer": "O-Benzyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "Tyr(Bzl)",
+      "benzyltyrosine"
+     ]
+    },
+    {
+     "answer": "p-Trifluoromethyldiazirinylphenylalanine",
+     "tier": "off",
+     "aliases": [
+      "TmdPhe",
+      "TDF",
+      "photo-phenylalanine",
+      "photo-Phe",
+      "TfmdPhe",
+      "diazirine phenylalanine",
+      "trifluoromethyl-diazirine phenylalanine",
+      "p-Trifluoromethyldiazirinyl-Phe",
+      "4-Trifluoromethyldiazirinyl-Phe",
+      "Trifluoromethyldiazirinyl-Phe"
+     ]
+    },
+    {
+     "answer": "Tetrazine phenylalanine",
+     "tier": "off",
+     "aliases": [
+      "tetrazinylphenylalanine",
+      "4-tetrazinylphenylalanine",
+      "Tet-F"
+     ]
+    },
+    {
+     "answer": "p-Aminomethylphenylalanine",
+     "tier": "off",
+     "aliases": [
+      "4-aminomethylphenylalanine",
+      "aminomethylphenylalanine",
+      "p-Aminomethyl-Phe",
+      "4-Aminomethyl-Phe",
+      "Aminomethyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Phenylazophenylalanine",
+     "tier": "off",
+     "aliases": [
+      "azobenzene phenylalanine",
+      "AzoPhe",
+      "4-phenylazophenylalanine",
+      "phenylazophenylalanine",
+      "AzoF",
+      "p-Phenylazo-Phe",
+      "4-Phenylazo-Phe",
+      "Phenylazo-Phe"
+     ]
+    },
+    {
+     "answer": "p-Mercaptophenylalanine",
+     "tier": "off",
+     "aliases": [
+      "4-mercaptophenylalanine",
+      "thiotyrosine",
+      "mercaptophenylalanine",
+      "p-Mercapto-Phe",
+      "4-Mercapto-Phe",
+      "Mercapto-Phe"
+     ]
+    },
+    {
+     "answer": "p-Isopropylphenylalanine",
+     "tier": "off",
+     "aliases": [
+      "4-isopropylphenylalanine",
+      "isopropylphenylalanine",
+      "p-Isopropyl-Phe",
+      "4-Isopropyl-Phe",
+      "Isopropyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Azidomethylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "azidomethylphenylalanine",
+      "4-azidomethylphenylalanine",
+      "pAMF",
+      "AzMF",
+      "p-Azidomethyl-Phe",
+      "4-Azidomethyl-Phe",
+      "Azidomethyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Formylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "formylphenylalanine",
+      "4-formylphenylalanine",
+      "p-Formyl-Phe",
+      "4-Formyl-Phe",
+      "Formyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Isothiocyanatophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "isothiocyanatophenylalanine",
+      "pNCS-Phe",
+      "pNCSF",
+      "p-Isothiocyanato-Phe",
+      "4-Isothiocyanato-Phe",
+      "Isothiocyanato-Phe"
+     ]
+    },
+    {
+     "answer": "p-Guanidinophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "guanidinophenylalanine",
+      "4-guanidinophenylalanine",
+      "p-Guanidino-Phe",
+      "4-Guanidino-Phe",
+      "Guanidino-Phe"
+     ]
+    },
+    {
+     "answer": "p-Sulfonomethylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "sulfonomethylphenylalanine",
+      "4-sulfomethylphenylalanine",
+      "sulfomethylphenylalanine",
+      "p-Sulfonomethyl-Phe",
+      "4-Sulfonomethyl-Phe",
+      "Sulfonomethyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Hydroxymethylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "hydroxymethylphenylalanine",
+      "4-hydroxymethylphenylalanine",
+      "p-Hydroxymethyl-Phe",
+      "4-Hydroxymethyl-Phe",
+      "Hydroxymethyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Vinylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "vinylphenylalanine",
+      "4-vinylphenylalanine",
+      "p-Vinyl-Phe",
+      "4-Vinyl-Phe",
+      "Vinyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Ethylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "ethylphenylalanine",
+      "4-ethylphenylalanine",
+      "p-Ethyl-Phe",
+      "4-Ethyl-Phe",
+      "Ethyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Acrylamidophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "acrylamidophenylalanine",
+      "AcrF",
+      "4-acrylamidophenylalanine",
+      "p-Acrylamido-Phe",
+      "4-Acrylamido-Phe",
+      "Acrylamido-Phe"
+     ]
+    },
+    {
+     "answer": "O-Ethyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "ethyltyrosine",
+      "4-ethoxyphenylalanine",
+      "O-ethyl-L-tyrosine"
+     ]
+    },
+    {
+     "answer": "O-Acetyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "O-acetyl-L-tyrosine"
+     ]
+    },
+    {
+     "answer": "O-Bromoethyltyrosine",
+     "tier": "off",
+     "aliases": [
+      "O-(2-bromoethyl)tyrosine",
+      "bromoethyltyrosine"
+     ]
+    },
+    {
+     "answer": "O-Phenyltyrosine",
+     "tier": "off",
+     "aliases": [
+      "4-phenoxyphenylalanine"
+     ]
+    },
+    {
+     "answer": "Thyronine",
+     "tier": "low",
+     "aliases": [
+      "4-(4-hydroxyphenoxy)phenylalanine"
+     ]
+    },
+    {
+     "answer": "F2Pmp",
+     "tier": "off",
+     "aliases": [
+      "difluorophosphonomethylphenylalanine",
+      "4-(phosphonodifluoromethyl)phenylalanine",
+      "phosphonodifluoromethylphenylalanine"
+     ]
+    },
+    {
+     "answer": "p-Sulfophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "sulfophenylalanine",
+      "4-sulfophenylalanine",
+      "p-Sulfo-Phe",
+      "4-Sulfo-Phe",
+      "Sulfo-Phe"
+     ]
+    },
+    {
+     "answer": "p-Phosphonophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "phosphonophenylalanine",
+      "4-phosphonophenylalanine",
+      "p-Phosphono-Phe",
+      "4-Phosphono-Phe",
+      "Phosphono-Phe"
+     ]
+    },
+    {
+     "answer": "p-Cyclohexylphenylalanine",
+     "tier": "low",
+     "aliases": [
+      "cyclohexylphenylalanine",
+      "4-cyclohexylphenylalanine",
+      "p-Cyclohexyl-Phe",
+      "4-Cyclohexyl-Phe",
+      "Cyclohexyl-Phe"
+     ]
+    },
+    {
+     "answer": "p-Hydrazinophenylalanine",
+     "tier": "low",
+     "aliases": [
+      "hydrazinophenylalanine",
+      "4-hydrazinophenylalanine",
+      "p-Hydrazino-Phe",
+      "4-Hydrazino-Phe",
+      "Hydrazino-Phe"
+     ]
+    },
+    {
+     "answer": "p-Pentafluorosulfanylphenylalanine",
+     "tier": "off",
+     "aliases": [
+      "SF5-Phe",
+      "pentafluorosulfanylphenylalanine",
+      "p-Pentafluorosulfanyl-Phe",
+      "4-Pentafluorosulfanyl-Phe",
+      "Pentafluorosulfanyl-Phe"
+     ]
+    },
+    {
+     "answer": "Glucosyltyrosine",
+     "tier": "low",
+     "aliases": [
+      "O-glucosyltyrosine",
+      "glucosylated tyrosine"
+     ]
+    },
+    {
+     "answer": "O-GlcNAc tyrosine",
+     "tier": "low",
+     "aliases": [
+      "GlcNAc tyrosine"
+     ]
+    }
+   ],
+   "reject": [
+    "phenylalanine",
+    "thyroxine",
+    "tyramine",
+    "m-fluorophenylalanine",
+    "L-phenylalanine",
+    "DL-phenylalanine",
+    "D-phenylalanine",
+    "dihydroxyphenylalanine",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "methyltyrosine",
+    "alpha-methyltyrosine",
+    "N-acetylphenylalanine",
+    "N-benzoylphenylalanine",
+    "N-methylphenylalanine",
+    "alpha-methylphenylalanine",
+    "m-iodophenylalanine",
+    "m-chlorophenylalanine",
+    "m-nitrophenylalanine",
+    "m-acetylphenylalanine",
+    "o-fluorophenylalanine",
+    "o-nitrotyrosine",
+    "m-azidophenylalanine",
+    "o-azidophenylalanine",
+    "m-bromophenylalanine",
+    "o-bromophenylalanine",
+    "m-cyanophenylalanine",
+    "o-cyanophenylalanine",
+    "m-aminophenylalanine",
+    "o-aminophenylalanine",
+    "m-methylphenylalanine",
+    "o-methylphenylalanine",
+    "m-boronophenylalanine",
+    "o-boronophenylalanine",
+    "o-nitrophenylalanine",
+    "o-iodophenylalanine",
+    "o-chlorophenylalanine",
+    "o-acetylphenylalanine",
+    "m-methoxyphenylalanine",
+    "o-methoxyphenylalanine",
+    "m-ethynylphenylalanine",
+    "o-ethynylphenylalanine",
+    "m-trifluoromethylphenylalanine",
+    "o-trifluoromethylphenylalanine",
+    "nitrosophenylalanine",
+    "p-nitrosophenylalanine",
+    "N-acetyltyrosine",
+    "acetyltyrosine",
+    "N-methyltyrosine",
+    "N-ethyltyrosine",
+    "N-formylphenylalanine",
+    "m-hydroxyphenylalanine",
+    "o-hydroxyphenylalanine",
+    "N-hydroxyphenylalanine",
+    "m-azido-Phe",
+    "o-azido-Phe",
+    "N-azido-Phe",
+    "N-azidophenylalanine",
+    "m-benzoyl-Phe",
+    "m-benzoylphenylalanine",
+    "o-benzoyl-Phe",
+    "o-benzoylphenylalanine",
+    "N-benzoyl-Phe",
+    "m-acetyl-Phe",
+    "o-acetyl-Phe",
+    "N-acetyl-Phe",
+    "m-fluoro-Phe",
+    "o-fluoro-Phe",
+    "N-fluoro-Phe",
+    "N-fluorophenylalanine",
+    "m-fphenylalanine",
+    "o-fphenylalanine",
+    "N-fphenylalanine",
+    "m-iodo-Phe",
+    "o-iodo-Phe",
+    "N-iodo-Phe",
+    "N-iodophenylalanine",
+    "m-iphenylalanine",
+    "o-iphenylalanine",
+    "N-iphenylalanine",
+    "m-chloro-Phe",
+    "o-chloro-Phe",
+    "N-chloro-Phe",
+    "N-chlorophenylalanine",
+    "meta-clphenylalanine",
+    "m-bromo-Phe",
+    "o-bromo-Phe",
+    "N-bromo-Phe",
+    "N-bromophenylalanine",
+    "m-brphenylalanine",
+    "o-brphenylalanine",
+    "N-brphenylalanine",
+    "m-nitro-Phe",
+    "o-nitro-Phe",
+    "N-nitro-Phe",
+    "N-nitrophenylalanine",
+    "m-no2-Phe",
+    "o-no2-Phe",
+    "N-no2-Phe",
+    "m-cyano-Phe",
+    "o-cyano-Phe",
+    "N-cyano-Phe",
+    "N-cyanophenylalanine",
+    "N-methoxyphenylalanine",
+    "m-amino-Phe",
+    "o-amino-Phe",
+    "N-amino-Phe",
+    "N-aminophenylalanine",
+    "m-borono-Phe",
+    "o-borono-Phe",
+    "N-borono-Phe",
+    "N-boronophenylalanine",
+    "m-borylphenylalanine",
+    "o-borylphenylalanine",
+    "N-borylphenylalanine",
+    "m-propargyloxy-Phe",
+    "m-propargyloxyphenylalanine",
+    "o-propargyloxy-Phe",
+    "o-propargyloxyphenylalanine",
+    "N-propargyloxy-Phe",
+    "N-propargyloxyphenylalanine",
+    "m-ethynyl-Phe",
+    "o-ethynyl-Phe",
+    "N-ethynyl-Phe",
+    "N-ethynylphenylalanine",
+    "m-methyl-Phe",
+    "o-methyl-Phe",
+    "N-methyl-Phe",
+    "m-biphenylalanine",
+    "o-biphenylalanine",
+    "N-biphenylalanine",
+    "m-phenylphenylalanine",
+    "o-phenylphenylalanine",
+    "N-phenylphenylalanine",
+    "m-trifluoromethyl-Phe",
+    "o-trifluoromethyl-Phe",
+    "N-trifluoromethyl-Phe",
+    "N-trifluoromethylphenylalanine",
+    "m-cf3-Phe",
+    "o-cf3-Phe",
+    "N-cf3-Phe",
+    "m-carboxy-Phe",
+    "m-carboxyphenylalanine",
+    "o-carboxy-Phe",
+    "o-carboxyphenylalanine",
+    "N-carboxy-Phe",
+    "N-carboxyphenylalanine",
+    "m-phosphonomethylphenylalanine",
+    "o-phosphonomethylphenylalanine",
+    "N-phosphonomethylphenylalanine",
+    "m-carboxymethyl-Phe",
+    "m-carboxymethylphenylalanine",
+    "o-carboxymethyl-Phe",
+    "o-carboxymethylphenylalanine",
+    "N-carboxymethyl-Phe",
+    "N-carboxymethylphenylalanine",
+    "m-tert-butyl-Phe",
+    "m-tert-butylphenylalanine",
+    "o-tert-butyl-Phe",
+    "o-tert-butylphenylalanine",
+    "N-tert-butyl-Phe",
+    "N-tert-butylphenylalanine",
+    "m-tbu-Phe",
+    "o-tbu-Phe",
+    "N-tbu-Phe",
+    "m-trifluoromethyldiazirinyl-Phe",
+    "m-trifluoromethyldiazirinylphenylalanine",
+    "o-trifluoromethyldiazirinyl-Phe",
+    "o-trifluoromethyldiazirinylphenylalanine",
+    "N-trifluoromethyldiazirinyl-Phe",
+    "N-trifluoromethyldiazirinylphenylalanine",
+    "m-photo-Phe",
+    "m-photophenylalanine",
+    "o-photo-Phe",
+    "o-photophenylalanine",
+    "N-photo-Phe",
+    "N-photophenylalanine",
+    "m-diazirine phenylalanine",
+    "o-diazirine phenylalanine",
+    "N-diazirine phenylalanine",
+    "m-trifluoromethyl-diazirine phenylalanine",
+    "o-trifluoromethyl-diazirine phenylalanine",
+    "N-trifluoromethyl-diazirine phenylalanine",
+    "m-tetrazine phenylalanine",
+    "o-tetrazine phenylalanine",
+    "N-tetrazine phenylalanine",
+    "m-tetrazinylphenylalanine",
+    "o-tetrazinylphenylalanine",
+    "N-tetrazinylphenylalanine",
+    "m-aminomethyl-Phe",
+    "m-aminomethylphenylalanine",
+    "o-aminomethyl-Phe",
+    "o-aminomethylphenylalanine",
+    "N-aminomethyl-Phe",
+    "N-aminomethylphenylalanine",
+    "m-phenylazo-Phe",
+    "m-phenylazophenylalanine",
+    "o-phenylazo-Phe",
+    "o-phenylazophenylalanine",
+    "N-phenylazo-Phe",
+    "N-phenylazophenylalanine",
+    "m-azobenzene phenylalanine",
+    "o-azobenzene phenylalanine",
+    "N-azobenzene phenylalanine",
+    "m-mercapto-Phe",
+    "m-mercaptophenylalanine",
+    "o-mercapto-Phe",
+    "o-mercaptophenylalanine",
+    "N-mercapto-Phe",
+    "N-mercaptophenylalanine",
+    "m-isopropyl-Phe",
+    "m-isopropylphenylalanine",
+    "o-isopropyl-Phe",
+    "o-isopropylphenylalanine",
+    "N-isopropyl-Phe",
+    "N-isopropylphenylalanine",
+    "m-azidomethyl-Phe",
+    "m-azidomethylphenylalanine",
+    "o-azidomethyl-Phe",
+    "o-azidomethylphenylalanine",
+    "N-azidomethyl-Phe",
+    "N-azidomethylphenylalanine",
+    "m-formyl-Phe",
+    "m-formylphenylalanine",
+    "o-formyl-Phe",
+    "o-formylphenylalanine",
+    "N-formyl-Phe",
+    "m-isothiocyanato-Phe",
+    "m-isothiocyanatophenylalanine",
+    "o-isothiocyanato-Phe",
+    "o-isothiocyanatophenylalanine",
+    "N-isothiocyanato-Phe",
+    "N-isothiocyanatophenylalanine",
+    "m-pncs-Phe",
+    "o-pncs-Phe",
+    "N-pncs-Phe",
+    "m-guanidino-Phe",
+    "m-guanidinophenylalanine",
+    "o-guanidino-Phe",
+    "o-guanidinophenylalanine",
+    "N-guanidino-Phe",
+    "N-guanidinophenylalanine",
+    "m-sulfonomethyl-Phe",
+    "m-sulfonomethylphenylalanine",
+    "o-sulfonomethyl-Phe",
+    "o-sulfonomethylphenylalanine",
+    "N-sulfonomethyl-Phe",
+    "N-sulfonomethylphenylalanine",
+    "m-sulfomethylphenylalanine",
+    "o-sulfomethylphenylalanine",
+    "N-sulfomethylphenylalanine",
+    "m-hydroxymethyl-Phe",
+    "m-hydroxymethylphenylalanine",
+    "o-hydroxymethyl-Phe",
+    "o-hydroxymethylphenylalanine",
+    "N-hydroxymethyl-Phe",
+    "N-hydroxymethylphenylalanine",
+    "m-vinyl-Phe",
+    "m-vinylphenylalanine",
+    "o-vinyl-Phe",
+    "o-vinylphenylalanine",
+    "N-vinyl-Phe",
+    "N-vinylphenylalanine",
+    "m-acrylamido-Phe",
+    "m-acrylamidophenylalanine",
+    "o-acrylamido-Phe",
+    "o-acrylamidophenylalanine",
+    "N-acrylamido-Phe",
+    "N-acrylamidophenylalanine",
+    "o-ethoxyphenylalanine",
+    "N-ethoxyphenylalanine",
+    "m-difluorophosphonomethylphenylalanine",
+    "o-difluorophosphonomethylphenylalanine",
+    "N-difluorophosphonomethylphenylalanine",
+    "m-phosphonodifluoromethylphenylalanine",
+    "o-phosphonodifluoromethylphenylalanine",
+    "N-phosphonodifluoromethylphenylalanine",
+    "m-sulfo-Phe",
+    "m-sulfophenylalanine",
+    "o-sulfo-Phe",
+    "o-sulfophenylalanine",
+    "N-sulfo-Phe",
+    "N-sulfophenylalanine",
+    "m-phosphono-Phe",
+    "m-phosphonophenylalanine",
+    "o-phosphono-Phe",
+    "o-phosphonophenylalanine",
+    "N-phosphono-Phe",
+    "N-phosphonophenylalanine",
+    "m-cyclohexyl-Phe",
+    "m-cyclohexylphenylalanine",
+    "o-cyclohexyl-Phe",
+    "o-cyclohexylphenylalanine",
+    "N-cyclohexyl-Phe",
+    "N-cyclohexylphenylalanine",
+    "m-hydrazino-Phe",
+    "m-hydrazinophenylalanine",
+    "o-hydrazino-Phe",
+    "o-hydrazinophenylalanine",
+    "N-hydrazino-Phe",
+    "N-hydrazinophenylalanine",
+    "m-pentafluorosulfanyl-Phe",
+    "m-pentafluorosulfanylphenylalanine",
+    "o-pentafluorosulfanyl-Phe",
+    "o-pentafluorosulfanylphenylalanine",
+    "N-pentafluorosulfanyl-Phe",
+    "N-pentafluorosulfanylphenylalanine",
+    "m-sf5-Phe",
+    "o-sf5-Phe",
+    "N-sf5-Phe"
+   ]
+  },
+  {
+   "id": "amino-acids-23",
+   "text": "Name a nonprotein amino acid, made by a plant, alga, fungus or microbe, that is toxic to other organisms",
+   "difficulty": "hard",
+   "family": "toxic-nonprotein-amino-acids",
+   "note": "The beetle Caryedes brasiliensis eats canavanine-rich seeds safely because its arginyl-tRNA synthetase refuses the mimic.",
+   "sources": [
+    "Bell, Nonprotein amino acids of plants, J Agric Food Chem 2003 (abstract), https://pubmed.ncbi.nlm.nih.gov/12720365/",
+    "Nunn et al., Toxicity of non-protein amino acids to humans and domestic animals, Nat Prod Commun 2010 (abstract), https://pubmed.ncbi.nlm.nih.gov/20420333/",
+    "Wikipedia: Canavanine, https://en.wikipedia.org/wiki/Canavanine",
+    "Wikipedia: Gabaculine, https://en.wikipedia.org/wiki/Gabaculine",
+    "Wikipedia: Canaline, https://en.wikipedia.org/wiki/Canaline",
+    "General knowledge: toxic plant, fungal and bacterial amino acids in natural products reviews",
+    "Soares et al., The role of L-DOPA in plants, 2014, https://pmc.ncbi.nlm.nih.gov/articles/PMC4091518/"
+   ],
+   "answers": [
+    {
+     "answer": "Canavanine",
+     "tier": "well",
+     "aliases": [
+      "L-canavanine"
+     ]
+    },
+    {
+     "answer": "BMAA",
+     "tier": "high",
+     "aliases": [
+      "beta-methylamino-L-alanine",
+      "beta-N-methylamino-L-alanine",
+      "methylaminoalanine",
+      "beta-methylaminoalanine",
+      "N-methylamino-L-alanine"
+     ]
+    },
+    {
+     "answer": "Azetidine-2-carboxylic acid",
+     "tier": "high",
+     "aliases": [
+      "azetidine-2-carboxylate",
+      "AZE",
+      "Aze",
+      "azetidine carboxylic acid",
+      "A2C",
+      "L-azetidine-2-carboxylic acid",
+      "azetidine-carboxylate",
+      "Azc"
+     ]
+    },
+    {
+     "answer": "Ibotenic acid",
+     "tier": "high",
+     "aliases": [
+      "ibotenate",
+      "ibotenic"
+     ]
+    },
+    {
+     "answer": "Domoic acid",
+     "tier": "high",
+     "aliases": [
+      "domoate"
+     ]
+    },
+    {
+     "answer": "Kainic acid",
+     "tier": "high",
+     "aliases": [
+      "kainate"
+     ]
+    },
+    {
+     "answer": "Mimosine",
+     "tier": "mid",
+     "aliases": [
+      "L-mimosine",
+      "leucenol"
+     ]
+    },
+    {
+     "answer": "ODAP",
+     "tier": "mid",
+     "aliases": [
+      "beta-ODAP",
+      "BOAA",
+      "oxalyldiaminopropionic acid",
+      "beta-N-oxalylamino-L-alanine",
+      "beta-N-oxalyl-L-alpha,beta-diaminopropionic acid",
+      "dencichine"
+     ]
+    },
+    {
+     "answer": "Hypoglycin A",
+     "tier": "mid",
+     "aliases": [
+      "hypoglycin"
+     ]
+    },
+    {
+     "answer": "Azaserine",
+     "tier": "mid",
+     "aliases": [
+      "O-diazoacetylserine"
+     ]
+    },
+    {
+     "answer": "DON",
+     "tier": "mid",
+     "aliases": [
+      "6-diazo-5-oxo-L-norleucine",
+      "6-diazo-5-oxonorleucine",
+      "diazooxonorleucine"
+     ]
+    },
+    {
+     "answer": "Quisqualic acid",
+     "tier": "low",
+     "aliases": [
+      "quisqualate"
+     ]
+    },
+    {
+     "answer": "Djenkolic acid",
+     "tier": "low",
+     "aliases": [
+      "jengkolic acid",
+      "djenkolate",
+      "djenkolic"
+     ]
+    },
+    {
+     "answer": "Beta-cyanoalanine",
+     "tier": "low",
+     "aliases": [
+      "cyanoalanine",
+      "3-cyanoalanine",
+      "beta-cyano-L-alanine"
+     ]
+    },
+    {
+     "answer": "Phosphinothricin",
+     "tier": "low",
+     "aliases": [
+      "glufosinate",
+      "L-phosphinothricin"
+     ]
+    },
+    {
+     "answer": "Selenocystathionine",
+     "tier": "low"
+    },
+    {
+     "answer": "Acivicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Canaline",
+     "tier": "low",
+     "aliases": [
+      "L-canaline"
+     ]
+    },
+    {
+     "answer": "Indospicine",
+     "tier": "low"
+    },
+    {
+     "answer": "Methylenecyclopropylglycine",
+     "tier": "low",
+     "aliases": [
+      "MCPG",
+      "alpha-(methylenecyclopropyl)glycine"
+     ]
+    },
+    {
+     "answer": "m-Tyrosine",
+     "tier": "low",
+     "aliases": [
+      "meta-tyrosine"
+     ]
+    },
+    {
+     "answer": "Coprine",
+     "tier": "low"
+    },
+    {
+     "answer": "Acromelic acid",
+     "tier": "low",
+     "aliases": [
+      "acromelic acid A"
+     ]
+    },
+    {
+     "answer": "2,4-Diaminobutyric acid",
+     "tier": "low",
+     "aliases": [
+      "DAB",
+      "diaminobutyric acid",
+      "2,4-diaminobutanoic acid",
+      "DABA"
+     ]
+    },
+    {
+     "answer": "S-methylcysteine sulfoxide",
+     "tier": "off",
+     "aliases": [
+      "SMCO",
+      "methiin"
+     ]
+    },
+    {
+     "answer": "Rhizobitoxine",
+     "tier": "off"
+    },
+    {
+     "answer": "Gabaculine",
+     "tier": "off"
+    },
+    {
+     "answer": "Alanosine",
+     "tier": "off",
+     "aliases": [
+      "L-alanosine"
+     ]
+    },
+    {
+     "answer": "Tabtoxinine beta-lactam",
+     "tier": "off",
+     "aliases": [
+      "tabtoxinine",
+      "TBL"
+     ]
+    },
+    {
+     "answer": "Furanomycin",
+     "tier": "off"
+    },
+    {
+     "answer": "Tricholomic acid",
+     "tier": "off"
+    },
+    {
+     "answer": "L-DOPA",
+     "tier": "mid",
+     "aliases": [
+      "levodopa",
+      "dopa",
+      "dihydroxyphenylalanine",
+      "3,4-dihydroxyphenylalanine",
+      "L-3,4-dihydroxyphenylalanine"
+     ]
+    }
+   ],
+   "reject": [
+    "canavalin",
+    "creatine",
+    "hypoglycemia",
+    "carnitine",
+    "homocystine",
+    "leucinol",
+    "o-tyrosine",
+    "tyrosine",
+    "L-tyrosine",
+    "meta-tyramine",
+    "metyrosine"
+   ]
+  },
+  {
+   "id": "amino-acids-24",
+   "text": "Name a human protein that contains the amino acid selenocysteine",
+   "difficulty": "hard",
+   "family": "selenoproteins",
+   "note": "Selenocysteine is written as UGA, normally a stop; in animals a hairpin in the mRNA's 3' UTR tells the ribosome to read on.",
+   "sources": [
+    "UniProt, reviewed human proteins annotated with selenocysteine (25 entries), https://www.uniprot.org/",
+    "Gladyshev et al., Selenoprotein Gene Nomenclature, J Biol Chem 2016, https://pubmed.ncbi.nlm.nih.gov/27645994/"
+   ],
+   "answers": [
+    {
+     "answer": "GPX4",
+     "tier": "well",
+     "aliases": [
+      "glutathione peroxidase 4",
+      "PHGPx",
+      "phospholipid hydroperoxide glutathione peroxidase"
+     ]
+    },
+    {
+     "answer": "GPX1",
+     "tier": "high",
+     "aliases": [
+      "glutathione peroxidase 1",
+      "glutathione peroxidase",
+      "GPx",
+      "GSH peroxidase",
+      "cytosolic glutathione peroxidase"
+     ]
+    },
+    {
+     "answer": "TXNRD1",
+     "tier": "high",
+     "aliases": [
+      "thioredoxin reductase 1",
+      "thioredoxin reductase",
+      "TrxR",
+      "TrxR1",
+      "TXNRD",
+      "TR1"
+     ]
+    },
+    {
+     "answer": "Selenoprotein P",
+     "tier": "high",
+     "aliases": [
+      "SELENOP",
+      "SEPP1",
+      "SeP",
+      "SelP",
+      "SEPP"
+     ]
+    },
+    {
+     "answer": "DIO2",
+     "tier": "mid",
+     "aliases": [
+      "type 2 deiodinase",
+      "deiodinase",
+      "type II iodothyronine deiodinase",
+      "iodothyronine deiodinase 2",
+      "iodothyronine deiodinase",
+      "D2",
+      "thyroxine deiodinase",
+      "DIO"
+     ]
+    },
+    {
+     "answer": "DIO1",
+     "tier": "mid",
+     "aliases": [
+      "type 1 deiodinase",
+      "type I iodothyronine deiodinase",
+      "iodothyronine deiodinase 1",
+      "D1"
+     ]
+    },
+    {
+     "answer": "TXNRD2",
+     "tier": "mid",
+     "aliases": [
+      "thioredoxin reductase 2",
+      "TrxR2",
+      "mitochondrial thioredoxin reductase"
+     ]
+    },
+    {
+     "answer": "GPX2",
+     "tier": "mid",
+     "aliases": [
+      "glutathione peroxidase 2",
+      "gastrointestinal glutathione peroxidase"
+     ]
+    },
+    {
+     "answer": "GPX3",
+     "tier": "mid",
+     "aliases": [
+      "glutathione peroxidase 3",
+      "plasma glutathione peroxidase",
+      "extracellular glutathione peroxidase"
+     ]
+    },
+    {
+     "answer": "Selenoprotein S",
+     "tier": "mid",
+     "aliases": [
+      "SELENOS",
+      "VIMP",
+      "SelS",
+      "SEPS1"
+     ]
+    },
+    {
+     "answer": "Selenoprotein K",
+     "tier": "mid",
+     "aliases": [
+      "SELENOK",
+      "SelK"
+     ]
+    },
+    {
+     "answer": "Selenoprotein W",
+     "tier": "mid",
+     "aliases": [
+      "SELENOW",
+      "SEPW1",
+      "SelW"
+     ]
+    },
+    {
+     "answer": "Selenoprotein N",
+     "tier": "mid",
+     "aliases": [
+      "SELENON",
+      "SEPN1",
+      "SelN"
+     ]
+    },
+    {
+     "answer": "DIO3",
+     "tier": "low",
+     "aliases": [
+      "type 3 deiodinase",
+      "type III iodothyronine deiodinase",
+      "iodothyronine deiodinase 3",
+      "D3"
+     ]
+    },
+    {
+     "answer": "MSRB1",
+     "tier": "low",
+     "aliases": [
+      "methionine sulfoxide reductase B1",
+      "methionine-R-sulfoxide reductase B1",
+      "selenoprotein R",
+      "selenoprotein X",
+      "SEPX1",
+      "SelR",
+      "SelX",
+      "MSRB"
+     ]
+    },
+    {
+     "answer": "TXNRD3",
+     "tier": "low",
+     "aliases": [
+      "thioredoxin reductase 3",
+      "TrxR3",
+      "TGR",
+      "thioredoxin glutathione reductase"
+     ]
+    },
+    {
+     "answer": "GPX6",
+     "tier": "low",
+     "aliases": [
+      "glutathione peroxidase 6"
+     ]
+    },
+    {
+     "answer": "Selenoprotein F",
+     "tier": "low",
+     "aliases": [
+      "SELENOF",
+      "SEP15",
+      "15 kDa selenoprotein",
+      "Sep15"
+     ]
+    },
+    {
+     "answer": "Selenoprotein T",
+     "tier": "low",
+     "aliases": [
+      "SELENOT",
+      "SelT"
+     ]
+    },
+    {
+     "answer": "Selenoprotein M",
+     "tier": "low",
+     "aliases": [
+      "SELENOM",
+      "SelM"
+     ]
+    },
+    {
+     "answer": "Selenoprotein H",
+     "tier": "low",
+     "aliases": [
+      "SELENOH",
+      "SelH",
+      "C11orf31"
+     ]
+    },
+    {
+     "answer": "SEPHS2",
+     "tier": "off",
+     "aliases": [
+      "selenophosphate synthetase 2",
+      "SPS2",
+      "selenophosphate synthase 2",
+      "selenophosphate synthetase",
+      "selenide water dikinase 2"
+     ]
+    },
+    {
+     "answer": "Selenoprotein I",
+     "tier": "off",
+     "aliases": [
+      "SELENOI",
+      "EPT1",
+      "ethanolaminephosphotransferase 1",
+      "SelI"
+     ]
+    },
+    {
+     "answer": "Selenoprotein O",
+     "tier": "off",
+     "aliases": [
+      "SELENOO",
+      "SelO"
+     ]
+    },
+    {
+     "answer": "Selenoprotein V",
+     "tier": "off",
+     "aliases": [
+      "SELENOV",
+      "SelV"
+     ]
+    }
+   ],
+   "reject": [
+    "GPX5",
+    "GPX7",
+    "GPX8",
+    "SEPHS1",
+    "MSRB2",
+    "MSRB3",
+    "MSRA",
+    "glutathione reductase",
+    "glutathione peroxidase 5",
+    "glutathione peroxidase 7",
+    "glutathione peroxidase 8",
+    "thioredoxin",
+    "selenophosphate synthetase 1",
+    "selenium-binding protein 1",
+    "methionine sulfoxide reductase A"
+   ]
+  },
+  {
+   "id": "amino-acids-25",
+   "text": "Name a natural material credited as the first source of a standard amino acid (or cystine)",
+   "difficulty": "hard",
+   "family": "amino-acid-discovery",
+   "note": "Asparagine came first, in 1806; threonine closed the set of 20 in 1935.",
+   "sources": [
+    "University of Gdansk, periodic chart of amino acids, https://www.ppc.univ.gda.pl/periodic/",
+    "Wikipedia: Amino acid, https://en.wikipedia.org/wiki/Amino_acid",
+    "Wikipedia: Leucine, https://en.wikipedia.org/wiki/Leucine",
+    "Wikipedia: Arginine, https://en.wikipedia.org/wiki/Arginine",
+    "Wikipedia: Cystine, https://en.wikipedia.org/wiki/Cystine",
+    "Wikipedia: Isoleucine, https://en.wikipedia.org/wiki/Isoleucine",
+    "General knowledge: Braconnot obtained leucine from wool as well as muscle in 1820"
+   ],
+   "answers": [
+    {
+     "answer": "Asparagus",
+     "tier": "well",
+     "aliases": [
+      "asparagus juice"
+     ]
+    },
+    {
+     "answer": "Milk casein",
+     "tier": "high",
+     "aliases": [
+      "casein",
+      "milk",
+      "milk protein",
+      "caseinate",
+      "cow's milk"
+     ]
+    },
+    {
+     "answer": "Silk",
+     "tier": "high",
+     "aliases": [
+      "silk fibroin",
+      "fibroin",
+      "silk protein",
+      "sericin",
+      "silkworm silk",
+      "raw silk",
+      "silk gum"
+     ]
+    },
+    {
+     "answer": "Cheese",
+     "tier": "mid",
+     "aliases": [
+      "cottage cheese",
+      "cheese curd",
+      "curd",
+      "curds"
+     ]
+    },
+    {
+     "answer": "Gelatin",
+     "tier": "mid",
+     "aliases": [
+      "gelatine",
+      "collagen",
+      "animal glue"
+     ]
+    },
+    {
+     "answer": "Wheat gluten",
+     "tier": "mid",
+     "aliases": [
+      "gluten",
+      "wheat",
+      "wheat flour",
+      "flour"
+     ]
+    },
+    {
+     "answer": "Urinary stones",
+     "tier": "mid",
+     "aliases": [
+      "bladder stone",
+      "bladder stones",
+      "kidney stone",
+      "kidney stones",
+      "urinary calculi",
+      "calculus",
+      "stones",
+      "cystine stones"
+     ]
+    },
+    {
+     "answer": "Beets",
+     "tier": "low",
+     "aliases": [
+      "beet",
+      "sugar beet",
+      "beetroot",
+      "beet juice",
+      "beet molasses",
+      "molasses",
+      "sugar beets",
+      "beetroot juice"
+     ]
+    },
+    {
+     "answer": "Lupin seedlings",
+     "tier": "low",
+     "aliases": [
+      "lupine",
+      "lupin",
+      "lupins",
+      "lupine seedlings",
+      "yellow lupin",
+      "lupin seeds",
+      "seedlings",
+      "lupine seeds"
+     ]
+    },
+    {
+     "answer": "Muscle",
+     "tier": "low",
+     "aliases": [
+      "meat",
+      "muscle fiber",
+      "muscle fibre",
+      "beef",
+      "meat fiber",
+      "meat fibre",
+      "muscle tissue",
+      "meat extract"
+     ]
+    },
+    {
+     "answer": "Sturgeon sperm",
+     "tier": "off",
+     "aliases": [
+      "sperm",
+      "fish sperm",
+      "sturgeon testes",
+      "protamine",
+      "sturine",
+      "sturin",
+      "milt",
+      "fish milt",
+      "sturgeon",
+      "fish testes"
+     ]
+    },
+    {
+     "answer": "Blood fibrin",
+     "tier": "off",
+     "aliases": [
+      "fibrin",
+      "blood"
+     ]
+    },
+    {
+     "answer": "Wool",
+     "tier": "off",
+     "aliases": [
+      "sheep wool"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amino-acids-26",
+   "text": "Name a standard amino acid reported, even tentatively, in samples of asteroid Bennu by the end of 2025",
+   "difficulty": "hard",
+   "family": "asteroid-amino-acids",
+   "note": "The January 2025 paper counted 14 of the 20, some only tentatively; a second paper that November tentatively added tryptophan.",
+   "sources": [
+    "Glavin et al., Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu, Nat Astron 2025, Supplementary Table 12, https://doi.org/10.1038/s41550-024-02472-9",
+    "Mojarro et al., Prebiotic organic compounds in samples of asteroid Bennu indicate heterogeneous aqueous alteration, PNAS 2025, https://ntrs.nasa.gov/citations/20250010870"
+   ],
+   "answers": [
+    {
+     "answer": "Glycine",
+     "tier": "well",
+     "aliases": [
+      "Gly",
+      "G"
+     ]
+    },
+    {
+     "answer": "Alanine",
+     "tier": "high",
+     "aliases": [
+      "Ala",
+      "A",
+      "L-alanine"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "high",
+     "aliases": [
+      "Val",
+      "V",
+      "L-valine"
+     ]
+    },
+    {
+     "answer": "Aspartic acid",
+     "tier": "mid",
+     "aliases": [
+      "Asp",
+      "D",
+      "Aspartate",
+      "L-aspartic acid",
+      "L-aspartate",
+      "aspartic"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "mid",
+     "aliases": [
+      "Glu",
+      "E",
+      "Glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    },
+    {
+     "answer": "Leucine",
+     "tier": "mid",
+     "aliases": [
+      "Leu",
+      "L",
+      "L-leucine"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "mid",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "low",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "low",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "low",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "low",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "off",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "off",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "off",
+     "aliases": [
+      "Met",
+      "M",
+      "L-methionine"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "off",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryptophane",
+      "Tryp"
+     ]
+    }
+   ],
+   "reject": [
+    "ethionine",
+    "aspartame",
+    "D-aspartic acid",
+    "D-aspartate",
+    "glutarate",
+    "glutaric acid",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "D-phenylalanine",
+    "DL-phenylalanine",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "beta-alanine",
+    "b-alanine",
+    "D-alanine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-27",
+   "text": "Name a carbon-donating substrate, intermediate or final product of the shikimate route to the aromatic amino acids",
+   "difficulty": "hard",
+   "family": "aromatic-biosynthesis",
+   "note": "Animals lack this pathway, which is why glyphosate can target its enzyme EPSP synthase in plants.",
+   "sources": [
+    "Wikipedia: Shikimate pathway, https://en.wikipedia.org/wiki/Shikimate_pathway",
+    "General knowledge: tryptophan, phenylalanine and tyrosine branches after chorismate, taught in first-year biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Shikimate",
+     "tier": "well",
+     "aliases": [
+      "shikimic acid"
+     ]
+    },
+    {
+     "answer": "Chorismate",
+     "tier": "well",
+     "aliases": [
+      "chorismic acid"
+     ]
+    },
+    {
+     "answer": "Tryptophan",
+     "tier": "high",
+     "aliases": [
+      "Trp",
+      "W",
+      "L-tryptophan",
+      "Tryp"
+     ]
+    },
+    {
+     "answer": "Phenylalanine",
+     "tier": "high",
+     "aliases": [
+      "Phe",
+      "F",
+      "L-phenylalanine"
+     ]
+    },
+    {
+     "answer": "Tyrosine",
+     "tier": "high",
+     "aliases": [
+      "Tyr",
+      "Y",
+      "L-tyrosine"
+     ]
+    },
+    {
+     "answer": "Phosphoenolpyruvate",
+     "tier": "high",
+     "aliases": [
+      "PEP",
+      "phosphoenolpyruvic acid"
+     ]
+    },
+    {
+     "answer": "Erythrose 4-phosphate",
+     "tier": "mid",
+     "aliases": [
+      "E4P",
+      "erythrose-4-phosphate"
+     ]
+    },
+    {
+     "answer": "Prephenate",
+     "tier": "mid",
+     "aliases": [
+      "prephenic acid"
+     ]
+    },
+    {
+     "answer": "DAHP",
+     "tier": "mid",
+     "aliases": [
+      "3-deoxy-D-arabino-heptulosonate 7-phosphate",
+      "3-deoxy-D-arabinoheptulosonate 7-phosphate",
+      "DAHP acid",
+      "3-deoxy-7-phosphoheptulonate",
+      "deoxyheptulosonate phosphate"
+     ]
+    },
+    {
+     "answer": "EPSP",
+     "tier": "mid",
+     "aliases": [
+      "5-enolpyruvylshikimate-3-phosphate",
+      "5-enolpyruvylshikimate 3-phosphate",
+      "enolpyruvylshikimate phosphate"
+     ]
+    },
+    {
+     "answer": "Anthranilate",
+     "tier": "mid",
+     "aliases": [
+      "anthranilic acid",
+      "2-aminobenzoic acid"
+     ]
+    },
+    {
+     "answer": "Dehydroquinate",
+     "tier": "low",
+     "aliases": [
+      "3-dehydroquinate",
+      "3-dehydroquinic acid",
+      "DHQ",
+      "dehydroquinic acid"
+     ]
+    },
+    {
+     "answer": "Dehydroshikimate",
+     "tier": "low",
+     "aliases": [
+      "3-dehydroshikimate",
+      "3-dehydroshikimic acid",
+      "DHS",
+      "dehydroshikimic acid"
+     ]
+    },
+    {
+     "answer": "Shikimate 3-phosphate",
+     "tier": "low",
+     "aliases": [
+      "shikimate-3-phosphate",
+      "S3P",
+      "shikimate phosphate",
+      "phosphoshikimate",
+      "3-phosphoshikimate"
+     ]
+    },
+    {
+     "answer": "Phenylpyruvate",
+     "tier": "low",
+     "aliases": [
+      "phenylpyruvic acid"
+     ]
+    },
+    {
+     "answer": "4-Hydroxyphenylpyruvate",
+     "tier": "low",
+     "aliases": [
+      "p-hydroxyphenylpyruvate",
+      "HPP",
+      "hydroxyphenylpyruvate",
+      "4-hydroxyphenylpyruvic acid"
+     ]
+    },
+    {
+     "answer": "Indole",
+     "tier": "low"
+    },
+    {
+     "answer": "Arogenate",
+     "tier": "low",
+     "aliases": [
+      "arogenic acid",
+      "L-arogenate",
+      "pretyrosine"
+     ]
+    },
+    {
+     "answer": "Indole-3-glycerol phosphate",
+     "tier": "off",
+     "aliases": [
+      "IGP",
+      "indoleglycerol phosphate",
+      "indole glycerol phosphate"
+     ]
+    },
+    {
+     "answer": "Phosphoribosylanthranilate",
+     "tier": "off",
+     "aliases": [
+      "N-(5-phosphoribosyl)anthranilate",
+      "PRA",
+      "phosphoribosyl anthranilate"
+     ]
+    },
+    {
+     "answer": "CdRP",
+     "tier": "off",
+     "aliases": [
+      "1-(o-carboxyphenylamino)-1-deoxyribulose 5-phosphate",
+      "carboxyphenylaminodeoxyribulose phosphate"
+     ]
+    },
+    {
+     "answer": "PRPP",
+     "tier": "off",
+     "aliases": [
+      "phosphoribosyl pyrophosphate",
+      "phosphoribosyl diphosphate"
+     ]
+    },
+    {
+     "answer": "Serine",
+     "tier": "off",
+     "aliases": [
+      "Ser",
+      "S",
+      "L-serine"
+     ]
+    }
+   ],
+   "reject": [
+    "pyruvate",
+    "quinate",
+    "indigo",
+    "phenylalaninol",
+    "biphenylalanine",
+    "homophenylalanine",
+    "D-phenylalanine",
+    "DL-phenylalanine",
+    "o-tyrosine",
+    "m-tyrosine",
+    "meta-tyrosine",
+    "D-serine"
+   ]
+  },
+  {
+   "id": "amino-acids-28",
+   "text": "Name a standard amino acid whose carbon backbone E. coli builds from oxaloacetate or alpha-ketoglutarate",
+   "difficulty": "hard",
+   "family": "amino-acid-biosynthetic-families",
+   "note": "Fungi break the pattern for lysine: they build it from alpha-ketoglutarate through alpha-aminoadipate.",
+   "sources": [
+    "General knowledge: aspartate and glutamate families of amino acid biosynthesis, and the fungal alpha-aminoadipate lysine route, taught in first-year biochemistry"
+   ],
+   "answers": [
+    {
+     "answer": "Aspartic acid",
+     "tier": "well",
+     "aliases": [
+      "Asp",
+      "D",
+      "Aspartate",
+      "L-aspartic acid",
+      "L-aspartate",
+      "aspartic"
+     ]
+    },
+    {
+     "answer": "Glutamic acid",
+     "tier": "well",
+     "aliases": [
+      "Glu",
+      "E",
+      "Glutamate",
+      "L-glutamic acid",
+      "L-glutamate",
+      "glutamic"
+     ]
+    },
+    {
+     "answer": "Asparagine",
+     "tier": "high",
+     "aliases": [
+      "Asn",
+      "N",
+      "L-asparagine"
+     ]
+    },
+    {
+     "answer": "Glutamine",
+     "tier": "high",
+     "aliases": [
+      "Gln",
+      "Q",
+      "L-glutamine"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "mid",
+     "aliases": [
+      "Pro",
+      "P",
+      "L-proline"
+     ]
+    },
+    {
+     "answer": "Arginine",
+     "tier": "mid",
+     "aliases": [
+      "Arg",
+      "R",
+      "L-arginine"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "low",
+     "aliases": [
+      "Lys",
+      "K",
+      "L-lysine"
+     ]
+    },
+    {
+     "answer": "Threonine",
+     "tier": "low",
+     "aliases": [
+      "Thr",
+      "T",
+      "L-threonine"
+     ]
+    },
+    {
+     "answer": "Methionine",
+     "tier": "off",
+     "aliases": [
+      "Met",
+      "M",
+      "L-methionine"
+     ]
+    },
+    {
+     "answer": "Isoleucine",
+     "tier": "off",
+     "aliases": [
+      "Ile",
+      "I",
+      "L-isoleucine"
+     ]
+    }
+   ],
+   "reject": [
+    "ethionine",
+    "aspartame",
+    "D-aspartic acid",
+    "D-aspartate",
+    "glutarate",
+    "glutaric acid",
+    "allysine"
+   ]
+  },
+  {
+   "id": "amino-acids-29",
+   "text": "Name a classic reagent or named test that detects amino acids by color, fluorescence or UV absorbance",
+   "difficulty": "hard",
+   "family": "amino-acid-detection",
+   "note": "Ninhydrin's purple product is called Ruhemann's purple; proline, a secondary amine, turns yellow instead.",
+   "sources": [
+    "Wikipedia: Ninhydrin, https://en.wikipedia.org/wiki/Ninhydrin",
+    "Wikipedia: Edman degradation, https://en.wikipedia.org/wiki/Edman_degradation",
+    "Wikipedia: Sakaguchi test, https://en.wikipedia.org/wiki/Sakaguchi_test",
+    "Wikipedia: Hopkins-Cole reaction, https://en.wikipedia.org/wiki/Hopkins%E2%80%93Cole_reaction",
+    "Wikipedia: Pauly reaction, https://en.wikipedia.org/wiki/Pauly_reaction",
+    "Wikipedia: Folin's reagent, https://en.wikipedia.org/wiki/Folin%27s_reagent",
+    "Wikipedia: Chloranil, https://en.wikipedia.org/wiki/Chloranil",
+    "General knowledge: amine-labeling reagents used in amino acid analysis",
+    "General knowledge: fingerprint amino acid reagents and classical color tests taught in biochemistry labs"
+   ],
+   "answers": [
+    {
+     "answer": "Ninhydrin",
+     "tier": "well",
+     "aliases": [
+      "Kaiser test",
+      "ninhydrin test",
+      "Kaiser",
+      "acid ninhydrin",
+      "ninhydrin reagent",
+      "triketohydrindene hydrate"
+     ]
+    },
+    {
+     "answer": "Dansyl chloride",
+     "tier": "high",
+     "aliases": [
+      "dansyl",
+      "DNS-Cl"
+     ]
+    },
+    {
+     "answer": "Phenyl isothiocyanate",
+     "tier": "high",
+     "aliases": [
+      "PITC",
+      "Edman reagent",
+      "phenylisothiocyanate",
+      "Edman",
+      "Edman degradation"
+     ]
+    },
+    {
+     "answer": "Sanger's reagent",
+     "tier": "high",
+     "aliases": [
+      "FDNB",
+      "DNFB",
+      "1-fluoro-2,4-dinitrobenzene",
+      "Sanger reagent",
+      "dinitrofluorobenzene",
+      "fluorodinitrobenzene",
+      "2,4-dinitrofluorobenzene",
+      "Sanger",
+      "Sanger test"
+     ]
+    },
+    {
+     "answer": "Ellman's reagent",
+     "tier": "high",
+     "aliases": [
+      "DTNB",
+      "Ellman reagent",
+      "5,5'-dithiobis(2-nitrobenzoic acid)",
+      "Ellman test",
+      "Ellman's test",
+      "Ellman"
+     ]
+    },
+    {
+     "answer": "Fluorescamine",
+     "tier": "mid",
+     "aliases": [
+      "Fluram"
+     ]
+    },
+    {
+     "answer": "o-Phthalaldehyde",
+     "tier": "mid",
+     "aliases": [
+      "OPA",
+      "ortho-phthalaldehyde",
+      "phthalaldehyde",
+      "o-phthaldialdehyde"
+     ]
+    },
+    {
+     "answer": "Fmoc chloride",
+     "tier": "mid",
+     "aliases": [
+      "Fmoc-Cl",
+      "FMOC",
+      "9-fluorenylmethyl chloroformate",
+      "fluorenylmethyloxycarbonyl chloride"
+     ]
+    },
+    {
+     "answer": "FITC",
+     "tier": "mid",
+     "aliases": [
+      "fluorescein isothiocyanate"
+     ]
+    },
+    {
+     "answer": "Marfey's reagent",
+     "tier": "mid",
+     "aliases": [
+      "FDAA",
+      "Marfey reagent",
+      "Marfey",
+      "1-fluoro-2,4-dinitrophenyl-5-L-alanine amide",
+      "Marfey test"
+     ]
+    },
+    {
+     "answer": "Xanthoproteic test",
+     "tier": "mid",
+     "aliases": [
+      "nitric acid",
+      "xanthoproteic reaction",
+      "xanthoproteic"
+     ]
+    },
+    {
+     "answer": "Ehrlich's reagent",
+     "tier": "low",
+     "aliases": [
+      "p-dimethylaminobenzaldehyde",
+      "DMAB",
+      "Ehrlich reagent",
+      "Ehrlich test",
+      "Ehrlich",
+      "4-dimethylaminobenzaldehyde"
+     ]
+    },
+    {
+     "answer": "Millon's reagent",
+     "tier": "low",
+     "aliases": [
+      "Millon test",
+      "Millon's test",
+      "Millon reagent",
+      "Millon",
+      "Millon reaction",
+      "mercuric nitrate",
+      "mercury nitrate"
+     ]
+    },
+    {
+     "answer": "Sakaguchi test",
+     "tier": "low",
+     "aliases": [
+      "Sakaguchi reagent",
+      "Sakaguchi reaction",
+      "Sakaguchi"
+     ]
+    },
+    {
+     "answer": "Pauly test",
+     "tier": "low",
+     "aliases": [
+      "Pauly reagent",
+      "diazotized sulfanilic acid",
+      "Pauly reaction",
+      "Pauly",
+      "Pauly's reagent",
+      "Pauly's test"
+     ]
+    },
+    {
+     "answer": "Hopkins-Cole test",
+     "tier": "low",
+     "aliases": [
+      "glyoxylic acid",
+      "Hopkins-Cole",
+      "Hopkins-Cole reaction",
+      "Hopkins-Cole reagent",
+      "Adamkiewicz reaction",
+      "Adamkiewicz",
+      "Adamkiewicz test"
+     ]
+    },
+    {
+     "answer": "Nitroprusside test",
+     "tier": "low",
+     "aliases": [
+      "sodium nitroprusside",
+      "nitroprusside"
+     ]
+    },
+    {
+     "answer": "Folin-Ciocalteu reagent",
+     "tier": "low",
+     "aliases": [
+      "Folin phenol reagent",
+      "Folin",
+      "Folin-Ciocalteu"
+     ]
+    },
+    {
+     "answer": "Dabsyl chloride",
+     "tier": "low",
+     "aliases": [
+      "dabsyl"
+     ]
+    },
+    {
+     "answer": "TNBS",
+     "tier": "low",
+     "aliases": [
+      "trinitrobenzenesulfonic acid",
+      "picrylsulfonic acid",
+      "2,4,6-trinitrobenzenesulfonic acid",
+      "TNBSA",
+      "TNBS test"
+     ]
+    },
+    {
+     "answer": "AQC",
+     "tier": "low",
+     "aliases": [
+      "AccQ-Tag",
+      "AccQ-Fluor",
+      "6-aminoquinolyl-N-hydroxysuccinimidyl carbamate"
+     ]
+    },
+    {
+     "answer": "Isatin",
+     "tier": "off",
+     "aliases": [
+      "isatin test"
+     ]
+    },
+    {
+     "answer": "Lead acetate test",
+     "tier": "off",
+     "aliases": [
+      "lead acetate",
+      "lead sulfide test",
+      "sulfur test",
+      "lead sulfide"
+     ]
+    },
+    {
+     "answer": "NBD chloride",
+     "tier": "off",
+     "aliases": [
+      "NBD-Cl",
+      "4-chloro-7-nitrobenzofurazan"
+     ]
+    },
+    {
+     "answer": "Chloranil test",
+     "tier": "off",
+     "aliases": [
+      "chloranil",
+      "p-chloranil",
+      "acetaldehyde-chloranil test"
+     ]
+    },
+    {
+     "answer": "Naphthalene-2,3-dicarboxaldehyde",
+     "tier": "off",
+     "aliases": [
+      "NDA"
+     ]
+    },
+    {
+     "answer": "DABITC",
+     "tier": "off",
+     "aliases": [
+      "4-dimethylaminoazobenzene isothiocyanate"
+     ]
+    },
+    {
+     "answer": "Folin's reagent",
+     "tier": "low",
+     "aliases": [
+      "Folin reagent",
+      "NQS",
+      "1,2-naphthoquinone-4-sulfonate",
+      "sodium 1,2-naphthoquinone-4-sulfonate"
+     ]
+    },
+    {
+     "answer": "NBD fluoride",
+     "tier": "low",
+     "aliases": [
+      "NBD-F",
+      "4-fluoro-7-nitrobenzofurazan"
+     ]
+    },
+    {
+     "answer": "DFO",
+     "tier": "low",
+     "aliases": [
+      "1,8-diazafluoren-9-one",
+      "diazafluorenone"
+     ]
+    },
+    {
+     "answer": "1,2-Indanedione",
+     "tier": "low",
+     "aliases": [
+      "indanedione",
+      "IND-Zn",
+      "indandione"
+     ]
+    },
+    {
+     "answer": "Acree-Rosenheim test",
+     "tier": "low",
+     "aliases": [
+      "Acree-Rosenheim",
+      "formaldehyde test",
+      "Acree-Rosenheim reaction"
+     ]
+    },
+    {
+     "answer": "CBQCA",
+     "tier": "low"
+    },
+    {
+     "answer": "Monobromobimane",
+     "tier": "low",
+     "aliases": [
+      "bimane",
+      "mBBr",
+      "bromobimane"
+     ]
+    },
+    {
+     "answer": "4,4'-Dithiodipyridine",
+     "tier": "low",
+     "aliases": [
+      "4-PDS",
+      "Aldrithiol",
+      "dithiodipyridine",
+      "4-DTP",
+      "DTDP"
+     ]
+    },
+    {
+     "answer": "Genipin",
+     "tier": "low"
+    },
+    {
+     "answer": "Nitrosonaphthol test",
+     "tier": "off",
+     "aliases": [
+      "1-nitroso-2-naphthol",
+      "nitrosonaphthol",
+      "Gerngross test"
+     ]
+    },
+    {
+     "answer": "Sullivan test",
+     "tier": "off",
+     "aliases": [
+      "Sullivan",
+      "Sullivan reaction",
+      "McCarthy-Sullivan test"
+     ]
+    },
+    {
+     "answer": "DMACA",
+     "tier": "low",
+     "aliases": [
+      "p-dimethylaminocinnamaldehyde",
+      "dimethylaminocinnamaldehyde"
+     ]
+    },
+    {
+     "answer": "FDLA",
+     "tier": "low",
+     "aliases": [
+      "advanced Marfey reagent",
+      "L-FDLA"
+     ]
+    },
+    {
+     "answer": "ABD-F",
+     "tier": "low"
+    },
+    {
+     "answer": "SBD-F",
+     "tier": "low"
+    },
+    {
+     "answer": "GITC",
+     "tier": "low",
+     "aliases": [
+      "2,3,4,6-tetra-O-acetyl-beta-D-glucopyranosyl isothiocyanate"
+     ]
+    },
+    {
+     "answer": "Benzoyl chloride",
+     "tier": "low"
+    }
+   ],
+   "reject": [
+    "dabcyl",
+    "dabcyl chloride"
+   ]
+  }
+ ]
+}

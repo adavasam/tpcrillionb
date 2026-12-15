@@ -29,7 +29,8 @@ export function checkPrompt(p) {
   }
   for (const t of TIER_ORDER) if (answers.length && !counts[t]) err(`no answer in tier "${t}"`);
   if (counts.well > 5) warn(`${counts.well} answers in "well"`);
-  if (counts.off > Math.max(4, answers.length * .35)) warn(`${counts.off} of ${answers.length} answers in "off"`);
+  if (counts.off > Math.max(4, answers.length * .25)) err(`${counts.off} of ${answers.length} answers in "off" (limit is a quarter)`);
+  if (new Set(p.sources || []).size && (p.sources || []).every(s => !/https?:\/\//.test(s) && !/^General knowledge: /.test(s))) warn('sources have no URL and are not marked "General knowledge:"');
   for (const r of p.reject || []) if (owner.has(normalize(r))) err(`"${r}" is both accepted and rejected`);
   return { errors, warnings };
 }

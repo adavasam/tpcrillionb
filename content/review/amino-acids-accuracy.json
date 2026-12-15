@@ -1,0 +1,592 @@
+{
+ "changes": [
+  {
+   "id": "amino-acids-07",
+   "what": "Reworded prompt from \"Name an amino acid or amino acid derivative sold as a dietary supplement\" to \"Name a dietary supplement that is an amino acid, a modified one (nitrogen and acid intact), or a di/tripeptide\"",
+   "why": "\"Amino acid derivative\" had no edge: melatonin, HMB and phospholipids were all arguable.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-07",
+   "what": "Removed answer(s): Melatonin, HMB, Agmatine, Phosphatidylserine",
+   "why": "Outside the tightened wording: melatonin and agmatine have lost the acid group, HMB has lost the nitrogen, phosphatidylserine is a phospholipid.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-07",
+   "what": "Phenylalanine: removed alias(es) DL-phenylalanine, DLPA, D-phenylalanine",
+   "why": "Different stereochemical products; now separate answers, each with its own products in the label database.",
+   "source": "NIH Dietary Supplement Label Database, https://dsld.od.nih.gov/"
+  },
+  {
+   "id": "amino-acids-07",
+   "what": "Serine: removed alias(es) D-serine",
+   "why": "D-serine is a different molecule and no product named for it turned up.",
+   "source": "NIH Dietary Supplement Label Database, https://dsld.od.nih.gov/"
+  },
+  {
+   "id": "amino-acids-07",
+   "what": "Aspartic acid: removed alias(es) D-aspartic acid, DAA, D-aspartate",
+   "why": "The D form is a different supplement; now its own answer.",
+   "source": "NIH Dietary Supplement Label Database, https://dsld.od.nih.gov/"
+  },
+  {
+   "id": "amino-acids-07",
+   "what": "Tyrosine: removed alias(es) N-acetyl tyrosine, NALT, N-acetyl-L-tyrosine",
+   "why": "N-acetyltyrosine is a different compound; now its own answer.",
+   "source": "NIH Dietary Supplement Label Database, https://dsld.od.nih.gov/"
+  },
+  {
+   "id": "amino-acids-07",
+   "what": "L-DOPA: removed alias(es) mucuna pruriens, mucuna",
+   "why": "Those name a plant, not the amino acid.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-12",
+   "what": "Cysteine: removed alias(es) cystine",
+   "why": "Cystine is the oxidized dimer and not one of the 20 standard amino acids the prompt asks for.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "Reworded prompt from \"Name a molecule that the human body or its gut microbes make from tryptophan\" to \"Name a ring-containing molecule that the human body or its gut microbes make from tryptophan\"",
+   "why": "Without a limit the set ran on to acetyl-CoA, formate, pyruvate and CO2. Asking for a ring settles membership.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "Removed answer(s): Alanine, Acetyl-CoA, Aminocarboxymuconate semialdehyde",
+   "why": "Fall outside the tightened wording (no ring derived from tryptophan).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "NAD+: removed alias(es) NADP, NADPH, NADP+",
+   "why": "NADP is a different coenzyme; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "Indoxyl sulfate: removed alias(es) indoxyl",
+   "why": "Indoxyl is the unsulfated precursor; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "6-Hydroxymelatonin: removed alias(es) 6-sulfatoxymelatonin",
+   "why": "The sulfate conjugate is a different molecule; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "Nicotinamide mononucleotide: removed alias(es) nicotinic acid mononucleotide, NaMN",
+   "why": "The acid and the amide are different nucleotides; now separate answers.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "Note changed to: About 95% of the tryptophan humans break down goes through the kynurenine pathway; serotonin and melatonin are a minor branch.",
+   "why": "The old figures (more than 90%, and a percent or two for serotonin) did not match the sources opened.",
+   "source": "Badawy, Tryptophan availability for kynurenine pathway metabolism, https://pmc.ncbi.nlm.nih.gov/articles/PMC5398323/"
+  },
+  {
+   "id": "amino-acids-14",
+   "what": "Reworded prompt from \"Name a human hormone, neurotransmitter, pigment or other metabolite made from tyrosine\" to \"Name a hormone, pigment, modified residue or other product the body or its gut microbes make from tyrosine\"",
+   "why": "The list held protein residues (phosphotyrosine) and a bacterial product (p-cresol) that \"human metabolite\" did not clearly cover.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-14",
+   "what": "4-Maleylacetoacetate: removed alias(es) fumarylacetoacetate, 4-fumarylacetoacetate, fumarylacetoacetic acid",
+   "why": "Fumarylacetoacetate is the next intermediate, a different isomer; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-14",
+   "what": "p-Cresol: removed alias(es) p-cresyl sulfate",
+   "why": "The sulfate is made by the host from bacterial p-cresol and is a different molecule; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-14",
+   "what": "3-Iodothyronamine: removed alias(es) thyronamine",
+   "why": "Thyronamine is the iodine-free parent compound.",
+   "source": "https://en.wikipedia.org/wiki/3-Iodothyronamine"
+  },
+  {
+   "id": "amino-acids-14",
+   "what": "Moved to tier \"low\": Reverse T3, Diiodothyronine",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-15",
+   "what": "Reworded prompt from \"Name an amine that living things make by decarboxylating an amino acid\" to \"Name the product when an enzyme, in any living thing, removes only CO2 from an amino acid\"",
+   "why": "\"An amine\" left lysine, alanine and taurine open to argument. The product of one enzymatic decarboxylation does not.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-15",
+   "what": "Removed answer(s): Cysteamine",
+   "why": "Made in cells by breaking down coenzyme A, not by decarboxylating free cysteine.",
+   "source": "https://en.wikipedia.org/wiki/Cysteamine"
+  },
+  {
+   "id": "amino-acids-15",
+   "what": "Removed answer(s): 3-Iodothyronamine",
+   "why": "Its formation also needs iodines removed, so it is not shown to be a direct decarboxylation product.",
+   "source": "https://en.wikipedia.org/wiki/3-Iodothyronamine"
+  },
+  {
+   "id": "amino-acids-15",
+   "what": "Moved to tier \"low\": Ethylamine",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Reworded prompt from \"Name an amino acid found in the human body that is not one of the 20 standard ones\" to \"Name a nonstandard or modified amino acid found in the human body, with its acid group intact\"",
+   "why": "Creatine, betaine, thyroxine and modified residues were arguable as \"an amino acid\". The new wording covers them and shuts out dopamine or serotonin.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Removed answer(s): Anthranilic acid",
+   "why": "An aminobenzoic acid; experts would dispute calling it an amino acid. Its alias 3-hydroxyanthranilic acid was also a different molecule.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Hydroxyproline: removed alias(es) 3-hydroxyproline",
+   "why": "A different molecule; 3-Hydroxyproline is now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Triiodothyronine: removed alias(es) reverse T3",
+   "why": "A different molecule; Reverse T3 is now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "3-Methylhistidine: removed alias(es) 1-methylhistidine",
+   "why": "A different molecule; 1-Methylhistidine is now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Desmosine: removed alias(es) isodesmosine",
+   "why": "A different molecule; Isodesmosine is now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Hypusine: removed alias(es) deoxyhypusine",
+   "why": "A different molecule; Deoxyhypusine is now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Asymmetric dimethylarginine: removed alias(es) methylarginine, monomethylarginine, NMMA, L-NMMA",
+   "why": "A different molecule; Monomethylarginine is now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Methyllysine: removed alias(es) trimethyllysine, dimethyllysine, Kme3, TML",
+   "why": "Mono-, di- and trimethyllysine are different molecules; now separate answers.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Aminolevulinic acid: removed alias(es) ALA",
+   "why": "Typing Ala for alanine, a standard amino acid, would have scored.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Moved to tier \"low\": Dimethylglycine, Monoiodotyrosine, Diiodotyrosine, Nitrotyrosine, Alpha-aminobutyric acid, Sulfotyrosine",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Reworded prompt from \"Name a drug that is itself a single amino acid or a close analog of one\" to \"Name a drug that is one amino acid, natural or synthetic, free or with its amine or acid group capped\"",
+   "why": "\"A close analog\" had no edge. The new wording covers N-acetyl, amide and cyclized forms and excludes prodrugs built from two parts.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Removed answer(s): Mesalamine, Aminosalicylic acid",
+   "why": "Aminobenzoic acids; experts would dispute calling them amino acids.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Removed answer(s): Ornithine",
+   "why": "Its alias LOLA is a salt of two amino acids, and no drug that is ornithine alone was confirmed.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Levodopa: removed alias(es) Sinemet, Madopar",
+   "why": "Both brands are two-drug combinations, not levodopa.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Aminolevulinic acid: removed alias(es) ALA",
+   "why": "Would accept Ala, the code for alanine.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Added Captopril",
+   "why": "Fits the new wording (proline with its amine acylated) and is likely to be typed.",
+   "source": "https://en.wikipedia.org/wiki/Captopril"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Moved to tier \"low\": 5-HTP",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-18",
+   "what": "Removed answer(s): Creatine deficiency",
+   "why": "Classified as a disorder of creatine metabolism, not of amino acids.",
+   "source": "IMD Scotland condition list based on the SSIEM classification, https://www.ims.scot.nhs.uk/wp-content/uploads/2016-14-12-IMD-CAS-Condition-List-final-2015.pdf"
+  },
+  {
+   "id": "amino-acids-18",
+   "what": "Homocystinuria: removed alias(es) hyperhomocysteinemia",
+   "why": "Usually an acquired or dietary finding, not an inherited disease.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-18",
+   "what": "Sulfite oxidase deficiency: removed alias(es) molybdenum cofactor deficiency",
+   "why": "A different gene and disease, listed separately.",
+   "source": "IMD Scotland condition list based on the SSIEM classification, https://www.ims.scot.nhs.uk/wp-content/uploads/2016-14-12-IMD-CAS-Condition-List-final-2015.pdf"
+  },
+  {
+   "id": "amino-acids-18",
+   "what": "Primary hyperoxaluria: removed alias(es) hyperoxaluria",
+   "why": "Plain hyperoxaluria is often dietary or enteric.",
+   "source": "ICD-10-CM codes E70-E72, https://clinicaltables.nlm.nih.gov/"
+  },
+  {
+   "id": "amino-acids-18",
+   "what": "Renamed Segawa disease to Tyrosine hydroxylase deficiency",
+   "why": "Segawa disease usually means the dominant GCH1 disorder; only the recessive form is tyrosine hydroxylase deficiency.",
+   "source": "https://en.wikipedia.org/wiki/Tyrosine_hydroxylase_deficiency"
+  },
+  {
+   "id": "amino-acids-18",
+   "what": "Moved to tier \"low\": Iminoglycinuria",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-21",
+   "what": "Reworded prompt from \"Name a peptide drug or peptide antibiotic that contains a D-amino acid\" to \"Name an approved or experimental peptide drug, or a peptide antibiotic, that contains a D-amino acid\"",
+   "why": "The list includes peptides that were never approved, so the prompt now says so.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-21",
+   "what": "Removed answer(s): Dermorphin",
+   "why": "A natural frog peptide, neither a drug nor an antibiotic.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-21",
+   "what": "Gramicidin: removed alias(es) gramicidin S",
+   "why": "Gramicidin S is an unrelated cyclic peptide; now its own answer.",
+   "source": "PubChem, https://pubchem.ncbi.nlm.nih.gov/"
+  },
+  {
+   "id": "amino-acids-21",
+   "what": "Tyrocidine: removed alias(es) tyrothricin",
+   "why": "Tyrothricin is a mixture of tyrocidine and gramicidin; now its own answer.",
+   "source": "https://en.wikipedia.org/wiki/Tyrothricin"
+  },
+  {
+   "id": "amino-acids-21",
+   "what": "Quinupristin: removed alias(es) pristinamycin, virginiamycin",
+   "why": "Different antibiotics; now separate answers. Both contain D-2-aminobutyric acid in PubChem.",
+   "source": "PubChem, https://pubchem.ncbi.nlm.nih.gov/"
+  },
+  {
+   "id": "amino-acids-21",
+   "what": "Moved to tier \"low\": Abarelix, Deslorelin",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-22",
+   "what": "O-Methyltyrosine: removed alias(es) methyltyrosine",
+   "why": "Usually means alpha-methyltyrosine (metyrosine), which is not a para-substituted phenylalanine.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-22",
+   "what": "Added rejects for N-, alpha-, ortho- and meta-substituted relatives",
+   "why": "They sit one letter from accepted para names and would have been auto-corrected into them.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-22",
+   "what": "Moved to tier \"low\": O-tert-Butyltyrosine, O-Benzyltyrosine, p-tert-Butylphenylalanine",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "Reworded prompt from \"Name a naturally occurring toxic amino acid that is not used to build normal proteins\" to \"Name a nonprotein amino acid, made by a plant, alga, fungus or microbe, that is toxic to other organisms\"",
+   "why": "\"Toxic\" alone let in homocysteine and supplements. Naming the maker and the victim settles it.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "Removed answer(s): Homocysteine, Selenomethionine, Methylselenocysteine, Homoarginine",
+   "why": "Disputable as toxins: ordinary metabolites or supplements, and selenomethionine does get built into proteins.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "Removed answer(s): Aminoethoxyvinylglycine, Stizolobic acid, Willardiine, Albizziin",
+   "why": "Toxicity to another organism could not be confirmed in a source.",
+   "source": "https://en.wikipedia.org/wiki/Willardiine"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "Removed answer(s): Methionine sulfoximine",
+   "why": "Natural occurrence could not be confirmed: the encyclopedia page does not state it and the one search on it was refused by the search tool.",
+   "source": "https://en.wikipedia.org/wiki/Methionine_sulfoximine"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "ODAP: removed alias(es) neurolathyrogen",
+   "why": "A class name, not this compound.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "Renamed Tabtoxinine to Tabtoxinine beta-lactam",
+   "why": "The beta-lactam is the active toxin.",
+   "source": "https://en.wikipedia.org/wiki/Tabtoxin"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "Moved to tier \"low\": 2,4-Diaminobutyric acid",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-24",
+   "what": "MSRB1: removed alias(es) methionine sulfoxide reductase",
+   "why": "The family name also covers MSRA, which has no selenocysteine in humans and is on the reject list.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-25",
+   "what": "Reworded prompt from \"Name a natural material from which a standard amino acid (or cystine) was first isolated\" to \"Name a natural material credited as the first source of a standard amino acid (or cystine)\"",
+   "why": "Histories credit leucine to both cheese and muscle, so \"was first isolated\" could not be true of every answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-25",
+   "what": "Removed answer(s): Pancreas",
+   "why": "Sources opened credit valine to casein (1901), not pancreas.",
+   "source": "University of Gdansk, periodic chart of amino acids, https://www.ppc.univ.gda.pl/periodic/"
+  },
+  {
+   "id": "amino-acids-27",
+   "what": "Reworded prompt from \"Name an intermediate, starting material or product of the shikimate route to the aromatic amino acids\" to \"Name a carbon source, intermediate or final product of the shikimate route to the aromatic amino acids\"",
+   "why": "\"Starting material or product\" left glutamine, pyruvate and other co-substrates and by-products open to argument.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-27",
+   "what": "Removed answer(s): Glutamine",
+   "why": "Donates only nitrogen, so it is not a carbon source.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-27",
+   "what": "Erythrose 4-phosphate: removed alias(es) erythrose",
+   "why": "Erythrose is the free sugar, not the phosphate.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-27",
+   "what": "Moved to tier \"low\": Arogenate",
+   "why": "Keeps the \"off\" tier under a quarter of the list; the answers themselves are correct.",
+   "source": "Tier estimate"
+  },
+  {
+   "id": "amino-acids-29",
+   "what": "Reworded prompt from \"Name a classic reagent or named test used to detect, color or tag amino acids\" to \"Name a classic reagent or named test that detects amino acids by color, fluorescence or UV absorbance\"",
+   "why": "\"Tag\" opened the list to every reactive label. Requiring an optical readout closes it.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-29",
+   "what": "Removed answer(s): Iodoacetamide",
+   "why": "An alkylating agent with no color or fluorescence. Its aliases iodoacetic acid and iodoacetate were also a different reagent.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-29",
+   "what": "Ninhydrin: removed alias(es) Ruhemann's purple",
+   "why": "That is the colored product, not the reagent.",
+   "source": "https://en.wikipedia.org/wiki/Ninhydrin"
+  },
+  {
+   "id": "amino-acids-29",
+   "what": "Folin-Ciocalteu reagent: removed alias(es) Folin reagent, Folin's reagent",
+   "why": "Folin's reagent is naphthoquinone sulfonate, a different amino acid reagent; now its own answer.",
+   "source": "https://en.wikipedia.org/wiki/Folin%27s_reagent"
+  },
+  {
+   "id": "amino-acids-29",
+   "what": "NBD chloride: removed alias(es) NBD-F, NBD fluoride",
+   "why": "The fluoride is a separate reagent; now its own answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "amino-acids-20",
+   "what": "Replaced the source link for the DNA ambiguity codes",
+   "why": "The old address returned a 404 page.",
+   "source": "https://iubmb.qmul.ac.uk/misc/naseq.html"
+  },
+  {
+   "id": "amino-acids-02",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-05",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-06",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-07",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-11",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-12",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-13",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-14",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-15",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-16",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-17",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-18",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-19",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-20",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-21",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-22",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-23",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-25",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-27",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-28",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  },
+  {
+   "id": "amino-acids-29",
+   "what": "Sources replaced",
+   "why": "Textbooks and reviews listed without a link were not confirmed as read. Replaced with pages opened in this check or marked as general knowledge.",
+   "source": "See sources in the bank"
+  }
+ ]
+}

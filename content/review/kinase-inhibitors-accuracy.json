@@ -1,0 +1,406 @@
+{
+ "changes": [
+  {
+   "id": "kinase-inhibitors-01",
+   "what": "Prompt now says \"human drug\"",
+   "why": "Oclacitinib and ilunocitinib are FDA-approved for dogs and end in -tinib, so they were valid but missing",
+   "source": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-approves-new-treatment-allergic-skin-conditions-dogs"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Reworded \"inhibits, according to its label\" to \"the label says it inhibits or binds\"",
+   "why": "Encorafenib's label says it binds JNK1-3, LIMK1/2, MEK4 and STK36, not that it inhibits them",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "MEK4/MAP2K4 split from MEK into its own answer",
+   "why": "MEK4 is a different kinase; it is accepted only because the encorafenib label names it",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Added CK1 epsilon",
+   "why": "The umbralisib label says it inhibits casein kinase CK1 epsilon",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Removed alias PIK3CB from PI3K",
+   "why": "No approved label names the beta isoform as a target; leniolisib's label only lists it as spared",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Grouped answers now display the family and its members (JAK, VEGFR, FGFR, PDGFR, TRK, AKT, JNK, ROCK, LIMK, Eph, MEK1/2)",
+   "why": "Members such as JAK3 or LIMK2 were aliases of a different member or a bare name; the answer is now the family itself",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-02",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-03",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Prompt now says \"human\"",
+   "why": "Toceranib is approved for canine mast cell tumors",
+   "source": "General knowledge: Palladia (toceranib) is an FDA-approved veterinary drug"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Removed NF1/neurofibromatosis aliases from Neurofibroma",
+   "why": "NF1 is the genetic disorder, not a tumor type; it stays in prompt 05",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Removed infantile fibrosarcoma, salivary gland cancer and secretory carcinoma as aliases",
+   "why": "They are different tumors; the labels name NTRK fusion-positive solid tumors, not these types",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Removed plain MDS alias",
+   "why": "Imatinib's indication is MDS/MPD with PDGFR rearrangement; MDS alone is a different disease with no approved kinase inhibitor",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Removed hypereosinophilic syndrome alias",
+   "why": "HES is a separate condition and not always a neoplasm; moved to prompt 05",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-04",
+   "what": "Added myeloid/lymphoid neoplasm with FGFR1 rearrangement",
+   "why": "A labeled pemigatinib indication that was missing",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-05",
+   "what": "Reworded \"condition other than cancer\" to \"human condition, not a cancer or tumor\"",
+   "why": "Benign tumors (TGCT, angiomyolipoma, SEGA, plexiform neurofibroma) are not cancer, so they were arguably right but missing; dog itch was too",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-05",
+   "what": "Removed plexiform neurofibroma alias",
+   "why": "It is a tumor, not the same thing as NF1",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-05",
+   "what": "Split systemic sclerosis-associated ILD from interstitial lung disease",
+   "why": "Scleroderma was an alias of plain ILD, a different thing; the nintedanib label lists SSc-ILD and progressive fibrosing ILD separately",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-05",
+   "what": "Added hypereosinophilic syndrome",
+   "why": "Labeled imatinib indication that is not a cancer by itself",
+   "source": "https://open.fda.gov/apis/drug/label/"
+  },
+  {
+   "id": "kinase-inhibitors-07",
+   "what": "Split PPIP5K, IPMK, ITPK1 and IPPK out of two inositol kinase answers",
+   "why": "They are different enzymes with different EC numbers, not aliases",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-07",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-07",
+   "what": "Note no longer says hexokinase was named in the 1920s",
+   "why": "No reliable source for the naming date; the 1954 date is confirmed",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4761483/"
+  },
+  {
+   "id": "kinase-inhibitors-09",
+   "what": "Reworded from \"assign to a class of kinase inhibitors\" to \"found in names of kinase inhibitors\"",
+   "why": "USAN defines -anib as angiogenesis inhibitors (it includes pegaptanib) and -rolimus as rapamycin-derived immunosuppressants, so neither is officially a kinase-inhibitor stem, though pazopanib and sirolimus carry them",
+   "source": "https://www.ama-assn.org/system/files/stem-list-cumulative.xlsx"
+  },
+  {
+   "id": "kinase-inhibitors-09",
+   "what": "Added -dacigib",
+   "why": "INN pre-stem for diacylglycerol kinase inhibitors (June 2025), also on the USAN list",
+   "source": "https://www.who.int/publications/m/item/inn-25-620"
+  },
+  {
+   "id": "kinase-inhibitors-10",
+   "what": "Note changed from \"dogs got there early ... a year after\" to six months after",
+   "why": "Tofacitinib was approved 6 November 2012 and oclacitinib 14 May 2013; dogs were second, not early",
+   "source": "https://investor.zoetis.com/news/news-details/2013/FDA-Approves-APOQUEL-oclacitinib-tablet-to-Control-Itch-and-Inflammation-in-Allergic-Dogs/default.aspx"
+  },
+  {
+   "id": "kinase-inhibitors-12",
+   "what": "Limited the prompt to the kinase domain; removed EGFRvIII and EGFR amplification",
+   "why": "EGFRvIII is an extracellular deletion typical of glioblastoma, and amplification is not a mutation in the usual sense; experts would argue",
+   "source": "https://www.cbioportal.org/"
+  },
+  {
+   "id": "kinase-inhibitors-12",
+   "what": "Removed L844V",
+   "why": "Support found is preclinical only; absent from 43 cBioPortal lung cohorts",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6889286/"
+  },
+  {
+   "id": "kinase-inhibitors-12",
+   "what": "Residues with several substitutions now display them all (L747S/P, E709X and so on)",
+   "why": "L747P was an alias of L747S, a different mutation; the answer is now the residue",
+   "source": "https://www.cbioportal.org/"
+  },
+  {
+   "id": "kinase-inhibitors-12",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-14",
+   "what": "Added \"dual-specificity kinases do not count\"",
+   "why": "MEKs, DYRKs and similar kinases also phosphorylate tyrosine and would start an argument",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-14",
+   "what": "Split WEE2 from WEE1",
+   "why": "Two different genes; WEE2 (WEE1B) was an alias of WEE1",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-16",
+   "what": "Prompt now says \"human\"",
+   "why": "Apoquel, Zenrelia and Palladia are brand names of FDA-approved animal kinase inhibitors",
+   "source": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-approves-new-treatment-allergic-skin-conditions-dogs"
+  },
+  {
+   "id": "kinase-inhibitors-16",
+   "what": "Added Torpenz",
+   "why": "US brand of everolimus (Upsher-Smith, launched 2024) that was missing",
+   "source": "https://www.prnewswire.com/news-releases/upsher-smith-expands-rare-disease-portfolio-with-launch-of-torpenz-everolimus-tablets-302214621.html"
+  },
+  {
+   "id": "kinase-inhibitors-16",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-17",
+   "what": "Ridaforolimus moved from the reject list to the answers; umirolimus added; stents named in the prompt",
+   "why": "Both were wrongly refused: FDA approved the ridaforolimus-eluting EluNIR stent in 2017 and the Biolimus A9 (umirolimus) BioFreedom stent in 2022, just as zotarolimus was already accepted",
+   "source": "https://www.fda.gov/medical-devices/recently-approved-devices/elunirr-ridaforolimus-eluting-coronary-stent-system-p170008"
+  },
+  {
+   "id": "kinase-inhibitors-18",
+   "what": "Prompt now says \"as a human medicine\"",
+   "why": "Excludes toceranib (dogs) and stent-only rapamycin analogs such as zotarolimus, which were arguably valid but missing",
+   "source": "https://www.fda.gov/medical-devices/recently-approved-devices/elunirr-ridaforolimus-eluting-coronary-stent-system-p170008"
+  },
+  {
+   "id": "kinase-inhibitors-19",
+   "what": "Reworded to parts that most kinases share; removed CMGC insert and myristate pocket",
+   "why": "The insert is specific to CMGC kinases (its alias \"kinase insert\" is a different, receptor-specific segment) and the myristate pocket is an ABL feature, so neither is conserved",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3084033/"
+  },
+  {
+   "id": "kinase-inhibitors-19",
+   "what": "Removed beta 3 strand, allosteric pocket and DFG-out pocket aliases",
+   "why": "One strand is not the sheet, and the DFG-out pocket exists only in some kinases in one state",
+   "source": "https://klifs.net/"
+  },
+  {
+   "id": "kinase-inhibitors-19",
+   "what": "Added the alpha C-beta 4 loop, the alpha H and alpha I helices and the GHI subdomain; moved some \"off\" answers to \"low\"",
+   "why": "Named, conserved features of the same fold that were missing; keeps \"off\" within a quarter",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6690480/"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Added \"or blood cancers\"",
+   "why": "BCR-ABL1, ETV6-SYK, ETV6-FLT3, ETV6-LYN and others occur in leukemias, which some would not call tumors",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191900/"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Removed AKT3",
+   "why": "Its one fusion, MAGI3-AKT3, was challenged by a 2015 Nature comment, and no other AKT3 fusion was confirmed",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/25877206/"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Split MAST2, PRKD2 and PRKD3 into their own answers and removed alias PKD1",
+   "why": "Different genes, each with its own fusions; PKD1 is the official symbol of the polycystin gene",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/24942367/"
+  },
+  {
+   "id": "kinase-inhibitors-20",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "Split Transcreener from ADP-Glo",
+   "why": "Competing products with different chemistry (ADP immunodetection versus luciferase)",
+   "source": "General knowledge: BellBrook Transcreener and Promega ADP-Glo are separate assays"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "Removed generic aliases: cell viability and proliferation assay, SDS-PAGE, peptide library",
+   "why": "Each is a broader technique that does not itself measure kinase activity",
+   "source": "General knowledge: standard biochemistry methods courses"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "KiNativ now displays as activity-based protein profiling (KiNativ)",
+   "why": "ABPP was an alias of one commercial version of it",
+   "source": "General knowledge: KiNativ uses ATP acyl phosphate probes, one form of ABPP"
+  },
+  {
+   "id": "kinase-inhibitors-21",
+   "what": "Dropped the Promega page as a source and gave the white paper its URL",
+   "why": "Not opened during checking; replaced by a general knowledge entry",
+   "source": "https://reactionbiology.com/wp-content/uploads/2023/10/White_paper_Choosing_a_Kinase_Assay_Platform.pdf"
+  },
+  {
+   "id": "kinase-inhibitors-22",
+   "what": "Added M244V",
+   "why": "One of the common imatinib-resistance mutations, in the cited table (printed \"M244 V\") but missing from the list",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6894351/"
+  },
+  {
+   "id": "kinase-inhibitors-22",
+   "what": "Residues with several substitutions now display them all (E255K/V, F317L/V/I/C and so on)",
+   "why": "E255V is not E255K; the standard slash notation makes the answer the residue",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6894351/"
+  },
+  {
+   "id": "kinase-inhibitors-22",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-23",
+   "what": "Prompt now names the KLIFS alignment",
+   "why": "Gatekeeper calls for divergent pseudokinases depend on the alignment; recomputed from KLIFS, all 17 residues hold and D, K and W are absent",
+   "source": "https://klifs.net/"
+  },
+  {
+   "id": "kinase-inhibitors-24",
+   "what": "Split GUCY2F from GUCY2D",
+   "why": "Two different genes and proteins",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-24",
+   "what": "Moved some \"off\" answers to \"low\"",
+   "why": "Checker limits \"off\" to a quarter of the list",
+   "source": "content/AUTHORING.md"
+  },
+  {
+   "id": "kinase-inhibitors-26",
+   "what": "Family answers now display the family and its members",
+   "why": "Members such as GRK5 or NDR2 were aliases of a different member",
+   "source": "https://klifs.net/"
+  },
+  {
+   "id": "kinase-inhibitors-26",
+   "what": "Removed alias PRKY from PRKX",
+   "why": "PRKY is a separate gene, now classed as a pseudogene",
+   "source": "General knowledge: HGNC lists PRKY as protein kinase Y-linked (pseudogene)"
+  },
+  {
+   "id": "kinase-inhibitors-28",
+   "what": "Reworded to \"approved as a medicine\"",
+   "why": "Zotarolimus is in an approved stent but is not an approved medicine; wording now excludes it",
+   "source": "General knowledge: zotarolimus is approved only in drug-eluting stents"
+  },
+  {
+   "id": "kinase-inhibitors-29",
+   "what": "Removed STE7, STE11 and STE20 aliases",
+   "why": "They are families inside the STE group, not the group",
+   "source": "https://klifs.net/"
+  },
+  {
+   "id": "kinase-inhibitors-01",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-06",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-11",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-15",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-17",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-18",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-27",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-28",
+   "what": "Replaced the FDA \"withdrawn accelerated approvals\" page with Drugs@FDA records",
+   "why": "The cited page text does not name these drugs; Drugs@FDA shows the original approvals of Exkivity, Truseltiq, Ukoniq, Aliqopa and Copiktra",
+   "source": "https://open.fda.gov/apis/drug/drugsfda/"
+  },
+  {
+   "id": "kinase-inhibitors-13",
+   "what": "Corrected the olverembatinib source title and replaced the BioWorld link for flumatinib",
+   "why": "The PMC link is a review, not \"Olverembatinib: First Approval\"; the BioWorld page showed no readable text",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9772831/"
+  },
+  {
+   "id": "kinase-inhibitors-24",
+   "what": "Dropped Manning 2002 as a source",
+   "why": "Full text not opened; UniProt and Kwon et al. support the list",
+   "source": "https://www.uniprot.org/"
+  },
+  {
+   "id": "kinase-inhibitors-26",
+   "what": "Manning 2002 marked as general knowledge",
+   "why": "Full text not opened; KLIFS groups confirm the membership",
+   "source": "https://klifs.net/"
+  }
+ ]
+}

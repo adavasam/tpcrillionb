@@ -15,6 +15,8 @@ list gets rejected, which is the worst thing this game can do to an expert, so l
 - Is unambiguous. State the convention when it matters ("one of the 20 standard amino acids",
   "human", "FDA-approved by the end of 2025").
 - Any set that grows over time carries a cutoff date, no later than the end of 2025.
+- Can be answered by a person in 25 seconds. No mental arithmetic, long letter-hunting or looking
+  things up. At most 4 prompts per topic may be pure spelling or letter games.
 - Is fun: mix recall, wordplay (first letters, length, names after people or places), properties,
   cross-cutting links and lab culture. No two prompts in a file may be rewordings of each other.
 - Is original. Do not reuse prompts from Krillion, OpenKrillion or any other game.
@@ -25,7 +27,12 @@ list gets rejected, which is the worst thing this game can do to an expert, so l
   the prompt so they would not, or drop the answer.
 - Check sets against authoritative sources (IUPAC, UniProt, PubChem, ChEMBL, FDA, RCSB PDB,
   nobelprize.org, NCBI Bookshelf, reviews, textbooks). Put what you actually used in `sources`.
-  Never cite something you did not open or do not know to contain the fact.
+  **Only list a source you opened in this session and saw the fact in**, with its URL. If a set is
+  plain textbook knowledge and you opened nothing, write "General knowledge: <what and where taught>"
+  instead of naming a book or page you did not read.
+- Open-ended sets are the main way to get this wrong. If borderline members would start an argument
+  ("made from tyrosine", "a derivative of"), add a limit that settles it: direct product of one
+  enzyme, listed in a named database, one of the N members of a defined family.
 - The `note` is one true, interesting sentence shown after the round. Check it as hard as an answer.
   It must not name an answer in a way that depends on the player's choice.
 - If you cannot confirm something, leave it out.
@@ -41,7 +48,9 @@ list gets rejected, which is the worst thing this game can do to an expert, so l
 | `off` | the rare gem | 100 |
 
 Typical shape: 1-3 `well`, then roughly even `high`/`mid`/`low`, and 1-4 `off`. Rarity means
-"rarely typed", not "rarely used": a boring but overlooked answer can be `off`.
+"rarely typed", not "rarely used": a boring but overlooked answer can be `off`. In long lists keep
+`off` to the true gems, no more than a quarter of the answers (the checker enforces this): a list
+where any obscure member pays 100 is too easy to farm.
 
 ## Aliases
 
@@ -49,6 +58,9 @@ Case, spaces, hyphens, accents, Greek letters (β = beta) and a leading "the/a/a
 automatically, and small typos in longer words are forgiven. Add everything else a student might
 type: abbreviations (Trp, W), brand and generic names, gene and protein names, surname only,
 singular/plural, US/UK spelling, with and without words like "acid", "reaction", "receptor".
+An alias must mean **the same thing** as its answer. A family name may point to its best-known member
+(FGFR to FGFR1), but a different member never may: MEK4 is not MEK1/2, and D-phenylalanine is not
+phenylalanine unless the prompt makes the difference irrelevant.
 One string may not point to two answers in the same prompt. If an abbreviation is ambiguous within
 the prompt, leave it off both.
 

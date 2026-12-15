@@ -5,6 +5,9 @@ A daily chemical biology game for TPCB students: **https://adavasam.github.io/tp
 Seven prompts a day, 25 seconds each. Every answer is a band on a gel. The answer everyone gives is
 stuck in the well; the rarer yours is, the farther it runs and the more it scores (700 is perfect).
 
+**Status: beta.** The current schedule uses only question banks that have passed both checks
+(accuracy and missing answers). The other banks in `content/banks/` are drafts and are not in the game yet.
+
 Unofficial. Not affiliated with Krillion, TPCB, Rockefeller, Weill Cornell or Memorial Sloan Kettering.
 
 ## How the daily update works

@@ -10,7 +10,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Monosaccharide",
         "https://en.wikipedia.org/wiki/Ketose",
-        "https://en.wikipedia.org/wiki/Allulose"
+        "https://en.wikipedia.org/wiki/Allulose",
+        "https://iupac.qmul.ac.uk/BlueBook/P10.html"
       ],
       "answers": [
         {
@@ -133,6 +134,66 @@
             "L-talose",
             "Tal"
           ]
+        },
+        {
+          "answer": "D-arabino-hex-3-ulose",
+          "tier": "low",
+          "aliases": [
+            "arabino-hex-3-ulose",
+            "arabino-3-hexulose",
+            "D-arabino-3-hexulose",
+            "L-arabino-hex-3-ulose",
+            "L-arabino-3-hexulose",
+            "hex-3-ulose",
+            "3-hexulose"
+          ]
+        },
+        {
+          "answer": "D-ribo-hex-3-ulose",
+          "tier": "low",
+          "aliases": [
+            "ribo-hex-3-ulose",
+            "ribo-3-hexulose",
+            "D-ribo-3-hexulose",
+            "L-ribo-hex-3-ulose",
+            "L-ribo-3-hexulose"
+          ]
+        },
+        {
+          "answer": "D-xylo-hex-3-ulose",
+          "tier": "low",
+          "aliases": [
+            "xylo-hex-3-ulose",
+            "xylo-3-hexulose",
+            "D-xylo-3-hexulose",
+            "L-xylo-hex-3-ulose",
+            "L-xylo-3-hexulose"
+          ]
+        },
+        {
+          "answer": "D-lyxo-hex-3-ulose",
+          "tier": "off",
+          "aliases": [
+            "lyxo-hex-3-ulose",
+            "lyxo-3-hexulose",
+            "D-lyxo-3-hexulose",
+            "L-lyxo-hex-3-ulose",
+            "L-lyxo-3-hexulose"
+          ]
+        },
+        {
+          "answer": "Ketohexose",
+          "tier": "low",
+          "aliases": [
+            "ketohexoses"
+          ]
+        },
+        {
+          "answer": "Aldohexose",
+          "tier": "low",
+          "aliases": [
+            "aldohexoses"
+          ]
         }
       ],
       "reject": [
@@ -166,7 +227,8 @@
         "https://en.wikipedia.org/wiki/Schizophyllan",
         "General knowledge: structures of starch, glycogen, cellulose and dextran, taught in first-year biochemistry",
         "https://en.wikipedia.org/wiki/Zymosan",
-        "https://en.wikipedia.org/wiki/Polydextrose"
+        "https://en.wikipedia.org/wiki/Polydextrose",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -193,7 +255,8 @@
           "aliases": [
             "microcrystalline cellulose",
             "nanocellulose",
-            "bacterial cellulose"
+            "bacterial cellulose",
+            "celluloses"
           ]
         },
         {
@@ -372,7 +435,13 @@
         "https://en.wikipedia.org/wiki/Disaccharide",
         "https://en.wikipedia.org/wiki/Nigerose",
         "https://en.wikipedia.org/wiki/Neohesperidose",
-        "General knowledge: lactosamine units, chitobiose and plant glycoside disaccharides, taught in glycobiology and natural products courses"
+        "General knowledge: lactosamine units, chitobiose and plant glycoside disaccharides, taught in glycobiology and natural products courses",
+        "https://www.enzyme-database.org/archive/pdf/Supplement_Apr-Jun_2006.pdf",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://www.ebi.ac.uk/chebi/CHEBI:32159",
+        "https://www.fda.gov/media/96830/download",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2011/022581Orig1s000PharmR.pdf",
+        "https://www.ebi.ac.uk/chebi/CHEBI:55481"
       ],
       "answers": [
         {
@@ -383,7 +452,8 @@
             "saccharose",
             "cane sugar",
             "beet sugar",
-            "white sugar"
+            "white sugar",
+            "sucroses"
           ]
         },
         {
@@ -578,10 +648,69 @@
         {
           "answer": "Neotrehalose",
           "tier": "low"
+        },
+        {
+          "answer": "Neoagarobiose",
+          "tier": "low"
+        },
+        {
+          "answer": "Sucralose",
+          "tier": "mid",
+          "aliases": [
+            "Splenda",
+            "trichlorogalactosucrose"
+          ]
+        },
+        {
+          "answer": "Lactitol",
+          "tier": "low",
+          "aliases": [
+            "lactit"
+          ]
+        },
+        {
+          "answer": "Maltitol",
+          "tier": "low"
+        },
+        {
+          "answer": "Lactobionic acid",
+          "tier": "low",
+          "aliases": [
+            "lactobionate"
+          ]
+        },
+        {
+          "answer": "Maltobionic acid",
+          "tier": "low",
+          "aliases": [
+            "maltobionate"
+          ]
+        },
+        {
+          "answer": "Cellobionic acid",
+          "tier": "low",
+          "aliases": [
+            "cellobionate"
+          ]
+        },
+        {
+          "answer": "Trehalose 6-phosphate",
+          "tier": "low",
+          "aliases": [
+            "T6P",
+            "trehalose-6-P"
+          ]
+        },
+        {
+          "answer": "Sucrose 6-phosphate",
+          "tier": "low",
+          "aliases": [
+            "S6P",
+            "sucrose-6-P"
+          ]
         }
       ],
       "reject": [
-        "sucralose",
         "lactase",
         "maltase",
         "sucrase",
@@ -589,8 +718,6 @@
         "raffinose",
         "lactate",
         "maltotriose",
-        "maltitol",
-        "lactitol",
         "stachyose"
       ]
     },
@@ -605,7 +732,10 @@
         "https://en.wikipedia.org/wiki/Natural_gum",
         "https://en.wikipedia.org/wiki/Thickening_agent",
         "https://en.wikipedia.org/wiki/Xanthan_gum",
-        "https://en.wikipedia.org/wiki/Allene_Jeanes"
+        "https://en.wikipedia.org/wiki/Allene_Jeanes",
+        "https://www.ams.usda.gov/sites/default/files/media/Agar%20TR%202011.pdf",
+        "https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?id=DEXTRANS&set=FoodSubstances",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -643,7 +773,10 @@
             "rice starch",
             "wheat starch",
             "kuzu",
-            "kudzu starch"
+            "kudzu starch",
+            "cornflour",
+            "corn flour",
+            "corn starch"
           ]
         },
         {
@@ -921,6 +1054,14 @@
             "flax gum",
             "linseed gum"
           ]
+        },
+        {
+          "answer": "Agarose",
+          "tier": "mid"
+        },
+        {
+          "answer": "Dextran",
+          "tier": "low"
         }
       ],
       "reject": [
@@ -934,8 +1075,7 @@
         "glycerin",
         "glycerol",
         "insulin",
-        "agarase",
-        "agarose"
+        "agarase"
       ]
     },
     {
@@ -945,7 +1085,9 @@
       "family": "glyco-words",
       "note": "The prefix comes from the Greek glykys, sweet, the same root that gives glycerol and glycine their names.",
       "sources": [
-        "General knowledge: standard vocabulary of biochemistry, glycobiology and physiology courses"
+        "General knowledge: standard vocabulary of biochemistry, glycobiology and physiology courses",
+        "https://hsiehwilsonlab.caltech.edu/uploads/1/2/0/9/120910566/1-s2.0-s0092867422007218-main.pdf",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -1272,7 +1414,10 @@
         },
         {
           "answer": "Glycone",
-          "tier": "off"
+          "tier": "off",
+          "aliases": [
+            "glycon"
+          ]
         },
         {
           "answer": "Glycocholic acid",
@@ -1353,6 +1498,13 @@
         {
           "answer": "Glycolamide",
           "tier": "low"
+        },
+        {
+          "answer": "Glycotype",
+          "tier": "low",
+          "aliases": [
+            "glycotypes"
+          ]
         }
       ],
       "reject": [
@@ -1372,7 +1524,8 @@
         "glucolipid",
         "glycemia",
         "glyoxal",
-        "glycerin"
+        "glycerin",
+        "gluconeogenesis"
       ]
     },
     {
@@ -1384,7 +1537,12 @@
       "sources": [
         "https://www.ncbi.nlm.nih.gov/glycans/snfg.html",
         "https://en.wikipedia.org/wiki/Nucleotide_sugar",
-        "General knowledge: the building blocks of human N-glycans, O-glycans, glycolipids and glycosaminoglycans, taught in glycobiology courses"
+        "General knowledge: the building blocks of human N-glycans, O-glycans, glycolipids and glycosaminoglycans, taught in glycobiology courses",
+        "https://cmm.ucsd.edu/research/labs/varki/_files/publications/a133.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S2095809923001418",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://cmm.ucsd.edu/research/labs/varki/_files/publications/a130.pdf",
+        "https://www.nature.com/articles/s41467-019-08859-x"
       ],
       "answers": [
         {
@@ -1483,7 +1641,9 @@
             "GlcN",
             "N-sulfoglucosamine",
             "GlcNS",
-            "D-glucosamine"
+            "D-glucosamine",
+            "sulfated glucosamine",
+            "sulphated glucosamine"
           ]
         },
         {
@@ -1498,11 +1658,53 @@
             "L-iduronate",
             "L-iduronic"
           ]
+        },
+        {
+          "answer": "N-Glycolylneuraminic acid",
+          "tier": "low",
+          "aliases": [
+            "Neu5Gc",
+            "NeuGc",
+            "N-glycolylneuraminate"
+          ]
+        },
+        {
+          "answer": "KDN",
+          "tier": "off",
+          "aliases": [
+            "ketodeoxynononic acid",
+            "ketodeoxynonulosonic acid",
+            "deaminoneuraminic acid"
+          ]
+        },
+        {
+          "answer": "9-O-Acetyl-N-acetylneuraminic acid",
+          "tier": "low",
+          "aliases": [
+            "9-O-acetyl sialic acid",
+            "Neu5,9Ac2",
+            "9-O-acetyl-Neu5Ac"
+          ]
+        },
+        {
+          "answer": "Ribose",
+          "tier": "low",
+          "aliases": [
+            "D-ribose",
+            "Rib"
+          ]
+        },
+        {
+          "answer": "Mannose 6-phosphate",
+          "tier": "low",
+          "aliases": [
+            "M6P",
+            "Man-6-P",
+            "mannose-6-P"
+          ]
         }
       ],
       "reject": [
-        "Neu5Gc",
-        "N-glycolylneuraminic acid",
         "rhamnose",
         "fructose",
         "fucosamine",
@@ -1915,7 +2117,8 @@
         "https://en.wikipedia.org/wiki/Glycoside_hydrolase",
         "https://en.wikipedia.org/wiki/PNGase_F",
         "https://en.wikipedia.org/wiki/Lysosomal_storage_disease",
-        "General knowledge: digestive, lysosomal and microbial carbohydrate-cutting enzymes, taught in biochemistry and glycobiology courses"
+        "General knowledge: digestive, lysosomal and microbial carbohydrate-cutting enzymes, taught in biochemistry and glycobiology courses",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -1937,7 +2140,8 @@
           "tier": "well",
           "aliases": [
             "lactase-phlorizin hydrolase",
-            "LCT"
+            "LCT",
+            "Lactaid"
           ]
         },
         {
@@ -2029,7 +2233,10 @@
             "GLA",
             "agalsidase",
             "alpha-gal A",
-            "a-gal A"
+            "a-gal A",
+            "alpha galactosidase A",
+            "alpha-galactosidase A",
+            "a-galactosidase A"
           ]
         },
         {
@@ -2401,6 +2608,23 @@
             "Endo S2",
             "endoglycosidase S2"
           ]
+        },
+        {
+          "answer": "Glycosidase",
+          "tier": "high",
+          "aliases": [
+            "glycoside hydrolase",
+            "glycosidases",
+            "glycoside hydrolases"
+          ]
+        },
+        {
+          "answer": "Poly(ADP-ribose) glycohydrolase",
+          "tier": "low",
+          "aliases": [
+            "PARG",
+            "poly ADP ribose glycohydrolase"
+          ]
         }
       ],
       "reject": [
@@ -2435,7 +2659,10 @@
         "https://en.wikipedia.org/wiki/E_number",
         "https://en.wikipedia.org/wiki/Inositol",
         "https://en.wikipedia.org/wiki/Erythritol",
-        "https://pubchem.ncbi.nlm.nih.gov/compound/151263"
+        "https://pubchem.ncbi.nlm.nih.gov/compound/151263",
+        "https://iupac.qmul.ac.uk/2carb/19.html",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://markerdb.ca/chemicals/863"
       ],
       "answers": [
         {
@@ -2495,7 +2722,10 @@
         },
         {
           "answer": "Isomalt",
-          "tier": "mid"
+          "tier": "mid",
+          "aliases": [
+            "Palatinit"
+          ]
         },
         {
           "answer": "Galactitol",
@@ -2568,6 +2798,30 @@
           "aliases": [
             "altritol"
           ]
+        },
+        {
+          "answer": "Rhamnitol",
+          "tier": "low",
+          "aliases": [
+            "L-rhamnitol",
+            "D-rhamnitol"
+          ]
+        },
+        {
+          "answer": "Quercitol",
+          "tier": "low",
+          "aliases": [
+            "D-quercitol",
+            "L-quercitol"
+          ]
+        },
+        {
+          "answer": "1,5-Anhydroglucitol",
+          "tier": "low",
+          "aliases": [
+            "1,5-AG",
+            "1,5-anhydrosorbitol"
+          ]
         }
       ],
       "reject": [
@@ -2588,7 +2842,7 @@
         "sorbitan",
         "mannitan",
         "arabinose",
-        "1,5-anhydroglucitol"
+        "dithiothreitol"
       ]
     },
     {
@@ -2604,7 +2858,9 @@
         "https://en.wiktionary.org/wiki/lyxose",
         "IUPAC carbohydrate nomenclature 1996, https://iupac.qmul.ac.uk/2carb/00n01.html",
         "https://en.wikipedia.org/wiki/Glycolaldehyde",
-        "https://pubchem.ncbi.nlm.nih.gov/compound/18647752"
+        "https://pubchem.ncbi.nlm.nih.gov/compound/18647752",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://iupac.qmul.ac.uk/BlueBook/P10.html"
       ],
       "answers": [
         {
@@ -2650,7 +2906,10 @@
           "tier": "mid",
           "aliases": [
             "D-ribulose",
-            "L-ribulose"
+            "L-ribulose",
+            "arabinulose",
+            "D-arabinulose",
+            "L-arabinulose"
           ]
         },
         {
@@ -2659,7 +2918,8 @@
           "aliases": [
             "D-glyceraldehyde",
             "L-glyceraldehyde",
-            "glyceral"
+            "glyceral",
+            "glycerose"
           ]
         },
         {
@@ -2733,6 +2993,101 @@
           "tier": "off",
           "aliases": [
             "cordycepose"
+          ]
+        },
+        {
+          "answer": "2-Deoxyxylose",
+          "tier": "low",
+          "aliases": [
+            "2-deoxy-D-xylose",
+            "2-deoxy-L-xylose",
+            "2-deoxylyxose"
+          ]
+        },
+        {
+          "answer": "Glyceraldehyde 3-phosphate",
+          "tier": "mid",
+          "aliases": [
+            "G3P",
+            "GAP",
+            "GA3P"
+          ]
+        },
+        {
+          "answer": "Dihydroxyacetone phosphate",
+          "tier": "mid",
+          "aliases": [
+            "DHAP",
+            "glycerone phosphate"
+          ]
+        },
+        {
+          "answer": "Ribose 5-phosphate",
+          "tier": "mid",
+          "aliases": [
+            "ribose-5-P",
+            "R5P"
+          ]
+        },
+        {
+          "answer": "Ribulose 5-phosphate",
+          "tier": "low",
+          "aliases": [
+            "ribulose-5-P",
+            "Ru5P"
+          ]
+        },
+        {
+          "answer": "Xylulose 5-phosphate",
+          "tier": "low",
+          "aliases": [
+            "xylulose-5-P",
+            "Xu5P"
+          ]
+        },
+        {
+          "answer": "Erythrose 4-phosphate",
+          "tier": "low",
+          "aliases": [
+            "erythrose-4-P",
+            "E4P"
+          ]
+        },
+        {
+          "answer": "Ribose 1-phosphate",
+          "tier": "low",
+          "aliases": [
+            "ribose-1-P",
+            "R1P"
+          ]
+        },
+        {
+          "answer": "Deoxyribose 5-phosphate",
+          "tier": "low",
+          "aliases": [
+            "2-deoxyribose-5-phosphate",
+            "dR5P"
+          ]
+        },
+        {
+          "answer": "Triose",
+          "tier": "mid",
+          "aliases": [
+            "trioses"
+          ]
+        },
+        {
+          "answer": "Tetrose",
+          "tier": "low",
+          "aliases": [
+            "tetroses"
+          ]
+        },
+        {
+          "answer": "Pentose",
+          "tier": "mid",
+          "aliases": [
+            "pentoses"
           ]
         }
       ],
@@ -2808,7 +3163,8 @@
           "aliases": [
             "filled triangle",
             "red triangle",
-            "green triangle"
+            "green triangle",
+            "inverted triangle"
           ]
         },
         {
@@ -2833,7 +3189,10 @@
           "tier": "mid",
           "aliases": [
             "filled star",
-            "orange star"
+            "orange star",
+            "five point star",
+            "five pointed star",
+            "five-pointed star"
           ]
         },
         {
@@ -2853,7 +3212,8 @@
           "tier": "low",
           "aliases": [
             "sky blue",
-            "pale blue"
+            "pale blue",
+            "cyan"
           ]
         },
         {
@@ -2883,7 +3243,8 @@
           "aliases": [
             "half-filled square",
             "half square",
-            "split square"
+            "split square",
+            "divided square"
           ]
         },
         {
@@ -2933,7 +3294,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Human_blood_group_systems",
         "https://www.isbtweb.org/resource/isbt-announcement-about-the-new-pigz-blood-group-system.html",
-        "https://isbtweb.foleon.com/annual-report/annual-report-2025/isbt-rci-working-party"
+        "https://isbtweb.foleon.com/annual-report/annual-report-2025/isbt-rci-working-party",
+        "https://www.isbtweb.org/static/01002bfc-fb40-43ab-8d7316306c293320/31b578b0-bc8a-4133-846c88b875909bff/Tableofbloodgroupantigenswithinsystems.pdf"
       ],
       "answers": [
         {
@@ -3249,7 +3611,10 @@
         },
         {
           "answer": "ATP11C",
-          "tier": "off"
+          "tier": "off",
+          "aliases": [
+            "LIL"
+          ]
         },
         {
           "answer": "MAL",
@@ -3279,7 +3644,9 @@
         "https://en.wikipedia.org/wiki/Proteoglycan",
         "https://en.wikipedia.org/wiki/Hyaluronic_acid",
         "General knowledge: proteoglycan core proteins, taught in extracellular matrix and glycobiology courses",
-        "UniProt human reviewed proteins with keyword Proteoglycan (KW-0654), https://rest.uniprot.org/uniprotkb/search?query=keyword:KW-0654+AND+organism_id:9606+AND+reviewed:true"
+        "UniProt human reviewed proteins with keyword Proteoglycan (KW-0654), https://rest.uniprot.org/uniprotkb/search?query=keyword:KW-0654+AND+organism_id:9606+AND+reviewed:true",
+        "https://pubmed.ncbi.nlm.nih.gov/9117561/",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -3345,7 +3712,9 @@
           "aliases": [
             "KS",
             "keratan",
-            "keratan sulphate"
+            "keratan sulphate",
+            "keratin sulfate",
+            "keratin sulphate"
           ]
         },
         {
@@ -3615,6 +3984,15 @@
           "aliases": [
             "Acharan sulphate"
           ]
+        },
+        {
+          "answer": "Appican",
+          "tier": "low",
+          "aliases": [
+            "APP",
+            "amyloid precursor protein",
+            "L-APP"
+          ]
         }
       ],
       "reject": [
@@ -3642,7 +4020,9 @@
         "https://en.wikipedia.org/wiki/Lectin",
         "https://en.wikipedia.org/wiki/Legume_lectin",
         "General knowledge: the standard plant and fungal lectins sold as glycan-binding reagents, taught in glycobiology methods courses",
-        "Sumner Nobel lecture, https://www.nobelprize.org/uploads/2018/06/sumner-lecture.pdf"
+        "Sumner Nobel lecture, https://www.nobelprize.org/uploads/2018/06/sumner-lecture.pdf",
+        "https://www.mdpi.com/2075-4450/12/6/497",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -3715,7 +4095,9 @@
             "MAL-I",
             "MAH",
             "Maackia amurensis agglutinin",
-            "maackia"
+            "maackia",
+            "Maackia amurensis lectin II",
+            "Maackia amurensis lectin I"
           ]
         },
         {
@@ -3726,7 +4108,9 @@
             "UEA-I",
             "UEA1",
             "gorse lectin",
-            "ulex"
+            "ulex",
+            "Ulex europaeus agglutinin I",
+            "Ulex europaeus lectin I"
           ]
         },
         {
@@ -3973,7 +4357,9 @@
           "tier": "off",
           "aliases": [
             "UDA",
-            "Urtica dioica agglutinin"
+            "Urtica dioica agglutinin",
+            "stinging nettle agglutinin",
+            "stinging nettle lectin"
           ]
         },
         {
@@ -4009,6 +4395,31 @@
         {
           "answer": "Favin",
           "tier": "off"
+        },
+        {
+          "answer": "ArtinM",
+          "tier": "low",
+          "aliases": [
+            "KM+",
+            "Artocarpin"
+          ]
+        },
+        {
+          "answer": "Garlic lectin",
+          "tier": "low",
+          "aliases": [
+            "Allium sativum agglutinin",
+            "ASA I",
+            "ASA II"
+          ]
+        },
+        {
+          "answer": "Cramoll",
+          "tier": "low",
+          "aliases": [
+            "pCramoll",
+            "Cratylia mollis lectin"
+          ]
         }
       ],
       "reject": [
@@ -4026,7 +4437,8 @@
         "peanut allergen",
         "DC-SIGN",
         "Helix pomatia agglutinin",
-        "cyanovirin"
+        "cyanovirin",
+        "cyanovirin N"
       ]
     },
     {
@@ -4041,7 +4453,11 @@
         "https://en.wikipedia.org/wiki/Anthrone",
         "https://en.wikipedia.org/wiki/Nylander%27s_test",
         "General knowledge: carbohydrate tests taught in undergraduate biochemistry labs and histology courses",
-        "https://en.wikipedia.org/wiki/Glucose_meter"
+        "https://en.wikipedia.org/wiki/Glucose_meter",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://www.ludger.com/product-catalogue/labelling",
+        "https://www.chromatographyonline.com/view/review-recent-developments-analytical-characterization-glycosylation-therapeutic-proteins",
+        "https://hsiehwilsonlab.caltech.edu/uploads/1/2/0/9/120910566/1-s2.0-s0092867422007218-main.pdf"
       ],
       "answers": [
         {
@@ -4051,7 +4467,10 @@
             "Benedict",
             "Benedicts",
             "Benedict's test",
-            "Benedict's solution"
+            "Benedict's solution",
+            "Benedict test",
+            "Benedict reagent",
+            "Benedict solution"
           ]
         },
         {
@@ -4064,7 +4483,10 @@
             "Lugol's iodine",
             "Lugol's solution",
             "iodine-potassium iodide",
-            "iodine stain"
+            "iodine stain",
+            "Lugol iodine",
+            "KI/I2",
+            "I2/KI"
           ]
         },
         {
@@ -4074,7 +4496,10 @@
             "Fehling",
             "Fehlings",
             "Fehling's test",
-            "Fehling's reagent"
+            "Fehling's reagent",
+            "Fehling test",
+            "Fehling solution",
+            "Fehling reagent"
           ]
         },
         {
@@ -4095,7 +4520,8 @@
             "Molisch",
             "Molisch reagent",
             "alpha-naphthol test",
-            "a-naphthol test"
+            "a-naphthol test",
+            "Molisch test"
           ]
         },
         {
@@ -4108,7 +4534,8 @@
             "Schiff's reagent",
             "Schiff",
             "periodic acid Schiff reagent",
-            "schiff stain"
+            "schiff stain",
+            "Schiff reagent"
           ]
         },
         {
@@ -4116,7 +4543,9 @@
           "tier": "mid",
           "aliases": [
             "Barfoed",
-            "Barfoed's reagent"
+            "Barfoed's reagent",
+            "Barfoed test",
+            "Barfoed's"
           ]
         },
         {
@@ -4127,7 +4556,8 @@
             "resorcinol test",
             "resorcinol",
             "Selivanov",
-            "Selivanov's test"
+            "Selivanov's test",
+            "Seliwanoff test"
           ]
         },
         {
@@ -4141,7 +4571,8 @@
             "orcinol-sulfuric acid",
             "orcinol-sulfuric",
             "orcinol-sulphuric acid",
-            "orcinol-sulphuric"
+            "orcinol-sulphuric",
+            "Bial test"
           ]
         },
         {
@@ -4167,7 +4598,9 @@
             "GOD-PAP",
             "GOPOD",
             "Clinistix",
-            "glucose oxidase test"
+            "glucose oxidase test",
+            "GOD POD",
+            "glucose oxidase peroxidase"
           ]
         },
         {
@@ -4271,7 +4704,8 @@
             "Gomori methenamine silver",
             "Grocott-Gomori",
             "silver stain GMS",
-            "Grocott's methenamine silver stain"
+            "Grocott's methenamine silver stain",
+            "silver stain"
           ]
         },
         {
@@ -4429,7 +4863,8 @@
             "glucose test strip",
             "blood glucose meter",
             "urine dipstick",
-            "urine glucose strip"
+            "urine glucose strip",
+            "glucose test strips"
           ]
         },
         {
@@ -4437,6 +4872,69 @@
           "tier": "low",
           "aliases": [
             "Morgan-Elson assay"
+          ]
+        },
+        {
+          "answer": "DMB",
+          "tier": "low",
+          "aliases": [
+            "1,2-diamino-4,5-methylenedioxybenzene"
+          ]
+        },
+        {
+          "answer": "2-Aminobenzamide",
+          "tier": "mid",
+          "aliases": [
+            "2-AB",
+            "2AB"
+          ]
+        },
+        {
+          "answer": "2-Aminobenzoic acid",
+          "tier": "low",
+          "aliases": [
+            "2-AA",
+            "2AA",
+            "anthranilic acid"
+          ]
+        },
+        {
+          "answer": "Procainamide",
+          "tier": "low",
+          "aliases": [
+            "PROC"
+          ]
+        },
+        {
+          "answer": "2-Aminopyridine",
+          "tier": "low",
+          "aliases": [
+            "PA",
+            "2-AP"
+          ]
+        },
+        {
+          "answer": "APTS",
+          "tier": "low",
+          "aliases": [
+            "8-aminopyrene-1,3,6-trisulfonic acid",
+            "8-aminopyrene-1,3,6-trisulfonate"
+          ]
+        },
+        {
+          "answer": "Wheat germ agglutinin",
+          "tier": "low",
+          "aliases": [
+            "WGA",
+            "wheat germ lectin"
+          ]
+        },
+        {
+          "answer": "Concanavalin A",
+          "tier": "low",
+          "aliases": [
+            "ConA",
+            "Con A"
           ]
         }
       ],
@@ -4466,7 +4964,9 @@
         "https://en.wikipedia.org/wiki/Disaccharide",
         "https://en.wiktionary.org/wiki/cellulose",
         "General knowledge: cellulose ethers and esters, taught in polymer and carbohydrate chemistry",
-        "https://en.wikipedia.org/wiki/Ketose"
+        "https://en.wikipedia.org/wiki/Ketose",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://iupac.qmul.ac.uk/BlueBook/P10.html"
       ],
       "answers": [
         {
@@ -4483,7 +4983,10 @@
           "tier": "well",
           "aliases": [
             "D-ribulose",
-            "L-ribulose"
+            "L-ribulose",
+            "arabinulose",
+            "D-arabinulose",
+            "L-arabinulose"
           ]
         },
         {
@@ -4514,7 +5017,10 @@
           "tier": "mid",
           "aliases": [
             "D-allulose",
-            "L-allulose"
+            "L-allulose",
+            "psicose",
+            "D-psicose",
+            "L-psicose"
           ]
         },
         {
@@ -4532,7 +5038,10 @@
           "answer": "Levulose",
           "tier": "mid",
           "aliases": [
-            "laevulose"
+            "laevulose",
+            "fructose",
+            "D-fructose",
+            "L-fructose"
           ]
         },
         {
@@ -4562,7 +5071,10 @@
         },
         {
           "answer": "Isomaltulose",
-          "tier": "low"
+          "tier": "low",
+          "aliases": [
+            "palatinose"
+          ]
         },
         {
           "answer": "Trehalulose",
@@ -4614,7 +5126,11 @@
         },
         {
           "answer": "Hydroxypropyl methylcellulose",
-          "tier": "low"
+          "tier": "low",
+          "aliases": [
+            "HPMC",
+            "hypromellose"
+          ]
         },
         {
           "answer": "DEAE-cellulose",
@@ -4684,12 +5200,34 @@
         {
           "answer": "Triacetylcellulose",
           "tier": "low"
+        },
+        {
+          "answer": "Octulose",
+          "tier": "low",
+          "aliases": [
+            "octuloses"
+          ]
+        },
+        {
+          "answer": "Nonulose",
+          "tier": "low",
+          "aliases": [
+            "nonuloses"
+          ]
+        },
+        {
+          "answer": "Triulose",
+          "tier": "low",
+          "aliases": [
+            "glycerulose",
+            "dihydroxyacetone",
+            "glycerone"
+          ]
         }
       ],
       "reject": [
         "cellulase",
         "cellobiose",
-        "fructose",
         "ribose",
         "xylose",
         "lactose",
@@ -4701,7 +5239,8 @@
         "trehalose",
         "erythrose",
         "cellulite",
-        "psicose"
+        "leucrose",
+        "turanose"
       ]
     },
     {
@@ -4711,7 +5250,8 @@
       "family": "nobel-sugars",
       "note": "Carolyn Bertozzi's 2022 citation credits click and bioorthogonal chemistry, so the cell-surface sugars she studied go unmentioned.",
       "sources": [
-        "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000&format=json"
+        "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000&format=json",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -4719,7 +5259,8 @@
           "tier": "well",
           "aliases": [
             "Fischer",
-            "Hermann Emil Fischer"
+            "Hermann Emil Fischer",
+            "Fischer and Haworth"
           ]
         },
         {
@@ -4833,7 +5374,13 @@
         "https://en.wiktionary.org/wiki/sedoheptulose",
         "https://en.wiktionary.org/wiki/nigerose",
         "https://en.wikipedia.org/wiki/Sophorose",
-        "General knowledge: plant sugars whose names repeat the genus they came from (Digitalis, Nerium oleander, Gentiana, Stachys, Primula, Hamamelis, Vicia, Sambucus, Robinia)"
+        "General knowledge: plant sugars whose names repeat the genus they came from (Digitalis, Nerium oleander, Gentiana, Stachys, Primula, Hamamelis, Vicia, Sambucus, Robinia)",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/439195",
+        "https://www.dictionnaire-academie.fr/article/A9C1263",
+        "https://iupac.qmul.ac.uk/2carb/app.html",
+        "https://www.merriam-webster.com/dictionary/cellobiose",
+        "https://www.merriam-webster.com/medical/chitobiose"
       ],
       "answers": [
         {
@@ -4875,7 +5422,8 @@
           "tier": "high",
           "aliases": [
             "cane sugar",
-            "beet sugar"
+            "beet sugar",
+            "saccharose"
           ]
         },
         {
@@ -4884,7 +5432,8 @@
           "aliases": [
             "grape sugar",
             "D-glucose",
-            "L-glucose"
+            "L-glucose",
+            "dextrose"
           ]
         },
         {
@@ -4908,7 +5457,9 @@
           "tier": "mid",
           "aliases": [
             "D-arabinose",
-            "L-arabinose"
+            "L-arabinose",
+            "pectinose",
+            "pectin sugar"
           ]
         },
         {
@@ -5100,6 +5651,18 @@
         {
           "answer": "Fuculose",
           "tier": "low"
+        },
+        {
+          "answer": "Cellulose",
+          "tier": "mid"
+        },
+        {
+          "answer": "Cellobiose",
+          "tier": "low"
+        },
+        {
+          "answer": "Chitobiose",
+          "tier": "low"
         }
       ],
       "reject": [
@@ -5114,8 +5677,6 @@
         "altrose",
         "talose",
         "gulose",
-        "cellulose",
-        "cellobiose",
         "turanose",
         "raffinose",
         "lactase",
@@ -5137,7 +5698,9 @@
         "MeSH tree, Sugar Acids (D09.811), https://id.nlm.nih.gov/mesh/",
         "https://en.wikipedia.org/wiki/Muramic_acid",
         "https://en.wikipedia.org/wiki/Lactobionic_acid",
-        "General knowledge: aldonic, uronic and aldaric acids named systematically from each aldose, taught in carbohydrate chemistry"
+        "General knowledge: aldonic, uronic and aldaric acids named systematically from each aldose, taught in carbohydrate chemistry",
+        "https://iupac.qmul.ac.uk/BlueBook/P10.html",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -5517,7 +6080,9 @@
             "3-phosphoglycerate",
             "3PG",
             "3-PGA",
-            "3-Phosphoglyceric"
+            "3-Phosphoglyceric",
+            "phosphoglycerate",
+            "phosphoglyceric acid"
           ]
         },
         {
@@ -5603,6 +6168,14 @@
           "tier": "low",
           "aliases": [
             "cellobionate"
+          ]
+        },
+        {
+          "answer": "Aldonic acid",
+          "tier": "mid",
+          "aliases": [
+            "aldonic acids",
+            "aldonate"
           ]
         }
       ],
@@ -5909,7 +6482,7 @@
     },
     {
       "id": "carbohydrates-21",
-      "text": "Name an inherited condition caused by a missing, low or faulty glycosidase",
+      "text": "Name an inherited condition with a form caused by a missing, low or faulty glycosidase",
       "difficulty": "medium",
       "family": "glycosidase-diseases",
       "note": "The first Gaucher enzyme drug had its glycans trimmed back to mannose so that the patient's macrophages would swallow it.",
@@ -5920,7 +6493,9 @@
         "https://en.wikipedia.org/wiki/Glycogen_storage_disease",
         "https://medlineplus.gov/genetics/condition/lactose-intolerance/",
         "https://en.wikipedia.org/wiki/Sanfilippo_syndrome",
-        "General knowledge: MOGS-CDG, trehalase deficiency and GANAB disease, taught in human genetics and glycobiology courses"
+        "General knowledge: MOGS-CDG, trehalase deficiency and GANAB disease, taught in human genetics and glycobiology courses",
+        "https://www.mayocliniclabs.com/test-catalog/overview/8486",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -5936,7 +6511,10 @@
           "aliases": [
             "Gaucher",
             "Gaucher's",
-            "Gaucher's disease"
+            "Gaucher's disease",
+            "GBA deficiency",
+            "GBA1 deficiency",
+            "glucocerebrosidase deficiency"
           ]
         },
         {
@@ -5959,7 +6537,9 @@
           "aliases": [
             "Fabry",
             "Fabry's disease",
-            "fabrys"
+            "fabrys",
+            "Anderson Fabry",
+            "Anderson-Fabry disease"
           ]
         },
         {
@@ -6005,7 +6585,10 @@
             "MPS IIIB",
             "Sanfilippo B",
             "mucopolysaccharidosis type IIIB",
-            "Sanfilippo type B"
+            "Sanfilippo type B",
+            "Sanfilippo syndrome",
+            "Sanfilippo",
+            "MPS III"
           ]
         },
         {
@@ -6041,7 +6624,11 @@
             "MPS IVB",
             "Morquio B",
             "mucopolysaccharidosis type IVB",
-            "Morquio type B"
+            "Morquio type B",
+            "Morquio syndrome",
+            "Morquio",
+            "MPS IV",
+            "Morquio disease"
           ]
         },
         {
@@ -6164,6 +6751,15 @@
             "adult-type hypolactasia",
             "hypolactasia"
           ]
+        },
+        {
+          "answer": "Galactosialidosis",
+          "tier": "low",
+          "aliases": [
+            "Goldberg syndrome",
+            "CTSA deficiency",
+            "protective protein deficiency"
+          ]
         }
       ],
       "reject": [
@@ -6182,12 +6778,6 @@
         "metachromatic leukodystrophy",
         "cystinosis",
         "Maroteaux-Lamy syndrome",
-        "Sanfilippo syndrome",
-        "Sanfilippo",
-        "Morquio syndrome",
-        "Morquio",
-        "MPS III",
-        "MPS IV",
         "polycystic kidney disease"
       ]
     },
@@ -6205,7 +6795,11 @@
         "https://en.wikipedia.org/wiki/PUGNAc",
         "https://en.wikipedia.org/wiki/Validamycin",
         "General knowledge: glycosidase and neuraminidase inhibitors taught in medicinal chemistry and glycobiology courses",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6548846"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6548846",
+        "https://link.springer.com/article/10.1007/s00726-019-02730-5",
+        "https://www.mdpi.com/1422-0067/20/2/404",
+        "https://www2.rcsb.org/structure/2J75",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -6263,7 +6857,10 @@
         },
         {
           "answer": "Voglibose",
-          "tier": "mid"
+          "tier": "mid",
+          "aliases": [
+            "Basen"
+          ]
         },
         {
           "answer": "Swainsonine",
@@ -6430,7 +7027,10 @@
         },
         {
           "answer": "Allosamidin",
-          "tier": "off"
+          "tier": "off",
+          "aliases": [
+            "allisamidin"
+          ]
         },
         {
           "answer": "Australine",
@@ -6490,6 +7090,22 @@
           "aliases": [
             "unfractionated heparin"
           ]
+        },
+        {
+          "answer": "DMDP",
+          "tier": "low",
+          "aliases": [
+            "2,5-dideoxy-2,5-imino-D-mannitol",
+            "2,5-dihydroxymethyl-3,4-dihydroxypyrrolidine"
+          ]
+        },
+        {
+          "answer": "Alloxan",
+          "tier": "low"
+        },
+        {
+          "answer": "Noeuromycin",
+          "tier": "low"
         }
       ],
       "reject": [
@@ -6518,7 +7134,10 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3840805",
         "General knowledge: glycosyl donor classes, taught in graduate carbohydrate synthesis courses",
         "https://en.wikipedia.org/wiki/Koenigs%E2%80%93Knorr_reaction",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675295"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7675295",
+        "https://www.jstage.jst.go.jp/article/tigg/24/139/24_203/_article",
+        "https://library.knu.edu.af/opac/temp/16301.pdf",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -6547,7 +7166,9 @@
             "STol",
             "phenyl thioglycoside",
             "thioalkyl",
-            "tolylthio"
+            "tolylthio",
+            "phenylthio",
+            "phenylthio glycoside"
           ]
         },
         {
@@ -6658,7 +7279,9 @@
             "anomeric hydroxyl",
             "lactol",
             "1-hydroxy sugar",
-            "free hemiacetal"
+            "free hemiacetal",
+            "hydroxyl",
+            "anomeric OH"
           ]
         },
         {
@@ -6795,6 +7418,39 @@
             "glycosyl tosylate",
             "sulfonate"
           ]
+        },
+        {
+          "answer": "Glycosyl sulfonium ion",
+          "tier": "low",
+          "aliases": [
+            "sulfonium",
+            "sulfonium ion",
+            "glycosyl sulfonium salt"
+          ]
+        },
+        {
+          "answer": "Glycosyl diazirine",
+          "tier": "off",
+          "aliases": [
+            "diazirine",
+            "glycosylidene diazirine"
+          ]
+        },
+        {
+          "answer": "Glycosyl silyl ether",
+          "tier": "low",
+          "aliases": [
+            "1-O-silyl glycoside",
+            "silyl glycoside",
+            "anomeric silyl ether"
+          ]
+        },
+        {
+          "answer": "Sialyl donor",
+          "tier": "low",
+          "aliases": [
+            "sialic acid donor"
+          ]
         }
       ],
       "reject": [
@@ -6818,7 +7474,10 @@
       "note": "Most of these ride on a nucleoside diphosphate, but sialic acid is the human exception: it is carried by a monophosphate, CMP.",
       "sources": [
         "https://en.wikipedia.org/wiki/Nucleotide_sugar",
-        "General knowledge: dolichol-linked donors of the ER, taught in N-glycosylation lectures"
+        "General knowledge: dolichol-linked donors of the ER, taught in N-glycosylation lectures",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://cmm.ucsd.edu/research/labs/varki/_files/publications/a133.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S2095809923001418"
       ],
       "answers": [
         {
@@ -6925,7 +7584,8 @@
           "aliases": [
             "Dol-P-Glc",
             "dolichyl phosphate glucose",
-            "dolichol-P-glucose"
+            "dolichol-P-glucose",
+            "dolichylphosphoglucose"
           ]
         },
         {
@@ -6941,7 +7601,9 @@
             "Dol-PP-GlcNAc",
             "dolichyl-PP-GlcNAc",
             "Man9GlcNAc2-PP-Dol",
-            "dolichol pyrophosphate oligosaccharide"
+            "dolichol pyrophosphate oligosaccharide",
+            "Dol-PP-GlcNAc2",
+            "dolichol pyrophosphate chitobiose"
           ]
         },
         {
@@ -6949,6 +7611,22 @@
           "tier": "off",
           "aliases": [
             "CDP-Rbo"
+          ]
+        },
+        {
+          "answer": "CMP-Neu5Gc",
+          "tier": "low",
+          "aliases": [
+            "CMP-N-glycolylneuraminic acid",
+            "CMP-NeuGc"
+          ]
+        },
+        {
+          "answer": "CMP-KDN",
+          "tier": "low",
+          "aliases": [
+            "CMP-Kdn",
+            "CMP-ketodeoxynononic acid"
           ]
         }
       ],
@@ -6967,7 +7645,10 @@
         "CDP-choline",
         "NADH",
         "glucose 1-phosphate",
-        "UDP-rhamnose"
+        "UDP-rhamnose",
+        "UDP-iduronic acid",
+        "UDP-glucosamine",
+        "UDP GalA"
       ]
     },
     {
@@ -6984,7 +7665,10 @@
         "https://en.wikipedia.org/wiki/Digitalose",
         "https://www.ncbi.nlm.nih.gov/glycans/snfg.html",
         "General knowledge: sugars of macrolide, anthracycline, glycopeptide and cardiac glycoside natural products",
-        "PubChem structure records for oliose, olivose, nogalose, chalcose, ravidosamine, evernitrose, boivinose, sarmentose, cymarose, amicetose, rhodinose, ristosamine, acosamine, noviose and forosamine, https://pubchem.ncbi.nlm.nih.gov/"
+        "PubChem structure records for oliose, olivose, nogalose, chalcose, ravidosamine, evernitrose, boivinose, sarmentose, cymarose, amicetose, rhodinose, ristosamine, acosamine, noviose and forosamine, https://pubchem.ncbi.nlm.nih.gov/",
+        "https://iupac.qmul.ac.uk/2carb/app.html",
+        "https://iupac.qmul.ac.uk/BlueBook/P10.html",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -6993,7 +7677,9 @@
           "aliases": [
             "2-deoxyribose",
             "2-deoxy-D-ribose",
-            "dRib"
+            "dRib",
+            "2-deoxy-D-ribofuranose",
+            "2-deoxyarabinose"
           ]
         },
         {
@@ -7024,7 +7710,10 @@
           "aliases": [
             "2-DG",
             "2-deoxy-D-glucose",
-            "deoxyglucose"
+            "deoxyglucose",
+            "2-deoxymannose",
+            "2-deoxy-D-mannose",
+            "2-DM"
           ]
         },
         {
@@ -7329,6 +8018,31 @@
         {
           "answer": "Ravidosamine",
           "tier": "low"
+        },
+        {
+          "answer": "Rhamnosamine",
+          "tier": "low",
+          "aliases": [
+            "RhaN",
+            "2-amino-2,6-dideoxymannose"
+          ]
+        },
+        {
+          "answer": "N-Acetylrhamnosamine",
+          "tier": "low",
+          "aliases": [
+            "RhaNAc",
+            "N-acetyl-L-rhamnosamine"
+          ]
+        },
+        {
+          "answer": "2-Deoxyxylose",
+          "tier": "low",
+          "aliases": [
+            "2-deoxy-D-xylose",
+            "2-deoxy-L-xylose",
+            "2-deoxylyxose"
+          ]
         }
       ],
       "reject": [
@@ -7360,7 +8074,8 @@
         "https://en.wikipedia.org/wiki/Ganglioside",
         "https://en.wikipedia.org/wiki/Glycosphingolipid",
         "https://en.wikipedia.org/wiki/Globoside",
-        "General knowledge: ganglio-, globo- and lacto-series glycosphingolipids, taught in lipid biochemistry and glycobiology courses"
+        "General knowledge: ganglio-, globo- and lacto-series glycosphingolipids, taught in lipid biochemistry and glycobiology courses",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology"
       ],
       "answers": [
         {
@@ -7368,7 +8083,8 @@
           "tier": "well",
           "aliases": [
             "monosialotetrahexosylganglioside",
-            "GM1a"
+            "GM1a",
+            "ganglioside"
           ]
         },
         {
@@ -7652,7 +8368,9 @@
         "General knowledge: lectin families covered in glycobiology courses",
         "https://en.wikipedia.org/wiki/Asialoglycoprotein_receptor",
         "https://www.imperial.ac.uk/research/animallectins/ctld/classes/M-type1.html",
-        "UniProt C-type lectin domain annotations for LY75, OLR1, PLA2R1 and CLEC1B, https://rest.uniprot.org/"
+        "UniProt C-type lectin domain annotations for LY75, OLR1, PLA2R1 and CLEC1B, https://rest.uniprot.org/",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://www.spandidos-publications.com/10.3892/ol.2019.10760"
       ],
       "answers": [
         {
@@ -7676,7 +8394,10 @@
             "galectin-13",
             "galectin-14",
             "galectin-16",
-            "Charcot-Leyden crystal protein"
+            "Charcot-Leyden crystal protein",
+            "Gal3",
+            "Gal1",
+            "Gal9"
           ]
         },
         {
@@ -8194,6 +8915,26 @@
         {
           "answer": "PILRA",
           "tier": "low"
+        },
+        {
+          "answer": "Thrombomodulin",
+          "tier": "low",
+          "aliases": [
+            "THBD",
+            "CD141"
+          ]
+        },
+        {
+          "answer": "Endosialin",
+          "tier": "low",
+          "aliases": [
+            "CD248",
+            "TEM1"
+          ]
+        },
+        {
+          "answer": "CLEC14A",
+          "tier": "low"
         }
       ],
       "reject": [
@@ -8226,7 +8967,12 @@
         "General knowledge: CA19-9 and Lewis-negative patients, taught in clinical chemistry; minor glycan markers, taught in cancer glycobiology",
         "KEGG Cancer-associated Carbohydrates, https://www.kegg.jp/kegg/disease/br08441.html",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3878310",
-        "https://pubmed.ncbi.nlm.nih.gov/30275214/"
+        "https://pubmed.ncbi.nlm.nih.gov/30275214/",
+        "https://cmm.ucsd.edu/research/labs/varki/_files/publications/a130.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/19223535/",
+        "https://www.cancer.gov/publications/dictionaries/cancer-drug/def/polysialic-acid",
+        "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=toledo1345008057&disposition=inline",
+        "https://acsjournals.onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291097-0142%2819960701%2978%3A1%3C43%3A%3AAID-CNCR8%3E3.0.CO%3B2-I"
       ],
       "answers": [
         {
@@ -8312,7 +9058,10 @@
           "aliases": [
             "polySia",
             "Polysialate",
-            "Polysialic"
+            "Polysialic",
+            "PSA",
+            "PSA-NCAM",
+            "polysialylated NCAM"
           ]
         },
         {
@@ -8426,11 +9175,44 @@
         {
           "answer": "O-Acetyl-GD2",
           "tier": "low"
+        },
+        {
+          "answer": "9-O-Acetyl-GD3",
+          "tier": "low",
+          "aliases": [
+            "O-acetyl-GD3",
+            "9AcGD3",
+            "OAcGD3"
+          ]
+        },
+        {
+          "answer": "High-mannose N-glycans",
+          "tier": "low",
+          "aliases": [
+            "high mannose",
+            "oligomannose",
+            "high-mannose clusters"
+          ]
+        },
+        {
+          "answer": "Gb4",
+          "tier": "low",
+          "aliases": [
+            "globoside",
+            "globotetraosylceramide",
+            "P antigen"
+          ]
+        },
+        {
+          "answer": "Sulfatide",
+          "tier": "low",
+          "aliases": [
+            "sulfatides"
+          ]
         }
       ],
       "reject": [
         "CEA",
-        "PSA",
         "CA125",
         "CA-125",
         "CA15-3",
@@ -8461,7 +9243,12 @@
         "https://en.wikipedia.org/wiki/Weerman_degradation",
         "https://en.wikipedia.org/wiki/Ferrier_carbocyclization",
         "https://en.wikipedia.org/wiki/Amadori_rearrangement",
-        "General knowledge: name reactions taught in graduate carbohydrate chemistry courses"
+        "General knowledge: name reactions taught in graduate carbohydrate chemistry courses",
+        "https://www.orgsyn.org/demo.aspx?prep=V77P0162",
+        "https://www.beilstein-journals.org/bjoc/articles/14/138",
+        "https://www.ch.ic.ac.uk/local/organic/tutorial/IIIAO4radicals.pdf",
+        "General knowledge: carbohydrate structures, biochemical pathways and conventional synonyms taught in undergraduate biochemistry and graduate glycobiology",
+        "https://onlinelibrary.wiley.com/doi/10.1155/2022/2941406"
       ],
       "answers": [
         {
@@ -8480,7 +9267,9 @@
             "Konigs-Knorr",
             "Koenigs Knorr glycosidation",
             "Koenig-Knorr",
-            "Koenig-Knorr reaction"
+            "Koenig-Knorr reaction",
+            "Königs-Knorr glycosylation",
+            "Königs-Knorr"
           ]
         },
         {
@@ -8489,7 +9278,8 @@
           "aliases": [
             "Fischer glycosylation",
             "Fischer glycoside synthesis",
-            "Fischer"
+            "Fischer",
+            "Fischer synthesis"
           ]
         },
         {
@@ -8499,7 +9289,8 @@
             "Kiliani-Fischer",
             "Kiliani",
             "Kiliani synthesis",
-            "Fischer-Kiliani"
+            "Fischer-Kiliani",
+            "Kiliani-Fischer homologation"
           ]
         },
         {
@@ -8574,7 +9365,8 @@
           "tier": "low",
           "aliases": [
             "Helferich",
-            "Helferich method"
+            "Helferich method",
+            "Helferich reaction"
           ]
         },
         {
@@ -8755,11 +9547,119 @@
             "Gin",
             "Gin glycosylation"
           ]
+        },
+        {
+          "answer": "Vorbruggen glycosylation",
+          "tier": "mid",
+          "aliases": [
+            "Vorbruggen",
+            "silyl-Hilbert-Johnson reaction",
+            "Hilbert-Johnson reaction",
+            "Hilbert-Johnson"
+          ]
+        },
+        {
+          "answer": "Mitsunobu reaction",
+          "tier": "mid",
+          "aliases": [
+            "Mitsunobu",
+            "Mitsunobu glycosylation"
+          ]
+        },
+        {
+          "answer": "Barton-McCombie deoxygenation",
+          "tier": "mid",
+          "aliases": [
+            "Barton McCombie",
+            "Barton-McCombie reaction"
+          ]
+        },
+        {
+          "answer": "Lemieux-Johnson oxidation",
+          "tier": "low",
+          "aliases": [
+            "Lemieux Johnson",
+            "Lemieux oxidation"
+          ]
+        },
+        {
+          "answer": "Nef reaction",
+          "tier": "low",
+          "aliases": [
+            "Nef"
+          ]
+        },
+        {
+          "answer": "Henry reaction",
+          "tier": "low",
+          "aliases": [
+            "Henry",
+            "nitroaldol reaction",
+            "nitroaldol"
+          ]
+        },
+        {
+          "answer": "Kuhn methylation",
+          "tier": "low",
+          "aliases": [
+            "Kuhn",
+            "Kuhn method"
+          ]
+        },
+        {
+          "answer": "Benedict's reaction",
+          "tier": "mid",
+          "aliases": [
+            "Benedict",
+            "Benedict test",
+            "Benedict's test"
+          ]
+        },
+        {
+          "answer": "Fehling's reaction",
+          "tier": "mid",
+          "aliases": [
+            "Fehling",
+            "Fehling test",
+            "Fehling's test"
+          ]
+        },
+        {
+          "answer": "Tollens' reaction",
+          "tier": "mid",
+          "aliases": [
+            "Tollens",
+            "Tollens test",
+            "Tollens reaction"
+          ]
+        },
+        {
+          "answer": "Bial's reaction",
+          "tier": "low",
+          "aliases": [
+            "Bial",
+            "Bial reaction",
+            "Bial test"
+          ]
+        },
+        {
+          "answer": "Fischer esterification",
+          "tier": "low",
+          "aliases": [
+            "Fischer-Speier esterification"
+          ]
+        },
+        {
+          "answer": "Prilezhaev epoxidation",
+          "tier": "low",
+          "aliases": [
+            "Prilezhaev",
+            "Prilezhaev reaction"
+          ]
         }
       ],
       "reject": [
         "Fischer indole synthesis",
-        "Fischer esterification",
         "Edman degradation",
         "Hofmann rearrangement",
         "Schmidt reaction",

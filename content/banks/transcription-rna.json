@@ -39,6 +39,7 @@
       "transfer",
       "mitochondrial tRNA",
       "mt-tRNA",
+      "aa-tRNA",
       "tRNAs",
       "transfer RNAs",
       "initiator tRNAs",
@@ -46,7 +47,8 @@
       "charged tRNAs",
       "aminoacyl-tRNAs",
       "mitochondrial tRNAs",
-      "mt-tRNAs"
+      "mt-tRNAs",
+      "aa-tRNAs"
      ]
     },
     {
@@ -643,10 +645,12 @@
       "M1 RNA",
       "RNase MRP RNA",
       "RMRP",
+      "MRP RNA",
       "RNase P or MRP RNAs",
       "RNase P RNAs",
       "M1 RNAs",
-      "RNase MRP RNAs"
+      "RNase MRP RNAs",
+      "MRP RNAs"
      ]
     },
     {
@@ -782,7 +786,9 @@
       "termination of translation",
       "read by ribosomes",
       "read by a ribosome",
-      "made into protein"
+      "made into protein",
+      "translation reinitiation",
+      "reinitiation"
      ]
     },
     {
@@ -847,7 +853,9 @@
       "turnover",
       "mRNA degradation",
       "hydrolysis",
-      "degraded"
+      "degraded",
+      "breaks down",
+      "broken down"
      ]
     },
     {
@@ -912,7 +920,8 @@
       "modified",
       "methylated",
       "pseudouridylated",
-      "chemical modification"
+      "chemical modification",
+      "N6 methylation"
      ]
     },
     {
@@ -1075,7 +1084,8 @@
      "tier": "off",
      "aliases": [
       "oligouridylation",
-      "U-tailing"
+      "U-tailing",
+      "uridylylation"
      ]
     },
     {
@@ -1166,7 +1176,9 @@
       "7-methylguanosine",
       "guanosine cap",
       "methyl cap",
-      "5-prime cap"
+      "5-prime cap",
+      "N7-methylguanosine",
+      "7-methylguanine"
      ]
     },
     {
@@ -1339,7 +1351,8 @@
       "AAUAAA",
       "poly(A) signal",
       "PAS",
-      "AAUAAA signal"
+      "AAUAAA signal",
+      "AATAAA"
      ]
     },
     {
@@ -1445,7 +1458,8 @@
      "answer": "Signal peptide sequence",
      "tier": "low",
      "aliases": [
-      "signal sequence"
+      "signal sequence",
+      "ER signal sequence"
      ]
     },
     {
@@ -1567,7 +1581,8 @@
      "answer": "Riboswitch",
      "tier": "off",
      "aliases": [
-      "TPP riboswitch"
+      "TPP riboswitch",
+      "riboswitches"
      ]
     }
    ],
@@ -1580,7 +1595,12 @@
     "anticodon",
     "operon",
     "ribosome binding site",
-    "RBS"
+    "RBS",
+    "triplex",
+    "triple helix",
+    "quadruplex",
+    "acceptor stem",
+    "thiophosphate"
    ]
   },
   {
@@ -1616,7 +1636,10 @@
       "35S-methionine",
       "leucine",
       "unnatural amino acid",
-      "noncanonical amino acid"
+      "noncanonical amino acid",
+      "L-leucine",
+      "L-methionine",
+      "L-amino acids"
      ]
     },
     {
@@ -1751,7 +1774,12 @@
       "EF-G",
       "EF-Ts",
       "eEF1A",
-      "eEF2"
+      "eEF2",
+      "elongation factor Tu",
+      "elongation factor G",
+      "elongation factor Ts",
+      "elongation factor P",
+      "EF-P"
      ]
     },
     {
@@ -1834,7 +1862,8 @@
       "beta-mercaptoethanol",
       "BME",
       "2-mercaptoethanol",
-      "glutathione"
+      "glutathione",
+      "L-glutathione"
      ]
     },
     {
@@ -1878,7 +1907,8 @@
       "formyl donor",
       "10-CHO-THF",
       "leucovorin",
-      "formyl-THF"
+      "formyl-THF",
+      "N10-formyltetrahydrofolate"
      ]
     },
     {
@@ -1952,7 +1982,8 @@
       "liposomes",
       "Triton",
       "Brij",
-      "digitonin"
+      "digitonin",
+      "nanodisks"
      ]
     },
     {
@@ -2043,7 +2074,8 @@
      "aliases": [
       "glucose",
       "maltodextrin",
-      "glycogen"
+      "glycogen",
+      "D-glucose"
      ]
     },
     {
@@ -2185,7 +2217,8 @@
       "nuclear envelope",
       "NPC",
       "nuclear pores",
-      "nuclear membrane"
+      "nuclear membrane",
+      "nuclear pore complexes"
      ]
     },
     {
@@ -2196,7 +2229,9 @@
       "chromosomes",
       "DNA",
       "gene",
-      "genome"
+      "genome",
+      "X chromosome",
+      "chromatid"
      ]
     },
     {
@@ -2217,7 +2252,9 @@
       "phase-separated condensate",
       "condensates",
       "cytoplasmic granule",
-      "RNA granules"
+      "RNA granules",
+      "mRNP granule",
+      "mRNP granules"
      ]
     },
     {
@@ -2257,7 +2294,8 @@
      "aliases": [
       "transcription factories",
       "transcription hub",
-      "transcriptional condensate"
+      "transcriptional condensate",
+      "transcription condensate"
      ]
     },
     {
@@ -2846,7 +2884,7 @@
    "sources": [
     "Wikipedia: Pfizer-BioNTech COVID-19 vaccine, https://en.wikipedia.org/wiki/Pfizer%E2%80%93BioNTech_COVID-19_vaccine",
     "Wikipedia: Moderna COVID-19 vaccine, https://en.wikipedia.org/wiki/Moderna_COVID-19_vaccine",
-    "Spikevax patient package insert (ingredient list incl. acetic acid), https://www.ldh.la.gov/assets/oph/Center-PHCH/Center-PH/immunizations/COVID-19_Provider_Toolkit/Moderna/EUAs/Patient-Package-Insert-SPIKEVAX_091123.pdf"
+    "CDC: Moderna COVID-19 vaccine overview (ingredient list), https://stacks.cdc.gov/view/cdc/118236/cdc_118236_DS1.pdf"
    ],
    "answers": [
     {
@@ -2857,7 +2895,9 @@
       "RNA",
       "modified mRNA",
       "nucleoside-modified mRNA",
-      "modRNA"
+      "modRNA",
+      "modified RNA",
+      "modified RNAs"
      ]
     },
     {
@@ -2887,7 +2927,8 @@
       "spike antigen",
       "antigen",
       "viral spike protein",
-      "SARS-CoV-2 spike"
+      "SARS-CoV-2 spike",
+      "S antigen"
      ]
     },
     {
@@ -2996,7 +3037,8 @@
       "proline",
       "stabilizing mutations",
       "stabilising mutations",
-      "double proline"
+      "double proline",
+      "L-proline"
      ]
     },
     {
@@ -3249,6 +3291,7 @@
       "internalization",
       "internals",
       "internalise",
+      "internalisation",
       "anterointernal",
       "internality",
       "internalness",
@@ -4505,7 +4548,11 @@
      "aliases": [
       "ribonuclease H",
       "RNase H1",
-      "RNase H2"
+      "RNase H2",
+      "RNASEH2A",
+      "RNASEH2B",
+      "RNase HII",
+      "RNase HI"
      ]
     },
     {
@@ -4524,7 +4571,9 @@
      "tier": "high",
      "aliases": [
       "microprocessor",
-      "microprocessor complex"
+      "microprocessor complex",
+      "RNASE3L",
+      "RNASEN"
      ]
     },
     {
@@ -4913,7 +4962,8 @@
      "tier": "off",
      "aliases": [
       "colicin E5",
-      "colicin D"
+      "colicin D",
+      "colicin"
      ]
     },
     {
@@ -5505,7 +5555,9 @@
       "N6-methyladenine",
       "N6 methylation",
       "methyladenosine",
-      "methylation"
+      "methylation",
+      "6-methyladenine",
+      "m6A methylation"
      ]
     },
     {
@@ -5538,7 +5590,9 @@
       "5' cap",
       "m7G cap",
       "cap 0",
-      "7mG"
+      "7mG",
+      "N7-methylguanine",
+      "7-methylguanine"
      ]
     },
     {
@@ -5572,7 +5626,9 @@
      "tier": "mid",
      "aliases": [
       "N1-methyladenosine",
-      "1-methyladenosine"
+      "1-methyladenosine",
+      "1-methyladenine",
+      "N1-methyladenine"
      ]
     },
     {
@@ -5593,7 +5649,8 @@
       "N4-acetylcytidine",
       "acetylcytidine",
       "N4-acetylcytosine",
-      "acetylation"
+      "acetylation",
+      "N-acetylcytidine"
      ]
     },
     {
@@ -5628,7 +5685,9 @@
      "tier": "low",
      "aliases": [
       "3-methylcytidine",
-      "3-methylcytosine"
+      "3-methylcytosine",
+      "N3-methylcytidine",
+      "N3-methylcytosine"
      ]
     },
     {
@@ -5657,7 +5716,9 @@
       "oxidation",
       "8-oxo-7,8-dihydroguanosine",
       "oxidized G",
-      "oxidized guanosine"
+      "oxidized guanosine",
+      "8-oxo-7,8-dihydroguanine",
+      "oxidized guanine"
      ]
     },
     {
@@ -5666,7 +5727,8 @@
      "aliases": [
       "oligouridylation",
       "U tailing",
-      "terminal uridylation"
+      "terminal uridylation",
+      "uridylylation"
      ]
     },
     {
@@ -5805,7 +5867,8 @@
      "aliases": [
       "Dificid",
       "lipiarmycin",
-      "tiacumicin"
+      "tiacumicin",
+      "fidaxomycin"
      ]
     },
     {
@@ -6012,7 +6075,10 @@
     },
     {
      "answer": "Ribavirin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "tribavirin"
+     ]
     },
     {
      "answer": "Obeldesivir",
@@ -6092,7 +6158,8 @@
      "answer": "Aclarubicin",
      "tier": "low",
      "aliases": [
-      "aclacinomycin"
+      "aclacinomycin",
+      "aclacinomycin A"
      ]
     },
     {
@@ -6178,14 +6245,23 @@
      "tier": "low",
      "aliases": [
       "distamycin",
-      "netropsin"
+      "netropsin",
+      "distamycin A"
      ]
     },
     {
      "answer": "Proflavine",
      "tier": "low",
      "aliases": [
-      "acriflavine"
+      "acriflavine",
+      "proflavin"
+     ]
+    },
+    {
+     "answer": "Cactinomycin",
+     "tier": "low",
+     "aliases": [
+      "actinomycin C"
      ]
     }
    ],
@@ -6487,7 +6563,8 @@
      "answer": "SNHG14",
      "tier": "low",
      "aliases": [
-      "UBE3A-ATS"
+      "UBE3A-ATS",
+      "UBE3A-AS"
      ]
     },
     {
@@ -6595,7 +6672,8 @@
      "answer": "RMRP",
      "tier": "low",
      "aliases": [
-      "RNase MRP RNA"
+      "RNase MRP RNA",
+      "MRP RNA"
      ]
     },
     {
@@ -6842,7 +6920,12 @@
     "U1",
     "5S rRNA",
     "18S rRNA",
-    "28S rRNA"
+    "28S rRNA",
+    "RNase A",
+    "RNase H",
+    "RNase L",
+    "RNase E",
+    "RNase III"
    ]
   },
   {
@@ -7412,7 +7495,17 @@
     "RNase H",
     "ribosome",
     "helicase",
-    "telomerase"
+    "telomerase",
+    "RNase A",
+    "RNase L",
+    "RNase E",
+    "RNase P",
+    "RNase T1",
+    "DNA polymerase",
+    "DNA polymerase II",
+    "DNA polymerase III",
+    "Ras GTPase",
+    "Rac GTPase"
    ]
   },
   {
@@ -7984,7 +8077,9 @@
       "C9orf72 ALS",
       "Lou Gehrig's disease",
       "motor neuron disease",
-      "C9ALS"
+      "C9ALS",
+      "motor neurone disease",
+      "Lou Gehrig disease"
      ]
     },
     {
@@ -8174,14 +8269,17 @@
      "answer": "Huntington disease-like 2",
      "tier": "low",
      "aliases": [
-      "HDL2"
+      "HDL2",
+      "Huntington's disease-like 2"
      ]
     },
     {
      "answer": "Leigh syndrome",
      "tier": "low",
      "aliases": [
-      "Leigh disease"
+      "Leigh disease",
+      "Leigh's syndrome",
+      "Leigh's disease"
      ]
     },
     {
@@ -8279,14 +8377,16 @@
      "aliases": [
       "mitochondrial myopathy lactic acidosis and sideroblastic anemia",
       "sideroblastic anemia",
-      "SIFD"
+      "SIFD",
+      "sideroblastic anaemia"
      ]
     },
     {
      "answer": "Usher syndrome type 3B",
      "tier": "off",
      "aliases": [
-      "Usher syndrome"
+      "Usher syndrome",
+      "Usher's syndrome"
      ]
     },
     {
@@ -8367,7 +8467,8 @@
      "tier": "well",
      "aliases": [
       "introns",
-      "group I intron"
+      "group I intron",
+      "group II intron"
      ]
     },
     {
@@ -8391,7 +8492,8 @@
      "tier": "mid",
      "aliases": [
       "transposons",
-      "DNA transposon"
+      "DNA transposon",
+      "Mu transposon"
      ]
     },
     {
@@ -8671,7 +8773,8 @@
       "CI repressor",
       "λ repressor",
       "lambda cI",
-      "c1"
+      "c1",
+      "lambda repressor cI"
      ]
     },
     {
@@ -10779,7 +10882,8 @@
       "Leu",
       "LeuRS",
       "LARS1",
-      "L"
+      "L",
+      "L-Leucine"
      ]
     },
     {
@@ -10789,7 +10893,8 @@
       "Met",
       "MetRS",
       "MARS1",
-      "M"
+      "M",
+      "L-Methionine"
      ]
     },
     {
@@ -10799,7 +10904,8 @@
       "Ile",
       "IleRS",
       "IARS1",
-      "I"
+      "I",
+      "L-Isoleucine"
      ]
     },
     {
@@ -10809,7 +10915,8 @@
       "Val",
       "ValRS",
       "VARS1",
-      "V"
+      "V",
+      "L-Valine"
      ]
     },
     {
@@ -10819,7 +10926,9 @@
       "Trp",
       "TrpRS",
       "WARS1",
-      "W"
+      "W",
+      "L-Tryptophan",
+      "tryptophane"
      ]
     },
     {
@@ -10829,7 +10938,8 @@
       "Tyr",
       "TyrRS",
       "YARS1",
-      "Y"
+      "Y",
+      "L-Tyrosine"
      ]
     },
     {
@@ -10839,7 +10949,8 @@
       "Gln",
       "GlnRS",
       "QARS1",
-      "Q"
+      "Q",
+      "L-Glutamine"
      ]
     },
     {
@@ -10850,7 +10961,8 @@
       "Glu",
       "GluRS",
       "EPRS1",
-      "E"
+      "E",
+      "L-Glutamate"
      ]
     },
     {
@@ -10860,7 +10972,8 @@
       "Arg",
       "ArgRS",
       "RARS1",
-      "R"
+      "R",
+      "L-Arginine"
      ]
     },
     {
@@ -10870,7 +10983,8 @@
       "Cys",
       "CysRS",
       "CARS1",
-      "C"
+      "C",
+      "L-Cysteine"
      ]
     }
    ],
@@ -10957,7 +11071,8 @@
       "internal ribosome entry",
       "cap-independent translation",
       "internal initiation",
-      "internal ribosome entry site"
+      "internal ribosome entry site",
+      "internal ribosomal entry site"
      ]
     },
     {
@@ -10969,7 +11084,8 @@
       "Sec insertion",
       "UGA recoding",
       "stop codon recoding",
-      "SECIS"
+      "SECIS",
+      "L-selenocysteine"
      ]
     },
     {
@@ -11037,7 +11153,8 @@
       "arrest peptide",
       "SecM",
       "stalled ribosome",
-      "proline stalling"
+      "proline stalling",
+      "translation arrest"
      ]
     },
     {
@@ -11113,7 +11230,8 @@
       "unnatural amino acid incorporation",
       "suppressor tRNAs",
       "amber codon",
-      "noncanonical amino acid incorporation"
+      "noncanonical amino acid incorporation",
+      "L-pyrrolysine"
      ]
     },
     {
@@ -11404,7 +11522,8 @@
       "Sm",
       "SNRPB",
       "SNRPD1",
-      "SNRPN"
+      "SNRPN",
+      "Lsm ring"
      ]
     },
     {
@@ -12510,7 +12629,9 @@
      "tier": "low",
      "aliases": [
       "elongin A",
-      "ELOA"
+      "ELOA",
+      "elongin B",
+      "elongin C"
      ]
     },
     {
@@ -12686,7 +12807,11 @@
     "cyclin A",
     "cyclin B",
     "cyclin D1",
-    "TFIIID"
+    "TFIIID",
+    "topoisomerase II",
+    "topoisomerase III",
+    "topoisomerase IV",
+    "POLR2A"
    ]
   },
   {
@@ -12712,7 +12837,14 @@
       "RNA-binding domain",
       "RNP-1",
       "RNA recognition domain",
-      "RNP"
+      "RNP",
+      "RRM domain",
+      "RRM motif",
+      "RBD domain",
+      "RBD motif",
+      "RNA-binding motif",
+      "RNP-1 domain",
+      "RNP-1 motif"
      ]
     },
     {
@@ -12722,7 +12854,9 @@
       "KH",
       "K homology domain",
       "hnRNP K homology",
-      "K-homology"
+      "K-homology",
+      "KH motif",
+      "K-homology motif"
      ]
     },
     {
@@ -12732,7 +12866,11 @@
       "double-stranded RNA-binding domain",
       "dsRBM",
       "dsRNA-binding domain",
-      "dsRNA binding"
+      "dsRNA binding",
+      "dsRBD domain",
+      "dsRBD motif",
+      "dsRBM domain",
+      "dsRBM motif"
      ]
     },
     {
@@ -12748,21 +12886,29 @@
       "CCHC",
       "CCCH",
       "RanBP2 zinc finger",
-      "C2H2 zinc finger"
+      "C2H2 zinc finger",
+      "ZnF domain",
+      "ZnF motif",
+      "CCHC domain",
+      "CCHC motif",
+      "CCCH domain",
+      "CCCH motif"
      ]
     },
     {
      "answer": "PAZ domain",
      "tier": "mid",
      "aliases": [
-      "PAZ"
+      "PAZ",
+      "PAZ motif"
      ]
     },
     {
      "answer": "PIWI domain",
      "tier": "mid",
      "aliases": [
-      "PIWI"
+      "PIWI",
+      "PIWI motif"
      ]
     },
     {
@@ -12774,14 +12920,21 @@
       "helicase domain",
       "helicase",
       "DExD/H box",
-      "DEAD"
+      "DEAD",
+      "DEAD domain",
+      "DEAD motif",
+      "DEAH domain",
+      "DEAH motif",
+      "DEAD-box domain",
+      "DEAD-box motif"
      ]
     },
     {
      "answer": "YTH domain",
      "tier": "mid",
      "aliases": [
-      "YTH"
+      "YTH",
+      "YTH motif"
      ]
     },
     {
@@ -12792,7 +12945,10 @@
       "RG-rich",
       "RGG motif",
       "RGG repeat",
-      "arginine-glycine-rich"
+      "arginine-glycine-rich",
+      "RGG domain",
+      "RG-rich domain",
+      "RG-rich motif"
      ]
     },
     {
@@ -12803,7 +12959,12 @@
       "Pumilio",
       "PUF domain",
       "Pumilio homology domain",
-      "PUM-HD"
+      "PUM-HD",
+      "Pumilio domain",
+      "Pumilio motif",
+      "PUF motif",
+      "PUM-HD domain",
+      "PUM-HD motif"
      ]
     },
     {
@@ -12819,7 +12980,10 @@
      "tier": "low",
      "aliases": [
       "CSD",
-      "cold shock"
+      "cold shock",
+      "CSD domain",
+      "CSD motif",
+      "cold-shock motif"
      ]
     },
     {
@@ -12830,7 +12994,9 @@
       "LSm",
       "Sm",
       "LSm domain",
-      "Sm ring"
+      "Sm ring",
+      "Sm motif",
+      "LSm motif"
      ]
     },
     {
@@ -12840,7 +13006,9 @@
       "LAM",
       "La domain",
       "La module",
-      "La"
+      "La",
+      "LAM domain",
+      "LAM motif"
      ]
     },
     {
@@ -12849,21 +13017,25 @@
      "aliases": [
       "pentatricopeptide repeat",
       "PPR repeat",
-      "pentatricopeptide"
+      "pentatricopeptide",
+      "PPR domain",
+      "PPR motif"
      ]
     },
     {
      "answer": "PUA domain",
      "tier": "low",
      "aliases": [
-      "PUA"
+      "PUA",
+      "PUA motif"
      ]
     },
     {
      "answer": "THUMP domain",
      "tier": "low",
      "aliases": [
-      "THUMP"
+      "THUMP",
+      "THUMP motif"
      ]
     },
     {
@@ -12872,7 +13044,11 @@
      "aliases": [
       "oligonucleotide/oligosaccharide-binding fold",
       "OB",
-      "S1/OB fold"
+      "S1/OB fold",
+      "OB domain",
+      "OB motif",
+      "OB-fold domain",
+      "OB-fold motif"
      ]
     },
     {
@@ -12887,7 +13063,8 @@
      "answer": "MID domain",
      "tier": "low",
      "aliases": [
-      "MID"
+      "MID",
+      "MID motif"
      ]
     },
     {
@@ -12896,7 +13073,9 @@
      "aliases": [
       "SR domain",
       "RS repeat",
-      "arginine/serine-rich domain"
+      "arginine/serine-rich domain",
+      "RS motif",
+      "SR motif"
      ]
     },
     {
@@ -12904,7 +13083,8 @@
      "tier": "low",
      "aliases": [
       "sterile alpha motif",
-      "SAM"
+      "SAM",
+      "SAM motif"
      ]
     },
     {
@@ -12913,49 +13093,57 @@
      "aliases": [
       "IDR",
       "disordered region",
-      "low-complexity domain"
+      "low-complexity domain",
+      "IDR domain",
+      "IDR motif"
      ]
     },
     {
      "answer": "R3H domain",
      "tier": "low",
      "aliases": [
-      "R3H"
+      "R3H",
+      "R3H motif"
      ]
     },
     {
      "answer": "S4 domain",
      "tier": "low",
      "aliases": [
-      "S4"
+      "S4",
+      "S4 motif"
      ]
     },
     {
      "answer": "PWI domain",
      "tier": "off",
      "aliases": [
-      "PWI"
+      "PWI",
+      "PWI motif"
      ]
     },
     {
      "answer": "ROQ domain",
      "tier": "off",
      "aliases": [
-      "ROQ"
+      "ROQ",
+      "ROQ motif"
      ]
     },
     {
      "answer": "SAP domain",
      "tier": "off",
      "aliases": [
-      "SAP"
+      "SAP",
+      "SAP motif"
      ]
     },
     {
      "answer": "Brix domain",
      "tier": "off",
      "aliases": [
-      "Brix"
+      "Brix",
+      "Brix motif"
      ]
     },
     {
@@ -12963,21 +13151,24 @@
      "tier": "off",
      "aliases": [
       "L7Ae",
-      "L7Ae domain"
+      "L7Ae domain",
+      "L7Ae motif"
      ]
     },
     {
      "answer": "TROVE domain",
      "tier": "off",
      "aliases": [
-      "TROVE"
+      "TROVE",
+      "TROVE motif"
      ]
     },
     {
      "answer": "NHL domain",
      "tier": "off",
      "aliases": [
-      "NHL"
+      "NHL",
+      "NHL motif"
      ]
     },
     {
@@ -12988,21 +13179,24 @@
      "answer": "KOW motif",
      "tier": "low",
      "aliases": [
-      "KOW"
+      "KOW",
+      "KOW domain"
      ]
     },
     {
      "answer": "TRAM domain",
      "tier": "low",
      "aliases": [
-      "TRAM"
+      "TRAM",
+      "TRAM motif"
      ]
     },
     {
      "answer": "CRM domain",
      "tier": "low",
      "aliases": [
-      "CRM"
+      "CRM",
+      "CRM motif"
      ]
     }
    ],
@@ -13014,7 +13208,17 @@
     "PDZ domain",
     "WW domain",
     "chromodomain",
-    "Tudor domain"
+    "Tudor domain",
+    "PH domain",
+    "EH domain",
+    "C1 domain",
+    "C2 domain",
+    "LIM domain",
+    "VH domain",
+    "GRAM domain",
+    "SRA domain",
+    "PAS domain",
+    "DM domain"
    ]
   },
   {

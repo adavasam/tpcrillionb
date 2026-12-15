@@ -5,7 +5,9 @@ import { fileURLToPath } from 'node:url';
 import { loadBanks, checkBank, readJson } from './lib.mjs';
 import { decodeDay, normalize, matchAnswer, keysOf } from '../site/js/rules.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url)), errors = [], fail = m => errors.push(m);
-const banks = loadBanks(root + 'content/banks'); for (const b of banks) errors.push(...checkBank(b).errors);
+const banks = loadBanks(root + 'content/banks'), scheduled = new Set(readJson(root + 'content/schedule.json').flat());
+// Banks that are still drafts may have problems; anything on the schedule may not.
+let drafts = 0; for (const b of banks) { const e = checkBank(b).errors; if (b.prompts.some(p => scheduled.has(p.id))) errors.push(...e); else if (e.length) drafts++; }
 const byId = new Map(banks.flatMap(b => b.prompts.map(p => [p.id, p])));
 const config = readJson(root + 'site/data/config.json'), files = readdirSync(root + 'site/data/days').sort();
 if (!/^\d{4}-\d\d-\d\d$/.test(config.start)) fail('config.start is not a date');
@@ -32,5 +34,5 @@ for (const f of walk(root + 'site')) {
   if (/(?:src|href)="\/|url\(['"]?\/|fetch\(['"`]\//.test(text)) fail(`${f}: has a root-absolute path, which breaks on project Pages`);
 }
 errors.slice(0, 60).forEach(e => console.log('ERROR ' + e));
-console.log(`${config.days} days, ${ids.size} prompts, ${answers} answers, ${close} same-family repeats under 21 days, ${errors.length} errors`);
+console.log(`${config.days} days, ${ids.size} prompts, ${answers} answers, ${close} same-family repeats under 21 days, ${errors.length} errors${drafts ? `; ${drafts} unscheduled draft bank(s) need work` : ''}`);
 process.exit(errors.length ? 1 : 0);

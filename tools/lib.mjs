@@ -48,12 +48,28 @@ export function checkBank(bank) {
 export function loadBanks(dir) {
   return existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => ({ file: f, ...readJson(`${dir}/${f}`) })) : [];
 }
+// Letters used by a word as bits. One edit changes at most two of them, which rules out most pairs cheaply.
+const maskOf = s => { let m = 0; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); m |= 1 << (c >= 97 ? c - 97 : 26 + c % 6); } return m; };
+const bits = n => { n -= (n >>> 1) & 0x55555555; n = (n & 0x33333333) + ((n >>> 2) & 0x33333333); return Math.imul((n + (n >>> 4)) & 0x0f0f0f0f, 0x01010101) >>> 24; };
+const indexes = new WeakMap();
+function indexOf(lexicon) {
+  if (!indexes.has(lexicon)) {
+    const byLength = new Map();
+    for (const term of lexicon) { if (!allowanceFor(term)) continue; if (!byLength.has(term.length)) byLength.set(term.length, { terms: [], masks: [] }); const b = byLength.get(term.length); b.terms.push(term); b.masks.push(maskOf(term)); }
+    indexes.set(lexicon, byLength);
+  }
+  return indexes.get(lexicon);
+}
 /** Real terms within typo range of an accepted answer, so the game never "corrects" into a different molecule. */
 export function nearTerms(prompt, lexicon) {
-  const keys = [...new Set(prompt.answers.flatMap(keysOf))], own = new Set(keys), near = new Set((prompt.reject || []).map(normalize));
-  for (const term of lexicon) {
-    if (own.has(term) || !allowanceFor(term)) continue;
-    if (keys.some(k => distance(term, k, allowanceFor(term)) <= allowanceFor(term))) near.add(term);
+  const keys = [...new Set(prompt.answers.flatMap(keysOf))], own = new Set(keys), near = new Set((prompt.reject || []).map(normalize)), index = indexOf(lexicon);
+  for (const k of keys) {
+    const mask = maskOf(k);
+    for (let length = k.length - 2; length <= k.length + 2; length++) {
+      const bucket = index.get(length); if (!bucket) continue;
+      const allow = allowanceFor(bucket.terms[0]); if (Math.abs(length - k.length) > allow) continue;
+      for (let i = 0; i < bucket.terms.length; i++) if (bits(mask ^ bucket.masks[i]) <= allow * 2 && distance(bucket.terms[i], k, allow) <= allow) near.add(bucket.terms[i]);
+    }
   }
   return [...near].filter(k => k && !own.has(k)).sort();
 }

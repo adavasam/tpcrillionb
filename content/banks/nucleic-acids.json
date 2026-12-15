@@ -9,9 +9,11 @@
    "note": "Catgut, the old surgical suture, is made from animal intestine, usually from sheep or cattle, and not from cats.",
    "sources": [
     "enable1 public-domain English word list, https://raw.githubusercontent.com/dolph/dictionary/master/enable1.txt",
-    "Webster's Second International word list shipped with macOS (/usr/share/dict/words)",
-    "Wikipedia: Catgut, https://en.wikipedia.org/wiki/Catgut",
-    "General knowledge: guac and ta-ta are listed in current American dictionaries; Gattaca (1997), a science-fiction film whose title uses only the letters G, A, T and C"
+    "General knowledge: guac and ta-ta are listed in current American dictionaries; Gattaca (1997), a science-fiction film whose title uses only the letters G, A, T and C",
+    "Merriam-Webster dictionary, https://www.merriam-webster.com/dictionary/tacca",
+    "Merriam-Webster dictionary, https://www.merriam-webster.com/dictionary/attacca",
+    "Merriam-Webster dictionary, https://www.merriam-webster.com/dictionary/guaca",
+    "Merriam-Webster: catgut, https://www.merriam-webster.com/dictionary/catgut"
    ],
    "answers": [
     {
@@ -167,6 +169,18 @@
     {
      "answer": "agua",
      "tier": "off"
+    },
+    {
+     "answer": "Tacca",
+     "tier": "off"
+    },
+    {
+     "answer": "attacca",
+     "tier": "low"
+    },
+    {
+     "answer": "guaca",
+     "tier": "off"
     }
    ],
    "reject": []
@@ -275,9 +289,8 @@
    "family": "helix-anatomy",
    "note": "In solution, B-form DNA makes one full turn about every 10.5 base pairs and climbs 3.4 ångströms per pair.",
    "sources": [
-    "Wikipedia: Nucleic acid double helix, https://en.wikipedia.org/wiki/Nucleic_acid_double_helix",
-    "Wikipedia: DNA, https://en.wikipedia.org/wiki/DNA",
-    "General knowledge: anatomy of B-DNA as taught in introductory biochemistry"
+    "General knowledge: anatomy of B-DNA as taught in introductory biochemistry",
+    "General knowledge: deoxynucleosides, nucleotide residues and polymerase substrates taught in introductory biochemistry"
    ],
    "answers": [
     {
@@ -302,7 +315,17 @@
       "complementary base pairing",
       "complementarity",
       "A-T pair",
-      "G-C pair"
+      "G-C pair",
+      "Watson Crick pairing",
+      "Watson-Crick pairs",
+      "AT base pair",
+      "GC base pair",
+      "AT",
+      "GC",
+      "A:T",
+      "G:C",
+      "adenine thymine",
+      "guanine cytosine"
      ]
     },
     {
@@ -357,12 +380,16 @@
      "tier": "high",
      "aliases": [
       "groove",
-      "grooves"
+      "grooves",
+      "major grooves"
      ]
     },
     {
      "answer": "Minor groove",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "minor grooves"
+     ]
     },
     {
      "answer": "Phosphodiester bond",
@@ -659,6 +686,105 @@
      "aliases": [
       "covalent bonds"
      ]
+    },
+    {
+     "answer": "Double helix",
+     "tier": "high",
+     "aliases": [
+      "double helical",
+      "two-stranded helix"
+     ]
+    },
+    {
+     "answer": "Deoxyadenosine",
+     "tier": "low",
+     "aliases": [
+      "dA",
+      "deoxyadenosine"
+     ]
+    },
+    {
+     "answer": "dAMP",
+     "tier": "mid",
+     "aliases": [
+      "deoxyadenosine monophosphate"
+     ]
+    },
+    {
+     "answer": "dATP",
+     "tier": "mid",
+     "aliases": [
+      "deoxyadenosine triphosphate"
+     ]
+    },
+    {
+     "answer": "Deoxyguanosine",
+     "tier": "low",
+     "aliases": [
+      "dG",
+      "deoxyguanosine"
+     ]
+    },
+    {
+     "answer": "dGMP",
+     "tier": "mid",
+     "aliases": [
+      "deoxyguanosine monophosphate"
+     ]
+    },
+    {
+     "answer": "dGTP",
+     "tier": "mid",
+     "aliases": [
+      "deoxyguanosine triphosphate"
+     ]
+    },
+    {
+     "answer": "Deoxycytidine",
+     "tier": "low",
+     "aliases": [
+      "dC",
+      "deoxycytidine"
+     ]
+    },
+    {
+     "answer": "dCMP",
+     "tier": "mid",
+     "aliases": [
+      "deoxycytidine monophosphate"
+     ]
+    },
+    {
+     "answer": "dCTP",
+     "tier": "mid",
+     "aliases": [
+      "deoxycytidine triphosphate"
+     ]
+    },
+    {
+     "answer": "Thymidine",
+     "tier": "low",
+     "aliases": [
+      "dT",
+      "deoxythymidine"
+     ]
+    },
+    {
+     "answer": "dTMP",
+     "tier": "mid",
+     "aliases": [
+      "deoxythymidine monophosphate",
+      "thymidine monophosphate"
+     ]
+    },
+    {
+     "answer": "dTTP",
+     "tier": "mid",
+     "aliases": [
+      "deoxythymidine triphosphate",
+      "TTP",
+      "thymidine triphosphate"
+     ]
     }
    ],
    "reject": [
@@ -679,17 +805,32 @@
    "family": "dna-forms",
    "note": "The human mitochondrial genome is a circle of 16,569 base pairs carrying just 37 genes.",
    "sources": [
-    "Wikipedia: DNA, https://en.wikipedia.org/wiki/DNA",
-    "Wikipedia: Nucleic acid double helix, https://en.wikipedia.org/wiki/Nucleic_acid_double_helix",
-    "General knowledge: DNA abbreviations used across molecular biology, genomics and virology; human mtDNA length from the revised Cambridge Reference Sequence"
+    "General knowledge: DNA abbreviations used across molecular biology, genomics and virology; human mtDNA length from the revised Cambridge Reference Sequence",
+    "Persistence of Unintegrated HIV DNA, https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2022.847816/full",
+    "Free DNA in Circulation and its Importance, https://www.eurjther.com/index.php/home/article/view/1290",
+    "Towards systematic nomenclature for cell-free DNA, https://pmc.ncbi.nlm.nih.gov/articles/PMC7981329/pdf/#page=3"
    ],
    "answers": [
     {
-     "answer": "cDNA",
+     "answer": "cDNA or C-DNA",
      "tier": "well",
      "aliases": [
+      "cDNA",
+      "C-DNA",
       "complementary DNA",
-      "copy DNA"
+      "copy DNA",
+      "C-form DNA",
+      "C form DNA",
+      "C-DNA helix",
+      "c",
+      "complementary",
+      "copy",
+      "cirDNA",
+      "circDNA",
+      "circulating DNA",
+      "C",
+      "cir",
+      "circ"
      ]
     },
     {
@@ -698,7 +839,12 @@
      "aliases": [
       "mitochondrial DNA",
       "mDNA",
-      "mitoDNA"
+      "mitoDNA",
+      "mt",
+      "mitochondrial",
+      "mitochondria",
+      "m",
+      "mito"
      ]
     },
     {
@@ -707,7 +853,8 @@
      "aliases": [
       "double-stranded DNA",
       "double stranded DNA",
-      "ds DNA"
+      "ds DNA",
+      "ds"
      ]
     },
     {
@@ -715,14 +862,17 @@
      "tier": "high",
      "aliases": [
       "single-stranded DNA",
-      "single stranded DNA"
+      "single stranded DNA",
+      "ss"
      ]
     },
     {
      "answer": "gDNA",
      "tier": "high",
      "aliases": [
-      "genomic DNA"
+      "genomic DNA",
+      "g",
+      "genomic"
      ]
     },
     {
@@ -732,7 +882,9 @@
       "B-DNA",
       "B form DNA",
       "branched DNA",
-      "bDNA"
+      "bDNA",
+      "B",
+      "b"
      ]
     },
     {
@@ -741,7 +893,9 @@
      "aliases": [
       "Z form DNA",
       "left-handed DNA",
-      "zDNA"
+      "zDNA",
+      "Z",
+      "z"
      ]
     },
     {
@@ -751,7 +905,13 @@
       "cell-free DNA",
       "cell free DNA",
       "circulating free DNA",
-      "ccfDNA"
+      "ccfDNA",
+      "cf",
+      "cfcDNA",
+      "fcDNA",
+      "ccf",
+      "cfc",
+      "fc"
      ]
     },
     {
@@ -760,7 +920,14 @@
      "aliases": [
       "circulating tumor DNA",
       "circulating tumour DNA",
-      "calf thymus DNA"
+      "calf thymus DNA",
+      "ct",
+      "cftDNA",
+      "cfTDNA",
+      "cell-free tumor DNA",
+      "cell-free tumour DNA",
+      "cft",
+      "cfT"
      ]
     },
     {
@@ -770,7 +937,9 @@
       "A-DNA",
       "aDNA",
       "A form DNA",
-      "ancient DNA"
+      "ancient DNA",
+      "A",
+      "a"
      ]
     },
     {
@@ -779,7 +948,12 @@
      "aliases": [
       "pDNA",
       "plasmid DNA",
-      "Pauling DNA"
+      "Pauling DNA",
+      "p",
+      "P-DNA",
+      "P form DNA",
+      "plasmid",
+      "P"
      ]
     },
     {
@@ -789,7 +963,14 @@
       "eDNA",
       "environmental DNA",
       "extracellular DNA",
-      "exDNA"
+      "exDNA",
+      "e",
+      "E-DNA",
+      "E form DNA",
+      "eoDNA",
+      "ex",
+      "E",
+      "eo"
      ]
     },
     {
@@ -797,14 +978,18 @@
      "tier": "mid",
      "aliases": [
       "ribosomal DNA",
-      "recombinant DNA"
+      "recombinant DNA",
+      "r",
+      "ribosomal",
+      "recombinant"
      ]
     },
     {
      "answer": "ecDNA",
      "tier": "mid",
      "aliases": [
-      "extrachromosomal DNA"
+      "extrachromosomal DNA",
+      "ec"
      ]
     },
     {
@@ -813,21 +998,27 @@
      "aliases": [
       "tDNA",
       "T-DNA",
-      "transfer DNA"
+      "transfer DNA",
+      "T",
+      "total DNA",
+      "t"
      ]
     },
     {
      "answer": "cpDNA",
      "tier": "low",
      "aliases": [
-      "chloroplast DNA"
+      "chloroplast DNA",
+      "cp",
+      "chloroplast"
      ]
     },
     {
      "answer": "eccDNA",
      "tier": "low",
      "aliases": [
-      "extrachromosomal circular DNA"
+      "extrachromosomal circular DNA",
+      "ecc"
      ]
     },
     {
@@ -837,7 +1028,9 @@
       "H-DNA",
       "hDNA",
       "heteroduplex DNA",
-      "hinged DNA"
+      "hinged DNA",
+      "H",
+      "h"
      ]
     },
     {
@@ -845,14 +1038,18 @@
      "tier": "low",
      "aliases": [
       "nuclear DNA",
-      "nuDNA"
+      "nuDNA",
+      "n",
+      "nuclear",
+      "nu"
      ]
     },
     {
      "answer": "scDNA",
      "tier": "low",
      "aliases": [
-      "supercoiled DNA"
+      "supercoiled DNA",
+      "sc"
      ]
     },
     {
@@ -860,7 +1057,8 @@
      "tier": "low",
      "aliases": [
       "covalently closed circular DNA",
-      "ccc DNA"
+      "ccc DNA",
+      "ccc"
      ]
     },
     {
@@ -870,7 +1068,9 @@
       "xDNA",
       "X chromosome DNA",
       "expanded DNA",
-      "X-DNA"
+      "X-DNA",
+      "X",
+      "x"
      ]
     },
     {
@@ -879,15 +1079,9 @@
      "aliases": [
       "Y chromosome DNA",
       "Y chromosomal DNA",
-      "Y-DNA"
-     ]
-    },
-    {
-     "answer": "C-form DNA",
-     "tier": "low",
-     "aliases": [
-      "C form DNA",
-      "C-DNA helix"
+      "Y-DNA",
+      "y",
+      "Y"
      ]
     },
     {
@@ -897,7 +1091,9 @@
       "mirror-image DNA",
       "mirror image DNA",
       "L form DNA",
-      "lDNA"
+      "lDNA",
+      "L",
+      "l"
      ]
     },
     {
@@ -906,7 +1102,9 @@
      "aliases": [
       "stretched DNA",
       "sDNA",
-      "slipped-strand DNA"
+      "slipped-strand DNA",
+      "S",
+      "s"
      ]
     },
     {
@@ -915,14 +1113,16 @@
      "aliases": [
       "cell-free fetal DNA",
       "fetal DNA",
-      "cell free foetal DNA"
+      "cell free foetal DNA",
+      "cff"
      ]
     },
     {
      "answer": "rcDNA",
      "tier": "low",
      "aliases": [
-      "relaxed circular DNA"
+      "relaxed circular DNA",
+      "rc"
      ]
     },
     {
@@ -930,14 +1130,17 @@
      "tier": "low",
      "aliases": [
       "noncoding DNA",
-      "non-coding DNA"
+      "non-coding DNA",
+      "nc"
      ]
     },
     {
      "answer": "vDNA",
      "tier": "low",
      "aliases": [
-      "viral DNA"
+      "viral DNA",
+      "v",
+      "viral"
      ]
     },
     {
@@ -945,7 +1148,9 @@
      "tier": "low",
      "aliases": [
       "satellite DNA",
-      "stDNA"
+      "stDNA",
+      "sat",
+      "st"
      ]
     },
     {
@@ -953,7 +1158,8 @@
      "tier": "low",
      "aliases": [
       "high molecular weight DNA",
-      "high-molecular-weight DNA"
+      "high-molecular-weight DNA",
+      "HMW"
      ]
     },
     {
@@ -961,14 +1167,16 @@
      "tier": "low",
      "aliases": [
       "tricyclo-DNA",
-      "tricyclo DNA"
+      "tricyclo DNA",
+      "tc"
      ]
     },
     {
      "answer": "ocDNA",
      "tier": "low",
      "aliases": [
-      "open circular DNA"
+      "open circular DNA",
+      "oc"
      ]
     },
     {
@@ -976,7 +1184,8 @@
      "tier": "low",
      "aliases": [
       "sedimentary ancient DNA",
-      "sediment DNA"
+      "sediment DNA",
+      "seda"
      ]
     },
     {
@@ -984,21 +1193,25 @@
      "tier": "off",
      "aliases": [
       "dDNA",
-      "D form DNA"
+      "D form DNA",
+      "D",
+      "d"
      ]
     },
     {
      "answer": "kDNA",
      "tier": "off",
      "aliases": [
-      "kinetoplast DNA"
+      "kinetoplast DNA",
+      "k"
      ]
     },
     {
      "answer": "msDNA",
      "tier": "off",
      "aliases": [
-      "multicopy single-stranded DNA"
+      "multicopy single-stranded DNA",
+      "ms"
      ]
     },
     {
@@ -1006,14 +1219,17 @@
      "tier": "off",
      "aliases": [
       "invertebrate-derived DNA",
-      "invertebrate derived DNA"
+      "invertebrate derived DNA",
+      "i",
+      "integrated DNA"
      ]
     },
     {
      "answer": "dbDNA",
      "tier": "off",
      "aliases": [
-      "doggybone DNA"
+      "doggybone DNA",
+      "db"
      ]
     },
     {
@@ -1021,7 +1237,9 @@
      "tier": "off",
      "aliases": [
       "autosomal DNA",
-      "atDNA"
+      "atDNA",
+      "au",
+      "at"
      ]
     },
     {
@@ -1029,21 +1247,99 @@
      "tier": "off",
      "aliases": [
       "circular single-stranded DNA",
-      "circular ssDNA"
+      "circular ssDNA",
+      "css"
      ]
     },
     {
      "answer": "ptDNA",
      "tier": "off",
      "aliases": [
-      "plastid DNA"
+      "plastid DNA",
+      "pt"
      ]
     },
     {
      "answer": "mcDNA",
      "tier": "off",
      "aliases": [
-      "minicircle DNA"
+      "minicircle DNA",
+      "mc"
+     ]
+    },
+    {
+     "answer": "uDNA",
+     "tier": "low",
+     "aliases": [
+      "u",
+      "unintegrated DNA"
+     ]
+    },
+    {
+     "answer": "fDNA",
+     "tier": "low",
+     "aliases": [
+      "f",
+      "free DNA",
+      "free"
+     ]
+    },
+    {
+     "answer": "cfmtDNA",
+     "tier": "low",
+     "aliases": [
+      "cfmt",
+      "cfmDNA",
+      "cfm",
+      "cell-free mitochondrial DNA",
+      "cell free mitochondrial DNA",
+      "cell-free maternal DNA"
+     ]
+    },
+    {
+     "answer": "cfnDNA",
+     "tier": "low",
+     "aliases": [
+      "cfn",
+      "cell-free nuclear DNA"
+     ]
+    },
+    {
+     "answer": "cfsDNA",
+     "tier": "low",
+     "aliases": [
+      "cfs",
+      "cell-free seminal DNA"
+     ]
+    },
+    {
+     "answer": "csbDNA",
+     "tier": "low",
+     "aliases": [
+      "csb",
+      "cell-surface bound extracellular DNA"
+     ]
+    },
+    {
+     "answer": "ucfDNA",
+     "tier": "low",
+     "aliases": [
+      "ucf",
+      "urinary cell-free DNA"
+     ]
+    },
+    {
+     "answer": "ddcfDNA",
+     "tier": "low",
+     "aliases": [
+      "ddcf",
+      "donor-derived cell-free DNA",
+      "donor derived cell free DNA",
+      "dcfDNA",
+      "dcf",
+      "cfdDNA",
+      "cfd",
+      "donor-specific cell-free DNA"
      ]
     }
    ],
@@ -1056,14 +1352,7 @@
    "family": "dna-history",
    "note": "Friedrich Miescher found \"nuclein\" in pus washed from surgical bandages in 1869, decades before anyone knew what it did.",
    "sources": [
-    "Wikipedia: DNA (History section), https://en.wikipedia.org/wiki/DNA",
-    "Wikipedia: History of molecular biology, https://en.wikipedia.org/wiki/History_of_molecular_biology",
-    "General knowledge: standard histories of the double helix and of nucleic acid chemistry",
-    "Wikipedia: Max Perutz (he gave Watson and Crick the King's College report), https://en.wikipedia.org/wiki/Max_Perutz",
-    "Wikipedia: Michael Creeth, https://en.wikipedia.org/wiki/Michael_Creeth",
-    "Wikipedia: Denis Jordan, https://en.wikipedia.org/wiki/Denis_Jordan",
-    "Wikipedia: June Lindsey, https://en.wikipedia.org/wiki/June_Lindsey",
-    "Wikipedia: Sven Furberg, https://en.wikipedia.org/wiki/Sven_Furberg"
+    "General knowledge: standard histories of the double helix and of nucleic acid chemistry"
    ],
    "answers": [
     {
@@ -1440,7 +1729,6 @@
    "family": "standard-ntps",
    "note": "A growing human cell keeps its DNA building blocks scarce: ribonucleotides outnumber deoxyribonucleotides many times over.",
    "sources": [
-    "Wikipedia: Nucleotide (dNTP pools and synthesis), https://en.wikipedia.org/wiki/Nucleotide",
     "General knowledge: polymerase substrates and nucleotide pools, taught with DNA replication and transcription"
    ],
    "answers": [
@@ -1533,7 +1821,8 @@
     "guanosine diphosphate",
     "deoxyuridine triphosphate",
     "inosine triphosphate",
-    "dideoxycytidine triphosphate"
+    "dideoxycytidine triphosphate",
+    "adenine triphosphate"
    ]
   },
   {
@@ -1543,13 +1832,8 @@
    "family": "purines",
    "note": "Emil Fischer built the word purine from the Latin \"purum uricum\", a nod to uric acid, and won the 1902 Nobel Prize partly for this chemistry.",
    "sources": [
-    "Wikipedia: Purine, https://en.wikipedia.org/wiki/Purine",
-    "Wikipedia: Nucleoside analogue, https://en.wikipedia.org/wiki/Nucleoside_analogue",
     "General knowledge: Emil Fischer's 1902 Nobel Prize for sugar and purine syntheses; structures of methylxanthines, purine antimetabolites and acyclic nucleoside drugs",
-    "Cytokinin biosynthesis and regulation (zeatin, isopentenyladenine), https://pubmed.ncbi.nlm.nih.gov/16492474/",
-    "Linagliptin, a xanthine-based DPP-4 inhibitor, https://pubmed.ncbi.nlm.nih.gov/19947894/",
-    "Protonated saxitoxin and neosaxitoxin (tetrahydropurine skeleton), https://pubmed.ncbi.nlm.nih.gov/15047052/",
-    "Triacanthine, an alkaloid of Gleditsia triacanthos, https://pubmed.ncbi.nlm.nih.gov/31421400/"
+    "Leonhardt et al., natural 6-methylpurine from Collybia maculata, https://www.degruyter.com/document/doi/10.1515/znc-1987-0415/pdf#page=1"
    ],
    "answers": [
     {
@@ -1912,6 +2196,10 @@
       "N6-(2-isopentenyl)adenine",
       "isopentenyl adenine"
      ]
+    },
+    {
+     "answer": "6-Methylpurine",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1931,7 +2219,8 @@
     "purpurin",
     "puromycin",
     "sildenafil",
-    "pteridine"
+    "pteridine",
+    "8-azaguanine"
    ]
   },
   {
@@ -1941,11 +2230,10 @@
    "family": "dna-melting",
    "note": "PCR usually melts DNA at about 94 to 98 °C, so it came to rely on a polymerase from a hot-spring bacterium.",
    "sources": [
-    "Wikipedia: Nucleic acid thermodynamics, https://en.wikipedia.org/wiki/Nucleic_acid_thermodynamics",
-    "Wikipedia: DNA (helicases), https://en.wikipedia.org/wiki/DNA",
     "General knowledge: DNA denaturation and strand-separating proteins, as taught in molecular biology",
-    "CRISPR-Cas12a DNA clamping and unwinding, https://pubmed.ncbi.nlm.nih.gov/35836018/",
-    "Recovering the denaturing effect of methylmercuric hydroxide, https://pubmed.ncbi.nlm.nih.gov/1380250/"
+    "Structural mechanisms of DNA binding and unwinding in bacterial RecQ helicases, https://pmc.ncbi.nlm.nih.gov/articles/PMC4394303/",
+    "Single Strand Binding Proteins Increase the Processivity of DNA Unwinding by the Hepatitis C Virus Helicase, https://pmc.ncbi.nlm.nih.gov/articles/PMC2249756/",
+    "Levine, Gordon and Jencks (1963), The Relationship of Structure to the Effectiveness of Denaturing Agents for Deoxyribonucleic Acid (primary paper reproduced in USPTO record), https://ptacts.uspto.gov/ptacts/public-informations/petitions/1499197/download-documents?artifactId=i6TPl7wNRzUMq6K8z7cqxBqdohdweavMYQttA95FJpMsdS2VfV6xkRc#page=2"
    ],
    "answers": [
     {
@@ -2219,6 +2507,75 @@
      "aliases": [
       "trichloroacetate"
      ]
+    },
+    {
+     "answer": "RecQ helicase",
+     "tier": "low",
+     "aliases": [
+      "RecQ"
+     ]
+    },
+    {
+     "answer": "PcrA helicase",
+     "tier": "low",
+     "aliases": [
+      "PcrA"
+     ]
+    },
+    {
+     "answer": "RNA helicase",
+     "tier": "low"
+    },
+    {
+     "answer": "Phenol",
+     "tier": "mid"
+    },
+    {
+     "answer": "Pyridine",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiourea",
+     "tier": "low"
+    },
+    {
+     "answer": "Acetonitrile",
+     "tier": "low",
+     "aliases": [
+      "MeCN",
+      "ACN"
+     ]
+    },
+    {
+     "answer": "Salicylate",
+     "tier": "low",
+     "aliases": [
+      "sodium salicylate"
+     ]
+    },
+    {
+     "answer": "Acetamide",
+     "tier": "low"
+    },
+    {
+     "answer": "Aniline",
+     "tier": "low"
+    },
+    {
+     "answer": "1,4-Dioxane",
+     "tier": "low",
+     "aliases": [
+      "dioxane"
+     ]
+    },
+    {
+     "answer": "Hepatitis C virus NS3 helicase",
+     "tier": "low",
+     "aliases": [
+      "HCV NS3",
+      "NS3 helicase",
+      "NS3"
+     ]
     }
    ],
    "reject": [
@@ -2235,12 +2592,9 @@
    "family": "eponyms",
    "note": "Karst Hoogsteen described his alternative A-T pairing in 1959, after crystals of 9-methyladenine and 1-methylthymine refused to pair as expected.",
    "sources": [
-    "Wikipedia: Base pair, https://en.wikipedia.org/wiki/Base_pair",
-    "Wikipedia: Non-canonical base pairing, https://en.wikipedia.org/wiki/Non-canonical_base_pairing",
-    "Wikipedia: Feulgen stain, https://en.wikipedia.org/wiki/Feulgen_stain",
-    "Wikipedia: Nucleic acid thermodynamics, https://en.wikipedia.org/wiki/Nucleic_acid_thermodynamics",
     "General knowledge: eponyms taught in molecular biology (Southern blot, Holliday junction, Pribnow box, Gibson assembly and similar)",
-    "Wikipedia: Boom method, https://en.wikipedia.org/wiki/Boom_method"
+    "US Patent 4201693, Schiff reagent history and DNA staining, https://patents.justia.com/patent/4201693",
+    "Kansas State University: Feulgen staining with Schiff reagent, https://www.k-state.edu/wgrc/resources/electronic_lab/feul_stain_prot.html"
    ],
    "answers": [
     {
@@ -2665,6 +3019,15 @@
       "Boom",
       "Boom method"
      ]
+    },
+    {
+     "answer": "Hugo Schiff",
+     "tier": "low",
+     "aliases": [
+      "Schiff",
+      "Schiff's reagent",
+      "Schiff reagent"
+     ]
     }
    ],
    "reject": [
@@ -2685,12 +3048,8 @@
    "family": "dna-forms",
    "note": "One of the first DNA crystal structures, a six-base-pair duplex solved at MIT in 1979, turned out to be left-handed, unlike the famous B form.",
    "sources": [
-    "Wikipedia: DNA, https://en.wikipedia.org/wiki/DNA",
-    "Wikipedia: Nucleic acid double helix, https://en.wikipedia.org/wiki/Nucleic_acid_double_helix",
-    "Wikipedia: Z-DNA, https://en.wikipedia.org/wiki/Z-DNA",
-    "Detection of alternative DNA structures and its implications for human disease (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC12673489/",
-    "DNA minidumbbell structure and stability, https://pubmed.ncbi.nlm.nih.gov/33807305/",
-    "G-triplex structures (review), https://pubmed.ncbi.nlm.nih.gov/41226262/"
+    "Marsh et al. (1995), A new DNA nanostructure, the G-wire, https://academic.oup.com/nar/article-pdf/23/4/696/7123817/23-4-696.pdf#page=1",
+    "General knowledge: nucleic-acid chemistry, RNA folding, molecular biology and biochemical nomenclature taught in biochemistry and graduate chemical biology"
    ],
    "answers": [
     {
@@ -2725,7 +3084,8 @@
       "A form",
       "A-form DNA",
       "A-form helix",
-      "A"
+      "A",
+      "A DNA"
      ]
     },
     {
@@ -3105,6 +3465,16 @@
       "flap structure",
       "DNA flap"
      ]
+    },
+    {
+     "answer": "G-wire",
+     "tier": "low",
+     "aliases": [
+      "G wire",
+      "G-wires",
+      "guanine wire",
+      "G nanowire"
+     ]
     }
    ],
    "reject": [
@@ -3122,13 +3492,7 @@
    "family": "rna-motifs",
    "note": "Crystallographers sometimes graft tetraloops and their docking sites onto other RNAs as built-in handles that help crystals form.",
    "sources": [
-    "Wikipedia: Nucleic acid tertiary structure, https://en.wikipedia.org/wiki/Nucleic_acid_tertiary_structure",
-    "Wikipedia: Nucleic acid secondary structure, https://en.wikipedia.org/wiki/Nucleic_acid_secondary_structure",
-    "Wikipedia: Stem-loop, https://en.wikipedia.org/wiki/Stem-loop",
-    "Clustering RNA structural motifs in ribosomal RNAs (kink-turn, C-loop, sarcin-ricin and related motifs), https://pmc.ncbi.nlm.nih.gov/articles/PMC3273805/",
-    "A common motif organizes multi-helix loops in rRNA (loop E and sarcin-ricin), https://pubmed.ncbi.nlm.nih.gov/9784367/",
-    "Feature-based 3D motif filtering for ribosomal RNA (pi-turn), https://pubmed.ncbi.nlm.nih.gov/21873638/",
-    "S-turn in the ykkC RNA motif, https://pubmed.ncbi.nlm.nih.gov/29877798/"
+    "General knowledge: nucleic-acid chemistry, RNA folding, molecular biology and biochemical nomenclature taught in biochemistry and graduate chemical biology"
    ],
    "answers": [
     {
@@ -3181,7 +3545,8 @@
       "helix",
       "A-form",
       "A-RNA",
-      "base-paired stem"
+      "base-paired stem",
+      "A form helix"
      ]
     },
     {
@@ -3301,7 +3666,8 @@
      "aliases": [
       "A-minor",
       "A minor",
-      "A-minor interaction"
+      "A-minor interaction",
+      "A minor motif"
      ]
     },
     {
@@ -3493,6 +3859,15 @@
      "aliases": [
       "pi-turn"
      ]
+    },
+    {
+     "answer": "Watson-Crick base pair",
+     "tier": "mid",
+     "aliases": [
+      "Watson Crick pairing",
+      "canonical base pair",
+      "Watson Crick pair"
+     ]
     }
    ],
    "reject": [
@@ -3512,8 +3887,7 @@
    "note": "The first one approved, fomivirsen in 1998, was injected straight into the eye to treat a viral infection.",
    "sources": [
     "FDA Novel Drug Approvals 2025, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025",
-    "Small RNA or oligonucleotide drugs and challenges in evaluating drug-drug interactions (2025, tables of approved drugs), https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1720361/full",
-    "FDA-approved oligonucleotides review (defibrotide, imetelstat, olezarsen), https://pmc.ncbi.nlm.nih.gov/articles/PMC11945313/"
+    "Small RNA or oligonucleotide drugs and challenges in evaluating drug-drug interactions (2025, tables of approved drugs), https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1720361/full"
    ],
    "answers": [
     {
@@ -3643,7 +4017,8 @@
      "answer": "Imetelstat",
      "tier": "low",
      "aliases": [
-      "Rytelo"
+      "Rytelo",
+      "imeteIstat"
      ]
     },
     {
@@ -3717,7 +4092,9 @@
      "answer": "Transthyretin",
      "tier": "well",
      "aliases": [
-      "TTR"
+      "TTR",
+      "Transthyretin mRNA",
+      "TTR mRNA"
      ]
     },
     {
@@ -3728,7 +4105,10 @@
       "SMN",
       "survival of motor neuron 2",
       "SMN2 pre-mRNA",
-      "survival motor neuron"
+      "survival motor neuron",
+      "SMN2 mRNA",
+      "SMN2 mRNA",
+      "SMN mRNA"
      ]
     },
     {
@@ -3739,14 +4119,18 @@
       "DMD gene",
       "exon 51",
       "exon 53",
-      "exon 45"
+      "exon 45",
+      "Dystrophin mRNA",
+      "DMD mRNA"
      ]
     },
     {
      "answer": "PCSK9",
      "tier": "high",
      "aliases": [
-      "proprotein convertase subtilisin/kexin type 9"
+      "proprotein convertase subtilisin/kexin type 9",
+      "PCSK9 mRNA",
+      "PCSK9 mRNA"
      ]
     },
     {
@@ -3755,7 +4139,9 @@
      "aliases": [
       "superoxide dismutase 1",
       "superoxide dismutase",
-      "Cu/Zn superoxide dismutase"
+      "Cu/Zn superoxide dismutase",
+      "SOD1 mRNA",
+      "SOD1 mRNA"
      ]
     },
     {
@@ -3774,7 +4160,9 @@
      "aliases": [
       "ApoB",
       "ApoB-100",
-      "APOB"
+      "APOB",
+      "Apolipoprotein B mRNA",
+      "APOB mRNA"
      ]
     },
     {
@@ -3784,7 +4172,9 @@
       "ApoC3",
       "APOC3",
       "apoC-III",
-      "apolipoprotein C3"
+      "apolipoprotein C3",
+      "Apolipoprotein C-III mRNA",
+      "APOC3 mRNA"
      ]
     },
     {
@@ -3814,7 +4204,9 @@
       "aminolevulinate synthase 1",
       "ALA synthase",
       "5-aminolevulinate synthase 1",
-      "delta-aminolevulinic acid synthase 1"
+      "delta-aminolevulinic acid synthase 1",
+      "ALAS1 mRNA",
+      "ALAS1 mRNA"
      ]
     },
     {
@@ -3825,7 +4217,11 @@
       "antithrombin III",
       "antithrombin 3",
       "AT3",
-      "ATIII"
+      "ATIII",
+      "Antithrombin mRNA",
+      "SERPINC1 mRNA",
+      "AT3 mRNA",
+      "ATIII mRNA"
      ]
     },
     {
@@ -3834,7 +4230,10 @@
      "aliases": [
       "glycolate oxidase",
       "hydroxyacid oxidase 1",
-      "GO"
+      "GO",
+      "HAO1 mRNA",
+      "HAO1 mRNA",
+      "GO mRNA"
      ]
     },
     {
@@ -3843,7 +4242,10 @@
      "aliases": [
       "lactate dehydrogenase A",
       "lactate dehydrogenase",
-      "LDH"
+      "LDH",
+      "LDHA mRNA",
+      "LDHA mRNA",
+      "LDH mRNA"
      ]
     },
     {
@@ -3854,7 +4256,10 @@
       "plasma prekallikrein",
       "PKK",
       "kallikrein",
-      "plasma kallikrein"
+      "plasma kallikrein",
+      "Prekallikrein mRNA",
+      "KLKB1 mRNA",
+      "PKK mRNA"
      ]
     },
     {
@@ -3867,7 +4272,11 @@
       "immediate early 2",
       "cytomegalovirus",
       "CMV major immediate early region",
-      "UL122"
+      "UL122",
+      "Cytomegalovirus IE2 mRNA",
+      "CMV mRNA",
+      "IE2 mRNA",
+      "UL122 mRNA"
      ]
     }
    ],
@@ -3888,10 +4297,8 @@
    "family": "riboswitches",
    "note": "More than 55 riboswitch classes have been validated, and many sense coenzymes or signals built from RNA-like parts, perhaps relics of an RNA world.",
    "sources": [
-    "The Biochemical Landscape of Riboswitch Ligands (Breaker lab review), https://pmc.ncbi.nlm.nih.gov/articles/PMC9971707/",
-    "Discovering riboswitches: the past and the future, https://pmc.ncbi.nlm.nih.gov/articles/PMC10043782/",
-    "Wikipedia: Riboswitch, https://en.wikipedia.org/wiki/Riboswitch",
-    "The czcD (NiCo) riboswitch responds to iron(II), https://pubmed.ncbi.nlm.nih.gov/32250107/"
+    "Ribocentre-switch: ADP riboswitch, https://riboswitch.ribocentre.org/docs/ADP/",
+    "Salvail and Breaker, Riboswitches (2023), https://pmc.ncbi.nlm.nih.gov/articles/PMC11207198/"
    ],
    "answers": [
     {
@@ -4236,6 +4643,27 @@
       "ferrous iron",
       "ferrous ion"
      ]
+    },
+    {
+     "answer": "CDP",
+     "tier": "low",
+     "aliases": [
+      "cytidine diphosphate"
+     ]
+    },
+    {
+     "answer": "dADP",
+     "tier": "low",
+     "aliases": [
+      "deoxyadenosine diphosphate"
+     ]
+    },
+    {
+     "answer": "dCDP",
+     "tier": "low",
+     "aliases": [
+      "deoxycytidine diphosphate"
+     ]
     }
    ],
    "reject": [
@@ -4256,7 +4684,7 @@
    "text": "Name a reagent, solvent, protecting group or support used to make DNA or RNA oligos by phosphoramidite chemistry",
    "difficulty": "medium",
    "family": "oligo-synthesis",
-   "note": "Synthesizers build DNA from 3' to 5', the opposite direction to natural DNA polymerases.",
+   "note": "Standard phosphoramidite synthesis builds DNA from 3' to 5', the opposite direction to natural DNA polymerases.",
    "sources": [
     "Wikipedia: Oligonucleotide synthesis, https://en.wikipedia.org/wiki/Oligonucleotide_synthesis",
     "General knowledge: standard phosphoramidite cycle (detritylation, coupling, capping, oxidation) and deprotection reagents"
@@ -4689,12 +5117,8 @@
    "family": "xna-backbones",
    "note": "Some XNAs can be copied by engineered polymerases and can even fold into working catalysts, nicknamed XNAzymes.",
    "sources": [
-    "Wikipedia: Xeno nucleic acid, https://en.wikipedia.org/wiki/Xeno_nucleic_acid",
-    "Wikipedia: Nucleic acid analogue, https://en.wikipedia.org/wiki/Nucleic_acid_analogue",
-    "Wikipedia: Locked nucleic acid, https://en.wikipedia.org/wiki/Locked_nucleic_acid",
     "General knowledge: sugar and backbone modifications taught with antisense and siRNA chemistry",
-    "Catalysts from synthetic genetic polymers (XNAzymes), https://pubmed.ncbi.nlm.nih.gov/25470036/",
-    "Amide-modified RNA (AM1 linkage), https://pubmed.ncbi.nlm.nih.gov/32658452/"
+    "Holliger Lab, MRC Laboratory of Molecular Biology: XNA polymers and XNAzymes, https://www2.mrc-lmb.cam.ac.uk/groups/ph1/holliger_research_achievements.html"
    ],
    "answers": [
     {
@@ -5107,6 +5531,15 @@
       "N3'-P5' thiophosphoramidate",
       "NPS"
      ]
+    },
+    {
+     "answer": "Xeno nucleic acid",
+     "tier": "mid",
+     "aliases": [
+      "XNA",
+      "xeno-nucleic acid",
+      "xenonucleic acid"
+     ]
     }
    ],
    "reject": [
@@ -5124,10 +5557,9 @@
    "family": "nucleoside-drugs",
    "note": "Losing a single 3' hydroxyl group is enough to turn a nucleoside into a chain terminator, the trick behind the first HIV drug.",
    "sources": [
-    "Wikipedia: Nucleoside analogue, https://en.wikipedia.org/wiki/Nucleoside_analogue",
     "General knowledge: US-approved antimetabolite and antiviral drugs as taught in pharmacology",
-    "Pharmacological characterization of P2Y receptor subtypes (calls ticagrelor a nucleoside analogue and cangrelor a nucleotide analogue), https://pubmed.ncbi.nlm.nih.gov/37697211/",
-    "TAS-102 mechanism of action, https://pubmed.ncbi.nlm.nih.gov/26428513/"
+    "WHO Drug Information Circular (17 December 1976), reproduced in US Congressional hearing record, https://www.govinfo.gov/content/pkg/CHRG-95hhrg32427O/pdf/CHRG-95hhrg32427O.pdf#page=133",
+    "FDA GSRS: Azaribine, https://precision.fda.gov/uniisearch/srs/unii/K1U80DO9EB"
    ],
    "answers": [
     {
@@ -5529,6 +5961,15 @@
      "aliases": [
       "Zyloprim"
      ]
+    },
+    {
+     "answer": "Azaribine",
+     "tier": "off",
+     "aliases": [
+      "Triazure",
+      "6-azauridine triacetate",
+      "6-azauridine 2',3',5'-triacetate"
+     ]
     }
    ],
    "reject": [
@@ -5555,16 +5996,7 @@
    "family": "nucleotide-messengers",
    "note": "Earl Sutherland won the 1971 Nobel Prize in Physiology or Medicine for work that uncovered the first second messenger.",
    "sources": [
-    "Wikipedia: Second messenger system, https://en.wikipedia.org/wiki/Second_messenger_system",
-    "Wikipedia: Cyclic nucleotide, https://en.wikipedia.org/wiki/Cyclic_nucleotide",
-    "Nucleotide immune signaling in CBASS, Pycsar, Thoeris, and CRISPR anti-phage defense, https://pmc.ncbi.nlm.nih.gov/articles/PMC12335278/",
-    "The lost language of the RNA World (nucleotide messengers and ZTP), https://pmc.ncbi.nlm.nih.gov/articles/PMC5789781/",
-    "Divergent viral phosphodiesterases for immune signaling evasion (cUMP-AMP and c-di-UMP), https://pmc.ncbi.nlm.nih.gov/articles/PMC12730640/",
-    "Antiviral type III CRISPR signalling via conjugation of ATP and SAM, https://pmc.ncbi.nlm.nih.gov/articles/PMC10600005/",
-    "Expanding arsenal of type III CRISPR-Cas antiviral defense, https://pmc.ncbi.nlm.nih.gov/articles/PMC13818659/",
-    "The mysterious diadenosine tetraphosphate (Ap4A as a second messenger), https://pubmed.ncbi.nlm.nih.gov/37223742/",
-    "Fhit and the alarmone Ap3A, https://pubmed.ncbi.nlm.nih.gov/35522782/",
-    "ADPR as a second messenger acting on TRPM2, https://pubmed.ncbi.nlm.nih.gov/22975787/"
+    "General knowledge: nucleic-acid chemistry, RNA folding, molecular biology and biochemical nomenclature taught in biochemistry and graduate chemical biology"
    ],
    "answers": [
     {
@@ -5830,17 +6262,9 @@
    "family": "oligo-ordering",
    "note": "Standard DNA primers are sold with a free hydroxyl at both ends; a 5' phosphate, needed by ligase, costs extra.",
    "sources": [
-    "IDT catalog: attachment chemistry and linkers, https://www.idtdna.com/site/Catalog/Modifications/Category/2",
-    "IDT catalog: fluorophores, https://www.idtdna.com/site/Catalog/Modifications/Category/3",
-    "IDT catalog: Iowa Black dark quenchers, https://www.idtdna.com/site/Catalog/Modifications/Category/4",
-    "IDT catalog: dark quenchers, https://www.idtdna.com/site/Catalog/Modifications/Category/5",
     "IDT catalog: spacers, https://www.idtdna.com/site/Catalog/Modifications/Category/6",
-    "IDT catalog: modified bases, https://www.idtdna.com/site/Catalog/Modifications/Category/7",
-    "Eurofins Genomics modification price list (Alexa Fluor 350 and 555, QSY 7, BBQ-650, CAL Fluor, VIC, DNP), https://eurofinsgenomics.com/en/products/dnarna-synthesis/modifications",
     "Gene Link modification price list (ferrocene, pyrene, acridine, psoralen, tocopherol, palmitate, GalNAc, tetrazine, TCO, BCN, maleimide, Cy7, Cy3.5, Quasar, Eclipse), https://www.genelink.com/newsite/products/modoligosINFO.asp",
-    "Thermo Fisher custom DNA oligo options (Pacific Blue, BODIPY, aldehyde), https://www.thermofisher.com/us/en/home/life-science/oligonucleotides-primers-probes-genes/custom-dna-oligos/oligo-configuration-options.html",
-    "Applied Biosystems 5-prime labeled primers (VIC, NED, PET), https://www.thermofisher.com/us/en/home/life-science/oligonucleotides-primers-probes-genes/applied-biosystems-5-prime-labeled-primers.html",
-    "Bio-Synthesis: 5-prime triphosphate oligos, https://www.biosyn.com/newsletters/triphosphates-oligo.html"
+    "Gene Link modified oligonucleotides catalog, https://www.genelink.com/newsite/products/modoligosINFO.asp"
    ],
    "answers": [
     {
@@ -6780,16 +7204,12 @@
    "family": "intercalators",
    "note": "Leonard Lerman proposed intercalation in 1961 after seeing how flat acridine dyes lengthen and stiffen DNA.",
    "sources": [
-    "Wikipedia: Intercalation (biochemistry), https://en.wikipedia.org/wiki/Intercalation_(biochemistry)",
     "Three- and four-stranded nucleic acid structures and their ligands (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC11848209/",
-    "Synergistic binding of actinomycin D and echinomycin to DNA mismatch sites, https://pmc.ncbi.nlm.nih.gov/articles/PMC10164580/",
     "General knowledge: classic intercalating dyes, anthracyclines and bis-intercalators covered in nucleic acid chemistry courses",
-    "Binding modes of hydroxychloroquine to DNA, https://pubmed.ncbi.nlm.nih.gov/33115235/",
-    "DNA-intercalating dyes GelRed and others, https://pubmed.ncbi.nlm.nih.gov/25391339/",
-    "DRAQ5, a DNA intercalator, https://pubmed.ncbi.nlm.nih.gov/18459157/",
-    "Lucanthone and hycanthone intercalation, https://pubmed.ncbi.nlm.nih.gov/8389585/",
-    "Aflatoxin B1 epoxide intercalation, https://pubmed.ncbi.nlm.nih.gov/19301826/",
-    "TO-PRO-3 binds by intercalation, https://pubmed.ncbi.nlm.nih.gov/22281394/"
+    "Dynamics in the DNA recognition by DAPI: exploration of the various binding modes, https://pubmed.ncbi.nlm.nih.gov/18171050/",
+    "Probing RNA structures and functions by solvent accessibility, https://pmc.ncbi.nlm.nih.gov/articles/PMC9116373/",
+    "The different binding modes of Hoechst 33258 to DNA studied by electric linear dichroism, https://pmc.ncbi.nlm.nih.gov/articles/PMC309869/",
+    "Three- and four-stranded nucleic acid structures and their ligands, https://pmc.ncbi.nlm.nih.gov/articles/PMC11848209/"
    ],
    "answers": [
     {
@@ -7176,13 +7596,30 @@
      "aliases": [
       "dynemicin"
      ]
+    },
+    {
+     "answer": "DAPI",
+     "tier": "mid",
+     "aliases": [
+      "4',6-diamidino-2-phenylindole"
+     ]
+    },
+    {
+     "answer": "Methidium",
+     "tier": "low"
+    },
+    {
+     "answer": "Hoechst 33258",
+     "tier": "low",
+     "aliases": [
+      "Hoechst",
+      "H-258",
+      "bisbenzimide"
+     ]
     }
    ],
    "reject": [
     "Hoechst 33342",
-    "Hoechst 33258",
-    "Hoechst",
-    "DAPI",
     "netropsin",
     "distamycin",
     "cisplatin",
@@ -7200,9 +7637,12 @@
    "note": "Pseudouridine is the most abundant modified nucleoside in cellular RNA, and its base hangs on by a carbon-carbon bond.",
    "sources": [
     "MODOMICS database of RNA modifications, https://genesilico.pl/modomics/modifications",
-    "Wikipedia: Pseudouridine, https://en.wikipedia.org/wiki/Pseudouridine",
-    "Wikipedia: Nucleoside analogue, https://en.wikipedia.org/wiki/Nucleoside_analogue",
-    "General knowledge: nucleoside naming rules (purine nucleosides in -osine, pyrimidine nucleosides in -idine) and drug names"
+    "General knowledge: nucleoside naming rules (purine nucleosides in -osine, pyrimidine nucleosides in -idine) and drug names",
+    "NCI Drug Dictionary: 6-azauridine, https://www.cancer.gov/publications/dictionaries/cancer-drug/def/6-azauridine",
+    "Sigma-Aldrich: Cordycepin (3-deoxyadenosine), https://www.sigmaaldrich.com/US/en/substance/cordycepin2512473030",
+    "NCI SEER*Rx: Vidarabine alternate names, https://seer.cancer.gov/seertools/seerrx/rx/53c44b0e102c1290262dd13a/?drug_direction=DOWN&drug_field=name&drug_offset=0&limit=100&mode=&q=&regimen_direction=UP&regimen_field=name&regimen_offset=450&rx_type=drug&search_mode=",
+    "NCI Drug Dictionary: gemcitabine hydrochloride, https://www.cancer.gov/publications/dictionaries/cancer-drug/def/gemcitabine-hydrochloride",
+    "MODOMICS: modified residues and names, https://genesilico.pl/modomics/modifications"
    ],
    "answers": [
     {
@@ -7313,7 +7753,7 @@
     },
     {
      "answer": "Wybutosine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "yW"
      ]
@@ -7660,7 +8100,9 @@
      "tier": "low",
      "aliases": [
       "5-azadeoxycytidine",
-      "azadeoxycytidine"
+      "azadeoxycytidine",
+      "decitabine",
+      "Dacogen"
      ]
     },
     {
@@ -7822,7 +8264,10 @@
      "tier": "off",
      "aliases": [
       "AZT",
-      "3'-azido-3'-deoxythymidine"
+      "3'-azido-3'-deoxythymidine",
+      "zidovudine",
+      "ZDV",
+      "Retrovir"
      ]
     },
     {
@@ -7845,6 +8290,201 @@
      "aliases": [
       "o2yW"
      ]
+    },
+    {
+     "answer": "6-Azauridine",
+     "tier": "low",
+     "aliases": [
+      "azauridine",
+      "6-AZUR",
+      "riboazauracil"
+     ]
+    },
+    {
+     "answer": "3'-Deoxyadenosine",
+     "tier": "low",
+     "aliases": [
+      "cordycepin",
+      "3'-dA"
+     ]
+    },
+    {
+     "answer": "Ara-adenosine",
+     "tier": "low",
+     "aliases": [
+      "vidarabine",
+      "spongoadenosine",
+      "ara-A"
+     ]
+    },
+    {
+     "answer": "2',2'-Difluorodeoxycytidine",
+     "tier": "mid",
+     "aliases": [
+      "gemcitabine",
+      "Gemzar",
+      "dFdC"
+     ]
+    },
+    {
+     "answer": "2-Thiocytidine",
+     "tier": "low",
+     "aliases": [
+      "s2C"
+     ]
+    },
+    {
+     "answer": "Hydroxywybutosine",
+     "tier": "low",
+     "aliases": [
+      "OHyW",
+      "hydroxy-wybutosine"
+     ]
+    },
+    {
+     "answer": "N6-(cis-hydroxyisopentenyl)adenosine",
+     "tier": "low",
+     "aliases": [
+      "io6A",
+      "N6-hydroxyisopentenyladenosine",
+      "hydroxyisopentenyladenosine",
+      "cis-zeatin riboside"
+     ]
+    },
+    {
+     "answer": "5-Carbamoylmethyluridine",
+     "tier": "low",
+     "aliases": [
+      "ncm5U"
+     ]
+    },
+    {
+     "answer": "5-Methoxycarbonylmethyluridine",
+     "tier": "low",
+     "aliases": [
+      "mcm5U"
+     ]
+    },
+    {
+     "answer": "5-Taurinomethyluridine",
+     "tier": "low",
+     "aliases": [
+      "τm5U",
+      "taurinomethyluridine",
+      "tm5U"
+     ]
+    },
+    {
+     "answer": "5-Methyl-2-thiouridine",
+     "tier": "low",
+     "aliases": [
+      "m5s2U",
+      "s2T",
+      "2-thioribothymidine"
+     ]
+    },
+    {
+     "answer": "5,2'-O-Dimethyluridine",
+     "tier": "low",
+     "aliases": [
+      "m5Um",
+      "2'-O-methylribothymidine",
+      "Tm"
+     ]
+    },
+    {
+     "answer": "2'-O-Methylpseudouridine",
+     "tier": "low",
+     "aliases": [
+      "Ψm",
+      "psim"
+     ]
+    },
+    {
+     "answer": "Glutamylqueuosine",
+     "tier": "low",
+     "aliases": [
+      "gluQ",
+      "glutamyl-queuosine"
+     ]
+    },
+    {
+     "answer": "Geranylated thiouridine",
+     "tier": "low",
+     "aliases": [
+      "ges2U",
+      "S-geranyl-2-thiouridine",
+      "geranyl-2-thiouridine",
+      "mnm5ges2U"
+     ]
+    },
+    {
+     "answer": "5-Taurinomethyl-2-thiouridine",
+     "tier": "low",
+     "aliases": [
+      "τm5s2U",
+      "tm5s2U",
+      "taurinomethylthiouridine"
+     ]
+    },
+    {
+     "answer": "5-Formyl-2'-O-methylcytidine",
+     "tier": "low",
+     "aliases": [
+      "f5Cm"
+     ]
+    },
+    {
+     "answer": "5-Hydroxymethyl-2'-O-methylcytidine",
+     "tier": "low",
+     "aliases": [
+      "hm5Cm"
+     ]
+    },
+    {
+     "answer": "5-Carboxymethyluridine",
+     "tier": "low",
+     "aliases": [
+      "cm5U"
+     ]
+    },
+    {
+     "answer": "4-Demethylwyosine",
+     "tier": "low",
+     "aliases": [
+      "imG-14",
+      "imG14",
+      "yW-187"
+     ]
+    },
+    {
+     "answer": "Isowyosine",
+     "tier": "low",
+     "aliases": [
+      "imG2"
+     ]
+    },
+    {
+     "answer": "7-Methylwyosine",
+     "tier": "low",
+     "aliases": [
+      "mimG",
+      "methylwyosine"
+     ]
+    },
+    {
+     "answer": "7-Aminocarboxypropyl-demethylwyosine",
+     "tier": "low",
+     "aliases": [
+      "yW-86"
+     ]
+    },
+    {
+     "answer": "7-Aminocarboxypropylwyosine",
+     "tier": "low",
+     "aliases": [
+      "yW-72"
+     ]
     }
    ],
    "reject": [
@@ -7861,10 +8501,8 @@
     "carnosine",
     "pyridine",
     "piperidine",
-    "zidovudine",
     "cimetidine",
     "toluidine",
-    "gemcitabine",
     "threonine"
    ]
   },
@@ -7876,19 +8514,10 @@
    "note": "A bare potassium ion fits neatly between two stacked G-tetrads, held by eight inward-pointing guanine oxygens.",
    "sources": [
     "Three- and four-stranded nucleic acid structures and their ligands (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC11848209/",
-    "Recent Progress of Targeted G-Quadruplex-Preferred Ligands Toward Cancer Therapy, https://pmc.ncbi.nlm.nih.gov/articles/PMC6384606/",
-    "On the Road to Fight Cancer: The Potential of G-Quadruplex Ligands as Novel Therapeutic Agents, https://pmc.ncbi.nlm.nih.gov/articles/PMC8198608/",
-    "Wikipedia: G-quadruplex, https://en.wikipedia.org/wiki/G-quadruplex",
     "General knowledge: lead and thallium ions fitting the tetrad channel, and ruthenium and metal-salphen ligands",
-    "Carboxypyridostatin and RNA G-quadruplexes, https://pubmed.ncbi.nlm.nih.gov/28459507/",
-    "IZCZ-3 binds and stabilizes the MYC G-quadruplex, https://pubmed.ncbi.nlm.nih.gov/29474069/",
-    "DC-34 and the MYC G-quadruplex, https://pubmed.ncbi.nlm.nih.gov/30315240/",
-    "QN-302 and CM03, https://pubmed.ncbi.nlm.nih.gov/38342953/",
-    "Dimeric metal-salphen complexes, https://pubmed.ncbi.nlm.nih.gov/37119235/",
-    "Methylene blue as a G-quadruplex probe, https://pubmed.ncbi.nlm.nih.gov/25211349/",
-    "Thallium sensing with a G-quadruplex aptamer, https://pubmed.ncbi.nlm.nih.gov/34215123/",
-    "Epiberberine and G-quadruplexes, https://pubmed.ncbi.nlm.nih.gov/40332400/",
-    "Crystal violet as a G-quadruplex probe, https://pubmed.ncbi.nlm.nih.gov/21975421/"
+    "Metal Cations in G-Quadruplex Folding and Stability, https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2016.00038/full",
+    "Overcoming Cancer Persister Cells by Stabilizing the ATF4 Promoter G-quadruplex, https://pmc.ncbi.nlm.nih.gov/articles/PMC11425212/",
+    "Three- and four-stranded nucleic acid structures and their ligands, https://pmc.ncbi.nlm.nih.gov/articles/PMC11848209/"
    ],
    "answers": [
     {
@@ -8190,33 +8819,61 @@
     {
      "answer": "Crystal violet",
      "tier": "low"
+    },
+    {
+     "answer": "Magnesium",
+     "tier": "mid",
+     "aliases": [
+      "Mg2+",
+      "Mg",
+      "magnesium ion"
+     ]
+    },
+    {
+     "answer": "Calcium",
+     "tier": "mid",
+     "aliases": [
+      "Ca2+",
+      "Ca",
+      "calcium ion"
+     ]
+    },
+    {
+     "answer": "Cesium",
+     "tier": "low",
+     "aliases": [
+      "Cs+",
+      "Cs",
+      "caesium",
+      "cesium ion",
+      "caesium ion"
+     ]
+    },
+    {
+     "answer": "Coptisine",
+     "tier": "low",
+     "aliases": [
+      "COP"
+     ]
     }
    ],
    "reject": [
     "lithium",
-    "magnesium",
-    "cesium",
     "crown ether"
    ]
   },
   {
    "id": "nucleic-acids-23",
-   "text": "Name a base, by name or code letter, used in an unnatural base pair or an expanded genetic alphabet",
+   "text": "Name a nonstandard base, by name or code letter, used in an unnatural base pair or an expanded genetic alphabet",
    "difficulty": "hard",
    "family": "expanded-alphabet",
    "note": "The eight-letter DNA alphabet built in 2019 was named hachimoji, Japanese for \"eight letters\".",
    "sources": [
-    "Wikipedia: Base pair (Unnatural base pair section), https://en.wikipedia.org/wiki/Base_pair",
-    "Wikipedia: Nucleic acid analogue, https://en.wikipedia.org/wiki/Nucleic_acid_analogue",
-    "The Structural Basis for Processing of Unnatural Base Pairs by DNA Polymerases (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC7155079/",
-    "Enzymatic synthesis and nanopore sequencing of 12-letter supernumerary DNA (letters B, S, P, Z, X, K, J, V), https://pmc.ncbi.nlm.nih.gov/articles/PMC10603101/",
-    "Structural basis of transcription of the hachimoji eight-letter alphabet, https://pmc.ncbi.nlm.nih.gov/articles/PMC13538358/",
     "General knowledge: hachimoji DNA was reported in 2019; hachi is eight and moji is letters in Japanese",
-    "Expansion of the Genetic Code via Expansion of the Genetic Alphabet (X and Y as dNaM and dTPT3), https://pmc.ncbi.nlm.nih.gov/articles/PMC6361380/",
-    "6-(2-Thienyl)purines that pair with pyridin-2-one, https://pubmed.ncbi.nlm.nih.gov/11514175/",
-    "Transcription of the Ds-Pa pair, https://pubmed.ncbi.nlm.nih.gov/36635281/",
-    "Size-expanded DNA (xDNA), https://pubmed.ncbi.nlm.nih.gov/17309194/",
-    "Hachimoji DNA and RNA, https://pubmed.ncbi.nlm.nih.gov/30792304/"
+    "Artificial Genetic Sets Composed of Size-Expanded Base Pairs, https://pmc.ncbi.nlm.nih.gov/articles/PMC5497059/",
+    "Unnatural Base Pairs for Synthetic Biology, https://www.jstage.jst.go.jp/article/cpb/66/2/66_c17-00685/_html/-char/en",
+    "Synthetic Nucleotides as Probes of DNA Polymerase Specificity, https://pmc.ncbi.nlm.nih.gov/articles/PMC3377560/",
+    "Electronic transition moments of 6-methyl isoxanthopterin, https://academic.oup.com/nar/article/41/2/995/1066707"
    ],
    "answers": [
     {
@@ -8500,6 +9157,111 @@
       "2-pyridone",
       "pyridone"
      ]
+    },
+    {
+     "answer": "Widened adenine",
+     "tier": "low",
+     "aliases": [
+      "yA",
+      "dyA"
+     ]
+    },
+    {
+     "answer": "Widened thymine",
+     "tier": "low",
+     "aliases": [
+      "yT",
+      "dyT"
+     ]
+    },
+    {
+     "answer": "Widened cytosine",
+     "tier": "low",
+     "aliases": [
+      "yC",
+      "dyC"
+     ]
+    },
+    {
+     "answer": "Double-widened thymine",
+     "tier": "low",
+     "aliases": [
+      "yyT",
+      "dyyT"
+     ]
+    },
+    {
+     "answer": "Double-widened cytosine",
+     "tier": "low",
+     "aliases": [
+      "yyC",
+      "dyyC"
+     ]
+    },
+    {
+     "answer": "2,6-Diaminopurine",
+     "tier": "low",
+     "aliases": [
+      "diaminopurine",
+      "DAP",
+      "D",
+      "2-aminoadenine"
+     ]
+    },
+    {
+     "answer": "7-Deazaxanthine",
+     "tier": "low",
+     "aliases": [
+      "c7X",
+      "C7X"
+     ]
+    },
+    {
+     "answer": "Imidazopyridopyrimidine",
+     "tier": "low",
+     "aliases": [
+      "Im",
+      "ImNN",
+      "ImNO",
+      "ImON"
+     ]
+    },
+    {
+     "answer": "Naphthyridine",
+     "tier": "low",
+     "aliases": [
+      "Na",
+      "NaOO",
+      "NaON",
+      "NaNO"
+     ]
+    },
+    {
+     "answer": "Hypoxanthine",
+     "tier": "low",
+     "aliases": [
+      "H",
+      "inosine",
+      "deoxyinosine",
+      "I"
+     ]
+    },
+    {
+     "answer": "2-Aminopurine",
+     "tier": "high",
+     "aliases": [
+      "2AP",
+      "2-AP",
+      "AP"
+     ]
+    },
+    {
+     "answer": "6-Methylisoxanthopterin",
+     "tier": "low",
+     "aliases": [
+      "6MI",
+      "6-MI"
+     ]
     }
    ],
    "reject": [
@@ -8507,9 +9269,7 @@
     "guanine",
     "cytosine",
     "thymine",
-    "uracil",
-    "hypoxanthine",
-    "inosine"
+    "uracil"
    ]
   },
   {
@@ -8519,14 +9279,7 @@
    "family": "light-up-aptamers",
    "note": "The dye that lights up several of these aptamers, DFHBI, is modeled on the chromophore inside green fluorescent protein.",
    "sources": [
-    "Structure-based insights into fluorogenic RNA aptamers (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC11802350/",
-    "Fluorescent probes for RNA imaging: illuminating native spatiotemporal dynamics, https://pmc.ncbi.nlm.nih.gov/articles/PMC13795144/",
-    "Structure of the Lettuce DNA aptamer bound to DFHBI-1T, https://pmc.ncbi.nlm.nih.gov/articles/PMC10754392/",
-    "Spectral tuning of Broccoli, Orange Broccoli and Red Broccoli (Biochemistry 2019), https://pubmed.ncbi.nlm.nih.gov/30838859/",
-    "Peach aptamers (TO3-Biotin selection, RNA 2021), https://pmc.ncbi.nlm.nih.gov/articles/PMC8051271/",
-    "Okra, https://pubmed.ncbi.nlm.nih.gov/38783134/",
-    "Dinitroaniline-binding aptamer, https://pubmed.ncbi.nlm.nih.gov/26175046/",
-    "DIR2s structure, https://pubmed.ncbi.nlm.nih.gov/30382099/"
+    "Structure-based insights into fluorogenic RNA aptamers (review), https://pmc.ncbi.nlm.nih.gov/articles/PMC11802350/"
    ],
    "answers": [
     {
@@ -8744,9 +9497,10 @@
    "sources": [
     "MODOMICS modified-residue list and tRNA sequences, https://genesilico.pl/modomics/modifications",
     "MODOMICS: a database of RNA modifications and related information, 2023 update, https://pmc.ncbi.nlm.nih.gov/articles/PMC10767930/",
-    "Wikipedia: Queuosine, https://en.wikipedia.org/wiki/Queuosine",
-    "Cyclic t6A (ct6A) in tRNAs, https://pubmed.ncbi.nlm.nih.gov/27913732/",
-    "Genes for 5-hydroxyuridine in bacterial tRNA, https://pubmed.ncbi.nlm.nih.gov/31358606/"
+    "Translational response to mitochondrial stresses is orchestrated by tRNA modifications, https://pmc.ncbi.nlm.nih.gov/articles/PMC10888749/",
+    "Reactome: tRNA containing 5-carboxymethylU-34, https://www.reactome.org/content/detail/R-HSA-6786496",
+    "Biosynthesis of Wyosine Derivatives in tRNA: An Ancient and Highly Diverse Pathway in Archaea, https://pmc.ncbi.nlm.nih.gov/articles/PMC4481705/",
+    "General knowledge: nucleic-acid chemistry, RNA folding, molecular biology and biochemical nomenclature taught in biochemistry and graduate chemical biology"
    ],
    "answers": [
     {
@@ -9233,6 +9987,73 @@
       "cyclic N6-threonylcarbamoyladenosine",
       "cyclic t6A"
      ]
+    },
+    {
+     "answer": "5-Hydroxymethylcytidine",
+     "tier": "low",
+     "aliases": [
+      "hm5C",
+      "5hmC"
+     ]
+    },
+    {
+     "answer": "5-Formyl-2'-O-methylcytidine",
+     "tier": "low",
+     "aliases": [
+      "f5Cm"
+     ]
+    },
+    {
+     "answer": "5-Hydroxymethyl-2'-O-methylcytidine",
+     "tier": "low",
+     "aliases": [
+      "hm5Cm"
+     ]
+    },
+    {
+     "answer": "5-Carboxymethyluridine",
+     "tier": "low",
+     "aliases": [
+      "cm5U"
+     ]
+    },
+    {
+     "answer": "4-Demethylwyosine",
+     "tier": "low",
+     "aliases": [
+      "imG-14",
+      "imG14",
+      "yW-187"
+     ]
+    },
+    {
+     "answer": "Isowyosine",
+     "tier": "low",
+     "aliases": [
+      "imG2"
+     ]
+    },
+    {
+     "answer": "7-Methylwyosine",
+     "tier": "low",
+     "aliases": [
+      "mimG",
+      "methylwyosine"
+     ]
+    },
+    {
+     "answer": "7-Aminocarboxypropyl-demethylwyosine",
+     "tier": "low",
+     "aliases": [
+      "yW-86"
+     ]
+    },
+    {
+     "answer": "7-Aminocarboxypropylwyosine",
+     "tier": "low",
+     "aliases": [
+      "yW-72"
+     ]
     }
    ],
    "reject": [
@@ -9249,22 +10070,13 @@
   },
   {
    "id": "nucleic-acids-26",
-   "text": "Name a base other than A, C, G or T that has been found in the DNA of an organism or virus",
+   "text": "Name a base other than A, C, G or T found naturally in DNA, including base modifications and damage products",
    "difficulty": "hard",
    "family": "natural-dna-bases",
    "note": "The cyanophage S-2L swaps every adenine in its genome for a cousin with one more amino group, so all its base pairs have three hydrogen bonds.",
    "sources": [
     "Identification and biosynthesis of thymidine hypermodifications in bacterial viruses, https://pmc.ncbi.nlm.nih.gov/articles/PMC5889632/",
-    "Pathways of thymidine hypermodification, https://pmc.ncbi.nlm.nih.gov/articles/PMC8989533/",
-    "Computational identification of systems for oxidation, glycosylation and other complex modifications of bases in DNA, https://pmc.ncbi.nlm.nih.gov/articles/PMC3763556/",
-    "7-Deazaguanine modifications protect phage DNA from host restriction systems, https://pmc.ncbi.nlm.nih.gov/articles/PMC6884629/",
-    "Carboxymethylcytosine is a natural base modification, https://pmc.ncbi.nlm.nih.gov/articles/PMC12783734/",
-    "General knowledge: DNA damage products (oxidized, alkylated, deaminated bases), arabinosylated phage hydroxymethylcytosine and algal 5-glycerylmethylcytosine",
-    "Phage arabinosyl-hydroxycytosine DNA modification, https://pubmed.ncbi.nlm.nih.gov/40578341/",
-    "Glycosylated 5-hydroxycytosine in viral DNA, https://pubmed.ncbi.nlm.nih.gov/42391045/",
-    "5-Glyceryl-methylcytosine in Chlamydomonas, https://pubmed.ncbi.nlm.nih.gov/40990246/",
-    "5-Chlorocytosine in DNA of inflamed tissue, https://pubmed.ncbi.nlm.nih.gov/38394377/",
-    "5,6-Dihydrothymidine in DNA of irradiated liver, https://pubmed.ncbi.nlm.nih.gov/31460350/"
+    "General knowledge: DNA damage products (oxidized, alkylated, deaminated bases), arabinosylated phage hydroxymethylcytosine and algal 5-glycerylmethylcytosine"
    ],
    "answers": [
     {
@@ -9394,7 +10206,10 @@
       "5ghmC",
       "glucosylated 5hmC",
       "glc-5hmC",
-      "glucosyl-hmC"
+      "glucosyl-hmC",
+      "5 glycosylhydroxymethylcytosine",
+      "glycosylated hydroxymethylcytosine",
+      "5-glucosylhydroxymethylcytosine"
      ]
     },
     {
@@ -9685,21 +10500,10 @@
    "text": "Name a chemical or enzyme used to probe the structure of RNA or DNA, or to footprint what is bound to it",
    "difficulty": "hard",
    "family": "structure-probing",
-   "note": "In-line probing needs no reagent at all: flexible RNA linkages simply cut themselves faster than rigid, folded ones.",
+   "note": "In-line probing uses RNA's own backbone cleavage: flexible linkages cut themselves faster than rigid, folded ones.",
    "sources": [
-    "Wikipedia: Nucleic acid structure determination, https://en.wikipedia.org/wiki/Nucleic_acid_structure_determination",
-    "Chemical Approaches To Analyzing RNA Structure Transcriptome-Wide, https://pmc.ncbi.nlm.nih.gov/articles/PMC8769560/",
-    "Wikipedia: DNA footprinting, https://en.wikipedia.org/wiki/DNA_footprinting",
     "General knowledge: classic footprinting and nuclease probes (DNase I, S1, V1, T1, MPE-iron, permanganate)",
-    "Probing RNA structure in vivo (EDC, glyoxal, nicotinoyl azide), https://pubmed.ncbi.nlm.nih.gov/31521910/",
-    "Guidelines for SHAPE reagent choice (1M7, 1M6, NMIA, NAI, 5NIA), https://pubmed.ncbi.nlm.nih.gov/31117385/",
-    "2A3, a novel SHAPE reagent, https://pubmed.ncbi.nlm.nih.gov/33398343/",
-    "Terbium(III) footprinting of RNA, https://pubmed.ncbi.nlm.nih.gov/18428913/",
-    "Phosphate mapping of tRNA with ethylnitrosourea, https://pubmed.ncbi.nlm.nih.gov/2187177/",
-    "28S rRNA probing with RNase CL3 and others, https://pubmed.ncbi.nlm.nih.gov/11258939/",
-    "Chloroacetaldehyde footprinting, https://pubmed.ncbi.nlm.nih.gov/25665567/",
-    "Uranyl footprinting, https://pubmed.ncbi.nlm.nih.gov/9361004/",
-    "Direct chemical method for sequencing RNA (hydrazine), https://pubmed.ncbi.nlm.nih.gov/377283/"
+    "Probing RNA structures and functions by solvent accessibility, https://pmc.ncbi.nlm.nih.gov/articles/PMC9116373/"
    ],
    "answers": [
     {
@@ -10030,7 +10834,9 @@
      "answer": "Nicotinoyl azide",
      "tier": "off",
      "aliases": [
-      "NAz"
+      "NAz",
+      "LASER",
+      "LASER probing"
      ]
     },
     {
@@ -10092,12 +10898,8 @@
    "family": "ribozymes",
    "note": "The first two catalytic RNAs earned Sidney Altman and Thomas Cech the 1989 Nobel Prize in Chemistry.",
    "sources": [
-    "Wikipedia: Ribozyme, https://en.wikipedia.org/wiki/Ribozyme",
-    "A comparative survey of the influence of small self-cleaving ribozymes on gene expression in human cell culture, https://pmc.ncbi.nlm.nih.gov/articles/PMC10761166/",
     "Minimal twister sister-like self-cleaving ribozymes in the human genome, https://pmc.ncbi.nlm.nih.gov/articles/PMC11620745/",
-    "Wikipedia: RNase MRP, https://en.wikipedia.org/wiki/RNase_MRP",
-    "General knowledge: RNA active site of the spliceosome, taught with pre-mRNA splicing",
-    "Cryo-EM structure of RNase MRP, https://pubmed.ncbi.nlm.nih.gov/32651392/"
+    "General knowledge: RNA active site of the spliceosome, taught with pre-mRNA splicing"
    ],
    "answers": [
     {
@@ -10120,7 +10922,11 @@
      "aliases": [
       "hammerhead",
       "HHR",
-      "HHRz"
+      "HHRz",
+      "hammerhead III",
+      "type III hammerhead",
+      "type I hammerhead",
+      "type II hammerhead"
      ]
     },
     {
@@ -10282,7 +11088,9 @@
       "lariat-capping ribozyme",
       "LCrz",
       "branching ribozyme",
-      "lariat capping ribozyme"
+      "lariat capping ribozyme",
+      "lariat capping",
+      "lariat cap ribozyme"
      ]
     },
     {
@@ -10329,9 +11137,7 @@
    "family": "nucleotide-biosynthesis",
    "note": "Purines are built piece by piece on the sugar phosphate, while the pyrimidine ring is finished first and attached afterward.",
    "sources": [
-    "Wikipedia: Purine metabolism, https://en.wikipedia.org/wiki/Purine_metabolism",
-    "Wikipedia: Pyrimidine metabolism, https://en.wikipedia.org/wiki/Pyrimidine_metabolism",
-    "Wikipedia: Nucleotide, https://en.wikipedia.org/wiki/Nucleotide"
+    "General knowledge: nucleic-acid chemistry, RNA folding, molecular biology and biochemical nomenclature taught in biochemistry and graduate chemical biology"
    ],
    "answers": [
     {

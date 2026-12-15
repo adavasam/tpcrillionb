@@ -159,7 +159,7 @@ applyMute(); setPhase('intro'); setInterval(tick, 80);
   try {
     const config = await getJson('data/config.json');
     api = createApi({ config, now, loadDay: async file => decodeDay(await getJson(`data/days/${file}.json`)) });
-    const today = await api('today'); $('day-line').textContent = `Gel #${today.dayNumber} · same seven prompts for everyone today`;
+    const today = await api('today'); $('day-line').textContent = `Gel #${today.dayNumber} · same seven prompts for everyone today`; $('beta').hidden = !config.beta;
   } catch (e) { $('boot-error').textContent = e.message; $('boot-error').hidden = false; $('start-btn').disabled = true; }
 })();
 if (local) window.tpcb = { state: () => ({ phase, total, shown, paused, correction, game }), gel };

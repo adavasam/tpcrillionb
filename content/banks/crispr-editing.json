@@ -11,6 +11,7 @@
     "An updated evolutionary classification of CRISPR-Cas systems including rare variants (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12669027/",
     "Recent application of CRISPR-Cas12 and OMEGA system for genome editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC10787141/",
     "Research progress and application of miniature CRISPR-Cas12 system in gene editing, https://pmc.ncbi.nlm.nih.gov/articles/PMC11641405/",
+    "Compact RNA editors with small Cas13 proteins (Cas13bt), https://pubmed.ncbi.nlm.nih.gov/34462587/",
     "Wikipedia: CRISPR, https://en.wikipedia.org/wiki/CRISPR"
    ],
    "answers": [
@@ -603,6 +604,7 @@
       "liposome",
       "lipid transfection",
       "cationic lipids",
+      "cationic lipid",
       "lipoplex",
       "lipofectamine 3000",
       "transfection reagent",
@@ -681,6 +683,7 @@
      "answer": "Retrovirus",
      "tier": "mid",
      "aliases": [
+      "retroviruses",
       "retroviral vector",
       "gammaretrovirus",
       "retroviral transduction",
@@ -741,6 +744,8 @@
      "aliases": [
       "CPP",
       "CPPs",
+      "peptide",
+      "peptides",
       "cell penetrating peptide",
       "TAT peptide",
       "polyarginine",
@@ -757,6 +762,7 @@
       "polyethyleneimine",
       "polyplex",
       "cationic polymer",
+      "polymer",
       "polymers",
       "polymer nanoparticles",
       "PBAE"
@@ -1787,6 +1793,7 @@
      "answer": "Beta-thalassemia",
      "tier": "high",
      "aliases": [
+      "beta thal",
       "thalassemia",
       "beta thalassaemia",
       "TDT",
@@ -1949,6 +1956,15 @@
       "A1AT deficiency",
       "alpha 1 antitrypsin",
       "alpha-1"
+     ]
+    },
+    {
+     "answer": "Autoimmune disease",
+     "tier": "mid",
+     "aliases": [
+      "autoimmune diseases",
+      "autoimmunity",
+      "refractory autoimmune disease"
      ]
     },
     {
@@ -2302,6 +2318,7 @@
      "answer": "Lentivirus",
      "tier": "well",
      "aliases": [
+      "lenti",
       "lentiviral vector",
       "lentiviruses"
      ]
@@ -2310,6 +2327,7 @@
      "answer": "Adenovirus",
      "tier": "high",
      "aliases": [
+      "adeno",
       "Ad5",
       "adenoviral vector",
       "chimpanzee adenovirus",
@@ -2381,6 +2399,7 @@
      "tier": "mid",
      "aliases": [
       "vaccinia",
+      "pox",
       "poxvirus",
       "MVA",
       "modified vaccinia Ankara",
@@ -2499,6 +2518,13 @@
      "tier": "low",
      "aliases": [
       "TRV"
+     ]
+    },
+    {
+     "answer": "Cauliflower mosaic virus",
+     "tier": "low",
+     "aliases": [
+      "CaMV"
      ]
     },
     {
@@ -2665,6 +2691,7 @@
      "tier": "high",
      "aliases": [
       "HDR",
+      "recombination",
       "homologous recombination",
       "HR",
       "homology directed repair",
@@ -3021,7 +3048,10 @@
      "aliases": [
       "RuvC",
       "RuvC nuclease domain",
-      "RuvC-like domain"
+      "RuvC-like domain",
+      "RuvC I",
+      "RuvC II",
+      "RuvC III"
      ]
     },
     {
@@ -3165,6 +3195,14 @@
       "GAAA tetraloop",
       "linker loop",
       "GAAA"
+     ]
+    },
+    {
+     "answer": "WED domain",
+     "tier": "low",
+     "aliases": [
+      "wedge domain",
+      "WED"
      ]
     },
     {
@@ -3590,6 +3628,7 @@
       "DNA polymerase I",
       "PolI3M",
       "DNA polymerase",
+      "polymerase",
       "Pol I"
      ]
     },
@@ -3743,6 +3782,7 @@
      "answer": "Lambda integrase",
      "tier": "high",
      "aliases": [
+      "lambda",
       "lambda Int",
       "Int",
       "integrase",
@@ -4015,6 +4055,8 @@
      "tier": "high",
      "aliases": [
       "Cre",
+      "recombinase",
+      "site-specific recombinase",
       "Cre recombinase",
       "Cre/loxP",
       "loxP",
@@ -4371,7 +4413,7 @@
   },
   {
    "id": "crispr-editing-13",
-   "text": "Name a winner, by 2025, of a Nobel, Wolf, Kavli, Gairdner, Tang, Albany or Breakthrough prize for gene editing or mRNA vaccines",
+   "text": "Name a Nobel, Wolf, Kavli, Gairdner, Tang, Albany or Breakthrough winner (by 2025) for gene targeting, editing or mRNA vaccines",
    "difficulty": "medium",
    "family": "editing-people",
    "note": "CRISPR won the 2020 chemistry Nobel, the first science Nobel shared by two women and no men.",
@@ -4383,7 +4425,8 @@
     "Wikipedia: Albany Medical Center Prize, https://en.wikipedia.org/wiki/Albany_Medical_Center_Prize",
     "Wikipedia: Wolf Prize in Medicine, https://en.wikipedia.org/wiki/Wolf_Prize_in_Medicine",
     "Wikipedia: Tang Prize, https://en.wikipedia.org/wiki/Tang_Prize",
-    "General knowledge: 2007 Nobel Prize in Physiology or Medicine for gene targeting in mice; 2023 prize for mRNA vaccines"
+    "The Nobel Prize in Physiology or Medicine 2007, https://www.nobelprize.org/prizes/medicine/2007/summary/",
+    "The Nobel Prize in Physiology or Medicine 2023, https://www.nobelprize.org/prizes/medicine/2023/summary/"
    ],
    "answers": [
     {
@@ -4529,7 +4572,8 @@
       "9",
       "AAV serotype 9",
       "rAAV9",
-      "scAAV9"
+      "scAAV9",
+      "AAV2/9"
      ]
     },
     {
@@ -4634,7 +4678,8 @@
       "AAV retrograde",
       "rAAV2-retro",
       "retrograde AAV",
-      "AAV-retro"
+      "AAV-retro",
+      "retro"
      ]
     },
     {
@@ -5067,6 +5112,7 @@
      "answer": "Beta-thalassemia",
      "tier": "high",
      "aliases": [
+      "beta thal",
       "thalassemia",
       "beta thalassaemia",
       "TDT",
@@ -5206,16 +5252,17 @@
   },
   {
    "id": "crispr-editing-17",
-   "text": "Name a company that had made or sold gene-editing tools, medicines or edited crops by the end of 2025",
+   "text": "Name a company that had made or sold gene-editing tools, medicines, crops or animals by the end of 2025",
    "difficulty": "medium",
    "family": "editing-companies",
    "note": "The first CRISPR medicine on the market came from a partnership: one company had the editing know-how, the other the money and the cystic fibrosis drugs that earned it.",
    "sources": [
     "CRISPR Medicine News, clinical trials register with sponsors, https://crisprmedicinenews.com/clinical-trials/",
     "William Blair, CRISPR and sharper gene-editing technologies (2026), https://www.williamblair.com/-/media/downloads/eqr/2026/williamblair-crispr-and-sharper_gene-editing-technologies.pdf",
-    "GenePro/GEN: Top five privately held gene editing therapy companies, https://genengnews.com/topics/genome-editing/top-five-privately-held-gene-editing-therapy-companies",
+    "Genetic Engineering & Biotechnology News: Top five privately held gene editing therapy companies, https://genengnews.com/topics/genome-editing/top-five-privately-held-gene-editing-therapy-companies",
     "BioPharma Dive: epigenetic editing, https://www.biopharmadive.com/news/epigenetic-gene-editing-crispr-epic-tune-chroma/627703/",
     "Synthego, CRISPR clinical trials, https://www.synthego.com/blog/crispr-clinical-trials/",
+    "Wikipedia: Colossal Biosciences, https://en.wikipedia.org/wiki/Colossal_Biosciences",
     "General knowledge: well-known suppliers of CRISPR reagents and edited crops"
    ],
    "answers": [
@@ -5259,7 +5306,8 @@
      "answer": "Integrated DNA Technologies",
      "tier": "high",
      "aliases": [
-      "IDT"
+      "IDT",
+      "Integrated DNA Tech"
      ]
     },
     {
@@ -5568,6 +5616,20 @@
     {
      "answer": "eGenesis",
      "tier": "low"
+    },
+    {
+     "answer": "Colossal Biosciences",
+     "tier": "low",
+     "aliases": [
+      "Colossal"
+     ]
+    },
+    {
+     "answer": "Revivicor",
+     "tier": "low",
+     "aliases": [
+      "United Therapeutics"
+     ]
     },
     {
      "answer": "Bayer",
@@ -6355,6 +6417,8 @@
      "answer": "High-fidelity Cas9",
      "tier": "well",
      "aliases": [
+      "high fidelity",
+      "HiFi",
       "SpCas9-HF1",
       "HiFi Cas9",
       "eSpCas9",
@@ -6372,6 +6436,8 @@
      "answer": "Better guide design",
      "tier": "well",
      "aliases": [
+      "better guide",
+      "better guides",
       "guide design",
       "guide RNA design",
       "gRNA design",
@@ -7056,7 +7122,9 @@
     "Sniper2L is a high-fidelity Cas9 variant with high activity, https://pmc.ncbi.nlm.nih.gov/articles/PMC10374439/",
     "High-fidelity CRISPR-Cas9 variants with undetectable genome-wide off-targets, https://pmc.ncbi.nlm.nih.gov/articles/PMC4851738/",
     "Unconstrained genome targeting with near-PAMless engineered CRISPR-Cas9 variants, https://pubmed.ncbi.nlm.nih.gov/32217751/",
-    "Assessing and advancing the safety of CRISPR-Cas tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC9838544/"
+    "Assessing and advancing the safety of CRISPR-Cas tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC9838544/",
+    "Combinatorial mutagenesis en masse optimizes SpCas9 (Opti-SpCas9), https://pubmed.ncbi.nlm.nih.gov/31308554/",
+    "Blackjack mutations improve SpCas9 variants, https://pubmed.ncbi.nlm.nih.gov/32144253/"
    ],
    "answers": [
     {
@@ -7164,6 +7232,7 @@
      "answer": "HiFi Cas9",
      "tier": "mid",
      "aliases": [
+      "HiFi",
       "R691A",
       "HiFi SpCas9",
       "Alt-R HiFi Cas9",
@@ -7963,6 +8032,9 @@
     "Off-target analysis in gene editing and applications for HIV-1 therapy, https://pmc.ncbi.nlm.nih.gov/articles/PMC8525399/",
     "Assessing and advancing the safety of CRISPR-Cas tools, https://pmc.ncbi.nlm.nih.gov/articles/PMC9838544/",
     "Wikipedia: Off-target genome editing, https://en.wikipedia.org/wiki/Off-target_genome_editing",
+    "BreakTag, https://pubmed.ncbi.nlm.nih.gov/38740992/",
+    "Human genetic diversity alters off-target outcomes (CRISPRme), https://pubmed.ncbi.nlm.nih.gov/36522432/",
+    "Guide RNA design and specificity analysis with GuideScan2, https://pubmed.ncbi.nlm.nih.gov/40011959/",
     "Addgene: CRISPR references and tools, https://www.addgene.org/crispr/reference/"
    ],
    "answers": [
@@ -7994,6 +8066,7 @@
      "answer": "Digenome-seq",
      "tier": "high",
      "aliases": [
+      "digenome",
       "digenome sequencing"
      ]
     },

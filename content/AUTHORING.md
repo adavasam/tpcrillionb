@@ -90,7 +90,7 @@ Real terms a player might type that are close in spelling to an accepted answer 
 
 ## Difficulty
 
-There are two levels. Each day has four `easy` prompts, then three `medium` ones.
+There are two levels. Each day has five `easy` prompts, then two `medium` ones.
 
 `easy`: a smart friend outside science, or anyone who took college biology and chemistry, can name several.
 `medium`: any first-year student in the program can name several.

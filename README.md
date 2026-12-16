@@ -6,9 +6,9 @@ Seven prompts a day, 25 seconds each. Every answer is a band on a gel. The answe
 stuck in the well; the rarer yours is, the farther it runs and the more it scores (700 is perfect).
 
 **Status: beta.** Only prompts listed in `content/ready.json` are in the game. Each passed an accuracy check and a
-missing-answer check. Everything else in `content/banks/` is a draft or retired.
+missing-answer check, and all but one a blind play-test with simulated students. Everything else in `content/banks/` is a draft or retired.
 
-Each day has four easy prompts and three medium ones, including one about New York and one about TPCB, campus
+Each day has five easy prompts and two medium ones, including one about New York and one about TPCB, campus
 or lab life. Prompts are broad on purpose: the challenge is finding a rare answer, not decoding the question.
 
 Unofficial. Not affiliated with Krillion, TPCB, Rockefeller, Weill Cornell or Memorial Sloan Kettering.

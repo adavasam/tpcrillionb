@@ -16,7 +16,7 @@ const ids = new Map(), texts = new Map(), lastFamily = new Map(); let answers = 
 for (let d = 1; d <= config.days; d++) {
   const path = `${root}site/data/days/${String(d).padStart(3, '0')}.json`; if (!existsSync(path)) { fail(`missing day ${d}`); continue; }
   const { prompts } = decodeDay(readJson(path)); if (prompts.length !== 7) fail(`day ${d} has ${prompts.length} prompts`);
-  const mix = prompts.map(p => byId.get(p.id)?.difficulty[0]).join(''); if (mix !== 'eeeemmm') fail(`day ${d} difficulty order is ${mix}`);
+  const mix = prompts.map(p => byId.get(p.id)?.difficulty[0]).join(''); if (mix !== 'eeeeemm') fail(`day ${d} difficulty order is ${mix}`);
   const local = s => prompts.filter(p => s.some(t => p.id.startsWith(t))).length; if (local(['nyc-upper-east-side']) !== 1 || local(['tpcb-tri-i', 'lab-life']) !== 1) fail(`day ${d} needs one New York and one campus prompt`);
   for (const p of prompts) {
     const src = byId.get(p.id); if (!src) { fail(`day ${d}: ${p.id} is not in the banks`); continue; }

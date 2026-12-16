@@ -4,7 +4,7 @@
   {
    "id": "tpcb-tri-i-01",
    "text": "Name a TPCB faculty member at Rockefeller",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "family": "tpcb-faculty-campus",
    "note": "The Rockefeller Institute was founded in 1901 but did not award its first doctorates until 1959.",
    "sources": [
@@ -167,7 +167,7 @@
   {
    "id": "tpcb-tri-i-02",
    "text": "Name a TPCB faculty member at Memorial Sloan Kettering",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "family": "tpcb-faculty-campus",
    "note": "The Sloan Kettering Institute dates to 1945 and carries the names of two General Motors executives, Alfred Sloan and Charles Kettering.",
    "sources": [
@@ -366,21 +366,13 @@
      "aliases": [
       "Wilkinson"
      ]
-    },
-    {
-     "answer": "Dimitar Nikolov",
-     "tier": "low",
-     "aliases": [
-      "Nikolov",
-      "Dimitar"
-     ]
     }
    ]
   },
   {
    "id": "tpcb-tri-i-03",
    "text": "Name a TPCB faculty member at Weill Cornell",
-   "difficulty": "easy",
+   "difficulty": "medium",
    "family": "tpcb-faculty-campus",
    "note": "Weill Cornell opened in 1898 as Cornell University Medical College, in Manhattan because Ithaca was too small for clinical training.",
    "sources": [
@@ -1860,7 +1852,7 @@
   {
    "id": "tpcb-tri-i-09",
    "text": "Name an amino acid whose one-letter code appears in ROCKEFELLER UNIVERSITY",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "tri-i-wordplay",
    "note": "Stein, Moore and Darrel Spackman built the first automatic amino acid analyzer at Rockefeller in 1958.",
    "sources": [
@@ -2170,7 +2162,9 @@
       "Upper East Side apartment",
       "housing assistance",
       "university housing",
-      "housing subsidy"
+      "housing subsidy",
+      "free housing",
+      "housing near campus"
      ]
     },
     {
@@ -2272,7 +2266,11 @@
       "Macbook",
       "computers",
       "research funding",
-      "project funding"
+      "project funding",
+      "travel funding",
+      "travel support",
+      "funding for travel",
+      "travel reimbursement"
      ]
     },
     {
@@ -7539,7 +7537,8 @@
     "MSK locations directory, https://www.mskcc.org/locations/directory",
     "Memorial Sloan Kettering Cancer Center, https://en.wikipedia.org/wiki/Memorial_Sloan_Kettering_Cancer_Center",
     "MSK, the Kenneth C. Griffin Pavilion, https://www.mskcc.org/news-releases/msk-announces-updated-design-for-kenneth-griffin-pavilion-at-msk",
-    "General knowledge: MSK departments, centers and programs are general knowledge from its public site, https://www.mskcc.org"
+    "General knowledge: MSK departments, centers and programs are general knowledge from its public site, https://www.mskcc.org",
+    "MSK, building the Kenneth C. Griffin Pavilion, https://www.mskcc.org/msk-community/building-the-kenneth-c-griffin-pavilion-at-msk"
    ],
    "answers": [
     {
@@ -7560,7 +7559,10 @@
       "Zuckerman auditorium",
       "417 East 68th",
       "Zuckerman Research",
-      "research building"
+      "research building",
+      "Mortimer B Zuckerman",
+      "Mortimer B. Zuckerman Center",
+      "Mortimer Zuckerman Research Center"
      ]
     },
     {
@@ -7675,7 +7677,8 @@
       "West Harrison",
       "Harrison",
       "Westchester County",
-      "Westchester clinic"
+      "Westchester clinic",
+      "MSKCC Westchester"
      ]
     },
     {
@@ -7685,7 +7688,8 @@
       "Basking Ridge",
       "New Jersey",
       "NJ",
-      "New Jersey clinic"
+      "New Jersey clinic",
+      "MSKCC Basking Ridge"
      ]
     },
     {
@@ -7696,7 +7700,8 @@
       "Uniondale",
       "Long Island",
       "Nassau County",
-      "Long Island clinic"
+      "Long Island clinic",
+      "MSKCC Nassau"
      ]
     },
     {
@@ -7716,7 +7721,8 @@
       "east 53rd",
       "outpatient",
       "Laurance Rockefeller",
-      "outpatient clinic"
+      "outpatient clinic",
+      "pavilion"
      ]
     },
     {
@@ -7743,7 +7749,8 @@
      "tier": "low",
      "aliases": [
       "Monmouth",
-      "Middletown"
+      "Middletown",
+      "MSKCC Monmouth"
      ]
     },
     {
@@ -7751,7 +7758,8 @@
      "tier": "low",
      "aliases": [
       "Bergen",
-      "Montvale"
+      "Montvale",
+      "MSKCC Bergen"
      ]
     },
     {
@@ -7762,7 +7770,8 @@
       "Nonna's Garden Foundation Center",
       "Nonna's Garden",
       "Suffolk County",
-      "Suffolk"
+      "Suffolk",
+      "MSKCC Commack"
      ]
     },
     {
@@ -7774,7 +7783,8 @@
       "Harlem",
       "Ralph Lauren Center for Cancer Care",
       "Harlem clinic",
-      "Ralph Lauren Center for Cancer Prevention"
+      "Ralph Lauren Center for Cancer Prevention",
+      "MSKCC Ralph Lauren Center"
      ]
     },
     {
@@ -7891,7 +7901,11 @@
       "pediatric unit",
       "Pediatric Ambulatory Care Center",
       "children's cancer center",
-      "pediatric center"
+      "pediatric center",
+      "MSKCC Kids",
+      "Memorial Sloan Kettering Kids",
+      "MSK pediatrics",
+      "kids"
      ]
     },
     {
@@ -8235,6 +8249,20 @@
       "rehabilitation center",
       "occupational therapy",
       "rehab medicine"
+     ]
+    },
+    {
+     "answer": "Kenneth C. Griffin Pavilion",
+     "tier": "low",
+     "aliases": [
+      "Griffin Pavilion",
+      "Griffin",
+      "Ken Griffin Pavilion",
+      "Kenneth Griffin Pavilion",
+      "MSK Pavilion",
+      "new pavilion",
+      "the new building",
+      "new hospital building"
      ]
     }
    ]
@@ -12696,9 +12724,10 @@
      ]
     },
     {
-     "answer": "Philosophy",
+     "answer": "Philosophy or religion",
      "tier": "low",
      "aliases": [
+      "Philosophy",
       "philosophy major",
       "bioethics",
       "religion",
@@ -12739,9 +12768,10 @@
      ]
     },
     {
-     "answer": "Music",
+     "answer": "Music or theater",
      "tier": "low",
      "aliases": [
+      "Music",
       "music performance",
       "musicology",
       "music theory",
@@ -12756,11 +12786,11 @@
      ]
     },
     {
-     "answer": "Spanish",
+     "answer": "A foreign language",
      "tier": "low",
      "aliases": [
+      "Spanish",
       "French",
-      "foreign language",
       "linguistics",
       "languages",
       "German",
@@ -12772,7 +12802,8 @@
       "Italian",
       "Russian",
       "Latin",
-      "foreign languages"
+      "foreign languages",
+      "a language other than English"
      ]
     },
     {
@@ -12852,9 +12883,10 @@
      ]
     },
     {
-     "answer": "Nursing",
+     "answer": "Nursing or pre-health",
      "tier": "low",
      "aliases": [
+      "Nursing",
       "nurse",
       "nursing major",
       "pre-nursing",
@@ -12926,10 +12958,7 @@
      "tier": "low",
      "aliases": [
       "pchem",
-      "inorganic chemistry",
-      "analytical chemistry",
       "chemical physics",
-      "inorganic",
       "theoretical chemistry",
       "computational chemistry",
       "applied chemistry",
@@ -12966,14 +12995,8 @@
      "answer": "Cancer biology",
      "tier": "low",
      "aliases": [
-      "virology",
       "cancer",
-      "radiation science",
-      "pathology",
-      "pathobiology",
-      "radiology",
-      "cancer science",
-      "infectious disease"
+      "cancer science"
      ]
     },
     {
@@ -13106,14 +13129,7 @@
      "aliases": [
       "urban studies",
       "urban planning",
-      "hospitality",
-      "hotel administration",
-      "hotel management",
-      "real estate",
-      "GIS",
-      "meteorology",
-      "atmospheric science",
-      "tourism"
+      "GIS"
      ]
     },
     {
@@ -13124,6 +13140,56 @@
       "legal studies",
       "law and society"
      ]
+    },
+    {
+     "answer": "Hospitality",
+     "tier": "low",
+     "aliases": [
+      "hotel administration",
+      "hotel management",
+      "real estate",
+      "tourism"
+     ]
+    },
+    {
+     "answer": "Meteorology",
+     "tier": "low",
+     "aliases": [
+      "atmospheric science"
+     ]
+    },
+    {
+     "answer": "Virology",
+     "tier": "low",
+     "aliases": [
+      "infectious disease"
+     ]
+    },
+    {
+     "answer": "Pathology",
+     "tier": "low",
+     "aliases": [
+      "pathobiology"
+     ]
+    },
+    {
+     "answer": "Radiology",
+     "tier": "low",
+     "aliases": [
+      "radiation science"
+     ]
+    },
+    {
+     "answer": "Inorganic chemistry",
+     "tier": "low",
+     "aliases": [
+      "inorganic"
+     ]
+    },
+    {
+     "answer": "Analytical chemistry",
+     "tier": "low",
+     "aliases": []
     }
    ],
    "reject": [
@@ -14608,9 +14674,10 @@
      ]
     },
     {
-     "answer": "Jet skis",
+     "answer": "Jet skis or kayaks",
      "tier": "off",
      "aliases": [
+      "Jet skis",
       "kayak",
       "kayaks",
       "jet ski",
@@ -14749,9 +14816,10 @@
      ]
     },
     {
-     "answer": "Old people",
+     "answer": "Older adults",
      "tier": "mid",
      "aliases": [
+      "Old people",
       "old lady",
       "old ladies",
       "elderly people",
@@ -14787,9 +14855,10 @@
      ]
     },
     {
-     "answer": "Rich people",
+     "answer": "Well-dressed locals",
      "tier": "low",
      "aliases": [
+      "Rich people",
       "wealthy people",
       "fancy people",
       "socialites",
@@ -14868,9 +14937,10 @@
      ]
     },
     {
-     "answer": "Hawk",
+     "answer": "A hawk or other wild bird",
      "tier": "low",
      "aliases": [
+      "Hawk",
       "falcon",
       "peregrine falcon",
       "hawks",
@@ -14966,7 +15036,8 @@
    "sources": [
     "TPCB FAQ for new students, https://chembio.triiprograms.org/home/faq-for-new-students/",
     "TPCB program of study, https://chembio.triiprograms.org/about-tpcb/program-of-study/",
-    "General knowledge: moving to New York and starting a PhD"
+    "General knowledge: moving to New York and starting a PhD",
+    "Weill Cornell student vision insurance, https://teach.weill.cornell.edu/student-services/financial-services/student-insurance/vision-insurance"
    ],
    "answers": [
     {
@@ -15131,7 +15202,12 @@
       "insurance cards",
       "health plans",
       "healthcares",
-      "health insurance cards"
+      "health insurance cards",
+      "MetLife",
+      "Aetna",
+      "dental plan",
+      "vision plan",
+      "dental and vision insurance"
      ]
     },
     {
@@ -17394,19 +17470,17 @@
       "enchiladas",
       "fajitas",
       "taquitos",
-      "Mexican",
       "mini tacos",
       "burrito bowls",
       "taco bars",
-      "nacho",
       "Chipotles",
-      "Dos Toro",
       "Mexican foods",
       "enchilada",
       "fajita",
       "taquito",
-      "Mexicans",
-      "mini taco"
+      "mini taco",
+      "Mexican",
+      "nacho"
      ]
     },
     {
@@ -19279,9 +19353,7 @@
       "psychiatrist",
       "radiologist",
       "dermatologist",
-      "cardiologist",
-      "psychologist",
-      "nutritionist"
+      "cardiologist"
      ]
     },
     {
@@ -20221,28 +20293,16 @@
      ]
     },
     {
-     "answer": "Pharmacist",
+     "answer": "Clinical lab scientist",
      "tier": "low",
      "aliases": [
-      "clinical pharmacist",
-      "pharmacy",
-      "pharmacy school",
-      "pharmacy professor",
       "medical technologist",
       "clinical lab director",
-      "clinical lab scientist",
       "clinical laboratory director",
-      "physical therapist",
-      "Pharmacists",
-      "clinical pharmacists",
-      "pharmacies",
-      "pharmacy schools",
-      "pharmacy professors",
       "medical technologists",
       "clinical lab directors",
       "clinical lab scientists",
-      "clinical laboratory directors",
-      "physical therapists"
+      "clinical laboratory directors"
      ]
     },
     {
@@ -20301,17 +20361,6 @@
      ]
     },
     {
-     "answer": "Veterinarian",
-     "tier": "low",
-     "aliases": [
-      "vet",
-      "veterinary scientist",
-      "Veterinarians",
-      "vets",
-      "veterinary scientists"
-     ]
-    },
-    {
      "answer": "Environmental scientist",
      "tier": "low",
      "aliases": [
@@ -20364,35 +20413,6 @@
       "Flavor chemists",
       "flavorists",
       "flavor scientists"
-     ]
-    },
-    {
-     "answer": "Nurse",
-     "tier": "low",
-     "aliases": [
-      "nurse practitioner",
-      "physician assistant",
-      "RN",
-      "Nurses",
-      "nurse practitioners",
-      "physician assistants"
-     ]
-    },
-    {
-     "answer": "Dentist",
-     "tier": "low",
-     "aliases": [
-      "orthodontist",
-      "Dentists",
-      "orthodontists"
-     ]
-    },
-    {
-     "answer": "Genetic counselor",
-     "tier": "low",
-     "aliases": [
-      "genetic counseling",
-      "Genetic counselors"
      ]
     },
     {
@@ -20670,13 +20690,6 @@
       "librarian",
       "research librarian",
       "information specialist"
-     ]
-    },
-    {
-     "answer": "Judge",
-     "tier": "low",
-     "aliases": [
-      "patent judge"
      ]
     }
    ]
@@ -23211,9 +23224,6 @@
      "answer": "Stethoscope",
      "tier": "low",
      "aliases": [
-      "mouthguard",
-      "retainer",
-      "night guard",
       "blood pressure cuff"
      ]
     },
@@ -23292,6 +23302,15 @@
       "lucky charm",
       "rocks",
       "keepsake"
+     ]
+    },
+    {
+     "answer": "Retainer or mouthguard",
+     "tier": "low",
+     "aliases": [
+      "mouthguard",
+      "retainer",
+      "night guard"
      ]
     }
    ]
@@ -24695,9 +24714,10 @@
      ]
     },
     {
-     "answer": "Deprotect",
+     "answer": "Protect or deprotect",
      "tier": "off",
      "aliases": [
+      "Deprotect",
       "protect",
       "protection",
       "deprotection",
@@ -24706,9 +24726,10 @@
      ]
     },
     {
-     "answer": "Oxidize",
+     "answer": "Oxidize or reduce",
      "tier": "off",
      "aliases": [
+      "Oxidize",
       "reduce",
       "hydrogenate",
       "oxidation",
@@ -24950,9 +24971,10 @@
      ]
     },
     {
-     "answer": "Drain",
+     "answer": "Fill or drain",
      "tier": "low",
      "aliases": [
+      "Drain",
       "fill",
       "refill",
       "top off",
@@ -25035,18 +25057,20 @@
      ]
     },
     {
-     "answer": "Enrich",
+     "answer": "Enrich or deplete",
      "tier": "low",
      "aliases": [
+      "Enrich",
       "enrichment",
       "enriching",
       "deplete"
      ]
     },
     {
-     "answer": "Acidify",
+     "answer": "Acidify or basify",
      "tier": "low",
      "aliases": [
+      "Acidify",
       "basify",
       "acidifying",
       "add acid",
@@ -25256,7 +25280,7 @@
   {
    "id": "tpcb-tri-i-50",
    "text": "Name something you would want to know about a lab before you join it",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "choosing-a-lab",
    "note": "TPCB rotations run three to three and a half months each, so first-years get a long look at a lab before picking one by June 1.",
    "sources": [
@@ -25849,7 +25873,11 @@
       "can they take you",
       "can I join",
       "do they have room",
-      "do they have room for you"
+      "do they have room for you",
+      "benchtop",
+      "bench",
+      "benches",
+      "lab space"
      ]
     },
     {
@@ -27446,7 +27474,6 @@
       "behavioral neuroscience",
       "behavioral ecology",
       "animal behaviour",
-      "psycho",
       "cognitive",
       "cognitive neuroscience",
       "behavioural"
@@ -29636,9 +29663,10 @@
      ]
     },
     {
-     "answer": "Resident",
+     "answer": "Resident or attending",
      "tier": "low",
      "aliases": [
+      "Resident",
       "intern",
       "attending",
       "fellow",
@@ -29728,9 +29756,10 @@
      ]
     },
     {
-     "answer": "Multiple sclerosis specialist",
+     "answer": "Memory or movement disorder specialist",
      "tier": "low",
      "aliases": [
+      "Multiple sclerosis specialist",
       "MS doctor",
       "movement disorder specialist",
       "Parkinson's doctor",
@@ -33241,10 +33270,8 @@
       "MDMA",
       "cannabinoids",
       "THC",
-      "cocaine",
       "psilocybin",
       "cannabinoid",
-      "cocaines",
       "psilocybins"
      ]
     },
@@ -33756,14 +33783,17 @@
   {
    "id": "tpcb-tri-i-55",
    "text": "Name a place near campus to eat, drink or get coffee",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "near-campus-food",
    "note": "Rockefeller's campus has its own Faculty and Student Club, so you can eat or drink without leaving the grounds.",
    "sources": [
     "NYC Health Department restaurant inspection results (active restaurants, with latest inspection dates, read December 2026), https://data.cityofnewyork.us/resource/43nn-pn8j.json",
     "OpenStreetMap, places near York and First Avenues, https://www.openstreetmap.org",
     "Rockefeller student life, https://www.rockefeller.edu/education-and-training/graduate-program-in-bioscience/campus-life/",
-    "Rockefeller new member guide, https://selections.rockefeller.edu/new-member-guide-to-campus/"
+    "Rockefeller new member guide, https://selections.rockefeller.edu/new-member-guide-to-campus/",
+    "East Side Feed, Tompkins Square Bagels opens on the Upper East Side, https://eastsidefeed.com/food-and-drink/tompkins-square-bagels-opens-doors-on-ues-photos-review/",
+    "Bluestone Lane cafes, https://bluestonelane.com/cafes/",
+    "Time Out, Eataly Caffè on the Upper East Side, https://www.timeout.com/newyork/news/see-inside-the-new-eataly-cafe-now-open-on-the-upper-east-side-121225"
    ],
    "answers": [
     {
@@ -34277,10 +34307,6 @@
      "tier": "low"
     },
     {
-     "answer": "Ritz Diner",
-     "tier": "low"
-    },
-    {
      "answer": "Sea Salt",
      "tier": "low"
     },
@@ -34370,7 +34396,8 @@
      "answer": "Joe & the Juice",
      "tier": "low",
      "aliases": [
-      "Joe and Juice"
+      "Joe and Juice",
+      "Joe's"
      ]
     },
     {
@@ -34877,6 +34904,34 @@
       "Whole Foods Market",
       "WF"
      ]
+    },
+    {
+     "answer": "Tompkins Square Bagels",
+     "tier": "low",
+     "aliases": [
+      "Tompkins",
+      "Tompkins Bagels",
+      "Tompkins Square",
+      "Tompkins Square Bagel"
+     ]
+    },
+    {
+     "answer": "Bluestone Lane",
+     "tier": "low",
+     "aliases": [
+      "Bluestone",
+      "Bluestone Lane Cafe",
+      "Bluestone Lane Coffee",
+      "Bluestone Cafe"
+     ]
+    },
+    {
+     "answer": "Eataly Caffè",
+     "tier": "low",
+     "aliases": [
+      "Eataly",
+      "Eataly Cafe"
+     ]
     }
    ]
   },
@@ -34929,7 +34984,17 @@
       "main campus",
       "Weill Cornell building",
       "1300 York lobby",
-      "medical college building"
+      "medical college building",
+      "Cornell Medical",
+      "Cornell Medical College",
+      "Cornell Medical School",
+      "Cornell Medicine",
+      "Weill Medical",
+      "Weill Hall",
+      "Weill Cornell Medical",
+      "Weill Cornell Medical School",
+      "Cornell University Medical College",
+      "Cornell"
      ]
     },
     {
@@ -35617,7 +35682,12 @@
     "NewYork-Presbyterian history, https://www.nyp.org/about/history",
     "General knowledge: standard history of medicine for the older discoveries",
     "Andromachi Papanikolaou, https://en.wikipedia.org/wiki/Andromachi_Papanikolaou",
-    "MSK, Xuejun Jiang lab (ferroptosis), https://www.mskcc.org/research/ski/labs/xuejun-jiang"
+    "MSK, Xuejun Jiang lab (ferroptosis), https://www.mskcc.org/research/ski/labs/xuejun-jiang",
+    "GLP-1 receptor in human heart and brain (Rockefeller), https://pubmed.ncbi.nlm.nih.gov/7843404/",
+    "Weekly anti-HER2 antibody phase II study (MSK), https://pubmed.ncbi.nlm.nih.gov/8622019/",
+    "Landsteiner and Levine, inheritance of M and N (Rockefeller Institute), https://pubmed.ncbi.nlm.nih.gov/19869518/",
+    "Histone acetylation at fifty, https://blogs.biomedcentral.com/on-biology/?p=200",
+    "Rockefeller news on p11, serotonin and depression, https://www.rockefeller.edu/news/3226-scientists-linking-gene-with-serotonin-and-depression-offer-insights-to-new-treatments"
    ],
    "answers": [
     {
@@ -35646,7 +35716,7 @@
      ]
     },
     {
-     "answer": "GLP-1",
+     "answer": "GLP-1 research",
      "tier": "well",
      "aliases": [
       "Ozempic",
@@ -35657,7 +35727,10 @@
       "obesity drugs",
       "GLP-1 agonists",
       "GLP-1 receptor agonists",
-      "diabetes drug"
+      "diabetes drug",
+      "GLP-1",
+      "GLP-1 receptor",
+      "GLP-1 receptors in the heart and brain"
      ]
     },
     {
@@ -35730,14 +35803,14 @@
      ]
     },
     {
-     "answer": "Hepatitis C cure",
+     "answer": "Growing hepatitis C virus in the lab",
      "tier": "high",
      "aliases": [
+      "Hepatitis C cure",
       "hepatitis C drugs",
       "Hep C",
       "hepatitis C virus replication",
       "HCV",
-      "sofosbuvir",
       "hepatitis C",
       "hep C cure",
       "hepatitis C virus",
@@ -35804,17 +35877,18 @@
      ]
     },
     {
-     "answer": "Blood types",
+     "answer": "MN and P blood groups",
      "tier": "high",
      "aliases": [
       "blood groups",
-      "ABO blood groups",
-      "ABO",
       "Landsteiner",
       "blood typing",
       "human blood types",
       "blood type",
-      "A B O"
+      "blood types",
+      "MN blood groups",
+      "P blood group",
+      "MNS blood group"
      ]
     },
     {
@@ -36021,9 +36095,10 @@
      ]
     },
     {
-     "answer": "CRISPR targets DNA",
+     "answer": "How bacteria use CRISPR",
      "tier": "mid",
      "aliases": [
+      "CRISPR targets DNA",
       "CRISPR",
       "Cas9",
       "CRISPR immunity",
@@ -36036,17 +36111,13 @@
     },
     {
      "answer": "Serotonin and depression",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
-      "dopamine signaling",
-      "signal transduction in the brain",
-      "Greengard",
-      "DARPP-32",
-      "neurotransmitter signaling",
       "serotonin",
-      "dopamine",
-      "how neurotransmitters work",
-      "p11"
+      "p11",
+      "depression",
+      "depression gene",
+      "serotonin receptor"
      ]
     },
     {
@@ -36191,14 +36262,15 @@
      ]
     },
     {
-     "answer": "Artificial heart pump",
+     "answer": "Organ perfusion pump",
      "tier": "low",
      "aliases": [
+      "Artificial heart pump",
       "perfusion pump",
       "Lindbergh pump",
-      "organ transplant surgery",
-      "Carrel",
-      "organ transplants"
+      "organ perfusion",
+      "organ culture",
+      "keeping organs alive outside the body"
      ]
     },
     {
@@ -36212,7 +36284,6 @@
       "t-loop",
       "telomere",
       "how telomeres protect chromosomes",
-      "telomerase",
       "telomere biology"
      ]
     },
@@ -36227,9 +36298,10 @@
      ]
     },
     {
-     "answer": "Histone code",
+     "answer": "Histone marks that control genes",
      "tier": "low",
      "aliases": [
+      "Histone code",
       "histone modifications",
       "histone acetylation",
       "epigenetics",
@@ -36249,7 +36321,10 @@
       "gene regulation",
       "how genes are turned on",
       "mRNA",
-      "RNA"
+      "RNA",
+      "transcription factors",
+      "transcription factor",
+      "transcriptional coactivators"
      ]
     },
     {
@@ -36258,7 +36333,8 @@
      "aliases": [
       "bacterial RNA polymerase",
       "bacterial RNA polymerase structure",
-      "structure of RNA polymerase"
+      "structure of RNA polymerase",
+      "RNA polymerase"
      ]
     },
     {
@@ -36294,7 +36370,12 @@
       "group A strep",
       "streptococcus groups",
       "strep",
-      "Lancefield grouping"
+      "Lancefield grouping",
+      "streptococcus",
+      "streptococci",
+      "strep research",
+      "strep bacteria",
+      "strep classification"
      ]
     },
     {
@@ -36407,9 +36488,10 @@
      ]
     },
     {
-     "answer": "Mercaptopurine",
+     "answer": "Mercaptopurine leukemia trials",
      "tier": "low",
      "aliases": [
+      "Mercaptopurine",
       "6-MP",
       "leukemia drugs",
       "6-mercaptopurine",
@@ -36515,16 +36597,12 @@
      ]
     },
     {
-     "answer": "First cancer hospital",
+     "answer": "First US cancer hospital",
      "tier": "low",
      "aliases": [
-      "first US cancer hospital",
+      "First cancer hospital",
       "cancer hospital",
-      "cancer center",
-      "first clinical research hospital",
-      "first research hospital",
-      "clinical research hospital",
-      "first hospital for clinical research"
+      "cancer center"
      ]
     },
     {
@@ -36654,45 +36732,20 @@
      ]
     },
     {
-     "answer": "Organ perfusion",
+     "answer": "Blood vessel and organ transplants",
      "tier": "low",
      "aliases": [
-      "organ culture"
-     ]
-    },
-    {
-     "answer": "Blood vessel suturing",
-     "tier": "low",
-     "aliases": [
+      "Blood vessel suturing",
       "sewing blood vessels",
       "suturing blood vessels",
       "vessel suturing",
       "vascular suture",
       "Carrel suture",
-      "blood vessel surgery"
-     ]
-    },
-    {
-     "answer": "RNA splicing",
-     "tier": "low",
-     "aliases": [
-      "RNA processing",
-      "mRNA processing"
-     ]
-    },
-    {
-     "answer": "RNA polymerases",
-     "tier": "low",
-     "aliases": [
-      "RNA polymerase II",
-      "RNA polymerase"
-     ]
-    },
-    {
-     "answer": "Transcription factors",
-     "tier": "low",
-     "aliases": [
-      "transcription factor"
+      "blood vessel surgery",
+      "organ transplant surgery",
+      "organ transplants",
+      "organ transplant",
+      "Carrel"
      ]
     },
     {
@@ -36704,23 +36757,6 @@
      ]
     },
     {
-     "answer": "Lysosomes",
-     "tier": "mid",
-     "aliases": [
-      "Lysosome",
-      "lysosomes discovered",
-      "discovery of lysosomes"
-     ]
-    },
-    {
-     "answer": "Peroxisomes",
-     "tier": "low",
-     "aliases": [
-      "Peroxisome",
-      "discovery of peroxisomes"
-     ]
-    },
-    {
      "answer": "PSMA imaging antibody",
      "tier": "off",
      "aliases": [
@@ -36728,6 +36764,39 @@
       "J591",
       "J591 antibody",
       "PSMA antibody"
+     ]
+    },
+    {
+     "answer": "Dopamine signaling in the brain",
+     "tier": "mid",
+     "aliases": [
+      "dopamine signaling",
+      "signal transduction in the brain",
+      "Greengard",
+      "DARPP-32",
+      "neurotransmitter signaling",
+      "dopamine",
+      "how neurotransmitters work"
+     ]
+    },
+    {
+     "answer": "First US clinical research hospital",
+     "tier": "low",
+     "aliases": [
+      "first clinical research hospital",
+      "first research hospital",
+      "clinical research hospital",
+      "first hospital for clinical research",
+      "research hospital"
+     ]
+    },
+    {
+     "answer": "Herceptin trials",
+     "tier": "low",
+     "aliases": [
+      "Herceptin",
+      "trastuzumab",
+      "HER2 antibody"
      ]
     }
    ],
@@ -36744,7 +36813,7 @@
   {
    "id": "tpcb-tri-i-58",
    "text": "Name a technique you could learn during a lab rotation",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "rotation-techniques",
    "note": "The Southern blot is named after Edwin Southern. Northern and Western blots are just jokes on his name.",
    "sources": [
@@ -38274,7 +38343,7 @@
   {
    "id": "tpcb-tri-i-59",
    "text": "Name a big drug or biotech company a chemical biologist could work at",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "biotech-employers",
    "note": "Pfizer started in Brooklyn in 1849, when two cousins from Germany opened a chemical business there.",
    "sources": [
@@ -41218,7 +41287,8 @@
       "SUMO tags",
       "SUMOylations",
       "small ubiquitin-like modifiers",
-      "ubiquitin-like proteins"
+      "ubiquitin-like proteins",
+      "UFM1"
      ]
     },
     {
@@ -41348,7 +41418,10 @@
       "noncanonical amino acid",
       "unnatural amino acids",
       "amino acids",
-      "noncanonical amino acids"
+      "noncanonical amino acids",
+      "serine",
+      "tryptophan",
+      "methionine"
      ]
     },
     {
@@ -42084,29 +42157,21 @@
      "answer": "Dendrimer",
      "tier": "low",
      "aliases": [
-      "hapten",
-      "rhamnose",
-      "alpha-gal",
-      "haptens",
-      "Dendrimers",
-      "rhamnoses"
+      "Dendrimers"
      ]
     },
     {
-     "answer": "MMAE",
+     "answer": "An auristatin such as MMAE",
      "tier": "off",
      "aliases": [
+      "MMAE",
       "auristatin",
       "ADC payload",
       "MMAF",
-      "PBD dimer",
       "auristatin payload",
-      "amanitin",
       "auristatins",
       "ADC payloads",
-      "PBD dimers",
-      "auristatin payloads",
-      "amanitins"
+      "auristatin payloads"
      ]
     },
     {
@@ -42114,11 +42179,9 @@
      "tier": "low",
      "aliases": [
       "puromycin tag",
-      "ADP-heptose",
       "puromycin analog",
       "Puromycins",
       "puromycin tags",
-      "ADP-heptoses",
       "puromycin analogs"
      ]
     },
@@ -42284,12 +42347,7 @@
       "Fluorines",
       "19F labels",
       "fluorine tags",
-      "trifluoromethyl groups",
-      "halogen",
-      "bromine",
-      "chlorine",
-      "iodine atom",
-      "halogens"
+      "trifluoromethyl groups"
      ]
     },
     {
@@ -42315,8 +42373,6 @@
      "tier": "low",
      "aliases": [
       "neddylation",
-      "ISG15",
-      "UFM1",
       "neddylations"
      ]
     },
@@ -42325,12 +42381,8 @@
      "tier": "low",
      "aliases": [
       "selenocysteine",
-      "heavy atom",
-      "heavy atoms",
-      "mercury",
       "Seleniums",
-      "selenocysteines",
-      "mercuries"
+      "selenocysteines"
      ]
     },
     {
@@ -42589,17 +42641,12 @@
     {
      "answer": "Lutetium",
      "tier": "low",
-     "aliases": [
-      "actinium",
-      "actinium-225"
-     ]
+     "aliases": []
     },
     {
      "answer": "Zirconium-89",
      "tier": "low",
-     "aliases": [
-      "copper-64"
-     ]
+     "aliases": []
     },
     {
      "answer": "Fluorine-18",
@@ -42805,10 +42852,7 @@
     {
      "answer": "NusA",
      "tier": "low",
-     "aliases": [
-      "trxA",
-      "thioredoxin"
-     ]
+     "aliases": []
     },
     {
      "answer": "SpyTag",
@@ -42837,9 +42881,7 @@
     {
      "answer": "Norbornene",
      "tier": "low",
-     "aliases": [
-      "cyclopropene"
-     ]
+     "aliases": []
     },
     {
      "answer": "N-ethylmaleimide",
@@ -42856,10 +42898,7 @@
     {
      "answer": "DTT",
      "tier": "low",
-     "aliases": [
-      "BME",
-      "beta-mercaptoethanol"
-     ]
+     "aliases": []
     },
     {
      "answer": "GlcNAc",
@@ -43025,9 +43064,7 @@
     {
      "answer": "Phycoerythrin",
      "tier": "low",
-     "aliases": [
-      "allophycocyanin"
-     ]
+     "aliases": []
     },
     {
      "answer": "Texas Red",
@@ -43053,11 +43090,11 @@
      "tier": "low"
     },
     {
-     "answer": "Trityl group",
+     "answer": "Protecting group",
      "tier": "low",
      "aliases": [
+      "Trityl group",
       "trityl",
-      "protecting group",
       "Boc",
       "Fmoc"
      ]
@@ -43100,11 +43137,7 @@
     {
      "answer": "Tyrosine",
      "tier": "low",
-     "aliases": [
-      "serine",
-      "tryptophan",
-      "methionine"
-     ]
+     "aliases": []
     },
     {
      "answer": "Hydrogen",
@@ -43119,6 +43152,83 @@
      "tier": "low",
      "aliases": [
       "propargylamine"
+     ]
+    },
+    {
+     "answer": "Amanitin",
+     "tier": "low",
+     "aliases": [
+      "amanitins"
+     ]
+    },
+    {
+     "answer": "Allophycocyanin",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Actinium",
+     "tier": "low",
+     "aliases": [
+      "actinium-225"
+     ]
+    },
+    {
+     "answer": "Copper-64",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Thioredoxin",
+     "tier": "low",
+     "aliases": [
+      "trxA"
+     ]
+    },
+    {
+     "answer": "Cyclopropene",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Beta-mercaptoethanol",
+     "tier": "low",
+     "aliases": [
+      "BME"
+     ]
+    },
+    {
+     "answer": "ISG15",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Hapten",
+     "tier": "low",
+     "aliases": [
+      "rhamnose",
+      "alpha-gal",
+      "haptens",
+      "rhamnoses"
+     ]
+    },
+    {
+     "answer": "Heavy atom",
+     "tier": "low",
+     "aliases": [
+      "heavy atoms",
+      "mercury",
+      "mercuries"
+     ]
+    },
+    {
+     "answer": "A halogen",
+     "tier": "low",
+     "aliases": [
+      "bromine",
+      "chlorine",
+      "iodine atom",
+      "halogens"
      ]
     }
    ]
@@ -43251,9 +43361,7 @@
       "COVID",
       "coronavirus",
       "SARS-CoV-2",
-      "long COVID",
-      "SARS",
-      "MERS"
+      "long COVID"
      ]
     },
     {
@@ -43301,8 +43409,7 @@
       "cardiac diseases",
       "myocardial infarctions",
       "heart problem",
-      "coronary heart diseases",
-      "cardiomyopathies"
+      "coronary heart diseases"
      ]
     },
     {
@@ -43846,7 +43953,9 @@
       "herpes simplex",
       "herpes virus",
       "Herpe",
-      "herpes simplexes"
+      "herpes simplexes",
+      "cold sores",
+      "cold sore"
      ]
     },
     {
@@ -44059,13 +44168,11 @@
       "NETs",
       "neuroendocrine tumors",
       "carcinoid",
-      "adrenal cancer",
       "NET",
       "neuroendocrine cancers",
       "carcinoid tumors",
       "NETses",
-      "carcinoids",
-      "adrenal cancers"
+      "carcinoids"
      ]
     },
     {
@@ -44086,7 +44193,6 @@
       "blood disorder",
       "blood disease",
       "Anemias",
-      "iron deficiencies",
       "blood disorders",
       "blood diseases"
      ]
@@ -44165,7 +44271,6 @@
       "eye disease",
       "Usher syndrome",
       "congenital blindness",
-      "diabetic retinopathies",
       "eye diseases",
       "retinopathies",
       "Usher syndromes"
@@ -44355,7 +44460,8 @@
       "Valley fever",
       "yeast infections",
       "thrushes",
-      "Valley fevers"
+      "Valley fevers",
+      "ringworm"
      ]
     },
     {
@@ -44364,7 +44470,6 @@
      "aliases": [
       "Vibrio cholerae",
       "Choleras",
-      "dysenteries",
       "Vibrio choleraes"
      ]
     },
@@ -44471,25 +44576,14 @@
      "tier": "off",
      "aliases": [
       "lysosomal storage disease",
-      "leukodystrophy",
-      "Zellweger syndrome",
       "Batten diseases",
-      "lysosomal storage diseases",
-      "leukodystrophies",
-      "Zellweger syndromes"
+      "lysosomal storage diseases"
      ]
     },
     {
      "answer": "Syphilis",
      "tier": "off",
-     "aliases": [
-      "STD",
-      "STI",
-      "STDs",
-      "bacterial vaginosis",
-      "trichomoniasis",
-      "STDses"
-     ]
+     "aliases": []
     },
     {
      "answer": "Frontotemporal dementia",
@@ -44510,7 +44604,6 @@
      "aliases": [
       "movement disorder",
       "Dystonias",
-      "cerebral palsies",
       "movement disorders"
      ]
     },
@@ -44539,8 +44632,7 @@
      "aliases": [
       "monkeypox",
       "Mpoxes",
-      "monkeypoxes",
-      "smallpoxes"
+      "monkeypoxes"
      ]
     },
     {
@@ -44552,7 +44644,6 @@
       "jet lag",
       "restless legs syndrome",
       "Insomnias",
-      "narcolepsies",
       "jet lags",
       "restless legs syndromes"
      ]
@@ -44590,9 +44681,10 @@
      ]
     },
     {
-     "answer": "Preeclampsia",
+     "answer": "Pregnancy complications",
      "tier": "low",
      "aliases": [
+      "Preeclampsia",
       "preterm birth",
       "premature birth",
       "miscarriage",
@@ -44688,8 +44780,7 @@
      "answer": "Shingles",
      "tier": "low",
      "aliases": [
-      "Shingle",
-      "chickenpoxes"
+      "Shingle"
      ]
     },
     {
@@ -45159,7 +45250,6 @@
      "tier": "low",
      "aliases": [
       "learning disability",
-      "stuttering",
       "Dyslexias"
      ]
     },
@@ -45224,10 +45314,10 @@
      ]
     },
     {
-     "answer": "Scurvy",
+     "answer": "Vitamin deficiency",
      "tier": "off",
      "aliases": [
-      "vitamin deficiency",
+      "Scurvy",
       "rickets",
       "malnutrition",
       "vitamin A deficiency",
@@ -45275,10 +45365,10 @@
      ]
     },
     {
-     "answer": "Dwarfism",
+     "answer": "Achondroplasia",
      "tier": "low",
      "aliases": [
-      "achondroplasia"
+      "Dwarfism"
      ]
     },
     {
@@ -45321,12 +45411,7 @@
     {
      "answer": "Scoliosis",
      "tier": "low",
-     "aliases": [
-      "herniated disc",
-      "slipped disc",
-      "back problems",
-      "spinal stenosis"
-     ]
+     "aliases": []
     },
     {
      "answer": "Hernia",
@@ -45340,8 +45425,6 @@
      "answer": "Tonsillitis",
      "tier": "low",
      "aliases": [
-      "sinusitis",
-      "sinus infection",
       "sore throat",
       "laryngitis"
      ]
@@ -45587,12 +45670,12 @@
      "tier": "low"
     },
     {
-     "answer": "Polycythemia vera",
+     "answer": "Myeloproliferative neoplasm",
      "tier": "low",
      "aliases": [
+      "Polycythemia vera",
       "myelofibrosis",
-      "MPN",
-      "myeloproliferative neoplasm"
+      "MPN"
      ]
     },
     {
@@ -45808,9 +45891,7 @@
     {
      "answer": "Genital herpes",
      "tier": "low",
-     "aliases": [
-      "cold sores"
-     ]
+     "aliases": []
     },
     {
      "answer": "Bulimia",
@@ -45877,10 +45958,7 @@
      "answer": "Klebsiella infection",
      "tier": "low",
      "aliases": [
-      "Klebsiella",
-      "Acinetobacter",
-      "Pseudomonas",
-      "VRE"
+      "Klebsiella"
      ]
     },
     {
@@ -45902,11 +45980,7 @@
      "answer": "Carpal tunnel syndrome",
      "tier": "low",
      "aliases": [
-      "carpal tunnel",
-      "tendonitis",
-      "tennis elbow",
-      "rotator cuff tear",
-      "ACL tear"
+      "carpal tunnel"
      ]
     },
     {
@@ -45926,8 +46000,7 @@
      "tier": "low",
      "aliases": [
       "Cushing's",
-      "Cushing syndrome",
-      "acromegaly"
+      "Cushing syndrome"
      ]
     },
     {
@@ -45969,10 +46042,7 @@
      "answer": "Head lice",
      "tier": "low",
      "aliases": [
-      "lice",
-      "scabies",
-      "ringworm",
-      "bed bugs"
+      "lice"
      ]
     },
     {
@@ -46003,9 +46073,7 @@
     {
      "answer": "Myocarditis",
      "tier": "low",
-     "aliases": [
-      "endocarditis"
-     ]
+     "aliases": []
     },
     {
      "answer": "Cellulitis",
@@ -46023,9 +46091,7 @@
      "tier": "low",
      "aliases": [
       "fracture",
-      "fractures",
-      "osteogenesis imperfecta",
-      "brittle bone disease"
+      "fractures"
      ]
     },
     {
@@ -46081,13 +46147,118 @@
     {
      "answer": "Pancreatic insufficiency",
      "tier": "low"
+    },
+    {
+     "answer": "Sexually transmitted infection",
+     "tier": "low",
+     "aliases": [
+      "STD",
+      "STI",
+      "STDs",
+      "bacterial vaginosis",
+      "trichomoniasis",
+      "trich",
+      "sexually transmitted disease"
+     ]
+    },
+    {
+     "answer": "SARS or MERS",
+     "tier": "low",
+     "aliases": [
+      "SARS",
+      "MERS"
+     ]
+    },
+    {
+     "answer": "Leukodystrophy",
+     "tier": "low",
+     "aliases": [
+      "leukodystrophies"
+     ]
+    },
+    {
+     "answer": "Zellweger syndrome",
+     "tier": "low",
+     "aliases": [
+      "Zellweger syndromes"
+     ]
+    },
+    {
+     "answer": "Sinusitis",
+     "tier": "low",
+     "aliases": [
+      "sinus infection"
+     ]
+    },
+    {
+     "answer": "Stuttering",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Brittle bone disease",
+     "tier": "low",
+     "aliases": [
+      "osteogenesis imperfecta"
+     ]
+    },
+    {
+     "answer": "Adrenal cancer",
+     "tier": "low",
+     "aliases": [
+      "adrenal cancers"
+     ]
+    },
+    {
+     "answer": "Herniated disc",
+     "tier": "low",
+     "aliases": [
+      "slipped disc",
+      "back problems",
+      "spinal stenosis"
+     ]
+    },
+    {
+     "answer": "Pseudomonas or other hospital infection",
+     "tier": "low",
+     "aliases": [
+      "Pseudomonas infection",
+      "Acinetobacter",
+      "Pseudomonas",
+      "VRE"
+     ]
+    },
+    {
+     "answer": "Tendon or ligament injury",
+     "tier": "low",
+     "aliases": [
+      "tendonitis",
+      "tennis elbow",
+      "rotator cuff tear",
+      "ACL tear"
+     ]
+    },
+    {
+     "answer": "Acromegaly",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Scabies",
+     "tier": "low",
+     "aliases": []
+    },
+    {
+     "answer": "Endocarditis",
+     "tier": "low",
+     "aliases": []
     }
    ]
   },
   {
    "id": "tpcb-tri-i-62",
    "text": "Name an abbreviation you hear all the time in a chemical biology lab",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "lab-abbreviations",
    "note": "Laser, radar and scuba all started out as abbreviations too, before everyone forgot what the letters stood for.",
    "sources": [
@@ -49598,6 +49769,519 @@
      "tier": "low",
      "aliases": [
       "flow-through"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tpcb-tri-i-63",
+   "text": "Name a TPCB faculty member",
+   "difficulty": "medium",
+   "family": "tpcb-faculty-campus",
+   "note": "TPCB's three schools opened decades apart: Weill Cornell in 1898, the Rockefeller Institute in 1901 and the Sloan Kettering Institute in 1945.",
+   "sources": [
+    "TPCB faculty directory, https://chembio.triiprograms.org/faculty-research/faculty-directory/",
+    "Rockefeller University history, https://www.rockefeller.edu/about/history/",
+    "MSK history and milestones, https://www.mskcc.org/about/history-milestones",
+    "Memorial Sloan Kettering Cancer Center, https://en.wikipedia.org/wiki/Memorial_Sloan_Kettering_Cancer_Center",
+    "Weill Cornell Medicine, https://en.wikipedia.org/wiki/Weill_Cornell_Medicine"
+   ],
+   "answers": [
+    {
+     "answer": "Tarun Kapoor",
+     "tier": "well",
+     "aliases": [
+      "Kapoor",
+      "Tarun M. Kapoor"
+     ]
+    },
+    {
+     "answer": "Roderick MacKinnon",
+     "tier": "well",
+     "aliases": [
+      "MacKinnon",
+      "Rod MacKinnon"
+     ]
+    },
+    {
+     "answer": "Sean Brady",
+     "tier": "high",
+     "aliases": [
+      "Brady"
+     ]
+    },
+    {
+     "answer": "Jue Chen",
+     "tier": "high",
+     "aliases": [
+      "Chen"
+     ]
+    },
+    {
+     "answer": "Ekaterina Vinogradova",
+     "tier": "high",
+     "aliases": [
+      "Vinogradova",
+      "Katya Vinogradova"
+     ]
+    },
+    {
+     "answer": "Brian Chait",
+     "tier": "high",
+     "aliases": [
+      "Chait",
+      "Brian T. Chait"
+     ]
+    },
+    {
+     "answer": "Vanessa Ruta",
+     "tier": "mid",
+     "aliases": [
+      "Ruta"
+     ]
+    },
+    {
+     "answer": "Luciano Marraffini",
+     "tier": "mid",
+     "aliases": [
+      "Marraffini"
+     ]
+    },
+    {
+     "answer": "Seth Darst",
+     "tier": "mid",
+     "aliases": [
+      "Darst"
+     ]
+    },
+    {
+     "answer": "Michael Rout",
+     "tier": "mid",
+     "aliases": [
+      "Rout",
+      "Mike Rout"
+     ]
+    },
+    {
+     "answer": "Sebastian Klinge",
+     "tier": "mid",
+     "aliases": [
+      "Klinge"
+     ]
+    },
+    {
+     "answer": "Thomas Walz",
+     "tier": "mid",
+     "aliases": [
+      "Walz",
+      "Tom Walz"
+     ]
+    },
+    {
+     "answer": "Shixin Liu",
+     "tier": "low",
+     "aliases": [
+      "Liu"
+     ]
+    },
+    {
+     "answer": "Jeremy Rock",
+     "tier": "low",
+     "aliases": [
+      "Rock"
+     ]
+    },
+    {
+     "answer": "Elizabeth Campbell",
+     "tier": "low",
+     "aliases": [
+      "Campbell",
+      "Liz Campbell"
+     ]
+    },
+    {
+     "answer": "Viviana Risca",
+     "tier": "low",
+     "aliases": [
+      "Risca"
+     ]
+    },
+    {
+     "answer": "Gregory Alushin",
+     "tier": "low",
+     "aliases": [
+      "Alushin",
+      "Greg Alushin"
+     ]
+    },
+    {
+     "answer": "Thomas Sakmar",
+     "tier": "low",
+     "aliases": [
+      "Sakmar",
+      "Tom Sakmar"
+     ]
+    },
+    {
+     "answer": "Steve Bonilla",
+     "tier": "off",
+     "aliases": [
+      "Bonilla",
+      "Steven Bonilla"
+     ]
+    },
+    {
+     "answer": "Jiankun Lyu",
+     "tier": "off",
+     "aliases": [
+      "Lyu"
+     ]
+    },
+    {
+     "answer": "Derek Tan",
+     "tier": "well",
+     "aliases": [
+      "Tan"
+     ]
+    },
+    {
+     "answer": "Yael David",
+     "tier": "well",
+     "aliases": [
+      "David"
+     ]
+    },
+    {
+     "answer": "John Chodera",
+     "tier": "high",
+     "aliases": [
+      "Chodera"
+     ]
+    },
+    {
+     "answer": "Minkui Luo",
+     "tier": "high",
+     "aliases": [
+      "Luo"
+     ]
+    },
+    {
+     "answer": "David Scheinberg",
+     "tier": "high",
+     "aliases": [
+      "Scheinberg"
+     ]
+    },
+    {
+     "answer": "Daniel Bachovchin",
+     "tier": "high",
+     "aliases": [
+      "Bachovchin",
+      "Dan Bachovchin"
+     ]
+    },
+    {
+     "answer": "Samuel Danishefsky",
+     "tier": "high",
+     "aliases": [
+      "Danishefsky",
+      "Sam Danishefsky"
+     ]
+    },
+    {
+     "answer": "Arvin Dar",
+     "tier": "mid",
+     "aliases": [
+      "Dar"
+     ]
+    },
+    {
+     "answer": "Daniel Heller",
+     "tier": "mid",
+     "aliases": [
+      "Heller",
+      "Dan Heller"
+     ]
+    },
+    {
+     "answer": "Christopher Lima",
+     "tier": "mid",
+     "aliases": [
+      "Lima",
+      "Chris Lima"
+     ]
+    },
+    {
+     "answer": "Morgan Huse",
+     "tier": "mid",
+     "aliases": [
+      "Huse"
+     ]
+    },
+    {
+     "answer": "Gabriela Chiosis",
+     "tier": "mid",
+     "aliases": [
+      "Chiosis"
+     ]
+    },
+    {
+     "answer": "Dinshaw Patel",
+     "tier": "mid",
+     "aliases": [
+      "Patel"
+     ]
+    },
+    {
+     "answer": "Alex Kentsis",
+     "tier": "mid",
+     "aliases": [
+      "Kentsis"
+     ]
+    },
+    {
+     "answer": "Nikola Pavletich",
+     "tier": "mid",
+     "aliases": [
+      "Pavletich",
+      "Nik Pavletich"
+     ]
+    },
+    {
+     "answer": "Heeseon An",
+     "tier": "low",
+     "aliases": [
+      "An"
+     ]
+    },
+    {
+     "answer": "Xuejun Jiang",
+     "tier": "low",
+     "aliases": [
+      "Jiang"
+     ]
+    },
+    {
+     "answer": "Yueming Li",
+     "tier": "low",
+     "aliases": [
+      "Li",
+      "Yue-Ming Li"
+     ]
+    },
+    {
+     "answer": "Kayvan Keshari",
+     "tier": "low",
+     "aliases": [
+      "Keshari"
+     ]
+    },
+    {
+     "answer": "Stewart Shuman",
+     "tier": "low",
+     "aliases": [
+      "Shuman"
+     ]
+    },
+    {
+     "answer": "Richard Hite",
+     "tier": "low",
+     "aliases": [
+      "Hite",
+      "Rich Hite"
+     ]
+    },
+    {
+     "answer": "Stephen Long",
+     "tier": "low",
+     "aliases": [
+      "Long",
+      "Steve Long"
+     ]
+    },
+    {
+     "answer": "Xiaolan Zhao",
+     "tier": "low",
+     "aliases": [
+      "Zhao"
+     ]
+    },
+    {
+     "answer": "Melinda Diver",
+     "tier": "off",
+     "aliases": [
+      "Diver"
+     ]
+    },
+    {
+     "answer": "Alexandros Pertsinidis",
+     "tier": "off",
+     "aliases": [
+      "Pertsinidis",
+      "Alex Pertsinidis"
+     ]
+    },
+    {
+     "answer": "Max Wilkinson",
+     "tier": "off",
+     "aliases": [
+      "Wilkinson"
+     ]
+    },
+    {
+     "answer": "Samie Jaffrey",
+     "tier": "well",
+     "aliases": [
+      "Jaffrey"
+     ]
+    },
+    {
+     "answer": "Jacob Geri",
+     "tier": "high",
+     "aliases": [
+      "Geri",
+      "Jake Geri"
+     ]
+    },
+    {
+     "answer": "Shuibing Chen",
+     "tier": "high",
+     "aliases": [
+      "S Chen"
+     ]
+    },
+    {
+     "answer": "Joshua Levitz",
+     "tier": "high",
+     "aliases": [
+      "Levitz",
+      "Josh Levitz"
+     ]
+    },
+    {
+     "answer": "John Blenis",
+     "tier": "high",
+     "aliases": [
+      "Blenis"
+     ]
+    },
+    {
+     "answer": "Olga Boudker",
+     "tier": "high",
+     "aliases": [
+      "Boudker"
+     ]
+    },
+    {
+     "answer": "Tobias Meyer",
+     "tier": "mid",
+     "aliases": [
+      "Meyer"
+     ]
+    },
+    {
+     "answer": "Lorraine Gudas",
+     "tier": "mid",
+     "aliases": [
+      "Gudas",
+      "Lorraine J. Gudas"
+     ]
+    },
+    {
+     "answer": "David Eliezer",
+     "tier": "mid",
+     "aliases": [
+      "Eliezer"
+     ]
+    },
+    {
+     "answer": "Simon Scheuring",
+     "tier": "mid",
+     "aliases": [
+      "Scheuring"
+     ]
+    },
+    {
+     "answer": "Harel Weinstein",
+     "tier": "mid",
+     "aliases": [
+      "Weinstein"
+     ]
+    },
+    {
+     "answer": "Timothy Ryan",
+     "tier": "mid",
+     "aliases": [
+      "Ryan",
+      "Tim Ryan"
+     ]
+    },
+    {
+     "answer": "Frederick Maxfield",
+     "tier": "mid",
+     "aliases": [
+      "Maxfield",
+      "Fred Maxfield"
+     ]
+    },
+    {
+     "answer": "Anant Menon",
+     "tier": "low",
+     "aliases": [
+      "Menon"
+     ]
+    },
+    {
+     "answer": "Crina Nimigean",
+     "tier": "low",
+     "aliases": [
+      "Nimigean"
+     ]
+    },
+    {
+     "answer": "Jochen Buck",
+     "tier": "low",
+     "aliases": [
+      "Buck"
+     ]
+    },
+    {
+     "answer": "Samara Reck-Peterson",
+     "tier": "low",
+     "aliases": [
+      "Reck-Peterson",
+      "Peterson",
+      "Reck"
+     ]
+    },
+    {
+     "answer": "Andres Leschziner",
+     "tier": "low",
+     "aliases": [
+      "Leschziner"
+     ]
+    },
+    {
+     "answer": "Pengbo Zhou",
+     "tier": "low",
+     "aliases": [
+      "Zhou"
+     ]
+    },
+    {
+     "answer": "Olaf Andersen",
+     "tier": "off",
+     "aliases": [
+      "Andersen"
+     ]
+    },
+    {
+     "answer": "Kaavya Krishna Kumar",
+     "tier": "off",
+     "aliases": [
+      "Kumar",
+      "Krishna Kumar",
+      "Krishnakumar"
      ]
     }
    ]

@@ -702,7 +702,74 @@
       "spiral",
       "helical",
       "coil helix",
-      "polyproline helix"
+      "polyproline helix",
+      "helix turn helix",
+      "HTH",
+      "helix-turn-helix motif",
+      "beta helix",
+      "transmembrane helix",
+      "helix hairpin helix",
+      "parallel beta helix"
+     ]
+    },
+    {
+     "answer": "Turn",
+     "tier": "low",
+     "aliases": [
+      "beta turn",
+      "gamma turn",
+      "tight turn",
+      "hairpin turn",
+      "reverse turn"
+     ]
+    },
+    {
+     "answer": "Strand",
+     "tier": "low",
+     "aliases": [
+      "beta strand",
+      "strands",
+      "beta strands"
+     ]
+    },
+    {
+     "answer": "Bulge",
+     "tier": "low",
+     "aliases": [
+      "beta bulge",
+      "bulges"
+     ]
+    },
+    {
+     "answer": "Ladder",
+     "tier": "low",
+     "aliases": [
+      "beta ladder",
+      "ladders"
+     ]
+    },
+    {
+     "answer": "Saddle",
+     "tier": "low",
+     "aliases": [
+      "TBP saddle",
+      "saddle fold"
+     ]
+    },
+    {
+     "answer": "Arch",
+     "tier": "low",
+     "aliases": [
+      "beta arch",
+      "arches"
+     ]
+    },
+    {
+     "answer": "Staple",
+     "tier": "low",
+     "aliases": [
+      "hydrophobic staple",
+      "staples"
      ]
     }
    ]
@@ -2578,7 +2645,8 @@
     "Wikipedia: Marshmallow creme, https://en.wikipedia.org/wiki/Marshmallow_creme",
     "Wikipedia: Candy corn, https://en.wikipedia.org/wiki/Candy_corn",
     "Wikipedia: Altoids, https://en.wikipedia.org/wiki/Altoids",
-    "https://www.awri.com.au/industry_support/winemaking_resources/frequently_asked_questions/fining_agents/"
+    "https://www.awri.com.au/industry_support/winemaking_resources/frequently_asked_questions/fining_agents/",
+    "Sour Patch Kids contain no gelatin, https://thehiddenveggies.com/are-sour-patch-kids-vegan"
    ],
    "answers": [
     {
@@ -2628,8 +2696,6 @@
       "sour gummies",
       "gummy rings",
       "gummy candies",
-      "Sour Patch Kids",
-      "Swedish Fish",
       "jelly sweets"
      ]
     },
@@ -2686,7 +2752,19 @@
       "protein powder",
       "collagen creamer",
       "collagen gummies",
-      "collagen"
+      "collagen",
+      "supplements",
+      "supplement",
+      "dietary supplement",
+      "dietary supplements",
+      "beauty supplement",
+      "beauty supplements",
+      "joint supplement",
+      "joint supplements",
+      "gelatin supplement",
+      "gelatin powder",
+      "nutritional supplements",
+      "collagen capsules"
      ]
     },
     {
@@ -3083,8 +3161,7 @@
       "hair products",
       "hair conditioner",
       "hair care",
-      "hair treatment",
-      "keratin treatment"
+      "hair treatment"
      ]
     }
    ],
@@ -3096,7 +3173,9 @@
     "tofu",
     "jelly beans",
     "gumdrops",
-    "custard"
+    "custard",
+    "Sour Patch Kids",
+    "Swedish Fish"
    ]
   },
   {
@@ -4685,7 +4764,7 @@
   {
    "id": "protein-structure-12",
    "text": "Name a molecule, gas or ion that binds to hemoglobin",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "hemoglobin-ligands",
    "note": "Carbon monoxide binds ferrous hemoglobin much more tightly than oxygen and also impairs oxygen release from remaining sites.",
    "sources": [
@@ -5199,14 +5278,15 @@
   {
    "id": "protein-structure-14",
    "text": "Name a protein found in the contracting machinery of muscle",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "sarcomere",
    "note": "Titin, the largest known human protein, spans half a sarcomere, from the Z-disc to the M-line, in a single chain.",
    "sources": [
     "Wikipedia: Sarcomere, https://en.wikipedia.org/wiki/Sarcomere",
     "UniProt, human proteins annotated to the sarcomere (GO:0030017), https://www.uniprot.org/uniprotkb?query=reviewed:true+AND+organism_id:9606+AND+go:0030017",
     "Paramyosin phosphorylation site disruption affects indirect flight muscle in Drosophila, https://pubmed.ncbi.nlm.nih.gov/16020538/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581558/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581558/",
+    "Wikipedia, Dystrophin (links actin filaments to the muscle membrane), https://en.wikipedia.org/wiki/Dystrophin"
    ],
    "answers": [
     {
@@ -5604,13 +5684,21 @@
       "CALD1",
       "smooth muscle caldesmon"
      ]
+    },
+    {
+     "answer": "Dystrophin",
+     "tier": "mid",
+     "aliases": [
+      "DMD",
+      "Dp427",
+      "dystrophin complex"
+     ]
     }
    ],
    "reject": [
     "nebula",
     "actinidin",
     "myoglobin",
-    "dystrophin",
     "tropoelastin",
     "filaggrin",
     "myostatin",
@@ -7353,7 +7441,7 @@
   {
    "id": "protein-structure-18",
    "text": "Name a kind of animal that makes silk",
-   "difficulty": "medium",
+   "difficulty": "easy",
    "family": "silk",
    "note": "Silk evolved independently many times among arthropods, so a spider thread and a bee cocoon are built from unrelated proteins.",
    "sources": [

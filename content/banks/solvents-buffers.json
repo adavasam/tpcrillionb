@@ -1872,12 +1872,47 @@
       "oxidizers",
       "oxidative"
      ]
+    },
+    {
+     "answer": "Radioactive trefoil",
+     "tier": "low",
+     "aliases": [
+      "radioactive",
+      "radiation",
+      "radiation hazard",
+      "trefoil",
+      "radioactivity",
+      "nuclear",
+      "radioactive material"
+     ]
+    },
+    {
+     "answer": "Biohazard",
+     "tier": "low",
+     "aliases": [
+      "biohazard symbol",
+      "biological hazard",
+      "biohazardous",
+      "bio hazard"
+     ]
+    },
+    {
+     "answer": "NFPA fire diamond",
+     "tier": "mid",
+     "aliases": [
+      "NFPA",
+      "NFPA diamond",
+      "fire diamond",
+      "hazard diamond",
+      "NFPA 704",
+      "diamond",
+      "colored diamond",
+      "rainbow diamond",
+      "HMIS"
+     ]
     }
    ],
    "reject": [
-    "biohazard",
-    "radioactive",
-    "radiation",
     "laser",
     "electrical hazard",
     "high voltage",
@@ -2452,6 +2487,14 @@
       "deuterated acetone",
       "deuterated benzene"
      ]
+    },
+    {
+     "answer": "Dimethyl ether",
+     "tier": "low",
+     "aliases": [
+      "methoxymethane",
+      "DMEther"
+     ]
     }
    ],
    "reject": [
@@ -2526,7 +2569,10 @@
      "aliases": [
       "bar soap",
       "castile soap",
-      "soaps"
+      "soaps",
+      "hand soap",
+      "soap bar",
+      "body wash soap"
      ]
     },
     {
@@ -2746,7 +2792,8 @@
       "oxiclean",
       "sodium percarbonate",
       "percarbonate",
-      "stain remover powder"
+      "stain remover powder",
+      "oxi clean"
      ]
     },
     {
@@ -3676,7 +3723,10 @@
     },
     {
      "answer": "Trypan blue",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "trypan"
+     ]
     },
     {
      "answer": "Bromophenol blue",
@@ -4662,6 +4712,14 @@
      "aliases": [
       "coomassie violet R200"
      ]
+    },
+    {
+     "answer": "Acid fuchsin",
+     "tier": "low",
+     "aliases": [
+      "fuchsin",
+      "acid fuchsine"
+     ]
     }
    ],
    "reject": [
@@ -4702,7 +4760,9 @@
       "DCM",
       "methylene chloride",
       "CH2Cl2",
-      "dichlormethane"
+      "dichlormethane",
+      "methylene dichloride",
+      "dichloromethylene"
      ]
     },
     {
@@ -4903,7 +4963,10 @@
       "perfluoromethylcyclohexane",
       "perfluoroheptane",
       "galden",
-      "fluorocarbon"
+      "fluorocarbon",
+      "fluorinated solvents",
+      "fluorinated solvent",
+      "fluorinated liquids"
      ]
     },
     {
@@ -5142,6 +5205,14 @@
      "tier": "low",
      "aliases": [
       "PhCN"
+     ]
+    },
+    {
+     "answer": "Iodoethane",
+     "tier": "low",
+     "aliases": [
+      "ethyl iodide",
+      "EtI"
      ]
     }
    ],
@@ -6511,7 +6582,15 @@
       "Hg lamp",
       "UV box",
       "UVC",
-      "fluorescence"
+      "fluorescence",
+      "F254",
+      "fluorescence indicator",
+      "fluorescent indicator",
+      "UV active plates",
+      "UV254",
+      "UV 254",
+      "UV-active",
+      "UV visualization"
      ]
     },
     {
@@ -6580,7 +6659,12 @@
     },
     {
      "answer": "Vanillin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "vanillin stain",
+      "vanillin dip",
+      "vanillin sulfuric acid"
+     ]
     },
     {
      "answer": "2,4-DNP",
@@ -6613,7 +6697,16 @@
       "char",
       "sulfuric acid charring",
       "sulfuric",
-      "acid char"
+      "acid char",
+      "sulfuric acid char",
+      "ethanolic sulfuric acid",
+      "H2SO4 dip",
+      "acid dip",
+      "acid stain",
+      "H2SO4 char",
+      "sulfuric acid stain",
+      "sulfuric acid and heat",
+      "burning"
      ]
     },
     {
@@ -6654,7 +6747,10 @@
       "p-dimethylaminobenzaldehyde",
       "van urk",
       "DMAB stain",
-      "van urk's reagent"
+      "van urk's reagent",
+      "ehrlich reagent",
+      "ehrlichs",
+      "Ehrlich stain"
      ]
     },
     {
@@ -6662,7 +6758,10 @@
      "tier": "low",
      "aliases": [
       "seebach",
-      "magic stain"
+      "magic stain",
+      "seebach stain",
+      "seebachs",
+      "Seebach"
      ]
     },
     {
@@ -6856,7 +6955,11 @@
     },
     {
      "answer": "Fluorescein",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "fluorescein spray",
+      "fluorescein stain"
+     ]
     },
     {
      "answer": "Bromothymol blue",
@@ -7199,6 +7302,27 @@
      "tier": "low",
      "aliases": [
       "PdCl2"
+     ]
+    },
+    {
+     "answer": "Molisch reagent",
+     "tier": "low",
+     "aliases": [
+      "molisch",
+      "alpha-naphthol",
+      "a-naphthol",
+      "naphthol sulfuric acid",
+      "1-naphthol"
+     ]
+    },
+    {
+     "answer": "Bromine vapor",
+     "tier": "low",
+     "aliases": [
+      "bromine",
+      "Br2",
+      "bromine vapour",
+      "bromine chamber"
      ]
     }
    ],
@@ -7870,7 +7994,11 @@
       "MgSO4",
       "anhydrous magnesium sulfate",
       "mag sulfate",
-      "magnesium sulphate"
+      "magnesium sulphate",
+      "MgSO4 anhydrous",
+      "anhydrous MgSO4",
+      "magnesium sulfate anhydrous",
+      "epsom salt dried"
      ]
     },
     {
@@ -7879,7 +8007,12 @@
      "aliases": [
       "Na2SO4",
       "anhydrous sodium sulfate",
-      "sodium sulphate"
+      "sodium sulphate",
+      "sodium sulfate anhydrous",
+      "anhydrous Na2SO4",
+      "Na2SO4 anhydrous",
+      "sodium sulfate drying",
+      "dry sodium sulfate"
      ]
     },
     {
@@ -7944,7 +8077,13 @@
       "sodium/benzophenone",
       "sodium benzophenone",
       "benzophenone ketyl",
-      "ketyl"
+      "ketyl",
+      "Na/benzophenone",
+      "sodium and benzophenone",
+      "Na benzophenone",
+      "sodium/benzophenone ketyl",
+      "sodium-benzophenone",
+      "benzophenone/sodium"
      ]
     },
     {
@@ -10141,10 +10280,6 @@
      ]
     },
     {
-     "answer": "Sodium sulfate",
-     "tier": "off"
-    },
-    {
      "answer": "Sodium hydrosulfite",
      "tier": "low",
      "aliases": [
@@ -10190,10 +10325,6 @@
      "tier": "low"
     },
     {
-     "answer": "Propane",
-     "tier": "off"
-    },
-    {
      "answer": "Virkon",
      "tier": "low"
     },
@@ -10223,6 +10354,13 @@
      "aliases": [
       "polymers",
       "plastics"
+     ]
+    },
+    {
+     "answer": "Trifluoroacetic acid",
+     "tier": "low",
+     "aliases": [
+      "TFA"
      ]
     }
    ],
@@ -10803,7 +10941,12 @@
       "cigarette",
       "smoking cigarettes",
       "cigars",
-      "smoking tobacco"
+      "smoking tobacco",
+      "cigar",
+      "pipe smoking",
+      "pipe tobacco",
+      "cigarette smoking",
+      "smoke"
      ]
     },
     {
@@ -11038,7 +11181,8 @@
       "hexavalent chromium",
       "chromium VI",
       "chromium 6",
-      "chromate"
+      "chromate",
+      "chromium"
      ]
     },
     {
@@ -11097,7 +11241,10 @@
     },
     {
      "answer": "Nickel compounds",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "nickel"
+     ]
     },
     {
      "answer": "Silica dust",
@@ -11107,7 +11254,8 @@
       "quartz",
       "quartz dust",
       "cristobalite",
-      "crystalline silica dust"
+      "crystalline silica dust",
+      "silica"
      ]
     },
     {
@@ -11455,7 +11603,11 @@
      "aliases": [
       "NNN",
       "tobacco-specific nitrosamines",
-      "N'-nitrosonornicotine"
+      "N'-nitrosonornicotine",
+      "nitrosamines",
+      "nitrosamine",
+      "N-nitrosamines",
+      "nitrosamines in tobacco"
      ]
     },
     {
@@ -11499,7 +11651,9 @@
      "aliases": [
       "untreated mineral oil",
       "untreated mineral oils",
-      "unrefined mineral oil"
+      "unrefined mineral oil",
+      "mineral oil",
+      "mineral oils"
      ]
     },
     {
@@ -11691,6 +11845,30 @@
       "beta radiation",
       "tritium"
      ]
+    },
+    {
+     "answer": "Inherited cancer-gene mutations",
+     "tier": "low",
+     "aliases": [
+      "BRCA",
+      "BRCA1",
+      "BRCA2",
+      "BRCA mutation",
+      "BRCA1 mutation",
+      "BRCA2 mutation",
+      "TP53 mutation",
+      "p53 mutation",
+      "oncogenes",
+      "oncogene",
+      "Philadelphia chromosome",
+      "BCR-ABL",
+      "KRAS mutation",
+      "Ras mutation",
+      "germline mutation",
+      "genetic mutation",
+      "mutations",
+      "Lynch syndrome"
+     ]
     }
    ],
    "reject": [
@@ -11715,11 +11893,12 @@
     "titanium dioxide",
     "carbon tetrachloride",
     "marijuana",
-    "nickel",
-    "chromium",
-    "silica",
-    "mineral oil",
-    "e-cigarettes"
+    "e-cigarettes",
+    "vaping",
+    "e-cigarette",
+    "hair dye",
+    "naphthalene",
+    "cobalt"
    ]
   },
   {

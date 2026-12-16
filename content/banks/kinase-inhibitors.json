@@ -562,13 +562,125 @@
           "aliases": [
             "Hyrnuo"
           ]
+        },
+        {
+          "answer": "Anlotinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Apatinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Icotinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Masitinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Peficitinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Filgotinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Lestaurtinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Poziotinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Rociletinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Savolitinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Itacitinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Evobrutinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Tolebrutinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Pyrotinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Surufatinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Dovitinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Canertinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Bafetinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Tandutinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Olmutinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Foretinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Pelitinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Telatinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Famitinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Sitravatinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Orelabrutinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Nemtabrutinib",
+          "tier": "off"
+        },
+        {
+          "answer": "Fenebrutinib",
+          "tier": "low"
+        },
+        {
+          "answer": "Glesatinib",
+          "tier": "off"
         }
       ],
-      "reject": [
-        "apatinib",
-        "icotinib",
-        "anlotinib"
-      ]
+      "reject": []
     },
     {
       "id": "kinase-inhibitors-02",
@@ -1189,7 +1301,9 @@
             "ErbB1",
             "HER1",
             "EGF receptor",
-            "epidermal growth factor receptor"
+            "epidermal growth factor receptor",
+            "ErbB",
+            "EGFRvIII"
           ]
         },
         {
@@ -1207,7 +1321,8 @@
           "aliases": [
             "ErbB2",
             "HER2/neu",
-            "neu"
+            "neu",
+            "c-Neu"
           ]
         },
         {
@@ -1229,7 +1344,8 @@
             "c-Kit",
             "CD117",
             "SCFR",
-            "stem cell factor receptor"
+            "stem cell factor receptor",
+            "Kit receptor"
           ]
         },
         {
@@ -1239,7 +1355,8 @@
             "c-Met",
             "HGFR",
             "HGF receptor",
-            "hepatocyte growth factor receptor"
+            "hepatocyte growth factor receptor",
+            "MET receptor"
           ]
         },
         {
@@ -1276,14 +1393,17 @@
           "tier": "mid",
           "aliases": [
             "IGF-1 receptor",
-            "insulin-like growth factor 1 receptor"
+            "insulin-like growth factor 1 receptor",
+            "Insulin-like growth factor receptor",
+            "IGF receptor"
           ]
         },
         {
           "answer": "RET",
           "tier": "mid",
           "aliases": [
-            "c-Ret"
+            "c-Ret",
+            "Ret receptor"
           ]
         },
         {
@@ -1295,7 +1415,9 @@
             "NTRK",
             "NGF receptor",
             "tropomyosin receptor kinase",
-            "tropomyosin receptor kinase A"
+            "tropomyosin receptor kinase A",
+            "Nerve growth factor receptor",
+            "NGFR"
           ]
         },
         {
@@ -1304,7 +1426,8 @@
           "aliases": [
             "CD135",
             "FLK2",
-            "FMS-like tyrosine kinase 3"
+            "FMS-like tyrosine kinase 3",
+            "FLT3 receptor"
           ]
         },
         {
@@ -1361,14 +1484,16 @@
             "FMS",
             "CD115",
             "M-CSF receptor",
-            "colony stimulating factor 1 receptor"
+            "colony stimulating factor 1 receptor",
+            "M-CSFR"
           ]
         },
         {
           "answer": "AXL",
           "tier": "mid",
           "aliases": [
-            "UFO"
+            "UFO",
+            "Axl receptor"
           ]
         },
         {
@@ -1428,7 +1553,9 @@
           "aliases": [
             "SKY",
             "BYK",
-            "RSE"
+            "RSE",
+            "Dtk",
+            "Sky"
           ]
         },
         {
@@ -1712,7 +1839,9 @@
             "ALL",
             "acute lymphocytic leukemia",
             "acute lymphoblastic leukaemia",
-            "Ph+ ALL"
+            "Ph+ ALL",
+            "Philadelphia chromosome positive ALL",
+            "Philadelphia positive ALL"
           ]
         },
         {
@@ -1814,7 +1943,10 @@
             "NET",
             "carcinoid",
             "neuroendocrine tumors",
-            "neuroendocrine cancer"
+            "neuroendocrine cancer",
+            "Pancreatic neuroendocrine tumors",
+            "Pancreatic neuroendocrine tumor",
+            "pNET"
           ]
         },
         {
@@ -1882,7 +2014,10 @@
           "answer": "Neurofibroma",
           "tier": "low",
           "aliases": [
-            "plexiform neurofibroma"
+            "plexiform neurofibroma",
+            "Neurofibromatosis",
+            "Plexiform neurofibroma",
+            "NF1"
           ]
         },
         {
@@ -1995,6 +2130,23 @@
             "myeloid/lymphoid neoplasms",
             "MLN",
             "8p11 myeloproliferative syndrome"
+          ]
+        },
+        {
+          "answer": "Gastric cancer",
+          "tier": "low",
+          "aliases": [
+            "Stomach cancer",
+            "Stomach",
+            "Gastric adenocarcinoma",
+            "Gastroesophageal junction cancer"
+          ]
+        },
+        {
+          "answer": "Hypereosinophilic syndrome",
+          "tier": "low",
+          "aliases": [
+            "HES"
           ]
         }
       ],

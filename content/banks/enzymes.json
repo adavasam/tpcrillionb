@@ -66,7 +66,12 @@
           "aliases": [
             "lactase-phlorizin hydrolase",
             "LPH",
-            "LCT"
+            "LCT",
+            "Lactaid",
+            "lactaid pills",
+            "lactase supplement",
+            "lactase enzyme",
+            "lactase persistence"
           ]
         },
         {
@@ -356,6 +361,80 @@
           "aliases": [
             "nucleosidases"
           ]
+        },
+        {
+          "answer": "Papain",
+          "tier": "low",
+          "aliases": [
+            "papaya enzyme",
+            "papaya enzymes",
+            "papain supplement",
+            "chymopapain"
+          ]
+        },
+        {
+          "answer": "Bromelain",
+          "tier": "low",
+          "aliases": [
+            "pineapple enzyme",
+            "pineapple enzymes",
+            "bromelain supplement",
+            "pineapple supplement"
+          ]
+        },
+        {
+          "answer": "Alpha-galactosidase",
+          "tier": "low",
+          "aliases": [
+            "Beano",
+            "galactosidase",
+            "a-galactosidase",
+            "alpha-gal enzyme"
+          ]
+        },
+        {
+          "answer": "Cellulase",
+          "tier": "low",
+          "aliases": [
+            "cellulases",
+            "cellulose-digesting enzyme"
+          ]
+        },
+        {
+          "answer": "Chymosin",
+          "tier": "off",
+          "aliases": [
+            "rennin",
+            "rennet"
+          ]
+        },
+        {
+          "answer": "Pancrelipase",
+          "tier": "off",
+          "aliases": [
+            "pancreatic enzymes",
+            "pancreatic enzyme",
+            "Creon",
+            "Zenpep",
+            "pancreatin",
+            "pancreatic extract",
+            "pancreatic enzyme replacement"
+          ]
+        },
+        {
+          "answer": "Pectinase",
+          "tier": "off",
+          "aliases": [
+            "pectinases"
+          ]
+        },
+        {
+          "answer": "Xylanase",
+          "tier": "off",
+          "aliases": [
+            "xylanases",
+            "hemicellulase"
+          ]
         }
       ],
       "reject": [
@@ -383,10 +462,7 @@
         "maltose",
         "sucrose",
         "trehalose",
-        "rennin",
-        "chymosin",
         "renin",
-        "cellulase",
         "ribose",
         "secretin",
         "gastrin",
@@ -417,7 +493,14 @@
             "protein kinase",
             "tyrosine kinase",
             "receptor tyrosine kinase",
-            "serine/threonine kinase"
+            "serine/threonine kinase",
+            "hexokinase",
+            "pyruvate kinase",
+            "creatine kinase",
+            "MAP kinase",
+            "CDK",
+            "phosphofructokinase",
+            "glucokinase"
           ]
         },
         {
@@ -426,7 +509,11 @@
           "aliases": [
             "DNA polymerase",
             "RNA polymerase",
-            "polymerases"
+            "polymerases",
+            "Taq polymerase",
+            "Taq",
+            "Pol II",
+            "reverse polymerase"
           ]
         },
         {
@@ -437,7 +524,9 @@
             "DNA ligase",
             "ubiquitin ligase",
             "E3 ligase",
-            "E3 ubiquitin ligase"
+            "E3 ubiquitin ligase",
+            "T4 ligase",
+            "T4 DNA ligase"
           ]
         },
         {
@@ -445,7 +534,13 @@
           "tier": "high",
           "aliases": [
             "phosphatases",
-            "protein phosphatase"
+            "protein phosphatase",
+            "alkaline phosphatase",
+            "PP1",
+            "PP2A",
+            "PTP",
+            "calcineurin",
+            "CIP"
           ]
         },
         {
@@ -455,14 +550,25 @@
             "reductases",
             "ketoreductase",
             "enoylreductase",
-            "nitroreductase"
+            "nitroreductase",
+            "nitrate reductase",
+            "DHFR",
+            "dihydrofolate reductase",
+            "HMG-CoA reductase",
+            "ribonucleotide reductase",
+            "glutathione reductase"
           ]
         },
         {
           "answer": "Oxidase",
           "tier": "high",
           "aliases": [
-            "oxidases"
+            "oxidases",
+            "glucose oxidase",
+            "xanthine oxidase",
+            "cytochrome c oxidase",
+            "monoamine oxidase",
+            "MAO"
           ]
         },
         {
@@ -493,7 +599,14 @@
           "answer": "Dehydrogenase",
           "tier": "high",
           "aliases": [
-            "dehydrogenases"
+            "dehydrogenases",
+            "alcohol dehydrogenase",
+            "lactate dehydrogenase",
+            "LDH",
+            "ADH",
+            "glutamate dehydrogenase",
+            "pyruvate dehydrogenase",
+            "GAPDH"
           ]
         },
         {
@@ -1192,31 +1305,148 @@
         {
           "answer": "Reductoisomerase",
           "tier": "low"
+        },
+        {
+          "answer": "Protease",
+          "tier": "high",
+          "aliases": [
+            "proteases",
+            "proteinase",
+            "proteolytic enzyme"
+          ]
+        },
+        {
+          "answer": "Nuclease",
+          "tier": "mid",
+          "aliases": [
+            "nucleases",
+            "DNase",
+            "RNase",
+            "ribonuclease",
+            "deoxyribonuclease",
+            "DNA nuclease"
+          ]
+        },
+        {
+          "answer": "Lipase",
+          "tier": "mid",
+          "aliases": [
+            "lipases"
+          ]
+        },
+        {
+          "answer": "Esterase",
+          "tier": "mid",
+          "aliases": [
+            "esterases",
+            "carboxylesterase"
+          ]
+        },
+        {
+          "answer": "Peptidase",
+          "tier": "mid",
+          "aliases": [
+            "peptidases",
+            "aminopeptidase",
+            "carboxypeptidase"
+          ]
+        },
+        {
+          "answer": "ATPase",
+          "tier": "mid",
+          "aliases": [
+            "ATPases",
+            "ATP hydrolase",
+            "Na/K ATPase",
+            "sodium potassium ATPase",
+            "ATP synthase"
+          ]
+        },
+        {
+          "answer": "GTPase",
+          "tier": "low",
+          "aliases": [
+            "GTPases",
+            "Ras",
+            "small GTPase"
+          ]
+        },
+        {
+          "answer": "Phosphodiesterase",
+          "tier": "low",
+          "aliases": [
+            "PDE",
+            "phosphodiesterases",
+            "PDE5"
+          ]
+        },
+        {
+          "answer": "Endonuclease",
+          "tier": "low",
+          "aliases": [
+            "endonucleases",
+            "restriction endonuclease",
+            "restriction enzyme"
+          ]
+        },
+        {
+          "answer": "Exonuclease",
+          "tier": "low",
+          "aliases": [
+            "exonucleases"
+          ]
+        },
+        {
+          "answer": "Glycosidase",
+          "tier": "low",
+          "aliases": [
+            "glycosidases",
+            "glycoside hydrolase",
+            "glucosidase",
+            "galactosidase"
+          ]
+        },
+        {
+          "answer": "Sulfatase",
+          "tier": "low",
+          "aliases": [
+            "sulfatases",
+            "arylsulfatase"
+          ]
+        },
+        {
+          "answer": "Thioesterase",
+          "tier": "low",
+          "aliases": [
+            "thioesterases"
+          ]
+        },
+        {
+          "answer": "Nitrogenase",
+          "tier": "low",
+          "aliases": [
+            "nitrogenases"
+          ]
+        },
+        {
+          "answer": "Lactonase",
+          "tier": "off",
+          "aliases": [
+            "lactonases"
+          ]
         }
       ],
       "reject": [
-        "lipase",
         "lactase",
-        "protease",
         "urease",
         "amylase",
         "catalysis",
         "carbonic anhydrase",
-        "nuclease",
         "hydrogenate",
         "isomers",
         "reductant",
         "oxidant",
         "catalase",
-        "peptidase",
-        "ATPase",
-        "GTPase",
-        "esterase",
-        "thioesterase",
-        "sulfatase",
-        "nitrogenase",
-        "exonuclease",
-        "endonuclease",
         "diastase"
       ]
     },
@@ -2178,6 +2408,155 @@
         {
           "answer": "Mutanase",
           "tier": "low"
+        },
+        {
+          "answer": "Glucose oxidase",
+          "tier": "mid",
+          "aliases": [
+            "glucose oxidases"
+          ]
+        },
+        {
+          "answer": "Lactate dehydrogenase",
+          "tier": "mid",
+          "aliases": [
+            "LDH",
+            "lactic dehydrogenase",
+            "LDHA"
+          ]
+        },
+        {
+          "answer": "Alcohol dehydrogenase",
+          "tier": "mid",
+          "aliases": [
+            "ADH",
+            "alcohol dehydrogenases",
+            "ADH1"
+          ]
+        },
+        {
+          "answer": "DNA polymerase",
+          "tier": "mid",
+          "aliases": [
+            "DNA pol",
+            "Taq polymerase",
+            "Taq",
+            "Pol I",
+            "Klenow",
+            "Klenow fragment",
+            "Pfu polymerase",
+            "Phusion",
+            "DNA polymerase I",
+            "DNA polymerase III"
+          ]
+        },
+        {
+          "answer": "RNA polymerase",
+          "tier": "mid",
+          "aliases": [
+            "RNAP",
+            "RNA pol",
+            "T7 RNA polymerase",
+            "T7 polymerase",
+            "Pol II",
+            "RNA polymerase II"
+          ]
+        },
+        {
+          "answer": "Hexokinase",
+          "tier": "low",
+          "aliases": [
+            "hexokinases"
+          ]
+        },
+        {
+          "answer": "Glucokinase",
+          "tier": "low",
+          "aliases": [
+            "GCK"
+          ]
+        },
+        {
+          "answer": "Pyruvate kinase",
+          "tier": "low",
+          "aliases": [
+            "PK",
+            "PKM2",
+            "pyruvate kinase M2"
+          ]
+        },
+        {
+          "answer": "Creatine kinase",
+          "tier": "low",
+          "aliases": [
+            "CK",
+            "creatine phosphokinase",
+            "CPK",
+            "CK-MB"
+          ]
+        },
+        {
+          "answer": "Xanthine oxidase",
+          "tier": "low",
+          "aliases": [
+            "XO",
+            "xanthine oxidoreductase"
+          ]
+        },
+        {
+          "answer": "Glutamate dehydrogenase",
+          "tier": "low",
+          "aliases": [
+            "GDH",
+            "GLDH"
+          ]
+        },
+        {
+          "answer": "Carbonic anhydrase",
+          "tier": "mid",
+          "aliases": [
+            "CA",
+            "carbonic anhydrases",
+            "CA2",
+            "carbonate dehydratase"
+          ]
+        },
+        {
+          "answer": "Protein kinase",
+          "tier": "low",
+          "aliases": [
+            "protein kinases",
+            "tyrosine kinase",
+            "protein kinase A",
+            "PKA",
+            "serine kinase"
+          ]
+        },
+        {
+          "answer": "Nitrate reductase",
+          "tier": "off",
+          "aliases": [
+            "NR",
+            "nitrate reductases"
+          ]
+        },
+        {
+          "answer": "Glycogen phosphorylase",
+          "tier": "low",
+          "aliases": [
+            "phosphorylase",
+            "glycogen phosphorylase b",
+            "GP"
+          ]
+        },
+        {
+          "answer": "Lipoxygenase",
+          "tier": "off",
+          "aliases": [
+            "LOX",
+            "5-lipoxygenase",
+            "lipoxygenases"
+          ]
         }
       ],
       "reject": [
@@ -2212,7 +2591,6 @@
         "tryptase",
         "convertase",
         "pronase",
-        "glucokinase",
         "coagulase"
       ]
     },
@@ -3458,7 +3836,11 @@
             "laundry pod",
             "washing detergent",
             "laundry sheets",
-            "laundry sheet"
+            "laundry sheet",
+            "biological washing powder",
+            "biological detergent",
+            "bio detergent",
+            "bio washing powder"
           ]
         },
         {
@@ -3510,7 +3892,12 @@
             "sourdough",
             "donuts",
             "bun",
-            "tortilla"
+            "tortilla",
+            "baking",
+            "flour improver",
+            "bakery products",
+            "pastries",
+            "dough conditioner"
           ]
         },
         {
@@ -3554,7 +3941,18 @@
             "papain",
             "nattokinase",
             "serrapeptase",
-            "probiotics with enzymes"
+            "probiotics with enzymes",
+            "digestive enzyme supplement",
+            "pancreatic enzymes",
+            "bromelain supplement",
+            "papaya enzyme",
+            "pineapple supplement",
+            "pineapple supplements",
+            "Wobenzym",
+            "enzyme supplement",
+            "enzyme supplements",
+            "lactase supplement",
+            "gas-X"
           ]
         },
         {
@@ -3629,7 +4027,16 @@
             "stain stick",
             "spot remover",
             "Shout",
-            "Zout"
+            "Zout",
+            "OxiClean",
+            "stain removers",
+            "Vanish",
+            "Biz",
+            "enzyme cleaners",
+            "bio cleaners",
+            "bio cleaner",
+            "denture cleaner",
+            "denture tablets"
           ]
         },
         {
@@ -3665,7 +4072,12 @@
             "exfoliant",
             "skin cream",
             "face peel",
-            "cleanser"
+            "cleanser",
+            "facial peel",
+            "enzyme exfoliant",
+            "facial exfoliant",
+            "exfoliating mask",
+            "skin care product"
           ]
         },
         {
@@ -3719,7 +4131,9 @@
             "toilet paper",
             "tissue paper",
             "recycled paper",
-            "cardboard"
+            "cardboard",
+            "pulp and paper",
+            "paper pulp"
           ]
         },
         {
@@ -3930,7 +4344,12 @@
             "creme-filled chocolates",
             "Cadbury Creme Egg",
             "candy",
-            "soft-centered chocolates"
+            "soft-centered chocolates",
+            "fondant",
+            "cream-filled chocolates",
+            "cream filled chocolates",
+            "soft candy",
+            "creme eggs"
           ]
         },
         {
@@ -3939,7 +4358,11 @@
           "aliases": [
             "debriding ointment",
             "Santyl",
-            "wound gel"
+            "wound gel",
+            "debridement ointment",
+            "collagenase ointment",
+            "wound debridement",
+            "debridement"
           ]
         },
         {
@@ -4001,6 +4424,40 @@
           "aliases": [
             "pool enzyme treatment",
             "hot tub cleaner"
+          ]
+        },
+        {
+          "answer": "Dairy products",
+          "tier": "mid",
+          "aliases": [
+            "dairy",
+            "milk products",
+            "dairy product",
+            "milk",
+            "processed dairy"
+          ]
+        },
+        {
+          "answer": "Enzyme drugs",
+          "tier": "low",
+          "aliases": [
+            "Pulmozyme",
+            "Cerezyme",
+            "Activase",
+            "asparaginase",
+            "hyaluronidase",
+            "clot busters",
+            "clot buster",
+            "tPA",
+            "alteplase",
+            "enzyme replacement therapy",
+            "pharmaceutical",
+            "Botox",
+            "botulinum toxin",
+            "Elitek",
+            "rasburicase",
+            "Kineret",
+            "Fabrazyme"
           ]
         }
       ],
@@ -4603,6 +5060,31 @@
           "aliases": [
             "UROD"
           ]
+        },
+        {
+          "answer": "Liver enzymes",
+          "tier": "mid",
+          "aliases": [
+            "transaminase",
+            "transaminases",
+            "liver function tests",
+            "LFTs",
+            "liver panel",
+            "aminotransferases",
+            "liver function",
+            "liver enzyme",
+            "hepatic enzymes",
+            "hepatic panel"
+          ]
+        },
+        {
+          "answer": "Superoxide dismutase",
+          "tier": "off",
+          "aliases": [
+            "SOD",
+            "SOD1",
+            "erythrocyte SOD"
+          ]
         }
       ],
       "reject": [
@@ -4683,7 +5165,20 @@
             "water bath",
             "thermocycler",
             "heat it up",
-            "hot"
+            "hot",
+            "bake",
+            "baking",
+            "fry",
+            "frying",
+            "pasteurization",
+            "pasteurize",
+            "pasteurisation",
+            "sterilization",
+            "sterilisation",
+            "thermal denaturation",
+            "cook",
+            "cooking",
+            "steaming"
           ]
         },
         {
@@ -4710,7 +5205,8 @@
             "citric acid",
             "lemon juice",
             "acidify",
-            "vinegar"
+            "vinegar",
+            "stomach acid"
           ]
         },
         {
@@ -4746,7 +5242,10 @@
             "boil in SDS",
             "boil with SDS",
             "boil in sample buffer",
-            "hand soap"
+            "hand soap",
+            "detergent",
+            "detergents",
+            "surfactant"
           ]
         },
         {
@@ -4759,7 +5258,11 @@
             "sodium hydroxide",
             "alkali",
             "add base",
-            "raise the pH"
+            "raise the pH",
+            "lye",
+            "alkaline",
+            "caustic soda",
+            "KOH"
           ]
         },
         {
@@ -4853,7 +5356,12 @@
             "DFP",
             "add inhibitor",
             "poison",
-            "aspirin"
+            "aspirin",
+            "competitive inhibitor",
+            "enzyme inhibitor",
+            "protease inhibitors",
+            "inhibitors",
+            "noncompetitive inhibitor"
           ]
         },
         {
@@ -4869,7 +5377,11 @@
             "chelating agent",
             "remove the cofactor",
             "remove cofactor",
-            "strip the metal"
+            "strip the metal",
+            "metal chelation",
+            "chelators",
+            "chelation",
+            "removing metal"
           ]
         },
         {
@@ -4882,7 +5394,10 @@
             "freeze it",
             "freeze",
             "freeze-thaw cycles",
-            "freeze and thaw"
+            "freeze and thaw",
+            "cold",
+            "cold denaturation",
+            "freezing and thawing"
           ]
         },
         {
@@ -4912,7 +5427,12 @@
             "frothing",
             "shake",
             "stir",
-            "pipette vigorously"
+            "pipette vigorously",
+            "mechanical stress",
+            "shear stress",
+            "whisking",
+            "stirring vigorously",
+            "mechanical agitation"
           ]
         },
         {
@@ -5037,7 +5557,8 @@
             "autoclaving",
             "steam",
             "autoclave it",
-            "pressure cooker"
+            "pressure cooker",
+            "steam sterilization"
           ]
         },
         {
@@ -5063,6 +5584,28 @@
             "azide",
             "cyanide",
             "sodium cyanide"
+          ]
+        },
+        {
+          "answer": "Chemical denaturant",
+          "tier": "low",
+          "aliases": [
+            "denaturing agent",
+            "denaturants",
+            "chemical denaturation",
+            "denature"
+          ]
+        },
+        {
+          "answer": "Drying out",
+          "tier": "low",
+          "aliases": [
+            "drying",
+            "dehydration",
+            "desiccation",
+            "lyophilization",
+            "freeze drying",
+            "dessication"
           ]
         }
       ],
@@ -5103,7 +5646,10 @@
             "autophosphorylation",
             "tyrosine phosphorylation",
             "kinase cascade",
-            "phosphorylation cascade"
+            "phosphorylation cascade",
+            "protein kinase A",
+            "kinase signaling",
+            "AMPK"
           ]
         },
         {
@@ -5124,7 +5670,13 @@
             "metabolite binding",
             "ligand binding",
             "small molecule binding",
-            "small molecules"
+            "small molecules",
+            "cooperativity",
+            "homotropic",
+            "heterotropic",
+            "homotropic regulation",
+            "heterotropic regulation",
+            "cooperative binding"
           ]
         },
         {
@@ -5134,7 +5686,8 @@
             "negative feedback",
             "feedback",
             "product inhibition",
-            "end-product inhibition"
+            "end-product inhibition",
+            "reversible inhibition"
           ]
         },
         {
@@ -5160,7 +5713,13 @@
             "promoter",
             "repressor",
             "chromatin remodeling",
-            "operon"
+            "operon",
+            "upregulation",
+            "downregulation",
+            "regulating expression",
+            "lac operon",
+            "epigenetic regulation",
+            "promoter regulation"
           ]
         },
         {
@@ -5174,7 +5733,10 @@
             "turnover",
             "proteasome degradation",
             "autophagy",
-            "lysosomal degradation"
+            "lysosomal degradation",
+            "degron",
+            "protein turnover",
+            "degrading the enzyme"
           ]
         },
         {
@@ -5232,7 +5794,11 @@
             "inhibitor protein",
             "serpin",
             "inhibitory protein",
-            "substrate inhibition"
+            "substrate inhibition",
+            "competitive inhibitors",
+            "uncompetitive inhibition",
+            "mixed inhibition",
+            "small molecule inhibitors"
           ]
         },
         {
@@ -5262,7 +5828,11 @@
             "PTM",
             "covalent modification",
             "PTMs",
-            "posttranslational modification"
+            "posttranslational modification",
+            "reversible covalent modification",
+            "protein modification",
+            "chemical modification",
+            "post translational modifications"
           ]
         },
         {
@@ -5443,7 +6013,13 @@
             "growth factors",
             "neurotransmitters",
             "receptor activation",
-            "cell signaling"
+            "cell signaling",
+            "hormonal control",
+            "insulin signaling",
+            "hormonal regulation",
+            "adrenaline",
+            "epinephrine",
+            "cAMP signaling"
           ]
         },
         {
@@ -5487,7 +6063,9 @@
             "ATP levels",
             "AMP/ATP ratio",
             "ADP",
-            "ATP/ADP ratio"
+            "ATP/ADP ratio",
+            "AMP levels",
+            "energy status"
           ]
         },
         {
@@ -5678,12 +6256,25 @@
             "hypoxia",
             "oxygen"
           ]
+        },
+        {
+          "answer": "Irreversible inhibition",
+          "tier": "low",
+          "aliases": [
+            "covalent inhibitors",
+            "covalent inhibition",
+            "suicide inhibition",
+            "mechanism-based inhibition",
+            "covalent inhibitor",
+            "drugs",
+            "poison",
+            "toxins"
+          ]
         }
       ],
       "reject": [
         "photosynthesis",
-        "denaturation",
-        "cooperativity"
+        "denaturation"
       ]
     },
     {

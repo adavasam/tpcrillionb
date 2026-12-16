@@ -368,7 +368,10 @@
      "tier": "mid",
      "aliases": [
       "greek key",
-      "keys"
+      "keys",
+      "Greek key motif",
+      "Greek key fold",
+      "Greek key topology"
      ]
     },
     {
@@ -501,7 +504,10 @@
       "alpha horseshoe",
       "horse shoe",
       "leucine rich horseshoe",
-      "horseshoes"
+      "horseshoes",
+      "horseshoe fold",
+      "horseshoe shape",
+      "U shape"
      ]
     },
     {
@@ -683,6 +689,21 @@
       "hotdog fold",
       "hot dog bun"
      ]
+    },
+    {
+     "answer": "Helix",
+     "tier": "mid",
+     "aliases": [
+      "alpha helix",
+      "3-10 helix",
+      "310 helix",
+      "pi helix",
+      "helices",
+      "spiral",
+      "helical",
+      "coil helix",
+      "polyproline helix"
+     ]
     }
    ]
   },
@@ -716,7 +737,11 @@
       "microwaving",
       "95 c",
       "high heat",
-      "burning"
+      "burning",
+      "heat shock",
+      "heat treatment",
+      "thermal denaturation",
+      "hot temperatures"
      ]
     },
     {
@@ -1067,6 +1092,21 @@
      "aliases": [
       "methanamide"
      ]
+    },
+    {
+     "answer": "Fixatives such as formaldehyde",
+     "tier": "low",
+     "aliases": [
+      "formaldehyde",
+      "formalin",
+      "fixation",
+      "fixative",
+      "paraformaldehyde",
+      "glutaraldehyde",
+      "fixing",
+      "PFA",
+      "methanol fixation"
+     ]
     }
    ]
   },
@@ -1093,7 +1133,13 @@
       "h bond",
       "h bonds",
       "hydrogen bonding",
-      "h bonding"
+      "h bonding",
+      "backbone hydrogen bond",
+      "backbone hydrogen bonds",
+      "backbone H-bond",
+      "side chain hydrogen bond",
+      "polar contacts",
+      "polar interactions"
      ]
     },
     {
@@ -1133,7 +1179,14 @@
       "cystine",
       "cysteine bridge",
       "disulphide bridge",
-      "cysteine bond"
+      "cysteine bond",
+      "cysteine bridges",
+      "cysteine disulfide",
+      "cystine bridge",
+      "cystine bond",
+      "S-S bridge",
+      "disulphide bonds",
+      "disulfide bridges"
      ]
     },
     {
@@ -1156,7 +1209,12 @@
       "electrostatic force",
       "coulomb force",
       "charge interactions",
-      "ionic"
+      "ionic",
+      "ion pairing",
+      "ion pair interactions",
+      "charge pairs",
+      "charged interactions",
+      "charge-charge interactions"
      ]
     },
     {
@@ -1400,6 +1458,30 @@
       "side chain packing",
       "core packing",
       "packing"
+     ]
+    },
+    {
+     "answer": "Covalent cross-links",
+     "tier": "low",
+     "aliases": [
+      "cross-link",
+      "cross-links",
+      "crosslink",
+      "crosslinks",
+      "crosslinking",
+      "cross linking",
+      "post-translational crosslink",
+      "lysyl oxidase crosslinks"
+     ]
+    },
+    {
+     "answer": "Amide-pi interaction",
+     "tier": "off",
+     "aliases": [
+      "NH-pi",
+      "amide pi",
+      "NH pi",
+      "amide-pi stacking"
      ]
     }
    ],
@@ -1699,10 +1781,29 @@
       "icosatetramer",
       "eicosatetramer"
      ]
+    },
+    {
+     "answer": "Monomer",
+     "tier": "low",
+     "aliases": [
+      "1-mer",
+      "monomeric",
+      "monomers",
+      "single subunit",
+      "monomeric protein"
+     ]
+    },
+    {
+     "answer": "60-mer",
+     "tier": "off",
+     "aliases": [
+      "hexacontamer",
+      "sixty-mer",
+      "60meric"
+     ]
     }
    ],
    "reject": [
-    "monomer",
     "oligomer",
     "polymer",
     "multimer",
@@ -1895,7 +1996,10 @@
       "microfilament",
       "microfilaments",
       "beta actin",
-      "actin filament"
+      "actin filament",
+      "thin filament",
+      "actin filaments",
+      "filamentous actin"
      ]
     },
     {
@@ -1917,7 +2021,12 @@
       "microtubules",
       "alpha tubulin",
       "beta tubulin",
-      "tubulins"
+      "tubulins",
+      "tubulin dimers",
+      "tubulin dimer",
+      "tubulin alpha",
+      "tubulin beta",
+      "gamma tubulin"
      ]
     },
     {
@@ -1926,7 +2035,11 @@
      "aliases": [
       "thick filament",
       "myosin ii",
-      "myosins"
+      "myosins",
+      "myosin filament",
+      "myosin filaments",
+      "myosin thick filament",
+      "thick filaments"
      ]
     },
     {
@@ -2343,6 +2456,99 @@
       "epiligrin",
       "nicein"
      ]
+    },
+    {
+     "answer": "Amyloid-beta",
+     "tier": "mid",
+     "aliases": [
+      "amyloid",
+      "beta amyloid",
+      "abeta",
+      "a beta",
+      "Aβ",
+      "amyloid fibrils",
+      "amyloid-beta peptide",
+      "abeta42"
+     ]
+    },
+    {
+     "answer": "Tau",
+     "tier": "mid",
+     "aliases": [
+      "tau protein",
+      "MAPT",
+      "tau fibrils",
+      "tau tangles",
+      "neurofibrillary tangles"
+     ]
+    },
+    {
+     "answer": "Alpha-synuclein",
+     "tier": "low",
+     "aliases": [
+      "a-synuclein",
+      "asyn",
+      "SNCA",
+      "synuclein",
+      "lewy body protein"
+     ]
+    },
+    {
+     "answer": "Prion protein",
+     "tier": "low",
+     "aliases": [
+      "prion",
+      "prions",
+      "PrP",
+      "PrPSc",
+      "PRNP",
+      "prion fibrils"
+     ]
+    },
+    {
+     "answer": "Sickle hemoglobin",
+     "tier": "low",
+     "aliases": [
+      "HbS",
+      "hemoglobin S",
+      "haemoglobin S",
+      "sickle cell hemoglobin",
+      "sickle hemoglobin fibers",
+      "sickle haemoglobin"
+     ]
+    },
+    {
+     "answer": "IAPP",
+     "tier": "off",
+     "aliases": [
+      "amylin",
+      "islet amyloid polypeptide",
+      "islet amyloid"
+     ]
+    },
+    {
+     "answer": "Transthyretin",
+     "tier": "off",
+     "aliases": [
+      "TTR",
+      "prealbumin",
+      "transthyretin amyloid"
+     ]
+    },
+    {
+     "answer": "Serum amyloid A",
+     "tier": "low",
+     "aliases": [
+      "SAA",
+      "AA amyloid"
+     ]
+    },
+    {
+     "answer": "Bactofilin",
+     "tier": "off",
+     "aliases": [
+      "bactofilins"
+     ]
     }
    ],
    "reject": [
@@ -2386,7 +2592,15 @@
       "jello shots",
       "jello shot",
       "gelatin",
-      "jelly dessert"
+      "jelly dessert",
+      "gelatin shots",
+      "gelatin shot",
+      "gelatin desserts",
+      "jelly shots",
+      "jelly shot",
+      "gelatin mold",
+      "jello mold",
+      "jello salad"
      ]
     },
     {
@@ -2405,7 +2619,18 @@
       "gummy vitamins",
       "gummy bear",
       "gummy sweets",
-      "starburst"
+      "starburst",
+      "vitamin gummies",
+      "fruit gummies",
+      "gummy vitamin",
+      "gummi",
+      "gummies candy",
+      "sour gummies",
+      "gummy rings",
+      "gummy candies",
+      "Sour Patch Kids",
+      "Swedish Fish",
+      "jelly sweets"
      ]
     },
     {
@@ -2433,7 +2658,16 @@
       "vitamin capsules",
       "soft gels",
       "gelatin capsules",
-      "softgel"
+      "softgel",
+      "pharmaceutical capsules",
+      "medicine capsule",
+      "pill coating",
+      "pills",
+      "tablet coating",
+      "vitamins",
+      "omega-3 capsules",
+      "fish oil capsules",
+      "fish oil softgels"
      ]
     },
     {
@@ -2445,7 +2679,14 @@
       "hydrolyzed collagen",
       "collagen pills",
       "collagen drink",
-      "collagen supplement"
+      "collagen supplement",
+      "collagen peptide",
+      "collagen protein",
+      "collagen protein powder",
+      "protein powder",
+      "collagen creamer",
+      "collagen gummies",
+      "collagen"
      ]
     },
     {
@@ -2492,7 +2733,13 @@
       "beef broth",
       "chicken soup",
       "pho",
-      "ramen"
+      "ramen",
+      "bone broth powder",
+      "bone broth protein",
+      "gelatin broth",
+      "demi-glace",
+      "demiglace",
+      "gravy"
      ]
     },
     {
@@ -2506,7 +2753,12 @@
       "salami",
       "sausage casing",
       "sausage skin",
-      "collagen casing"
+      "collagen casing",
+      "casings",
+      "hot dog casing",
+      "hot dog casings",
+      "sausage skins",
+      "salami casing"
      ]
     },
     {
@@ -2525,7 +2777,16 @@
       "skin care",
       "face masks",
       "anti aging cream",
-      "beauty cream"
+      "beauty cream",
+      "sheet mask",
+      "sheet masks",
+      "face serum",
+      "serum",
+      "eye cream",
+      "moisturiser",
+      "collagen serum",
+      "lip balm",
+      "skin serum"
      ]
     },
     {
@@ -2536,7 +2797,14 @@
       "fillers",
       "filler",
       "collagen injection",
-      "collagen implants"
+      "collagen implants",
+      "dermal filler",
+      "lip filler",
+      "lip fillers",
+      "cosmetic filler",
+      "Zyderm",
+      "Zyplast",
+      "lip injections"
      ]
     },
     {
@@ -2580,7 +2848,11 @@
       "absorbable sutures",
       "guitar strings",
       "harp strings",
-      "natural gut"
+      "natural gut",
+      "cat gut strings",
+      "catgut sutures",
+      "gut sutures",
+      "gut string"
      ]
     },
     {
@@ -2646,7 +2918,16 @@
       "surgical sponge",
       "gelatin sponge",
       "wound dressing",
-      "surgifoam"
+      "surgifoam",
+      "artificial skin",
+      "skin substitute",
+      "bandage",
+      "bandages",
+      "collagen dressing",
+      "collagen bandage",
+      "skin graft",
+      "bioengineered skin",
+      "Integra"
      ]
     },
     {
@@ -2724,7 +3005,11 @@
       "wine fining",
       "beer clarifier",
       "fish glue",
-      "fining agent"
+      "fining agent",
+      "beer fining",
+      "beer fining agent",
+      "fining agents",
+      "clarifying agent"
      ]
     },
     {
@@ -2775,6 +3060,31 @@
       "ale",
       "cask ale",
       "cask beer"
+     ]
+    },
+    {
+     "answer": "Vaccine stabilizer",
+     "tier": "low",
+     "aliases": [
+      "vaccines",
+      "vaccine",
+      "MMR vaccine",
+      "flu vaccine",
+      "vaccine additive"
+     ]
+    },
+    {
+     "answer": "Hair care products",
+     "tier": "low",
+     "aliases": [
+      "shampoo",
+      "conditioner",
+      "hair mask",
+      "hair products",
+      "hair conditioner",
+      "hair care",
+      "hair treatment",
+      "keratin treatment"
      ]
     }
    ],
@@ -4413,7 +4723,13 @@
      "tier": "high",
      "aliases": [
       "co2",
-      "carbon dioxide gas"
+      "carbon dioxide gas",
+      "carbamate",
+      "carbamino",
+      "carbaminohemoglobin",
+      "carbamino compound",
+      "carbamino compounds",
+      "carbonic acid"
      ]
     },
     {
@@ -4747,6 +5063,15 @@
       "Pi",
       "orthophosphate"
      ]
+    },
+    {
+     "answer": "Haptoglobin",
+     "tier": "low",
+     "aliases": [
+      "Hp",
+      "hemopexin binding hemoglobin",
+      "haptoglobin protein"
+     ]
     }
    ],
    "reject": [
@@ -4894,7 +5219,12 @@
       "f actin",
       "actc1",
       "cardiac actin",
-      "skeletal actin"
+      "skeletal actin",
+      "G-actin",
+      "muscle actin",
+      "actin filament",
+      "actin filaments",
+      "thin filaments"
      ]
     },
     {
@@ -4908,7 +5238,11 @@
       "myh6",
       "myosin 2",
       "mhc",
-      "myh2"
+      "myh2",
+      "heavy chain",
+      "myosin II heavy chain",
+      "thick filaments",
+      "myosin filament"
      ]
     },
     {
@@ -4995,7 +5329,9 @@
       "myl3",
       "rlc",
       "myosin light chains",
-      "mlc2"
+      "mlc2",
+      "light chain",
+      "light chains"
      ]
     },
     {
@@ -5231,6 +5567,42 @@
      "aliases": [
       "PP2A",
       "phosphatase 2A"
+     ]
+    },
+    {
+     "answer": "Myosin light chain kinase",
+     "tier": "low",
+     "aliases": [
+      "MLCK",
+      "MYLK",
+      "smooth muscle myosin light chain kinase"
+     ]
+    },
+    {
+     "answer": "Calmodulin",
+     "tier": "low",
+     "aliases": [
+      "CaM",
+      "CALM1"
+     ]
+    },
+    {
+     "answer": "Ryanodine receptor",
+     "tier": "low",
+     "aliases": [
+      "RyR",
+      "RyR1",
+      "RyR2",
+      "ryanodine receptor 1",
+      "RYR1"
+     ]
+    },
+    {
+     "answer": "Caldesmon",
+     "tier": "off",
+     "aliases": [
+      "CALD1",
+      "smooth muscle caldesmon"
      ]
     }
    ],
@@ -7005,7 +7377,34 @@
       "black widow",
       "golden orb weaver",
       "darwin's bark spider",
-      "jumping spider"
+      "jumping spider",
+      "garden spider",
+      "cobweb spider",
+      "wolf spider",
+      "nursery web spider",
+      "bolas spider",
+      "trapdoor spider",
+      "brown recluse",
+      "funnel web spider",
+      "funnel-web spider",
+      "crab spider",
+      "huntsman spider",
+      "water spider",
+      "diving bell spider",
+      "spitting spider",
+      "silk spider",
+      "peacock spider",
+      "spinybacked orbweaver",
+      "cellar spider",
+      "house spider",
+      "recluse spider",
+      "hobo spider",
+      "redback spider",
+      "money spider",
+      "sheet web spider",
+      "lynx spider",
+      "fishing spider",
+      "spiderling"
      ]
     },
     {
@@ -7040,7 +7439,34 @@
       "tussar moth",
       "leaf roller",
       "inchworm",
-      "clothes moth"
+      "clothes moth",
+      "fall webworm",
+      "webworm",
+      "webworms",
+      "tussock moth",
+      "emperor moth",
+      "wild silk moth",
+      "tussah",
+      "tussah silkworm",
+      "eri silkworm",
+      "muga silkworm",
+      "peacock butterfly",
+      "pine processionary",
+      "processionary caterpillar",
+      "ermine moth",
+      "web-spinning caterpillar",
+      "hawk moth",
+      "atlas moth",
+      "luna moth",
+      "polyphemus moth",
+      "giant silkworm moth",
+      "saturniid moth",
+      "moth larva",
+      "moth larvae",
+      "butterfly larva",
+      "butterfly caterpillar",
+      "cocoon moth",
+      "cocoon"
      ]
     },
     {
@@ -7090,7 +7516,15 @@
       "mollusk",
       "fan mussel",
       "mollusc",
-      "bivalve"
+      "bivalve",
+      "marine mussel",
+      "marine mussels",
+      "byssus",
+      "blue mussel",
+      "zebra mussel",
+      "freshwater mussel",
+      "mussel byssus",
+      "sea silk"
      ]
     },
     {
@@ -7103,7 +7537,11 @@
       "caddisfly larvae",
       "caddis",
       "trichoptera",
-      "caddis larva"
+      "caddis larva",
+      "caddisfly larva",
+      "caddis fly larva",
+      "caddis larvae",
+      "caddisfly nymph"
      ]
     },
     {
@@ -7113,7 +7551,11 @@
       "spider mite",
       "spider mites",
       "mite",
-      "red spider mite"
+      "red spider mite",
+      "two-spotted spider mite",
+      "two spotted spider mite",
+      "web-spinning mite",
+      "tetranychid mite"
      ]
     },
     {
@@ -7249,7 +7691,10 @@
       "cricket",
       "raspy crickets",
       "orthoptera",
-      "leaf rolling cricket"
+      "leaf rolling cricket",
+      "bush cricket",
+      "bush crickets",
+      "katydid"
      ]
     },
     {
@@ -7344,6 +7789,26 @@
       "damselfly",
       "damselflies",
       "Odonata"
+     ]
+    },
+    {
+     "answer": "Sawflies",
+     "tier": "off",
+     "aliases": [
+      "sawfly",
+      "webspinning sawfly",
+      "web-spinning sawfly",
+      "sawfly larva",
+      "sawfly larvae"
+     ]
+    },
+    {
+     "answer": "Scallops",
+     "tier": "off",
+     "aliases": [
+      "scallop",
+      "young scallops",
+      "juvenile scallop"
      ]
     }
    ],

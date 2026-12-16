@@ -29,7 +29,9 @@
       "keto group",
       "alkanone group",
       "methyl ketone group",
-      "aryl ketone group"
+      "aryl ketone group",
+      "cyclic ketone",
+      "cyclohexanone"
      ]
     },
     {
@@ -613,6 +615,16 @@
     {
      "answer": "Methacrylate",
      "tier": "low"
+    },
+    {
+     "answer": "Enal",
+     "tier": "low",
+     "aliases": [
+      "alpha,beta-unsaturated aldehyde",
+      "unsaturated aldehyde",
+      "enal group",
+      "acrolein"
+     ]
     }
    ],
    "reject": [
@@ -688,7 +700,12 @@
       "oic",
       "dioic acid",
       "anoic acid",
-      "ic acid"
+      "ic acid",
+      "ic",
+      "-ic",
+      "-ic acid",
+      "-ous",
+      "ous"
      ]
     },
     {
@@ -912,6 +929,60 @@
      "tier": "low",
      "aliases": [
       "ite"
+     ]
+    },
+    {
+     "answer": "-ose",
+     "tier": "mid",
+     "aliases": [
+      "ose",
+      "-oses"
+     ]
+    },
+    {
+     "answer": "-ine",
+     "tier": "mid",
+     "aliases": [
+      "ine",
+      "-idine",
+      "idine",
+      "-pyridine"
+     ]
+    },
+    {
+     "answer": "-ase",
+     "tier": "low",
+     "aliases": [
+      "ase"
+     ]
+    },
+    {
+     "answer": "-azole",
+     "tier": "low",
+     "aliases": [
+      "azole",
+      "-ole",
+      "ole"
+     ]
+    },
+    {
+     "answer": "-ether",
+     "tier": "low",
+     "aliases": [
+      "ether",
+      "-oxy",
+      "oxy",
+      "-oxide",
+      "ether ending"
+     ]
+    },
+    {
+     "answer": "-oside",
+     "tier": "low",
+     "aliases": [
+      "oside",
+      "-glycoside",
+      "glycoside"
      ]
     }
    ]
@@ -2815,7 +2886,11 @@
       "Z/E isomer",
       "cis",
       "trans",
-      "geometrical isomerism"
+      "geometrical isomerism",
+      "E isomer",
+      "Z isomer",
+      "E-isomer",
+      "Z-isomer"
      ]
     },
     {
@@ -2975,7 +3050,9 @@
       "facial isomer",
       "meridional isomer",
       "fac mer isomerism",
-      "fac/mer"
+      "fac/mer",
+      "fac",
+      "mer"
      ]
     },
     {
@@ -3142,7 +3219,11 @@
      "answer": "alpha",
      "tier": "mid",
      "aliases": [
-      "alpha/beta"
+      "alpha/beta",
+      "alpha anomer",
+      "beta anomer",
+      "a anomer",
+      "anomer"
      ]
     },
     {
@@ -3379,6 +3460,49 @@
      "aliases": [
       "muco-"
      ]
+    },
+    {
+     "answer": "axial",
+     "tier": "low",
+     "aliases": [
+      "equatorial",
+      "axial/equatorial",
+      "ax",
+      "eq"
+     ]
+    },
+    {
+     "answer": "chiral",
+     "tier": "mid",
+     "aliases": [
+      "achiral",
+      "chirality",
+      "enantiopure",
+      "enantiomerically pure",
+      "scalemic",
+      "optically active"
+     ]
+    },
+    {
+     "answer": "gauche",
+     "tier": "low",
+     "aliases": [
+      "eclipsed",
+      "staggered"
+     ]
+    },
+    {
+     "answer": "Re face",
+     "tier": "off",
+     "aliases": [
+      "Si face",
+      "Re",
+      "Si",
+      "pro-R",
+      "pro-S",
+      "prochiral",
+      "re/si"
+     ]
     }
    ],
    "reject": [
@@ -3484,7 +3608,10 @@
      "answer": "s-cis",
      "tier": "low",
      "aliases": [
-      "cisoid"
+      "cisoid",
+      "s-cis conformation",
+      "s-trans conformation",
+      "s cis"
      ]
     },
     {
@@ -3840,6 +3967,71 @@
      "aliases": [
       "1,2,3,4-oxatriazole"
      ]
+    },
+    {
+     "answer": "Indole",
+     "tier": "high",
+     "aliases": [
+      "1H-indole",
+      "indolyl"
+     ]
+    },
+    {
+     "answer": "Benzimidazole",
+     "tier": "mid",
+     "aliases": [
+      "benzoimidazole"
+     ]
+    },
+    {
+     "answer": "Purine",
+     "tier": "mid",
+     "aliases": [
+      "purines",
+      "adenine",
+      "guanine",
+      "xanthine"
+     ]
+    },
+    {
+     "answer": "Benzofuran",
+     "tier": "low",
+     "aliases": [
+      "coumarone"
+     ]
+    },
+    {
+     "answer": "Benzothiophene",
+     "tier": "low",
+     "aliases": [
+      "thianaphthene"
+     ]
+    },
+    {
+     "answer": "Benzothiazole",
+     "tier": "low"
+    },
+    {
+     "answer": "Benzoxazole",
+     "tier": "low"
+    },
+    {
+     "answer": "Carbazole",
+     "tier": "low"
+    },
+    {
+     "answer": "Indazole",
+     "tier": "low",
+     "aliases": [
+      "benzopyrazole"
+     ]
+    },
+    {
+     "answer": "Isoindole",
+     "tier": "off",
+     "aliases": [
+      "2H-isoindole"
+     ]
     }
    ],
    "reject": [
@@ -3850,7 +4042,6 @@
     "oxazoline",
     "imidazoline",
     "pyrazoline",
-    "indole",
     "borole",
     "silole",
     "pyran",
@@ -3953,7 +4144,8 @@
       "aspartate",
       "Asp",
       "L-aspartic acid",
-      "L-aspartate"
+      "L-aspartate",
+      "aspartic"
      ]
     },
     {
@@ -3963,7 +4155,8 @@
       "glutamate",
       "Glu",
       "L-glutamic acid",
-      "L-glutamate"
+      "L-glutamate",
+      "glutamic"
      ]
     },
     {
@@ -5138,6 +5331,10 @@
     {
      "answer": "Triamantane",
      "tier": "off"
+    },
+    {
+     "answer": "Triptycene",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6046,7 +6243,9 @@
       "sulfhydryl group",
       "mercaptan group",
       "mercapto group",
-      "sulfanyl group"
+      "sulfanyl group",
+      "thiophenol",
+      "thiophenols"
      ]
     },
     {
@@ -6254,7 +6453,9 @@
      "aliases": [
       "sulfenate",
       "sulfenate group",
-      "sulfenic"
+      "sulfenic",
+      "sulfenyl",
+      "sulfenyl group"
      ]
     },
     {
@@ -6725,6 +6926,22 @@
     {
      "answer": "Thiohydroxamic acid",
      "tier": "off"
+    },
+    {
+     "answer": "Thiophene",
+     "tier": "low",
+     "aliases": [
+      "thienyl ring",
+      "thiophene ring"
+     ]
+    },
+    {
+     "answer": "Thiazole",
+     "tier": "low",
+     "aliases": [
+      "thiazole ring",
+      "thiazolyl"
+     ]
     }
    ],
    "reject": [

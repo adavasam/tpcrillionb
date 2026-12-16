@@ -24,7 +24,9 @@
             "Glc",
             "grape sugar",
             "blood sugar",
-            "glucopyranose"
+            "glucopyranose",
+            "dextrose monohydrate",
+            "corn sugar"
           ]
         },
         {
@@ -194,11 +196,44 @@
           "aliases": [
             "aldohexoses"
           ]
+        },
+        {
+          "answer": "Fucose",
+          "tier": "mid",
+          "aliases": [
+            "L-fucose",
+            "Fuc",
+            "6-deoxygalactose"
+          ]
+        },
+        {
+          "answer": "Rhamnose",
+          "tier": "low",
+          "aliases": [
+            "L-rhamnose",
+            "Rha",
+            "6-deoxymannose"
+          ]
+        },
+        {
+          "answer": "Glucosamine",
+          "tier": "low",
+          "aliases": [
+            "D-glucosamine",
+            "GlcN",
+            "2-amino-2-deoxyglucose"
+          ]
+        },
+        {
+          "answer": "Galactosamine",
+          "tier": "off",
+          "aliases": [
+            "D-galactosamine",
+            "GalN"
+          ]
         }
       ],
       "reject": [
-        "fucose",
-        "rhamnose",
         "ribose",
         "xylose",
         "lactose",
@@ -210,8 +245,7 @@
         "glucosan",
         "fuculose",
         "allulase",
-        "inositol",
-        "galactosamine"
+        "inositol"
       ]
     },
     {
@@ -453,14 +487,21 @@
             "cane sugar",
             "beet sugar",
             "white sugar",
-            "sucroses"
+            "sucroses",
+            "icing sugar",
+            "powdered sugar",
+            "brown sugar",
+            "sugar cane"
           ]
         },
         {
           "answer": "Lactose",
           "tier": "well",
           "aliases": [
-            "milk sugar"
+            "milk sugar",
+            "alpha-lactose",
+            "beta-lactose",
+            "D-lactose"
           ]
         },
         {
@@ -474,7 +515,8 @@
           "answer": "Trehalose",
           "tier": "high",
           "aliases": [
-            "mycose"
+            "mycose",
+            "mushroom sugar"
           ]
         },
         {
@@ -708,6 +750,14 @@
             "S6P",
             "sucrose-6-P"
           ]
+        },
+        {
+          "answer": "Carrabiose",
+          "tier": "off",
+          "aliases": [
+            "neocarrabiose",
+            "neocarrabiose"
+          ]
         }
       ],
       "reject": [
@@ -744,7 +794,8 @@
           "aliases": [
             "apple pectin",
             "citrus pectin",
-            "E440"
+            "E440",
+            "fruit pectin"
           ]
         },
         {
@@ -776,7 +827,9 @@
             "kudzu starch",
             "cornflour",
             "corn flour",
-            "corn starch"
+            "corn starch",
+            "tapioca pearls",
+            "pearl tapioca"
           ]
         },
         {
@@ -1062,6 +1115,28 @@
         {
           "answer": "Dextran",
           "tier": "low"
+        },
+        {
+          "answer": "Flour",
+          "tier": "mid",
+          "aliases": [
+            "wheat flour",
+            "rice flour",
+            "potato flour",
+            "all-purpose flour"
+          ]
+        },
+        {
+          "answer": "Amylose",
+          "tier": "low"
+        },
+        {
+          "answer": "Sago",
+          "tier": "low",
+          "aliases": [
+            "sago starch",
+            "sago palm"
+          ]
         }
       ],
       "reject": [
@@ -1102,7 +1177,8 @@
           "answer": "Glycoprotein",
           "tier": "well",
           "aliases": [
-            "glycoproteins"
+            "glycoproteins",
+            "glycoprotein hormone"
           ]
         },
         {
@@ -1195,12 +1271,17 @@
           "answer": "Glycopeptide",
           "tier": "mid",
           "aliases": [
-            "glycopeptides"
+            "glycopeptides",
+            "glycopeptide antibiotic"
           ]
         },
         {
           "answer": "Glycolytic",
-          "tier": "mid"
+          "tier": "mid",
+          "aliases": [
+            "glycolytic enzyme",
+            "glycolysis pathway"
+          ]
         },
         {
           "answer": "Glycogen synthase",
@@ -1505,6 +1586,14 @@
           "aliases": [
             "glycotypes"
           ]
+        },
+        {
+          "answer": "Glycosylceramide",
+          "tier": "low",
+          "aliases": [
+            "glucosylceramide",
+            "glycosyl ceramide"
+          ]
         }
       ],
       "reject": [
@@ -1759,7 +1848,9 @@
           "tier": "well",
           "aliases": [
             "pure cane sugar",
-            "organic cane sugar"
+            "organic cane sugar",
+            "sugarcane",
+            "sugar cane"
           ]
         },
         {
@@ -1774,7 +1865,10 @@
         },
         {
           "answer": "Honey",
-          "tier": "high"
+          "tier": "high",
+          "aliases": [
+            "honey powder"
+          ]
         },
         {
           "answer": "Brown sugar",
@@ -1869,7 +1963,8 @@
           "tier": "mid",
           "aliases": [
             "glucose solids",
-            "glucose syrup solids"
+            "glucose syrup solids",
+            "dried glucose syrup"
           ]
         },
         {
@@ -2001,7 +2096,10 @@
         },
         {
           "answer": "Tapioca syrup",
-          "tier": "low"
+          "tier": "low",
+          "aliases": [
+            "cassava syrup"
+          ]
         },
         {
           "answer": "Birch syrup",
@@ -2085,6 +2183,22 @@
           "aliases": [
             "silan"
           ]
+        },
+        {
+          "answer": "Allulose",
+          "tier": "low",
+          "aliases": [
+            "psicose",
+            "D-psicose",
+            "D-allulose"
+          ]
+        },
+        {
+          "answer": "Tagatose",
+          "tier": "off",
+          "aliases": [
+            "D-tagatose"
+          ]
         }
       ],
       "reject": [
@@ -2103,7 +2217,6 @@
         "maltase",
         "starch",
         "corn starch",
-        "allulose",
         "maltodextrin"
       ]
     },
@@ -2673,26 +2786,32 @@
             "D-sorbitol",
             "D-glucitol",
             "gulitol",
-            "L-sorbitol"
+            "L-sorbitol",
+            "E420"
           ]
         },
         {
           "answer": "Xylitol",
-          "tier": "well"
+          "tier": "well",
+          "aliases": [
+            "E967"
+          ]
         },
         {
           "answer": "Mannitol",
           "tier": "high",
           "aliases": [
             "D-mannitol",
-            "L-mannitol"
+            "L-mannitol",
+            "E421"
           ]
         },
         {
           "answer": "Erythritol",
           "tier": "high",
           "aliases": [
-            "meso-erythritol"
+            "meso-erythritol",
+            "E968"
           ]
         },
         {
@@ -2700,7 +2819,8 @@
           "tier": "high",
           "aliases": [
             "glycerin",
-            "glycerine"
+            "glycerine",
+            "E422"
           ]
         },
         {
@@ -2714,24 +2834,35 @@
         },
         {
           "answer": "Maltitol",
-          "tier": "mid"
+          "tier": "mid",
+          "aliases": [
+            "maltitol syrup",
+            "hydrogenated glucose syrup",
+            "Lycasin",
+            "E965"
+          ]
         },
         {
           "answer": "Lactitol",
-          "tier": "mid"
+          "tier": "mid",
+          "aliases": [
+            "E966"
+          ]
         },
         {
           "answer": "Isomalt",
           "tier": "mid",
           "aliases": [
-            "Palatinit"
+            "Palatinit",
+            "E953"
           ]
         },
         {
           "answer": "Galactitol",
           "tier": "mid",
           "aliases": [
-            "dulcitol"
+            "dulcitol",
+            "dulcitol galactitol"
           ]
         },
         {

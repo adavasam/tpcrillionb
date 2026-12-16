@@ -225,7 +225,8 @@
             "Vivarin",
             "caffeine pill",
             "caffeine tablet",
-            "Pro Plus"
+            "Pro Plus",
+            "no doze"
           ]
         },
         {
@@ -726,7 +727,10 @@
             "espresso machine",
             "espresso maker",
             "portafilter",
-            "lever espresso"
+            "lever espresso",
+            "manual espresso",
+            "lever machine",
+            "handpresso"
           ]
         },
         {
@@ -744,7 +748,8 @@
             "automatic drip",
             "electric drip",
             "Auto drip",
-            "Auto-drip coffee maker"
+            "Auto-drip coffee maker",
+            "filter"
           ]
         },
         {
@@ -758,7 +763,8 @@
             "single-serve",
             "pod machine",
             "pods",
-            "Keurig machine"
+            "Keurig machine",
+            "pod"
           ]
         },
         {
@@ -775,7 +781,8 @@
             "moka express",
             "stovetop coffee maker",
             "Italian coffee pot",
-            "macchinetta"
+            "macchinetta",
+            "stovetop"
           ]
         },
         {
@@ -1833,7 +1840,9 @@
         "long pepper",
         "allspice",
         "green peppercorn",
-        "Szechuan pepper"
+        "Szechuan pepper",
+        "sichuan",
+        "sichuan pepper"
       ]
     },
     {
@@ -3957,14 +3966,18 @@
         },
         {
           "answer": "Earl Grey",
-          "tier": "high"
+          "tier": "high",
+          "aliases": [
+            "earl grey tea"
+          ]
         },
         {
           "answer": "Oolong",
           "tier": "high",
           "aliases": [
             "oolong tea",
-            "wulong"
+            "wulong",
+            "formosa oolong"
           ]
         },
         {
@@ -4069,7 +4082,8 @@
           "aliases": [
             "smoked tea",
             "lapsang",
-            "Zhengshan Xiaozhong"
+            "Zhengshan Xiaozhong",
+            "souchong"
           ]
         },
         {
@@ -4370,6 +4384,32 @@
         {
           "answer": "Golden Monkey",
           "tier": "off"
+        },
+        {
+          "answer": "Pouchong",
+          "tier": "low",
+          "aliases": [
+            "paochong",
+            "baozhong"
+          ]
+        },
+        {
+          "answer": "Kombucha",
+          "tier": "low"
+        },
+        {
+          "answer": "Blooming tea",
+          "tier": "low",
+          "aliases": [
+            "flowering tea"
+          ]
+        },
+        {
+          "answer": "Hyson",
+          "tier": "low",
+          "aliases": [
+            "young hyson"
+          ]
         }
       ],
       "reject": [
@@ -4451,7 +4491,8 @@
             "ethylhexyl methoxycinnamate",
             "OMC",
             "EHMC",
-            "Parsol MCX"
+            "Parsol MCX",
+            "methoxycinnamate"
           ]
         },
         {
@@ -4487,7 +4528,8 @@
             "Tinosorb S",
             "bis-ethylhexyloxyphenol methoxyphenyl triazine",
             "BEMT",
-            "anisotriazine"
+            "anisotriazine",
+            "Tinosorb"
           ]
         },
         {
@@ -4495,7 +4537,8 @@
           "tier": "mid",
           "aliases": [
             "Mexoryl SX",
-            "terephthalylidene dicamphor sulfonic acid"
+            "terephthalylidene dicamphor sulfonic acid",
+            "Mexoryl"
           ]
         },
         {
@@ -4770,7 +4813,8 @@
             "curing salt",
             "pink salt",
             "Prague powder",
-            "E250"
+            "E250",
+            "cure salt"
           ]
         },
         {
@@ -4810,7 +4854,8 @@
             "sorbates",
             "calcium sorbate",
             "E202",
-            "E200"
+            "E200",
+            "sodium sorbate"
           ]
         },
         {
@@ -4851,7 +4896,8 @@
             "potassium metabisulfite",
             "bisulfite",
             "metabisulfite",
-            "sulphites"
+            "sulphites",
+            "sulphite"
           ]
         },
         {
@@ -5337,7 +5383,11 @@
           "aliases": [
             "flavonoid",
             "flavonols",
-            "flavones"
+            "flavones",
+            "flavonol",
+            "flavone",
+            "anthoxanthin",
+            "anthoxanthins"
           ]
         },
         {
@@ -5347,7 +5397,8 @@
             "squid ink",
             "cuttlefish ink",
             "eumelanin",
-            "melanins"
+            "melanins",
+            "sepia"
           ]
         },
         {
@@ -5445,7 +5496,9 @@
           "answer": "Tannins",
           "tier": "mid",
           "aliases": [
-            "tannin"
+            "tannin",
+            "proanthocyanidin",
+            "proanthocyanidins"
           ]
         },
         {
@@ -5513,7 +5566,8 @@
             "monascorubrin",
             "red yeast rice",
             "monascorubin",
-            "rubropunctatin"
+            "rubropunctatin",
+            "monascus"
           ]
         },
         {
@@ -5573,7 +5627,8 @@
           "tier": "low",
           "aliases": [
             "safflower yellow",
-            "safflower red"
+            "safflower red",
+            "safflower"
           ]
         },
         {
@@ -5663,6 +5718,14 @@
             "Cured meat pigment",
             "Nitrosyl heme"
           ]
+        },
+        {
+          "answer": "Luteolin",
+          "tier": "low"
+        },
+        {
+          "answer": "Apigenin",
+          "tier": "low"
         }
       ]
     },
@@ -5685,7 +5748,8 @@
             "CO2",
             "carbonation",
             "Dry ice",
-            "Carbon dioxide gas"
+            "Carbon dioxide gas",
+            "co2 gas"
           ]
         },
         {
@@ -5695,7 +5759,9 @@
             "N2",
             "nitro",
             "liquid nitrogen",
-            "Nitrogen gas"
+            "Nitrogen gas",
+            "food-grade nitrogen",
+            "food grade nitrogen"
           ]
         },
         {
@@ -5703,7 +5769,8 @@
           "tier": "high",
           "aliases": [
             "ethene",
-            "C2H4"
+            "C2H4",
+            "ethylene gas"
           ]
         },
         {
@@ -5714,7 +5781,10 @@
             "laughing gas",
             "whippets",
             "Nitrous",
-            "Whippet"
+            "Whippet",
+            "whipped cream gas",
+            "cream charger",
+            "cream chargers"
           ]
         },
         {
@@ -5942,6 +6012,15 @@
             "ethanol",
             "alcohol vapor"
           ]
+        },
+        {
+          "answer": "Beer gas",
+          "tier": "low",
+          "aliases": [
+            "guinness gas",
+            "nitro gas",
+            "nitrogen carbon dioxide mix"
+          ]
         }
       ]
     },
@@ -6005,7 +6084,8 @@
             "eggs",
             "egg",
             "egg foam",
-            "beaten eggs"
+            "beaten eggs",
+            "whipped eggs"
           ]
         },
         {
@@ -6106,7 +6186,8 @@
             "butter",
             "creamed butter",
             "shortening",
-            "creaming butter and sugar"
+            "creaming butter and sugar",
+            "creaming butter"
           ]
         },
         {
@@ -6356,6 +6437,10 @@
             "Candida humilis",
             "Candida milleri"
           ]
+        },
+        {
+          "answer": "Sour cream",
+          "tier": "low"
         }
       ]
     },
@@ -8979,6 +9064,14 @@
           "aliases": [
             "Rhofade"
           ]
+        },
+        {
+          "answer": "Trichloroacetic acid",
+          "tier": "low",
+          "aliases": [
+            "TCA",
+            "TCA peel"
+          ]
         }
       ],
       "reject": [
@@ -10308,6 +10401,14 @@
           "aliases": [
             "Sarcoplasmic protein"
           ]
+        },
+        {
+          "answer": "Alpha-amylase inhibitor",
+          "tier": "low",
+          "aliases": [
+            "amylase inhibitor",
+            "white kidney bean extract"
+          ]
         }
       ]
     },
@@ -10383,7 +10484,10 @@
           "answer": "PEG",
           "tier": "high",
           "aliases": [
-            "polyethylene glycol"
+            "polyethylene glycol",
+            "PEG-40",
+            "PEG-8",
+            "PEG 400"
           ]
         },
         {
@@ -11201,6 +11305,28 @@
         {
           "answer": "H2O2",
           "tier": "low"
+        },
+        {
+          "answer": "MC",
+          "tier": "low",
+          "aliases": [
+            "methylcellulose"
+          ]
+        },
+        {
+          "answer": "PGA",
+          "tier": "low",
+          "aliases": [
+            "propylene glycol alginate",
+            "polyglutamic acid"
+          ]
+        },
+        {
+          "answer": "KOH",
+          "tier": "low",
+          "aliases": [
+            "potassium hydroxide"
+          ]
         }
       ]
     },
@@ -11371,7 +11497,8 @@
           "aliases": [
             "Curcuminoids",
             "Demethoxycurcumin",
-            "Bisdemethoxycurcumin"
+            "Bisdemethoxycurcumin",
+            "curcuminoid"
           ]
         },
         {
@@ -11383,7 +11510,10 @@
         },
         {
           "answer": "Zingerone",
-          "tier": "mid"
+          "tier": "mid",
+          "aliases": [
+            "gingerone"
+          ]
         },
         {
           "answer": "Turmerone",
@@ -11763,6 +11893,18 @@
         {
           "answer": "Isomenthone",
           "tier": "off"
+        },
+        {
+          "answer": "Diallyl sulfide",
+          "tier": "low",
+          "aliases": [
+            "DAS",
+            "allyl sulfide"
+          ]
+        },
+        {
+          "answer": "Cinnamyl alcohol",
+          "tier": "low"
         }
       ],
       "reject": [
@@ -11787,7 +11929,8 @@
           "aliases": [
             "H2S",
             "hydrogen sulphide",
-            "sulfide"
+            "sulfide",
+            "rotten egg gas"
           ]
         },
         {
@@ -11864,7 +12007,9 @@
           "aliases": [
             "mercaptans",
             "thiol",
-            "skunk thiols"
+            "skunk thiols",
+            "sulfur compound",
+            "sulphur compound"
           ]
         },
         {
@@ -12626,7 +12771,9 @@
           "tier": "off",
           "aliases": [
             "3M3SH",
-            "3-methyl-3-sulfanylhexanol"
+            "3-methyl-3-sulfanylhexanol",
+            "3-mercapto-3-methylhexan-1-ol",
+            "3-mercapto-3-methylhexanol"
           ]
         },
         {
@@ -14362,7 +14509,8 @@
             "charcoal",
             "soot",
             "charcoal black",
-            "vine charcoal"
+            "vine charcoal",
+            "carbon"
           ]
         },
         {

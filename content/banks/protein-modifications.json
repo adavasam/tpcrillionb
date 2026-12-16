@@ -184,7 +184,10 @@
             "dimethylation",
             "trimethylation",
             "arginine methylation",
-            "lysine methylation"
+            "lysine methylation",
+            "N-methylation",
+            "O-methylation",
+            "protein methylation"
           ]
         },
         {
@@ -195,7 +198,11 @@
             "Acetylated",
             "Acetylate",
             "N-terminal acetylation",
-            "lysine acetylation"
+            "lysine acetylation",
+            "N-acetylation",
+            "N-alpha acetylation",
+            "N-epsilon acetylation",
+            "acetylations"
           ]
         },
         {
@@ -208,7 +215,8 @@
             "N-glycosylation",
             "O-glycosylation",
             "N-linked glycosylation",
-            "O-linked glycosylation"
+            "O-linked glycosylation",
+            "glycosylations"
           ]
         },
         {
@@ -299,7 +307,10 @@
             "Acylate",
             "fatty acylation",
             "S-acylation",
-            "fatty acid acylation"
+            "fatty acid acylation",
+            "acylations",
+            "N-acylation",
+            "protein acylation"
           ]
         },
         {
@@ -606,7 +617,9 @@
             "S-sulfhydrylate",
             "sulfhydrylation",
             "persulfidation",
-            "persulfidylation"
+            "persulfidylation",
+            "S-sulfhydration",
+            "sulfhydration"
           ]
         },
         {
@@ -1292,7 +1305,16 @@
             "Ub",
             "ubiquitination",
             "ubiquitylation",
-            "polyubiquitin"
+            "polyubiquitin",
+            "polyubiquitin chain",
+            "ubiquitin chain",
+            "K48 chain",
+            "K63 chain",
+            "K48 ubiquitin chain",
+            "K63 ubiquitin chain",
+            "mono-ubiquitin",
+            "monoubiquitin",
+            "ubiquitin chains"
           ]
         },
         {
@@ -1308,7 +1330,10 @@
             "trimethyl",
             "dimethylation",
             "trimethylation",
-            "trimethyllysine"
+            "trimethyllysine",
+            "mono-methylation",
+            "methyl groups",
+            "trimethyl group"
           ]
         },
         {
@@ -1523,7 +1548,10 @@
             "ADP-ribosylation",
             "ADPr",
             "poly-ADP-ribose",
-            "PAR"
+            "PAR",
+            "ADP",
+            "PARylation",
+            "MARylation"
           ]
         },
         {
@@ -1815,7 +1843,10 @@
             "adenylate",
             "adenylylation",
             "AMPylation",
-            "adenosine monophosphate"
+            "adenosine monophosphate",
+            "adenylyl",
+            "adenylyl group",
+            "adenosine"
           ]
         },
         {
@@ -1898,7 +1929,12 @@
           "tier": "low",
           "aliases": [
             "AGE",
-            "AGEs"
+            "AGEs",
+            "advanced glycation end products",
+            "glycation product",
+            "glycation end product",
+            "pentosidine",
+            "glycation products"
           ]
         },
         {
@@ -1924,6 +1960,29 @@
           "aliases": [
             "desmosine",
             "DES"
+          ]
+        },
+        {
+          "answer": "Ubiquitin-like protein",
+          "tier": "mid",
+          "aliases": [
+            "UBL",
+            "ubiquitin like modifier",
+            "ubiquitin-like modifier",
+            "UBLs",
+            "small protein modifier",
+            "Ubl protein"
+          ]
+        },
+        {
+          "answer": "Glyoxal",
+          "tier": "low",
+          "aliases": [
+            "glyoxal adducts",
+            "aldehyde",
+            "reactive aldehyde",
+            "dicarbonyl",
+            "reactive carbonyl"
           ]
         }
       ],
@@ -5394,7 +5453,12 @@
             "cystine formation",
             "disulfides",
             "disulfide bonds",
-            "disulphide"
+            "disulphide",
+            "Cys-Cys bond",
+            "cystine",
+            "disulfide bridge formation",
+            "disulphide bond formation",
+            "oxidative folding"
           ]
         },
         {
@@ -5411,7 +5475,12 @@
             "autolysis",
             "caspase cleavage",
             "propeptide removal",
-            "trimming"
+            "trimming",
+            "signal peptide removal",
+            "degradation",
+            "protein cleavage",
+            "protein degradation",
+            "N-terminal processing"
           ]
         },
         {
@@ -5419,7 +5488,11 @@
           "tier": "high",
           "aliases": [
             "deimination",
-            "citrulline"
+            "citrulline",
+            "citrulline formation",
+            "arginine deimination",
+            "PAD modification",
+            "arginine to citrulline"
           ]
         },
         {
@@ -5439,7 +5512,14 @@
             "methionine sulfoxide",
             "sulfoxide",
             "tryptophan oxidation",
-            "kynurenine"
+            "kynurenine",
+            "cysteine oxidation",
+            "oxidized methionine",
+            "oxidative modification",
+            "kynurenine formation",
+            "oxidative damage",
+            "protein oxidation",
+            "redox modification"
           ]
         },
         {
@@ -5458,7 +5538,13 @@
           "aliases": [
             "AGE",
             "advanced glycation end products",
-            "amadori"
+            "amadori",
+            "advanced glycation",
+            "AGE formation",
+            "non-enzymatic glycosylation",
+            "Maillard reaction",
+            "glycation of lysine",
+            "Amadori product formation"
           ]
         },
         {
@@ -5502,7 +5588,13 @@
             "transglutamination",
             "transamidation",
             "crosslink",
-            "isopeptide bond"
+            "isopeptide bond",
+            "lysine crosslinking",
+            "collagen crosslinking",
+            "transglutaminase crosslinking",
+            "crosslink formation",
+            "lysyl oxidase crosslinking",
+            "protein crosslinking"
           ]
         },
         {
@@ -5577,7 +5669,10 @@
             "isoaspartate formation",
             "isomerisation",
             "proline isomerization",
-            "prolyl isomerization"
+            "prolyl isomerization",
+            "aspartyl isomerization",
+            "cis-trans isomerization",
+            "cis trans isomerization"
           ]
         },
         {
@@ -5603,7 +5698,13 @@
             "initiator methionine removal",
             "methionine cleavage",
             "N-terminal methionine excision",
-            "Met removal"
+            "Met removal",
+            "methionine removal",
+            "initiator methionine cleavage",
+            "Met excision",
+            "initiator Met removal",
+            "removal of initiator methionine",
+            "N-terminal Met removal"
           ]
         },
         {
@@ -5905,6 +6006,17 @@
           "tier": "low",
           "aliases": [
             "N-terminal glucuronidation"
+          ]
+        },
+        {
+          "answer": "Hydroxyproline formation",
+          "tier": "low",
+          "aliases": [
+            "hydroxylysine formation",
+            "proline to hydroxyproline",
+            "hydroxyproline",
+            "hydroxylysine",
+            "collagen hydroxylation"
           ]
         }
       ],

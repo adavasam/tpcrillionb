@@ -75,3 +75,15 @@ export function nearTerms(prompt, lexicon) {
 }
 export const buildLexicon = (banks, lookalikes) => new Set([...banks.flatMap(b => b.prompts.flatMap(p => [...p.answers.flatMap(keysOf), ...(p.reject || []).map(normalize)])), ...lookalikes.map(normalize)]);
 export const dayPayload = (prompts, lexicon) => JSON.stringify(encodeDay({ prompts: prompts.map(p => ({ id: p.id, text: p.text, note: p.note, answers: p.answers.map(({ answer, tier, aliases }) => ({ answer, tier, ...(aliases?.length ? { aliases } : {}) })), near: nearTerms(p, lexicon) })) }));
+
+const CITEY = /\b(table|figure|fig\.) ?\d|et al|\breview\b|\bdbPTM\b|\bannotated\b|\bUniProt\b|\bbrowse\b|\bDSSP\b|\bMedlinePlus\b|(known|reported) by (the end of )?20\d\d/i;
+/** Catches edits that trade a playable question for a provable one. */
+export function overreach(before, after) {
+  const bad = [], norm = a => [a.answer, ...(a.aliases || [])].map(normalize); let had = 0, lost = 0;
+  for (const p of before.prompts) {
+    const q = after.prompts.find(x => x.id === p.id); if (!q) continue; const keys = new Set(q.answers.flatMap(norm)), gone = p.answers.filter(a => !keys.has(normalize(a.answer))).length;
+    had += p.answers.length; lost += gone; if (gone > Math.max(3, p.answers.length * .3)) bad.push(`${p.id} lost ${gone} of ${p.answers.length} answers`);
+    if (CITEY.test(q.text) && !CITEY.test(p.text)) bad.push(`${p.id} now cites a source or date: "${q.text}"`);
+  }
+  if (lost > had * .12) bad.push(`${lost} of ${had} answers removed overall`); return bad;
+}

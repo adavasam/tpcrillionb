@@ -11,25 +11,22 @@ Work resumed after the handoff. Read `README.md` first, then `content/AUTHORING.
 
 ## What is left
 
-1. **Finish 5 banks.** Counts and scopes are in `content/topics.json`. Set `"written": true` and remove
-   `"writing"` in `content/status.json` when one is done.
-   - `food-everyday-chemistry`: 21 of 29 prompts, no hard ones yet
-   - `model-organisms-genetics`: 10 of 29
-   - `nyc-upper-east-side`: not started, 42 needed
-   - `lab-life`, `nobel-history`: all prompts present, but stopped before the writer's final self-check
-2. **Run both checks on every bank** that lacks them (see `content/status.json`). Claude agents do this now; the
-   owner asked to stop using ChatGPT/Codex. Every check must pass `node tools/guard.mjs <topic> --base <copy from before>`.
-3. **Recheck a random 10% of prompts** with fresh reviewers. Redo any topic with more than 2% wrong answers.
-4. **Build 182 days and publish.** Keep the 28 beta days exactly as they are; `tools/schedule.mjs` reshuffles
-   every day, so it first needs an option to keep existing days and append. Then drop `--beta` and the
-   beta notes in `README.md`. Each bank's `content/review/<topic>-weakest.json` names the prompts to leave out
-   first; add them to `content/skip.json`.
+The owner found the first beta too specific and hard, so the plan changed on December 15:
+
+1. **Beta, 28 days:** broad prompts only, from the 18 checked topics plus new TPCB and New York prompts. Approved
+   prompts are listed in `content/ready.json`; nothing else can be scheduled.
+2. **Get the owner's reaction** to the new beta before spending effort on the rest.
+3. **Six months:** 182 days need 910 science, 182 New York and 182 campus or lab-life prompts. Sort the other 33
+   banks by the answerable test in `content/AUTHORING.md`, reword or replace, check, then add to `ready.json`.
+4. **Recheck a random 10%** of ready prompts with fresh reviewers. Redo any topic with more than 2% wrong answers.
+5. Build 182 days without `--beta`. `tools/schedule.mjs` reshuffles every day, so do this between beta runs.
 
 ## Decisions by the project owner
 
 - Original gel look, not a copy of Krillion's site. Pixel font, pace and play style are similar on purpose.
 - The day is chosen in the browser at midnight New York time. No scheduled job.
-- Mostly science, about 1 prompt in 10 TPCB-flavored, mixed difficulty each day. Solo play, nothing stored.
+- Broad questions students can answer; no specialist ones. Five science prompts a day, one New York, one TPCB,
+  campus or lab life. New York should feel current, not historic. Solo play, nothing stored.
 - No ChatGPT or Codex. Claude Opus writes, Claude Sonnet checks, so different models still write and check.
 
 ## Things learned the hard way

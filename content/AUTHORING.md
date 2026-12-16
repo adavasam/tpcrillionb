@@ -1,12 +1,30 @@
 # Writing questions for TPCrillionB
 
-Players are chemical biology PhD students. They see a prompt, have 25 seconds, and type one answer.
-Any answer in the list scores. Rarer answers score more. A correct answer that is missing from the
-list gets rejected, which is the worst thing this game can do to an expert, so lists must be complete.
+Players are chemical biology PhD students, many in their first year. They see a prompt, have 25 seconds,
+and type one answer. Any answer in the list scores. Rarer answers score more. A correct answer that is
+missing from the list gets rejected, which is the worst thing this game can do, so lists must be complete.
+
+## The answerable test comes first
+
+**Broad question, deep list.** The prompt is easy; the challenge is thinking of an answer nobody else will.
+Before anything else, ask: *could a first-year student from any lab type three accepted answers in 25 seconds,
+without looking anything up?* If not, broaden the prompt or throw it out.
+
+| Too narrow | Broad enough |
+|---|---|
+| Name a BCR-ABL kinase-domain mutation linked to resistance to imatinib | Name a type of cancer that can be treated with a kinase inhibitor |
+| Name a human Rab GTPase | Name something that gets moved around inside a cell |
+| Name a software package listed on TPCB's organic chemistry page | Name a program scientists use to draw molecules or make figures |
+| Name a Manhattan hospital that has closed | Name a hospital in Manhattan |
+
+Throw out or broaden: lists only a database or web page can settle (UniProt, OMIM, KEGG, CATH, "listed on..."),
+gene-family roll calls, mutation codes, residue numbers, PAM or recognition sequences, drug-approval fine print,
+and anything only one lab in ten would know.
 
 ## A good prompt
 
-- Starts with `Name ` and has no period at the end. 130 characters at most, readable in 3 seconds.
+- Starts with `Name ` and has no period at the end. 90 characters at most, readable in one glance.
+- Sounds like something you would ask a friend. At most one short parenthetical, and none is better.
 - Has a **closed, checkable answer set**. "Name an amino acid with a side chain that is charged at
   pH 7" works. "Name a useful protein" does not: nobody can list every answer.
 - If the natural set is open or huge, narrow it until you can list everything a student might type
@@ -14,9 +32,9 @@ list gets rejected, which is the worst thing this game can do to an expert, so l
 - Has at least 8 answers, and all five tiers are used.
 - Can be answered from memory. Never ask for "an item in Table 1 of" a paper or "listed in" a database;
   sources go in `sources`. A broad set with a long, checked list beats a tiny provable one.
-- Is unambiguous. State the convention when it matters ("one of the 20 standard amino acids",
-  "human", "FDA-approved by the end of 2025").
-- Any set that grows over time carries a cutoff date, no later than the end of 2025.
+- Is clear without legal wording. Settle doubtful edges by accepting them, not by adding fine print.
+- If a set grows over time, accept everything that fits today instead of adding a cutoff date to the prompt.
+  Use a date range only when it is the point of the question ("a chemistry Nobel winner from 2015 to 2025").
 - Can be answered by a person in 25 seconds. No mental arithmetic, long letter-hunting or looking
   things up. At most 4 prompts per topic may be pure spelling or letter games.
 - Is fun: mix recall, wordplay (first letters, length, names after people or places), properties,
@@ -25,16 +43,15 @@ list gets rejected, which is the worst thing this game can do to an expert, so l
 
 ## Accuracy
 
-- Every answer must be right under a strict reading of the prompt. If experts would argue, reword
-  the prompt so they would not, or drop the answer.
+- Every answer must be true. Wrong answers come out. If experts would argue about a borderline one, accept it
+  when a reasonable student could defend it; do not add fine print to the prompt to keep it out.
 - Check sets against authoritative sources (IUPAC, UniProt, PubChem, ChEMBL, FDA, RCSB PDB,
   nobelprize.org, NCBI Bookshelf, reviews, textbooks). Put what you actually used in `sources`.
   **Only list a source you opened in this session and saw the fact in**, with its URL. If a set is
   plain textbook knowledge and you opened nothing, write "General knowledge: <what and where taught>"
   instead of naming a book or page you did not read.
-- Open-ended sets are the main way to get this wrong. If borderline members would start an argument
-  ("made from tyrosine", "a derivative of"), add a limit that settles it: direct product of one
-  enzyme, listed in a named database, one of the N members of a defined family.
+- Open-ended sets are where correct answers get rejected. Make the list longer, not the prompt narrower. If the
+  set is too big to list, pick a different everyday angle on the same subject.
 - The `note` is one true, interesting sentence shown after the round. Check it as hard as an answer.
   It must not name an answer in a way that depends on the player's choice.
 - If you cannot confirm something, leave it out.
@@ -73,8 +90,21 @@ Real terms a player might type that are close in spelling to an accepted answer 
 
 ## Difficulty
 
-`easy`: any incoming student. `medium`: after first-year courses. `hard`: specialist, but a curious
-fifth-year can still name one thing. Even hard prompts need a `well` answer most players can reach.
+There are two levels. Each day has four `easy` prompts, then three `medium` ones.
+
+`easy`: a smart friend outside science, or anyone who took college biology and chemistry, can name several.
+`medium`: any first-year student in the program can name several.
+
+There is no `hard` level for new prompts. Prompts still marked `hard` in the banks are retired drafts.
+
+## TPCB and New York prompts
+
+Each day has one New York prompt and one about TPCB, campus or lab life.
+
+- **New York:** no science angle needed. Mix food, subway, neighborhoods, movies, TV, music, sports, shops and
+  things newcomers notice. Keep history light: at least half should be about the city since about 2000, and
+  several about the last five years. Check recent facts on the web. Prefer sets that will still be right in 2027.
+- **TPCB and campus:** ask what students know from living it, never what a web page lists.
 
 ## People
 
@@ -100,3 +130,6 @@ about or guess anything personal. Do not name students or staff.
 draw on the same answer set, so the scheduler can keep them weeks apart.
 
 Check a file with `node tools/check-bank.mjs content/banks/<topic>.json`. It must report 0 errors.
+
+Only prompts listed in `content/ready.json` can be scheduled. Add an id there once its prompt passes the
+answerable test, the accuracy check and the missing-answer check.

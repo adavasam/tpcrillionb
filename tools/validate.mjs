@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { loadBanks, checkBank, readJson } from './lib.mjs';
 import { decodeDay, normalize, matchAnswer, keysOf } from '../site/js/rules.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url)), errors = [], fail = m => errors.push(m);
-const banks = loadBanks(root + 'content/banks'), scheduled = new Set(readJson(root + 'content/schedule.json').flat());
+const banks = loadBanks(root + 'content/banks'), scheduled = new Set(readJson(root + 'content/schedule.json').flat()), ready = new Set(readJson(root + 'content/ready.json').ids);
 // Banks that are still drafts may have problems; anything on the schedule may not.
 let drafts = 0; for (const b of banks) { const e = checkBank(b).errors; if (b.prompts.some(p => scheduled.has(p.id))) errors.push(...e); else if (e.length) drafts++; }
 const byId = new Map(banks.flatMap(b => b.prompts.map(p => [p.id, p])));
@@ -16,9 +16,11 @@ const ids = new Map(), texts = new Map(), lastFamily = new Map(); let answers = 
 for (let d = 1; d <= config.days; d++) {
   const path = `${root}site/data/days/${String(d).padStart(3, '0')}.json`; if (!existsSync(path)) { fail(`missing day ${d}`); continue; }
   const { prompts } = decodeDay(readJson(path)); if (prompts.length !== 7) fail(`day ${d} has ${prompts.length} prompts`);
-  const mix = prompts.map(p => byId.get(p.id)?.difficulty[0]).join(''); if (mix !== 'eemmmhh') fail(`day ${d} difficulty order is ${mix}`);
+  const mix = prompts.map(p => byId.get(p.id)?.difficulty[0]).join(''); if (mix !== 'eeeemmm') fail(`day ${d} difficulty order is ${mix}`);
+  const local = s => prompts.filter(p => s.some(t => p.id.startsWith(t))).length; if (local(['nyc-upper-east-side']) !== 1 || local(['tpcb-tri-i', 'lab-life']) !== 1) fail(`day ${d} needs one New York and one campus prompt`);
   for (const p of prompts) {
     const src = byId.get(p.id); if (!src) { fail(`day ${d}: ${p.id} is not in the banks`); continue; }
+    if (!ready.has(p.id)) fail(`day ${d}: ${p.id} is not in content/ready.json`); if (p.text.length > 90) fail(`${p.id} is ${p.text.length} characters, too long to read at a glance (limit 90)`);
     if (src.text !== p.text || src.answers.length !== p.answers.length) fail(`day ${d}: ${p.id} is out of date, run tools/schedule.mjs`);
     if (ids.has(p.id)) fail(`${p.id} is used on days ${ids.get(p.id)} and ${d}`); ids.set(p.id, d);
     const t = normalize(p.text); if (texts.has(t)) fail(`days ${texts.get(t)} and ${d} share a prompt`); texts.set(t, d);

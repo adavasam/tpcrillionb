@@ -1,0 +1,8290 @@
+{
+ "topic": "model-organisms-genetics",
+ "prompts": [
+  {
+   "id": "model-organisms-genetics-01",
+   "text": "Name a human cell line that labs grow, whether it came from a tumor, a healthy tissue or an embryo",
+   "difficulty": "easy",
+   "family": "cell-lines",
+   "note": "HeLa cells, taken from Henrietta Lacks in 1951, were the first human cells to keep growing in the lab without end.",
+   "sources": [
+    "Cellosaurus, https://www.cellosaurus.org/ (species of each line checked through its search API)",
+    "Wikipedia, Immortalised cell line, https://en.wikipedia.org/wiki/Immortalised_cell_line",
+    "Wikipedia, NCI-60, https://en.wikipedia.org/wiki/NCI-60"
+   ],
+   "answers": [
+    {
+     "answer": "HeLa",
+     "tier": "well",
+     "aliases": [
+      "HeLa cells"
+     ]
+    },
+    {
+     "answer": "HEK293",
+     "tier": "well",
+     "aliases": [
+      "HEK",
+      "293",
+      "human embryonic kidney",
+      "human embryonic kidney 293",
+      "HEK293 cells",
+      "HEK cells",
+      "293 cells",
+      "human embryonic kidney cells",
+      "human embryonic kidney 293 cells"
+     ]
+    },
+    {
+     "answer": "HEK293T",
+     "tier": "high",
+     "aliases": [
+      "293T",
+      "HEK293T cells",
+      "293T cells"
+     ]
+    },
+    {
+     "answer": "Jurkat",
+     "tier": "high",
+     "aliases": [
+      "Jurkat E6-1",
+      "Jurkat T",
+      "Jurkat cells",
+      "Jurkat E6-1 cells",
+      "Jurkat T cells"
+     ]
+    },
+    {
+     "answer": "A549",
+     "tier": "high",
+     "aliases": [
+      "A549 cells"
+     ]
+    },
+    {
+     "answer": "MCF-7",
+     "tier": "high",
+     "aliases": [
+      "MCF-7 cells"
+     ]
+    },
+    {
+     "answer": "HepG2",
+     "tier": "high",
+     "aliases": [
+      "HepG2 cells"
+     ]
+    },
+    {
+     "answer": "U2OS",
+     "tier": "high",
+     "aliases": [
+      "U2OS cells"
+     ]
+    },
+    {
+     "answer": "K562",
+     "tier": "high",
+     "aliases": [
+      "K562 cells"
+     ]
+    },
+    {
+     "answer": "HCT116",
+     "tier": "high",
+     "aliases": [
+      "HCT116 cells"
+     ]
+    },
+    {
+     "answer": "THP-1",
+     "tier": "mid",
+     "aliases": [
+      "THP-1 cells"
+     ]
+    },
+    {
+     "answer": "MDA-MB-231",
+     "tier": "mid",
+     "aliases": [
+      "MB231",
+      "MDA231",
+      "231",
+      "MDA-MB-231 cells",
+      "MB231 cells",
+      "MDA231 cells",
+      "231 cells"
+     ]
+    },
+    {
+     "answer": "MCF10A",
+     "tier": "mid",
+     "aliases": [
+      "MCF10A cells"
+     ]
+    },
+    {
+     "answer": "PC-3",
+     "tier": "mid",
+     "aliases": [
+      "PC-3 cells"
+     ]
+    },
+    {
+     "answer": "LNCaP",
+     "tier": "mid",
+     "aliases": [
+      "LNCaP cells"
+     ]
+    },
+    {
+     "answer": "Caco-2",
+     "tier": "mid",
+     "aliases": [
+      "Caco-2 cells"
+     ]
+    },
+    {
+     "answer": "SH-SY5Y",
+     "tier": "mid",
+     "aliases": [
+      "SH-SY5Y cells"
+     ]
+    },
+    {
+     "answer": "RPE-1",
+     "tier": "mid",
+     "aliases": [
+      "hTERT RPE-1",
+      "RPE",
+      "RPE-1 cells",
+      "hTERT RPE-1 cells",
+      "RPE cells"
+     ]
+    },
+    {
+     "answer": "HAP1",
+     "tier": "mid",
+     "aliases": [
+      "HAP1 cells"
+     ]
+    },
+    {
+     "answer": "HL-60",
+     "tier": "mid",
+     "aliases": [
+      "HL-60 cells"
+     ]
+    },
+    {
+     "answer": "U937",
+     "tier": "mid",
+     "aliases": [
+      "U937 cells"
+     ]
+    },
+    {
+     "answer": "HT-29",
+     "tier": "mid",
+     "aliases": [
+      "HT-29 cells"
+     ]
+    },
+    {
+     "answer": "SW480",
+     "tier": "mid",
+     "aliases": [
+      "SW480 cells"
+     ]
+    },
+    {
+     "answer": "HT-1080",
+     "tier": "mid",
+     "aliases": [
+      "HT-1080 cells"
+     ]
+    },
+    {
+     "answer": "A431",
+     "tier": "mid",
+     "aliases": [
+      "A431 cells"
+     ]
+    },
+    {
+     "answer": "SK-BR-3",
+     "tier": "mid",
+     "aliases": [
+      "SK-BR-3 cells"
+     ]
+    },
+    {
+     "answer": "H1299",
+     "tier": "mid",
+     "aliases": [
+      "NCI-H1299",
+      "H1299 cells",
+      "NCI-H1299 cells"
+     ]
+    },
+    {
+     "answer": "WI-38",
+     "tier": "mid",
+     "aliases": [
+      "WI-38 cells"
+     ]
+    },
+    {
+     "answer": "IMR-90",
+     "tier": "mid",
+     "aliases": [
+      "IMR-90 cells"
+     ]
+    },
+    {
+     "answer": "MRC-5",
+     "tier": "mid",
+     "aliases": [
+      "MRC-5 cells"
+     ]
+    },
+    {
+     "answer": "BT-474",
+     "tier": "mid",
+     "aliases": [
+      "BT-474 cells"
+     ]
+    },
+    {
+     "answer": "T47D",
+     "tier": "mid",
+     "aliases": [
+      "T47D cells"
+     ]
+    },
+    {
+     "answer": "DU145",
+     "tier": "mid",
+     "aliases": [
+      "DU145 cells"
+     ]
+    },
+    {
+     "answer": "U87",
+     "tier": "mid",
+     "aliases": [
+      "U87 MG",
+      "U87 cells",
+      "U87 MG cells"
+     ]
+    },
+    {
+     "answer": "Huh-7",
+     "tier": "mid",
+     "aliases": [
+      "Huh-7 cells"
+     ]
+    },
+    {
+     "answer": "Raji",
+     "tier": "mid",
+     "aliases": [
+      "Raji cells"
+     ]
+    },
+    {
+     "answer": "Ramos",
+     "tier": "mid",
+     "aliases": [
+      "Ramos cells"
+     ]
+    },
+    {
+     "answer": "HaCaT",
+     "tier": "mid",
+     "aliases": [
+      "HaCaT cells"
+     ]
+    },
+    {
+     "answer": "Saos-2",
+     "tier": "mid",
+     "aliases": [
+      "Saos-2 cells"
+     ]
+    },
+    {
+     "answer": "A375",
+     "tier": "mid",
+     "aliases": [
+      "A375 cells"
+     ]
+    },
+    {
+     "answer": "Expi293F",
+     "tier": "mid",
+     "aliases": [
+      "Expi293",
+      "Expi293F cells",
+      "Expi293 cells"
+     ]
+    },
+    {
+     "answer": "BJ",
+     "tier": "mid",
+     "aliases": [
+      "BJ fibroblasts",
+      "BJ-5ta",
+      "BJ cells",
+      "BJ fibroblasts cells",
+      "BJ-5ta cells"
+     ]
+    },
+    {
+     "answer": "HEK293F",
+     "tier": "low",
+     "aliases": [
+      "FreeStyle 293-F",
+      "293F",
+      "HEK293F cells",
+      "FreeStyle 293-F cells",
+      "293F cells"
+     ]
+    },
+    {
+     "answer": "HEK293A",
+     "tier": "low",
+     "aliases": [
+      "293A",
+      "HEK293A cells",
+      "293A cells"
+     ]
+    },
+    {
+     "answer": "Lenti-X 293T",
+     "tier": "low",
+     "aliases": [
+      "Lenti-X",
+      "Lenti-X 293T cells",
+      "Lenti-X cells"
+     ]
+    },
+    {
+     "answer": "HeLa S3",
+     "tier": "low",
+     "aliases": [
+      "HeLa S3 cells"
+     ]
+    },
+    {
+     "answer": "T-REx-293",
+     "tier": "low",
+     "aliases": [
+      "Flp-In T-REx 293",
+      "HEK293 T-REx",
+      "HEK293 Flp-In T-REx",
+      "T-REx-293 cells",
+      "Flp-In T-REx 293 cells",
+      "HEK293 T-REx cells",
+      "HEK293 Flp-In T-REx cells"
+     ]
+    },
+    {
+     "answer": "SW620",
+     "tier": "low",
+     "aliases": [
+      "SW620 cells"
+     ]
+    },
+    {
+     "answer": "LoVo",
+     "tier": "low",
+     "aliases": [
+      "LoVo cells"
+     ]
+    },
+    {
+     "answer": "DLD-1",
+     "tier": "low",
+     "aliases": [
+      "DLD-1 cells"
+     ]
+    },
+    {
+     "answer": "COLO 205",
+     "tier": "low",
+     "aliases": [
+      "COLO 205 cells"
+     ]
+    },
+    {
+     "answer": "COLO 320",
+     "tier": "low",
+     "aliases": [
+      "COLO 320DM",
+      "COLO 320 cells",
+      "COLO 320DM cells"
+     ]
+    },
+    {
+     "answer": "RKO",
+     "tier": "low",
+     "aliases": [
+      "RKO cells"
+     ]
+    },
+    {
+     "answer": "LS174T",
+     "tier": "low",
+     "aliases": [
+      "LS174T cells"
+     ]
+    },
+    {
+     "answer": "T84",
+     "tier": "low",
+     "aliases": [
+      "T84 cells"
+     ]
+    },
+    {
+     "answer": "H460",
+     "tier": "low",
+     "aliases": [
+      "NCI-H460",
+      "H460 cells",
+      "NCI-H460 cells"
+     ]
+    },
+    {
+     "answer": "H1975",
+     "tier": "low",
+     "aliases": [
+      "NCI-H1975",
+      "H1975 cells",
+      "NCI-H1975 cells"
+     ]
+    },
+    {
+     "answer": "HCC827",
+     "tier": "low",
+     "aliases": [
+      "HCC827 cells"
+     ]
+    },
+    {
+     "answer": "PC-9",
+     "tier": "low",
+     "aliases": [
+      "PC-9 cells"
+     ]
+    },
+    {
+     "answer": "H358",
+     "tier": "low",
+     "aliases": [
+      "NCI-H358",
+      "H358 cells",
+      "NCI-H358 cells"
+     ]
+    },
+    {
+     "answer": "H23",
+     "tier": "low",
+     "aliases": [
+      "NCI-H23",
+      "H23 cells",
+      "NCI-H23 cells"
+     ]
+    },
+    {
+     "answer": "H522",
+     "tier": "low",
+     "aliases": [
+      "NCI-H522",
+      "H522 cells",
+      "NCI-H522 cells"
+     ]
+    },
+    {
+     "answer": "H1650",
+     "tier": "low",
+     "aliases": [
+      "NCI-H1650",
+      "H1650 cells",
+      "NCI-H1650 cells"
+     ]
+    },
+    {
+     "answer": "H3122",
+     "tier": "low",
+     "aliases": [
+      "NCI-H3122",
+      "H3122 cells",
+      "NCI-H3122 cells"
+     ]
+    },
+    {
+     "answer": "H2228",
+     "tier": "low",
+     "aliases": [
+      "NCI-H2228",
+      "H2228 cells",
+      "NCI-H2228 cells"
+     ]
+    },
+    {
+     "answer": "H441",
+     "tier": "low",
+     "aliases": [
+      "NCI-H441",
+      "H441 cells",
+      "NCI-H441 cells"
+     ]
+    },
+    {
+     "answer": "H226",
+     "tier": "low",
+     "aliases": [
+      "NCI-H226",
+      "H226 cells",
+      "NCI-H226 cells"
+     ]
+    },
+    {
+     "answer": "H322M",
+     "tier": "low",
+     "aliases": [
+      "NCI-H322M",
+      "H322M cells",
+      "NCI-H322M cells"
+     ]
+    },
+    {
+     "answer": "H69",
+     "tier": "low",
+     "aliases": [
+      "NCI-H69",
+      "H69 cells",
+      "NCI-H69 cells"
+     ]
+    },
+    {
+     "answer": "H82",
+     "tier": "low",
+     "aliases": [
+      "NCI-H82",
+      "H82 cells",
+      "NCI-H82 cells"
+     ]
+    },
+    {
+     "answer": "H146",
+     "tier": "low",
+     "aliases": [
+      "NCI-H146",
+      "H146 cells",
+      "NCI-H146 cells"
+     ]
+    },
+    {
+     "answer": "H526",
+     "tier": "low",
+     "aliases": [
+      "NCI-H526",
+      "H526 cells",
+      "NCI-H526 cells"
+     ]
+    },
+    {
+     "answer": "EKVX",
+     "tier": "low",
+     "aliases": [
+      "EKVX cells"
+     ]
+    },
+    {
+     "answer": "HOP-62",
+     "tier": "low",
+     "aliases": [
+      "HOP-62 cells"
+     ]
+    },
+    {
+     "answer": "HOP-92",
+     "tier": "low",
+     "aliases": [
+      "HOP-92 cells"
+     ]
+    },
+    {
+     "answer": "Calu-1",
+     "tier": "low",
+     "aliases": [
+      "Calu-1 cells"
+     ]
+    },
+    {
+     "answer": "Calu-3",
+     "tier": "low",
+     "aliases": [
+      "Calu-3 cells"
+     ]
+    },
+    {
+     "answer": "Calu-6",
+     "tier": "low",
+     "aliases": [
+      "Calu-6 cells"
+     ]
+    },
+    {
+     "answer": "BEAS-2B",
+     "tier": "low",
+     "aliases": [
+      "BEAS-2B cells"
+     ]
+    },
+    {
+     "answer": "16HBE",
+     "tier": "low",
+     "aliases": [
+      "16HBE14o-",
+      "16HBE cells",
+      "16HBE14o- cells"
+     ]
+    },
+    {
+     "answer": "MIA PaCa-2",
+     "tier": "low",
+     "aliases": [
+      "MiaPaCa",
+      "MIA PaCa-2 cells",
+      "MiaPaCa cells"
+     ]
+    },
+    {
+     "answer": "PANC-1",
+     "tier": "low",
+     "aliases": [
+      "PANC-1 cells"
+     ]
+    },
+    {
+     "answer": "BxPC-3",
+     "tier": "low",
+     "aliases": [
+      "BxPC-3 cells"
+     ]
+    },
+    {
+     "answer": "AsPC-1",
+     "tier": "low",
+     "aliases": [
+      "AsPC-1 cells"
+     ]
+    },
+    {
+     "answer": "Capan-1",
+     "tier": "low",
+     "aliases": [
+      "Capan-1 cells"
+     ]
+    },
+    {
+     "answer": "Capan-2",
+     "tier": "low",
+     "aliases": [
+      "Capan-2 cells"
+     ]
+    },
+    {
+     "answer": "HPAF-II",
+     "tier": "low",
+     "aliases": [
+      "HPAF-II cells"
+     ]
+    },
+    {
+     "answer": "SK-OV-3",
+     "tier": "low",
+     "aliases": [
+      "SK-OV-3 cells"
+     ]
+    },
+    {
+     "answer": "OVCAR-3",
+     "tier": "low",
+     "aliases": [
+      "OVCAR-3 cells"
+     ]
+    },
+    {
+     "answer": "OVCAR-4",
+     "tier": "low",
+     "aliases": [
+      "OVCAR-4 cells"
+     ]
+    },
+    {
+     "answer": "OVCAR-5",
+     "tier": "low",
+     "aliases": [
+      "OVCAR-5 cells"
+     ]
+    },
+    {
+     "answer": "OVCAR-8",
+     "tier": "low",
+     "aliases": [
+      "OVCAR-8 cells"
+     ]
+    },
+    {
+     "answer": "NCI/ADR-RES",
+     "tier": "low",
+     "aliases": [
+      "NCI/ADR-RES cells"
+     ]
+    },
+    {
+     "answer": "IGROV-1",
+     "tier": "low",
+     "aliases": [
+      "IGROV-1 cells"
+     ]
+    },
+    {
+     "answer": "A2780",
+     "tier": "low",
+     "aliases": [
+      "A2780 cells"
+     ]
+    },
+    {
+     "answer": "Caov-3",
+     "tier": "low",
+     "aliases": [
+      "Caov-3 cells"
+     ]
+    },
+    {
+     "answer": "OV-90",
+     "tier": "low",
+     "aliases": [
+      "OV-90 cells"
+     ]
+    },
+    {
+     "answer": "SiHa",
+     "tier": "low",
+     "aliases": [
+      "SiHa cells"
+     ]
+    },
+    {
+     "answer": "CaSki",
+     "tier": "low",
+     "aliases": [
+      "CaSki cells"
+     ]
+    },
+    {
+     "answer": "C-33 A",
+     "tier": "low",
+     "aliases": [
+      "C-33 A cells"
+     ]
+    },
+    {
+     "answer": "Ishikawa",
+     "tier": "low",
+     "aliases": [
+      "Ishikawa cells"
+     ]
+    },
+    {
+     "answer": "HEC-1-A",
+     "tier": "low",
+     "aliases": [
+      "HEC-1-A cells"
+     ]
+    },
+    {
+     "answer": "Hep 3B",
+     "tier": "low",
+     "aliases": [
+      "Hep 3B cells"
+     ]
+    },
+    {
+     "answer": "Huh-7.5",
+     "tier": "low",
+     "aliases": [
+      "Huh-7.5 cells"
+     ]
+    },
+    {
+     "answer": "SK-HEP-1",
+     "tier": "low",
+     "aliases": [
+      "SK-HEP-1 cells"
+     ]
+    },
+    {
+     "answer": "HepaRG",
+     "tier": "low",
+     "aliases": [
+      "HepaRG cells"
+     ]
+    },
+    {
+     "answer": "PLC/PRF/5",
+     "tier": "low",
+     "aliases": [
+      "Alexander cells",
+      "PLC/PRF/5 cells"
+     ]
+    },
+    {
+     "answer": "SNU-449",
+     "tier": "low",
+     "aliases": [
+      "SNU-449 cells"
+     ]
+    },
+    {
+     "answer": "AGS",
+     "tier": "low",
+     "aliases": [
+      "AGS cells"
+     ]
+    },
+    {
+     "answer": "NCI-N87",
+     "tier": "low",
+     "aliases": [
+      "N87",
+      "NCI-N87 cells",
+      "N87 cells"
+     ]
+    },
+    {
+     "answer": "KATO III",
+     "tier": "low",
+     "aliases": [
+      "KATO III cells"
+     ]
+    },
+    {
+     "answer": "MKN45",
+     "tier": "low",
+     "aliases": [
+      "MKN45 cells"
+     ]
+    },
+    {
+     "answer": "MKN28",
+     "tier": "low",
+     "aliases": [
+      "MKN28 cells"
+     ]
+    },
+    {
+     "answer": "SK-MEL-28",
+     "tier": "low",
+     "aliases": [
+      "SK-MEL-28 cells"
+     ]
+    },
+    {
+     "answer": "SK-MEL-5",
+     "tier": "low",
+     "aliases": [
+      "SK-MEL-5 cells"
+     ]
+    },
+    {
+     "answer": "SK-MEL-2",
+     "tier": "low",
+     "aliases": [
+      "SK-MEL-2 cells"
+     ]
+    },
+    {
+     "answer": "MeWo",
+     "tier": "low",
+     "aliases": [
+      "MeWo cells"
+     ]
+    },
+    {
+     "answer": "UACC-62",
+     "tier": "low",
+     "aliases": [
+      "UACC-62 cells"
+     ]
+    },
+    {
+     "answer": "UACC-257",
+     "tier": "low",
+     "aliases": [
+      "UACC-257 cells"
+     ]
+    },
+    {
+     "answer": "LOX IMVI",
+     "tier": "low",
+     "aliases": [
+      "LOX IMVI cells"
+     ]
+    },
+    {
+     "answer": "M14",
+     "tier": "low",
+     "aliases": [
+      "M14 cells"
+     ]
+    },
+    {
+     "answer": "MALME-3M",
+     "tier": "low",
+     "aliases": [
+      "MALME-3M cells"
+     ]
+    },
+    {
+     "answer": "MDA-MB-435",
+     "tier": "low",
+     "aliases": [
+      "MDA-MB-435S",
+      "MDA-MB-435 cells",
+      "MDA-MB-435S cells"
+     ]
+    },
+    {
+     "answer": "WM266-4",
+     "tier": "low",
+     "aliases": [
+      "WM266-4 cells"
+     ]
+    },
+    {
+     "answer": "COLO 829",
+     "tier": "low",
+     "aliases": [
+      "COLO 829 cells"
+     ]
+    },
+    {
+     "answer": "T98G",
+     "tier": "low",
+     "aliases": [
+      "T98G cells"
+     ]
+    },
+    {
+     "answer": "LN-229",
+     "tier": "low",
+     "aliases": [
+      "LN-229 cells"
+     ]
+    },
+    {
+     "answer": "U251",
+     "tier": "low",
+     "aliases": [
+      "U-251 MG",
+      "U251 cells",
+      "U-251 MG cells"
+     ]
+    },
+    {
+     "answer": "U373",
+     "tier": "low",
+     "aliases": [
+      "U-373 MG",
+      "U373 cells",
+      "U-373 MG cells"
+     ]
+    },
+    {
+     "answer": "U118",
+     "tier": "low",
+     "aliases": [
+      "U-118 MG",
+      "U118 cells",
+      "U-118 MG cells"
+     ]
+    },
+    {
+     "answer": "A172",
+     "tier": "low",
+     "aliases": [
+      "A172 cells"
+     ]
+    },
+    {
+     "answer": "SF-268",
+     "tier": "low",
+     "aliases": [
+      "SF-268 cells"
+     ]
+    },
+    {
+     "answer": "SF-295",
+     "tier": "low",
+     "aliases": [
+      "SF-295 cells"
+     ]
+    },
+    {
+     "answer": "SF-539",
+     "tier": "low",
+     "aliases": [
+      "SF-539 cells"
+     ]
+    },
+    {
+     "answer": "SNB-19",
+     "tier": "low",
+     "aliases": [
+      "SNB-19 cells"
+     ]
+    },
+    {
+     "answer": "SNB-75",
+     "tier": "low",
+     "aliases": [
+      "SNB-75 cells"
+     ]
+    },
+    {
+     "answer": "LN-18",
+     "tier": "low",
+     "aliases": [
+      "LN-18 cells"
+     ]
+    },
+    {
+     "answer": "SK-N-SH",
+     "tier": "low",
+     "aliases": [
+      "SK-N-SH cells"
+     ]
+    },
+    {
+     "answer": "SK-N-BE(2)",
+     "tier": "low",
+     "aliases": [
+      "SK-N-BE",
+      "SK-N-BE(2) cells",
+      "SK-N-BE cells"
+     ]
+    },
+    {
+     "answer": "SK-N-AS",
+     "tier": "low",
+     "aliases": [
+      "SK-N-AS cells"
+     ]
+    },
+    {
+     "answer": "IMR-32",
+     "tier": "low",
+     "aliases": [
+      "IMR-32 cells"
+     ]
+    },
+    {
+     "answer": "Kelly",
+     "tier": "low",
+     "aliases": [
+      "Kelly cells"
+     ]
+    },
+    {
+     "answer": "NB4",
+     "tier": "low",
+     "aliases": [
+      "NB4 cells"
+     ]
+    },
+    {
+     "answer": "MOLT-4",
+     "tier": "low",
+     "aliases": [
+      "MOLT-4 cells"
+     ]
+    },
+    {
+     "answer": "CCRF-CEM",
+     "tier": "low",
+     "aliases": [
+      "CEM",
+      "CCRF-CEM cells",
+      "CEM cells"
+     ]
+    },
+    {
+     "answer": "RPMI-8226",
+     "tier": "low",
+     "aliases": [
+      "RPMI-8226 cells"
+     ]
+    },
+    {
+     "answer": "MM.1S",
+     "tier": "low",
+     "aliases": [
+      "MM.1S cells"
+     ]
+    },
+    {
+     "answer": "KG-1",
+     "tier": "low",
+     "aliases": [
+      "KG-1 cells"
+     ]
+    },
+    {
+     "answer": "U266",
+     "tier": "low",
+     "aliases": [
+      "U266B1",
+      "U266 cells",
+      "U266B1 cells"
+     ]
+    },
+    {
+     "answer": "OPM-2",
+     "tier": "low",
+     "aliases": [
+      "OPM-2 cells"
+     ]
+    },
+    {
+     "answer": "H929",
+     "tier": "low",
+     "aliases": [
+      "NCI-H929",
+      "H929 cells",
+      "NCI-H929 cells"
+     ]
+    },
+    {
+     "answer": "MV4-11",
+     "tier": "low",
+     "aliases": [
+      "MV4",
+      "11",
+      "MV4-11 cells",
+      "MV4 cells",
+      "11 cells"
+     ]
+    },
+    {
+     "answer": "MOLM-13",
+     "tier": "low",
+     "aliases": [
+      "MOLM-13 cells"
+     ]
+    },
+    {
+     "answer": "OCI-AML3",
+     "tier": "low",
+     "aliases": [
+      "OCI-AML3 cells"
+     ]
+    },
+    {
+     "answer": "OCI-AML2",
+     "tier": "low",
+     "aliases": [
+      "OCI-AML2 cells"
+     ]
+    },
+    {
+     "answer": "KBM-7",
+     "tier": "low",
+     "aliases": [
+      "KBM-7 cells"
+     ]
+    },
+    {
+     "answer": "Kasumi-1",
+     "tier": "low",
+     "aliases": [
+      "Kasumi-1 cells"
+     ]
+    },
+    {
+     "answer": "HEL",
+     "tier": "low",
+     "aliases": [
+      "HEL 92.1.7",
+      "HEL cells",
+      "HEL 92.1.7 cells"
+     ]
+    },
+    {
+     "answer": "TF-1",
+     "tier": "low",
+     "aliases": [
+      "TF-1 cells"
+     ]
+    },
+    {
+     "answer": "Daudi",
+     "tier": "low",
+     "aliases": [
+      "Daudi cells"
+     ]
+    },
+    {
+     "answer": "Namalwa",
+     "tier": "low",
+     "aliases": [
+      "Namalwa cells"
+     ]
+    },
+    {
+     "answer": "BJAB",
+     "tier": "low",
+     "aliases": [
+      "BJAB cells"
+     ]
+    },
+    {
+     "answer": "SU-DHL-4",
+     "tier": "low",
+     "aliases": [
+      "SU-DHL-4 cells"
+     ]
+    },
+    {
+     "answer": "SU-DHL-6",
+     "tier": "low",
+     "aliases": [
+      "SU-DHL-6 cells"
+     ]
+    },
+    {
+     "answer": "Karpas 299",
+     "tier": "low",
+     "aliases": [
+      "Karpas 299 cells"
+     ]
+    },
+    {
+     "answer": "786-O",
+     "tier": "low",
+     "aliases": [
+      "786-0",
+      "786-O cells",
+      "786-0 cells"
+     ]
+    },
+    {
+     "answer": "769-P",
+     "tier": "low",
+     "aliases": [
+      "769-P cells"
+     ]
+    },
+    {
+     "answer": "A498",
+     "tier": "low",
+     "aliases": [
+      "A498 cells"
+     ]
+    },
+    {
+     "answer": "ACHN",
+     "tier": "low",
+     "aliases": [
+      "ACHN cells"
+     ]
+    },
+    {
+     "answer": "Caki-1",
+     "tier": "low",
+     "aliases": [
+      "Caki-1 cells"
+     ]
+    },
+    {
+     "answer": "UO-31",
+     "tier": "low",
+     "aliases": [
+      "UO-31 cells"
+     ]
+    },
+    {
+     "answer": "SN12C",
+     "tier": "low",
+     "aliases": [
+      "SN12C cells"
+     ]
+    },
+    {
+     "answer": "TK-10",
+     "tier": "low",
+     "aliases": [
+      "TK-10 cells"
+     ]
+    },
+    {
+     "answer": "RXF 393",
+     "tier": "low",
+     "aliases": [
+      "RXF 393 cells"
+     ]
+    },
+    {
+     "answer": "HK-2",
+     "tier": "low",
+     "aliases": [
+      "HK-2 cells"
+     ]
+    },
+    {
+     "answer": "T24",
+     "tier": "low",
+     "aliases": [
+      "T24 cells"
+     ]
+    },
+    {
+     "answer": "5637",
+     "tier": "low",
+     "aliases": [
+      "5637 cells"
+     ]
+    },
+    {
+     "answer": "RT4",
+     "tier": "low",
+     "aliases": [
+      "RT4 cells"
+     ]
+    },
+    {
+     "answer": "J82",
+     "tier": "low",
+     "aliases": [
+      "J82 cells"
+     ]
+    },
+    {
+     "answer": "UM-UC-3",
+     "tier": "low",
+     "aliases": [
+      "UM-UC-3 cells"
+     ]
+    },
+    {
+     "answer": "VCaP",
+     "tier": "low",
+     "aliases": [
+      "VCaP cells"
+     ]
+    },
+    {
+     "answer": "22Rv1",
+     "tier": "low",
+     "aliases": [
+      "22Rv1 cells"
+     ]
+    },
+    {
+     "answer": "C4-2",
+     "tier": "low",
+     "aliases": [
+      "C4-2 cells"
+     ]
+    },
+    {
+     "answer": "RWPE-1",
+     "tier": "low",
+     "aliases": [
+      "RWPE-1 cells"
+     ]
+    },
+    {
+     "answer": "MDA-MB-468",
+     "tier": "low",
+     "aliases": [
+      "MB468",
+      "468",
+      "MDA-MB-468 cells",
+      "MB468 cells",
+      "468 cells"
+     ]
+    },
+    {
+     "answer": "MDA-MB-453",
+     "tier": "low",
+     "aliases": [
+      "MDA-MB-453 cells"
+     ]
+    },
+    {
+     "answer": "MDA-MB-436",
+     "tier": "low",
+     "aliases": [
+      "MDA-MB-436 cells"
+     ]
+    },
+    {
+     "answer": "MDA-MB-361",
+     "tier": "low",
+     "aliases": [
+      "MDA-MB-361 cells"
+     ]
+    },
+    {
+     "answer": "HCC1937",
+     "tier": "low",
+     "aliases": [
+      "HCC1937 cells"
+     ]
+    },
+    {
+     "answer": "HCC1954",
+     "tier": "low",
+     "aliases": [
+      "HCC1954 cells"
+     ]
+    },
+    {
+     "answer": "HCC1806",
+     "tier": "low",
+     "aliases": [
+      "HCC1806 cells"
+     ]
+    },
+    {
+     "answer": "HCC38",
+     "tier": "low",
+     "aliases": [
+      "HCC38 cells"
+     ]
+    },
+    {
+     "answer": "HCC70",
+     "tier": "low",
+     "aliases": [
+      "HCC70 cells"
+     ]
+    },
+    {
+     "answer": "HCC1143",
+     "tier": "low",
+     "aliases": [
+      "HCC1143 cells"
+     ]
+    },
+    {
+     "answer": "ZR-75-1",
+     "tier": "low",
+     "aliases": [
+      "ZR-75-1 cells"
+     ]
+    },
+    {
+     "answer": "BT-549",
+     "tier": "low",
+     "aliases": [
+      "BT-549 cells"
+     ]
+    },
+    {
+     "answer": "BT-20",
+     "tier": "low",
+     "aliases": [
+      "BT-20 cells"
+     ]
+    },
+    {
+     "answer": "Hs 578T",
+     "tier": "low",
+     "aliases": [
+      "Hs 578T cells"
+     ]
+    },
+    {
+     "answer": "CAL-51",
+     "tier": "low",
+     "aliases": [
+      "CAL-51 cells"
+     ]
+    },
+    {
+     "answer": "SUM149",
+     "tier": "low",
+     "aliases": [
+      "SUM149PT",
+      "SUM149 cells",
+      "SUM149PT cells"
+     ]
+    },
+    {
+     "answer": "SUM159",
+     "tier": "low",
+     "aliases": [
+      "SUM159PT",
+      "SUM159 cells",
+      "SUM159PT cells"
+     ]
+    },
+    {
+     "answer": "HMLE",
+     "tier": "low",
+     "aliases": [
+      "HMLER",
+      "HMLE cells",
+      "HMLER cells"
+     ]
+    },
+    {
+     "answer": "MG-63",
+     "tier": "low",
+     "aliases": [
+      "MG-63 cells"
+     ]
+    },
+    {
+     "answer": "143B",
+     "tier": "low",
+     "aliases": [
+      "143B TK-",
+      "143B cells",
+      "143B TK- cells"
+     ]
+    },
+    {
+     "answer": "SJSA-1",
+     "tier": "low",
+     "aliases": [
+      "SJSA-1 cells"
+     ]
+    },
+    {
+     "answer": "A-673",
+     "tier": "low",
+     "aliases": [
+      "A-673 cells"
+     ]
+    },
+    {
+     "answer": "RD",
+     "tier": "low",
+     "aliases": [
+      "RD rhabdomyosarcoma",
+      "RD cells",
+      "RD rhabdomyosarcoma cells"
+     ]
+    },
+    {
+     "answer": "RH-30",
+     "tier": "low",
+     "aliases": [
+      "SJCRH30",
+      "RH-30 cells",
+      "SJCRH30 cells"
+     ]
+    },
+    {
+     "answer": "TC-71",
+     "tier": "low",
+     "aliases": [
+      "TC-71 cells"
+     ]
+    },
+    {
+     "answer": "FaDu",
+     "tier": "low",
+     "aliases": [
+      "FaDu cells"
+     ]
+    },
+    {
+     "answer": "CAL 27",
+     "tier": "low",
+     "aliases": [
+      "CAL 27 cells"
+     ]
+    },
+    {
+     "answer": "SCC-25",
+     "tier": "low",
+     "aliases": [
+      "SCC-25 cells"
+     ]
+    },
+    {
+     "answer": "SCC-9",
+     "tier": "low",
+     "aliases": [
+      "SCC-9 cells"
+     ]
+    },
+    {
+     "answer": "HEp-2",
+     "tier": "low",
+     "aliases": [
+      "HEp-2 cells"
+     ]
+    },
+    {
+     "answer": "KB",
+     "tier": "low",
+     "aliases": [
+      "KB cells"
+     ]
+    },
+    {
+     "answer": "JEG-3",
+     "tier": "low",
+     "aliases": [
+      "JEG-3 cells"
+     ]
+    },
+    {
+     "answer": "JAR",
+     "tier": "low",
+     "aliases": [
+      "JAR cells"
+     ]
+    },
+    {
+     "answer": "BeWo",
+     "tier": "low",
+     "aliases": [
+      "BeWo cells"
+     ]
+    },
+    {
+     "answer": "NTERA-2",
+     "tier": "low",
+     "aliases": [
+      "NT2",
+      "NTERA2/D1",
+      "NT2/D1",
+      "NTERA-2 cells",
+      "NT2 cells",
+      "NTERA2/D1 cells",
+      "NT2/D1 cells"
+     ]
+    },
+    {
+     "answer": "H1 hESC",
+     "tier": "low",
+     "aliases": [
+      "H1",
+      "WA01",
+      "H1 ES",
+      "H1 embryonic stem",
+      "H1 hESC cells",
+      "H1 cells",
+      "WA01 cells",
+      "H1 ES cells",
+      "H1 embryonic stem cells"
+     ]
+    },
+    {
+     "answer": "H9",
+     "tier": "low",
+     "aliases": [
+      "WA09",
+      "H9 hESC",
+      "H9 ES",
+      "H9 embryonic stem",
+      "H9 cells",
+      "WA09 cells",
+      "H9 hESC cells",
+      "H9 ES cells",
+      "H9 embryonic stem cells"
+     ]
+    },
+    {
+     "answer": "HUES8",
+     "tier": "low",
+     "aliases": [
+      "HUES8 cells"
+     ]
+    },
+    {
+     "answer": "WTC-11",
+     "tier": "low",
+     "aliases": [
+      "WTC-11 cells"
+     ]
+    },
+    {
+     "answer": "GM12878",
+     "tier": "low",
+     "aliases": [
+      "GM12878 cells"
+     ]
+    },
+    {
+     "answer": "HUVEC",
+     "tier": "low",
+     "aliases": [
+      "HUV-EC-C",
+      "human umbilical vein endothelial",
+      "HUVEC cells",
+      "HUV-EC-C cells",
+      "human umbilical vein endothelial cells"
+     ]
+    },
+    {
+     "answer": "HMEC-1",
+     "tier": "low",
+     "aliases": [
+      "HMEC-1 cells"
+     ]
+    },
+    {
+     "answer": "HFF-1",
+     "tier": "low",
+     "aliases": [
+      "HFF",
+      "human foreskin fibroblast",
+      "HFF-1 cells",
+      "HFF cells",
+      "human foreskin fibroblast cells"
+     ]
+    },
+    {
+     "answer": "ARPE-19",
+     "tier": "low",
+     "aliases": [
+      "ARPE-19 cells"
+     ]
+    },
+    {
+     "answer": "Y79",
+     "tier": "low",
+     "aliases": [
+      "Y79 cells"
+     ]
+    },
+    {
+     "answer": "H295R",
+     "tier": "low",
+     "aliases": [
+      "NCI-H295R",
+      "H295",
+      "H295R cells",
+      "NCI-H295R cells",
+      "H295 cells"
+     ]
+    },
+    {
+     "answer": "SW13",
+     "tier": "low",
+     "aliases": [
+      "SW13 cells"
+     ]
+    },
+    {
+     "answer": "TT",
+     "tier": "low",
+     "aliases": [
+      "TT cells"
+     ]
+    },
+    {
+     "answer": "ME-180",
+     "tier": "low",
+     "aliases": [
+      "ME-180 cells"
+     ]
+    },
+    {
+     "answer": "NK-92",
+     "tier": "low",
+     "aliases": [
+      "NK-92 cells"
+     ]
+    },
+    {
+     "answer": "HuT 78",
+     "tier": "low",
+     "aliases": [
+      "HuT 78 cells"
+     ]
+    },
+    {
+     "answer": "SUP-T1",
+     "tier": "low",
+     "aliases": [
+      "SUP-T1 cells"
+     ]
+    },
+    {
+     "answer": "MT-4",
+     "tier": "low",
+     "aliases": [
+      "MT-4 cells"
+     ]
+    },
+    {
+     "answer": "IM-9",
+     "tier": "low",
+     "aliases": [
+      "IM-9 cells"
+     ]
+    },
+    {
+     "answer": "hTERT-HME1",
+     "tier": "low",
+     "aliases": [
+      "HME1",
+      "hTERT-HME1 cells",
+      "HME1 cells"
+     ]
+    },
+    {
+     "answer": "hCMEC/D3",
+     "tier": "low",
+     "aliases": [
+      "hCMEC/D3 cells"
+     ]
+    },
+    {
+     "answer": "HMC3",
+     "tier": "low",
+     "aliases": [
+      "HMC3 cells"
+     ]
+    },
+    {
+     "answer": "ReNcell VM",
+     "tier": "low",
+     "aliases": [
+      "ReNcell",
+      "ReNcell VM cells",
+      "ReNcell cells"
+     ]
+    },
+    {
+     "answer": "LUHMES",
+     "tier": "off",
+     "aliases": [
+      "LUHMES cells"
+     ]
+    },
+    {
+     "answer": "PER.C6",
+     "tier": "off",
+     "aliases": [
+      "PER.C6 cells"
+     ]
+    },
+    {
+     "answer": "KOLF2.1J",
+     "tier": "off",
+     "aliases": [
+      "KOLF2",
+      "KOLF2.1J cells",
+      "KOLF2 cells"
+     ]
+    },
+    {
+     "answer": "Kuramochi",
+     "tier": "off",
+     "aliases": [
+      "Kuramochi cells"
+     ]
+    },
+    {
+     "answer": "HTR-8/SVneo",
+     "tier": "off",
+     "aliases": [
+      "HTR-8",
+      "HTR-8/SVneo cells",
+      "HTR-8 cells"
+     ]
+    },
+    {
+     "answer": "WERI-Rb-1",
+     "tier": "off",
+     "aliases": [
+      "WERI-Rb-1 cells"
+     ]
+    },
+    {
+     "answer": "LAD2",
+     "tier": "off",
+     "aliases": [
+      "LAD2 cells"
+     ]
+    },
+    {
+     "answer": "EA.hy926",
+     "tier": "off",
+     "aliases": [
+      "EA.hy926 cells"
+     ]
+    },
+    {
+     "answer": "Detroit 562",
+     "tier": "off",
+     "aliases": [
+      "Detroit 562 cells"
+     ]
+    },
+    {
+     "answer": "H4",
+     "tier": "off",
+     "aliases": [
+      "H4 neuroglioma",
+      "H4 cells",
+      "H4 neuroglioma cells"
+     ]
+    },
+    {
+     "answer": "SK-ES-1",
+     "tier": "off",
+     "aliases": [
+      "SK-ES-1 cells"
+     ]
+    },
+    {
+     "answer": "BON-1",
+     "tier": "off",
+     "aliases": [
+      "BON-1 cells"
+     ]
+    },
+    {
+     "answer": "HMC-1",
+     "tier": "off",
+     "aliases": [
+      "HMC-1 cells"
+     ]
+    },
+    {
+     "answer": "KU812",
+     "tier": "off",
+     "aliases": [
+      "KU812 cells"
+     ]
+    },
+    {
+     "answer": "LAMA-84",
+     "tier": "off",
+     "aliases": [
+      "LAMA-84 cells"
+     ]
+    }
+   ],
+   "reject": [
+    "Vero",
+    "CHO",
+    "COS-7",
+    "NIH 3T3",
+    "MDCK",
+    "BHK",
+    "RAW 264.7",
+    "PC-12",
+    "HEPA1-6",
+    "S2",
+    "Sf9"
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-02",
+   "text": "Name an animal, not a human, that scientists use as a model organism in research",
+   "difficulty": "easy",
+   "family": "model-animals",
+   "note": "The fruit fly and the house mouse both joined the genetics lab in the early 1900s and never left.",
+   "sources": [
+    "Wikipedia, Model organism, https://en.wikipedia.org/wiki/Model_organism",
+    "Wikipedia, List of model organisms, https://en.wikipedia.org/wiki/List_of_model_organisms"
+   ],
+   "answers": [
+    {
+     "answer": "Mouse",
+     "tier": "well",
+     "aliases": [
+      "mice",
+      "Mus musculus",
+      "house mouse",
+      "lab mouse",
+      "laboratory mouse"
+     ]
+    },
+    {
+     "answer": "Fruit fly",
+     "tier": "well",
+     "aliases": [
+      "Drosophila",
+      "Drosophila melanogaster",
+      "fly",
+      "flies",
+      "fruit flies",
+      "D. melanogaster"
+     ]
+    },
+    {
+     "answer": "Zebrafish",
+     "tier": "well",
+     "aliases": [
+      "Danio rerio",
+      "D. rerio",
+      "zebra danio"
+     ]
+    },
+    {
+     "answer": "C. elegans",
+     "tier": "high",
+     "aliases": [
+      "Caenorhabditis elegans",
+      "worm",
+      "nematode",
+      "roundworm",
+      "nematode worm",
+      "worms"
+     ]
+    },
+    {
+     "answer": "Rat",
+     "tier": "high",
+     "aliases": [
+      "rats",
+      "Rattus norvegicus",
+      "brown rat",
+      "Norway rat",
+      "lab rat"
+     ]
+    },
+    {
+     "answer": "African clawed frog",
+     "tier": "high",
+     "aliases": [
+      "Xenopus",
+      "Xenopus laevis",
+      "X. laevis",
+      "frog",
+      "frogs",
+      "clawed frog"
+     ]
+    },
+    {
+     "answer": "Rhesus macaque",
+     "tier": "high",
+     "aliases": [
+      "rhesus monkey",
+      "Macaca mulatta",
+      "macaque",
+      "monkey",
+      "monkeys"
+     ]
+    },
+    {
+     "answer": "Western clawed frog",
+     "tier": "mid",
+     "aliases": [
+      "Xenopus tropicalis",
+      "X. tropicalis"
+     ]
+    },
+    {
+     "answer": "Chicken",
+     "tier": "mid",
+     "aliases": [
+      "chick",
+      "Gallus gallus",
+      "chick embryo",
+      "hen"
+     ]
+    },
+    {
+     "answer": "Rabbit",
+     "tier": "mid",
+     "aliases": [
+      "rabbits",
+      "Oryctolagus cuniculus",
+      "New Zealand White rabbit"
+     ]
+    },
+    {
+     "answer": "Guinea pig",
+     "tier": "mid",
+     "aliases": [
+      "guinea pigs",
+      "Cavia porcellus"
+     ]
+    },
+    {
+     "answer": "Dog",
+     "tier": "mid",
+     "aliases": [
+      "dogs",
+      "beagle",
+      "Canis familiaris",
+      "Canis lupus familiaris"
+     ]
+    },
+    {
+     "answer": "Pig",
+     "tier": "mid",
+     "aliases": [
+      "pigs",
+      "Sus scrofa",
+      "minipig",
+      "miniature pig",
+      "swine"
+     ]
+    },
+    {
+     "answer": "Syrian hamster",
+     "tier": "mid",
+     "aliases": [
+      "hamster",
+      "golden hamster",
+      "Mesocricetus auratus"
+     ]
+    },
+    {
+     "answer": "Planarian",
+     "tier": "mid",
+     "aliases": [
+      "planaria",
+      "flatworm",
+      "Schmidtea mediterranea",
+      "planarian flatworm",
+      "Dugesia"
+     ]
+    },
+    {
+     "answer": "Axolotl",
+     "tier": "mid",
+     "aliases": [
+      "Ambystoma mexicanum",
+      "Mexican axolotl",
+      "Mexican salamander"
+     ]
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "mid",
+     "aliases": [
+      "sea urchins",
+      "Strongylocentrotus purpuratus",
+      "purple sea urchin",
+      "Arbacia punctulata",
+      "green sea urchin",
+      "Lytechinus variegatus"
+     ]
+    },
+    {
+     "answer": "Naked mole-rat",
+     "tier": "low",
+     "aliases": [
+      "Heterocephalus glaber",
+      "mole rat"
+     ]
+    },
+    {
+     "answer": "Chinese hamster",
+     "tier": "low",
+     "aliases": [
+      "Cricetulus griseus"
+     ]
+    },
+    {
+     "answer": "Ferret",
+     "tier": "low",
+     "aliases": [
+      "ferrets",
+      "Mustela furo",
+      "Mustela putorius furo"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "low",
+     "aliases": [
+      "cats",
+      "Felis catus"
+     ]
+    },
+    {
+     "answer": "Sheep",
+     "tier": "low",
+     "aliases": [
+      "Ovis aries"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "low",
+     "aliases": [
+      "cattle",
+      "Bos taurus",
+      "calf"
+     ]
+    },
+    {
+     "answer": "Goat",
+     "tier": "low",
+     "aliases": [
+      "goats",
+      "Capra hircus"
+     ]
+    },
+    {
+     "answer": "Marmoset",
+     "tier": "low",
+     "aliases": [
+      "common marmoset",
+      "Callithrix jacchus"
+     ]
+    },
+    {
+     "answer": "Crab-eating macaque",
+     "tier": "low",
+     "aliases": [
+      "cynomolgus monkey",
+      "cynomolgus macaque",
+      "long-tailed macaque",
+      "Macaca fascicularis",
+      "cynomolgus",
+      "cyno"
+     ]
+    },
+    {
+     "answer": "Baboon",
+     "tier": "low",
+     "aliases": [
+      "Papio",
+      "Papio anubis"
+     ]
+    },
+    {
+     "answer": "Chimpanzee",
+     "tier": "low",
+     "aliases": [
+      "chimp",
+      "Pan troglodytes"
+     ]
+    },
+    {
+     "answer": "African green monkey",
+     "tier": "low",
+     "aliases": [
+      "vervet",
+      "vervet monkey",
+      "Chlorocebus",
+      "Chlorocebus sabaeus"
+     ]
+    },
+    {
+     "answer": "Squirrel monkey",
+     "tier": "low",
+     "aliases": [
+      "Saimiri",
+      "Saimiri sciureus"
+     ]
+    },
+    {
+     "answer": "Mouse lemur",
+     "tier": "low",
+     "aliases": [
+      "gray mouse lemur",
+      "grey mouse lemur",
+      "Microcebus murinus"
+     ]
+    },
+    {
+     "answer": "Tree shrew",
+     "tier": "low",
+     "aliases": [
+      "Tupaia",
+      "Tupaia belangeri"
+     ]
+    },
+    {
+     "answer": "Gerbil",
+     "tier": "low",
+     "aliases": [
+      "Mongolian gerbil",
+      "Meriones unguiculatus"
+     ]
+    },
+    {
+     "answer": "Prairie vole",
+     "tier": "low",
+     "aliases": [
+      "vole",
+      "Microtus ochrogaster",
+      "voles"
+     ]
+    },
+    {
+     "answer": "Deer mouse",
+     "tier": "low",
+     "aliases": [
+      "Peromyscus",
+      "Peromyscus maniculatus"
+     ]
+    },
+    {
+     "answer": "Cotton rat",
+     "tier": "low",
+     "aliases": [
+      "Sigmodon hispidus"
+     ]
+    },
+    {
+     "answer": "Degu",
+     "tier": "low",
+     "aliases": [
+      "Octodon degus"
+     ]
+    },
+    {
+     "answer": "African spiny mouse",
+     "tier": "low",
+     "aliases": [
+      "spiny mouse",
+      "Acomys",
+      "Acomys cahirinus"
+     ]
+    },
+    {
+     "answer": "Thirteen-lined ground squirrel",
+     "tier": "low",
+     "aliases": [
+      "ground squirrel",
+      "Ictidomys tridecemlineatus"
+     ]
+    },
+    {
+     "answer": "Nine-banded armadillo",
+     "tier": "low",
+     "aliases": [
+      "armadillo",
+      "Dasypus novemcinctus"
+     ]
+    },
+    {
+     "answer": "Opossum",
+     "tier": "low",
+     "aliases": [
+      "gray short-tailed opossum",
+      "Monodelphis domestica",
+      "laboratory opossum"
+     ]
+    },
+    {
+     "answer": "Bat",
+     "tier": "low",
+     "aliases": [
+      "bats",
+      "Egyptian fruit bat",
+      "Rousettus aegyptiacus",
+      "Artibeus"
+     ]
+    },
+    {
+     "answer": "Horse",
+     "tier": "low",
+     "aliases": [
+      "horses",
+      "Equus caballus"
+     ]
+    },
+    {
+     "answer": "Zebra finch",
+     "tier": "low",
+     "aliases": [
+      "finch",
+      "Taeniopygia guttata"
+     ]
+    },
+    {
+     "answer": "Japanese quail",
+     "tier": "low",
+     "aliases": [
+      "quail",
+      "Coturnix japonica",
+      "Coturnix"
+     ]
+    },
+    {
+     "answer": "Pigeon",
+     "tier": "low",
+     "aliases": [
+      "rock dove",
+      "Columba livia",
+      "pigeons"
+     ]
+    },
+    {
+     "answer": "Barn owl",
+     "tier": "low",
+     "aliases": [
+      "owl",
+      "Tyto alba"
+     ]
+    },
+    {
+     "answer": "Canary",
+     "tier": "low",
+     "aliases": [
+      "Serinus canaria",
+      "canaries"
+     ]
+    },
+    {
+     "answer": "Duck",
+     "tier": "low",
+     "aliases": [
+      "duck embryo",
+      "Pekin duck"
+     ]
+    },
+    {
+     "answer": "Turkey",
+     "tier": "low",
+     "aliases": [
+      "Meleagris gallopavo"
+     ]
+    },
+    {
+     "answer": "Anole",
+     "tier": "low",
+     "aliases": [
+      "green anole",
+      "Anolis",
+      "Anolis carolinensis",
+      "anole lizard",
+      "lizard"
+     ]
+    },
+    {
+     "answer": "Leopard gecko",
+     "tier": "low",
+     "aliases": [
+      "gecko",
+      "Eublepharis macularius"
+     ]
+    },
+    {
+     "answer": "Medaka",
+     "tier": "low",
+     "aliases": [
+      "Japanese rice fish",
+      "Oryzias latipes",
+      "ricefish",
+      "Japanese killifish"
+     ]
+    },
+    {
+     "answer": "Turquoise killifish",
+     "tier": "low",
+     "aliases": [
+      "killifish",
+      "African turquoise killifish",
+      "Nothobranchius furzeri"
+     ]
+    },
+    {
+     "answer": "Stickleback",
+     "tier": "low",
+     "aliases": [
+      "three-spined stickleback",
+      "threespine stickleback",
+      "Gasterosteus aculeatus"
+     ]
+    },
+    {
+     "answer": "Cavefish",
+     "tier": "low",
+     "aliases": [
+      "Mexican tetra",
+      "Astyanax mexicanus",
+      "blind cavefish"
+     ]
+    },
+    {
+     "answer": "Pufferfish",
+     "tier": "low",
+     "aliases": [
+      "fugu",
+      "Takifugu rubripes",
+      "Tetraodon nigroviridis",
+      "Tetraodon"
+     ]
+    },
+    {
+     "answer": "Cichlid",
+     "tier": "low",
+     "aliases": [
+      "cichlids",
+      "cichlid fish",
+      "tilapia",
+      "Astatotilapia burtoni"
+     ]
+    },
+    {
+     "answer": "Swordtail fish",
+     "tier": "low",
+     "aliases": [
+      "platyfish",
+      "Xiphophorus",
+      "Xiphophorus maculatus",
+      "swordtail",
+      "platy"
+     ]
+    },
+    {
+     "answer": "Goldfish",
+     "tier": "low",
+     "aliases": [
+      "Carassius auratus"
+     ]
+    },
+    {
+     "answer": "Rainbow trout",
+     "tier": "low",
+     "aliases": [
+      "trout",
+      "Oncorhynchus mykiss"
+     ]
+    },
+    {
+     "answer": "Fathead minnow",
+     "tier": "low",
+     "aliases": [
+      "Pimephales promelas",
+      "minnow"
+     ]
+    },
+    {
+     "answer": "Mummichog",
+     "tier": "low",
+     "aliases": [
+      "Atlantic killifish",
+      "Fundulus",
+      "Fundulus heteroclitus"
+     ]
+    },
+    {
+     "answer": "Lamprey",
+     "tier": "low",
+     "aliases": [
+      "sea lamprey",
+      "Petromyzon marinus",
+      "lampreys"
+     ]
+    },
+    {
+     "answer": "Skate",
+     "tier": "low",
+     "aliases": [
+      "little skate",
+      "Leucoraja erinacea"
+     ]
+    },
+    {
+     "answer": "Electric ray",
+     "tier": "low",
+     "aliases": [
+      "Torpedo",
+      "Torpedo californica",
+      "Torpedo ray"
+     ]
+    },
+    {
+     "answer": "Electric eel",
+     "tier": "low",
+     "aliases": [
+      "Electrophorus electricus",
+      "Electrophorus"
+     ]
+    },
+    {
+     "answer": "Weakly electric fish",
+     "tier": "low",
+     "aliases": [
+      "elephantnose fish",
+      "Gnathonemus petersii",
+      "Apteronotus",
+      "glass knifefish",
+      "Eigenmannia"
+     ]
+    },
+    {
+     "answer": "Danionella",
+     "tier": "low",
+     "aliases": [
+      "Danionella cerebrum",
+      "Danionella translucida"
+     ]
+    },
+    {
+     "answer": "Bullfrog",
+     "tier": "low",
+     "aliases": [
+      "American bullfrog",
+      "Rana catesbeiana",
+      "Lithobates catesbeianus"
+     ]
+    },
+    {
+     "answer": "Leopard frog",
+     "tier": "low",
+     "aliases": [
+      "Rana pipiens",
+      "northern leopard frog",
+      "Lithobates pipiens"
+     ]
+    },
+    {
+     "answer": "Newt",
+     "tier": "low",
+     "aliases": [
+      "newts",
+      "Notophthalmus viridescens",
+      "eastern newt",
+      "Iberian ribbed newt",
+      "Pleurodeles waltl",
+      "salamander"
+     ]
+    },
+    {
+     "answer": "Lancelet",
+     "tier": "low",
+     "aliases": [
+      "amphioxus",
+      "Branchiostoma",
+      "Branchiostoma floridae"
+     ]
+    },
+    {
+     "answer": "Sea squirt",
+     "tier": "low",
+     "aliases": [
+      "Ciona",
+      "Ciona intestinalis",
+      "tunicate",
+      "ascidian",
+      "vase tunicate",
+      "Ciona robusta"
+     ]
+    },
+    {
+     "answer": "Oikopleura",
+     "tier": "low",
+     "aliases": [
+      "Oikopleura dioica",
+      "larvacean"
+     ]
+    },
+    {
+     "answer": "Acorn worm",
+     "tier": "low",
+     "aliases": [
+      "Saccoglossus kowalevskii",
+      "Saccoglossus"
+     ]
+    },
+    {
+     "answer": "Starfish",
+     "tier": "low",
+     "aliases": [
+      "sea star",
+      "bat star",
+      "Patiria miniata",
+      "Asterina miniata",
+      "Asterias rubens"
+     ]
+    },
+    {
+     "answer": "Squid",
+     "tier": "low",
+     "aliases": [
+      "longfin squid",
+      "Loligo pealei",
+      "Doryteuthis pealeii",
+      "giant axon squid",
+      "longfin inshore squid"
+     ]
+    },
+    {
+     "answer": "Bobtail squid",
+     "tier": "low",
+     "aliases": [
+      "Hawaiian bobtail squid",
+      "Euprymna scolopes"
+     ]
+    },
+    {
+     "answer": "Octopus",
+     "tier": "low",
+     "aliases": [
+      "Octopus bimaculoides",
+      "California two-spot octopus",
+      "octopuses",
+      "Octopus vulgaris"
+     ]
+    },
+    {
+     "answer": "Sea slug",
+     "tier": "low",
+     "aliases": [
+      "Aplysia",
+      "Aplysia californica",
+      "sea hare",
+      "California sea hare"
+     ]
+    },
+    {
+     "answer": "Pond snail",
+     "tier": "low",
+     "aliases": [
+      "snail",
+      "Lymnaea stagnalis",
+      "Lymnaea",
+      "great pond snail",
+      "Biomphalaria glabrata"
+     ]
+    },
+    {
+     "answer": "Leech",
+     "tier": "low",
+     "aliases": [
+      "medicinal leech",
+      "Hirudo medicinalis",
+      "Hirudo",
+      "leeches",
+      "Helobdella robusta"
+     ]
+    },
+    {
+     "answer": "Earthworm",
+     "tier": "low",
+     "aliases": [
+      "Eisenia fetida",
+      "Lumbricus terrestris",
+      "Eisenia"
+     ]
+    },
+    {
+     "answer": "Ragworm",
+     "tier": "low",
+     "aliases": [
+      "Platynereis",
+      "Platynereis dumerilii",
+      "bristle worm",
+      "annelid",
+      "polychaete"
+     ]
+    },
+    {
+     "answer": "Hydra",
+     "tier": "low",
+     "aliases": [
+      "Hydra vulgaris",
+      "Hydra magnipapillata"
+     ]
+    },
+    {
+     "answer": "Sea anemone",
+     "tier": "low",
+     "aliases": [
+      "starlet sea anemone",
+      "Nematostella",
+      "Nematostella vectensis",
+      "anemone"
+     ]
+    },
+    {
+     "answer": "Jellyfish",
+     "tier": "low",
+     "aliases": [
+      "Clytia hemisphaerica",
+      "Aequorea victoria",
+      "Clytia",
+      "moon jellyfish"
+     ]
+    },
+    {
+     "answer": "Comb jelly",
+     "tier": "low",
+     "aliases": [
+      "ctenophore",
+      "Mnemiopsis",
+      "Mnemiopsis leidyi"
+     ]
+    },
+    {
+     "answer": "Sponge",
+     "tier": "low",
+     "aliases": [
+      "Amphimedon queenslandica",
+      "Amphimedon",
+      "sponges"
+     ]
+    },
+    {
+     "answer": "Coral",
+     "tier": "low",
+     "aliases": [
+      "Acropora",
+      "Acropora millepora",
+      "Acropora digitifera"
+     ]
+    },
+    {
+     "answer": "Trichoplax",
+     "tier": "low",
+     "aliases": [
+      "Trichoplax adhaerens",
+      "placozoan",
+      "placozoa"
+     ]
+    },
+    {
+     "answer": "Tardigrade",
+     "tier": "low",
+     "aliases": [
+      "water bear",
+      "tardigrades",
+      "Hypsibius exemplaris",
+      "Hypsibius dujardini"
+     ]
+    },
+    {
+     "answer": "Rotifer",
+     "tier": "low",
+     "aliases": [
+      "Brachionus",
+      "bdelloid rotifer",
+      "rotifers",
+      "Adineta vaga",
+      "Brachionus plicatilis"
+     ]
+    },
+    {
+     "answer": "Water flea",
+     "tier": "low",
+     "aliases": [
+      "Daphnia",
+      "Daphnia magna",
+      "Daphnia pulex"
+     ]
+    },
+    {
+     "answer": "Brine shrimp",
+     "tier": "low",
+     "aliases": [
+      "Artemia",
+      "Artemia salina",
+      "sea monkey",
+      "Artemia franciscana"
+     ]
+    },
+    {
+     "answer": "Parhyale",
+     "tier": "low",
+     "aliases": [
+      "Parhyale hawaiensis",
+      "amphipod"
+     ]
+    },
+    {
+     "answer": "Horseshoe crab",
+     "tier": "low",
+     "aliases": [
+      "Limulus",
+      "Limulus polyphemus"
+     ]
+    },
+    {
+     "answer": "Crayfish",
+     "tier": "low",
+     "aliases": [
+      "Procambarus clarkii",
+      "marbled crayfish",
+      "marmorkrebs"
+     ]
+    },
+    {
+     "answer": "Lobster",
+     "tier": "low",
+     "aliases": [
+      "American lobster",
+      "Homarus americanus",
+      "Homarus"
+     ]
+    },
+    {
+     "answer": "Crab",
+     "tier": "low",
+     "aliases": [
+      "Jonah crab",
+      "Cancer borealis",
+      "green crab",
+      "fiddler crab",
+      "crabs"
+     ]
+    },
+    {
+     "answer": "Spider",
+     "tier": "low",
+     "aliases": [
+      "house spider",
+      "common house spider",
+      "Parasteatoda tepidariorum",
+      "Cupiennius salei"
+     ]
+    },
+    {
+     "answer": "Honey bee",
+     "tier": "low",
+     "aliases": [
+      "bee",
+      "Apis mellifera",
+      "bees"
+     ]
+    },
+    {
+     "answer": "Bumblebee",
+     "tier": "low",
+     "aliases": [
+      "Bombus terrestris",
+      "Bombus"
+     ]
+    },
+    {
+     "answer": "Ant",
+     "tier": "low",
+     "aliases": [
+      "ants",
+      "carpenter ant",
+      "Harpegnathos saltator",
+      "Camponotus floridanus",
+      "clonal raider ant",
+      "Ooceraea biroi"
+     ]
+    },
+    {
+     "answer": "Jewel wasp",
+     "tier": "low",
+     "aliases": [
+      "wasp",
+      "Nasonia",
+      "Nasonia vitripennis",
+      "parasitoid wasp"
+     ]
+    },
+    {
+     "answer": "Flour beetle",
+     "tier": "low",
+     "aliases": [
+      "red flour beetle",
+      "Tribolium",
+      "Tribolium castaneum",
+      "beetle"
+     ]
+    },
+    {
+     "answer": "Silkworm",
+     "tier": "low",
+     "aliases": [
+      "Bombyx mori",
+      "silk moth"
+     ]
+    },
+    {
+     "answer": "Tobacco hornworm",
+     "tier": "low",
+     "aliases": [
+      "Manduca",
+      "Manduca sexta",
+      "hawkmoth",
+      "hornworm"
+     ]
+    },
+    {
+     "answer": "Wax moth",
+     "tier": "low",
+     "aliases": [
+      "Galleria mellonella",
+      "waxworm",
+      "greater wax moth",
+      "Galleria"
+     ]
+    },
+    {
+     "answer": "Butterfly",
+     "tier": "low",
+     "aliases": [
+      "Heliconius",
+      "monarch butterfly",
+      "Bicyclus anynana",
+      "butterflies",
+      "painted lady"
+     ]
+    },
+    {
+     "answer": "Mosquito",
+     "tier": "low",
+     "aliases": [
+      "mosquitoes",
+      "Anopheles gambiae",
+      "Aedes aegypti",
+      "Anopheles",
+      "Aedes"
+     ]
+    },
+    {
+     "answer": "Cricket",
+     "tier": "low",
+     "aliases": [
+      "field cricket",
+      "Gryllus bimaculatus",
+      "crickets",
+      "two-spotted cricket"
+     ]
+    },
+    {
+     "answer": "Locust",
+     "tier": "low",
+     "aliases": [
+      "grasshopper",
+      "desert locust",
+      "Schistocerca gregaria",
+      "migratory locust",
+      "Locusta migratoria"
+     ]
+    },
+    {
+     "answer": "Cockroach",
+     "tier": "low",
+     "aliases": [
+      "German cockroach",
+      "American cockroach",
+      "Periplaneta americana",
+      "Blattella germanica",
+      "roach"
+     ]
+    },
+    {
+     "answer": "Pea aphid",
+     "tier": "low",
+     "aliases": [
+      "aphid",
+      "Acyrthosiphon pisum",
+      "aphids"
+     ]
+    },
+    {
+     "answer": "Pristionchus",
+     "tier": "low",
+     "aliases": [
+      "Pristionchus pacificus"
+     ]
+    },
+    {
+     "answer": "Snake",
+     "tier": "low",
+     "aliases": [
+      "corn snake",
+      "Burmese python",
+      "python",
+      "Pantherophis guttatus"
+     ]
+    },
+    {
+     "answer": "Turtle",
+     "tier": "low",
+     "aliases": [
+      "painted turtle",
+      "red-eared slider",
+      "Trachemys scripta"
+     ]
+    },
+    {
+     "answer": "Alligator",
+     "tier": "low",
+     "aliases": [
+      "American alligator",
+      "Alligator mississippiensis"
+     ]
+    },
+    {
+     "answer": "Salmon",
+     "tier": "low",
+     "aliases": [
+      "Atlantic salmon",
+      "Salmo salar"
+     ]
+    },
+    {
+     "answer": "Shark",
+     "tier": "low",
+     "aliases": [
+      "dogfish",
+      "spiny dogfish",
+      "catshark",
+      "small-spotted catshark",
+      "Scyliorhinus canicula"
+     ]
+    },
+    {
+     "answer": "Wallaby",
+     "tier": "low",
+     "aliases": [
+      "tammar wallaby",
+      "Macropus eugenii",
+      "Notamacropus eugenii",
+      "kangaroo"
+     ]
+    },
+    {
+     "answer": "Owl monkey",
+     "tier": "low",
+     "aliases": [
+      "Aotus",
+      "night monkey"
+     ]
+    },
+    {
+     "answer": "Kissing bug",
+     "tier": "low",
+     "aliases": [
+      "Rhodnius",
+      "Rhodnius prolixus"
+     ]
+    },
+    {
+     "answer": "Clam",
+     "tier": "off",
+     "aliases": [
+      "surf clam",
+      "ocean quahog",
+      "Arctica islandica",
+      "Spisula solidissima",
+      "quahog"
+     ]
+    },
+    {
+     "answer": "Star-nosed mole",
+     "tier": "off",
+     "aliases": [
+      "Condylura cristata"
+     ]
+    },
+    {
+     "answer": "Woodchuck",
+     "tier": "off",
+     "aliases": [
+      "groundhog",
+      "Marmota monax",
+      "marmot"
+     ]
+    },
+    {
+     "answer": "Hagfish",
+     "tier": "off",
+     "aliases": [
+      "hagfishes",
+      "Myxine glutinosa"
+     ]
+    },
+    {
+     "answer": "Arctic ground squirrel",
+     "tier": "off",
+     "aliases": [
+      "Urocitellus parryii"
+     ]
+    },
+    {
+     "answer": "Blind mole-rat",
+     "tier": "off",
+     "aliases": [
+      "Spalax",
+      "Nannospalax galili",
+      "Spalax ehrenbergi"
+     ]
+    },
+    {
+     "answer": "Midshipman fish",
+     "tier": "off",
+     "aliases": [
+      "plainfin midshipman",
+      "Porichthys notatus",
+      "midshipman"
+     ]
+    },
+    {
+     "answer": "Toadfish",
+     "tier": "off",
+     "aliases": [
+      "oyster toadfish",
+      "Opsanus tau"
+     ]
+    },
+    {
+     "answer": "Springtail",
+     "tier": "off",
+     "aliases": [
+      "Folsomia candida",
+      "collembolan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-03",
+   "text": "Name a pea plant trait that Gregor Mendel tracked in his crosses, or one of its two forms",
+   "difficulty": "easy",
+   "family": "mendel",
+   "note": "Mendel's wrinkled peas carry a broken starch-branching enzyme, so they store more sugar and shrivel as they dry.",
+   "sources": [
+    "Wikipedia, Gregor Mendel, https://en.wikipedia.org/wiki/Gregor_Mendel",
+    "Wikipedia, Dominance (genetics), https://en.wikipedia.org/wiki/Dominance_(genetics)"
+   ],
+   "answers": [
+    {
+     "answer": "Flower color",
+     "tier": "well",
+     "aliases": [
+      "flower colour",
+      "petal color",
+      "color of flowers",
+      "flower",
+      "flowers",
+      "blossom color"
+     ]
+    },
+    {
+     "answer": "Seed shape",
+     "tier": "well",
+     "aliases": [
+      "pea shape",
+      "shape of seeds",
+      "seed texture",
+      "shape of the peas",
+      "texture"
+     ]
+    },
+    {
+     "answer": "Seed color",
+     "tier": "high",
+     "aliases": [
+      "pea color",
+      "seed colour",
+      "pea colour",
+      "cotyledon color",
+      "color of seeds",
+      "endosperm color"
+     ]
+    },
+    {
+     "answer": "Plant height",
+     "tier": "high",
+     "aliases": [
+      "height",
+      "stem length",
+      "stem height",
+      "plant size",
+      "length of stem",
+      "tallness",
+      "size"
+     ]
+    },
+    {
+     "answer": "Wrinkled seeds",
+     "tier": "high",
+     "aliases": [
+      "wrinkled",
+      "wrinkled peas",
+      "wrinkly",
+      "wrinkly peas",
+      "wrinkly seeds",
+      "angular seeds"
+     ]
+    },
+    {
+     "answer": "Round seeds",
+     "tier": "high",
+     "aliases": [
+      "round",
+      "round peas",
+      "smooth",
+      "smooth peas",
+      "smooth seeds"
+     ]
+    },
+    {
+     "answer": "Purple flowers",
+     "tier": "mid",
+     "aliases": [
+      "purple",
+      "violet flowers",
+      "violet",
+      "violet-red flowers",
+      "purple petals",
+      "red flowers"
+     ]
+    },
+    {
+     "answer": "White flowers",
+     "tier": "mid",
+     "aliases": [
+      "white",
+      "white petals"
+     ]
+    },
+    {
+     "answer": "Yellow seeds",
+     "tier": "mid",
+     "aliases": [
+      "yellow",
+      "yellow peas"
+     ]
+    },
+    {
+     "answer": "Green seeds",
+     "tier": "mid",
+     "aliases": [
+      "green",
+      "green peas"
+     ]
+    },
+    {
+     "answer": "Tall plants",
+     "tier": "mid",
+     "aliases": [
+      "tall",
+      "tall stems",
+      "long stems",
+      "tall stem",
+      "long stem"
+     ]
+    },
+    {
+     "answer": "Short plants",
+     "tier": "mid",
+     "aliases": [
+      "short",
+      "dwarf",
+      "dwarf plants",
+      "short stems",
+      "short stem",
+      "dwarf stems"
+     ]
+    },
+    {
+     "answer": "Pod shape",
+     "tier": "low",
+     "aliases": [
+      "pod form",
+      "shape of pods",
+      "seed pod shape",
+      "pod texture"
+     ]
+    },
+    {
+     "answer": "Pod color",
+     "tier": "low",
+     "aliases": [
+      "pod colour",
+      "color of pods",
+      "seed pod color",
+      "unripe pod color"
+     ]
+    },
+    {
+     "answer": "Flower position",
+     "tier": "low",
+     "aliases": [
+      "position of flowers",
+      "flower location",
+      "flower placement",
+      "pod position"
+     ]
+    },
+    {
+     "answer": "Green pods",
+     "tier": "low",
+     "aliases": [
+      "green pod"
+     ]
+    },
+    {
+     "answer": "Yellow pods",
+     "tier": "low",
+     "aliases": [
+      "yellow pod"
+     ]
+    },
+    {
+     "answer": "Axial flowers",
+     "tier": "low",
+     "aliases": [
+      "axial",
+      "flowers along the stem",
+      "axillary",
+      "axillary flowers",
+      "side flowers"
+     ]
+    },
+    {
+     "answer": "Terminal flowers",
+     "tier": "low",
+     "aliases": [
+      "terminal",
+      "flowers at the tip",
+      "flowers at the stem tip",
+      "end flowers"
+     ]
+    },
+    {
+     "answer": "Inflated pods",
+     "tier": "low",
+     "aliases": [
+      "inflated",
+      "full pods",
+      "smooth pods",
+      "inflated pod",
+      "full"
+     ]
+    },
+    {
+     "answer": "Constricted pods",
+     "tier": "low",
+     "aliases": [
+      "constricted",
+      "pinched pods",
+      "pinched",
+      "constricted pod"
+     ]
+    },
+    {
+     "answer": "Seed coat color",
+     "tier": "off",
+     "aliases": [
+      "seed coat colour",
+      "seed coat",
+      "testa color",
+      "color of the seed coat"
+     ]
+    },
+    {
+     "answer": "Gray seed coat",
+     "tier": "off",
+     "aliases": [
+      "gray",
+      "grey",
+      "gray-brown seed coat",
+      "grey seed coat",
+      "gray seeds",
+      "grey seeds",
+      "brown seed coat",
+      "gray-brown"
+     ]
+    },
+    {
+     "answer": "White seed coat",
+     "tier": "off",
+     "aliases": [
+      "white seeds",
+      "white seed coats",
+      "clear seed coat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-04",
+   "text": "Name an animal, not a human, that scientists had cloned by the end of 2025 (a famous clone's own name counts)",
+   "difficulty": "easy",
+   "family": "cloned-animals",
+   "note": "Frogs were cloned by nuclear transfer in the 1950s, some four decades before a sheep called Dolly made the news.",
+   "sources": [
+    "Wikipedia, List of animals that have been cloned, https://en.wikipedia.org/wiki/List_of_animals_that_have_been_cloned",
+    "Wikipedia, Cloning, https://en.wikipedia.org/wiki/Cloning"
+   ],
+   "answers": [
+    {
+     "answer": "Sheep",
+     "tier": "well",
+     "aliases": [
+      "Dolly",
+      "Dolly the sheep",
+      "Ovis aries",
+      "lamb",
+      "domestic sheep",
+      "Polly"
+     ]
+    },
+    {
+     "answer": "Dog",
+     "tier": "high",
+     "aliases": [
+      "dogs",
+      "Snuppy",
+      "Afghan hound",
+      "puppy",
+      "beagle",
+      "Canis familiaris"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "high",
+     "aliases": [
+      "cats",
+      "CC",
+      "CopyCat",
+      "Carbon Copy",
+      "kitten",
+      "Little Nicky"
+     ]
+    },
+    {
+     "answer": "Mouse",
+     "tier": "high",
+     "aliases": [
+      "mice",
+      "Cumulina",
+      "house mouse",
+      "Mus musculus"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "high",
+     "aliases": [
+      "cattle",
+      "bull",
+      "calf",
+      "Bos taurus",
+      "cows",
+      "domestic cattle"
+     ]
+    },
+    {
+     "answer": "Frog",
+     "tier": "high",
+     "aliases": [
+      "Xenopus",
+      "frogs",
+      "Xenopus laevis",
+      "tadpole",
+      "tadpoles",
+      "African clawed frog",
+      "leopard frog",
+      "Rana pipiens"
+     ]
+    },
+    {
+     "answer": "Pig",
+     "tier": "mid",
+     "aliases": [
+      "pigs",
+      "piglet",
+      "swine",
+      "Sus scrofa"
+     ]
+    },
+    {
+     "answer": "Horse",
+     "tier": "mid",
+     "aliases": [
+      "horses",
+      "Prometea",
+      "polo pony",
+      "foal"
+     ]
+    },
+    {
+     "answer": "Crab-eating macaque",
+     "tier": "mid",
+     "aliases": [
+      "monkey",
+      "cynomolgus monkey",
+      "cynomolgus macaque",
+      "long-tailed macaque",
+      "Zhong Zhong",
+      "Hua Hua",
+      "macaque",
+      "monkeys"
+     ]
+    },
+    {
+     "answer": "Black-footed ferret",
+     "tier": "mid",
+     "aliases": [
+      "Elizabeth Ann",
+      "Mustela nigripes"
+     ]
+    },
+    {
+     "answer": "Goat",
+     "tier": "mid",
+     "aliases": [
+      "goats",
+      "Noori",
+      "cashmere goat",
+      "pashmina goat"
+     ]
+    },
+    {
+     "answer": "Rat",
+     "tier": "mid",
+     "aliases": [
+      "rats",
+      "Ralph",
+      "brown rat"
+     ]
+    },
+    {
+     "answer": "Rabbit",
+     "tier": "mid",
+     "aliases": [
+      "rabbits"
+     ]
+    },
+    {
+     "answer": "Wolf",
+     "tier": "mid",
+     "aliases": [
+      "gray wolf",
+      "grey wolf",
+      "Snuwolf",
+      "Snuwolffy",
+      "wolves",
+      "Arctic wolf",
+      "Maya"
+     ]
+    },
+    {
+     "answer": "Rhesus macaque",
+     "tier": "low",
+     "aliases": [
+      "rhesus monkey",
+      "Tetra",
+      "Macaca mulatta",
+      "ReTro"
+     ]
+    },
+    {
+     "answer": "Mule",
+     "tier": "low",
+     "aliases": [
+      "Idaho Gem",
+      "mules"
+     ]
+    },
+    {
+     "answer": "Camel",
+     "tier": "low",
+     "aliases": [
+      "dromedary",
+      "Injaz",
+      "camels",
+      "dromedary camel"
+     ]
+    },
+    {
+     "answer": "Water buffalo",
+     "tier": "low",
+     "aliases": [
+      "buffalo",
+      "Garima",
+      "Samrupa"
+     ]
+    },
+    {
+     "answer": "Deer",
+     "tier": "low",
+     "aliases": [
+      "white-tailed deer",
+      "Dewey",
+      "red deer",
+      "whitetail deer"
+     ]
+    },
+    {
+     "answer": "Coyote",
+     "tier": "low",
+     "aliases": [
+      "coyotes"
+     ]
+    },
+    {
+     "answer": "Carp",
+     "tier": "low",
+     "aliases": [
+      "common carp",
+      "Asian carp",
+      "crucian carp",
+      "fish"
+     ]
+    },
+    {
+     "answer": "Fruit fly",
+     "tier": "low",
+     "aliases": [
+      "fruit flies",
+      "Drosophila",
+      "fly"
+     ]
+    },
+    {
+     "answer": "Przewalski's horse",
+     "tier": "low",
+     "aliases": [
+      "Kurt",
+      "Przewalski horse",
+      "Ollie",
+      "Mongolian wild horse",
+      "takhi"
+     ]
+    },
+    {
+     "answer": "Zebrafish",
+     "tier": "low",
+     "aliases": [
+      "Danio rerio"
+     ]
+    },
+    {
+     "answer": "Pyrenean ibex",
+     "tier": "low",
+     "aliases": [
+      "bucardo",
+      "ibex"
+     ]
+    },
+    {
+     "answer": "Ferret",
+     "tier": "low",
+     "aliases": [
+      "ferrets",
+      "Libby",
+      "Lilly",
+      "domestic ferret"
+     ]
+    },
+    {
+     "answer": "Gaur",
+     "tier": "off",
+     "aliases": [
+      "Noah",
+      "Indian bison",
+      "Bos gaurus"
+     ]
+    },
+    {
+     "answer": "Banteng",
+     "tier": "off",
+     "aliases": [
+      "Javan banteng",
+      "bantengs"
+     ]
+    },
+    {
+     "answer": "Mouflon",
+     "tier": "off",
+     "aliases": [
+      "European mouflon",
+      "mouflon sheep"
+     ]
+    },
+    {
+     "answer": "African wildcat",
+     "tier": "off",
+     "aliases": [
+      "wildcat",
+      "Ditteaux"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-05",
+   "text": "Name a kind of animal, not a human, that had been carried into space by the end of 2025 (a famous one's own name counts)",
+   "difficulty": "easy",
+   "family": "space-animals",
+   "note": "Fruit flies went first, riding a captured V-2 rocket in the 1940s so that researchers could study radiation.",
+   "sources": [
+    "Wikipedia, Animals in space, https://en.wikipedia.org/wiki/Animals_in_space"
+   ],
+   "answers": [
+    {
+     "answer": "Dog",
+     "tier": "well",
+     "aliases": [
+      "Laika",
+      "dogs",
+      "Belka",
+      "Strelka",
+      "Belka and Strelka",
+      "puppy",
+      "Veterok",
+      "Ugolyok"
+     ]
+    },
+    {
+     "answer": "Monkey",
+     "tier": "well",
+     "aliases": [
+      "monkeys"
+     ]
+    },
+    {
+     "answer": "Chimpanzee",
+     "tier": "high",
+     "aliases": [
+      "chimp",
+      "Ham",
+      "Enos",
+      "Ham the chimp",
+      "chimps",
+      "ape"
+     ]
+    },
+    {
+     "answer": "Mouse",
+     "tier": "high",
+     "aliases": [
+      "mice"
+     ]
+    },
+    {
+     "answer": "Fruit fly",
+     "tier": "high",
+     "aliases": [
+      "fruit flies",
+      "Drosophila",
+      "fly",
+      "flies",
+      "Drosophila melanogaster"
+     ]
+    },
+    {
+     "answer": "Tardigrade",
+     "tier": "high",
+     "aliases": [
+      "water bear",
+      "tardigrades",
+      "water bears"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "high",
+     "aliases": [
+      "Félicette",
+      "cats",
+      "Felicette"
+     ]
+    },
+    {
+     "answer": "Rat",
+     "tier": "high",
+     "aliases": [
+      "rats",
+      "Hector"
+     ]
+    },
+    {
+     "answer": "Rhesus macaque",
+     "tier": "mid",
+     "aliases": [
+      "rhesus monkey",
+      "Albert II",
+      "Able",
+      "Miss Able",
+      "Albert",
+      "macaque",
+      "Sam"
+     ]
+    },
+    {
+     "answer": "Squirrel monkey",
+     "tier": "mid",
+     "aliases": [
+      "Miss Baker",
+      "Baker",
+      "Gordo"
+     ]
+    },
+    {
+     "answer": "C. elegans",
+     "tier": "mid",
+     "aliases": [
+      "nematode",
+      "worm",
+      "roundworm",
+      "worms",
+      "nematodes",
+      "Caenorhabditis elegans"
+     ]
+    },
+    {
+     "answer": "Spider",
+     "tier": "mid",
+     "aliases": [
+      "spiders",
+      "garden spider",
+      "Arabella",
+      "Anita",
+      "orb weaver",
+      "golden orb spider",
+      "cross spider",
+      "orb spider"
+     ]
+    },
+    {
+     "answer": "Frog",
+     "tier": "mid",
+     "aliases": [
+      "frogs",
+      "bullfrog",
+      "tree frog",
+      "Japanese tree frog",
+      "Xenopus"
+     ]
+    },
+    {
+     "answer": "Guinea pig",
+     "tier": "mid",
+     "aliases": [
+      "guinea pigs"
+     ]
+    },
+    {
+     "answer": "Rabbit",
+     "tier": "mid",
+     "aliases": [
+      "rabbits",
+      "Marfusha",
+      "bunny"
+     ]
+    },
+    {
+     "answer": "Tortoise",
+     "tier": "mid",
+     "aliases": [
+      "tortoises",
+      "Russian tortoise",
+      "Horsfield's tortoise"
+     ]
+    },
+    {
+     "answer": "Turtle",
+     "tier": "mid",
+     "aliases": [
+      "turtles"
+     ]
+    },
+    {
+     "answer": "Fish",
+     "tier": "mid",
+     "aliases": [
+      "fishes"
+     ]
+    },
+    {
+     "answer": "Zebrafish",
+     "tier": "low",
+     "aliases": [
+      "zebra danio",
+      "Danio rerio"
+     ]
+    },
+    {
+     "answer": "Medaka",
+     "tier": "low",
+     "aliases": [
+      "Japanese rice fish",
+      "ricefish",
+      "killifish",
+      "Japanese killifish",
+      "medaka fish"
+     ]
+    },
+    {
+     "answer": "Mummichog",
+     "tier": "low",
+     "aliases": [
+      "Fundulus",
+      "Atlantic killifish"
+     ]
+    },
+    {
+     "answer": "Carp",
+     "tier": "low",
+     "aliases": [
+      "carps"
+     ]
+    },
+    {
+     "answer": "Newt",
+     "tier": "low",
+     "aliases": [
+      "newts",
+      "salamander",
+      "ribbed newt",
+      "Pleurodeles waltl",
+      "Iberian ribbed newt"
+     ]
+    },
+    {
+     "answer": "Gecko",
+     "tier": "low",
+     "aliases": [
+      "geckos",
+      "lizard"
+     ]
+    },
+    {
+     "answer": "Quail",
+     "tier": "low",
+     "aliases": [
+      "Japanese quail",
+      "quail chick",
+      "quails"
+     ]
+    },
+    {
+     "answer": "Jellyfish",
+     "tier": "low",
+     "aliases": [
+      "jellies",
+      "moon jellyfish",
+      "jelly"
+     ]
+    },
+    {
+     "answer": "Cockroach",
+     "tier": "low",
+     "aliases": [
+      "cockroaches",
+      "Madagascar hissing cockroach",
+      "Nadezhda",
+      "hissing cockroach",
+      "roach"
+     ]
+    },
+    {
+     "answer": "Ant",
+     "tier": "low",
+     "aliases": [
+      "ants",
+      "pavement ant",
+      "harvester ant"
+     ]
+    },
+    {
+     "answer": "Bee",
+     "tier": "low",
+     "aliases": [
+      "carpenter bee",
+      "honey bee",
+      "bees"
+     ]
+    },
+    {
+     "answer": "Butterfly",
+     "tier": "low",
+     "aliases": [
+      "painted lady",
+      "monarch butterfly",
+      "butterflies",
+      "monarch",
+      "caterpillar"
+     ]
+    },
+    {
+     "answer": "Silkworm",
+     "tier": "low",
+     "aliases": [
+      "silkworms",
+      "silk moth",
+      "Bombyx mori"
+     ]
+    },
+    {
+     "answer": "Moth",
+     "tier": "low",
+     "aliases": [
+      "spongy moth",
+      "gypsy moth",
+      "moths"
+     ]
+    },
+    {
+     "answer": "Cricket",
+     "tier": "low",
+     "aliases": [
+      "crickets"
+     ]
+    },
+    {
+     "answer": "Snail",
+     "tier": "low",
+     "aliases": [
+      "snails",
+      "pond snail"
+     ]
+    },
+    {
+     "answer": "Squid",
+     "tier": "low",
+     "aliases": [
+      "bobtail squid",
+      "Hawaiian bobtail squid",
+      "baby squid"
+     ]
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "low",
+     "aliases": [
+      "sea urchins"
+     ]
+    },
+    {
+     "answer": "Brine shrimp",
+     "tier": "low",
+     "aliases": [
+      "Artemia",
+      "shrimp",
+      "sea monkeys",
+      "sea monkey"
+     ]
+    },
+    {
+     "answer": "Scorpion",
+     "tier": "low",
+     "aliases": [
+      "flat rock scorpion",
+      "scorpions"
+     ]
+    },
+    {
+     "answer": "Wasp",
+     "tier": "low",
+     "aliases": [
+      "parasitic wasp",
+      "wasps"
+     ]
+    },
+    {
+     "answer": "Beetle",
+     "tier": "low",
+     "aliases": [
+      "flour beetle",
+      "mealworm",
+      "desert beetle",
+      "beetles",
+      "darkling beetle",
+      "mealworms"
+     ]
+    },
+    {
+     "answer": "Stick insect",
+     "tier": "low",
+     "aliases": [
+      "stick insects",
+      "walking stick"
+     ]
+    },
+    {
+     "answer": "Chicken",
+     "tier": "low",
+     "aliases": [
+      "chicken embryo",
+      "chick",
+      "chicken egg",
+      "chick embryo"
+     ]
+    },
+    {
+     "answer": "Pocket mouse",
+     "tier": "off",
+     "aliases": [
+      "pocket mice",
+      "little pocket mouse",
+      "Fe Fi Fo Fum",
+      "Phooey"
+     ]
+    },
+    {
+     "answer": "Oyster toadfish",
+     "tier": "off",
+     "aliases": [
+      "toadfish"
+     ]
+    },
+    {
+     "answer": "Swordtail fish",
+     "tier": "off",
+     "aliases": [
+      "swordtail",
+      "swordtails"
+     ]
+    },
+    {
+     "answer": "Pig-tailed macaque",
+     "tier": "off",
+     "aliases": [
+      "pigtail macaque",
+      "southern pig-tailed macaque",
+      "Bonny"
+     ]
+    },
+    {
+     "answer": "Mexican jumping bean moth",
+     "tier": "off",
+     "aliases": [
+      "jumping bean moth",
+      "Mexican jumping bean",
+      "Cydia saltitans",
+      "jumping bean"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "text": "Name a human trait or quirk, not a disease, that has been linked to gene variants: a look, a sense, a habit or a body feature",
+   "difficulty": "easy",
+   "family": "human-traits",
+   "note": "Wet or dry earwax comes down to one letter in the gene ABCC11, which also affects underarm odor.",
+   "sources": [
+    "23andMe, Traits and Your Genetics, https://www.23andme.com/topics/traits/",
+    "Wikipedia, Mendelian traits in humans, https://en.wikipedia.org/wiki/Mendelian_traits_in_humans",
+    "General knowledge: textbook and GWAS examples of human trait genetics (OCA2, MC1R, LCT, ABCC11, TAS2R38, EDAR)"
+   ],
+   "answers": [
+    {
+     "answer": "Eye color",
+     "tier": "well",
+     "aliases": [
+      "eye colour",
+      "blue eyes",
+      "brown eyes",
+      "green eyes",
+      "eyes",
+      "iris color"
+     ]
+    },
+    {
+     "answer": "Hair color",
+     "tier": "well",
+     "aliases": [
+      "hair colour",
+      "blond hair",
+      "blonde hair",
+      "brown hair",
+      "black hair",
+      "dark hair"
+     ]
+    },
+    {
+     "answer": "Height",
+     "tier": "high",
+     "aliases": [
+      "tall",
+      "tallness",
+      "stature",
+      "short stature",
+      "being tall",
+      "shortness"
+     ]
+    },
+    {
+     "answer": "Red hair",
+     "tier": "high",
+     "aliases": [
+      "ginger hair",
+      "redhead",
+      "ginger"
+     ]
+    },
+    {
+     "answer": "Skin color",
+     "tier": "high",
+     "aliases": [
+      "skin colour",
+      "skin pigmentation",
+      "skin tone",
+      "pigmentation",
+      "skin pigment",
+      "melanin",
+      "complexion"
+     ]
+    },
+    {
+     "answer": "Lactose intolerance",
+     "tier": "high",
+     "aliases": [
+      "lactase persistence",
+      "lactose tolerance",
+      "milk tolerance",
+      "digesting milk"
+     ]
+    },
+    {
+     "answer": "Tongue rolling",
+     "tier": "high",
+     "aliases": [
+      "rolling your tongue",
+      "tongue curling",
+      "rolling tongue",
+      "tongue roll",
+      "tongue folding"
+     ]
+    },
+    {
+     "answer": "Cilantro tasting like soap",
+     "tier": "high",
+     "aliases": [
+      "cilantro",
+      "cilantro taste",
+      "cilantro soap taste",
+      "soapy cilantro",
+      "coriander",
+      "cilantro aversion",
+      "hating cilantro",
+      "cilantro taste aversion",
+      "cilantro soap gene",
+      "coriander taste"
+     ]
+    },
+    {
+     "answer": "Blood type",
+     "tier": "high",
+     "aliases": [
+      "ABO blood type",
+      "blood group",
+      "ABO",
+      "Rh factor",
+      "Rh blood type",
+      "ABO blood group"
+     ]
+    },
+    {
+     "answer": "Freckles",
+     "tier": "mid",
+     "aliases": [
+      "freckle",
+      "freckling"
+     ]
+    },
+    {
+     "answer": "Baldness",
+     "tier": "mid",
+     "aliases": [
+      "male pattern baldness",
+      "hair loss",
+      "balding",
+      "bald spot",
+      "early hair loss",
+      "pattern baldness",
+      "androgenetic alopecia",
+      "receding hairline"
+     ]
+    },
+    {
+     "answer": "Curly hair",
+     "tier": "mid",
+     "aliases": [
+      "hair texture",
+      "straight hair",
+      "hair curliness",
+      "wavy hair",
+      "hair curl"
+     ]
+    },
+    {
+     "answer": "Attached earlobes",
+     "tier": "mid",
+     "aliases": [
+      "earlobes",
+      "earlobe type",
+      "detached earlobes",
+      "earlobe",
+      "earlobe attachment",
+      "free earlobes",
+      "attached earlobe"
+     ]
+    },
+    {
+     "answer": "Earwax type",
+     "tier": "mid",
+     "aliases": [
+      "wet earwax",
+      "dry earwax",
+      "earwax",
+      "earwax texture"
+     ]
+    },
+    {
+     "answer": "Bitter taste",
+     "tier": "mid",
+     "aliases": [
+      "PTC tasting",
+      "tasting PTC",
+      "PTC",
+      "supertaster",
+      "supertasting",
+      "bitter taste perception",
+      "PROP tasting",
+      "bitterness",
+      "bitter tasting"
+     ]
+    },
+    {
+     "answer": "Asparagus pee smell",
+     "tier": "mid",
+     "aliases": [
+      "asparagus",
+      "asparagus urine",
+      "smelling asparagus urine",
+      "asparagus odor detection",
+      "asparagus anosmia",
+      "asparagus pee"
+     ]
+    },
+    {
+     "answer": "Widow's peak",
+     "tier": "mid",
+     "aliases": [
+      "widows peak hairline",
+      "hairline",
+      "hairline shape"
+     ]
+    },
+    {
+     "answer": "Dimples",
+     "tier": "mid",
+     "aliases": [
+      "cheek dimples",
+      "dimple",
+      "face dimples"
+     ]
+    },
+    {
+     "answer": "Cleft chin",
+     "tier": "mid",
+     "aliases": [
+      "chin cleft",
+      "chin dimple",
+      "butt chin",
+      "dimpled chin"
+     ]
+    },
+    {
+     "answer": "Alcohol flush",
+     "tier": "mid",
+     "aliases": [
+      "alcohol flush reaction",
+      "Asian glow",
+      "flushing",
+      "alcohol flushing",
+      "Asian flush",
+      "alcohol tolerance",
+      "alcohol intolerance",
+      "red face from alcohol"
+     ]
+    },
+    {
+     "answer": "Handedness",
+     "tier": "mid",
+     "aliases": [
+      "left-handedness",
+      "left handed",
+      "right handed",
+      "right-handedness",
+      "being left-handed",
+      "southpaw"
+     ]
+    },
+    {
+     "answer": "Color blindness",
+     "tier": "mid",
+     "aliases": [
+      "red-green color blindness",
+      "colour blindness",
+      "color vision"
+     ]
+    },
+    {
+     "answer": "Photic sneeze reflex",
+     "tier": "low",
+     "aliases": [
+      "sneezing in the sun",
+      "sun sneezing",
+      "ACHOO syndrome",
+      "ACHOO",
+      "photic sneeze",
+      "sneezing at light",
+      "sun sneeze"
+     ]
+    },
+    {
+     "answer": "Caffeine metabolism",
+     "tier": "low",
+     "aliases": [
+      "caffeine",
+      "coffee drinking",
+      "caffeine sensitivity",
+      "caffeine consumption",
+      "coffee",
+      "caffeine tolerance"
+     ]
+    },
+    {
+     "answer": "Being a morning person",
+     "tier": "low",
+     "aliases": [
+      "chronotype",
+      "morningness",
+      "night owl",
+      "wake-up time",
+      "early bird",
+      "morning person",
+      "morning lark",
+      "circadian rhythm"
+     ]
+    },
+    {
+     "answer": "Muscle fiber type",
+     "tier": "low",
+     "aliases": [
+      "sprinting ability",
+      "ACTN3",
+      "muscle composition",
+      "fast-twitch muscle",
+      "athleticism",
+      "sprinter gene",
+      "fast twitch muscle fibers",
+      "muscle type"
+     ]
+    },
+    {
+     "answer": "Motion sickness",
+     "tier": "low",
+     "aliases": [
+      "car sickness",
+      "seasickness"
+     ]
+    },
+    {
+     "answer": "Unibrow",
+     "tier": "low",
+     "aliases": [
+      "monobrow",
+      "synophrys",
+      "connected eyebrows"
+     ]
+    },
+    {
+     "answer": "Hair thickness",
+     "tier": "low",
+     "aliases": [
+      "thick hair",
+      "EDAR",
+      "thin hair",
+      "coarse hair"
+     ]
+    },
+    {
+     "answer": "Body hair",
+     "tier": "low",
+     "aliases": [
+      "back hair",
+      "hairiness",
+      "chest hair",
+      "hairy back",
+      "hairy ears"
+     ]
+    },
+    {
+     "answer": "Finger length ratio",
+     "tier": "low",
+     "aliases": [
+      "finger length",
+      "ring finger length",
+      "digit ratio",
+      "index finger length",
+      "2D:4D"
+     ]
+    },
+    {
+     "answer": "Toe length ratio",
+     "tier": "low",
+     "aliases": [
+      "toe length",
+      "Morton's toe",
+      "long second toe",
+      "second toe longer than big toe",
+      "second toe length"
+     ]
+    },
+    {
+     "answer": "Mosquito bite frequency",
+     "tier": "low",
+     "aliases": [
+      "mosquito bites",
+      "mosquito attraction",
+      "attracting mosquitoes",
+      "mosquito bite"
+     ]
+    },
+    {
+     "answer": "Sweet tooth",
+     "tier": "low",
+     "aliases": [
+      "sweet taste preference",
+      "sweet vs salty",
+      "sweet preference",
+      "sweet versus salty",
+      "salty preference",
+      "sugar preference"
+     ]
+    },
+    {
+     "answer": "Short sleep",
+     "tier": "low",
+     "aliases": [
+      "short sleeper",
+      "sleep duration",
+      "needing little sleep",
+      "needing less sleep",
+      "short sleeping",
+      "sleep length",
+      "deep sleep"
+     ]
+    },
+    {
+     "answer": "Perfect pitch",
+     "tier": "low",
+     "aliases": [
+      "absolute pitch",
+      "musical pitch",
+      "ability to match musical pitch",
+      "musical ability",
+      "tone deafness",
+      "musicality",
+      "pitch matching"
+     ]
+    },
+    {
+     "answer": "Extra fingers",
+     "tier": "low",
+     "aliases": [
+      "polydactyly",
+      "extra toes",
+      "six fingers",
+      "extra digits"
+     ]
+    },
+    {
+     "answer": "Hitchhiker's thumb",
+     "tier": "low",
+     "aliases": [
+      "bent thumb",
+      "thumb shape",
+      "double-jointed thumb"
+     ]
+    },
+    {
+     "answer": "Body weight",
+     "tier": "low",
+     "aliases": [
+      "BMI",
+      "weight",
+      "obesity",
+      "body mass index",
+      "body fat"
+     ]
+    },
+    {
+     "answer": "Eyebrow thickness",
+     "tier": "low",
+     "aliases": [
+      "bushy eyebrows",
+      "eyebrows",
+      "eyebrow shape",
+      "thick eyebrows"
+     ]
+    },
+    {
+     "answer": "Nose shape",
+     "tier": "low",
+     "aliases": [
+      "nose size",
+      "nose",
+      "nose width",
+      "big nose",
+      "face shape",
+      "facial features",
+      "facial shape"
+     ]
+    },
+    {
+     "answer": "Hair graying",
+     "tier": "low",
+     "aliases": [
+      "gray hair",
+      "grey hair",
+      "early graying",
+      "going gray",
+      "white hair",
+      "hair greying",
+      "premature graying"
+     ]
+    },
+    {
+     "answer": "Body odor",
+     "tier": "low",
+     "aliases": [
+      "underarm odor",
+      "no body odor",
+      "armpit smell",
+      "body odour",
+      "underarm odour",
+      "BO"
+     ]
+    },
+    {
+     "answer": "Photobleaching of hair",
+     "tier": "low",
+     "aliases": [
+      "hair lightening in the sun",
+      "hair photobleaching",
+      "sun-bleached hair"
+     ]
+    },
+    {
+     "answer": "Near-sightedness",
+     "tier": "low",
+     "aliases": [
+      "myopia",
+      "short-sightedness",
+      "eyesight",
+      "vision"
+     ]
+    },
+    {
+     "answer": "Tanning ability",
+     "tier": "low",
+     "aliases": [
+      "sunburn",
+      "sun sensitivity",
+      "tanning",
+      "sunburn risk",
+      "ability to tan",
+      "burning in the sun",
+      "suntanning"
+     ]
+    },
+    {
+     "answer": "Sense of smell",
+     "tier": "low",
+     "aliases": [
+      "smell",
+      "smelling",
+      "odor perception",
+      "androstenone smell",
+      "smell perception",
+      "anosmia",
+      "androstenone"
+     ]
+    },
+    {
+     "answer": "High-altitude adaptation",
+     "tier": "low",
+     "aliases": [
+      "altitude tolerance",
+      "altitude adaptation",
+      "EPAS1",
+      "living at high altitude",
+      "high altitude tolerance"
+     ]
+    },
+    {
+     "answer": "Longevity",
+     "tier": "low",
+     "aliases": [
+      "lifespan",
+      "living to 100",
+      "long life",
+      "aging"
+     ]
+    },
+    {
+     "answer": "Fear of heights",
+     "tier": "low",
+     "aliases": [
+      "acrophobia"
+     ]
+    },
+    {
+     "answer": "Fear of public speaking",
+     "tier": "low",
+     "aliases": [
+      "stage fright",
+      "glossophobia",
+      "public speaking"
+     ]
+    },
+    {
+     "answer": "Misophonia",
+     "tier": "low",
+     "aliases": [
+      "hating chewing sounds",
+      "hatred of chewing sounds",
+      "chewing sounds"
+     ]
+    },
+    {
+     "answer": "Flat feet",
+     "tier": "low",
+     "aliases": [
+      "fallen arches",
+      "flat foot",
+      "foot arches"
+     ]
+    },
+    {
+     "answer": "Stretch marks",
+     "tier": "low",
+     "aliases": [
+      "striae"
+     ]
+    },
+    {
+     "answer": "Bunions",
+     "tier": "low",
+     "aliases": [
+      "bunion"
+     ]
+    },
+    {
+     "answer": "Dandruff",
+     "tier": "low"
+    },
+    {
+     "answer": "Pain sensitivity",
+     "tier": "low",
+     "aliases": [
+      "pain tolerance",
+      "insensitivity to pain",
+      "pain",
+      "pain perception",
+      "pain threshold"
+     ]
+    },
+    {
+     "answer": "Having twins",
+     "tier": "low",
+     "aliases": [
+      "twinning",
+      "twins",
+      "fraternal twins",
+      "dizygotic twinning",
+      "fraternal twinning"
+     ]
+    },
+    {
+     "answer": "Shovel-shaped incisors",
+     "tier": "low",
+     "aliases": [
+      "shovel-shaped teeth",
+      "tooth shape",
+      "shovel teeth",
+      "teeth shape",
+      "tooth size"
+     ]
+    },
+    {
+     "answer": "Newborn hair",
+     "tier": "low",
+     "aliases": [
+      "baby hair amount",
+      "newborn hair amount",
+      "hair at birth"
+     ]
+    },
+    {
+     "answer": "Double-jointedness",
+     "tier": "low",
+     "aliases": [
+      "joint hypermobility",
+      "hypermobility",
+      "flexibility",
+      "double jointed",
+      "hypermobile joints",
+      "bendy joints",
+      "double joints"
+     ]
+    },
+    {
+     "answer": "Breast size",
+     "tier": "low",
+     "aliases": [
+      "bust size",
+      "cup size"
+     ]
+    },
+    {
+     "answer": "Risk-taking",
+     "tier": "low",
+     "aliases": [
+      "novelty seeking",
+      "thrill seeking",
+      "adventurousness",
+      "DRD4"
+     ]
+    },
+    {
+     "answer": "Hair on the knuckles",
+     "tier": "low",
+     "aliases": [
+      "mid-digital hair",
+      "knuckle hair",
+      "finger hair",
+      "mid-digit hair"
+     ]
+    },
+    {
+     "answer": "Fingerprint pattern",
+     "tier": "low",
+     "aliases": [
+      "fingerprints",
+      "fingerprint",
+      "fingerprint patterns",
+      "fingerprint whorls"
+     ]
+    },
+    {
+     "answer": "Intelligence",
+     "tier": "low",
+     "aliases": [
+      "IQ",
+      "educational attainment",
+      "cognitive ability"
+     ]
+    },
+    {
+     "answer": "Personality",
+     "tier": "low",
+     "aliases": [
+      "extraversion",
+      "neuroticism",
+      "extroversion",
+      "introversion"
+     ]
+    },
+    {
+     "answer": "Empathy",
+     "tier": "low"
+    },
+    {
+     "answer": "Shoe size",
+     "tier": "low",
+     "aliases": [
+      "foot size",
+      "feet size",
+      "big feet"
+     ]
+    },
+    {
+     "answer": "Ice cream flavor preference",
+     "tier": "off",
+     "aliases": [
+      "ice cream preference",
+      "vanilla or chocolate",
+      "favorite ice cream flavor"
+     ]
+    },
+    {
+     "answer": "Mismatched eyes",
+     "tier": "off",
+     "aliases": [
+      "heterochromia",
+      "different colored eyes",
+      "two different eye colors"
+     ]
+    },
+    {
+     "answer": "Cowlick",
+     "tier": "off",
+     "aliases": [
+      "hair whorl",
+      "hair whorl direction",
+      "hair swirl"
+     ]
+    },
+    {
+     "answer": "Double eyelid",
+     "tier": "off",
+     "aliases": [
+      "eyelid fold",
+      "epicanthic fold",
+      "monolid",
+      "eyelid shape",
+      "single eyelid"
+     ]
+    },
+    {
+     "answer": "Ear wiggling",
+     "tier": "off",
+     "aliases": [
+      "wiggling ears",
+      "ear wiggle",
+      "moving your ears"
+     ]
+    },
+    {
+     "answer": "Age at first period",
+     "tier": "off",
+     "aliases": [
+      "menarche",
+      "age at menarche",
+      "puberty timing",
+      "age of puberty",
+      "early puberty"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-07",
+   "text": "Name a biology word that ends in -type, -ploid or -zygous",
+   "difficulty": "easy",
+   "family": "genetics-words",
+   "note": "Wilhelm Johannsen coined two of these words, along with the word gene itself, in the early 1900s.",
+   "sources": [
+    "Wikipedia, Ploidy, https://en.wikipedia.org/wiki/Ploidy",
+    "Wikipedia, Zygosity, https://en.wikipedia.org/wiki/Zygosity",
+    "General knowledge: standard genetics and taxonomy vocabulary, taught in introductory biology courses"
+   ],
+   "answers": [
+    {
+     "answer": "Phenotype",
+     "tier": "well",
+     "aliases": [
+      "phenotypes"
+     ]
+    },
+    {
+     "answer": "Genotype",
+     "tier": "well",
+     "aliases": [
+      "genotypes"
+     ]
+    },
+    {
+     "answer": "Homozygous",
+     "tier": "well"
+    },
+    {
+     "answer": "Heterozygous",
+     "tier": "well"
+    },
+    {
+     "answer": "Diploid",
+     "tier": "well"
+    },
+    {
+     "answer": "Haploid",
+     "tier": "high"
+    },
+    {
+     "answer": "Karyotype",
+     "tier": "high"
+    },
+    {
+     "answer": "Wild type",
+     "tier": "high"
+    },
+    {
+     "answer": "Triploid",
+     "tier": "high"
+    },
+    {
+     "answer": "Tetraploid",
+     "tier": "high"
+    },
+    {
+     "answer": "Polyploid",
+     "tier": "high"
+    },
+    {
+     "answer": "Haplotype",
+     "tier": "mid"
+    },
+    {
+     "answer": "Aneuploid",
+     "tier": "mid"
+    },
+    {
+     "answer": "Serotype",
+     "tier": "mid"
+    },
+    {
+     "answer": "Hemizygous",
+     "tier": "mid"
+    },
+    {
+     "answer": "Isotype",
+     "tier": "mid"
+    },
+    {
+     "answer": "Hexaploid",
+     "tier": "mid"
+    },
+    {
+     "answer": "Blood type",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cell type",
+     "tier": "mid"
+    },
+    {
+     "answer": "Dizygous",
+     "tier": "mid"
+    },
+    {
+     "answer": "Monozygous",
+     "tier": "mid"
+    },
+    {
+     "answer": "Octoploid",
+     "tier": "mid",
+     "aliases": [
+      "octaploid"
+     ]
+    },
+    {
+     "answer": "Subtype",
+     "tier": "mid"
+    },
+    {
+     "answer": "Euploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Idiotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Allotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Ecotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Biotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Ribotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Mating type",
+     "tier": "low"
+    },
+    {
+     "answer": "Tissue type",
+     "tier": "low"
+    },
+    {
+     "answer": "Pentaploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Endophenotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Immunophenotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Nullizygous",
+     "tier": "low"
+    },
+    {
+     "answer": "Compound heterozygous",
+     "tier": "low"
+    },
+    {
+     "answer": "Holotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Paratype",
+     "tier": "low"
+    },
+    {
+     "answer": "Lectotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Neotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Chemotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Cytotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Morphotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Pathotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Clonotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Enterotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Chronotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Endotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Epitype",
+     "tier": "low"
+    },
+    {
+     "answer": "Syntype",
+     "tier": "low"
+    },
+    {
+     "answer": "Immunotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Phylotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Metabotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Archetype",
+     "tier": "low"
+    },
+    {
+     "answer": "Somatotype",
+     "tier": "low",
+     "aliases": [
+      "body type"
+     ]
+    },
+    {
+     "answer": "Stereotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Autozygous",
+     "tier": "low"
+    },
+    {
+     "answer": "Transheterozygous",
+     "tier": "low"
+    },
+    {
+     "answer": "Azygous",
+     "tier": "low"
+    },
+    {
+     "answer": "Homoploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Allopolyploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Autopolyploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Allotetraploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Autotetraploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Hyperdiploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypodiploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Haplodiploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Decaploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Dodecaploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Heptaploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Septaploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Nonaploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Monoploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Pseudodiploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Near-diploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Near-haploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Double heterozygous",
+     "tier": "low"
+    },
+    {
+     "answer": "Phage type",
+     "tier": "low"
+    },
+    {
+     "answer": "Sequence type",
+     "tier": "low"
+    },
+    {
+     "answer": "Diplotype",
+     "tier": "low"
+    },
+    {
+     "answer": "Autohexaploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Neopolyploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypotriploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypertriploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Autotriploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Allotriploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypoploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Hyperploid",
+     "tier": "low"
+    },
+    {
+     "answer": "Ideotype",
+     "tier": "off"
+    },
+    {
+     "answer": "Allozygous",
+     "tier": "off"
+    },
+    {
+     "answer": "Amphidiploid",
+     "tier": "off",
+     "aliases": [
+      "amphiploid"
+     ]
+    },
+    {
+     "answer": "Mixoploid",
+     "tier": "off"
+    },
+    {
+     "answer": "Endopolyploid",
+     "tier": "off"
+    },
+    {
+     "answer": "Dihaploid",
+     "tier": "off"
+    },
+    {
+     "answer": "Allohexaploid",
+     "tier": "off"
+    },
+    {
+     "answer": "Paleopolyploid",
+     "tier": "off"
+    },
+    {
+     "answer": "Spoligotype",
+     "tier": "off"
+    },
+    {
+     "answer": "Epigenotype",
+     "tier": "off"
+    },
+    {
+     "answer": "Zymotype",
+     "tier": "off"
+    },
+    {
+     "answer": "Pulsotype",
+     "tier": "off"
+    },
+    {
+     "answer": "Polyzygous",
+     "tier": "off"
+    }
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-08",
+   "text": "Name an inherited human condition that affects red blood cells, hemoglobin, platelets, clotting or iron levels",
+   "difficulty": "easy",
+   "family": "blood-disorders",
+   "note": "Carrying one copy of the sickle variant protects against severe malaria, which is why it stayed common in some regions.",
+   "sources": [
+    "Wikipedia, List of hematologic conditions, https://en.wikipedia.org/wiki/List_of_hematologic_conditions",
+    "Wikipedia, List of genetic disorders, https://en.wikipedia.org/wiki/List_of_genetic_disorders"
+   ],
+   "answers": [
+    {
+     "answer": "Sickle cell disease",
+     "tier": "well",
+     "aliases": [
+      "sickle cell anemia",
+      "sickle cell",
+      "SCD",
+      "sickle cell anaemia",
+      "HbSS",
+      "drepanocytosis",
+      "Sickle cell syndrome"
+     ]
+    },
+    {
+     "answer": "Hemophilia A",
+     "tier": "well",
+     "aliases": [
+      "hemophilia",
+      "haemophilia",
+      "haemophilia A",
+      "factor VIII deficiency",
+      "factor 8 deficiency",
+      "classic hemophilia"
+     ]
+    },
+    {
+     "answer": "Beta thalassemia",
+     "tier": "high",
+     "aliases": [
+      "thalassemia",
+      "beta thalassaemia",
+      "thalassaemia",
+      "Cooley's anemia",
+      "Mediterranean anemia",
+      "β-thal",
+      "beta thal",
+      "thalassemia major",
+      "Cooley anemia"
+     ]
+    },
+    {
+     "answer": "Hemochromatosis",
+     "tier": "high",
+     "aliases": [
+      "hereditary hemochromatosis",
+      "haemochromatosis",
+      "HFE hemochromatosis",
+      "iron overload",
+      "hereditary haemochromatosis",
+      "bronze diabetes"
+     ]
+    },
+    {
+     "answer": "Hemophilia B",
+     "tier": "high",
+     "aliases": [
+      "Christmas disease",
+      "haemophilia B",
+      "factor IX deficiency",
+      "factor 9 deficiency",
+      "Christmas",
+      "Christmas syndrome"
+     ]
+    },
+    {
+     "answer": "von Willebrand disease",
+     "tier": "high",
+     "aliases": [
+      "vWD",
+      "von Willebrand's",
+      "von Willebrand factor deficiency",
+      "Willebrand",
+      "von Willebrand",
+      "von Willebrand syndrome"
+     ]
+    },
+    {
+     "answer": "Alpha thalassemia",
+     "tier": "mid",
+     "aliases": [
+      "alpha thalassaemia",
+      "alpha thal",
+      "hemoglobin H disease",
+      "HbH disease",
+      "hemoglobin H",
+      "hemoglobin H syndrome",
+      "HbH",
+      "HbH syndrome"
+     ]
+    },
+    {
+     "answer": "G6PD deficiency",
+     "tier": "mid",
+     "aliases": [
+      "favism",
+      "glucose-6-phosphate dehydrogenase deficiency",
+      "G6PD"
+     ]
+    },
+    {
+     "answer": "Fanconi anemia",
+     "tier": "mid",
+     "aliases": [
+      "Fanconi anaemia",
+      "Fanconi's anemia",
+      "Fanconi",
+      "FA"
+     ]
+    },
+    {
+     "answer": "Hereditary spherocytosis",
+     "tier": "mid",
+     "aliases": [
+      "spherocytosis",
+      "HS",
+      "Minkowski-Chauffard disease",
+      "Minkowski-Chauffard",
+      "Minkowski-Chauffard syndrome"
+     ]
+    },
+    {
+     "answer": "Factor V Leiden",
+     "tier": "mid",
+     "aliases": [
+      "factor 5 Leiden",
+      "FVL",
+      "factor V Leiden thrombophilia",
+      "thrombophilia",
+      "activated protein C resistance"
+     ]
+    },
+    {
+     "answer": "Methemoglobinemia",
+     "tier": "mid",
+     "aliases": [
+      "blue skin disease",
+      "congenital methemoglobinemia",
+      "hereditary methemoglobinemia",
+      "methaemoglobinaemia",
+      "blue people of Kentucky",
+      "cytochrome b5 reductase deficiency",
+      "blue Fugates",
+      "blue skin",
+      "blue skin syndrome"
+     ]
+    },
+    {
+     "answer": "Porphyria",
+     "tier": "mid",
+     "aliases": [
+      "porphyrias",
+      "vampire disease",
+      "acute intermittent porphyria",
+      "AIP",
+      "vampire",
+      "vampire syndrome"
+     ]
+    },
+    {
+     "answer": "Hemophilia C",
+     "tier": "mid",
+     "aliases": [
+      "haemophilia C",
+      "factor XI deficiency",
+      "factor 11 deficiency",
+      "Rosenthal syndrome",
+      "Rosenthal",
+      "Rosenthal disease"
+     ]
+    },
+    {
+     "answer": "Diamond-Blackfan anemia",
+     "tier": "low",
+     "aliases": [
+      "DBA",
+      "Diamond-Blackfan",
+      "Diamond Blackfan syndrome",
+      "Diamond-Blackfan anaemia",
+      "Diamond Blackfan disease"
+     ]
+    },
+    {
+     "answer": "Hereditary elliptocytosis",
+     "tier": "low",
+     "aliases": [
+      "elliptocytosis",
+      "ovalocytosis"
+     ]
+    },
+    {
+     "answer": "Pyruvate kinase deficiency",
+     "tier": "low",
+     "aliases": [
+      "PK deficiency"
+     ]
+    },
+    {
+     "answer": "Sideroblastic anemia",
+     "tier": "low",
+     "aliases": [
+      "X-linked sideroblastic anemia",
+      "congenital sideroblastic anemia",
+      "XLSA",
+      "hereditary sideroblastic anemia"
+     ]
+    },
+    {
+     "answer": "Erythropoietic protoporphyria",
+     "tier": "low",
+     "aliases": [
+      "EPP",
+      "protoporphyria"
+     ]
+    },
+    {
+     "answer": "Congenital erythropoietic porphyria",
+     "tier": "low",
+     "aliases": [
+      "Gunther disease",
+      "Günther disease",
+      "CEP",
+      "Gunther",
+      "Gunther syndrome",
+      "Günther",
+      "Günther syndrome"
+     ]
+    },
+    {
+     "answer": "Protein C deficiency",
+     "tier": "low"
+    },
+    {
+     "answer": "Protein S deficiency",
+     "tier": "low"
+    },
+    {
+     "answer": "Antithrombin deficiency",
+     "tier": "low",
+     "aliases": [
+      "antithrombin III deficiency",
+      "AT deficiency",
+      "ATIII deficiency"
+     ]
+    },
+    {
+     "answer": "Prothrombin thrombophilia",
+     "tier": "low",
+     "aliases": [
+      "prothrombin G20210A",
+      "factor II mutation",
+      "prothrombin gene mutation",
+      "prothrombin mutation",
+      "factor II Leiden"
+     ]
+    },
+    {
+     "answer": "Factor VII deficiency",
+     "tier": "low",
+     "aliases": [
+      "factor 7 deficiency"
+     ]
+    },
+    {
+     "answer": "Factor X deficiency",
+     "tier": "low",
+     "aliases": [
+      "factor 10 deficiency",
+      "Stuart-Prower deficiency",
+      "Stuart-Prower factor deficiency"
+     ]
+    },
+    {
+     "answer": "Factor V deficiency",
+     "tier": "low",
+     "aliases": [
+      "factor 5 deficiency",
+      "parahemophilia",
+      "Owren's disease",
+      "Owren's",
+      "Owren's syndrome"
+     ]
+    },
+    {
+     "answer": "Factor XIII deficiency",
+     "tier": "low",
+     "aliases": [
+      "factor 13 deficiency"
+     ]
+    },
+    {
+     "answer": "Factor XII deficiency",
+     "tier": "low",
+     "aliases": [
+      "factor 12 deficiency",
+      "Hageman factor deficiency",
+      "Hageman trait"
+     ]
+    },
+    {
+     "answer": "Prothrombin deficiency",
+     "tier": "low",
+     "aliases": [
+      "factor II deficiency",
+      "factor 2 deficiency",
+      "hypoprothrombinemia"
+     ]
+    },
+    {
+     "answer": "Afibrinogenemia",
+     "tier": "low",
+     "aliases": [
+      "fibrinogen deficiency",
+      "congenital afibrinogenemia",
+      "hypofibrinogenemia"
+     ]
+    },
+    {
+     "answer": "Glanzmann thrombasthenia",
+     "tier": "low",
+     "aliases": [
+      "Glanzmann's",
+      "Glanzmann disease",
+      "Glanzmann",
+      "Glanzmann syndrome"
+     ]
+    },
+    {
+     "answer": "Bernard-Soulier syndrome",
+     "tier": "low",
+     "aliases": [
+      "giant platelet syndrome",
+      "Bernard-Soulier",
+      "Bernard-Soulier disease",
+      "giant platelet",
+      "giant platelet disease"
+     ]
+    },
+    {
+     "answer": "Wiskott-Aldrich syndrome",
+     "tier": "low",
+     "aliases": [
+      "WAS",
+      "Wiskott Aldrich",
+      "Wiskott-Aldrich disease"
+     ]
+    },
+    {
+     "answer": "Gray platelet syndrome",
+     "tier": "low",
+     "aliases": [
+      "grey platelet syndrome",
+      "Gray platelet",
+      "Gray platelet disease",
+      "grey platelet",
+      "grey platelet disease"
+     ]
+    },
+    {
+     "answer": "May-Hegglin anomaly",
+     "tier": "low",
+     "aliases": [
+      "May-Hegglin",
+      "MYH9-related disorder",
+      "MYH9 disease",
+      "MYH9-related disease",
+      "Fechtner syndrome",
+      "Epstein syndrome",
+      "MYH9",
+      "MYH9 syndrome",
+      "MYH9-related",
+      "MYH9-related syndrome",
+      "Fechtner",
+      "Fechtner disease",
+      "Epstein",
+      "Epstein disease"
+     ]
+    },
+    {
+     "answer": "Thrombocytopenia-absent radius syndrome",
+     "tier": "low",
+     "aliases": [
+      "TAR syndrome",
+      "TAR",
+      "thrombocytopenia absent radius",
+      "Thrombocytopenia-absent radius disease",
+      "TAR disease"
+     ]
+    },
+    {
+     "answer": "Congenital amegakaryocytic thrombocytopenia",
+     "tier": "low",
+     "aliases": [
+      "CAMT",
+      "amegakaryocytic thrombocytopenia"
+     ]
+    },
+    {
+     "answer": "Upshaw-Schulman syndrome",
+     "tier": "low",
+     "aliases": [
+      "congenital thrombotic thrombocytopenic purpura",
+      "congenital TTP",
+      "hereditary TTP",
+      "TTP",
+      "Upshaw-Schulman",
+      "Upshaw-Schulman disease"
+     ]
+    },
+    {
+     "answer": "Familial platelet disorder",
+     "tier": "low",
+     "aliases": [
+      "RUNX1 familial platelet disorder",
+      "FPD/AML",
+      "familial thrombocytopenia",
+      "inherited thrombocytopenia",
+      "hereditary thrombocytopenia"
+     ]
+    },
+    {
+     "answer": "Hermansky-Pudlak syndrome",
+     "tier": "low",
+     "aliases": [
+      "HPS",
+      "Hermansky Pudlak",
+      "Hermansky-Pudlak disease"
+     ]
+    },
+    {
+     "answer": "Chediak-Higashi syndrome",
+     "tier": "low",
+     "aliases": [
+      "Chédiak-Higashi",
+      "Chediak-Higashi",
+      "Chediak-Higashi disease"
+     ]
+    },
+    {
+     "answer": "Dyskeratosis congenita",
+     "tier": "low",
+     "aliases": [
+      "DKC",
+      "telomere biology disorder",
+      "Zinsser-Cole-Engman syndrome",
+      "Zinsser-Cole-Engman",
+      "Zinsser-Cole-Engman disease"
+     ]
+    },
+    {
+     "answer": "Shwachman-Diamond syndrome",
+     "tier": "low",
+     "aliases": [
+      "SDS",
+      "Shwachman Diamond",
+      "Shwachman-Diamond disease"
+     ]
+    },
+    {
+     "answer": "Congenital dyserythropoietic anemia",
+     "tier": "low",
+     "aliases": [
+      "CDA",
+      "HEMPAS",
+      "dyserythropoietic anemia"
+     ]
+    },
+    {
+     "answer": "Hereditary xerocytosis",
+     "tier": "low",
+     "aliases": [
+      "dehydrated hereditary stomatocytosis",
+      "hereditary stomatocytosis",
+      "stomatocytosis",
+      "xerocytosis"
+     ]
+    },
+    {
+     "answer": "Hereditary persistence of fetal hemoglobin",
+     "tier": "low",
+     "aliases": [
+      "HPFH",
+      "persistent fetal hemoglobin"
+     ]
+    },
+    {
+     "answer": "Hemoglobin C disease",
+     "tier": "low",
+     "aliases": [
+      "HbC disease",
+      "hemoglobin C",
+      "HbC",
+      "HbCC",
+      "Hemoglobin C syndrome",
+      "HbC syndrome"
+     ]
+    },
+    {
+     "answer": "Hemoglobin E disease",
+     "tier": "low",
+     "aliases": [
+      "HbE disease",
+      "hemoglobin E",
+      "HbE",
+      "Hemoglobin E syndrome",
+      "HbE syndrome"
+     ]
+    },
+    {
+     "answer": "Hemoglobin SC disease",
+     "tier": "low",
+     "aliases": [
+      "HbSC disease",
+      "HbSC",
+      "hemoglobin SC",
+      "Hemoglobin SC syndrome",
+      "HbSC syndrome"
+     ]
+    },
+    {
+     "answer": "Sickle cell trait",
+     "tier": "low",
+     "aliases": [
+      "sickle trait",
+      "HbAS"
+     ]
+    },
+    {
+     "answer": "Hereditary hemorrhagic telangiectasia",
+     "tier": "low",
+     "aliases": [
+      "HHT",
+      "Osler-Weber-Rendu syndrome",
+      "Osler-Weber-Rendu disease",
+      "Osler-Weber-Rendu"
+     ]
+    },
+    {
+     "answer": "Familial erythrocytosis",
+     "tier": "low",
+     "aliases": [
+      "Chuvash polycythemia",
+      "familial polycythemia",
+      "primary familial polycythemia",
+      "congenital erythrocytosis",
+      "hereditary erythrocytosis",
+      "polycythemia"
+     ]
+    },
+    {
+     "answer": "McLeod syndrome",
+     "tier": "low",
+     "aliases": [
+      "McLeod",
+      "McLeod disease"
+     ]
+    },
+    {
+     "answer": "Pearson syndrome",
+     "tier": "low",
+     "aliases": [
+      "Pearson marrow-pancreas syndrome",
+      "Pearson",
+      "Pearson disease",
+      "Pearson marrow-pancreas",
+      "Pearson marrow-pancreas disease"
+     ]
+    },
+    {
+     "answer": "Aceruloplasminemia",
+     "tier": "low",
+     "aliases": [
+      "ceruloplasmin deficiency"
+     ]
+    },
+    {
+     "answer": "IRIDA",
+     "tier": "low",
+     "aliases": [
+      "iron-refractory iron deficiency anemia",
+      "TMPRSS6 deficiency"
+     ]
+    },
+    {
+     "answer": "Juvenile hemochromatosis",
+     "tier": "low",
+     "aliases": [
+      "hemochromatosis type 2",
+      "juvenile haemochromatosis"
+     ]
+    },
+    {
+     "answer": "Atransferrinemia",
+     "tier": "off",
+     "aliases": [
+      "hypotransferrinemia",
+      "congenital atransferrinemia"
+     ]
+    },
+    {
+     "answer": "Triosephosphate isomerase deficiency",
+     "tier": "off",
+     "aliases": [
+      "TPI deficiency",
+      "TPI1 deficiency"
+     ]
+    },
+    {
+     "answer": "Rh null syndrome",
+     "tier": "off",
+     "aliases": [
+      "Rhnull",
+      "golden blood",
+      "Rh deficiency",
+      "Rh null disease"
+     ]
+    },
+    {
+     "answer": "Southeast Asian ovalocytosis",
+     "tier": "off",
+     "aliases": [
+      "SAO",
+      "Melanesian ovalocytosis"
+     ]
+    },
+    {
+     "answer": "Scott syndrome",
+     "tier": "off",
+     "aliases": [
+      "Scott",
+      "Scott disease"
+     ]
+    },
+    {
+     "answer": "Quebec platelet disorder",
+     "tier": "off",
+     "aliases": [
+      "factor V Quebec"
+     ]
+    },
+    {
+     "answer": "Dysfibrinogenemia",
+     "tier": "off",
+     "aliases": [
+      "congenital dysfibrinogenemia"
+     ]
+    },
+    {
+     "answer": "Plasminogen deficiency",
+     "tier": "off",
+     "aliases": [
+      "hypoplasminogenemia",
+      "congenital plasminogen deficiency"
+     ]
+    },
+    {
+     "answer": "Imerslund-Gräsbeck syndrome",
+     "tier": "off",
+     "aliases": [
+      "Imerslund-Grasbeck",
+      "congenital pernicious anemia",
+      "inherited B12 malabsorption",
+      "Imerslund-Gräsbeck",
+      "Imerslund-Gräsbeck disease"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "text": "Name a cell line used in labs that did not come from a human, such as one from a rodent, monkey or insect",
+   "difficulty": "medium",
+   "family": "cell-lines",
+   "note": "The Madin-Darby cocker spaniel of 1958 lives on in a kidney cell line that is still used to grow flu virus.",
+   "sources": [
+    "Cellosaurus, https://www.cellosaurus.org/ (species of each line checked through its search API)",
+    "Wikipedia, Immortalised cell line, https://en.wikipedia.org/wiki/Immortalised_cell_line"
+   ],
+   "answers": [
+    {
+     "answer": "CHO",
+     "tier": "well",
+     "aliases": [
+      "Chinese hamster ovary",
+      "CHO-K1",
+      "CHO cells",
+      "Chinese hamster ovary cells",
+      "CHO-K1 cells"
+     ]
+    },
+    {
+     "answer": "COS-7",
+     "tier": "high",
+     "aliases": [
+      "COS",
+      "COS-7 cells",
+      "COS cells"
+     ]
+    },
+    {
+     "answer": "Vero",
+     "tier": "high",
+     "aliases": [
+      "Vero E6",
+      "Vero 76",
+      "Vero cells",
+      "Vero E6 cells",
+      "Vero 76 cells"
+     ]
+    },
+    {
+     "answer": "NIH 3T3",
+     "tier": "high",
+     "aliases": [
+      "3T3",
+      "NIH 3T3 cells",
+      "3T3 cells"
+     ]
+    },
+    {
+     "answer": "Sf9",
+     "tier": "high",
+     "aliases": [
+      "Sf9 cells"
+     ]
+    },
+    {
+     "answer": "MDCK",
+     "tier": "high",
+     "aliases": [
+      "Madin-Darby canine kidney",
+      "MDCK cells",
+      "Madin-Darby canine kidney cells"
+     ]
+    },
+    {
+     "answer": "S2",
+     "tier": "high",
+     "aliases": [
+      "Schneider 2",
+      "S2R+",
+      "Drosophila S2",
+      "Schneider",
+      "Schneider's",
+      "S2 cells",
+      "Schneider 2 cells",
+      "S2R+ cells",
+      "Drosophila S2 cells",
+      "Schneider cells",
+      "Schneider's cells"
+     ]
+    },
+    {
+     "answer": "BHK-21",
+     "tier": "mid",
+     "aliases": [
+      "BHK",
+      "baby hamster kidney",
+      "BHK-21 cells",
+      "BHK cells",
+      "baby hamster kidney cells"
+     ]
+    },
+    {
+     "answer": "RAW 264.7",
+     "tier": "mid",
+     "aliases": [
+      "RAW",
+      "RAW264",
+      "RAW macrophages",
+      "RAW 264.7 cells",
+      "RAW cells",
+      "RAW264 cells",
+      "RAW macrophages cells"
+     ]
+    },
+    {
+     "answer": "PC-12",
+     "tier": "mid",
+     "aliases": [
+      "PC-12 cells"
+     ]
+    },
+    {
+     "answer": "L929",
+     "tier": "mid",
+     "aliases": [
+      "NCTC clone 929",
+      "L cells",
+      "L929 cells",
+      "NCTC clone 929 cells"
+     ]
+    },
+    {
+     "answer": "B16",
+     "tier": "mid",
+     "aliases": [
+      "B16-F10",
+      "B16-F1",
+      "B16-F0",
+      "B16 melanoma",
+      "B16 cells",
+      "B16-F10 cells",
+      "B16-F1 cells",
+      "B16-F0 cells",
+      "B16 melanoma cells"
+     ]
+    },
+    {
+     "answer": "4T1",
+     "tier": "mid",
+     "aliases": [
+      "4T1 cells"
+     ]
+    },
+    {
+     "answer": "CT26",
+     "tier": "mid",
+     "aliases": [
+      "CT26.WT",
+      "Colon 26",
+      "CT26 cells",
+      "CT26.WT cells",
+      "Colon 26 cells"
+     ]
+    },
+    {
+     "answer": "C2C12",
+     "tier": "mid",
+     "aliases": [
+      "C2C12 cells"
+     ]
+    },
+    {
+     "answer": "3T3-L1",
+     "tier": "mid",
+     "aliases": [
+      "3T3-L1 cells"
+     ]
+    },
+    {
+     "answer": "High Five",
+     "tier": "mid",
+     "aliases": [
+      "Hi5",
+      "BTI-TN-5B1-4",
+      "Tn5",
+      "High Five cells",
+      "Hi5 cells",
+      "BTI-TN-5B1-4 cells",
+      "Tn5 cells"
+     ]
+    },
+    {
+     "answer": "Sf21",
+     "tier": "mid",
+     "aliases": [
+      "Sf21 cells"
+     ]
+    },
+    {
+     "answer": "Neuro-2a",
+     "tier": "mid",
+     "aliases": [
+      "N2a",
+      "Neuro-2a cells",
+      "N2a cells"
+     ]
+    },
+    {
+     "answer": "Lewis lung carcinoma",
+     "tier": "mid",
+     "aliases": [
+      "LLC",
+      "LL/2",
+      "LLC1",
+      "Lewis lung carcinoma cells",
+      "LLC cells",
+      "LL/2 cells",
+      "LLC1 cells"
+     ]
+    },
+    {
+     "answer": "mouse embryonic fibroblasts",
+     "tier": "mid",
+     "aliases": [
+      "MEF",
+      "MEFs",
+      "immortalized MEFs",
+      "3T3 MEF",
+      "SV40 MEF",
+      "mouse embryonic fibroblast",
+      "mouse embryonic fibroblasts cells",
+      "MEF cells",
+      "MEFs cells",
+      "immortalized MEFs cells",
+      "3T3 MEF cells",
+      "SV40 MEF cells",
+      "mouse embryonic fibroblast cells"
+     ]
+    },
+    {
+     "answer": "CHO-S",
+     "tier": "mid",
+     "aliases": [
+      "CHO-S cells"
+     ]
+    },
+    {
+     "answer": "J774",
+     "tier": "mid",
+     "aliases": [
+      "J774A.1",
+      "J774 cells",
+      "J774A.1 cells"
+     ]
+    },
+    {
+     "answer": "mouse embryonic stem cells",
+     "tier": "mid",
+     "aliases": [
+      "mESC",
+      "mESCs",
+      "mouse ES cells",
+      "mESC cells",
+      "mESCs cells"
+     ]
+    },
+    {
+     "answer": "COS-1",
+     "tier": "low",
+     "aliases": [
+      "COS-1 cells"
+     ]
+    },
+    {
+     "answer": "CV-1",
+     "tier": "low",
+     "aliases": [
+      "CV-1 cells"
+     ]
+    },
+    {
+     "answer": "BSC-1",
+     "tier": "low",
+     "aliases": [
+      "BSC-1 cells"
+     ]
+    },
+    {
+     "answer": "MA104",
+     "tier": "low",
+     "aliases": [
+      "MA104 cells"
+     ]
+    },
+    {
+     "answer": "LLC-MK2",
+     "tier": "low",
+     "aliases": [
+      "LLC-MK2 cells"
+     ]
+    },
+    {
+     "answer": "LLC-PK1",
+     "tier": "low",
+     "aliases": [
+      "LLC-PK1 cells"
+     ]
+    },
+    {
+     "answer": "PK-15",
+     "tier": "low",
+     "aliases": [
+      "PK-15 cells"
+     ]
+    },
+    {
+     "answer": "MDBK",
+     "tier": "low",
+     "aliases": [
+      "Madin-Darby bovine kidney",
+      "MDBK cells",
+      "Madin-Darby bovine kidney cells"
+     ]
+    },
+    {
+     "answer": "CRFK",
+     "tier": "low",
+     "aliases": [
+      "Crandell-Rees feline kidney",
+      "CRFK cells",
+      "Crandell-Rees feline kidney cells"
+     ]
+    },
+    {
+     "answer": "MC38",
+     "tier": "low",
+     "aliases": [
+      "MC38 cells"
+     ]
+    },
+    {
+     "answer": "EL4",
+     "tier": "low",
+     "aliases": [
+      "EL4 cells"
+     ]
+    },
+    {
+     "answer": "P815",
+     "tier": "low",
+     "aliases": [
+      "P815 cells"
+     ]
+    },
+    {
+     "answer": "YAC-1",
+     "tier": "low",
+     "aliases": [
+      "YAC-1 cells"
+     ]
+    },
+    {
+     "answer": "BV-2",
+     "tier": "low",
+     "aliases": [
+      "BV-2 cells"
+     ]
+    },
+    {
+     "answer": "P388",
+     "tier": "low",
+     "aliases": [
+      "P388D1",
+      "P388 cells",
+      "P388D1 cells"
+     ]
+    },
+    {
+     "answer": "L1210",
+     "tier": "low",
+     "aliases": [
+      "L1210 cells"
+     ]
+    },
+    {
+     "answer": "NSC-34",
+     "tier": "low",
+     "aliases": [
+      "NSC-34 cells"
+     ]
+    },
+    {
+     "answer": "HT-22",
+     "tier": "low",
+     "aliases": [
+      "HT-22 cells"
+     ]
+    },
+    {
+     "answer": "GT1-7",
+     "tier": "low",
+     "aliases": [
+      "GT1-7 cells"
+     ]
+    },
+    {
+     "answer": "MIN6",
+     "tier": "low",
+     "aliases": [
+      "MIN6 cells"
+     ]
+    },
+    {
+     "answer": "INS-1",
+     "tier": "low",
+     "aliases": [
+      "INS-1E",
+      "INS-1 832/13",
+      "INS-1 cells",
+      "INS-1E cells",
+      "INS-1 832/13 cells"
+     ]
+    },
+    {
+     "answer": "RIN-m5F",
+     "tier": "low",
+     "aliases": [
+      "RIN-m5F cells"
+     ]
+    },
+    {
+     "answer": "GH3",
+     "tier": "low",
+     "aliases": [
+      "GH3 cells"
+     ]
+    },
+    {
+     "answer": "AtT-20",
+     "tier": "low",
+     "aliases": [
+      "AtT-20 cells"
+     ]
+    },
+    {
+     "answer": "H9c2",
+     "tier": "low",
+     "aliases": [
+      "H9c2 cells"
+     ]
+    },
+    {
+     "answer": "HL-1",
+     "tier": "low",
+     "aliases": [
+      "HL-1 cells"
+     ]
+    },
+    {
+     "answer": "L6",
+     "tier": "low",
+     "aliases": [
+      "L6 myoblast",
+      "L6 cells",
+      "L6 myoblast cells"
+     ]
+    },
+    {
+     "answer": "NRK",
+     "tier": "low",
+     "aliases": [
+      "NRK-52E",
+      "NRK-49F",
+      "normal rat kidney",
+      "NRK cells",
+      "NRK-52E cells",
+      "NRK-49F cells",
+      "normal rat kidney cells"
+     ]
+    },
+    {
+     "answer": "RBL-2H3",
+     "tier": "low",
+     "aliases": [
+      "RBL",
+      "RBL-2H3 cells",
+      "RBL cells"
+     ]
+    },
+    {
+     "answer": "C6",
+     "tier": "low",
+     "aliases": [
+      "C6 glioma",
+      "C6 cells",
+      "C6 glioma cells"
+     ]
+    },
+    {
+     "answer": "Rat-1",
+     "tier": "low",
+     "aliases": [
+      "Rat-1 cells"
+     ]
+    },
+    {
+     "answer": "REF52",
+     "tier": "low",
+     "aliases": [
+      "REF52 cells"
+     ]
+    },
+    {
+     "answer": "IEC-6",
+     "tier": "low",
+     "aliases": [
+      "IEC-6 cells"
+     ]
+    },
+    {
+     "answer": "PCCL3",
+     "tier": "low",
+     "aliases": [
+      "PCCL3 cells"
+     ]
+    },
+    {
+     "answer": "FRTL-5",
+     "tier": "low",
+     "aliases": [
+      "FRTL-5 cells"
+     ]
+    },
+    {
+     "answer": "H4IIE",
+     "tier": "low",
+     "aliases": [
+      "H4IIE cells"
+     ]
+    },
+    {
+     "answer": "Hepa 1-6",
+     "tier": "low",
+     "aliases": [
+      "Hepa 1-6 cells"
+     ]
+    },
+    {
+     "answer": "Hepa-1c1c7",
+     "tier": "low",
+     "aliases": [
+      "Hepa-1c1c7 cells"
+     ]
+    },
+    {
+     "answer": "AML12",
+     "tier": "low",
+     "aliases": [
+      "AML12 cells"
+     ]
+    },
+    {
+     "answer": "NMuMG",
+     "tier": "low",
+     "aliases": [
+      "NMuMG cells"
+     ]
+    },
+    {
+     "answer": "EpH4",
+     "tier": "low",
+     "aliases": [
+      "EpH4-Ev",
+      "EpH4 cells",
+      "EpH4-Ev cells"
+     ]
+    },
+    {
+     "answer": "IMCD-3",
+     "tier": "low",
+     "aliases": [
+      "mIMCD-3",
+      "IMCD-3 cells",
+      "mIMCD-3 cells"
+     ]
+    },
+    {
+     "answer": "TM3",
+     "tier": "low",
+     "aliases": [
+      "TM3 cells"
+     ]
+    },
+    {
+     "answer": "TM4",
+     "tier": "low",
+     "aliases": [
+      "TM4 cells"
+     ]
+    },
+    {
+     "answer": "R1 ES",
+     "tier": "low",
+     "aliases": [
+      "R1",
+      "R1 mouse ES",
+      "R1 ES cells",
+      "R1 cells",
+      "R1 mouse ES cells"
+     ]
+    },
+    {
+     "answer": "E14",
+     "tier": "low",
+     "aliases": [
+      "E14TG2a",
+      "E14 ES",
+      "E14 cells",
+      "E14TG2a cells",
+      "E14 ES cells"
+     ]
+    },
+    {
+     "answer": "J1 ES",
+     "tier": "low",
+     "aliases": [
+      "J1",
+      "J1 mouse ES",
+      "J1 ES cells",
+      "J1 cells",
+      "J1 mouse ES cells"
+     ]
+    },
+    {
+     "answer": "F9",
+     "tier": "low",
+     "aliases": [
+      "F9 cells"
+     ]
+    },
+    {
+     "answer": "P19",
+     "tier": "low",
+     "aliases": [
+      "P19 cells"
+     ]
+    },
+    {
+     "answer": "MC3T3-E1",
+     "tier": "low",
+     "aliases": [
+      "MC3T3",
+      "MC3T3-E1 cells",
+      "MC3T3 cells"
+     ]
+    },
+    {
+     "answer": "C3H/10T1/2",
+     "tier": "low",
+     "aliases": [
+      "10T1/2",
+      "C3H/10T1/2 cells",
+      "10T1/2 cells"
+     ]
+    },
+    {
+     "answer": "ST2",
+     "tier": "low",
+     "aliases": [
+      "ST2 cells"
+     ]
+    },
+    {
+     "answer": "OP9",
+     "tier": "low",
+     "aliases": [
+      "OP9 cells"
+     ]
+    },
+    {
+     "answer": "ATDC5",
+     "tier": "low",
+     "aliases": [
+      "ATDC5 cells"
+     ]
+    },
+    {
+     "answer": "Ba/F3",
+     "tier": "low",
+     "aliases": [
+      "Ba/F3 cells"
+     ]
+    },
+    {
+     "answer": "32D",
+     "tier": "low",
+     "aliases": [
+      "32D cells"
+     ]
+    },
+    {
+     "answer": "WEHI-231",
+     "tier": "low",
+     "aliases": [
+      "WEHI-231 cells"
+     ]
+    },
+    {
+     "answer": "WEHI-3",
+     "tier": "low",
+     "aliases": [
+      "WEHI-3 cells"
+     ]
+    },
+    {
+     "answer": "A20",
+     "tier": "low",
+     "aliases": [
+      "A20 cells"
+     ]
+    },
+    {
+     "answer": "CTLL-2",
+     "tier": "low",
+     "aliases": [
+      "CTLL",
+      "CTLL-2 cells",
+      "CTLL cells"
+     ]
+    },
+    {
+     "answer": "HT-2",
+     "tier": "low",
+     "aliases": [
+      "HT-2 cells"
+     ]
+    },
+    {
+     "answer": "Sp2/0",
+     "tier": "low",
+     "aliases": [
+      "Sp2/0-Ag14",
+      "SP2",
+      "Sp2/0 cells",
+      "Sp2/0-Ag14 cells",
+      "SP2 cells"
+     ]
+    },
+    {
+     "answer": "NS0",
+     "tier": "low",
+     "aliases": [
+      "NS0 cells"
+     ]
+    },
+    {
+     "answer": "P3X63Ag8.653",
+     "tier": "low",
+     "aliases": [
+      "X63",
+      "P3X63",
+      "X63-Ag8.653",
+      "P3X63Ag8.653 cells",
+      "X63 cells",
+      "P3X63 cells",
+      "X63-Ag8.653 cells"
+     ]
+    },
+    {
+     "answer": "DC2.4",
+     "tier": "low",
+     "aliases": [
+      "DC2.4 cells"
+     ]
+    },
+    {
+     "answer": "RMA-S",
+     "tier": "low",
+     "aliases": [
+      "RMA-S cells"
+     ]
+    },
+    {
+     "answer": "RMA",
+     "tier": "low",
+     "aliases": [
+      "RMA cells"
+     ]
+    },
+    {
+     "answer": "MEL",
+     "tier": "low",
+     "aliases": [
+      "murine erythroleukemia",
+      "MEL-745A",
+      "MEL cells",
+      "murine erythroleukemia cells",
+      "MEL-745A cells"
+     ]
+    },
+    {
+     "answer": "G1E",
+     "tier": "low",
+     "aliases": [
+      "G1E-ER4",
+      "G1E cells",
+      "G1E-ER4 cells"
+     ]
+    },
+    {
+     "answer": "V79",
+     "tier": "low",
+     "aliases": [
+      "V79-4",
+      "V79 cells",
+      "V79-4 cells"
+     ]
+    },
+    {
+     "answer": "CHO DG44",
+     "tier": "low",
+     "aliases": [
+      "DG44",
+      "CHO DG44 cells",
+      "DG44 cells"
+     ]
+    },
+    {
+     "answer": "CHO DXB11",
+     "tier": "low",
+     "aliases": [
+      "DUXB11",
+      "DXB11",
+      "CHO-DUKX",
+      "CHO DXB11 cells",
+      "DUXB11 cells",
+      "DXB11 cells",
+      "CHO-DUKX cells"
+     ]
+    },
+    {
+     "answer": "CHO pgsA-745",
+     "tier": "low",
+     "aliases": [
+      "pgsA-745",
+      "CHO pgsA-745 cells",
+      "pgsA-745 cells"
+     ]
+    },
+    {
+     "answer": "HIT-T15",
+     "tier": "low",
+     "aliases": [
+      "HIT",
+      "HIT-T15 cells",
+      "HIT cells"
+     ]
+    },
+    {
+     "answer": "DT40",
+     "tier": "low",
+     "aliases": [
+      "DT40 cells"
+     ]
+    },
+    {
+     "answer": "DF-1",
+     "tier": "low",
+     "aliases": [
+      "DF-1 cells"
+     ]
+    },
+    {
+     "answer": "LMH",
+     "tier": "low",
+     "aliases": [
+      "LMH cells"
+     ]
+    },
+    {
+     "answer": "QT6",
+     "tier": "low",
+     "aliases": [
+      "QT6 cells"
+     ]
+    },
+    {
+     "answer": "A6",
+     "tier": "low",
+     "aliases": [
+      "A6 Xenopus kidney",
+      "A6 cells",
+      "A6 Xenopus kidney cells"
+     ]
+    },
+    {
+     "answer": "C6/36",
+     "tier": "low",
+     "aliases": [
+      "C6/36 cells"
+     ]
+    },
+    {
+     "answer": "Aag2",
+     "tier": "low",
+     "aliases": [
+      "Aag2 cells"
+     ]
+    },
+    {
+     "answer": "Kc167",
+     "tier": "low",
+     "aliases": [
+      "Kc",
+      "Kc167 cells",
+      "Kc cells"
+     ]
+    },
+    {
+     "answer": "RK-13",
+     "tier": "low",
+     "aliases": [
+      "RK-13 cells"
+     ]
+    },
+    {
+     "answer": "PtK2",
+     "tier": "low",
+     "aliases": [
+      "PtK2 cells"
+     ]
+    },
+    {
+     "answer": "PtK1",
+     "tier": "low",
+     "aliases": [
+      "PtK1 cells"
+     ]
+    },
+    {
+     "answer": "Mv1Lu",
+     "tier": "low",
+     "aliases": [
+      "mink lung",
+      "CCL-64",
+      "Mv1Lu cells",
+      "mink lung cells",
+      "CCL-64 cells"
+     ]
+    },
+    {
+     "answer": "OK",
+     "tier": "low",
+     "aliases": [
+      "opossum kidney",
+      "OK cells",
+      "opossum kidney cells"
+     ]
+    },
+    {
+     "answer": "TRAMP-C1",
+     "tier": "low",
+     "aliases": [
+      "TRAMP-C2",
+      "TRAMP-C",
+      "TRAMP-C1 cells",
+      "TRAMP-C2 cells",
+      "TRAMP-C cells"
+     ]
+    },
+    {
+     "answer": "RM-1",
+     "tier": "low",
+     "aliases": [
+      "RM-1 cells"
+     ]
+    },
+    {
+     "answer": "Renca",
+     "tier": "low",
+     "aliases": [
+      "Renca cells"
+     ]
+    },
+    {
+     "answer": "K7M2",
+     "tier": "low",
+     "aliases": [
+      "K7M2 cells"
+     ]
+    },
+    {
+     "answer": "ID8",
+     "tier": "low",
+     "aliases": [
+      "ID8 cells"
+     ]
+    },
+    {
+     "answer": "67NR",
+     "tier": "low",
+     "aliases": [
+      "67NR cells"
+     ]
+    },
+    {
+     "answer": "GL261",
+     "tier": "low",
+     "aliases": [
+      "GL261 cells"
+     ]
+    },
+    {
+     "answer": "CT-2A",
+     "tier": "low",
+     "aliases": [
+      "CT-2A cells"
+     ]
+    },
+    {
+     "answer": "E0771",
+     "tier": "low",
+     "aliases": [
+      "EO771",
+      "E0771 cells",
+      "EO771 cells"
+     ]
+    },
+    {
+     "answer": "MB49",
+     "tier": "low",
+     "aliases": [
+      "MB49 cells"
+     ]
+    },
+    {
+     "answer": "D17",
+     "tier": "low",
+     "aliases": [
+      "D17 cells"
+     ]
+    },
+    {
+     "answer": "DH82",
+     "tier": "low",
+     "aliases": [
+      "DH82 cells"
+     ]
+    },
+    {
+     "answer": "A-72",
+     "tier": "low",
+     "aliases": [
+      "A-72 cells"
+     ]
+    },
+    {
+     "answer": "L5178Y",
+     "tier": "low",
+     "aliases": [
+      "L5178Y cells"
+     ]
+    },
+    {
+     "answer": "ZF4",
+     "tier": "low",
+     "aliases": [
+      "ZF4 cells"
+     ]
+    },
+    {
+     "answer": "B35",
+     "tier": "low",
+     "aliases": [
+      "B35 cells"
+     ]
+    },
+    {
+     "answer": "F98",
+     "tier": "low",
+     "aliases": [
+      "F98 cells"
+     ]
+    },
+    {
+     "answer": "9L",
+     "tier": "low",
+     "aliases": [
+      "9L gliosarcoma",
+      "9L cells",
+      "9L gliosarcoma cells"
+     ]
+    },
+    {
+     "answer": "BmN",
+     "tier": "off",
+     "aliases": [
+      "BmN4",
+      "BmN cells",
+      "BmN4 cells"
+     ]
+    },
+    {
+     "answer": "Tb 1 Lu",
+     "tier": "off",
+     "aliases": [
+      "Tb 1 Lu cells"
+     ]
+    },
+    {
+     "answer": "PaKi",
+     "tier": "off",
+     "aliases": [
+      "PaKiT",
+      "PakiT03",
+      "PaKi cells",
+      "PaKiT cells",
+      "PakiT03 cells"
+     ]
+    },
+    {
+     "answer": "RTG-2",
+     "tier": "off",
+     "aliases": [
+      "RTG-2 cells"
+     ]
+    },
+    {
+     "answer": "CHSE-214",
+     "tier": "off",
+     "aliases": [
+      "CHSE-214 cells"
+     ]
+    },
+    {
+     "answer": "EPC",
+     "tier": "off",
+     "aliases": [
+      "EPC fish",
+      "epithelioma papulosum cyprini",
+      "EPC cells",
+      "EPC fish cells",
+      "epithelioma papulosum cyprini cells"
+     ]
+    },
+    {
+     "answer": "FHM",
+     "tier": "off",
+     "aliases": [
+      "fathead minnow",
+      "FHM cells",
+      "fathead minnow cells"
+     ]
+    },
+    {
+     "answer": "XTC",
+     "tier": "off",
+     "aliases": [
+      "XTC-2",
+      "Xenopus XTC",
+      "XTC cells",
+      "XTC-2 cells",
+      "Xenopus XTC cells"
+     ]
+    },
+    {
+     "answer": "CHL",
+     "tier": "off",
+     "aliases": [
+      "Chinese hamster lung",
+      "CHL/IU",
+      "CHL cells",
+      "Chinese hamster lung cells",
+      "CHL/IU cells"
+     ]
+    },
+    {
+     "answer": "Indian muntjac",
+     "tier": "off",
+     "aliases": [
+      "Muntiacus muntjak",
+      "Indian muntjac fibroblasts",
+      "Indian muntjac cells",
+      "Muntiacus muntjak cells",
+      "Indian muntjac fibroblasts cells"
+     ]
+    }
+   ],
+   "reject": [
+    "HeLa",
+    "HEK293",
+    "HepG2",
+    "A549",
+    "MCF-7",
+    "U2OS",
+    "PC-3"
+   ]
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "text": "Name a human disease or condition caused by variants in a gene on the X chromosome",
+   "difficulty": "medium",
+   "family": "x-linked",
+   "note": "Queen Victoria passed an X-linked clotting disorder to royal families across Europe, including the Romanovs.",
+   "sources": [
+    "Wikipedia, X-linked recessive inheritance, https://en.wikipedia.org/wiki/X-linked_recessive_inheritance",
+    "Wikipedia, X-linked dominant inheritance, https://en.wikipedia.org/wiki/X-linked_dominant_inheritance",
+    "HGNC complete gene set (chromosome locations), https://www.genenames.org/download/"
+   ],
+   "answers": [
+    {
+     "answer": "Hemophilia",
+     "tier": "well",
+     "aliases": [
+      "hemophilia A",
+      "haemophilia",
+      "hemophilia B",
+      "Christmas disease",
+      "haemophilia A",
+      "haemophilia B",
+      "factor VIII deficiency",
+      "factor IX deficiency",
+      "hemophilia A and B",
+      "Christmas",
+      "Christmas syndrome"
+     ]
+    },
+    {
+     "answer": "Color blindness",
+     "tier": "well",
+     "aliases": [
+      "red-green color blindness",
+      "colour blindness",
+      "colorblind",
+      "daltonism",
+      "color vision deficiency",
+      "deuteranopia",
+      "protanopia"
+     ]
+    },
+    {
+     "answer": "Duchenne muscular dystrophy",
+     "tier": "well",
+     "aliases": [
+      "DMD",
+      "Duchenne",
+      "muscular dystrophy",
+      "Duchenne's"
+     ]
+    },
+    {
+     "answer": "Fragile X syndrome",
+     "tier": "high",
+     "aliases": [
+      "fragile X",
+      "FXS",
+      "Martin-Bell syndrome",
+      "Fragile X disease",
+      "Martin-Bell",
+      "Martin-Bell disease"
+     ]
+    },
+    {
+     "answer": "Rett syndrome",
+     "tier": "high",
+     "aliases": [
+      "Rett's",
+      "RTT",
+      "Rett",
+      "Rett disease"
+     ]
+    },
+    {
+     "answer": "G6PD deficiency",
+     "tier": "mid",
+     "aliases": [
+      "favism",
+      "G6PD",
+      "glucose-6-phosphate dehydrogenase deficiency"
+     ]
+    },
+    {
+     "answer": "Becker muscular dystrophy",
+     "tier": "mid",
+     "aliases": [
+      "Becker",
+      "BMD",
+      "Becker's"
+     ]
+    },
+    {
+     "answer": "Severe combined immunodeficiency",
+     "tier": "mid",
+     "aliases": [
+      "X-SCID",
+      "SCID",
+      "X-linked SCID",
+      "bubble boy disease",
+      "SCID-X1",
+      "X-linked severe combined immunodeficiency",
+      "IL2RG deficiency",
+      "bubble boy",
+      "bubble boy syndrome"
+     ]
+    },
+    {
+     "answer": "Adrenoleukodystrophy",
+     "tier": "mid",
+     "aliases": [
+      "ALD",
+      "X-ALD",
+      "Lorenzo's oil disease",
+      "X-linked adrenoleukodystrophy",
+      "adrenomyeloneuropathy",
+      "Lorenzo's oil",
+      "Lorenzo's oil syndrome"
+     ]
+    },
+    {
+     "answer": "Fabry disease",
+     "tier": "mid",
+     "aliases": [
+      "Anderson-Fabry disease",
+      "Fabry",
+      "Fabry syndrome",
+      "Anderson-Fabry",
+      "Anderson-Fabry syndrome"
+     ]
+    },
+    {
+     "answer": "Lesch-Nyhan syndrome",
+     "tier": "mid",
+     "aliases": [
+      "HPRT deficiency",
+      "LNS",
+      "Lesch Nyhan",
+      "Lesch-Nyhan disease"
+     ]
+    },
+    {
+     "answer": "Hunter syndrome",
+     "tier": "mid",
+     "aliases": [
+      "MPS II",
+      "mucopolysaccharidosis type II",
+      "iduronate sulfatase deficiency",
+      "MPS 2",
+      "Hunter",
+      "Hunter disease"
+     ]
+    },
+    {
+     "answer": "Agammaglobulinemia",
+     "tier": "mid",
+     "aliases": [
+      "X-linked agammaglobulinemia",
+      "XLA",
+      "Bruton agammaglobulinemia",
+      "Bruton's agammaglobulinemia",
+      "Bruton disease",
+      "BTK deficiency",
+      "Bruton",
+      "Bruton syndrome"
+     ]
+    },
+    {
+     "answer": "Androgen insensitivity syndrome",
+     "tier": "mid",
+     "aliases": [
+      "AIS",
+      "complete androgen insensitivity",
+      "CAIS",
+      "testicular feminization",
+      "androgen insensitivity",
+      "Androgen insensitivity disease"
+     ]
+    },
+    {
+     "answer": "Ornithine transcarbamylase deficiency",
+     "tier": "mid",
+     "aliases": [
+      "OTC deficiency",
+      "OTC",
+      "ornithine carbamoyltransferase deficiency"
+     ]
+    },
+    {
+     "answer": "Wiskott-Aldrich syndrome",
+     "tier": "low",
+     "aliases": [
+      "WAS",
+      "Wiskott Aldrich",
+      "Wiskott-Aldrich disease"
+     ]
+    },
+    {
+     "answer": "Menkes disease",
+     "tier": "low",
+     "aliases": [
+      "kinky hair disease",
+      "Menkes kinky hair disease",
+      "Menkes",
+      "steely hair disease",
+      "Menkes syndrome",
+      "kinky hair",
+      "kinky hair syndrome",
+      "Menkes kinky hair",
+      "Menkes kinky hair syndrome",
+      "steely hair",
+      "steely hair syndrome"
+     ]
+    },
+    {
+     "answer": "Alport syndrome",
+     "tier": "low",
+     "aliases": [
+      "X-linked Alport syndrome",
+      "XLAS",
+      "Alport",
+      "Alport disease",
+      "X-linked Alport",
+      "X-linked Alport disease"
+     ]
+    },
+    {
+     "answer": "Hypophosphatemic rickets",
+     "tier": "low",
+     "aliases": [
+      "X-linked hypophosphatemia",
+      "XLH",
+      "vitamin D-resistant rickets",
+      "hypophosphatemia",
+      "X-linked hypophosphatemic rickets"
+     ]
+    },
+    {
+     "answer": "Incontinentia pigmenti",
+     "tier": "low",
+     "aliases": [
+      "IP",
+      "Bloch-Sulzberger syndrome",
+      "Bloch-Sulzberger",
+      "Bloch-Sulzberger disease"
+     ]
+    },
+    {
+     "answer": "Charcot-Marie-Tooth disease type X",
+     "tier": "low",
+     "aliases": [
+      "Charcot-Marie-Tooth disease",
+      "CMTX",
+      "CMTX1",
+      "CMT",
+      "Charcot-Marie-Tooth",
+      "Charcot-Marie-Tooth syndrome"
+     ]
+    },
+    {
+     "answer": "Kennedy disease",
+     "tier": "low",
+     "aliases": [
+      "spinal and bulbar muscular atrophy",
+      "SBMA",
+      "spinobulbar muscular atrophy",
+      "Kennedy's",
+      "Kennedy",
+      "Kennedy syndrome"
+     ]
+    },
+    {
+     "answer": "Chronic granulomatous disease",
+     "tier": "low",
+     "aliases": [
+      "CGD",
+      "X-linked chronic granulomatous disease",
+      "Chronic granulomatous",
+      "Chronic granulomatous syndrome",
+      "X-linked chronic granulomatous",
+      "X-linked chronic granulomatous syndrome"
+     ]
+    },
+    {
+     "answer": "Ichthyosis",
+     "tier": "low",
+     "aliases": [
+      "X-linked ichthyosis",
+      "steroid sulfatase deficiency",
+      "XLI",
+      "STS deficiency"
+     ]
+    },
+    {
+     "answer": "Ocular albinism",
+     "tier": "low",
+     "aliases": [
+      "OA1",
+      "X-linked ocular albinism",
+      "Nettleship-Falls albinism"
+     ]
+    },
+    {
+     "answer": "Retinitis pigmentosa",
+     "tier": "low",
+     "aliases": [
+      "X-linked retinitis pigmentosa",
+      "XLRP",
+      "RP"
+     ]
+    },
+    {
+     "answer": "Choroideremia",
+     "tier": "low",
+     "aliases": [
+      "CHM"
+     ]
+    },
+    {
+     "answer": "Retinoschisis",
+     "tier": "low",
+     "aliases": [
+      "X-linked retinoschisis",
+      "juvenile retinoschisis",
+      "XLRS"
+     ]
+    },
+    {
+     "answer": "Norrie disease",
+     "tier": "low",
+     "aliases": [
+      "Norrie",
+      "Norrie syndrome"
+     ]
+    },
+    {
+     "answer": "Blue cone monochromacy",
+     "tier": "low",
+     "aliases": [
+      "BCM",
+      "blue cone monochromatism"
+     ]
+    },
+    {
+     "answer": "Barth syndrome",
+     "tier": "low",
+     "aliases": [
+      "Barth",
+      "tafazzin deficiency",
+      "Barth disease"
+     ]
+    },
+    {
+     "answer": "Lowe syndrome",
+     "tier": "low",
+     "aliases": [
+      "oculocerebrorenal syndrome",
+      "OCRL",
+      "Lowe",
+      "Lowe disease",
+      "oculocerebrorenal",
+      "oculocerebrorenal disease"
+     ]
+    },
+    {
+     "answer": "Dent disease",
+     "tier": "low",
+     "aliases": [
+      "Dent's",
+      "Dent",
+      "Dent syndrome"
+     ]
+    },
+    {
+     "answer": "Danon disease",
+     "tier": "low",
+     "aliases": [
+      "LAMP2 deficiency",
+      "Danon",
+      "Danon syndrome"
+     ]
+    },
+    {
+     "answer": "Pelizaeus-Merzbacher disease",
+     "tier": "low",
+     "aliases": [
+      "PMD",
+      "Pelizaeus Merzbacher",
+      "Pelizaeus-Merzbacher syndrome"
+     ]
+    },
+    {
+     "answer": "Hyper IgM syndrome",
+     "tier": "low",
+     "aliases": [
+      "X-linked hyper IgM syndrome",
+      "HIGM1",
+      "CD40 ligand deficiency",
+      "hyper-IgM",
+      "CD40L deficiency",
+      "Hyper IgM disease",
+      "X-linked hyper IgM",
+      "X-linked hyper IgM disease"
+     ]
+    },
+    {
+     "answer": "IPEX syndrome",
+     "tier": "low",
+     "aliases": [
+      "IPEX",
+      "FOXP3 deficiency",
+      "IPEX disease"
+     ]
+    },
+    {
+     "answer": "X-linked lymphoproliferative disease",
+     "tier": "low",
+     "aliases": [
+      "XLP",
+      "Duncan disease",
+      "Purtilo syndrome",
+      "lymphoproliferative disease",
+      "XLP1",
+      "X-linked lymphoproliferative",
+      "X-linked lymphoproliferative syndrome",
+      "Duncan",
+      "Duncan syndrome",
+      "Purtilo",
+      "Purtilo disease",
+      "lymphoproliferative",
+      "lymphoproliferative syndrome"
+     ]
+    },
+    {
+     "answer": "Sideroblastic anemia",
+     "tier": "low",
+     "aliases": [
+      "X-linked sideroblastic anemia",
+      "XLSA"
+     ]
+    },
+    {
+     "answer": "X-linked protoporphyria",
+     "tier": "low",
+     "aliases": [
+      "XLP porphyria",
+      "X-linked dominant protoporphyria",
+      "X-linked erythropoietic protoporphyria",
+      "X-linked dominant porphyria"
+     ]
+    },
+    {
+     "answer": "Nephrogenic diabetes insipidus",
+     "tier": "low",
+     "aliases": [
+      "diabetes insipidus",
+      "X-linked nephrogenic diabetes insipidus",
+      "arginine vasopressin resistance",
+      "NDI"
+     ]
+    },
+    {
+     "answer": "Hypohidrotic ectodermal dysplasia",
+     "tier": "low",
+     "aliases": [
+      "ectodermal dysplasia",
+      "anhidrotic ectodermal dysplasia",
+      "HED",
+      "XLHED",
+      "Christ-Siemens-Touraine syndrome",
+      "Christ-Siemens-Touraine",
+      "Christ-Siemens-Touraine disease"
+     ]
+    },
+    {
+     "answer": "Coffin-Lowry syndrome",
+     "tier": "low",
+     "aliases": [
+      "CLS",
+      "Coffin-Lowry",
+      "Coffin-Lowry disease"
+     ]
+    },
+    {
+     "answer": "Aicardi syndrome",
+     "tier": "low",
+     "aliases": [
+      "Aicardi",
+      "Aicardi disease"
+     ]
+    },
+    {
+     "answer": "Emery-Dreifuss muscular dystrophy",
+     "tier": "low",
+     "aliases": [
+      "EDMD",
+      "Emery-Dreifuss",
+      "Emery Dreifuss syndrome",
+      "Emery Dreifuss disease"
+     ]
+    },
+    {
+     "answer": "Myotubular myopathy",
+     "tier": "low",
+     "aliases": [
+      "X-linked myotubular myopathy",
+      "XLMTM",
+      "centronuclear myopathy",
+      "MTM1"
+     ]
+    },
+    {
+     "answer": "Pyruvate dehydrogenase deficiency",
+     "tier": "low",
+     "aliases": [
+      "PDH deficiency",
+      "PDHA1 deficiency",
+      "pyruvate dehydrogenase complex deficiency",
+      "PDC deficiency"
+     ]
+    },
+    {
+     "answer": "CDKL5 deficiency disorder",
+     "tier": "low",
+     "aliases": [
+      "CDKL5",
+      "CDKL5 deficiency",
+      "CDD"
+     ]
+    },
+    {
+     "answer": "ATR-X syndrome",
+     "tier": "low",
+     "aliases": [
+      "alpha thalassemia X-linked intellectual disability",
+      "ATRX",
+      "alpha-thalassemia mental retardation",
+      "ATR-X disease"
+     ]
+    },
+    {
+     "answer": "Simpson-Golabi-Behmel syndrome",
+     "tier": "low",
+     "aliases": [
+      "SGBS",
+      "Simpson-Golabi-Behmel",
+      "Simpson-Golabi-Behmel disease"
+     ]
+    },
+    {
+     "answer": "Opitz G/BBB syndrome",
+     "tier": "low",
+     "aliases": [
+      "Opitz syndrome",
+      "Opitz",
+      "Opitz G/BBB",
+      "Opitz G/BBB disease",
+      "Opitz disease"
+     ]
+    },
+    {
+     "answer": "Oral-facial-digital syndrome type 1",
+     "tier": "low",
+     "aliases": [
+      "OFD1",
+      "oral-facial-digital syndrome",
+      "orofaciodigital syndrome",
+      "oral-facial-digital",
+      "oral-facial-digital disease",
+      "orofaciodigital",
+      "orofaciodigital disease"
+     ]
+    },
+    {
+     "answer": "Otopalatodigital syndrome",
+     "tier": "low",
+     "aliases": [
+      "OPD",
+      "Otopalatodigital",
+      "Otopalatodigital disease"
+     ]
+    },
+    {
+     "answer": "Focal dermal hypoplasia",
+     "tier": "low",
+     "aliases": [
+      "Goltz syndrome",
+      "Goltz-Gorlin syndrome",
+      "PORCN deficiency",
+      "Goltz",
+      "Goltz disease",
+      "Goltz-Gorlin",
+      "Goltz-Gorlin disease"
+     ]
+    },
+    {
+     "answer": "Kallmann syndrome",
+     "tier": "low",
+     "aliases": [
+      "KAL1",
+      "Kallmann",
+      "Kallmann disease"
+     ]
+    },
+    {
+     "answer": "Adrenal hypoplasia congenita",
+     "tier": "low",
+     "aliases": [
+      "congenital adrenal hypoplasia",
+      "X-linked adrenal hypoplasia congenita",
+      "AHC",
+      "DAX1 deficiency",
+      "NR0B1 deficiency"
+     ]
+    },
+    {
+     "answer": "Aarskog syndrome",
+     "tier": "low",
+     "aliases": [
+      "Aarskog-Scott syndrome",
+      "faciogenital dysplasia",
+      "Aarskog",
+      "Aarskog disease",
+      "Aarskog-Scott",
+      "Aarskog-Scott disease"
+     ]
+    },
+    {
+     "answer": "Creatine transporter deficiency",
+     "tier": "low",
+     "aliases": [
+      "SLC6A8 deficiency",
+      "CTD"
+     ]
+    },
+    {
+     "answer": "Chondrodysplasia punctata",
+     "tier": "low",
+     "aliases": [
+      "X-linked chondrodysplasia punctata",
+      "Conradi-Hünermann syndrome",
+      "Conradi-Hunermann syndrome",
+      "CDPX2",
+      "Conradi-Hünermann",
+      "Conradi-Hünermann disease",
+      "Conradi-Hunermann",
+      "Conradi-Hunermann disease"
+     ]
+    },
+    {
+     "answer": "Occipital horn syndrome",
+     "tier": "low",
+     "aliases": [
+      "Ehlers-Danlos type 9",
+      "OHS",
+      "Occipital horn",
+      "Occipital horn disease"
+     ]
+    },
+    {
+     "answer": "Dystonia-parkinsonism",
+     "tier": "low",
+     "aliases": [
+      "X-linked dystonia-parkinsonism",
+      "XDP",
+      "lubag",
+      "lubag syndrome",
+      "DYT3",
+      "lubag disease"
+     ]
+    },
+    {
+     "answer": "McLeod syndrome",
+     "tier": "low",
+     "aliases": [
+      "McLeod",
+      "McLeod disease"
+     ]
+    },
+    {
+     "answer": "Paroxysmal nocturnal hemoglobinuria",
+     "tier": "low",
+     "aliases": [
+      "PNH"
+     ]
+    },
+    {
+     "answer": "BPAN",
+     "tier": "low",
+     "aliases": [
+      "beta-propeller protein-associated neurodegeneration",
+      "WDR45"
+     ]
+    },
+    {
+     "answer": "Lissencephaly",
+     "tier": "low",
+     "aliases": [
+      "X-linked lissencephaly",
+      "double cortex syndrome",
+      "subcortical band heterotopia",
+      "DCX syndrome",
+      "doublecortin syndrome",
+      "double cortex",
+      "double cortex disease",
+      "DCX",
+      "DCX disease",
+      "doublecortin",
+      "doublecortin disease"
+     ]
+    },
+    {
+     "answer": "Periventricular nodular heterotopia",
+     "tier": "low",
+     "aliases": [
+      "periventricular heterotopia",
+      "FLNA",
+      "PVNH"
+     ]
+    },
+    {
+     "answer": "Intellectual disability",
+     "tier": "low",
+     "aliases": [
+      "X-linked intellectual disability",
+      "XLID",
+      "X-linked mental retardation"
+     ]
+    },
+    {
+     "answer": "Cornelia de Lange syndrome",
+     "tier": "low",
+     "aliases": [
+      "X-linked Cornelia de Lange syndrome",
+      "CdLS",
+      "SMC1A",
+      "Cornelia de Lange",
+      "Cornelia de Lange disease",
+      "X-linked Cornelia de Lange",
+      "X-linked Cornelia de Lange disease"
+     ]
+    },
+    {
+     "answer": "Kabuki syndrome",
+     "tier": "low",
+     "aliases": [
+      "Kabuki",
+      "KDM6A",
+      "Kabuki disease"
+     ]
+    },
+    {
+     "answer": "Fragile X tremor/ataxia syndrome",
+     "tier": "low",
+     "aliases": [
+      "FXTAS",
+      "Fragile X tremor/ataxia",
+      "Fragile X tremor/ataxia disease"
+     ]
+    },
+    {
+     "answer": "Dilated cardiomyopathy",
+     "tier": "low",
+     "aliases": [
+      "X-linked dilated cardiomyopathy",
+      "X-linked cardiomyopathy"
+     ]
+    },
+    {
+     "answer": "Scapuloperoneal myopathy",
+     "tier": "low",
+     "aliases": [
+      "FHL1 myopathy",
+      "X-linked scapuloperoneal myopathy"
+     ]
+    },
+    {
+     "answer": "Léri-Weill dyschondrosteosis",
+     "tier": "low",
+     "aliases": [
+      "Leri-Weill",
+      "SHOX deficiency",
+      "Léri-Weill",
+      "Leri-Weill syndrome",
+      "Leri-Weill disease"
+     ]
+    },
+    {
+     "answer": "Snyder-Robinson syndrome",
+     "tier": "low",
+     "aliases": [
+      "spermine synthase deficiency",
+      "Snyder-Robinson",
+      "Snyder-Robinson disease"
+     ]
+    },
+    {
+     "answer": "Lujan-Fryns syndrome",
+     "tier": "off",
+     "aliases": [
+      "Lujan",
+      "Lujan-Fryns",
+      "Lujan-Fryns disease"
+     ]
+    },
+    {
+     "answer": "Mohr-Tranebjærg syndrome",
+     "tier": "off",
+     "aliases": [
+      "Mohr-Tranebjaerg",
+      "deafness-dystonia syndrome",
+      "TIMM8A",
+      "Mohr-Tranebjærg",
+      "Mohr-Tranebjærg disease",
+      "deafness-dystonia",
+      "deafness-dystonia disease"
+     ]
+    },
+    {
+     "answer": "Börjeson-Forssman-Lehmann syndrome",
+     "tier": "off",
+     "aliases": [
+      "Borjeson-Forssman-Lehmann",
+      "BFLS",
+      "Börjeson-Forssman-Lehmann",
+      "Börjeson-Forssman-Lehmann disease"
+     ]
+    },
+    {
+     "answer": "Renpenning syndrome",
+     "tier": "off",
+     "aliases": [
+      "Renpenning",
+      "PQBP1",
+      "Renpenning disease"
+     ]
+    },
+    {
+     "answer": "Christianson syndrome",
+     "tier": "off",
+     "aliases": [
+      "SLC9A6",
+      "Christianson",
+      "Christianson disease"
+     ]
+    },
+    {
+     "answer": "MASA syndrome",
+     "tier": "off",
+     "aliases": [
+      "L1 syndrome",
+      "L1CAM",
+      "CRASH syndrome",
+      "X-linked hydrocephalus",
+      "hydrocephalus",
+      "MASA",
+      "MASA disease",
+      "L1",
+      "L1 disease",
+      "CRASH",
+      "CRASH disease"
+     ]
+    },
+    {
+     "answer": "Properdin deficiency",
+     "tier": "off",
+     "aliases": [
+      "CFP deficiency"
+     ]
+    },
+    {
+     "answer": "Phosphoglycerate kinase deficiency",
+     "tier": "off",
+     "aliases": [
+      "PGK1 deficiency",
+      "PGK deficiency"
+     ]
+    },
+    {
+     "answer": "VEXAS syndrome",
+     "tier": "off",
+     "aliases": [
+      "VEXAS",
+      "VEXAS disease"
+     ]
+    },
+    {
+     "answer": "Craniofrontonasal syndrome",
+     "tier": "off",
+     "aliases": [
+      "craniofrontonasal dysplasia",
+      "EFNB1",
+      "Craniofrontonasal",
+      "Craniofrontonasal disease"
+     ]
+    },
+    {
+     "answer": "Thyroxine-binding globulin deficiency",
+     "tier": "off",
+     "aliases": [
+      "TBG deficiency"
+     ]
+    },
+    {
+     "answer": "Nance-Horan syndrome",
+     "tier": "off",
+     "aliases": [
+      "Nance-Horan",
+      "Nance-Horan disease"
+     ]
+    }
+   ]
+  }
+ ]
+}

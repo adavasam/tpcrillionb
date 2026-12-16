@@ -1,0 +1,265 @@
+{
+ "about": "Which banks are written and which checks each has passed. Read and updated by tools/codex-check.mjs.",
+ "topics": {
+  "amino-acids": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "claude"
+  },
+  "protein-structure": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "codex gpt-6-astra"
+  },
+  "protein-modifications": {
+   "written": true,
+   "accuracy": "codex gpt-6.1-sol",
+   "missing": "claude"
+  },
+  "nucleic-acids": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "codex gpt-6.1-sol"
+  },
+  "carbohydrates": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "codex gpt-6.1-sol"
+  },
+  "lipids-membranes": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "codex gpt-6.1-sol"
+  },
+  "central-metabolism": {
+   "written": true,
+   "accuracy": "codex gpt-6.1-sol",
+   "missing": null
+  },
+  "cofactors-vitamins": {
+   "written": true,
+   "accuracy": null,
+   "missing": "claude"
+  },
+  "enzymes": {
+   "written": true,
+   "accuracy": null,
+   "missing": "claude"
+  },
+  "enzyme-kinetics": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "functional-groups": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": null
+  },
+  "named-reactions": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "reagents-protecting-groups": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": null
+  },
+  "solvents-buffers": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "claude"
+  },
+  "bioorthogonal-click": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "chemical-probes": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "proteomics-mass-spec": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "fluorophores": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "fluorescent-proteins-sensors": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "kinase-inhibitors": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "claude"
+  },
+  "everyday-drugs": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "cancer-therapeutics": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "biologics": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "degraders-ubiquitin": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "antibiotics": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "natural-products": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "toxins-venoms": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "neuropharmacology": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "channels-transporters": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "gpcr-receptors": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "cell-signaling": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "cell-biology": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "cell-cycle": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "cell-death-proteostasis": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "epigenetics": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "transcription-rna": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "crispr-editing": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "dna-replication-repair": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "immunology": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "microbes-viruses": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "structural-methods": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "computational-chemistry": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "molecular-biology-methods": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "protein-engineering": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "elements-bioinorganic": {
+   "written": true,
+   "accuracy": null,
+   "missing": null
+  },
+  "nobel-history": {
+   "written": false,
+   "writing": "all 29 prompts present, but the writer was stopped before its final self-check",
+   "accuracy": null,
+   "missing": null
+  },
+  "food-everyday-chemistry": {
+   "written": false,
+   "writing": "21 of 29 prompts, hard ones missing",
+   "accuracy": null,
+   "missing": null
+  },
+  "model-organisms-genetics": {
+   "written": false,
+   "writing": "10 of 29 prompts",
+   "accuracy": null,
+   "missing": null
+  },
+  "lab-life": {
+   "written": false,
+   "writing": "all 42 prompts present, but the writer was stopped before its final self-check",
+   "accuracy": null,
+   "missing": null
+  },
+  "tpcb-tri-i": {
+   "written": true,
+   "accuracy": "claude",
+   "missing": "claude"
+  },
+  "nyc-upper-east-side": {
+   "written": false,
+   "writing": "not started, 42 prompts needed",
+   "accuracy": null,
+   "missing": null
+  }
+ }
+}

@@ -1,0 +1,1276 @@
+{
+  "changes": [
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add Phosphatidylglycerol phosphate (low); aliases: PGP, phosphatidylglycerophosphate, phosphatidylglycerol-phosphate",
+      "why": "Cellular bacterial phospholipid or biosynthetic intermediate omitted from the broad prompt",
+      "source": "Sohlenkamp and Geiger, Bacterial membrane lipids: diversity in structures and pathways, https://academic.oup.com/femsre/article-pdf/40/1/133/10741007/fuv008.pdf#page=2"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add Monomethylphosphatidylethanolamine (low); aliases: MMPE, monomethyl PE, N-methylphosphatidylethanolamine, phosphatidyl-N-methylethanolamine",
+      "why": "Cellular bacterial phospholipid or biosynthetic intermediate omitted from the broad prompt",
+      "source": "Sohlenkamp and Geiger, Bacterial membrane lipids: diversity in structures and pathways, https://academic.oup.com/femsre/article-pdf/40/1/133/10741007/fuv008.pdf#page=2"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add Dimethylphosphatidylethanolamine (low); aliases: dimethyl PE, N,N-dimethylphosphatidylethanolamine, phosphatidyl-N,N-dimethylethanolamine",
+      "why": "Cellular bacterial phospholipid or biosynthetic intermediate omitted from the broad prompt",
+      "source": "Sohlenkamp and Geiger, Bacterial membrane lipids: diversity in structures and pathways, https://academic.oup.com/femsre/article-pdf/40/1/133/10741007/fuv008.pdf#page=2"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add Alanyl-phosphatidylglycerol (low); aliases: alanyl PG, alaninyl phosphatidylglycerol, alanine phosphatidylglycerol",
+      "why": "Cellular bacterial phospholipid or biosynthetic intermediate omitted from the broad prompt",
+      "source": "Sohlenkamp and Geiger, Bacterial membrane lipids: diversity in structures and pathways, https://academic.oup.com/femsre/article-pdf/40/1/133/10741007/fuv008.pdf#page=2"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add Arginyl-phosphatidylglycerol (low); aliases: arginyl PG, arginine phosphatidylglycerol",
+      "why": "Cellular bacterial phospholipid or biosynthetic intermediate omitted from the broad prompt",
+      "source": "Sohlenkamp and Geiger, Bacterial membrane lipids: diversity in structures and pathways, https://academic.oup.com/femsre/article-pdf/40/1/133/10741007/fuv008.pdf#page=2"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add Phosphatidylethanol (low); aliases: PEth, phosphatidyl ethanol",
+      "why": "Produced in vivo during alcohol consumption; the prompt does not require a constitutive membrane component",
+      "source": "Ulmer et al., lipid stability during sample preparation, https://stacks.cdc.gov/view/cdc/98606/cdc_98606_DS1.pdf#page=21"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add aliases for Lysophosphatidylserine: LPS",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add aliases for Phosphatidylinositol: phosphatidylinositols",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Clarify vitamin D precursors in the prompt",
+      "why": "The old cholesterol-to-hormone clause technically excluded 7-dehydrocholesterol even though secosteroids counted; explicitly include that familiar precursor without narrowing the answer set",
+      "source": "National Academies, Overview of Vitamin D, https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=reader"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add Pregnanolone (low); aliases: eltanolone, 3alpha,5beta-tetrahydroprogesterone, 5beta-pregnan-3alpha-ol-20-one, 3alpha,5beta-THP",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "Progesterone: A Steroid with Wide Range of Effects in Physiology as Well as Human Medicine, https://pmc.ncbi.nlm.nih.gov/articles/PMC9322133/pdf/#page=8"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add Isopregnanolone (low); aliases: isoallopregnanolone, sepranolone, 3beta,5alpha-tetrahydroprogesterone",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "Progesterone: A Steroid with Wide Range of Effects in Physiology as Well as Human Medicine, https://pmc.ncbi.nlm.nih.gov/articles/PMC9322133/pdf/#page=8"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add Epipregnanolone (low); aliases: 3beta,5beta-tetrahydroprogesterone",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "Progesterone: A Steroid with Wide Range of Effects in Physiology as Well as Human Medicine, https://pmc.ncbi.nlm.nih.gov/articles/PMC9322133/pdf/#page=8"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add Calcidiol (low); aliases: calcifediol, 25-hydroxyvitamin D, 25-hydroxyvitamin D3, 25-hydroxycholecalciferol, 25(OH)D",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "National Academies, Overview of Vitamin D, https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=reader"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add Cholecalciferol (mid); aliases: vitamin D3, D3, colecalciferol",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "National Academies, Overview of Vitamin D, https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=reader"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add 7-Dehydrocholesterol (low); aliases: 7-DHC, provitamin D3",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "National Academies, Overview of Vitamin D, https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=reader"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add Previtamin D3 (low); aliases: precalciferol, previtamin D",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "National Academies, Overview of Vitamin D, https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=reader"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add Epitestosterone (low); aliases: 17alpha-testosterone",
+      "why": "Distinct human neuroactive steroid, hormone or explicitly included vitamin-D precursor; not an alias of a neighboring steroid",
+      "source": "Starka, Epitestosterone, Journal of Steroid Biochemistry and Molecular Biology (2003), https://hormonebalance.org/images/documents/Epitestosterone.pdf#page=1"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Lipohyalinosis (low)",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Lipoproteomics (low)",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Lipoproteome (low)",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Lipoxygenation (low)",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Lipoapheresis (low); aliases: lipoprotein apheresis",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Liposomal delivery (low)",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Lipofibroma (low); aliases: lipofibromas",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add Lipofibromatosis (low)",
+      "why": "Established scientific or medical LIPO term; keep the wordplay set broad",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add aliases for Lipoedema: lipoedemas",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add aliases for Lipooligosaccharide: lipooligosaccharides",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Add Hepatitis A virus (low); aliases: hepatitis A, HAV, hep A, eHAV, quasi-enveloped hepatitis A virus",
+      "why": "Infectious virions circulate wrapped in host-derived lipid membranes; lipid envelope wording includes these quasi-enveloped forms",
+      "source": "Feng et al., Naked Viruses That Are Not Always Naked: Quasi-Enveloped Agents of Acute Hepatitis, https://www.annualreviews.org/content/journals/10.1146/annurev-virology-031413-085359"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Remove reject entries: hepatitis A virus, HAV, hepatitis A",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Feng et al., Naked Viruses That Are Not Always Naked: Quasi-Enveloped Agents of Acute Hepatitis, https://www.annualreviews.org/content/journals/10.1146/annurev-virology-031413-085359"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Add Hepatitis E virus (low); aliases: hepatitis E, HEV, hep E, eHEV, quasi-enveloped hepatitis E virus",
+      "why": "Infectious virions circulate wrapped in host-derived lipid membranes; lipid envelope wording includes these quasi-enveloped forms",
+      "source": "Feng et al., Naked Viruses That Are Not Always Naked: Quasi-Enveloped Agents of Acute Hepatitis, https://www.annualreviews.org/content/journals/10.1146/annurev-virology-031413-085359"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Remove reject entries: hepatitis E virus, HEV, hepatitis E",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Feng et al., Naked Viruses That Are Not Always Naked: Quasi-Enveloped Agents of Acute Hepatitis, https://www.annualreviews.org/content/journals/10.1146/annurev-virology-031413-085359"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Update note about envelopes",
+      "why": "The previous blanket contrast with naked viruses hid the two-form biology of HAV and HEV",
+      "source": "Feng et al., Naked Viruses That Are Not Always Naked: Quasi-Enveloped Agents of Acute Hepatitis, https://www.annualreviews.org/content/journals/10.1146/annurev-virology-031413-085359"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Add aliases for Influenza virus: influenza A virus, influenza B virus, influenza C virus",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Add aliases for Herpes simplex virus: herpes simplex, human herpesvirus 1, human herpesvirus 2",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add aliases for Chain length: shorter tails, longer tails, short tails, long tails, shorter chains, longer chains, acyl tail length, fatty acyl chain length",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add aliases for Branched lipids: methyl branching, branched acyl chains",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add aliases for Unsaturation: polyunsaturated lipids, polyunsaturation, cis unsaturation, unsaturated tails, saturated tails, acyl chain saturation, cis bonds",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add aliases for Sugars (such as trehalose): glucose, dextrose",
+      "why": "Glucose alters lipid-tail disorder and dynamics, including fluidification at low concentrations under low hydration",
+      "source": "Dhaliwal et al., Glucose Can Protect Membranes against Dehydration Damage by Inducing a Glassy Membrane State at Low Hydrations, https://pmc.ncbi.nlm.nih.gov/articles/PMC6359629/pdf/#page=10"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add Lipid domain formation (low); aliases: lipid rafts, rafts, raft formation, phase separation, liquid ordered domains",
+      "why": "Ordered domains change the local physical state of bilayers and are a valid lipid feature",
+      "source": "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Linderic acid (low); aliases: linderic, linderate, 4-dodecenoic acid",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Obtusilic acid (low); aliases: obtusilic, 4-decenoic acid",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Chaulmoogric acid (low); aliases: chaulmoogric, chaulmoograte",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Hydnocarpic acid (low); aliases: hydnocarpic, hydnocarpate",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Coniferonic acid (low); aliases: coniferonic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Juniperonic acid (low); aliases: juniperonic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Lesquerolic acid (low); aliases: lesquerolic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Dimorphecolic acid (low); aliases: dimorphecolic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Densipolic acid (low); aliases: densipolic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Roughanic acid (low); aliases: roughanic, 7,10,13-hexadecatrienoic acid",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Taxoleic acid (low); aliases: taxoleic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Ximenic acid (low); aliases: ximenic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Dihomopinolenic acid (low); aliases: dihomopinolenic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Coronaric acid (low); aliases: coronaric",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Ixoric acid (low); aliases: ixoric",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Kamlolenic acid (low); aliases: kamlolenic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Lamenallenic acid (low); aliases: lamenallenic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Phlomic acid (low); aliases: phlomic",
+      "why": "Documented plant fatty acid retaining carbon-carbon unsaturation",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add aliases for Jacaric acid: Jacaranda acid",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add aliases for Conjugated linoleic acid: rumenate",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add aliases for Moringa or ben tree (behenic): behen oil, behen nut, ben-oil tree",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Dolphin (delphinic acid) (low); aliases: dolphin, dolphins, dolphin oil, Delphinus",
+      "why": "Historical fatty-acid name delphinic explicitly comes from dolphin oil",
+      "source": "Hooper, Lexicon Medicum, entry Delphinic Acid, https://history.hillcenterdc.org/Lexicon_Medicum/Hooper1.pdf#page=286"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Lindera (linderic, obtusilic) (low); aliases: lindera, Lindera umbellata, Lindera obtusiloba, spicebush",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Crepis (crepenynic) (low); aliases: crepis, hawks beard, hawksbeard",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Lesquerella (lesquerolic) (low); aliases: lesquerella, bladderpod",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Cape marigold (dimorphecolic) (low); aliases: Dimorphotheca, Cape marigold",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Colney Lane (colnelenic) (low); aliases: Colney Lane, Colney, Norwich",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Conifer (coniferonic) (low); aliases: conifer, conifers, conifer tree",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Grattan Roughan (roughanic) (low); aliases: Roughan, Grattan Roughan",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Yew (taxoleic) (low); aliases: yew, Taxus, yew tree",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Winter aconite (eranthic) (low); aliases: Eranthis, winter aconite",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Licania (licanic) (low); aliases: Licania, oiti",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Ixora (ixoric) (low); aliases: Ixora, Ixora chinensis",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Kamala tree (kamlolenic) (low); aliases: kamala, Mallotus philippensis, kamala tree",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Dead nettle (lamenallenic) (low); aliases: Lamium, dead nettle",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add Jerusalem sage (phlomic) (low); aliases: Phlomis, Jerusalem sage",
+      "why": "Additional documented source of a fatty-acid common name; preserve the original etymology game",
+      "source": "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Add Dodecyl glucoside (low); aliases: DDG, n-dodecyl-beta-D-glucopyranoside, dodecyl-beta-D-glucoside, n-dodecyl glucoside, lauryl glucoside",
+      "why": "Used in a detergent mixture to solubilize and purify the membrane transporter SLC35B4",
+      "source": "Ashikov, solubilization and purification of SLC35B4 using DDG/Triton X-100, https://elib.tiho-hannover.de/servlets/MCRFileNodeServlet/etd_derivate_00002066/ashikova_ss06.pdf#page=86"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Add aliases for Decyl glucoside: DG, n-decyl-beta-D-glucopyranoside",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Add aliases for Octyl maltoside: OM",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Add aliases for Hexyl glucoside: HG, HxG, HxOG",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Add aliases for Heptyl glucoside: HpG, HpOG, n-heptyl-beta-D-glucopyranoside",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Replace absolute below-CMC claim in note",
+      "why": "Protein-detergent complexes do not make the old universal below-CMC statement safe; the replacement describes their basic role",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-17",
+      "what": "Add aliases for Polymer nanodisc (SMALP or DIBMA): DIBMA lipid particle, DIBMALP, DIBMALPs, DIBMA nanodisc, diisobutylene maleic acid lipid particle",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-17",
+      "what": "Add aliases for Crude membrane fraction: cell membrane fraction, membrane extract, isolated cell membranes, plasma membrane fraction",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-17",
+      "what": "Add aliases for Red blood cell ghost: RBC ghost, erythrocyte ghosts",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Hunter syndrome (low); aliases: Hunter disease, MPS II, mucopolysaccharidosis type II, iduronate-2-sulfatase deficiency",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Remove reject entries: Hunter syndrome",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Hurler syndrome (low); aliases: Hurler disease, MPS I, mucopolysaccharidosis type I, Hurler-Scheie syndrome, Scheie syndrome",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Remove reject entries: Hurler syndrome",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Sanfilippo syndrome (low); aliases: Sanfilippo disease, MPS III, mucopolysaccharidosis type III",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Remove reject entries: Sanfilippo syndrome",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Sly syndrome (low); aliases: Sly disease, MPS VII, mucopolysaccharidosis type VII",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Maroteaux-Lamy syndrome (low); aliases: MPS VI, mucopolysaccharidosis type VI",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Alpha-mannosidosis (low); aliases: mannosidosis, alpha mannosidase deficiency",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Sialidosis (low); aliases: neuraminidase deficiency, mucolipidosis I, mucolipidosis type I",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Galactosialidosis (low); aliases: Goldberg syndrome, protective protein cathepsin A deficiency",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Mucolipidosis III (low); aliases: mucolipidosis type III, pseudo-Hurler polydystrophy, ML III",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Pompe disease (low); aliases: Pompe, acid maltase deficiency, GAA deficiency, glycogen storage disease type II, GSD II",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Decoding the muscle transcriptome of patients with late-onset Pompe disease reveals markers of disease progression, https://pmc.ncbi.nlm.nih.gov/articles/PMC11629704/pdf/#page=10"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Remove reject entries: Pompe disease",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Decoding the muscle transcriptome of patients with late-onset Pompe disease reveals markers of disease progression, https://pmc.ncbi.nlm.nih.gov/articles/PMC11629704/pdf/#page=10"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Salla disease (low); aliases: Salla, free sialic acid storage disorder, free sialic acid storage disease, SLC17A5 deficiency",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Pitto et al., Impairment of ganglioside metabolism in cultured fibroblasts from Salla patients, https://www.boa.unimib.it/handle/10281/149544"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Cystinosis (low); aliases: nephropathic cystinosis, CTNS deficiency",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Gahl et al., Oral carnitine therapy in children with cystinosis and renal Fanconi syndrome, https://www.jci.org/articles/view/113353"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Remove reject entries: cystinosis",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Gahl et al., Oral carnitine therapy in children with cystinosis and renal Fanconi syndrome, https://www.jci.org/articles/view/113353"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Lowe syndrome (low); aliases: Lowe disease, oculocerebrorenal syndrome, OCRL deficiency",
+      "why": "Secondary lipid accumulation also satisfies the existing broad wording; do not reject an inherited disease merely because its primary stored substrate is not lipid",
+      "source": "Gahl et al., Oral carnitine therapy in children with cystinosis and renal Fanconi syndrome, https://www.jci.org/articles/view/113353"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add aliases for Familial chylomicronemia syndrome: familial chylomicronemia, familial chylomicronaemia, familial chylomicronaemia syndrome",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add aliases for GM1 gangliosidosis: beta-galactosidase deficiency, GLB1 deficiency",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Add Lipoprotein Z (low); aliases: LpZ, LP-Z",
+      "why": "LDL-like particles isolated and quantified in blood from people with liver disease",
+      "source": "Characterization of LP-Z Lipoprotein Particles and Quantification in Subjects with Liver Disease Using a Newly Developed NMR-Based Assay, https://pmc.ncbi.nlm.nih.gov/articles/PMC7564541/pdf/#page=1"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Add aliases for Apo(a), the Lp(a) tail protein: apolipoprotein(a), apo(a)",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-22",
+      "what": "Add Egg phosphatidylcholine (low); aliases: egg PC, EPC, egg lecithin, egg phospholipids, egg yolk phosphatidylcholine",
+      "why": "Nuvaxovid was FDA approved in 2025 and its Matrix-M nanoparticles contain egg-derived phosphatidylcholine",
+      "source": "DailyMed, NUVAXOVID prescribing information revised August 2025, https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=1a20513c-d255-46d7-8e6b-294cec4b44f4&type=pdf#page=52"
+    },
+    {
+      "id": "lipids-membranes-22",
+      "what": "Document the egg source of Matrix-M phosphatidylcholine",
+      "why": "EMA manufacturing assessment identifies hen egg yolk and the lipid-containing nanoparticle complexes",
+      "source": "EMA, Nuvaxovid assessment report: egg-yolk phosphatidylcholine in Matrix-M nanoparticles, https://www.ema.europa.eu/en/documents/assessment-report/nuvaxovid-epar-public-assessment-report_en.pdf#page=35"
+    },
+    {
+      "id": "lipids-membranes-22",
+      "what": "Add aliases for HSPC: hydrogenated soy lecithin",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add SH2 domain (low); aliases: SH2, Src homology 2 domain, Src homology 2",
+      "why": "This domain binds membrane lipids directly, rather than merely attaching to a lipid-binding partner",
+      "source": "Novel Roles of SH2 and SH3 Domains in Lipid Binding, https://pmc.ncbi.nlm.nih.gov/articles/PMC8152464/"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add Lipid-binding SH3 domain (low); aliases: SH3, SH3 domain, hSH3, helically extended SH3 domain, Caskin1 SH3 domain, ADAP hSH3 domain",
+      "why": "This domain binds membrane lipids directly, rather than merely attaching to a lipid-binding partner",
+      "source": "Novel Roles of SH2 and SH3 Domains in Lipid Binding, https://pmc.ncbi.nlm.nih.gov/articles/PMC8152464/"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Remove reject entries: SH3",
+      "why": "These terms name the newly supported correct answer",
+      "source": "Novel Roles of SH2 and SH3 Domains in Lipid Binding, https://pmc.ncbi.nlm.nih.gov/articles/PMC8152464/"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add GLTP domain (low); aliases: GLTP, GLTP fold, glycolipid transfer protein domain, glycolipid transfer domain",
+      "why": "This domain binds membrane lipids directly, rather than merely attaching to a lipid-binding partner",
+      "source": "GLTP-fold interaction with planar phosphatidylcholine surfaces is synergistically stimulated by phosphatidic acid and phosphatidylethanolamine, https://www.jlr.org/article/S0022-2275(20)42213-8/fulltext"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add PITP domain (low); aliases: PITP, PITP-like domain, phosphatidylinositol transfer protein domain, PI transfer domain, PITD",
+      "why": "This domain binds membrane lipids directly, rather than merely attaching to a lipid-binding partner",
+      "source": "Mammalian PITPs at the Golgi and ER-Golgi Membrane Contact Sites, https://www.weizmann.ac.il/mcb/Lev/sites/mcb.Lev/files/publications/Sima.Lev_.Rev_.contact.2020%20pdf.pdf#page=2"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add aliases for C2 domain: C2-like domain",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Add Delprostenate (low); aliases: Glandinex",
+      "why": "Prostaglandin F2alpha analogue used in veterinary reproductive medicine",
+      "source": "Universidad de la Republica, veterinary study using delprostenate (Glandinex) for estrus synchronization, https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/10476/1/FV-30747.pdf#page=30"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Add aliases for Cloprostenol: cloprostenol sodium, Estrumate injection",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Add aliases for Alfaprostol: Gabbrostim",
+      "why": "Accept familiar abbreviations, plurals and equivalent wording without relying on typo correction",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-29",
+      "what": "Add GM3 (low); aliases: ganglioside GM3, GM3 ganglioside, anti-GM3, anti-GM3 antibody",
+      "why": "Established ganglioside raft marker; GM1 was already accepted",
+      "source": "What Can Mushroom Proteins Teach Us about Lipid Rafts?, https://pmc.ncbi.nlm.nih.gov/articles/PMC8067419/pdf/#page=9"
+    },
+    {
+      "id": "lipids-membranes-29",
+      "what": "Add aliases for GM1: glycosphingolipids, glycosphingolipid, GSL, GSLs",
+      "why": "The broad lipid class is a recognizable family answer, represented by its familiar raft ganglioside",
+      "source": "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/"
+    },
+    {
+      "id": "lipids-membranes-29",
+      "what": "Add Pleurotolysin A2 (low); aliases: PlyA2, PlyA2-EGFP, pleurotolysin A2 GFP",
+      "why": "Labeled protein probe used to visualize sphingomyelin/cholesterol-rich membrane domains",
+      "source": "What Can Mushroom Proteins Teach Us about Lipid Rafts?, https://pmc.ncbi.nlm.nih.gov/articles/PMC8067419/pdf/#page=9"
+    },
+    {
+      "id": "lipids-membranes-29",
+      "what": "Add Nakanori (low); aliases: nkanori, nakanori-EGFP",
+      "why": "Labeled protein probe used to visualize sphingomyelin/cholesterol-rich membrane domains",
+      "source": "What Can Mushroom Proteins Teach Us about Lipid Rafts?, https://pmc.ncbi.nlm.nih.gov/articles/PMC8067419/pdf/#page=9"
+    },
+    {
+      "id": "lipids-membranes-01",
+      "what": "Add reject entries: acetic acid, acetic, acetate",
+      "why": "C2 acids fail the 4-to-30-carbon limit",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Add reject entries: insulin",
+      "why": "A peptide hormone, not a steroid",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Add reject entries: lipidome",
+      "why": "These begin LIPI, not LIPO",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add reject entries: butyric acid, butyric, butyrate",
+      "why": "Saturated fatty acid, not an unsaturated acid",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-15",
+      "what": "Add reject entries: petroleum jelly",
+      "why": "Semisolid hydrocarbon mixture rather than a named wax; distinguish from petroleum wax",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Add reject entries: apoN",
+      "why": "The human APON locus is a pseudogene, not a circulating apolipoprotein N",
+      "source": "NCBI Gene, human APONP is a pseudogene, https://www.ncbi.nlm.nih.gov/gene/100419033"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add reject entries: GOLD domain",
+      "why": "A protein-interaction domain associated with separate lipid-binding domains; do not autocorrect to GOLPH3 domain",
+      "source": "PROSITE, GOLD domain profile, https://prosite.expasy.org/PDOC50866"
+    },
+    {
+      "id": "lipids-membranes-24",
+      "what": "Add reject entries: Msp1",
+      "why": "Msp1 is an alpha-helical membrane AAA ATPase, distinct from beta-barrel porin MspA",
+      "source": "General knowledge: standard biochemical nomenclature, structures and laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Add aliases for Inositol phosphorylceramide: ceramide phosphoinositol, ceramide phosphorylinositol",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-20",
+      "what": "Add aliases for Inositol phosphorylceramide: ceramide phosphoinositol, ceramide phosphorylinositol",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-06",
+      "what": "Add Castor (low); aliases: castor bean, castor seed, castor seeds, castor oil, Ricinus communis",
+      "why": "Refined castor seed oil is an authorized food ingredient; the plant need not itself be edible. Remove the overly broad seed rejection",
+      "source": "FDA, Substances Added to Food: castor oil (Ricinus communis), https://www.hfpappexternal.fda.gov/scripts/Fdcc/index.cfm?id=CASTOROIL&set=FoodSubstances"
+    },
+    {
+      "id": "lipids-membranes-06",
+      "what": "Remove reject entries: castor bean",
+      "why": "The term is a supported correct answer",
+      "source": "FDA, Substances Added to Food: castor oil (Ricinus communis), https://www.hfpappexternal.fda.gov/scripts/Fdcc/index.cfm?id=CASTOROIL&set=FoodSubstances"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add aliases for Unsaturation: polyunsaturated tails, polyunsaturated chains, unsaturated chains",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add aliases for Cyclopropane fatty acids: cyclopropane ring",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add aliases for Ether lipids (such as plasmalogens): ether bonds, ether bond",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add Phosphatidylethanolamine (low); aliases: PE, phosphatidylethanolamine content, PE content, PE PC ratio, PE to PC ratio",
+      "why": "Changing PE content changes bilayer viscosity; a player should not need to translate this valid molecule into the existing general headgroup answer",
+      "source": "Dawaliby et al., Phosphatidylethanolamine Is a Key Regulator of Membrane Fluidity in Eukaryotic Cells, https://pubmed.ncbi.nlm.nih.gov/26663081/"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add Lipid phase state (mid); aliases: gel phase, gel state, gel formation, liquid crystalline phase, fluid phase, lipid packing, acyl chain packing, tail packing",
+      "why": "The gel-to-liquid phase transition changes lipid mobility; accept the phase and packing feature directly",
+      "source": "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Add Lipid transition temperature (low); aliases: melting temperature, melting point, phase transition temperature, transition temperature, Tm, lipid melting point",
+      "why": "The characteristic transition temperature determines whether a given bilayer is gel-like or fluid at the assay temperature",
+      "source": "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Sebaleic acid (low); aliases: sebaleic, sebaleate, 5,8-octadecadienoic acid, 5Z,8Z-octadecadienoic acid",
+      "why": "The NLM record identifies this unsaturated fatty acid in human skin lipids",
+      "source": "NLM MeSH, octadeca-5,8-dienoic acid (sebaleic acid), https://meshb.nlm.nih.gov/record/ui?ui=C008695"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Add Gorlic acid (low); aliases: gorlic, gorlate",
+      "why": "The cyclic unsaturated fatty acid is a constituent of Hydnocarpus seed oils",
+      "source": "PROSEA, Hydnocarpus: seed-oil fatty acids including gorlic acid, https://prosea.prota4u.org/view.aspx?id=298"
+    },
+    {
+      "id": "lipids-membranes-11",
+      "what": "Add aliases for Isoprostane: 8 iso PGF2 alpha",
+      "why": "The best-known F2-isoprostane is a valid specific instance of the already accepted isoprostane answer",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add aliases for Tallow (stearic): beef",
+      "why": "Tallow is rendered animal fat, commonly beef; retain recognizable informal etymology answers",
+      "source": "Michigan State University PlantFAdb, fatty-acid names and origins, https://fatplants.net/plantfadb/pages/Origin_Names"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Add aliases for Whale (cetoleic): sperm whale, sperm whale oil",
+      "why": "A sperm whale is a whale; accept the familiar animal wording for the whale-derived name",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Add Tetradecylphosphocholine (low); aliases: Fos-Choline-14, FC14, Fos choline 14, n-tetradecylphosphocholine, TDPC",
+      "why": "Distinct C14 detergent used for membrane-protein extraction; it is not an alias of the existing C12 dodecylphosphocholine",
+      "source": "Chem. Sci. supplementary methods, NixA extraction with n-tetradecylphosphocholine (Fos-Choline-14), https://pubs.rsc.org/en/content/articlepdf/2023/sc/d3sc05135h"
+    },
+    {
+      "id": "lipids-membranes-17",
+      "what": "Add aliases for Membrane sheet: cell membrane sheet, cell membrane sheets",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-17",
+      "what": "Add Detergent-resistant membrane fraction (low); aliases: detergent resistant membrane, detergent resistant membranes, DRM, DRMs, detergent resistant membrane preparation",
+      "why": "A cell-free membrane fraction used to study lipids and membrane proteins, regardless of debate over its fidelity to living rafts",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Remove alias neutral lipid storage disease with myopathy from Chanarin-Dorfman syndrome",
+      "why": "PNPLA2-related myopathy and ABHD5-related Chanarin-Dorfman syndrome are different diseases",
+      "source": "MedlinePlus Genetics, Neutral lipid storage disease with myopathy, https://medlineplus.gov/genetics/condition/neutral-lipid-storage-disease-with-myopathy/"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Neutral lipid storage disease with myopathy (low); aliases: PNPLA2 deficiency, ATGL deficiency, adipose triglyceride lipase deficiency, NLSDM, neutral lipid storage myopathy, neutral lipid storage disease without ichthyosis",
+      "why": "PNPLA2 loss causes inherited triglyceride storage; previously the full disease name was wrongly an alias of Chanarin-Dorfman syndrome",
+      "source": "MedlinePlus Genetics, Neutral lipid storage disease with myopathy, https://medlineplus.gov/genetics/condition/neutral-lipid-storage-disease-with-myopathy/"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Add Huntington disease (low); aliases: Huntington's disease, Huntington, Huntingtons, HD",
+      "why": "The broad prompt includes secondary lipid accumulation: cholesterol buildup in neuronal membranes is reported in human Huntington disease as well as models",
+      "source": "Karasinska and Hayden, Cholesterol metabolism in Huntington disease, https://www.nature.com/articles/nrneurol.2011.132"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Remove alias apoA from ApoA-I",
+      "why": "Ambiguous after punctuation/case normalization: apoA and apo(a) are different proteins; retain ApoA1 and apo little a",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Remove alias apolipoprotein A from ApoA-I",
+      "why": "Ambiguous after punctuation/case normalization: apoA and apo(a) are different proteins; retain ApoA1 and apo little a",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Remove alias apo(a) from Apo(a), the Lp(a) tail protein",
+      "why": "Ambiguous after punctuation/case normalization: apoA and apo(a) are different proteins; retain ApoA1 and apo little a",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Remove alias apolipoprotein(a) from Apo(a), the Lp(a) tail protein",
+      "why": "Ambiguous after punctuation/case normalization: apoA and apo(a) are different proteins; retain ApoA1 and apo little a",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Add reject entries: apoA, apolipoprotein A",
+      "why": "Ambiguous normalized names shared by ApoA-I and apo(a); neither should be autocorrected to another apolipoprotein",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add aliases for START domain: StAR related lipid transfer, steroidogenic acute regulatory protein related lipid transfer domain",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Add LNS2 domain (low); aliases: LNS2, Lipin Ned1 Smp2 domain, Lipin Nde1 Smp2 domain, Nir2 LNS2",
+      "why": "The Nir2 C-terminal LNS2 domain binds phosphatidic acid and mediates plasma-membrane targeting",
+      "source": "Kim et al., The phosphatidylinositol-transfer protein Nir2 binds phosphatidic acid and positively regulates phosphoinositide signalling, https://pmc.ncbi.nlm.nih.gov/articles/PMC3807235/"
+    },
+    {
+      "id": "lipids-membranes-24",
+      "what": "Add aliases for Alpha-hemolysin: staphylococcal alpha toxin, staphylococcus aureus alpha toxin, staphylococcal alpha haemolysin",
+      "why": "Accept equivalent names and recognizable shorthand typed under the 25-second limit",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Add Ornoprostil (low); aliases: Ronok, Alloca, ONO-1308",
+      "why": "An anti-ulcer prostaglandin E1 analogue used in human medicine and recognized in the official prostaglandin drug class",
+      "source": "Hong Kong Department of Health, Guide to Class Entries: prostaglandin medicines including ornoprostil and rioprostil, https://www.drugoffice.gov.hk/eps/do/en/doc/guidelines_forms/Guide_to_Class_Entries.pdf?v=pvh2h"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Add Rioprostil (low); aliases: Bay o 6893, ORF 15927",
+      "why": "A PGE1 analogue used therapeutically in human gastric-ulcer trials; the prompt says used as medicine, without limiting to FDA approval or current marketing",
+      "source": "Hong Kong Department of Health, Guide to Class Entries: prostaglandin medicines including ornoprostil and rioprostil, https://www.drugoffice.gov.hk/eps/do/en/doc/guidelines_forms/Guide_to_Class_Entries.pdf?v=pvh2h"
+    },
+    {
+      "id": "lipids-membranes-26",
+      "what": "Add XK (low); aliases: XKR1, Kell blood group precursor, XK protein",
+      "why": "XK is an established phospholipid scramblase working with VPS13A",
+      "source": "Sakuragi and Nagata, Regulation of phospholipid distribution in the lipid bilayer by flippases and scramblases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10134735/"
+    },
+    {
+      "id": "lipids-membranes-26",
+      "what": "Add VPS13A (low); aliases: chorein, vacuolar protein sorting associated protein 13A",
+      "why": "VPS13A is the functional partner of the XK lipid-scrambling system",
+      "source": "Sakuragi and Nagata, Regulation of phospholipid distribution in the lipid bilayer by flippases and scramblases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10134735/"
+    },
+    {
+      "id": "lipids-membranes-26",
+      "what": "Add Basigin (low); aliases: BSG, CD147, EMMPRIN",
+      "why": "Basigin is a partner subunit of the XKR8 scrambling complex",
+      "source": "Sakuragi and Nagata, Regulation of phospholipid distribution in the lipid bilayer by flippases and scramblases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10134735/"
+    },
+    {
+      "id": "lipids-membranes-26",
+      "what": "Add Neuroplastin (low); aliases: NPTN, Np55, Np65",
+      "why": "Neuroplastin is an alternative partner subunit of the XKR8 scrambling complex",
+      "source": "Sakuragi and Nagata, Regulation of phospholipid distribution in the lipid bilayer by flippases and scramblases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10134735/"
+    },
+    {
+      "id": "lipids-membranes-14",
+      "what": "Add reject entries: farnesol",
+      "why": "Farnesol is the unphosphorylated alcohol, not the on-pathway farnesyl diphosphate intermediate",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-22",
+      "what": "Add reject entries: DPPE PEG 2000, DPPE-PEG",
+      "why": "DPPE has palmitoyl tails; the approved PEG-DSPE excipient has stearoyl tails. Do not typo-correct one into the other",
+      "source": "DailyMed, EXPAREL: DEPC, DPPG, cholesterol and tricaprylin, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66"
+    },
+    {
+      "id": "lipids-membranes-08",
+      "what": "Verify 2025 cutoff with FDA pages for LEROCHOL and REDEMPLO",
+      "why": "Both existing answers were approved before the cutoff, on December 12 and November 18, 2025 respectively",
+      "source": "FDA, Drug Trials Snapshots: LEROCHOL (approval December 12, 2025), https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-lerochol; FDA, Drug Trials Snapshots: REDEMPLO (approval November 18, 2025), https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-redemplo"
+    },
+    {
+      "id": "lipids-membranes-22",
+      "what": "Keep DOPE unaccepted; add primary EXPAREL formulation source",
+      "why": "A review incorrectly assigns DOPE to EXPAREL; the product label specifies DEPC, DPPG, cholesterol and tricaprylin. No FDA-approved DOPE product was confirmed",
+      "source": "DailyMed, EXPAREL: DEPC, DPPG, cholesterol and tricaprylin, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66"
+    },
+    {
+      "id": "lipids-membranes-11",
+      "what": "Keep nonoxygenated endocannabinoids and DHA-derived D-series mediators outside the answer set",
+      "why": "The prompt explicitly requires oxygenated products of a 20-carbon fatty acid; anandamide and 2-AG follow distinct biosynthesis, while D-series resolvins, protectins and maresins derive from C22 DHA",
+      "source": "Health Canada, Cannabis and cannabinoids: endocannabinoid synthesis is distinct from eicosanoid synthesis, https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/information-medical-practitioners/information-health-care-professionals-cannabis-cannabinoids.html"
+    },
+    {
+      "id": "lipids-membranes-28",
+      "what": "Clarify the vitamin D photochemistry in the note",
+      "why": "The first photoproduct is previtamin D3; thermal isomerization then produces vitamin D3",
+      "source": "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Add Arbaprostil (low); aliases: Arbacet, 15(R)-15-methylprostaglandin E2, 15R methyl PGE2",
+      "why": "WHO classifies this pharmaceutical as an anti-ulcer prostaglandin; human therapeutic use is also documented in gastric and duodenal ulcer trials. Keep the medicine wording broad rather than impose an unstated approval requirement",
+      "source": "WHO, INN stems: anti-ulcer prostaglandins (-prostil), https://www.who.int/docs/default-source/international-nonproprietary-names-%28inn%29/stembook-2011-final.pdf"
+    },
+    {
+      "id": "lipids-membranes-19",
+      "what": "Add DiIC16 (low); aliases: DiIC16(3), DiI C16, 1,1-dihexadecyl-3,3,3,3-tetramethylindocarbocyanine perchlorate",
+      "why": "The primary study stains cell-membrane raft domains with DiIC16, so this specific fluorescent lipid probe belongs in the broad answer set",
+      "source": "Koushik et al., Localization of Phosphatidylinositol 4,5-Bisphosphate to Lipid Rafts, https://citeseerx.ist.psu.edu/document?doi=ddbe32abf0e4d2f3495aaa4b470da1aa36f21809&repid=rep1&type=pdf"
+    },
+    {
+      "id": "lipids-membranes-29",
+      "what": "Add DiIC16 (low); aliases: DiIC16(3), DiI C16, 1,1-dihexadecyl-3,3,3,3-tetramethylindocarbocyanine perchlorate",
+      "why": "The primary study stains cell-membrane raft domains with DiIC16, so this specific fluorescent lipid probe belongs in the broad answer set",
+      "source": "Koushik et al., Localization of Phosphatidylinositol 4,5-Bisphosphate to Lipid Rafts, https://citeseerx.ist.psu.edu/document?doi=ddbe32abf0e4d2f3495aaa4b470da1aa36f21809&repid=rep1&type=pdf"
+    },
+    {
+      "id": "lipids-membranes-28",
+      "what": "Add the 2025 cutoff to the Nobel prompt",
+      "why": "Nobel prizes are an annual set, so a cutoff is appropriate under AUTHORING.md; no existing answer is lost",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-28",
+      "what": "Verify the revised note with the National Academies vitamin D chapter",
+      "why": "The chapter describes UVB formation of previtamin D3 followed by thermal isomerization to vitamin D3",
+      "source": "National Academies, Overview of Vitamin D, https://www.ncbi.nlm.nih.gov/sites/books/NBK56061/"
+    },
+    {
+      "id": "lipids-membranes-01",
+      "what": "Keep acetic acid and oleic acid unaccepted",
+      "why": "Acetic acid has two carbons; oleic acid has a double bond",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-02",
+      "what": "Keep archaeol and cholesterol unaccepted",
+      "why": "Archaeol alone lacks the phosphate headgroup, whereas archaeal phospholipids are already accepted; cholesterol is a sterol",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-03",
+      "what": "Keep lanosterol, cholestanol and insulin unaccepted",
+      "why": "Lanosterol is upstream of cholesterol, cholestanol is not a hormone precursor on the stated routes, and insulin is a peptide",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Keep lipopolysaccharidosis, lipid and lipase unaccepted",
+      "why": "No established term lipopolysaccharidosis was confirmed; lipid and lipase do not start LIPO",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-05",
+      "what": "Keep adenovirus and poliovirus unaccepted",
+      "why": "These are nonenveloped human viruses",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-06",
+      "what": "Keep jojoba unaccepted",
+      "why": "Jojoba oil is an indigestible liquid wax rather than an edible food oil",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-08",
+      "what": "Keep aspirin unaccepted",
+      "why": "Aspirin has no FDA-approved cholesterol- or triglyceride-lowering indication",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-09",
+      "what": "Keep lutein and ubiquinone unaccepted; flag dihydrotachysterol",
+      "why": "Lutein lacks provitamin A activity and ubiquinone is coenzyme Q; dihydrotachysterol is a synthetic vitamin D analogue and the boundary of form of is left unresolved",
+      "source": "Irish Medicines Board, AT10 (dihydrotachysterol) product information, https://assets.hpra.ie/products/Human/23763/LicenseSPC_PA0997-001-001_16052007022145.pdf"
+    },
+    {
+      "id": "lipids-membranes-10",
+      "what": "Keep gorenic acid and stearic acid unaccepted",
+      "why": "No established fatty-acid name gorenic was confirmed; do not invent an alias. Gorlic acid is now accepted separately. Stearic acid is saturated",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-11",
+      "what": "Keep anandamide, 2-AG, resolvin D1, maresin 1 and protectin D1 unaccepted",
+      "why": "The first two lack oxidative modification of the arachidonate chain; the latter three derive from 22-carbon DHA and fail the explicit 20-carbon parent requirement",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Keep coconut, ant, myrtle, milk, walnut, almond, vagus nerve, rice, borage and evening primrose unaccepted or unresolved as noted",
+      "why": "Ant/formic and milk/lactic fail the four-carbon minimum; myristic is named for nutmeg, not myrtle; nervonic is named for nerve, not specifically the vagus. Oil composition alone does not establish etymology for the other plants. Coconut/cocinic is flagged because the historical name now denotes a mixture",
+      "source": "Michigan State University PlantFAdb, fatty-acid names and origins, https://fatplants.net/plantfadb/pages/Origin_Names; General knowledge: fatty-acid nomenclature and carbon counts"
+    },
+    {
+      "id": "lipids-membranes-14",
+      "what": "Keep farnesol, geranylgeranyl pyrophosphate and cholesterol unaccepted",
+      "why": "Farnesol is a dephosphorylated branch product, GGPP goes to longer isoprenoids, and cholesterol is the endpoint rather than an intermediate",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-15",
+      "what": "Keep petroleum jelly unaccepted",
+      "why": "It is a semisolid mixture of mineral oils and waxes rather than itself a named kind of wax; paraffin and microcrystalline wax remain accepted",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-16",
+      "what": "Keep amphipol unaccepted here",
+      "why": "An amphipol is an amphipathic polymer, not a detergent; it is accepted under membrane mimics",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-17",
+      "what": "Keep spheroplast and lysozyme unaccepted",
+      "why": "A spheroplast is a living cell rather than a cell-free preparation or membrane mimic; lysozyme is an enzyme",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-19",
+      "what": "Keep propidium iodide and DAPI unaccepted",
+      "why": "These stain nucleic acids rather than lipids or cell membranes",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-20",
+      "what": "Keep cholesterol unaccepted",
+      "why": "Cholesterol is a sterol, not a sphingolipid or sphingoid base",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Keep ApoN, albumin and lipoprotein lipase unaccepted",
+      "why": "Human APON is a pseudogene; albumin and lipoprotein lipase are not apolipoproteins or lipoprotein particles",
+      "source": "NCBI Gene, human APONP pseudogene, https://www.ncbi.nlm.nih.gov/gene/100419033; carried forward from the interrupted review; General knowledge: plasma proteins"
+    },
+    {
+      "id": "lipids-membranes-22",
+      "what": "Do not add unconfirmed lipid formulations",
+      "why": "No qualifying FDA-approved product was confirmed for DOPE, unhydrogenated soy phosphatidylcholine, DODAC, DOTAP, DOPG, POPC, free oleic acid, free palmitic acid, DOPS, DPPE-PEG2000 or DHA. Reviews mixing US and non-US products are insufficient; polysorbate 80 is a surfactant and the lipid boundary remains debatable",
+      "source": "DailyMed, EXPAREL formulation, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66; Remaining formulations not confirmed"
+    },
+    {
+      "id": "lipids-membranes-23",
+      "what": "Keep CUB domain unaccepted",
+      "why": "Direct membrane-lipid binding by this domain was not confirmed; it is not interchangeable with a C2 or discoidin domain",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-24",
+      "what": "Keep C5b and aquaporin unaccepted",
+      "why": "C5b scaffolds MAC assembly rather than contributing a transmembrane beta barrel; aquaporins span the membrane with alpha helices",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Keep selexipag and aspirin unaccepted",
+      "why": "Selexipag is a nonprostanoid receptor agonist; aspirin inhibits prostaglandin synthesis and is not a prostaglandin analogue",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-26",
+      "what": "Keep TMEM16A/ANO1 and XKR6 unaccepted; flag XKR6",
+      "why": "TMEM16A/ANO1 is a calcium-activated chloride channel, not the scrambling paralog TMEM16F; scramblase activity of XKR6 was not established in the opened review",
+      "source": "Sakuragi and Nagata, Regulation of phospholipid distribution in the lipid bilayer by flippases and scramblases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10134735/"
+    },
+    {
+      "id": "lipids-membranes-27",
+      "what": "Keep CD46 and CD4 unaccepted",
+      "why": "Their membrane attachment is transmembrane, not a GPI anchor",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-28",
+      "what": "Keep the other eleven guessed names unaccepted",
+      "why": "Butenandt, Ruzicka, Diels, Alder, Hodgkin, Woodward, Fischer, Lohmann, Szent-Gyorgyi, Metchnikoff and Rothman do not have prize citations mentioning the specified terms (Lohmann was not a Nobel laureate)",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-29",
+      "what": "Keep transferrin receptor and clathrin unaccepted",
+      "why": "Transferrin receptor is commonly a nonraft control, and clathrin marks coated pits rather than caveolae or lipid rafts",
+      "source": "General knowledge: standard biochemical structures, human physiology, nomenclature and laboratory methods taught in graduate biochemistry and cell biology"
+    },
+    {
+      "id": "lipids-membranes-04",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "The LIPO vocabulary is productive and has no provably complete finite list; preserve the playable broad wording and record the risk",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-07",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Many molecules can alter bilayer fluidity in some experimental context; the list covers mechanisms and familiar examples without claiming every perturbant",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-09",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Synthetic analogues such as dihydrotachysterol are debatable under form of vitamin D; leave the familiar vitamin forms and prompt intact",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-12",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Historical cocinic acid may suggest coconut, but modern records describe mixed coconut fatty acids and reliable etymological evidence was not obtained; do not add a guessed origin",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-18",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Secondary lipid storage is a real qualifying edge, so the broad inherited-disease set remains unprovably complete even after extension",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-21",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Case/punctuation normalization merges apoA with apo(a); ambiguous aliases were removed from both. ApoA1 and apo little a remain accepted",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-22",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Lipid nanoparticle versus emulsion and surfactant versus lipid boundaries remain debatable; no narrow source-defined product list was substituted",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-25",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Therapeutic use in human trials counts under used as a medicine; additional investigational prostaglandin analogues may remain missing",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-26",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "XKR6 is a plausible family-based guess, but function was not confirmed; keep the broad question and established scramblases rather than accept a prediction",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    },
+    {
+      "id": "lipids-membranes-29",
+      "what": "Unresolved boundary; preserve prompt",
+      "why": "Raft markers, lipid partitioning and indirect perturbations depend on assay context; preserve the broad laboratory-recall question",
+      "source": "Review judgment based on the opened sources in this prompt and blind guesses"
+    }
+  ]
+}

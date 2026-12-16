@@ -1,0 +1,5296 @@
+{
+ "topic": "protein-engineering",
+ "prompts": [
+  {
+   "id": "protein-engineering-01",
+   "text": "Name a tag or fusion partner bolted onto a recombinant protein to help purify it",
+   "difficulty": "easy",
+   "family": "protein-tags",
+   "note": "Nickel resin grips a His tag through the same imidazole ring that histidine carries, which is why free imidazole is what washes the protein back off.",
+   "sources": [
+    "Wikipedia, Protein tag, https://en.wikipedia.org/wiki/Protein_tag",
+    "Fusion tags for protein solubility, purification and immunogenicity in E. coli, Front Microbiol 2014, https://europepmc.org/article/PMC/3928792",
+    "Recombinant protein expression in Escherichia coli: advances and challenges, Front Microbiol 2014, https://europepmc.org/article/PMC/4029002"
+   ],
+   "answers": [
+    {
+     "answer": "His-tag",
+     "tier": "well",
+     "aliases": [
+      "His",
+      "His6",
+      "6xHis",
+      "hexahistidine",
+      "polyhistidine",
+      "poly-His",
+      "His8",
+      "His10",
+      "His tag"
+     ]
+    },
+    {
+     "answer": "GST",
+     "tier": "well",
+     "aliases": [
+      "glutathione S-transferase",
+      "glutathione transferase",
+      "GST-tag"
+     ]
+    },
+    {
+     "answer": "MBP",
+     "tier": "high",
+     "aliases": [
+      "maltose-binding protein",
+      "maltose binding protein",
+      "MBP-tag"
+     ]
+    },
+    {
+     "answer": "FLAG-tag",
+     "tier": "high",
+     "aliases": [
+      "FLAG",
+      "DYKDDDDK",
+      "FLAG tag",
+      "3xFLAG"
+     ]
+    },
+    {
+     "answer": "Strep-tag",
+     "tier": "high",
+     "aliases": [
+      "Strep",
+      "Strep-tag II",
+      "StrepII",
+      "Twin-Strep-tag",
+      "Strep tag"
+     ]
+    },
+    {
+     "answer": "SUMO",
+     "tier": "mid",
+     "aliases": [
+      "SUMO-tag",
+      "small ubiquitin-like modifier",
+      "Smt3"
+     ]
+    },
+    {
+     "answer": "HA-tag",
+     "tier": "mid",
+     "aliases": [
+      "HA",
+      "haemagglutinin tag",
+      "YPYDVPDYA",
+      "HA tag"
+     ]
+    },
+    {
+     "answer": "Myc-tag",
+     "tier": "mid",
+     "aliases": [
+      "Myc",
+      "c-Myc tag",
+      "EQKLISEEDL",
+      "myc tag"
+     ]
+    },
+    {
+     "answer": "Thioredoxin",
+     "tier": "mid",
+     "aliases": [
+      "Trx",
+      "TrxA",
+      "thioredoxin tag"
+     ]
+    },
+    {
+     "answer": "Chitin-binding domain",
+     "tier": "mid",
+     "aliases": [
+      "CBD",
+      "chitin binding domain",
+      "IMPACT",
+      "chitin-binding tag"
+     ]
+    },
+    {
+     "answer": "NusA",
+     "tier": "mid",
+     "aliases": [
+      "N-utilization substance A",
+      "NusA tag"
+     ]
+    },
+    {
+     "answer": "Calmodulin-binding peptide",
+     "tier": "low",
+     "aliases": [
+      "CBP",
+      "calmodulin-binding tag",
+      "calmodulin binding peptide"
+     ]
+    },
+    {
+     "answer": "S-tag",
+     "tier": "low",
+     "aliases": [
+      "S tag",
+      "KETAAAKFERQHMDS"
+     ]
+    },
+    {
+     "answer": "SBP-tag",
+     "tier": "low",
+     "aliases": [
+      "SBP",
+      "streptavidin-binding peptide",
+      "streptavidin binding peptide"
+     ]
+    },
+    {
+     "answer": "HaloTag",
+     "tier": "low",
+     "aliases": [
+      "Halo-tag",
+      "Halo tag"
+     ]
+    },
+    {
+     "answer": "Protein A tag",
+     "tier": "low",
+     "aliases": [
+      "ZZ domain",
+      "ZZ tag",
+      "protein A",
+      "staphylococcal protein A tag"
+     ]
+    },
+    {
+     "answer": "V5-tag",
+     "tier": "low",
+     "aliases": [
+      "V5",
+      "GKPIPNPLLGLDST",
+      "V5 tag"
+     ]
+    },
+    {
+     "answer": "AviTag",
+     "tier": "low",
+     "aliases": [
+      "Avi-tag",
+      "Avi tag",
+      "biotin acceptor peptide",
+      "BAP"
+     ]
+    },
+    {
+     "answer": "T7-tag",
+     "tier": "low",
+     "aliases": [
+      "T7 tag",
+      "MASMTGGQQMG"
+     ]
+    },
+    {
+     "answer": "Fc-tag",
+     "tier": "low",
+     "aliases": [
+      "Fc fusion",
+      "Fc domain tag",
+      "IgG Fc tag"
+     ]
+    },
+    {
+     "answer": "Polyarginine tag",
+     "tier": "low",
+     "aliases": [
+      "Arg-tag",
+      "poly-Arg",
+      "polyarginine"
+     ]
+    },
+    {
+     "answer": "Fh8",
+     "tier": "off",
+     "aliases": [
+      "Fh8 tag",
+      "Fasciola hepatica 8 kDa antigen"
+     ]
+    },
+    {
+     "answer": "Mocr",
+     "tier": "off",
+     "aliases": [
+      "Mocr tag",
+      "monomeric Ocr",
+      "T7 0.3 protein"
+     ]
+    },
+    {
+     "answer": "Rho1D4",
+     "tier": "off",
+     "aliases": [
+      "Rho1D4-tag",
+      "1D4 tag",
+      "TETSQVAPA"
+     ]
+    },
+    {
+     "answer": "CL7-tag",
+     "tier": "off",
+     "aliases": [
+      "CL7",
+      "colicin E7 tag"
+     ]
+    },
+    {
+     "answer": "Polyglutamate tag",
+     "tier": "off",
+     "aliases": [
+      "Glu-tag",
+      "poly-Glu",
+      "polyglutamate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-02",
+   "text": "Name a word you get when you spell out SPPS, DARPin, FACS, PACE, TEV or GST",
+   "difficulty": "easy",
+   "family": "pe-acronyms",
+   "note": "PACE grows and selects its phage in a fixed-volume vessel the inventors named the lagoon, which dilutes out any variant that cannot keep up.",
+   "sources": [
+    "Wikipedia, Phage-assisted continuous evolution, https://en.wikipedia.org/wiki/Phage-assisted_continuous_evolution",
+    "Wikipedia, Antibody mimetic, https://en.wikipedia.org/wiki/Antibody_mimetic",
+    "Fusion tags for protein solubility, purification and immunogenicity in E. coli, Front Microbiol 2014, https://europepmc.org/article/PMC/3928792"
+   ],
+   "answers": [
+    {
+     "answer": "Protein",
+     "tier": "well",
+     "aliases": [
+      "proteins"
+     ]
+    },
+    {
+     "answer": "Cell",
+     "tier": "well",
+     "aliases": [
+      "cells"
+     ]
+    },
+    {
+     "answer": "Peptide",
+     "tier": "high",
+     "aliases": [
+      "peptides"
+     ]
+    },
+    {
+     "answer": "Synthesis",
+     "tier": "high"
+    },
+    {
+     "answer": "Phage",
+     "tier": "high",
+     "aliases": [
+      "phages",
+      "bacteriophage"
+     ]
+    },
+    {
+     "answer": "Evolution",
+     "tier": "high"
+    },
+    {
+     "answer": "Virus",
+     "tier": "high",
+     "aliases": [
+      "viruses",
+      "viral"
+     ]
+    },
+    {
+     "answer": "Solid",
+     "tier": "mid"
+    },
+    {
+     "answer": "Phase",
+     "tier": "mid"
+    },
+    {
+     "answer": "Fluorescence",
+     "tier": "mid",
+     "aliases": [
+      "fluorescent"
+     ]
+    },
+    {
+     "answer": "Sorting",
+     "tier": "mid",
+     "aliases": [
+      "sorter",
+      "sort"
+     ]
+    },
+    {
+     "answer": "Continuous",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tobacco",
+     "tier": "mid"
+    },
+    {
+     "answer": "Glutathione",
+     "tier": "mid"
+    },
+    {
+     "answer": "Designed",
+     "tier": "low",
+     "aliases": [
+      "design"
+     ]
+    },
+    {
+     "answer": "Repeat",
+     "tier": "low",
+     "aliases": [
+      "repeats"
+     ]
+    },
+    {
+     "answer": "Activated",
+     "tier": "low",
+     "aliases": [
+      "activating"
+     ]
+    },
+    {
+     "answer": "Assisted",
+     "tier": "low"
+    },
+    {
+     "answer": "Transferase",
+     "tier": "low",
+     "aliases": [
+      "S-transferase"
+     ]
+    },
+    {
+     "answer": "Ankyrin",
+     "tier": "off"
+    },
+    {
+     "answer": "Etch",
+     "tier": "off"
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-03",
+   "text": "Name something a library of protein or peptide variants can be displayed on or tied to",
+   "difficulty": "easy",
+   "family": "display-platforms",
+   "note": "In mRNA display the finished protein stays covalently roped to its own message, because a puromycin on the mRNA's end walks into the ribosome and joins the chain.",
+   "sources": [
+    "Wikipedia, Directed evolution, https://en.wikipedia.org/wiki/Directed_evolution",
+    "Wikipedia, Phage display, https://en.wikipedia.org/wiki/Phage_display",
+    "Wikipedia, Bacterial display, https://en.wikipedia.org/wiki/Bacterial_display"
+   ],
+   "answers": [
+    {
+     "answer": "Phage",
+     "tier": "well",
+     "aliases": [
+      "bacteriophage",
+      "phage particle",
+      "M13",
+      "M13 phage",
+      "filamentous phage"
+     ]
+    },
+    {
+     "answer": "Yeast",
+     "tier": "well",
+     "aliases": [
+      "yeast cells",
+      "Saccharomyces cerevisiae",
+      "S. cerevisiae",
+      "yeast surface"
+     ]
+    },
+    {
+     "answer": "Bacteria",
+     "tier": "high",
+     "aliases": [
+      "bacterial surface",
+      "E. coli",
+      "Escherichia coli",
+      "bacterial cells"
+     ]
+    },
+    {
+     "answer": "Ribosome",
+     "tier": "high",
+     "aliases": [
+      "ribosomes",
+      "ribosome complex"
+     ]
+    },
+    {
+     "answer": "mRNA",
+     "tier": "high",
+     "aliases": [
+      "messenger RNA",
+      "mRNA display",
+      "its own mRNA"
+     ]
+    },
+    {
+     "answer": "Mammalian cells",
+     "tier": "mid",
+     "aliases": [
+      "HEK293",
+      "mammalian cell surface",
+      "human cells"
+     ]
+    },
+    {
+     "answer": "Beads",
+     "tier": "mid",
+     "aliases": [
+      "microbeads",
+      "resin beads",
+      "streptavidin beads",
+      "bead"
+     ]
+    },
+    {
+     "answer": "DNA",
+     "tier": "mid",
+     "aliases": [
+      "DNA display",
+      "CIS display",
+      "its own DNA"
+     ]
+    },
+    {
+     "answer": "Emulsion droplets",
+     "tier": "mid",
+     "aliases": [
+      "droplets",
+      "water-in-oil droplets",
+      "emulsion",
+      "in vitro compartmentalization",
+      "IVC"
+     ]
+    },
+    {
+     "answer": "Spores",
+     "tier": "low",
+     "aliases": [
+      "bacterial spores",
+      "Bacillus spores",
+      "spore"
+     ]
+    },
+    {
+     "answer": "Baculovirus",
+     "tier": "low",
+     "aliases": [
+      "insect cells",
+      "baculovirus display",
+      "Sf9 cells"
+     ]
+    },
+    {
+     "answer": "T7 phage",
+     "tier": "low",
+     "aliases": [
+      "T7 bacteriophage"
+     ]
+    },
+    {
+     "answer": "Lambda phage",
+     "tier": "low",
+     "aliases": [
+      "phage lambda",
+      "bacteriophage lambda"
+     ]
+    },
+    {
+     "answer": "cDNA",
+     "tier": "low",
+     "aliases": [
+      "cDNA library display"
+     ]
+    },
+    {
+     "answer": "Retrovirus",
+     "tier": "off",
+     "aliases": [
+      "retroviral display",
+      "retroviral particles"
+     ]
+    },
+    {
+     "answer": "Fimbriae",
+     "tier": "off",
+     "aliases": [
+      "flagella",
+      "pili",
+      "fimbrial display"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-04",
+   "text": "Name a property of a protein that a directed evolution campaign might set out to improve",
+   "difficulty": "easy",
+   "family": "engineering-goals",
+   "note": "Evolution only improves what you assay: pick a convenient stand-in substrate and you may end up with an enzyme beautifully specialised for the stand-in.",
+   "sources": [
+    "Wikipedia, Directed evolution, https://en.wikipedia.org/wiki/Directed_evolution",
+    "Directed Evolution Methods for Enzyme Engineering, Molecules 2021, https://europepmc.org/article/PMC/8470892",
+    "A primer to directed evolution: current methodologies and future directions, RSC Chem Biol 2023, https://europepmc.org/article/PMC/10074555"
+   ],
+   "answers": [
+    {
+     "answer": "Thermostability",
+     "tier": "well",
+     "aliases": [
+      "thermal stability",
+      "heat stability",
+      "stability at high temperature",
+      "temperature stability"
+     ]
+    },
+    {
+     "answer": "Catalytic activity",
+     "tier": "well",
+     "aliases": [
+      "activity",
+      "turnover",
+      "kcat",
+      "rate",
+      "faster catalysis"
+     ]
+    },
+    {
+     "answer": "Binding affinity",
+     "tier": "high",
+     "aliases": [
+      "affinity",
+      "tighter binding",
+      "Kd",
+      "affinity maturation"
+     ]
+    },
+    {
+     "answer": "Substrate specificity",
+     "tier": "high",
+     "aliases": [
+      "specificity",
+      "selectivity for substrate",
+      "substrate preference"
+     ]
+    },
+    {
+     "answer": "Solubility",
+     "tier": "high",
+     "aliases": [
+      "soluble expression",
+      "less aggregation"
+     ]
+    },
+    {
+     "answer": "Expression yield",
+     "tier": "mid",
+     "aliases": [
+      "yield",
+      "expression level",
+      "how much protein you get",
+      "titre",
+      "titer"
+     ]
+    },
+    {
+     "answer": "Enantioselectivity",
+     "tier": "mid",
+     "aliases": [
+      "stereoselectivity",
+      "enantiomeric excess",
+      "ee",
+      "chiral selectivity"
+     ]
+    },
+    {
+     "answer": "Solvent tolerance",
+     "tier": "mid",
+     "aliases": [
+      "organic solvent tolerance",
+      "stability in solvent",
+      "solvent stability"
+     ]
+    },
+    {
+     "answer": "pH tolerance",
+     "tier": "mid",
+     "aliases": [
+      "pH stability",
+      "acid tolerance",
+      "alkaline tolerance",
+      "works at a different pH"
+     ]
+    },
+    {
+     "answer": "Substrate scope",
+     "tier": "mid",
+     "aliases": [
+      "new substrate",
+      "broader substrate range",
+      "promiscuity",
+      "accepting a new substrate"
+     ]
+    },
+    {
+     "answer": "Protease resistance",
+     "tier": "low",
+     "aliases": [
+      "proteolytic stability",
+      "resistance to proteases",
+      "protease stability"
+     ]
+    },
+    {
+     "answer": "Brightness",
+     "tier": "low",
+     "aliases": [
+      "fluorescence brightness",
+      "quantum yield",
+      "brighter"
+     ]
+    },
+    {
+     "answer": "Photostability",
+     "tier": "low",
+     "aliases": [
+      "resistance to photobleaching",
+      "bleaching resistance"
+     ]
+    },
+    {
+     "answer": "Regioselectivity",
+     "tier": "low",
+     "aliases": [
+      "site selectivity",
+      "regiocontrol"
+     ]
+    },
+    {
+     "answer": "Serum half-life",
+     "tier": "low",
+     "aliases": [
+      "half-life",
+      "circulating half-life",
+      "in vivo persistence"
+     ]
+    },
+    {
+     "answer": "Cold activity",
+     "tier": "low",
+     "aliases": [
+      "activity at low temperature",
+      "psychrophilic activity",
+      "working in the cold"
+     ]
+    },
+    {
+     "answer": "Immunogenicity",
+     "tier": "off",
+     "aliases": [
+      "lower immunogenicity",
+      "de-immunisation",
+      "less immunogenic"
+     ]
+    },
+    {
+     "answer": "Product inhibition",
+     "tier": "off",
+     "aliases": [
+      "resistance to product inhibition",
+      "inhibitor tolerance",
+      "tolerance of inhibitors"
+     ]
+    },
+    {
+     "answer": "Shelf life",
+     "tier": "off",
+     "aliases": [
+      "storage stability",
+      "stability on the shelf"
+     ]
+    },
+    {
+     "answer": "Km",
+     "tier": "off",
+     "aliases": [
+      "substrate affinity",
+      "Michaelis constant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-05",
+   "text": "Name something to try when your protein keeps ending up in E. coli inclusion bodies",
+   "difficulty": "easy",
+   "family": "expression-troubleshooting",
+   "note": "Inclusion bodies are not always a defeat: the protein is concentrated and protected from proteases, and some groups make them on purpose, then refold.",
+   "sources": [
+    "Recombinant protein expression in Escherichia coli: advances and challenges, Front Microbiol 2014, https://europepmc.org/article/PMC/4029002",
+    "Fusion tags for protein solubility, purification and immunogenicity in E. coli, Front Microbiol 2014, https://europepmc.org/article/PMC/3928792"
+   ],
+   "answers": [
+    {
+     "answer": "Lower the temperature",
+     "tier": "well",
+     "aliases": [
+      "grow colder",
+      "18 degrees",
+      "express at 16 C",
+      "drop the temperature",
+      "lower temperature",
+      "room temperature induction"
+     ]
+    },
+    {
+     "answer": "Add a solubility tag",
+     "tier": "high",
+     "aliases": [
+      "fuse MBP",
+      "fuse SUMO",
+      "solubility partner",
+      "fusion partner",
+      "MBP fusion",
+      "SUMO fusion",
+      "thioredoxin fusion",
+      "solubility enhancer"
+     ]
+    },
+    {
+     "answer": "Co-express chaperones",
+     "tier": "high",
+     "aliases": [
+      "chaperones",
+      "GroEL",
+      "GroES",
+      "DnaK",
+      "chaperone plasmid",
+      "co-express GroEL"
+     ]
+    },
+    {
+     "answer": "Use less inducer",
+     "tier": "high",
+     "aliases": [
+      "less IPTG",
+      "lower IPTG",
+      "reduce the inducer",
+      "weaker induction",
+      "lower induction"
+     ]
+    },
+    {
+     "answer": "Refold from urea",
+     "tier": "high",
+     "aliases": [
+      "refolding",
+      "solubilise and refold",
+      "guanidine refolding",
+      "denature and refold",
+      "urea",
+      "guanidinium chloride"
+     ]
+    },
+    {
+     "answer": "Change the E. coli strain",
+     "tier": "mid",
+     "aliases": [
+      "different strain",
+      "Rosetta",
+      "SHuffle",
+      "Origami",
+      "Arctic Express",
+      "C41",
+      "C43",
+      "BL21 variant"
+     ]
+    },
+    {
+     "answer": "Send it to the periplasm",
+     "tier": "mid",
+     "aliases": [
+      "periplasmic expression",
+      "signal peptide",
+      "pelB leader",
+      "periplasm",
+      "export to the periplasm"
+     ]
+    },
+    {
+     "answer": "Switch host organism",
+     "tier": "mid",
+     "aliases": [
+      "express in yeast",
+      "insect cells",
+      "mammalian cells",
+      "change organism",
+      "different host"
+     ]
+    },
+    {
+     "answer": "Codon optimisation",
+     "tier": "mid",
+     "aliases": [
+      "optimise codons",
+      "codon-optimised gene",
+      "rare codon plasmid",
+      "codon bias fix",
+      "synonymous codons"
+     ]
+    },
+    {
+     "answer": "Add a detergent",
+     "tier": "mid",
+     "aliases": [
+      "sarkosyl",
+      "Triton X-100",
+      "mild detergent",
+      "detergent"
+     ]
+    },
+    {
+     "answer": "Shorten the construct",
+     "tier": "low",
+     "aliases": [
+      "truncate it",
+      "express a single domain",
+      "trim the termini",
+      "remove a domain",
+      "domain boundaries"
+     ]
+    },
+    {
+     "answer": "Slow the growth down",
+     "tier": "low",
+     "aliases": [
+      "slower production rate",
+      "lower the shaking speed",
+      "slow induction",
+      "grow more slowly"
+     ]
+    },
+    {
+     "answer": "Autoinduction medium",
+     "tier": "low",
+     "aliases": [
+      "richer media",
+      "change the medium",
+      "autoinduction",
+      "terrific broth"
+     ]
+    },
+    {
+     "answer": "Supply the cofactor",
+     "tier": "low",
+     "aliases": [
+      "add the ligand",
+      "add the metal",
+      "supplement the cofactor",
+      "add heme",
+      "cofactor supplementation"
+     ]
+    },
+    {
+     "answer": "Cell-free expression",
+     "tier": "low",
+     "aliases": [
+      "in vitro translation",
+      "cell-free system",
+      "PURE system"
+     ]
+    },
+    {
+     "answer": "Add an osmolyte",
+     "tier": "off",
+     "aliases": [
+      "sorbitol",
+      "betaine",
+      "arginine in the medium",
+      "chemical chaperone",
+      "osmolyte"
+     ]
+    },
+    {
+     "answer": "Lower the plasmid copy number",
+     "tier": "off",
+     "aliases": [
+      "weaker origin",
+      "low-copy plasmid",
+      "fewer plasmid copies"
+     ]
+    },
+    {
+     "answer": "Tighten basal expression",
+     "tier": "off",
+     "aliases": [
+      "add glucose",
+      "catabolite repression",
+      "pLysS",
+      "suppress leaky expression",
+      "control leakiness"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-06",
+   "text": "Name a reagent, solvent or routine step you would meet making a peptide by Fmoc solid-phase synthesis",
+   "difficulty": "easy",
+   "family": "spps-workflow",
+   "note": "Fmoc removal is self-reporting: the dibenzofulvene it releases absorbs UV, so an automated synthesiser can watch each deprotection go to completion.",
+   "sources": [
+    "Advances in Fmoc solid-phase peptide synthesis, J Pept Sci 2016, https://europepmc.org/article/PMC/4745034",
+    "Wikipedia, Peptide synthesis, https://en.wikipedia.org/wiki/Peptide_synthesis"
+   ],
+   "answers": [
+    {
+     "answer": "Resin",
+     "tier": "well",
+     "aliases": [
+      "beads",
+      "solid support",
+      "polystyrene resin",
+      "resin beads"
+     ]
+    },
+    {
+     "answer": "Piperidine",
+     "tier": "well",
+     "aliases": [
+      "20% piperidine",
+      "piperidine in DMF"
+     ]
+    },
+    {
+     "answer": "DMF",
+     "tier": "high",
+     "aliases": [
+      "dimethylformamide",
+      "N,N-dimethylformamide"
+     ]
+    },
+    {
+     "answer": "TFA",
+     "tier": "high",
+     "aliases": [
+      "trifluoroacetic acid",
+      "TFA cleavage",
+      "acid cleavage"
+     ]
+    },
+    {
+     "answer": "Coupling reagent",
+     "tier": "high",
+     "aliases": [
+      "HBTU",
+      "HATU",
+      "DIC",
+      "HCTU",
+      "PyBOP",
+      "COMU",
+      "carbodiimide",
+      "activator"
+     ]
+    },
+    {
+     "answer": "HPLC purification",
+     "tier": "high",
+     "aliases": [
+      "HPLC",
+      "reverse-phase HPLC",
+      "RP-HPLC",
+      "preparative HPLC"
+     ]
+    },
+    {
+     "answer": "DIPEA",
+     "tier": "mid",
+     "aliases": [
+      "DIEA",
+      "Huenig's base",
+      "diisopropylethylamine",
+      "base"
+     ]
+    },
+    {
+     "answer": "DCM",
+     "tier": "mid",
+     "aliases": [
+      "dichloromethane",
+      "methylene chloride"
+     ]
+    },
+    {
+     "answer": "HOBt",
+     "tier": "mid",
+     "aliases": [
+      "Oxyma",
+      "HOAt",
+      "racemisation suppressor",
+      "additive"
+     ]
+    },
+    {
+     "answer": "Washing",
+     "tier": "mid",
+     "aliases": [
+      "wash the resin",
+      "solvent washes",
+      "rinse the resin",
+      "washes"
+     ]
+    },
+    {
+     "answer": "Capping",
+     "tier": "mid",
+     "aliases": [
+      "acetic anhydride",
+      "cap unreacted amines",
+      "acetylation of unreacted chains"
+     ]
+    },
+    {
+     "answer": "Ether precipitation",
+     "tier": "mid",
+     "aliases": [
+      "cold ether",
+      "precipitate in ether",
+      "diethyl ether workup",
+      "ether"
+     ]
+    },
+    {
+     "answer": "Kaiser test",
+     "tier": "low",
+     "aliases": [
+      "ninhydrin test",
+      "colour test for free amine",
+      "chloranil test"
+     ]
+    },
+    {
+     "answer": "Triisopropylsilane",
+     "tier": "low",
+     "aliases": [
+      "TIPS",
+      "TIS",
+      "scavenger",
+      "cleavage cocktail scavenger"
+     ]
+    },
+    {
+     "answer": "Lyophilisation",
+     "tier": "low",
+     "aliases": [
+      "freeze-drying",
+      "lyophiliser",
+      "freeze dry the peptide"
+     ]
+    },
+    {
+     "answer": "Double coupling",
+     "tier": "low",
+     "aliases": [
+      "repeat the coupling",
+      "recoupling",
+      "coupling twice"
+     ]
+    },
+    {
+     "answer": "Microwave heating",
+     "tier": "low",
+     "aliases": [
+      "microwave synthesiser",
+      "microwave-assisted synthesis",
+      "microwave"
+     ]
+    },
+    {
+     "answer": "Nitrogen bubbling",
+     "tier": "low",
+     "aliases": [
+      "bubbling nitrogen",
+      "argon bubbling",
+      "gas agitation",
+      "stirring with nitrogen"
+     ]
+    },
+    {
+     "answer": "Pseudoproline dipeptide",
+     "tier": "off",
+     "aliases": [
+      "pseudoproline",
+      "oxazolidine dipeptide"
+     ]
+    },
+    {
+     "answer": "Backbone protection",
+     "tier": "off",
+     "aliases": [
+      "Hmb",
+      "Dmb group",
+      "backbone amide protection"
+     ]
+    },
+    {
+     "answer": "Continuous flow reactor",
+     "tier": "off",
+     "aliases": [
+      "flow synthesis",
+      "continuous flow SPPS",
+      "flow chemistry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-07",
+   "text": "Name an organism, cell line or system used to express an engineered protein",
+   "difficulty": "easy",
+   "family": "expression-hosts",
+   "note": "A cell-free reaction skips the cell entirely: extract plus DNA in a tube, which is how toxic proteins and ones studded with unnatural residues often get made.",
+   "sources": [
+    "Wikipedia, Protein production, https://en.wikipedia.org/wiki/Protein_production",
+    "Wikipedia, Cell-free protein synthesis, https://en.wikipedia.org/wiki/Cell-free_protein_synthesis",
+    "Recombinant protein expression in Escherichia coli: advances and challenges, Front Microbiol 2014, https://europepmc.org/article/PMC/4029002"
+   ],
+   "answers": [
+    {
+     "answer": "E. coli",
+     "tier": "well",
+     "aliases": [
+      "Escherichia coli",
+      "BL21",
+      "bacteria",
+      "coli"
+     ]
+    },
+    {
+     "answer": "Yeast",
+     "tier": "high",
+     "aliases": [
+      "Saccharomyces cerevisiae",
+      "budding yeast",
+      "S. cerevisiae",
+      "baker's yeast"
+     ]
+    },
+    {
+     "answer": "CHO cells",
+     "tier": "high",
+     "aliases": [
+      "Chinese hamster ovary cells",
+      "CHO"
+     ]
+    },
+    {
+     "answer": "HEK293 cells",
+     "tier": "high",
+     "aliases": [
+      "HEK293",
+      "HEK 293",
+      "human embryonic kidney cells",
+      "293T"
+     ]
+    },
+    {
+     "answer": "Insect cells",
+     "tier": "high",
+     "aliases": [
+      "Sf9",
+      "Sf21",
+      "High Five",
+      "Spodoptera frugiperda cells"
+     ]
+    },
+    {
+     "answer": "Pichia pastoris",
+     "tier": "mid",
+     "aliases": [
+      "Pichia",
+      "Komagataella phaffii",
+      "methylotrophic yeast"
+     ]
+    },
+    {
+     "answer": "Baculovirus system",
+     "tier": "mid",
+     "aliases": [
+      "baculovirus",
+      "baculovirus expression vector system",
+      "BEVS"
+     ]
+    },
+    {
+     "answer": "Cell-free system",
+     "tier": "mid",
+     "aliases": [
+      "in vitro translation",
+      "PURE system",
+      "cell-free protein synthesis",
+      "TnT",
+      "coupled transcription translation"
+     ]
+    },
+    {
+     "answer": "Bacillus subtilis",
+     "tier": "mid",
+     "aliases": [
+      "B. subtilis"
+     ]
+    },
+    {
+     "answer": "Plants",
+     "tier": "mid",
+     "aliases": [
+      "tobacco",
+      "Nicotiana benthamiana",
+      "plant cells",
+      "molecular farming"
+     ]
+    },
+    {
+     "answer": "Wheat germ extract",
+     "tier": "low",
+     "aliases": [
+      "wheat germ lysate",
+      "wheat germ"
+     ]
+    },
+    {
+     "answer": "Rabbit reticulocyte lysate",
+     "tier": "low",
+     "aliases": [
+      "reticulocyte lysate",
+      "rabbit reticulocytes"
+     ]
+    },
+    {
+     "answer": "Aspergillus",
+     "tier": "low",
+     "aliases": [
+      "Aspergillus niger",
+      "Aspergillus oryzae",
+      "filamentous fungus"
+     ]
+    },
+    {
+     "answer": "Trichoderma",
+     "tier": "low",
+     "aliases": [
+      "Trichoderma reesei"
+     ]
+    },
+    {
+     "answer": "Silkworm",
+     "tier": "low",
+     "aliases": [
+      "Bombyx mori",
+      "silkworm larvae"
+     ]
+    },
+    {
+     "answer": "Leishmania tarentolae",
+     "tier": "off",
+     "aliases": [
+      "Leishmania",
+      "LEXSY"
+     ]
+    },
+    {
+     "answer": "Algae",
+     "tier": "off",
+     "aliases": [
+      "Chlamydomonas",
+      "microalgae"
+     ]
+    },
+    {
+     "answer": "Transgenic animals",
+     "tier": "off",
+     "aliases": [
+      "goat milk",
+      "transgenic livestock",
+      "milk of transgenic animals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-08",
+   "text": "Name something that can wreck a purified protein sitting in the fridge overnight",
+   "difficulty": "easy",
+   "family": "protein-handling",
+   "note": "Dilute protein vanishes without any chemistry at all: at low microgram concentrations a surprising fraction simply sticks to the walls of the plastic tube.",
+   "sources": [
+    "Wikipedia, Protein purification, https://en.wikipedia.org/wiki/Protein_purification",
+    "Recombinant protein expression in Escherichia coli: advances and challenges, Front Microbiol 2014, https://europepmc.org/article/PMC/4029002"
+   ],
+   "answers": [
+    {
+     "answer": "Aggregation",
+     "tier": "well",
+     "aliases": [
+      "precipitation",
+      "it crashes out",
+      "falls out of solution",
+      "aggregates",
+      "precipitates"
+     ]
+    },
+    {
+     "answer": "Proteolysis",
+     "tier": "well",
+     "aliases": [
+      "proteases",
+      "degradation by proteases",
+      "protease contamination",
+      "it gets chewed up",
+      "proteolytic degradation"
+     ]
+    },
+    {
+     "answer": "Oxidation",
+     "tier": "high",
+     "aliases": [
+      "air oxidation",
+      "oxidised cysteines",
+      "methionine oxidation",
+      "disulfide scrambling"
+     ]
+    },
+    {
+     "answer": "Bacterial growth",
+     "tier": "high",
+     "aliases": [
+      "microbial contamination",
+      "bacteria growing in the buffer",
+      "contamination",
+      "mould"
+     ]
+    },
+    {
+     "answer": "Freeze-thaw damage",
+     "tier": "high",
+     "aliases": [
+      "freeze-thaw cycles",
+      "repeated freezing",
+      "thawing and refreezing"
+     ]
+    },
+    {
+     "answer": "Sticking to the tube",
+     "tier": "mid",
+     "aliases": [
+      "adsorption to plastic",
+      "binding to the tube wall",
+      "loss to surfaces",
+      "sticks to the plastic"
+     ]
+    },
+    {
+     "answer": "Denaturation",
+     "tier": "mid",
+     "aliases": [
+      "unfolding",
+      "loss of fold",
+      "it unfolds"
+     ]
+    },
+    {
+     "answer": "Losing its cofactor",
+     "tier": "mid",
+     "aliases": [
+      "cofactor loss",
+      "metal loss",
+      "heme loss",
+      "losing the ligand"
+     ]
+    },
+    {
+     "answer": "Too dilute",
+     "tier": "mid",
+     "aliases": [
+      "dilution",
+      "low concentration",
+      "concentration too low"
+     ]
+    },
+    {
+     "answer": "Wrong temperature",
+     "tier": "mid",
+     "aliases": [
+      "left on the bench",
+      "warm fridge",
+      "temperature abuse",
+      "left out at room temperature"
+     ]
+    },
+    {
+     "answer": "pH drift",
+     "tier": "low",
+     "aliases": [
+      "buffer pH shift",
+      "Tris pH changing with temperature",
+      "wrong pH"
+     ]
+    },
+    {
+     "answer": "Deamidation",
+     "tier": "low",
+     "aliases": [
+      "asparagine deamidation",
+      "isoaspartate formation"
+     ]
+    },
+    {
+     "answer": "Reducing agent running out",
+     "tier": "low",
+     "aliases": [
+      "DTT oxidised",
+      "loss of DTT",
+      "TCEP used up",
+      "no reductant left"
+     ]
+    },
+    {
+     "answer": "Ice crystals",
+     "tier": "low",
+     "aliases": [
+      "freezing damage",
+      "slow freezing",
+      "ice formation"
+     ]
+    },
+    {
+     "answer": "Light damage",
+     "tier": "low",
+     "aliases": [
+      "photobleaching",
+      "photodamage",
+      "UV exposure"
+     ]
+    },
+    {
+     "answer": "Air-water interface",
+     "tier": "off",
+     "aliases": [
+      "foaming",
+      "shaking at the interface",
+      "surface denaturation",
+      "bubbles"
+     ]
+    },
+    {
+     "answer": "Residual imidazole",
+     "tier": "off",
+     "aliases": [
+      "leftover elution buffer",
+      "high imidazole",
+      "elution buffer not exchanged"
+     ]
+    },
+    {
+     "answer": "Metal leaching",
+     "tier": "off",
+     "aliases": [
+      "nickel leached from the column",
+      "free metal ions",
+      "leached metal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-09",
+   "text": "Name a way to build a library of gene variants for directed evolution",
+   "difficulty": "medium",
+   "family": "library-generation",
+   "note": "Error-prone PCR cannot reach every substitution: one base change per codon will never turn GGT into ATG, so scanning or trimer-codon libraries fill the gaps.",
+   "sources": [
+    "Directed Evolution Methods for Enzyme Engineering, Molecules 2021, https://europepmc.org/article/PMC/8470892",
+    "A primer to directed evolution: current methodologies and future directions, RSC Chem Biol 2023, https://europepmc.org/article/PMC/10074555",
+    "Wikipedia, Directed evolution, https://en.wikipedia.org/wiki/Directed_evolution"
+   ],
+   "answers": [
+    {
+     "answer": "Error-prone PCR",
+     "tier": "well",
+     "aliases": [
+      "epPCR",
+      "error prone PCR",
+      "mutagenic PCR",
+      "sloppy PCR"
+     ]
+    },
+    {
+     "answer": "DNA shuffling",
+     "tier": "high",
+     "aliases": [
+      "gene shuffling",
+      "family shuffling",
+      "sexual PCR",
+      "molecular breeding"
+     ]
+    },
+    {
+     "answer": "Site-saturation mutagenesis",
+     "tier": "high",
+     "aliases": [
+      "saturation mutagenesis",
+      "site saturation",
+      "NNK library",
+      "randomise one position"
+     ]
+    },
+    {
+     "answer": "Degenerate oligonucleotides",
+     "tier": "high",
+     "aliases": [
+      "degenerate primers",
+      "NNK codons",
+      "NNS codons",
+      "degenerate codons",
+      "spiked oligos"
+     ]
+    },
+    {
+     "answer": "Site-directed mutagenesis",
+     "tier": "high",
+     "aliases": [
+      "QuikChange",
+      "point mutagenesis",
+      "targeted mutagenesis",
+      "rational mutations"
+     ]
+    },
+    {
+     "answer": "Mutator strain",
+     "tier": "mid",
+     "aliases": [
+      "XL1-Red",
+      "mutS strain",
+      "mutator E. coli",
+      "hypermutating strain"
+     ]
+    },
+    {
+     "answer": "Gene synthesis",
+     "tier": "mid",
+     "aliases": [
+      "synthetic library",
+      "oligo pool",
+      "chip-synthesised library",
+      "ordering the library",
+      "DNA synthesis"
+     ]
+    },
+    {
+     "answer": "Transposon mutagenesis",
+     "tier": "mid",
+     "aliases": [
+      "mini-Mu",
+      "transposon insertion",
+      "random insertion by transposon"
+     ]
+    },
+    {
+     "answer": "Chemical mutagenesis",
+     "tier": "mid",
+     "aliases": [
+      "chemical mutagen",
+      "EMS",
+      "nitrosoguanidine",
+      "hydroxylamine",
+      "UV mutagenesis"
+     ]
+    },
+    {
+     "answer": "Staggered extension process",
+     "tier": "mid",
+     "aliases": [
+      "StEP",
+      "staggered extension"
+     ]
+    },
+    {
+     "answer": "Alanine scanning",
+     "tier": "mid",
+     "aliases": [
+      "alanine scan",
+      "scanning mutagenesis"
+     ]
+    },
+    {
+     "answer": "Cassette mutagenesis",
+     "tier": "low",
+     "aliases": [
+      "cassette library",
+      "swap in a randomised cassette"
+     ]
+    },
+    {
+     "answer": "Iterative saturation mutagenesis",
+     "tier": "low",
+     "aliases": [
+      "ISM",
+      "CASTing",
+      "CAST",
+      "combinatorial active-site saturation"
+     ]
+    },
+    {
+     "answer": "Trimer codons",
+     "tier": "low",
+     "aliases": [
+      "trinucleotide phosphoramidites",
+      "trimer phosphoramidite",
+      "codon-level synthesis"
+     ]
+    },
+    {
+     "answer": "MutaT7",
+     "tier": "low",
+     "aliases": [
+      "targeted T7 polymerase mutagenesis",
+      "T7 RNA polymerase mutagenesis"
+     ]
+    },
+    {
+     "answer": "EvolvR",
+     "tier": "low",
+     "aliases": [
+      "nickase-polymerase mutagenesis",
+      "CRISPR-guided nicking mutagenesis"
+     ]
+    },
+    {
+     "answer": "OrthoRep",
+     "tier": "low",
+     "aliases": [
+      "orthogonal replication",
+      "orthogonal error-prone polymerase"
+     ]
+    },
+    {
+     "answer": "Yeast homologous recombination",
+     "tier": "low",
+     "aliases": [
+      "in vivo assembly in yeast",
+      "recombination in yeast",
+      "gap repair in yeast"
+     ]
+    },
+    {
+     "answer": "ITCHY",
+     "tier": "off",
+     "aliases": [
+      "incremental truncation",
+      "SCRATCHY"
+     ]
+    },
+    {
+     "answer": "RACHITT",
+     "tier": "off",
+     "aliases": [
+      "random chimeragenesis on transient templates"
+     ]
+    },
+    {
+     "answer": "SHIPREC",
+     "tier": "off",
+     "aliases": [
+      "sequence homology-independent protein recombination"
+     ]
+    },
+    {
+     "answer": "TRINS",
+     "tier": "off",
+     "aliases": [
+      "tandem repeat insertion",
+      "random tandem repeats"
+     ]
+    },
+    {
+     "answer": "RAISE",
+     "tier": "off",
+     "aliases": [
+      "random insertional-deletional strand exchange",
+      "random indel mutagenesis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-10",
+   "text": "Name a way to pick the winners out of a protein library, by screening or by selection",
+   "difficulty": "medium",
+   "family": "screening-selection",
+   "note": "Water-in-oil-in-water double emulsions can be run through an ordinary cell sorter, because the droplets' outer phase is water and the machine never knows the difference.",
+   "sources": [
+    "Directed Evolution Methods for Enzyme Engineering, Molecules 2021, https://europepmc.org/article/PMC/8470892",
+    "Wikipedia, Directed evolution, https://en.wikipedia.org/wiki/Directed_evolution",
+    "A primer to directed evolution: current methodologies and future directions, RSC Chem Biol 2023, https://europepmc.org/article/PMC/10074555"
+   ],
+   "answers": [
+    {
+     "answer": "FACS",
+     "tier": "well",
+     "aliases": [
+      "flow cytometry sorting",
+      "cell sorting",
+      "fluorescence-activated cell sorting",
+      "flow sorting"
+     ]
+    },
+    {
+     "answer": "96-well plate assay",
+     "tier": "high",
+     "aliases": [
+      "microtitre plate screen",
+      "plate-based screening",
+      "well plate screen",
+      "384-well screen",
+      "plate reader screen"
+     ]
+    },
+    {
+     "answer": "Growth selection",
+     "tier": "high",
+     "aliases": [
+      "survival selection",
+      "complementation",
+      "auxotrophy rescue",
+      "link activity to growth",
+      "growth coupling"
+     ]
+    },
+    {
+     "answer": "Phage panning",
+     "tier": "high",
+     "aliases": [
+      "biopanning",
+      "panning",
+      "affinity panning"
+     ]
+    },
+    {
+     "answer": "Chromogenic substrate",
+     "tier": "high",
+     "aliases": [
+      "colorimetric assay",
+      "colour change",
+      "colourimetric substrate",
+      "chromogenic assay"
+     ]
+    },
+    {
+     "answer": "Droplet microfluidics",
+     "tier": "mid",
+     "aliases": [
+      "FADS",
+      "droplet sorting",
+      "microfluidic droplet screening",
+      "droplet screening"
+     ]
+    },
+    {
+     "answer": "Agar plate halo",
+     "tier": "mid",
+     "aliases": [
+      "colony screening",
+      "halo assay",
+      "zone of clearing",
+      "plate halo",
+      "colony colour screen"
+     ]
+    },
+    {
+     "answer": "Magnetic bead sorting",
+     "tier": "mid",
+     "aliases": [
+      "MACS",
+      "magnetic separation",
+      "magnetic beads"
+     ]
+    },
+    {
+     "answer": "Fluorogenic substrate",
+     "tier": "mid",
+     "aliases": [
+      "fluorescent substrate",
+      "fluorogenic assay"
+     ]
+    },
+    {
+     "answer": "Antibiotic resistance",
+     "tier": "mid",
+     "aliases": [
+      "ampicillin selection",
+      "drug resistance selection",
+      "antibiotic selection"
+     ]
+    },
+    {
+     "answer": "Deep sequencing",
+     "tier": "mid",
+     "aliases": [
+      "NGS enrichment",
+      "next-generation sequencing",
+      "sequencing the enriched pool",
+      "NGS"
+     ]
+    },
+    {
+     "answer": "In vitro compartmentalisation",
+     "tier": "low",
+     "aliases": [
+      "emulsion compartmentalisation",
+      "IVC",
+      "water-in-oil emulsion screening",
+      "emulsion selection"
+     ]
+    },
+    {
+     "answer": "Biosensor readout",
+     "tier": "low",
+     "aliases": [
+      "transcription-factor biosensor",
+      "riboswitch reporter",
+      "RNA switch reporter",
+      "genetically encoded sensor"
+     ]
+    },
+    {
+     "answer": "Mass spectrometry screening",
+     "tier": "low",
+     "aliases": [
+      "MS-based screening",
+      "label-free MS screen",
+      "mass spec readout"
+     ]
+    },
+    {
+     "answer": "Two-hybrid selection",
+     "tier": "low",
+     "aliases": [
+      "yeast two-hybrid",
+      "bacterial two-hybrid",
+      "two hybrid"
+     ]
+    },
+    {
+     "answer": "Heat challenge",
+     "tier": "low",
+     "aliases": [
+      "thermal challenge",
+      "heat the library",
+      "temperature selection",
+      "heat selection"
+     ]
+    },
+    {
+     "answer": "Pull-down on immobilised target",
+     "tier": "low",
+     "aliases": [
+      "immobilised bait",
+      "affinity capture on target",
+      "bait-coated plate"
+     ]
+    },
+    {
+     "answer": "Microcapillary array",
+     "tier": "off",
+     "aliases": [
+      "microwell array",
+      "capillary array screening",
+      "laser extraction from an array"
+     ]
+    },
+    {
+     "answer": "Filter sandwich assay",
+     "tier": "off",
+     "aliases": [
+      "membrane sandwich",
+      "nitrocellulose filter assay",
+      "filter screen"
+     ]
+    },
+    {
+     "answer": "Absorbance-based droplet sorting",
+     "tier": "off",
+     "aliases": [
+      "absorbance droplet screening",
+      "AADS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-11",
+   "text": "Name an epitope tag that an antibody can pick out on a western blot",
+   "difficulty": "medium",
+   "family": "protein-tags",
+   "note": "The FLAG tag ends in the sequence DDDDK, which is exactly what enterokinase cuts after, so the same tag that catches the protein can also be snipped off it.",
+   "sources": [
+    "Wikipedia, Protein tag, https://en.wikipedia.org/wiki/Protein_tag",
+    "Fusion tags for protein solubility, purification and immunogenicity in E. coli, Front Microbiol 2014, https://europepmc.org/article/PMC/3928792"
+   ],
+   "answers": [
+    {
+     "answer": "FLAG-tag",
+     "tier": "well",
+     "aliases": [
+      "FLAG",
+      "DYKDDDDK",
+      "FLAG tag",
+      "3xFLAG"
+     ]
+    },
+    {
+     "answer": "HA-tag",
+     "tier": "well",
+     "aliases": [
+      "HA",
+      "HA tag",
+      "YPYDVPDYA",
+      "haemagglutinin tag"
+     ]
+    },
+    {
+     "answer": "Myc-tag",
+     "tier": "well",
+     "aliases": [
+      "Myc",
+      "c-Myc tag",
+      "EQKLISEEDL",
+      "myc tag"
+     ]
+    },
+    {
+     "answer": "His-tag",
+     "tier": "high",
+     "aliases": [
+      "His",
+      "6xHis",
+      "hexahistidine",
+      "polyhistidine",
+      "His tag"
+     ]
+    },
+    {
+     "answer": "V5-tag",
+     "tier": "high",
+     "aliases": [
+      "V5",
+      "V5 tag",
+      "GKPIPNPLLGLDST"
+     ]
+    },
+    {
+     "answer": "T7-tag",
+     "tier": "high",
+     "aliases": [
+      "T7",
+      "T7 tag",
+      "MASMTGGQQMG"
+     ]
+    },
+    {
+     "answer": "GFP",
+     "tier": "mid",
+     "aliases": [
+      "GFP tag",
+      "anti-GFP",
+      "green fluorescent protein tag"
+     ]
+    },
+    {
+     "answer": "GST",
+     "tier": "mid",
+     "aliases": [
+      "GST tag",
+      "glutathione S-transferase tag",
+      "anti-GST"
+     ]
+    },
+    {
+     "answer": "S-tag",
+     "tier": "mid",
+     "aliases": [
+      "S tag",
+      "KETAAAKFERQHMDS"
+     ]
+    },
+    {
+     "answer": "Strep-tag",
+     "tier": "mid",
+     "aliases": [
+      "Strep",
+      "Strep-tag II",
+      "WSHPQFEK",
+      "Strep tag"
+     ]
+    },
+    {
+     "answer": "VSV-G tag",
+     "tier": "low",
+     "aliases": [
+      "VSV tag",
+      "VSV-G",
+      "YTDIEMNRLGK"
+     ]
+    },
+    {
+     "answer": "E-tag",
+     "tier": "low",
+     "aliases": [
+      "E tag",
+      "GAPVPYPDPLEPR"
+     ]
+    },
+    {
+     "answer": "Xpress tag",
+     "tier": "low",
+     "aliases": [
+      "Xpress",
+      "DLYDDDDK"
+     ]
+    },
+    {
+     "answer": "Spot-tag",
+     "tier": "low",
+     "aliases": [
+      "Spot",
+      "PDRVRAVSHWSS",
+      "SPOT tag"
+     ]
+    },
+    {
+     "answer": "ALFA-tag",
+     "tier": "low",
+     "aliases": [
+      "ALFA",
+      "SRLEEELRRRLTE",
+      "ALFA tag"
+     ]
+    },
+    {
+     "answer": "MBP",
+     "tier": "low",
+     "aliases": [
+      "maltose-binding protein tag",
+      "anti-MBP",
+      "MBP tag"
+     ]
+    },
+    {
+     "answer": "NE-tag",
+     "tier": "off",
+     "aliases": [
+      "NE tag",
+      "TKENPRSNQEESYDDNES"
+     ]
+    },
+    {
+     "answer": "Ty1 tag",
+     "tier": "off",
+     "aliases": [
+      "Ty tag",
+      "EVHTNQDPLD",
+      "Ty1"
+     ]
+    },
+    {
+     "answer": "Rho1D4",
+     "tier": "off",
+     "aliases": [
+      "1D4 tag",
+      "TETSQVAPA",
+      "Rho1D4-tag"
+     ]
+    },
+    {
+     "answer": "Softag",
+     "tier": "off",
+     "aliases": [
+      "Softag 1",
+      "Softag 3",
+      "SLAELLNAGLGGS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-12",
+   "text": "Name an enzyme or self-cleaving element used to remove a purification tag",
+   "difficulty": "medium",
+   "family": "tag-removal",
+   "note": "TEV protease cuts after ENLYFQ and tolerates almost anything in the next slot, so the protein keeps only a single extra residue, usually a glycine or serine.",
+   "sources": [
+    "An overview of enzymatic reagents for the removal of affinity tags, Protein Expr Purif 2011, https://europepmc.org/article/PMC/3195948",
+    "Fusion tags for protein solubility, purification and immunogenicity in E. coli, Front Microbiol 2014, https://europepmc.org/article/PMC/3928792",
+    "Beyond Purification: Evolving Roles of Fusion Tags in Biotechnology, 2025, https://europepmc.org/article/PMC/12468823"
+   ],
+   "answers": [
+    {
+     "answer": "TEV protease",
+     "tier": "well",
+     "aliases": [
+      "TEV",
+      "tobacco etch virus protease",
+      "AcTEV"
+     ]
+    },
+    {
+     "answer": "Thrombin",
+     "tier": "high",
+     "aliases": [
+      "alpha-thrombin",
+      "bovine thrombin"
+     ]
+    },
+    {
+     "answer": "HRV 3C protease",
+     "tier": "high",
+     "aliases": [
+      "3C protease",
+      "PreScission",
+      "PreScission protease",
+      "rhinovirus 3C",
+      "HRV3C"
+     ]
+    },
+    {
+     "answer": "Factor Xa",
+     "tier": "high",
+     "aliases": [
+      "factor 10a",
+      "Xa",
+      "FXa"
+     ]
+    },
+    {
+     "answer": "Enterokinase",
+     "tier": "mid",
+     "aliases": [
+      "enteropeptidase",
+      "EK",
+      "enterokinase light chain"
+     ]
+    },
+    {
+     "answer": "SUMO protease",
+     "tier": "mid",
+     "aliases": [
+      "Ulp1",
+      "SenP",
+      "SUMO hydrolase",
+      "Ulp"
+     ]
+    },
+    {
+     "answer": "Self-cleaving intein",
+     "tier": "mid",
+     "aliases": [
+      "intein",
+      "intein cleavage",
+      "IMPACT intein",
+      "inteins"
+     ]
+    },
+    {
+     "answer": "Sortase A",
+     "tier": "mid",
+     "aliases": [
+      "sortase",
+      "SrtA"
+     ]
+    },
+    {
+     "answer": "Carboxypeptidase A",
+     "tier": "low",
+     "aliases": [
+      "CPA",
+      "carboxypeptidase"
+     ]
+    },
+    {
+     "answer": "Carboxypeptidase B",
+     "tier": "low",
+     "aliases": [
+      "CPB"
+     ]
+    },
+    {
+     "answer": "TVMV protease",
+     "tier": "low",
+     "aliases": [
+      "tobacco vein mottling virus protease",
+      "TVMV"
+     ]
+    },
+    {
+     "answer": "Aminopeptidase",
+     "tier": "low",
+     "aliases": [
+      "Aeromonas aminopeptidase",
+      "leucine aminopeptidase",
+      "AAP"
+     ]
+    },
+    {
+     "answer": "Trypsin",
+     "tier": "low",
+     "aliases": [
+      "trypsin digestion"
+     ]
+    },
+    {
+     "answer": "Subtilisin",
+     "tier": "low",
+     "aliases": [
+      "genenase",
+      "subtilisin variant",
+      "Genenase I"
+     ]
+    },
+    {
+     "answer": "DAPase",
+     "tier": "off",
+     "aliases": [
+      "dipeptidyl aminopeptidase",
+      "TAGZyme",
+      "dipeptidyl peptidase I",
+      "cathepsin C"
+     ]
+    },
+    {
+     "answer": "Atg4B protease",
+     "tier": "off",
+     "aliases": [
+      "Atg4",
+      "Atg4B",
+      "autophagin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-13",
+   "text": "Name an engineered binding scaffold used as an alternative to an antibody",
+   "difficulty": "medium",
+   "family": "binder-scaffolds",
+   "note": "These scaffolds trade size for reach: most weigh 3 to 20 kDa against an antibody's 150, so they diffuse into tissue and tolerate heat an IgG would not.",
+   "sources": [
+    "Wikipedia, Antibody mimetic, https://en.wikipedia.org/wiki/Antibody_mimetic",
+    "In vitro-engineered non-antibody protein therapeutics, Exp Mol Med 2018, https://europepmc.org/article/PMC/5777970"
+   ],
+   "answers": [
+    {
+     "answer": "DARPin",
+     "tier": "well",
+     "aliases": [
+      "DARPins",
+      "designed ankyrin repeat protein",
+      "designed ankyrin repeat proteins"
+     ]
+    },
+    {
+     "answer": "Affibody",
+     "tier": "high",
+     "aliases": [
+      "affibodies",
+      "affibody molecule",
+      "Z domain binder"
+     ]
+    },
+    {
+     "answer": "Monobody",
+     "tier": "high",
+     "aliases": [
+      "adnectin",
+      "Adnectins",
+      "fibronectin monobody",
+      "monobodies",
+      "FN3 monobody"
+     ]
+    },
+    {
+     "answer": "Anticalin",
+     "tier": "high",
+     "aliases": [
+      "anticalins",
+      "lipocalin binder"
+     ]
+    },
+    {
+     "answer": "Affimer",
+     "tier": "mid",
+     "aliases": [
+      "affimers",
+      "adhiron",
+      "adhirons"
+     ]
+    },
+    {
+     "answer": "Affitin",
+     "tier": "mid",
+     "aliases": [
+      "affitins",
+      "nanofitin",
+      "nanofitins"
+     ]
+    },
+    {
+     "answer": "Avimer",
+     "tier": "mid",
+     "aliases": [
+      "avimers",
+      "avidity multimer"
+     ]
+    },
+    {
+     "answer": "Knottin",
+     "tier": "mid",
+     "aliases": [
+      "knottins",
+      "cystine-knot miniprotein",
+      "cyclotide scaffold"
+     ]
+    },
+    {
+     "answer": "Fynomer",
+     "tier": "low",
+     "aliases": [
+      "fynomers",
+      "Fyn SH3 binder"
+     ]
+    },
+    {
+     "answer": "Kunitz domain peptide",
+     "tier": "low",
+     "aliases": [
+      "Kunitz domain",
+      "Kunitz peptide",
+      "ecallantide scaffold"
+     ]
+    },
+    {
+     "answer": "Alphabody",
+     "tier": "low",
+     "aliases": [
+      "alphabodies",
+      "triple-helix coiled-coil binder"
+     ]
+    },
+    {
+     "answer": "Centyrin",
+     "tier": "low",
+     "aliases": [
+      "centyrins"
+     ]
+    },
+    {
+     "answer": "Affilin",
+     "tier": "low",
+     "aliases": [
+      "affilins",
+      "ubiquitin binder scaffold",
+      "crystallin binder"
+     ]
+    },
+    {
+     "answer": "Repebody",
+     "tier": "low",
+     "aliases": [
+      "repebodies",
+      "leucine-rich repeat binder"
+     ]
+    },
+    {
+     "answer": "Bicyclic peptide",
+     "tier": "low",
+     "aliases": [
+      "bicycle",
+      "Bicycles",
+      "bicyclic peptide binder"
+     ]
+    },
+    {
+     "answer": "NanoCLAMP",
+     "tier": "off",
+     "aliases": [
+      "nanoclamps",
+      "carbohydrate binding module binder"
+     ]
+    },
+    {
+     "answer": "Obody",
+     "tier": "off",
+     "aliases": [
+      "obodies",
+      "OB-fold binder"
+     ]
+    },
+    {
+     "answer": "Gastrobody",
+     "tier": "off",
+     "aliases": [
+      "gastrobodies"
+     ]
+    },
+    {
+     "answer": "Pronectin",
+     "tier": "off",
+     "aliases": [
+      "pronectins"
+     ]
+    }
+   ],
+   "reject": [
+    "nanobody",
+    "single-domain antibody",
+    "VHH",
+    "scFv",
+    "Fab",
+    "diabody",
+    "minibody"
+   ]
+  },
+  {
+   "id": "protein-engineering-14",
+   "text": "Name a resin or linker used as the solid support in peptide synthesis",
+   "difficulty": "medium",
+   "family": "spps-supports",
+   "note": "The linker, not the coupling chemistry, decides what the peptide's C-terminus will be: Wang-type supports give acids while Rink amide gives amides.",
+   "sources": [
+    "Wikipedia, Peptide synthesis, https://en.wikipedia.org/wiki/Peptide_synthesis",
+    "Advances in Fmoc solid-phase peptide synthesis, J Pept Sci 2016, https://europepmc.org/article/PMC/4745034"
+   ],
+   "answers": [
+    {
+     "answer": "Wang resin",
+     "tier": "well",
+     "aliases": [
+      "Wang"
+     ]
+    },
+    {
+     "answer": "Merrifield resin",
+     "tier": "high",
+     "aliases": [
+      "Merrifield",
+      "chloromethyl polystyrene",
+      "chloromethylated resin"
+     ]
+    },
+    {
+     "answer": "Rink amide resin",
+     "tier": "high",
+     "aliases": [
+      "Rink amide",
+      "Rink",
+      "Rink amide AM",
+      "Rink amide MBHA"
+     ]
+    },
+    {
+     "answer": "2-chlorotrityl chloride resin",
+     "tier": "high",
+     "aliases": [
+      "chlorotrityl",
+      "2-chlorotrityl",
+      "CTC resin",
+      "trityl resin",
+      "chlorotrityl resin"
+     ]
+    },
+    {
+     "answer": "Polystyrene beads",
+     "tier": "mid",
+     "aliases": [
+      "polystyrene",
+      "crosslinked polystyrene",
+      "PS-DVB",
+      "divinylbenzene crosslinked polystyrene",
+      "styrene divinylbenzene"
+     ]
+    },
+    {
+     "answer": "MBHA resin",
+     "tier": "mid",
+     "aliases": [
+      "MBHA",
+      "methylbenzhydrylamine resin",
+      "methylbenzhydrylamine"
+     ]
+    },
+    {
+     "answer": "TentaGel",
+     "tier": "mid",
+     "aliases": [
+      "TentaGel resin",
+      "PEG-polystyrene resin",
+      "PEG grafted polystyrene"
+     ]
+    },
+    {
+     "answer": "PAM resin",
+     "tier": "mid",
+     "aliases": [
+      "PAM",
+      "phenylacetamidomethyl resin"
+     ]
+    },
+    {
+     "answer": "HMBA linker",
+     "tier": "mid",
+     "aliases": [
+      "HMBA",
+      "hydroxymethylbenzoic acid resin",
+      "hydroxymethyl benzoic acid linker"
+     ]
+    },
+    {
+     "answer": "SASRIN",
+     "tier": "low",
+     "aliases": [
+      "SASRIN resin",
+      "super acid sensitive resin"
+     ]
+    },
+    {
+     "answer": "Sieber amide resin",
+     "tier": "low",
+     "aliases": [
+      "Sieber",
+      "Sieber amide",
+      "xanthenyl amide resin"
+     ]
+    },
+    {
+     "answer": "ChemMatrix",
+     "tier": "low",
+     "aliases": [
+      "ChemMatrix resin",
+      "PEG resin"
+     ]
+    },
+    {
+     "answer": "NovaSyn TGT",
+     "tier": "low",
+     "aliases": [
+      "NovaSyn TGT resin",
+      "NovaSyn",
+      "NovaPEG"
+     ]
+    },
+    {
+     "answer": "HMPB linker",
+     "tier": "low",
+     "aliases": [
+      "HMPB",
+      "hydroxymethylphenoxybutyric linker"
+     ]
+    },
+    {
+     "answer": "Aminomethyl resin",
+     "tier": "low",
+     "aliases": [
+      "aminomethyl polystyrene",
+      "aminomethylated resin"
+     ]
+    },
+    {
+     "answer": "Kenner safety-catch linker",
+     "tier": "off",
+     "aliases": [
+      "safety-catch linker",
+      "sulfamylbutyryl resin",
+      "sulfonamide safety catch",
+      "Kenner linker"
+     ]
+    },
+    {
+     "answer": "Dbz linker",
+     "tier": "off",
+     "aliases": [
+      "diaminobenzoyl linker",
+      "Dbz",
+      "N-acylurea linker"
+     ]
+    },
+    {
+     "answer": "PEGA resin",
+     "tier": "off",
+     "aliases": [
+      "PEGA"
+     ]
+    },
+    {
+     "answer": "Backbone amide linker",
+     "tier": "off",
+     "aliases": [
+      "BAL linker",
+      "BAL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-15",
+   "text": "Name a side reaction or mishap that can spoil a solid-phase peptide synthesis",
+   "difficulty": "medium",
+   "family": "spps-side-reactions",
+   "note": "Aspartimide formation is the worst of the Fmoc side reactions: one cyclised aspartate can spawn nine different by-products, and some of them co-elute with the target.",
+   "sources": [
+    "Advances in Fmoc solid-phase peptide synthesis, J Pept Sci 2016, https://europepmc.org/article/PMC/4745034",
+    "Wikipedia, Peptide synthesis, https://en.wikipedia.org/wiki/Peptide_synthesis"
+   ],
+   "answers": [
+    {
+     "answer": "Racemisation",
+     "tier": "well",
+     "aliases": [
+      "epimerisation",
+      "racemization",
+      "loss of stereochemistry",
+      "D-amino acid formation"
+     ]
+    },
+    {
+     "answer": "Aspartimide formation",
+     "tier": "high",
+     "aliases": [
+      "aspartimide",
+      "succinimide formation",
+      "Asp-Gly cyclisation"
+     ]
+    },
+    {
+     "answer": "Deletion sequences",
+     "tier": "high",
+     "aliases": [
+      "deletion peptide",
+      "missing residue",
+      "incomplete coupling",
+      "truncated sequences",
+      "skipped residue"
+     ]
+    },
+    {
+     "answer": "Methionine oxidation",
+     "tier": "high",
+     "aliases": [
+      "oxidised methionine",
+      "Met sulfoxide",
+      "oxidation of Met"
+     ]
+    },
+    {
+     "answer": "On-resin aggregation",
+     "tier": "high",
+     "aliases": [
+      "difficult sequence",
+      "chain aggregation",
+      "beta-sheet aggregation on resin",
+      "aggregation"
+     ]
+    },
+    {
+     "answer": "Diketopiperazine formation",
+     "tier": "mid",
+     "aliases": [
+      "DKP formation",
+      "diketopiperazine",
+      "dipeptide cyclisation"
+     ]
+    },
+    {
+     "answer": "Premature cleavage",
+     "tier": "mid",
+     "aliases": [
+      "falling off the resin early",
+      "loss from the resin",
+      "premature loss from resin"
+     ]
+    },
+    {
+     "answer": "Tryptophan alkylation",
+     "tier": "mid",
+     "aliases": [
+      "alkylation of Trp",
+      "carbocation alkylation",
+      "t-butylation of tryptophan",
+      "benzylation of tryptophan"
+     ]
+    },
+    {
+     "answer": "Pyroglutamate formation",
+     "tier": "mid",
+     "aliases": [
+      "pyroglutamate",
+      "pyroGlu",
+      "N-terminal glutamine cyclisation"
+     ]
+    },
+    {
+     "answer": "Incomplete deprotection",
+     "tier": "mid",
+     "aliases": [
+      "Fmoc not fully removed",
+      "leftover protecting group",
+      "incomplete Fmoc removal",
+      "incomplete side-chain deprotection"
+     ]
+    },
+    {
+     "answer": "Guanidinylation",
+     "tier": "low",
+     "aliases": [
+      "capping by a uronium reagent",
+      "guanidinylated N-terminus",
+      "tetramethylguanidinylation"
+     ]
+    },
+    {
+     "answer": "Piperidide formation",
+     "tier": "low",
+     "aliases": [
+      "piperidide",
+      "piperidine adduct",
+      "ring opening by piperidine"
+     ]
+    },
+    {
+     "answer": "Beta-elimination",
+     "tier": "low",
+     "aliases": [
+      "beta elimination of cysteine",
+      "dehydroalanine formation",
+      "elimination at C-terminal Cys"
+     ]
+    },
+    {
+     "answer": "Disulfide scrambling",
+     "tier": "low",
+     "aliases": [
+      "wrong disulfide pairing",
+      "mispaired disulfides",
+      "scrambled disulfides"
+     ]
+    },
+    {
+     "answer": "Acetic acid capping",
+     "tier": "off",
+     "aliases": [
+      "acetic acid contamination",
+      "acetylation by acetic acid",
+      "chain termination by acetate"
+     ]
+    },
+    {
+     "answer": "Dibenzofulvene adducts",
+     "tier": "off",
+     "aliases": [
+      "dibenzofulvene",
+      "fulvene adduct",
+      "DBF adduct"
+     ]
+    },
+    {
+     "answer": "Trifluoroacetylation",
+     "tier": "off",
+     "aliases": [
+      "TFA adduct",
+      "trifluoroacetyl capping"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-16",
+   "text": "Name a chemistry used to staple, bridge or cyclise a peptide",
+   "difficulty": "medium",
+   "family": "peptide-macrocycles",
+   "note": "The all-hydrocarbon staple grew out of olefin metathesis: Grubbs and Blackwell cross-linked allyl side chains, and Verdine's group turned it into the stapled helix.",
+   "sources": [
+    "Macrocyclization strategies for cyclic peptides and peptidomimetics, RSC Med Chem 2021, https://europepmc.org/article/PMC/8372203",
+    "Wikipedia, Stapled peptide, https://en.wikipedia.org/wiki/Stapled_peptide"
+   ],
+   "answers": [
+    {
+     "answer": "Disulfide bond",
+     "tier": "well",
+     "aliases": [
+      "disulfide bridge",
+      "disulphide",
+      "cystine bridge",
+      "S-S bond"
+     ]
+    },
+    {
+     "answer": "Lactam bridge",
+     "tier": "high",
+     "aliases": [
+      "amide bridge",
+      "side-chain lactam",
+      "lactamisation",
+      "amide bond cyclisation"
+     ]
+    },
+    {
+     "answer": "Ring-closing metathesis",
+     "tier": "high",
+     "aliases": [
+      "RCM",
+      "olefin metathesis",
+      "hydrocarbon staple",
+      "Grubbs metathesis",
+      "alkene metathesis"
+     ]
+    },
+    {
+     "answer": "Azide-alkyne click",
+     "tier": "high",
+     "aliases": [
+      "CuAAC",
+      "triazole formation",
+      "click chemistry",
+      "copper-catalysed azide-alkyne cycloaddition",
+      "triazole bridge"
+     ]
+    },
+    {
+     "answer": "Thioether bridge",
+     "tier": "mid",
+     "aliases": [
+      "thioether staple",
+      "bis-alkylation of cysteines",
+      "cysteine alkylation bridge",
+      "lanthionine"
+     ]
+    },
+    {
+     "answer": "Head-to-tail cyclisation",
+     "tier": "mid",
+     "aliases": [
+      "backbone cyclisation",
+      "N-to-C cyclisation",
+      "end-to-end cyclisation"
+     ]
+    },
+    {
+     "answer": "Perfluoroaryl staple",
+     "tier": "mid",
+     "aliases": [
+      "decafluorobiphenyl staple",
+      "aryl halide staple",
+      "fluorobenzene staple",
+      "SNAr staple"
+     ]
+    },
+    {
+     "answer": "Oxime formation",
+     "tier": "mid",
+     "aliases": [
+      "oxime ligation",
+      "oxime bridge",
+      "aminooxy cyclisation"
+     ]
+    },
+    {
+     "answer": "Native chemical ligation",
+     "tier": "mid",
+     "aliases": [
+      "NCL",
+      "thioester-cysteine ligation",
+      "chemical ligation cyclisation"
+     ]
+    },
+    {
+     "answer": "Ruthenium-catalysed click",
+     "tier": "low",
+     "aliases": [
+      "RuAAC",
+      "1,5-triazole formation",
+      "ruthenium azide-alkyne cycloaddition"
+     ]
+    },
+    {
+     "answer": "Sortase cyclisation",
+     "tier": "low",
+     "aliases": [
+      "sortase-mediated cyclisation",
+      "sortase A cyclisation"
+     ]
+    },
+    {
+     "answer": "Asparaginyl endopeptidase",
+     "tier": "low",
+     "aliases": [
+      "butelase",
+      "butelase 1",
+      "AEP cyclisation",
+      "peptide asparaginyl ligase"
+     ]
+    },
+    {
+     "answer": "Glaser-Hay coupling",
+     "tier": "low",
+     "aliases": [
+      "Glaser coupling",
+      "alkyne-alkyne coupling",
+      "Hay coupling"
+     ]
+    },
+    {
+     "answer": "C-H activation",
+     "tier": "low",
+     "aliases": [
+      "CH activation stapling",
+      "palladium C-H activation",
+      "C(sp3)-H activation"
+     ]
+    },
+    {
+     "answer": "Ring-closing alkyne metathesis",
+     "tier": "low",
+     "aliases": [
+      "RCAM",
+      "alkyne metathesis"
+     ]
+    },
+    {
+     "answer": "Suzuki coupling",
+     "tier": "low",
+     "aliases": [
+      "cross-coupling staple",
+      "Suzuki-Miyaura staple",
+      "biaryl cross-coupling"
+     ]
+    },
+    {
+     "answer": "Thioacetal bridge",
+     "tier": "off",
+     "aliases": [
+      "thioacetal",
+      "dithioacetal staple"
+     ]
+    },
+    {
+     "answer": "Ugi reaction",
+     "tier": "off",
+     "aliases": [
+      "multicomponent macrocyclisation",
+      "multicomponent reaction",
+      "Ugi multicomponent"
+     ]
+    },
+    {
+     "answer": "Ether formation",
+     "tier": "off",
+     "aliases": [
+      "ether bridge",
+      "etherification staple"
+     ]
+    },
+    {
+     "answer": "Photoredox stapling",
+     "tier": "off",
+     "aliases": [
+      "photocatalysed cyclisation",
+      "photocatalytic staple",
+      "visible-light stapling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-17",
+   "text": "Name a protein split into two halves that only work when something brings them back together",
+   "difficulty": "medium",
+   "family": "split-proteins",
+   "note": "This is the whole trick of fragment complementation assays: bait and prey each carry half a reporter, and the readout only appears if the two partners actually touch.",
+   "sources": [
+    "Wikipedia, Protein-fragment complementation assay, https://en.wikipedia.org/wiki/Protein-fragment_complementation_assay",
+    "Directed Evolution of Split APEX2 Peroxidase, ACS Chem Biol 2019, https://europepmc.org/abstract/MED/30848125",
+    "A bacterial cytidine deaminase toxin enables CRISPR-free mitochondrial base editing, Nature 2020, https://europepmc.org/abstract/MED/32641830"
+   ],
+   "answers": [
+    {
+     "answer": "GFP",
+     "tier": "well",
+     "aliases": [
+      "split GFP",
+      "green fluorescent protein",
+      "eGFP",
+      "GFP1-10"
+     ]
+    },
+    {
+     "answer": "Luciferase",
+     "tier": "high",
+     "aliases": [
+      "firefly luciferase",
+      "NanoLuc",
+      "NanoBiT",
+      "Renilla luciferase",
+      "Gaussia luciferase",
+      "nanoluciferase",
+      "split luciferase"
+     ]
+    },
+    {
+     "answer": "Cas9",
+     "tier": "high",
+     "aliases": [
+      "split Cas9",
+      "SpCas9",
+      "Cas9 nuclease"
+     ]
+    },
+    {
+     "answer": "Ubiquitin",
+     "tier": "high",
+     "aliases": [
+      "split ubiquitin",
+      "split-ubiquitin system"
+     ]
+    },
+    {
+     "answer": "TEV protease",
+     "tier": "mid",
+     "aliases": [
+      "split TEV",
+      "tobacco etch virus protease"
+     ]
+    },
+    {
+     "answer": "Beta-lactamase",
+     "tier": "mid",
+     "aliases": [
+      "split beta-lactamase",
+      "bla",
+      "ampicillin resistance enzyme"
+     ]
+    },
+    {
+     "answer": "Beta-galactosidase",
+     "tier": "mid",
+     "aliases": [
+      "LacZ",
+      "split LacZ",
+      "alpha complementation"
+     ]
+    },
+    {
+     "answer": "Dihydrofolate reductase",
+     "tier": "mid",
+     "aliases": [
+      "DHFR",
+      "murine DHFR",
+      "split DHFR"
+     ]
+    },
+    {
+     "answer": "Intein",
+     "tier": "mid",
+     "aliases": [
+      "split intein",
+      "DnaE intein",
+      "protein splicing element"
+     ]
+    },
+    {
+     "answer": "Cre recombinase",
+     "tier": "mid",
+     "aliases": [
+      "split Cre",
+      "Cre"
+     ]
+    },
+    {
+     "answer": "T7 RNA polymerase",
+     "tier": "low",
+     "aliases": [
+      "split T7 RNAP",
+      "T7 RNAP",
+      "T7 polymerase"
+     ]
+    },
+    {
+     "answer": "HaloTag",
+     "tier": "low",
+     "aliases": [
+      "split HaloTag",
+      "Halo-tag"
+     ]
+    },
+    {
+     "answer": "TurboID",
+     "tier": "low",
+     "aliases": [
+      "split TurboID",
+      "TurboID biotin ligase",
+      "split-TurboID"
+     ]
+    },
+    {
+     "answer": "APEX2",
+     "tier": "low",
+     "aliases": [
+      "split APEX2",
+      "APEX",
+      "ascorbate peroxidase"
+     ]
+    },
+    {
+     "answer": "Horseradish peroxidase",
+     "tier": "low",
+     "aliases": [
+      "HRP",
+      "split HRP"
+     ]
+    },
+    {
+     "answer": "mCherry",
+     "tier": "low",
+     "aliases": [
+      "split mCherry",
+      "mCherry fragments",
+      "red fluorescent protein halves"
+     ]
+    },
+    {
+     "answer": "Gal4",
+     "tier": "low",
+     "aliases": [
+      "split Gal4",
+      "Gal4 transcription factor"
+     ]
+    },
+    {
+     "answer": "DddA",
+     "tier": "off",
+     "aliases": [
+      "DddAtox",
+      "double-stranded DNA deaminase",
+      "cytidine deaminase toxin"
+     ]
+    },
+    {
+     "answer": "Thymidine kinase",
+     "tier": "off",
+     "aliases": [
+      "split thymidine kinase",
+      "HSV thymidine kinase"
+     ]
+    },
+    {
+     "answer": "Adenylate cyclase",
+     "tier": "off",
+     "aliases": [
+      "Bordetella adenylate cyclase",
+      "CyaA",
+      "bacterial two-hybrid adenylate cyclase"
+     ]
+    },
+    {
+     "answer": "FAST",
+     "tier": "off",
+     "aliases": [
+      "splitFAST",
+      "fluorescence-activating shifting tag"
+     ]
+    },
+    {
+     "answer": "YFP",
+     "tier": "low",
+     "aliases": [
+      "split YFP",
+      "Venus",
+      "BiFC YFP",
+      "yellow fluorescent protein"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-18",
+   "text": "Name a class of enzyme that chemists engineer and buy to make drug molecules",
+   "difficulty": "medium",
+   "family": "biocatalysis-classes",
+   "note": "Every enzyme is a chiral catalyst because it is built from L-amino acids, which is why a prochiral substrate can come out of one as a single enantiomer.",
+   "sources": [
+    "Power of Biocatalysis for Organic Synthesis, ACS Cent Sci 2021, https://europepmc.org/article/PMC/7844857",
+    "Wikipedia, Biocatalysis, https://en.wikipedia.org/wiki/Biocatalysis"
+   ],
+   "answers": [
+    {
+     "answer": "Lipase",
+     "tier": "well",
+     "aliases": [
+      "lipases",
+      "Candida antarctica lipase B",
+      "CalB"
+     ]
+    },
+    {
+     "answer": "Protease",
+     "tier": "high",
+     "aliases": [
+      "proteases",
+      "subtilisin",
+      "peptidase"
+     ]
+    },
+    {
+     "answer": "Transaminase",
+     "tier": "high",
+     "aliases": [
+      "aminotransferase",
+      "transaminases",
+      "omega-transaminase",
+      "ATA"
+     ]
+    },
+    {
+     "answer": "Ketoreductase",
+     "tier": "high",
+     "aliases": [
+      "KRED",
+      "alcohol dehydrogenase",
+      "ADH",
+      "carbonyl reductase",
+      "ketoreductases"
+     ]
+    },
+    {
+     "answer": "Cytochrome P450",
+     "tier": "high",
+     "aliases": [
+      "P450",
+      "P450 monooxygenase",
+      "CYP",
+      "P450 BM3"
+     ]
+    },
+    {
+     "answer": "Ene-reductase",
+     "tier": "mid",
+     "aliases": [
+      "ene reductase",
+      "old yellow enzyme",
+      "ERED",
+      "enoate reductase"
+     ]
+    },
+    {
+     "answer": "Imine reductase",
+     "tier": "mid",
+     "aliases": [
+      "IRED",
+      "imine reductases",
+      "reductive aminase",
+      "RedAm"
+     ]
+    },
+    {
+     "answer": "Esterase",
+     "tier": "mid",
+     "aliases": [
+      "esterases",
+      "carboxylesterase"
+     ]
+    },
+    {
+     "answer": "Aldolase",
+     "tier": "mid",
+     "aliases": [
+      "aldolases",
+      "DERA"
+     ]
+    },
+    {
+     "answer": "Amine dehydrogenase",
+     "tier": "mid",
+     "aliases": [
+      "AmDH",
+      "amine dehydrogenases"
+     ]
+    },
+    {
+     "answer": "Halogenase",
+     "tier": "mid",
+     "aliases": [
+      "halogenases",
+      "flavin-dependent halogenase"
+     ]
+    },
+    {
+     "answer": "Baeyer-Villiger monooxygenase",
+     "tier": "low",
+     "aliases": [
+      "BVMO",
+      "Baeyer-Villiger monooxygenases",
+      "cyclohexanone monooxygenase"
+     ]
+    },
+    {
+     "answer": "Carboxylic acid reductase",
+     "tier": "low",
+     "aliases": [
+      "CAR",
+      "acid reductase",
+      "carboxylate reductase"
+     ]
+    },
+    {
+     "answer": "Glucose dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "GDH",
+      "cofactor recycling dehydrogenase",
+      "glucose dehydrogenase for NADPH recycling"
+     ]
+    },
+    {
+     "answer": "Methyltransferase",
+     "tier": "low",
+     "aliases": [
+      "SAM-dependent methyltransferase",
+      "MTase",
+      "methyltransferases"
+     ]
+    },
+    {
+     "answer": "Galactose oxidase",
+     "tier": "low",
+     "aliases": [
+      "GOase",
+      "galactose oxidase variant"
+     ]
+    },
+    {
+     "answer": "Unspecific peroxygenase",
+     "tier": "low",
+     "aliases": [
+      "peroxygenase",
+      "UPO",
+      "peroxygenases"
+     ]
+    },
+    {
+     "answer": "Halohydrin dehalogenase",
+     "tier": "low",
+     "aliases": [
+      "dehalogenase",
+      "HHDH",
+      "halohydrin dehalogenases"
+     ]
+    },
+    {
+     "answer": "Nitrilase",
+     "tier": "low",
+     "aliases": [
+      "nitrilases",
+      "nitrile hydratase"
+     ]
+    },
+    {
+     "answer": "Sucrose phosphorylase",
+     "tier": "off",
+     "aliases": [
+      "phosphorylase",
+      "glycoside phosphorylase"
+     ]
+    },
+    {
+     "answer": "4-oxalocrotonate tautomerase",
+     "tier": "off",
+     "aliases": [
+      "tautomerase",
+      "4-OT"
+     ]
+    },
+    {
+     "answer": "Acyltransferase",
+     "tier": "off",
+     "aliases": [
+      "acyltransferases",
+      "promiscuous acyltransferase"
+     ]
+    },
+    {
+     "answer": "Lyase",
+     "tier": "off",
+     "aliases": [
+      "lyases",
+      "ammonia lyase",
+      "phenylalanine ammonia lyase",
+      "PAL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-19",
+   "text": "Name a trick for making a protein sturdier without killing what it does",
+   "difficulty": "medium",
+   "family": "stability-engineering",
+   "note": "One neat thermostability screen first sabotages the protein: truncate beta-lactamase so ampicillin resistance drops, select for mutations that restore it, then paste the tail back on.",
+   "sources": [
+    "Directed Evolution Methods for Enzyme Engineering, Molecules 2021, https://europepmc.org/article/PMC/8470892",
+    "Improving antibody thermostability based on statistical analysis of sequence and structural consensus data, 2022, https://europepmc.org/article/PMC/9372885",
+    "Two strategies to engineer flexible loops for improved enzyme thermostability, 2017, https://europepmc.org/article/PMC/5286519",
+    "Power of Biocatalysis for Organic Synthesis, ACS Cent Sci 2021, https://europepmc.org/article/PMC/7844857"
+   ],
+   "answers": [
+    {
+     "answer": "Add a disulfide bond",
+     "tier": "well",
+     "aliases": [
+      "engineer a disulfide",
+      "introduce cysteines",
+      "disulfide engineering",
+      "crosslink with a disulfide"
+     ]
+    },
+    {
+     "answer": "Directed evolution",
+     "tier": "high",
+     "aliases": [
+      "evolve it for stability",
+      "select for thermostability",
+      "random mutagenesis and selection"
+     ]
+    },
+    {
+     "answer": "Consensus design",
+     "tier": "high",
+     "aliases": [
+      "consensus mutations",
+      "consensus sequence design",
+      "back-to-consensus"
+     ]
+    },
+    {
+     "answer": "Proline substitution",
+     "tier": "high",
+     "aliases": [
+      "add prolines",
+      "proline rule",
+      "rigidify loops with proline"
+     ]
+    },
+    {
+     "answer": "Ancestral sequence reconstruction",
+     "tier": "mid",
+     "aliases": [
+      "resurrect the ancestor",
+      "ASR",
+      "ancestral protein reconstruction"
+     ]
+    },
+    {
+     "answer": "Add salt bridges",
+     "tier": "mid",
+     "aliases": [
+      "engineer ion pairs",
+      "salt bridge engineering",
+      "charge pairs"
+     ]
+    },
+    {
+     "answer": "Computational redesign",
+     "tier": "mid",
+     "aliases": [
+      "Rosetta ddG",
+      "PROSS",
+      "FoldX",
+      "stability prediction software",
+      "computational stabilisation"
+     ]
+    },
+    {
+     "answer": "Immobilise it",
+     "tier": "mid",
+     "aliases": [
+      "immobilisation on a support",
+      "attach it to a resin",
+      "immobilised enzyme"
+     ]
+    },
+    {
+     "answer": "Shorten a floppy loop",
+     "tier": "mid",
+     "aliases": [
+      "rigidify the loops",
+      "loop truncation",
+      "loop grafting",
+      "stiffen the loops"
+     ]
+    },
+    {
+     "answer": "Fill a cavity in the core",
+     "tier": "low",
+     "aliases": [
+      "repack the hydrophobic core",
+      "core repacking",
+      "fill the void",
+      "better packing"
+     ]
+    },
+    {
+     "answer": "Supercharge the surface",
+     "tier": "low",
+     "aliases": [
+      "change the surface charge",
+      "surface charge engineering",
+      "supercharging",
+      "resurfacing"
+     ]
+    },
+    {
+     "answer": "Cyclise the protein",
+     "tier": "low",
+     "aliases": [
+      "head-to-tail cyclisation",
+      "SpyTag cyclisation",
+      "circularise the backbone",
+      "backbone cyclisation"
+     ]
+    },
+    {
+     "answer": "Glycosylate it",
+     "tier": "low",
+     "aliases": [
+      "add glycans",
+      "glycoengineering",
+      "hyperglycosylation"
+     ]
+    },
+    {
+     "answer": "Cap the helices",
+     "tier": "low",
+     "aliases": [
+      "helix capping",
+      "N-cap and C-cap",
+      "helix dipole capping"
+     ]
+    },
+    {
+     "answer": "Remove deamidation-prone asparagines",
+     "tier": "low",
+     "aliases": [
+      "remove labile Asn",
+      "fix deamidation hotspots",
+      "swap out Asn-Gly"
+     ]
+    },
+    {
+     "answer": "Fuse a stable partner",
+     "tier": "low",
+     "aliases": [
+      "fuse to a thermostable domain",
+      "stabilising fusion partner",
+      "fusion to a rigid domain"
+     ]
+    },
+    {
+     "answer": "Engineer a metal site",
+     "tier": "off",
+     "aliases": [
+      "add a metal-binding site",
+      "zinc site engineering",
+      "calcium site"
+     ]
+    },
+    {
+     "answer": "Chemical crosslinking",
+     "tier": "off",
+     "aliases": [
+      "crosslink with glutaraldehyde",
+      "chemical crosslinker",
+      "CLEA"
+     ]
+    },
+    {
+     "answer": "Graft from a thermophile",
+     "tier": "off",
+     "aliases": [
+      "chimera with a thermophilic homologue",
+      "thermophile domain swap",
+      "borrow from a thermophile"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-20",
+   "text": "Name the bait stuck to a column that catches a tagged protein out of the lysate",
+   "difficulty": "medium",
+   "family": "affinity-matrices",
+   "note": "HaloTag breaks the usual bargain: it bonds covalently to the chloroalkane on the resin, so the only way off the column is to cut the protein away from its tag.",
+   "sources": [
+    "Fusion tags for protein solubility, purification and immunogenicity in E. coli, Front Microbiol 2014, https://europepmc.org/article/PMC/3928792",
+    "Wikipedia, Affinity chromatography, https://en.wikipedia.org/wiki/Affinity_chromatography",
+    "Wikipedia, Protein tag, https://en.wikipedia.org/wiki/Protein_tag"
+   ],
+   "answers": [
+    {
+     "answer": "Nickel",
+     "tier": "well",
+     "aliases": [
+      "Ni-NTA",
+      "nickel ions",
+      "nickel resin",
+      "Ni2+",
+      "nickel agarose",
+      "IMAC nickel"
+     ]
+    },
+    {
+     "answer": "Glutathione",
+     "tier": "high",
+     "aliases": [
+      "glutathione agarose",
+      "glutathione sepharose",
+      "reduced glutathione",
+      "GSH resin"
+     ]
+    },
+    {
+     "answer": "Cobalt",
+     "tier": "high",
+     "aliases": [
+      "TALON",
+      "cobalt resin",
+      "Co2+",
+      "cobalt ions"
+     ]
+    },
+    {
+     "answer": "Streptavidin",
+     "tier": "high",
+     "aliases": [
+      "Strep-Tactin",
+      "streptactin",
+      "streptavidin resin",
+      "avidin"
+     ]
+    },
+    {
+     "answer": "Amylose",
+     "tier": "mid",
+     "aliases": [
+      "amylose resin",
+      "amylose agarose",
+      "starch"
+     ]
+    },
+    {
+     "answer": "Anti-FLAG antibody",
+     "tier": "mid",
+     "aliases": [
+      "M2 antibody",
+      "anti-FLAG M2",
+      "FLAG antibody resin"
+     ]
+    },
+    {
+     "answer": "Chitin",
+     "tier": "mid",
+     "aliases": [
+      "chitin beads",
+      "chitin resin"
+     ]
+    },
+    {
+     "answer": "Calmodulin",
+     "tier": "mid",
+     "aliases": [
+      "immobilised calmodulin",
+      "calmodulin resin"
+     ]
+    },
+    {
+     "answer": "IgG",
+     "tier": "low",
+     "aliases": [
+      "immobilised IgG",
+      "IgG sepharose",
+      "human IgG resin"
+     ]
+    },
+    {
+     "answer": "Protein A",
+     "tier": "low",
+     "aliases": [
+      "protein A resin",
+      "protein A sepharose"
+     ]
+    },
+    {
+     "answer": "Anti-GFP nanobody",
+     "tier": "low",
+     "aliases": [
+      "GFP-Trap",
+      "GFP nanobody",
+      "anti-GFP binder"
+     ]
+    },
+    {
+     "answer": "Cellulose",
+     "tier": "low",
+     "aliases": [
+      "cellulose resin",
+      "cellulose matrix"
+     ]
+    },
+    {
+     "answer": "Biotin",
+     "tier": "low",
+     "aliases": [
+      "immobilised biotin",
+      "biotin resin"
+     ]
+    },
+    {
+     "answer": "Anti-HA antibody",
+     "tier": "low",
+     "aliases": [
+      "HA antibody resin",
+      "anti-HA affinity gel",
+      "HA antibody"
+     ]
+    },
+    {
+     "answer": "Copper",
+     "tier": "low",
+     "aliases": [
+      "Cu2+",
+      "copper ions",
+      "copper IMAC"
+     ]
+    },
+    {
+     "answer": "Chloroalkane",
+     "tier": "off",
+     "aliases": [
+      "HaloTag ligand",
+      "chloroalkane ligand",
+      "haloalkane linker"
+     ]
+    },
+    {
+     "answer": "Cohesin",
+     "tier": "off",
+     "aliases": [
+      "immobilised cohesin",
+      "cohesin module"
+     ]
+    },
+    {
+     "answer": "Immunity protein Im7",
+     "tier": "off",
+     "aliases": [
+      "Im7",
+      "immunity protein 7"
+     ]
+    },
+    {
+     "answer": "Zinc",
+     "tier": "off",
+     "aliases": [
+      "Zn2+",
+      "zinc ions",
+      "zinc IMAC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-21",
+   "text": "Name a way to make an engineered protein or peptide last longer in the bloodstream",
+   "difficulty": "medium",
+   "family": "half-life-extension",
+   "note": "Attaching PEG does two jobs at once: it hides the protein from the immune system and swells its apparent size, so the kidney stops filtering it out so fast.",
+   "sources": [
+    "Wikipedia, PEGylation, https://en.wikipedia.org/wiki/PEGylation",
+    "General knowledge: half-life extension strategies taught in protein therapeutics and biologics courses"
+   ],
+   "answers": [
+    {
+     "answer": "PEGylation",
+     "tier": "well",
+     "aliases": [
+      "attach PEG",
+      "polyethylene glycol",
+      "PEGylate it",
+      "pegylation"
+     ]
+    },
+    {
+     "answer": "Fc fusion",
+     "tier": "high",
+     "aliases": [
+      "fuse to an Fc",
+      "Fc-fusion protein",
+      "IgG Fc fusion"
+     ]
+    },
+    {
+     "answer": "Albumin fusion",
+     "tier": "high",
+     "aliases": [
+      "fuse to albumin",
+      "serum albumin fusion",
+      "HSA fusion"
+     ]
+    },
+    {
+     "answer": "Make it bigger",
+     "tier": "high",
+     "aliases": [
+      "increase the size",
+      "get above the renal cutoff",
+      "avoid kidney filtration",
+      "increase molecular weight"
+     ]
+    },
+    {
+     "answer": "Fatty acid acylation",
+     "tier": "mid",
+     "aliases": [
+      "lipidation",
+      "attach a fatty acid",
+      "acylation with a lipid",
+      "myristoylation"
+     ]
+    },
+    {
+     "answer": "Albumin-binding domain",
+     "tier": "mid",
+     "aliases": [
+      "albumin-binding peptide",
+      "binds albumin",
+      "albumin binder",
+      "ABD"
+     ]
+    },
+    {
+     "answer": "D-amino acids",
+     "tier": "mid",
+     "aliases": [
+      "build it with D-residues",
+      "D-peptide",
+      "retro-inverso peptide"
+     ]
+    },
+    {
+     "answer": "Cyclise the peptide",
+     "tier": "mid",
+     "aliases": [
+      "macrocyclisation",
+      "head-to-tail cyclisation",
+      "cyclic peptide"
+     ]
+    },
+    {
+     "answer": "Glycosylation",
+     "tier": "mid",
+     "aliases": [
+      "hyperglycosylation",
+      "add N-glycans",
+      "glycoengineering",
+      "sialylation"
+     ]
+    },
+    {
+     "answer": "N-methylation",
+     "tier": "low",
+     "aliases": [
+      "methylate the backbone",
+      "backbone N-methylation"
+     ]
+    },
+    {
+     "answer": "Cap the termini",
+     "tier": "low",
+     "aliases": [
+      "N-terminal acetylation",
+      "C-terminal amidation",
+      "block the ends",
+      "terminal capping"
+     ]
+    },
+    {
+     "answer": "FcRn-enhancing Fc mutations",
+     "tier": "low",
+     "aliases": [
+      "YTE mutations",
+      "LS mutations",
+      "Fc engineering for FcRn",
+      "improve FcRn binding"
+     ]
+    },
+    {
+     "answer": "XTEN fusion",
+     "tier": "low",
+     "aliases": [
+      "XTENylation",
+      "XTEN polypeptide",
+      "unstructured polypeptide fusion"
+     ]
+    },
+    {
+     "answer": "PASylation",
+     "tier": "low",
+     "aliases": [
+      "PAS polypeptide",
+      "proline-alanine-serine polymer"
+     ]
+    },
+    {
+     "answer": "Unnatural amino acids at cut sites",
+     "tier": "low",
+     "aliases": [
+      "swap in noncanonical residues",
+      "block the protease site",
+      "non-natural residue substitution"
+     ]
+    },
+    {
+     "answer": "Polysialylation",
+     "tier": "off",
+     "aliases": [
+      "polysialic acid",
+      "PSAylation"
+     ]
+    },
+    {
+     "answer": "HESylation",
+     "tier": "off",
+     "aliases": [
+      "hydroxyethyl starch",
+      "starch conjugation"
+     ]
+    },
+    {
+     "answer": "Elastin-like polypeptide fusion",
+     "tier": "off",
+     "aliases": [
+      "ELP fusion",
+      "elastin-like polypeptide"
+     ]
+    },
+    {
+     "answer": "Transferrin fusion",
+     "tier": "off",
+     "aliases": [
+      "fuse to transferrin",
+      "transferrin conjugate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-22",
+   "text": "Name a protein designed from scratch rather than copied from something in nature",
+   "difficulty": "hard",
+   "family": "de-novo-design",
+   "note": "Top7 was the demonstration that design had arrived: a 93-residue protein built to a fold topology nobody had seen in a natural structure, and it folded as drawn.",
+   "sources": [
+    "Design of a novel globular protein fold with atomic-level accuracy, Science 2003, https://europepmc.org/abstract/MED/14631033",
+    "De novo protein design: fully automated sequence selection, Science 1997, https://europepmc.org/abstract/MED/9311930",
+    "Solution structure and dynamics of a de novo designed three-helix bundle protein, PNAS 1999, https://europepmc.org/abstract/MED/10318910",
+    "De novo design, expression, and characterization of Felix, Science 1990, https://europepmc.org/abstract/MED/2392678",
+    "De novo design of potent and selective mimics of IL-2 and IL-15, Nature 2019, https://europepmc.org/abstract/MED/30626941",
+    "De novo design of bioactive protein switches, Nature 2019, https://europepmc.org/abstract/MED/31341284",
+    "De novo design of luciferases using deep learning, Nature 2023, https://europepmc.org/abstract/MED/36813896",
+    "Nobel Prize in Chemistry 2024, https://www.nobelprize.org/prizes/chemistry/2024/summary/",
+    "Programmable design of orthogonal protein heterodimers, Nature 2019, https://europepmc.org/abstract/MED/30568301"
+   ],
+   "answers": [
+    {
+     "answer": "Top7",
+     "tier": "well",
+     "aliases": [
+      "Top 7"
+     ]
+    },
+    {
+     "answer": "Neoleukin-2/15",
+     "tier": "high",
+     "aliases": [
+      "Neo-2/15",
+      "neoleukin",
+      "IL-2 mimic Neo-2/15",
+      "neoleukin 2/15"
+     ]
+    },
+    {
+     "answer": "alpha3D",
+     "tier": "high",
+     "aliases": [
+      "a3D",
+      "alpha-3D",
+      "three-helix bundle alpha3D"
+     ]
+    },
+    {
+     "answer": "LOCKR",
+     "tier": "mid",
+     "aliases": [
+      "Co-LOCKR",
+      "latching orthogonal cage-key protein",
+      "LOCKR switch"
+     ]
+    },
+    {
+     "answer": "Designed TIM barrel",
+     "tier": "mid",
+     "aliases": [
+      "sTIM-11",
+      "artificial TIM barrel",
+      "de novo TIM barrel",
+      "four-fold symmetric TIM barrel"
+     ]
+    },
+    {
+     "answer": "LCB1",
+     "tier": "mid",
+     "aliases": [
+      "miniprotein SARS-CoV-2 binder",
+      "LCB3",
+      "designed spike minibinder",
+      "coronavirus minibinder"
+     ]
+    },
+    {
+     "answer": "FSD-1",
+     "tier": "mid",
+     "aliases": [
+      "FSD1",
+      "full sequence design 1",
+      "designed zinc finger fold FSD-1"
+     ]
+    },
+    {
+     "answer": "LuxSit",
+     "tier": "low",
+     "aliases": [
+      "designed luciferase",
+      "LuxSit-i",
+      "de novo luciferase"
+     ]
+    },
+    {
+     "answer": "Felix",
+     "tier": "low",
+     "aliases": [
+      "Felix four-helix bundle"
+     ]
+    },
+    {
+     "answer": "Octarellin",
+     "tier": "low",
+     "aliases": [
+      "Octarellin V",
+      "Octarellin VI"
+     ]
+    },
+    {
+     "answer": "I53-50",
+     "tier": "low",
+     "aliases": [
+      "designed icosahedral nanoparticle",
+      "two-component icosahedral cage",
+      "I53-50 nanoparticle"
+     ]
+    },
+    {
+     "answer": "Rocker",
+     "tier": "off",
+     "aliases": [
+      "de novo zinc transporter Rocker",
+      "designed zinc transporter"
+     ]
+    },
+    {
+     "answer": "Betabellin",
+     "tier": "off",
+     "aliases": [
+      "betabellin 15D",
+      "beta-sandwich betabellin"
+     ]
+    },
+    {
+     "answer": "Designed heterodimers",
+     "tier": "off",
+     "aliases": [
+      "DHD",
+      "designed heterodimer pair",
+      "orthogonal designed heterodimers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-23",
+   "text": "Name a reaction an engineered or artificial enzyme runs that enzymes are not known to run in nature",
+   "difficulty": "hard",
+   "family": "new-to-nature",
+   "note": "Arnold's group pushed heme proteins past their day jobs: a cytochrome P450 made to do carbene transfer, and later a cytochrome c coaxed into forming carbon-silicon bonds.",
+   "sources": [
+    "Wikipedia, Frances Arnold, https://en.wikipedia.org/wiki/Frances_Arnold",
+    "Directed evolution of cytochrome c for carbon-silicon bond formation, Science 2016, https://europepmc.org/abstract/MED/27885032",
+    "Genetically programmed chiral organoborane synthesis, Nature 2017, https://europepmc.org/abstract/MED/29186119",
+    "Directed evolution of artificial metalloenzymes for in vivo metathesis, Nature 2016, https://europepmc.org/abstract/MED/27571282",
+    "Anti-Markovnikov alkene oxidation by metal-oxo-mediated enzyme catalysis, Science 2017, https://europepmc.org/abstract/MED/29026041",
+    "Enzymatic construction of highly strained carbocycles, Science 2018, https://europepmc.org/abstract/MED/29622650",
+    "A designed photoenzyme for enantioselective [2+2] cycloadditions, Nature 2022, https://europepmc.org/abstract/MED/36130727",
+    "Unlocking the function promiscuity of old yellow enzyme to catalyze asymmetric Morita-Baylis-Hillman reaction, 2024, https://europepmc.org/abstract/MED/38982157",
+    "Artificial Metalloenzymes: Challenges and Opportunities, ACS Cent Sci 2019, https://europepmc.org/article/PMC/6661864",
+    "Power of Biocatalysis for Organic Synthesis, ACS Cent Sci 2021, https://europepmc.org/article/PMC/7844857"
+   ],
+   "answers": [
+    {
+     "answer": "Cyclopropanation",
+     "tier": "well",
+     "aliases": [
+      "olefin cyclopropanation",
+      "cyclopropane formation",
+      "carbene cyclopropanation"
+     ]
+    },
+    {
+     "answer": "Carbene C-H insertion",
+     "tier": "high",
+     "aliases": [
+      "carbene insertion",
+      "C-H insertion",
+      "carbene transfer"
+     ]
+    },
+    {
+     "answer": "Kemp elimination",
+     "tier": "high",
+     "aliases": [
+      "Kemp eliminase reaction"
+     ]
+    },
+    {
+     "answer": "Carbon-silicon bond formation",
+     "tier": "mid",
+     "aliases": [
+      "C-Si bond formation",
+      "silicon-carbon bond",
+      "organosilicon synthesis",
+      "Si-H insertion"
+     ]
+    },
+    {
+     "answer": "Nitrene C-H amination",
+     "tier": "mid",
+     "aliases": [
+      "nitrene transfer",
+      "C-H amination",
+      "intramolecular amination"
+     ]
+    },
+    {
+     "answer": "Olefin metathesis",
+     "tier": "mid",
+     "aliases": [
+      "ring-closing metathesis",
+      "metathesis in cells",
+      "alkene metathesis"
+     ]
+    },
+    {
+     "answer": "Aziridination",
+     "tier": "mid",
+     "aliases": [
+      "alkene aziridination",
+      "nitrene aziridination"
+     ]
+    },
+    {
+     "answer": "Carbon-boron bond formation",
+     "tier": "low",
+     "aliases": [
+      "C-B bond formation",
+      "borylation",
+      "organoborane synthesis"
+     ]
+    },
+    {
+     "answer": "[2+2] photocycloaddition",
+     "tier": "low",
+     "aliases": [
+      "2+2 cycloaddition",
+      "photocycloaddition",
+      "enantioselective 2 plus 2"
+     ]
+    },
+    {
+     "answer": "Morita-Baylis-Hillman reaction",
+     "tier": "low",
+     "aliases": [
+      "MBH reaction",
+      "Baylis-Hillman reaction"
+     ]
+    },
+    {
+     "answer": "Anti-Markovnikov alkene oxidation",
+     "tier": "low",
+     "aliases": [
+      "anti-Markovnikov oxidation",
+      "anti-Markovnikov hydration"
+     ]
+    },
+    {
+     "answer": "Suzuki coupling",
+     "tier": "low",
+     "aliases": [
+      "Suzuki-Miyaura coupling",
+      "suzukiase",
+      "cross-coupling"
+     ]
+    },
+    {
+     "answer": "Radical cyclization",
+     "tier": "low",
+     "aliases": [
+      "photoenzymatic radical cyclisation",
+      "asymmetric radical cyclisation"
+     ]
+    },
+    {
+     "answer": "Strained carbocycle synthesis",
+     "tier": "off",
+     "aliases": [
+      "bicyclobutane synthesis",
+      "bicyclobutanes",
+      "highly strained carbocycles"
+     ]
+    },
+    {
+     "answer": "Sulfimidation",
+     "tier": "off",
+     "aliases": [
+      "nitrene S transfer",
+      "sulfimide formation",
+      "sulfur imidation"
+     ]
+    },
+    {
+     "answer": "Alkyne cyclopropenation",
+     "tier": "off",
+     "aliases": [
+      "cyclopropenation",
+      "cyclopropene formation"
+     ]
+    },
+    {
+     "answer": "Alkene aminohydroxylation",
+     "tier": "off",
+     "aliases": [
+      "aminohydroxylation"
+     ]
+    },
+    {
+     "answer": "Primary amination",
+     "tier": "low",
+     "aliases": [
+      "intermolecular nitrene primary amination",
+      "primary amine installation by nitrene transfer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-24",
+   "text": "Name a system that mutates and selects a gene round after round with almost no hands-on work",
+   "difficulty": "hard",
+   "family": "continuous-evolution",
+   "note": "PACE works by sabotage: the selection phage is missing gene III, so only a variant that switches on pIII production inside the host can make infectious progeny.",
+   "sources": [
+    "Wikipedia, Phage-assisted continuous evolution, https://en.wikipedia.org/wiki/Phage-assisted_continuous_evolution",
+    "A primer to directed evolution: current methodologies and future directions, RSC Chem Biol 2023, https://europepmc.org/article/PMC/10074555",
+    "Directed Evolution Methods for Enzyme Engineering, Molecules 2021, https://europepmc.org/article/PMC/8470892",
+    "Compartmentalized Self-Replication for Evolution of a DNA Polymerase, 2018, https://europepmc.org/abstract/MED/30040233",
+    "VEGAS as a Platform for Facile Directed Evolution in Mammalian Cells, Cell 2019, https://europepmc.org/abstract/MED/31398329"
+   ],
+   "answers": [
+    {
+     "answer": "PACE",
+     "tier": "well",
+     "aliases": [
+      "phage-assisted continuous evolution",
+      "phage assisted continuous evolution"
+     ]
+    },
+    {
+     "answer": "Mutator strain",
+     "tier": "high",
+     "aliases": [
+      "XL1-Red",
+      "mutS strain",
+      "hypermutator strain",
+      "mutator E. coli"
+     ]
+    },
+    {
+     "answer": "Continuous culture",
+     "tier": "high",
+     "aliases": [
+      "chemostat",
+      "turbidostat",
+      "serial passaging",
+      "serial transfer"
+     ]
+    },
+    {
+     "answer": "OrthoRep",
+     "tier": "high",
+     "aliases": [
+      "orthogonal replication system",
+      "orthogonal error-prone polymerase"
+     ]
+    },
+    {
+     "answer": "PANCE",
+     "tier": "mid",
+     "aliases": [
+      "phage-assisted non-continuous evolution",
+      "non-continuous PACE"
+     ]
+    },
+    {
+     "answer": "MutaT7",
+     "tier": "mid",
+     "aliases": [
+      "T7 polymerase-targeted mutagenesis",
+      "targeted in vivo mutagenesis with T7 RNAP"
+     ]
+    },
+    {
+     "answer": "EvolvR",
+     "tier": "mid",
+     "aliases": [
+      "nickase-polymerase fusion",
+      "CRISPR-guided nicking mutagenesis"
+     ]
+    },
+    {
+     "answer": "CRISPR-based in vivo mutagenesis",
+     "tier": "mid",
+     "aliases": [
+      "CRISPR mutagenesis system",
+      "dCas9-deaminase mutagenesis",
+      "base editor mutagenesis",
+      "CRISPR-X"
+     ]
+    },
+    {
+     "answer": "Compartmentalised self-replication",
+     "tier": "low",
+     "aliases": [
+      "CSR",
+      "compartmentalized self replication"
+     ]
+    },
+    {
+     "answer": "In vitro compartmentalisation",
+     "tier": "low",
+     "aliases": [
+      "emulsion evolution",
+      "droplet compartmentalisation",
+      "IVC"
+     ]
+    },
+    {
+     "answer": "Error-prone DNA polymerase I system",
+     "tier": "low",
+     "aliases": [
+      "orthogonal Pol I replication",
+      "error-prone Pol I",
+      "Pol I-based mutagenesis"
+     ]
+    },
+    {
+     "answer": "VEGAS",
+     "tier": "off",
+     "aliases": [
+      "viral evolution of genetically actuating sequences",
+      "Sindbis-based evolution"
+     ]
+    },
+    {
+     "answer": "Ty1 retrotransposon system",
+     "tier": "off",
+     "aliases": [
+      "Ty1-based mutagenesis",
+      "retrotransposon mutagenesis"
+     ]
+    },
+    {
+     "answer": "pGLK plasmid system",
+     "tier": "off",
+     "aliases": [
+      "pGLK1",
+      "pGLK2",
+      "orthogonal plasmid replication system"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-25",
+   "text": "Name a piece of the M13 phage system, or of a panning round, that phage display leans on",
+   "difficulty": "hard",
+   "family": "phage-display-parts",
+   "note": "pIII is also what makes the phage infectious, so big fusions can cost infectivity; a phagemid plus helper phage dodges this by mixing wild-type and fusion copies.",
+   "sources": [
+    "Wikipedia, Phage display, https://en.wikipedia.org/wiki/Phage_display",
+    "Evolution of phage display libraries for therapeutic antibody discovery, mAbs 2023, https://europepmc.org/article/PMC/10210849",
+    "Nobel Prize in Chemistry 2018, https://www.nobelprize.org/prizes/chemistry/2018/summary/"
+   ],
+   "answers": [
+    {
+     "answer": "pIII",
+     "tier": "well",
+     "aliases": [
+      "gene III protein",
+      "g3p",
+      "p3",
+      "minor coat protein",
+      "gIII"
+     ]
+    },
+    {
+     "answer": "pVIII",
+     "tier": "high",
+     "aliases": [
+      "major coat protein",
+      "g8p",
+      "p8",
+      "gene VIII protein"
+     ]
+    },
+    {
+     "answer": "Helper phage",
+     "tier": "high",
+     "aliases": [
+      "M13KO7",
+      "VCSM13",
+      "helper phage rescue"
+     ]
+    },
+    {
+     "answer": "Panning",
+     "tier": "high",
+     "aliases": [
+      "biopanning",
+      "affinity panning",
+      "rounds of panning"
+     ]
+    },
+    {
+     "answer": "Phagemid",
+     "tier": "mid",
+     "aliases": [
+      "phagemid vector",
+      "phagemid plasmid"
+     ]
+    },
+    {
+     "answer": "E. coli host",
+     "tier": "mid",
+     "aliases": [
+      "TG1",
+      "ER2738",
+      "XL1-Blue",
+      "F+ E. coli",
+      "infecting the bacteria"
+     ]
+    },
+    {
+     "answer": "Immobilised target",
+     "tier": "mid",
+     "aliases": [
+      "coated microtitre plate",
+      "bait on the plate",
+      "target on beads",
+      "immobilised bait"
+     ]
+    },
+    {
+     "answer": "Low-pH elution",
+     "tier": "mid",
+     "aliases": [
+      "glycine elution",
+      "acid elution",
+      "elution buffer",
+      "low pH buffer"
+     ]
+    },
+    {
+     "answer": "Washing",
+     "tier": "mid",
+     "aliases": [
+      "stringent washes",
+      "wash steps",
+      "washing away weak binders"
+     ]
+    },
+    {
+     "answer": "pVI",
+     "tier": "low",
+     "aliases": [
+      "gene VI protein",
+      "p6",
+      "pVI display"
+     ]
+    },
+    {
+     "answer": "F pilus",
+     "tier": "low",
+     "aliases": [
+      "sex pilus",
+      "F-pilus binding",
+      "pilus"
+     ]
+    },
+    {
+     "answer": "Signal peptide",
+     "tier": "low",
+     "aliases": [
+      "pelB leader",
+      "secretion signal",
+      "gene III leader"
+     ]
+    },
+    {
+     "answer": "Amplification in bacteria",
+     "tier": "low",
+     "aliases": [
+      "regrowing the phage",
+      "amplify the eluted phage",
+      "phage amplification"
+     ]
+    },
+    {
+     "answer": "Titering",
+     "tier": "low",
+     "aliases": [
+      "plaque counting",
+      "titre the phage",
+      "colony counting",
+      "titering the output"
+     ]
+    },
+    {
+     "answer": "Trypsin elution",
+     "tier": "low",
+     "aliases": [
+      "protease elution",
+      "competitive elution",
+      "elution with trypsin"
+     ]
+    },
+    {
+     "answer": "TolA",
+     "tier": "off",
+     "aliases": [
+      "TolA receptor",
+      "TolA binding"
+     ]
+    },
+    {
+     "answer": "Amber suppressor strain",
+     "tier": "off",
+     "aliases": [
+      "supE strain",
+      "amber stop in gene III",
+      "suppressor host"
+     ]
+    },
+    {
+     "answer": "Artificial coat protein",
+     "tier": "off",
+     "aliases": [
+      "inverted coat protein",
+      "ACP display"
+     ]
+    },
+    {
+     "answer": "Blocking agent",
+     "tier": "off",
+     "aliases": [
+      "milk blocking",
+      "BSA blocking",
+      "casein block"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-26",
+   "text": "Name something you need to install one noncanonical amino acid at a chosen site in a protein",
+   "difficulty": "hard",
+   "family": "code-expansion",
+   "note": "Amber was hijacked because it is the least-used codon in E. coli and only release factor 1 reads it, yet even so, reading through it costs the cell fitness.",
+   "sources": [
+    "Wikipedia, Expanded genetic code, https://en.wikipedia.org/wiki/Expanded_genetic_code"
+   ],
+   "answers": [
+    {
+     "answer": "Amber stop codon",
+     "tier": "well",
+     "aliases": [
+      "TAG codon",
+      "UAG",
+      "amber codon",
+      "amber suppression"
+     ]
+    },
+    {
+     "answer": "Orthogonal tRNA synthetase",
+     "tier": "high",
+     "aliases": [
+      "aminoacyl-tRNA synthetase",
+      "aaRS",
+      "orthogonal synthetase",
+      "engineered synthetase"
+     ]
+    },
+    {
+     "answer": "Suppressor tRNA",
+     "tier": "high",
+     "aliases": [
+      "orthogonal tRNA",
+      "amber suppressor tRNA",
+      "tRNA CUA"
+     ]
+    },
+    {
+     "answer": "The unnatural amino acid itself",
+     "tier": "high",
+     "aliases": [
+      "feed the amino acid",
+      "noncanonical amino acid in the medium",
+      "the ncAA",
+      "supply the amino acid"
+     ]
+    },
+    {
+     "answer": "Pyrrolysyl-tRNA synthetase",
+     "tier": "mid",
+     "aliases": [
+      "PylRS",
+      "pyrrolysine system",
+      "Methanosarcina PylRS"
+     ]
+    },
+    {
+     "answer": "Release factor 1 knockout",
+     "tier": "mid",
+     "aliases": [
+      "RF1 deletion",
+      "remove RF1",
+      "prfA knockout",
+      "RF1 depleted strain"
+     ]
+    },
+    {
+     "answer": "Genomically recoded organism",
+     "tier": "mid",
+     "aliases": [
+      "C321.deltaA",
+      "recoded E. coli",
+      "genome-wide codon replacement",
+      "recoded strain"
+     ]
+    },
+    {
+     "answer": "An orthogonal pair from an archaeon",
+     "tier": "mid",
+     "aliases": [
+      "Methanocaldococcus jannaschii TyrRS",
+      "MjTyrRS",
+      "archaeal tRNA synthetase pair",
+      "tyrosyl-tRNA synthetase pair"
+     ]
+    },
+    {
+     "answer": "Directed evolution of the synthetase",
+     "tier": "mid",
+     "aliases": [
+      "evolve the synthetase",
+      "select the aaRS for the new amino acid",
+      "synthetase library selection"
+     ]
+    },
+    {
+     "answer": "Quadruplet codon",
+     "tier": "low",
+     "aliases": [
+      "four-base codon",
+      "frameshift suppression",
+      "quadruplet decoding"
+     ]
+    },
+    {
+     "answer": "Orthogonal ribosome",
+     "tier": "low",
+     "aliases": [
+      "ribo-X",
+      "orthogonal ribosomes",
+      "parallel ribosome"
+     ]
+    },
+    {
+     "answer": "Reassigned sense codon",
+     "tier": "low",
+     "aliases": [
+      "rare codon reassignment",
+      "AGG reassignment",
+      "sense codon recoding"
+     ]
+    },
+    {
+     "answer": "A plasmid carrying the pair",
+     "tier": "low",
+     "aliases": [
+      "expression plasmid for tRNA and synthetase",
+      "the suppression plasmid",
+      "tRNA/synthetase plasmid"
+     ]
+    },
+    {
+     "answer": "Opal codon",
+     "tier": "off",
+     "aliases": [
+      "UGA codon",
+      "TGA suppression",
+      "opal suppression"
+     ]
+    },
+    {
+     "answer": "Amino acid uptake",
+     "tier": "off",
+     "aliases": [
+      "a transporter for the amino acid",
+      "getting the amino acid into the cell",
+      "membrane permeability of the ncAA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-27",
+   "text": "Name the natural protein or domain that an engineered binding scaffold was built on",
+   "difficulty": "hard",
+   "family": "binder-scaffolds",
+   "note": "Affibodies come from the Z domain of staphylococcal protein A, so the lab's favourite antibody-catching protein was rebuilt into a substitute for antibodies.",
+   "sources": [
+    "Wikipedia, Antibody mimetic, https://en.wikipedia.org/wiki/Antibody_mimetic",
+    "In vitro-engineered non-antibody protein therapeutics, Exp Mol Med 2018, https://europepmc.org/article/PMC/5777970",
+    "Wikipedia, Affinity chromatography, https://en.wikipedia.org/wiki/Affinity_chromatography"
+   ],
+   "answers": [
+    {
+     "answer": "Ankyrin repeat",
+     "tier": "well",
+     "aliases": [
+      "ankyrin repeats",
+      "ankyrin repeat motif"
+     ]
+    },
+    {
+     "answer": "Protein A Z domain",
+     "tier": "high",
+     "aliases": [
+      "Z domain",
+      "staphylococcal protein A",
+      "protein A domain",
+      "B domain of protein A"
+     ]
+    },
+    {
+     "answer": "Fibronectin type III domain",
+     "tier": "high",
+     "aliases": [
+      "10th FN3 domain",
+      "fibronectin III",
+      "FN3",
+      "tenth type III domain of fibronectin"
+     ]
+    },
+    {
+     "answer": "Lipocalin",
+     "tier": "high",
+     "aliases": [
+      "lipocalins",
+      "lipocalin fold"
+     ]
+    },
+    {
+     "answer": "Ubiquitin",
+     "tier": "mid",
+     "aliases": [
+      "ubiquitin scaffold"
+     ]
+    },
+    {
+     "answer": "Cystatin",
+     "tier": "mid",
+     "aliases": [
+      "cystatin scaffold",
+      "human cystatin"
+     ]
+    },
+    {
+     "answer": "Kunitz domain",
+     "tier": "mid",
+     "aliases": [
+      "Kunitz protease inhibitor domain",
+      "soybean trypsin inhibitor"
+     ]
+    },
+    {
+     "answer": "SH3 domain",
+     "tier": "mid",
+     "aliases": [
+      "Fyn SH3 domain",
+      "SH3 domain of Fyn",
+      "Src homology 3 domain"
+     ]
+    },
+    {
+     "answer": "Cystine knot",
+     "tier": "mid",
+     "aliases": [
+      "knottin fold",
+      "cystine-knot miniprotein",
+      "inhibitor cystine knot"
+     ]
+    },
+    {
+     "answer": "Sac7d",
+     "tier": "low",
+     "aliases": [
+      "Sulfolobus Sac7d",
+      "Sac7d protein",
+      "Sso7d"
+     ]
+    },
+    {
+     "answer": "Gamma-B crystallin",
+     "tier": "low",
+     "aliases": [
+      "gamma crystallin",
+      "crystallin scaffold"
+     ]
+    },
+    {
+     "answer": "Leucine-rich repeat",
+     "tier": "low",
+     "aliases": [
+      "LRR",
+      "leucine rich repeats"
+     ]
+    },
+    {
+     "answer": "LDL receptor A domain",
+     "tier": "low",
+     "aliases": [
+      "A domain",
+      "A domains of membrane receptors",
+      "LDL-receptor class A domain"
+     ]
+    },
+    {
+     "answer": "Carbohydrate-binding module",
+     "tier": "off",
+     "aliases": [
+      "CBM32-2",
+      "carbohydrate binding module 32-2",
+      "Clostridium NagH module"
+     ]
+    },
+    {
+     "answer": "Triple-helix coiled coil",
+     "tier": "off",
+     "aliases": [
+      "coiled-coil scaffold",
+      "three-helix coiled coil"
+     ]
+    },
+    {
+     "answer": "Thioredoxin scaffold",
+     "tier": "off",
+     "aliases": [
+      "thioredoxin loop display",
+      "Trx scaffold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-28",
+   "text": "Name a linker, spacer or junction sequence placed between two domains of a fusion protein",
+   "difficulty": "hard",
+   "family": "fusion-linkers",
+   "note": "Linkers come in two tempers: glycine-rich ones that flop so each domain folds on its own, and proline-rich ones that stay stiff and hold the partners apart.",
+   "sources": [
+    "Wikipedia, Fusion protein, https://en.wikipedia.org/wiki/Fusion_protein",
+    "An overview of enzymatic reagents for the removal of affinity tags, Protein Expr Purif 2011, https://europepmc.org/article/PMC/3195948",
+    "Fusion tags for protein solubility, purification and immunogenicity in E. coli, Front Microbiol 2014, https://europepmc.org/article/PMC/3928792"
+   ],
+   "answers": [
+    {
+     "answer": "Glycine-serine linker",
+     "tier": "well",
+     "aliases": [
+      "GS linker",
+      "GGGGS",
+      "G4S",
+      "GGGGSGGGGS",
+      "glycine serine repeat",
+      "flexible linker",
+      "poly-glycine linker"
+     ]
+    },
+    {
+     "answer": "TEV cleavage site",
+     "tier": "high",
+     "aliases": [
+      "ENLYFQG",
+      "ENLYFQ",
+      "TEV site"
+     ]
+    },
+    {
+     "answer": "Thrombin cleavage site",
+     "tier": "high",
+     "aliases": [
+      "LVPRGS",
+      "LVPR GS",
+      "thrombin site"
+     ]
+    },
+    {
+     "answer": "Rigid proline-rich linker",
+     "tier": "high",
+     "aliases": [
+      "proline linker",
+      "PAPAP",
+      "poly-proline linker",
+      "rigid linker"
+     ]
+    },
+    {
+     "answer": "EAAAK helical linker",
+     "tier": "mid",
+     "aliases": [
+      "EAAAK",
+      "alpha-helical linker",
+      "helix-forming linker",
+      "A(EAAAK)n"
+     ]
+    },
+    {
+     "answer": "3C cleavage site",
+     "tier": "mid",
+     "aliases": [
+      "LEVLFQGP",
+      "PreScission site",
+      "HRV 3C site"
+     ]
+    },
+    {
+     "answer": "Enterokinase site",
+     "tier": "mid",
+     "aliases": [
+      "DDDDK",
+      "enteropeptidase site"
+     ]
+    },
+    {
+     "answer": "Factor Xa site",
+     "tier": "mid",
+     "aliases": [
+      "IEGR",
+      "IEGR site",
+      "factor Xa cleavage site"
+     ]
+    },
+    {
+     "answer": "2A self-cleaving peptide",
+     "tier": "mid",
+     "aliases": [
+      "T2A",
+      "P2A",
+      "F2A",
+      "E2A",
+      "2A peptide",
+      "ribosome skipping peptide"
+     ]
+    },
+    {
+     "answer": "IgG hinge",
+     "tier": "low",
+     "aliases": [
+      "antibody hinge region",
+      "hinge linker",
+      "immunoglobulin hinge"
+     ]
+    },
+    {
+     "answer": "GSG spacer",
+     "tier": "low",
+     "aliases": [
+      "GSG",
+      "short GS spacer",
+      "SGG"
+     ]
+    },
+    {
+     "answer": "Intein",
+     "tier": "low",
+     "aliases": [
+      "split intein linker",
+      "self-splicing intein junction"
+     ]
+    },
+    {
+     "answer": "SUMO junction",
+     "tier": "low",
+     "aliases": [
+      "SUMO linker",
+      "Gly-Gly of SUMO",
+      "SUMO cleavage junction"
+     ]
+    },
+    {
+     "answer": "Sortase recognition motif",
+     "tier": "low",
+     "aliases": [
+      "LPETG",
+      "LPXTG motif",
+      "sortase motif"
+     ]
+    },
+    {
+     "answer": "XTEN linker",
+     "tier": "off",
+     "aliases": [
+      "XTEN",
+      "unstructured XTEN spacer"
+     ]
+    },
+    {
+     "answer": "pH-cleavable linker",
+     "tier": "off",
+     "aliases": [
+      "acid-labile linker",
+      "in vivo cleavable linker",
+      "environment-triggered linker"
+     ]
+    },
+    {
+     "answer": "Poly-alanine helix",
+     "tier": "off",
+     "aliases": [
+      "alanine-rich helix",
+      "poly-Ala linker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protein-engineering-29",
+   "text": "Name a protein used to anchor a displayed library member to the surface of a yeast or bacterial cell",
+   "difficulty": "hard",
+   "family": "display-anchors",
+   "note": "Aga2p is borrowed from yeast mating, where it makes cell-to-cell contact, so a fusion to it is projected out past the rest of the cell wall.",
+   "sources": [
+    "Wikipedia, Yeast display, https://en.wikipedia.org/wiki/Yeast_display",
+    "Yeast surface display review, https://europepmc.org/article/PMC/4544684",
+    "Wikipedia, Bacterial display, https://en.wikipedia.org/wiki/Bacterial_display"
+   ],
+   "answers": [
+    {
+     "answer": "Aga2p",
+     "tier": "well",
+     "aliases": [
+      "Aga2",
+      "a-agglutinin binding subunit",
+      "Aga2 protein"
+     ]
+    },
+    {
+     "answer": "Aga1p",
+     "tier": "high",
+     "aliases": [
+      "Aga1",
+      "Agalpha1p",
+      "alpha-agglutinin Aga1"
+     ]
+    },
+    {
+     "answer": "OmpA",
+     "tier": "high",
+     "aliases": [
+      "outer membrane protein A",
+      "Lpp-OmpA"
+     ]
+    },
+    {
+     "answer": "Autotransporter",
+     "tier": "high",
+     "aliases": [
+      "type V secretion autotransporter",
+      "autotransporter domain",
+      "autodisplay"
+     ]
+    },
+    {
+     "answer": "Flo1p",
+     "tier": "mid",
+     "aliases": [
+      "Flo1",
+      "flocculin",
+      "Flo1 anchor"
+     ]
+    },
+    {
+     "answer": "Sed1p",
+     "tier": "mid",
+     "aliases": [
+      "Sed1",
+      "Sed1 anchor"
+     ]
+    },
+    {
+     "answer": "LamB",
+     "tier": "mid",
+     "aliases": [
+      "maltoporin",
+      "lambda receptor LamB"
+     ]
+    },
+    {
+     "answer": "Fimbriae",
+     "tier": "mid",
+     "aliases": [
+      "fimbrial protein",
+      "pilin",
+      "pili",
+      "fimbrial display"
+     ]
+    },
+    {
+     "answer": "OmpX",
+     "tier": "low",
+     "aliases": [
+      "CPX",
+      "circularly permuted OmpX",
+      "circularly permutated OmpX"
+     ]
+    },
+    {
+     "answer": "Intimin",
+     "tier": "low",
+     "aliases": [
+      "intimin anchor",
+      "EPEC intimin"
+     ]
+    },
+    {
+     "answer": "Flagellin",
+     "tier": "low",
+     "aliases": [
+      "flagella",
+      "flagellar protein",
+      "flagellum display"
+     ]
+    },
+    {
+     "answer": "Cwp1p",
+     "tier": "low",
+     "aliases": [
+      "Cwp1",
+      "cell wall protein 1"
+     ]
+    },
+    {
+     "answer": "Tip1p",
+     "tier": "low",
+     "aliases": [
+      "Tip1",
+      "Tip1 anchor"
+     ]
+    },
+    {
+     "answer": "Cwp2p",
+     "tier": "off",
+     "aliases": [
+      "Cwp2",
+      "cell wall protein 2"
+     ]
+    },
+    {
+     "answer": "YCR89w",
+     "tier": "off",
+     "aliases": [
+      "YCR89W anchor"
+     ]
+    },
+    {
+     "answer": "Tir1",
+     "tier": "off",
+     "aliases": [
+      "Tir1p",
+      "Tir1 anchor protein"
+     ]
+    }
+   ]
+  }
+ ]
+}

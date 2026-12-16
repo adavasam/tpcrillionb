@@ -421,7 +421,10 @@
     "glyceric acid",
     "lactic acid",
     "butyl",
-    "eicosapentaenoic acid"
+    "eicosapentaenoic acid",
+    "acetic acid",
+    "acetic",
+    "acetate"
    ]
   },
   {
@@ -433,7 +436,10 @@
    "sources": [
     "General knowledge: membrane phospholipid classes, taught in any biochemistry course",
     "Wikipedia: Flippase, https://en.wikipedia.org/wiki/Flippase",
-    "Wikipedia: Phosphatidylinositol, https://en.wikipedia.org/wiki/Phosphatidylinositol"
+    "Wikipedia: Phosphatidylinositol, https://en.wikipedia.org/wiki/Phosphatidylinositol",
+    "Sohlenkamp and Geiger, Bacterial membrane lipids: diversity in structures and pathways, https://academic.oup.com/femsre/article-pdf/40/1/133/10741007/fuv008.pdf#page=2",
+    "Ulmer et al., lipid stability during sample preparation, https://stacks.cdc.gov/view/cdc/98606/cdc_98606_DS1.pdf#page=21",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
    ],
    "answers": [
     {
@@ -480,7 +486,8 @@
      "tier": "high",
      "aliases": [
       "PI",
-      "PtdIns"
+      "PtdIns",
+      "phosphatidylinositols"
      ]
     },
     {
@@ -644,7 +651,8 @@
      "answer": "Lysophosphatidylserine",
      "tier": "low",
      "aliases": [
-      "lysoPS"
+      "lysoPS",
+      "LPS"
      ]
     },
     {
@@ -718,7 +726,9 @@
      "tier": "off",
      "aliases": [
       "IPC",
-      "inositol phosphoceramide"
+      "inositol phosphoceramide",
+      "ceramide phosphoinositol",
+      "ceramide phosphorylinositol"
      ]
     },
     {
@@ -774,6 +784,59 @@
       "GPI",
       "GPI anchor"
      ]
+    },
+    {
+     "answer": "Phosphatidylglycerol phosphate",
+     "tier": "low",
+     "aliases": [
+      "PGP",
+      "phosphatidylglycerophosphate",
+      "phosphatidylglycerol-phosphate"
+     ]
+    },
+    {
+     "answer": "Monomethylphosphatidylethanolamine",
+     "tier": "low",
+     "aliases": [
+      "MMPE",
+      "monomethyl PE",
+      "N-methylphosphatidylethanolamine",
+      "phosphatidyl-N-methylethanolamine"
+     ]
+    },
+    {
+     "answer": "Dimethylphosphatidylethanolamine",
+     "tier": "low",
+     "aliases": [
+      "dimethyl PE",
+      "N,N-dimethylphosphatidylethanolamine",
+      "phosphatidyl-N,N-dimethylethanolamine"
+     ]
+    },
+    {
+     "answer": "Alanyl-phosphatidylglycerol",
+     "tier": "low",
+     "aliases": [
+      "alanyl PG",
+      "alaninyl phosphatidylglycerol",
+      "alanine phosphatidylglycerol"
+     ]
+    },
+    {
+     "answer": "Arginyl-phosphatidylglycerol",
+     "tier": "low",
+     "aliases": [
+      "arginyl PG",
+      "arginine phosphatidylglycerol"
+     ]
+    },
+    {
+     "answer": "Phosphatidylethanol",
+     "tier": "low",
+     "aliases": [
+      "PEth",
+      "phosphatidyl ethanol"
+     ]
     }
    ],
    "reject": [
@@ -789,13 +852,16 @@
   },
   {
    "id": "lipids-membranes-03",
-   "text": "Name a human steroid hormone or neurosteroid (secosteroids count), or any steroid on the path from cholesterol to one",
+   "text": "Name a human steroid hormone or neurosteroid, or a steroid precursor from cholesterol (vitamin D precursors count)",
    "difficulty": "easy",
    "family": "sterols-steroids",
    "note": "To make sex and adrenal steroids, an enzyme inside mitochondria first clips six carbons off the tail of cholesterol.",
    "sources": [
     "Wikipedia: Steroid hormone, https://en.wikipedia.org/wiki/Steroid_hormone",
-    "General knowledge: human steroidogenesis, taught in endocrinology and biochemistry courses"
+    "General knowledge: human steroidogenesis, taught in endocrinology and biochemistry courses",
+    "Progesterone: A Steroid with Wide Range of Effects in Physiology as Well as Human Medicine, https://pmc.ncbi.nlm.nih.gov/articles/PMC9322133/pdf/#page=8",
+    "National Academies, Overview of Vitamin D, https://ncbi.nlm.nih.gov/sites/books/NBK56061/?report=reader",
+    "Starka, Epitestosterone, Journal of Steroid Biochemistry and Molecular Biology (2003), https://hormonebalance.org/images/documents/Epitestosterone.pdf#page=1"
    ],
    "answers": [
     {
@@ -1089,6 +1155,75 @@
      "aliases": [
       "22-hydroxycholesterol"
      ]
+    },
+    {
+     "answer": "Pregnanolone",
+     "tier": "low",
+     "aliases": [
+      "eltanolone",
+      "3alpha,5beta-tetrahydroprogesterone",
+      "5beta-pregnan-3alpha-ol-20-one",
+      "3alpha,5beta-THP"
+     ]
+    },
+    {
+     "answer": "Isopregnanolone",
+     "tier": "low",
+     "aliases": [
+      "isoallopregnanolone",
+      "sepranolone",
+      "3beta,5alpha-tetrahydroprogesterone"
+     ]
+    },
+    {
+     "answer": "Epipregnanolone",
+     "tier": "low",
+     "aliases": [
+      "3beta,5beta-tetrahydroprogesterone"
+     ]
+    },
+    {
+     "answer": "Calcidiol",
+     "tier": "low",
+     "aliases": [
+      "calcifediol",
+      "25-hydroxyvitamin D",
+      "25-hydroxyvitamin D3",
+      "25-hydroxycholecalciferol",
+      "25(OH)D"
+     ]
+    },
+    {
+     "answer": "Cholecalciferol",
+     "tier": "mid",
+     "aliases": [
+      "vitamin D3",
+      "D3",
+      "colecalciferol"
+     ]
+    },
+    {
+     "answer": "7-Dehydrocholesterol",
+     "tier": "low",
+     "aliases": [
+      "7-DHC",
+      "provitamin D3"
+     ]
+    },
+    {
+     "answer": "Previtamin D3",
+     "tier": "low",
+     "aliases": [
+      "precalciferol",
+      "previtamin D"
+     ]
+    },
+    {
+     "answer": "Epitestosterone",
+     "tier": "low",
+     "aliases": [
+      "17alpha-testosterone"
+     ]
     }
    ],
    "reject": [
@@ -1106,7 +1241,8 @@
     "pregnanediol",
     "corticotropin",
     "aldosterone antagonist",
-    "androsterol"
+    "androsterol",
+    "insulin"
    ]
   },
   {
@@ -1293,7 +1429,10 @@
     },
     {
      "answer": "Lipooligosaccharide",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "lipooligosaccharides"
+     ]
     },
     {
      "answer": "Lipocyte",
@@ -1316,7 +1455,10 @@
     },
     {
      "answer": "Lipoedema",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "lipoedemas"
+     ]
     },
     {
      "answer": "Lipocortin",
@@ -1438,6 +1580,44 @@
     {
      "answer": "Lipoproteinosis",
      "tier": "low"
+    },
+    {
+     "answer": "Lipohyalinosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipoproteomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipoproteome",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipoxygenation",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipoapheresis",
+     "tier": "low",
+     "aliases": [
+      "lipoprotein apheresis"
+     ]
+    },
+    {
+     "answer": "Liposomal delivery",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipofibroma",
+     "tier": "low",
+     "aliases": [
+      "lipofibromas"
+     ]
+    },
+    {
+     "answer": "Lipofibromatosis",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1448,7 +1628,8 @@
     "lipstatin",
     "lipidation",
     "lipemia",
-    "lipitor"
+    "lipitor",
+    "lipidome"
    ]
   },
   {
@@ -1456,10 +1637,11 @@
    "text": "Name a virus or virus family with a lipid envelope that infects humans",
    "difficulty": "easy",
    "family": "enveloped-viruses",
-   "note": "Soap and alcohol wreck a lipid envelope, so these viruses are easier to wash off than tough naked ones like norovirus.",
+   "note": "Hepatitis A and E circulate wrapped in host membranes in blood but are shed without that lipid covering in feces.",
    "sources": [
     "Wikipedia: Viral envelope, https://en.wikipedia.org/wiki/Viral_envelope",
-    "General knowledge: virus structure and classification, taught in microbiology courses"
+    "General knowledge: virus structure and classification, taught in microbiology courses",
+    "Feng et al., Naked Viruses That Are Not Always Naked: Quasi-Enveloped Agents of Acute Hepatitis, https://www.annualreviews.org/content/journals/10.1146/annurev-virology-031413-085359"
    ],
    "answers": [
     {
@@ -1504,7 +1686,10 @@
       "influenza C",
       "swine flu",
       "H3N2",
-      "avian flu"
+      "avian flu",
+      "influenza A virus",
+      "influenza B virus",
+      "influenza C virus"
      ]
     },
     {
@@ -1518,7 +1703,10 @@
       "HSV-2",
       "herpesviridae",
       "cold sore virus",
-      "cold sore"
+      "cold sore",
+      "herpes simplex",
+      "human herpesvirus 1",
+      "human herpesvirus 2"
      ]
     },
     {
@@ -2092,6 +2280,28 @@
      "aliases": [
       "kunjin"
      ]
+    },
+    {
+     "answer": "Hepatitis A virus",
+     "tier": "low",
+     "aliases": [
+      "hepatitis A",
+      "HAV",
+      "hep A",
+      "eHAV",
+      "quasi-enveloped hepatitis A virus"
+     ]
+    },
+    {
+     "answer": "Hepatitis E virus",
+     "tier": "low",
+     "aliases": [
+      "hepatitis E",
+      "HEV",
+      "hep E",
+      "eHEV",
+      "quasi-enveloped hepatitis E virus"
+     ]
     }
    ],
    "reject": [
@@ -2104,16 +2314,10 @@
     "HPV",
     "papillomavirus",
     "parvovirus",
-    "hepatitis A virus",
-    "hepatitis E virus",
     "astrovirus",
     "coxsackievirus",
     "enterovirus",
     "bacteriophage",
-    "HAV",
-    "HEV",
-    "hepatitis A",
-    "hepatitis E",
     "enterovirus 71",
     "reovirus",
     "sapovirus",
@@ -2131,7 +2335,8 @@
    "note": "Canola is rapeseed bred to contain very little erucic acid, and the \"can\" in its name stands for Canada.",
    "sources": [
     "Wikipedia: List of vegetable oils, https://en.wikipedia.org/wiki/List_of_vegetable_oils",
-    "General knowledge: canola, a low-erucic rapeseed developed in Canada"
+    "General knowledge: canola, a low-erucic rapeseed developed in Canada",
+    "FDA, Substances Added to Food: castor oil (Ricinus communis), https://www.hfpappexternal.fda.gov/scripts/Fdcc/index.cfm?id=CASTOROIL&set=FoodSubstances"
    ],
    "answers": [
     {
@@ -2953,10 +3158,20 @@
     {
      "answer": "Cocklebur",
      "tier": "low"
+    },
+    {
+     "answer": "Castor",
+     "tier": "low",
+     "aliases": [
+      "castor bean",
+      "castor seed",
+      "castor seeds",
+      "castor oil",
+      "Ricinus communis"
+     ]
     }
    ],
    "reject": [
-    "castor bean",
     "jatropha",
     "petroleum",
     "truffle",
@@ -2974,7 +3189,11 @@
    "note": "Bacteria, plants and cold-blooded animals remodel their membrane lipids when the temperature shifts, which keeps fluidity steady.",
    "sources": [
     "Wikipedia: Membrane fluidity, https://en.wikipedia.org/wiki/Membrane_fluidity",
-    "General knowledge: bilayer phase behavior and homeoviscous adaptation, taught in biochemistry and biophysics courses"
+    "General knowledge: bilayer phase behavior and homeoviscous adaptation, taught in biochemistry and biophysics courses",
+    "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/",
+    "Dhaliwal et al., Glucose Can Protect Membranes against Dehydration Damage by Inducing a Glassy Membrane State at Low Hydrations, https://pmc.ncbi.nlm.nih.gov/articles/PMC6359629/pdf/#page=10",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology",
+    "Dawaliby et al., Phosphatidylethanolamine Is a Key Regulator of Membrane Fluidity in Eukaryotic Cells, https://pubmed.ncbi.nlm.nih.gov/26663081/"
    ],
    "answers": [
     {
@@ -3031,7 +3250,17 @@
       "desaturation",
       "polyunsaturated fatty acids",
       "omega-3",
-      "fatty acid type"
+      "fatty acid type",
+      "polyunsaturated lipids",
+      "polyunsaturation",
+      "cis unsaturation",
+      "unsaturated tails",
+      "saturated tails",
+      "acyl chain saturation",
+      "cis bonds",
+      "polyunsaturated tails",
+      "polyunsaturated chains",
+      "unsaturated chains"
      ]
     },
     {
@@ -3056,7 +3285,15 @@
       "fatty acid tail",
       "long chain fatty acids",
       "short chain fatty acids",
-      "shortchainfattyacid"
+      "shortchainfattyacid",
+      "shorter tails",
+      "longer tails",
+      "short tails",
+      "long tails",
+      "shorter chains",
+      "longer chains",
+      "acyl tail length",
+      "fatty acyl chain length"
      ]
     },
     {
@@ -3191,7 +3428,9 @@
       "branching",
       "branched fatty acids",
       "chain branching",
-      "branched lipid"
+      "branched lipid",
+      "methyl branching",
+      "branched acyl chains"
      ]
     },
     {
@@ -3262,7 +3501,9 @@
       "sucrose",
       "sugar",
       "osmolytes",
-      "Trehalose"
+      "Trehalose",
+      "glucose",
+      "dextrose"
      ]
     },
     {
@@ -3300,7 +3541,8 @@
      "aliases": [
       "cyclopropanation",
       "cyclopropane",
-      "cyclopropane rings"
+      "cyclopropane rings",
+      "cyclopropane ring"
      ]
     },
     {
@@ -3314,7 +3556,9 @@
       "archaeal lipids",
       "etherlinkage",
       "etherlipid",
-      "Plasmalogens"
+      "Plasmalogens",
+      "ether bonds",
+      "ether bond"
      ]
     },
     {
@@ -3385,6 +3629,54 @@
       "carotenoid",
       "beta-carotene"
      ]
+    },
+    {
+     "answer": "Lipid domain formation",
+     "tier": "low",
+     "aliases": [
+      "lipid rafts",
+      "rafts",
+      "raft formation",
+      "phase separation",
+      "liquid ordered domains"
+     ]
+    },
+    {
+     "answer": "Phosphatidylethanolamine",
+     "tier": "low",
+     "aliases": [
+      "PE",
+      "phosphatidylethanolamine content",
+      "PE content",
+      "PE PC ratio",
+      "PE to PC ratio"
+     ]
+    },
+    {
+     "answer": "Lipid phase state",
+     "tier": "mid",
+     "aliases": [
+      "gel phase",
+      "gel state",
+      "gel formation",
+      "liquid crystalline phase",
+      "fluid phase",
+      "lipid packing",
+      "acyl chain packing",
+      "tail packing"
+     ]
+    },
+    {
+     "answer": "Lipid transition temperature",
+     "tier": "low",
+     "aliases": [
+      "melting temperature",
+      "melting point",
+      "phase transition temperature",
+      "transition temperature",
+      "Tm",
+      "lipid melting point"
+     ]
     }
    ]
   },
@@ -3399,7 +3691,9 @@
     "HCPLive, FDA approves lerodalcibep (December 2025), https://www.hcplive.com/view/fda-approves-lerodalcibep-liga-lerochol-for-ldl-c-reduction-in-hypercholesterolemia",
     "WebMD, FDA approves Redemplo (November 2025), https://www.webmd.com/drugs/updates/fda-approves-redemplo-lower-triglycerides",
     "General knowledge: statins and other lipid drugs, taught in pharmacology courses",
-    "FDA, history paper on statins (triparanol approved 1959, withdrawn 1962), https://www.fda.gov/media/110452/download"
+    "FDA, history paper on statins (triparanol approved 1959, withdrawn 1962), https://www.fda.gov/media/110452/download",
+    "FDA, Drug Trials Snapshots: LEROCHOL (approval December 12, 2025), https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-lerochol",
+    "FDA, Drug Trials Snapshots: REDEMPLO (approval November 18, 2025), https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-redemplo"
    ],
    "answers": [
     {
@@ -4053,7 +4347,10 @@
     "Wikipedia: Docosapentaenoic acid, https://en.wikipedia.org/wiki/Docosapentaenoic_acid",
     "General knowledge: essential fatty acids, taught in any biochemistry course",
     "PubChem compound names and structures for the rarer acids (vernolic, sterculic, malvalic, tariric, crepenynic, ximenynic, jacaric, nisinic and others), https://pubchem.ncbi.nlm.nih.gov/",
-    "LIPID MAPS classes sorbic, crotonic, angelic and tiglic acid as fatty acids, https://www.lipidmaps.org/databases/lmsd/LMFA01020030"
+    "LIPID MAPS classes sorbic, crotonic, angelic and tiglic acid as fatty acids, https://www.lipidmaps.org/databases/lmsd/LMFA01020030",
+    "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names",
+    "NLM MeSH, octadeca-5,8-dienoic acid (sebaleic acid), https://meshb.nlm.nih.gov/record/ui?ui=C008695",
+    "PROSEA, Hydnocarpus: seed-oil fatty acids including gorlic acid, https://prosea.prota4u.org/view.aspx?id=298"
    ],
    "answers": [
     {
@@ -4226,7 +4523,8 @@
       "bovinic acid",
       "Conjugated linoleic",
       "rumenic",
-      "bovinic"
+      "bovinic",
+      "rumenate"
      ]
     },
     {
@@ -4528,7 +4826,8 @@
      "answer": "Jacaric acid",
      "tier": "low",
      "aliases": [
-      "Jacaric"
+      "Jacaric",
+      "Jacaranda acid"
      ]
     },
     {
@@ -4626,6 +4925,156 @@
       "tiglic",
       "tiglate"
      ]
+    },
+    {
+     "answer": "Linderic acid",
+     "tier": "low",
+     "aliases": [
+      "linderic",
+      "linderate",
+      "4-dodecenoic acid"
+     ]
+    },
+    {
+     "answer": "Obtusilic acid",
+     "tier": "low",
+     "aliases": [
+      "obtusilic",
+      "4-decenoic acid"
+     ]
+    },
+    {
+     "answer": "Chaulmoogric acid",
+     "tier": "low",
+     "aliases": [
+      "chaulmoogric",
+      "chaulmoograte"
+     ]
+    },
+    {
+     "answer": "Hydnocarpic acid",
+     "tier": "low",
+     "aliases": [
+      "hydnocarpic",
+      "hydnocarpate"
+     ]
+    },
+    {
+     "answer": "Coniferonic acid",
+     "tier": "low",
+     "aliases": [
+      "coniferonic"
+     ]
+    },
+    {
+     "answer": "Juniperonic acid",
+     "tier": "low",
+     "aliases": [
+      "juniperonic"
+     ]
+    },
+    {
+     "answer": "Lesquerolic acid",
+     "tier": "low",
+     "aliases": [
+      "lesquerolic"
+     ]
+    },
+    {
+     "answer": "Dimorphecolic acid",
+     "tier": "low",
+     "aliases": [
+      "dimorphecolic"
+     ]
+    },
+    {
+     "answer": "Densipolic acid",
+     "tier": "low",
+     "aliases": [
+      "densipolic"
+     ]
+    },
+    {
+     "answer": "Roughanic acid",
+     "tier": "low",
+     "aliases": [
+      "roughanic",
+      "7,10,13-hexadecatrienoic acid"
+     ]
+    },
+    {
+     "answer": "Taxoleic acid",
+     "tier": "low",
+     "aliases": [
+      "taxoleic"
+     ]
+    },
+    {
+     "answer": "Ximenic acid",
+     "tier": "low",
+     "aliases": [
+      "ximenic"
+     ]
+    },
+    {
+     "answer": "Dihomopinolenic acid",
+     "tier": "low",
+     "aliases": [
+      "dihomopinolenic"
+     ]
+    },
+    {
+     "answer": "Coronaric acid",
+     "tier": "low",
+     "aliases": [
+      "coronaric"
+     ]
+    },
+    {
+     "answer": "Ixoric acid",
+     "tier": "low",
+     "aliases": [
+      "ixoric"
+     ]
+    },
+    {
+     "answer": "Kamlolenic acid",
+     "tier": "low",
+     "aliases": [
+      "kamlolenic"
+     ]
+    },
+    {
+     "answer": "Lamenallenic acid",
+     "tier": "low",
+     "aliases": [
+      "lamenallenic"
+     ]
+    },
+    {
+     "answer": "Phlomic acid",
+     "tier": "low",
+     "aliases": [
+      "phlomic"
+     ]
+    },
+    {
+     "answer": "Sebaleic acid",
+     "tier": "low",
+     "aliases": [
+      "sebaleic",
+      "sebaleate",
+      "5,8-octadecadienoic acid",
+      "5Z,8Z-octadecadienoic acid"
+     ]
+    },
+    {
+     "answer": "Gorlic acid",
+     "tier": "low",
+     "aliases": [
+      "gorlic",
+      "gorlate"
+     ]
     }
    ],
    "reject": [
@@ -4649,7 +5098,10 @@
     "malic acid",
     "oleamide",
     "folic acid",
-    "folinic acid"
+    "folinic acid",
+    "butyric acid",
+    "butyric",
+    "butyrate"
    ]
   },
   {
@@ -4660,7 +5112,9 @@
    "note": "The name comes from the Greek eikosi, twenty, for the 20 carbons in the starting fatty acid.",
    "sources": [
     "Wikipedia: Eicosanoid, https://en.wikipedia.org/wiki/Eicosanoid",
-    "General knowledge: the arachidonic acid cascade, taught in biochemistry and pharmacology courses"
+    "General knowledge: the arachidonic acid cascade, taught in biochemistry and pharmacology courses",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology",
+    "Health Canada, Cannabis and cannabinoids: endocannabinoid synthesis is distinct from eicosanoid synthesis, https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/information-medical-practitioners/information-health-care-professionals-cannabis-cannabinoids.html"
    ],
    "answers": [
     {
@@ -4868,7 +5322,8 @@
       "8-iso-PGF2a",
       "F2-isoprostane",
       "8-iso-prostaglandin F2-alpha",
-      "15-F2t-isoprostane"
+      "15-F2t-isoprostane",
+      "8 iso PGF2 alpha"
      ]
     },
     {
@@ -5224,7 +5679,11 @@
     "Wikipedia: Sapienic acid, https://en.wikipedia.org/wiki/Sapienic_acid",
     "Wikipedia: Geddic, psyllic, lacceroic, cerotic, melissic, calendic, paullinic, ximenynic and gadoleic acid articles, https://en.wikipedia.org/wiki/Psyllic_acid",
     "Wiktionary: erucic, ricinoleic, petroselinic, sterculic, malvalic, cetoleic, brassidic and valeric entries, https://en.wiktionary.org/wiki/cetoleic",
-    "General knowledge: plant and animal names behind pinolenic, crotonic, angelic, sorbic, columbinic, parinaric, juniperic, santalbic and clupanodonic acids"
+    "General knowledge: plant and animal names behind pinolenic, crotonic, angelic, sorbic, columbinic, parinaric, juniperic, santalbic and clupanodonic acids",
+    "Michigan State University PlantFAdb, origins and structures of plant fatty acids, https://fatplants.net/plantfadb/pages/Origin_Names",
+    "Hooper, Lexicon Medicum, entry Delphinic Acid, https://history.hillcenterdc.org/Lexicon_Medicum/Hooper1.pdf#page=286",
+    "Michigan State University PlantFAdb, fatty-acid names and origins, https://fatplants.net/plantfadb/pages/Origin_Names",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
    ],
    "answers": [
     {
@@ -5316,7 +5775,8 @@
       "animal fat",
       "beef fat",
       "fat",
-      "beef tallow"
+      "beef tallow",
+      "beef"
      ]
     },
     {
@@ -5400,7 +5860,9 @@
      "aliases": [
       "whale",
       "whales",
-      "whale oil"
+      "whale oil",
+      "sperm whale",
+      "sperm whale oil"
      ]
     },
     {
@@ -5507,7 +5969,10 @@
       "ben oil",
       "ben nut",
       "behen",
-      "ben"
+      "ben",
+      "behen oil",
+      "behen nut",
+      "ben-oil tree"
      ]
     },
     {
@@ -5747,6 +6212,135 @@
       "rumen",
       "ruminant",
       "ruminants"
+     ]
+    },
+    {
+     "answer": "Dolphin (delphinic acid)",
+     "tier": "low",
+     "aliases": [
+      "dolphin",
+      "dolphins",
+      "dolphin oil",
+      "Delphinus"
+     ]
+    },
+    {
+     "answer": "Lindera (linderic, obtusilic)",
+     "tier": "low",
+     "aliases": [
+      "lindera",
+      "Lindera umbellata",
+      "Lindera obtusiloba",
+      "spicebush"
+     ]
+    },
+    {
+     "answer": "Crepis (crepenynic)",
+     "tier": "low",
+     "aliases": [
+      "crepis",
+      "hawks beard",
+      "hawksbeard"
+     ]
+    },
+    {
+     "answer": "Lesquerella (lesquerolic)",
+     "tier": "low",
+     "aliases": [
+      "lesquerella",
+      "bladderpod"
+     ]
+    },
+    {
+     "answer": "Cape marigold (dimorphecolic)",
+     "tier": "low",
+     "aliases": [
+      "Dimorphotheca",
+      "Cape marigold"
+     ]
+    },
+    {
+     "answer": "Colney Lane (colnelenic)",
+     "tier": "low",
+     "aliases": [
+      "Colney Lane",
+      "Colney",
+      "Norwich"
+     ]
+    },
+    {
+     "answer": "Conifer (coniferonic)",
+     "tier": "low",
+     "aliases": [
+      "conifer",
+      "conifers",
+      "conifer tree"
+     ]
+    },
+    {
+     "answer": "Grattan Roughan (roughanic)",
+     "tier": "low",
+     "aliases": [
+      "Roughan",
+      "Grattan Roughan"
+     ]
+    },
+    {
+     "answer": "Yew (taxoleic)",
+     "tier": "low",
+     "aliases": [
+      "yew",
+      "Taxus",
+      "yew tree"
+     ]
+    },
+    {
+     "answer": "Winter aconite (eranthic)",
+     "tier": "low",
+     "aliases": [
+      "Eranthis",
+      "winter aconite"
+     ]
+    },
+    {
+     "answer": "Licania (licanic)",
+     "tier": "low",
+     "aliases": [
+      "Licania",
+      "oiti"
+     ]
+    },
+    {
+     "answer": "Ixora (ixoric)",
+     "tier": "low",
+     "aliases": [
+      "Ixora",
+      "Ixora chinensis"
+     ]
+    },
+    {
+     "answer": "Kamala tree (kamlolenic)",
+     "tier": "low",
+     "aliases": [
+      "kamala",
+      "Mallotus philippensis",
+      "kamala tree"
+     ]
+    },
+    {
+     "answer": "Dead nettle (lamenallenic)",
+     "tier": "low",
+     "aliases": [
+      "Lamium",
+      "dead nettle"
+     ]
+    },
+    {
+     "answer": "Jerusalem sage (phlomic)",
+     "tier": "low",
+     "aliases": [
+      "Phlomis",
+      "Jerusalem sage"
      ]
     }
    ],
@@ -6594,7 +7188,8 @@
     "squalane",
     "methylmalonyl-CoA",
     "stigmasterol",
-    "palmitoyl-CoA"
+    "palmitoyl-CoA",
+    "farnesol"
    ]
   },
   {
@@ -7023,7 +7618,8 @@
     "suberin",
     "polish",
     "oil",
-    "shellac"
+    "shellac",
+    "petroleum jelly"
    ]
   },
   {
@@ -7031,10 +7627,12 @@
    "text": "Name a detergent used to extract, purify or crystallize membrane proteins",
    "difficulty": "medium",
    "family": "detergents",
-   "note": "Below its critical micelle concentration a detergent cannot keep a membrane protein dissolved, so it goes in every buffer.",
+   "note": "Detergents shield the hydrophobic surfaces of extracted membrane proteins from water.",
    "sources": [
     "General knowledge: membrane protein biochemistry practice and supplier catalogs",
-    "Wikipedia: Lipid raft (Triton X-100 and Brij extraction), https://en.wikipedia.org/wiki/Lipid_raft"
+    "Wikipedia: Lipid raft (Triton X-100 and Brij extraction), https://en.wikipedia.org/wiki/Lipid_raft",
+    "Ashikov, solubilization and purification of SLC35B4 using DDG/Triton X-100, https://elib.tiho-hannover.de/servlets/MCRFileNodeServlet/etd_derivate_00002066/ashikova_ss06.pdf#page=86",
+    "Chem. Sci. supplementary methods, NixA extraction with n-tetradecylphosphocholine (Fos-Choline-14), https://pubs.rsc.org/en/content/articlepdf/2023/sc/d3sc05135h"
    ],
    "answers": [
     {
@@ -7395,7 +7993,8 @@
      "answer": "Octyl maltoside",
      "tier": "low",
      "aliases": [
-      "n-octyl-beta-D-maltoside"
+      "n-octyl-beta-D-maltoside",
+      "OM"
      ]
     },
     {
@@ -7418,19 +8017,29 @@
      "answer": "Hexyl glucoside",
      "tier": "low",
      "aliases": [
-      "n-hexyl-beta-D-glucoside"
+      "n-hexyl-beta-D-glucoside",
+      "HG",
+      "HxG",
+      "HxOG"
      ]
     },
     {
      "answer": "Heptyl glucoside",
      "tier": "low",
      "aliases": [
-      "n-heptyl-beta-D-glucoside"
+      "n-heptyl-beta-D-glucoside",
+      "HpG",
+      "HpOG",
+      "n-heptyl-beta-D-glucopyranoside"
      ]
     },
     {
      "answer": "Decyl glucoside",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "DG",
+      "n-decyl-beta-D-glucopyranoside"
+     ]
     },
     {
      "answer": "C12E10",
@@ -7520,6 +8129,28 @@
     {
      "answer": "ASB-16",
      "tier": "low"
+    },
+    {
+     "answer": "Dodecyl glucoside",
+     "tier": "low",
+     "aliases": [
+      "DDG",
+      "n-dodecyl-beta-D-glucopyranoside",
+      "dodecyl-beta-D-glucoside",
+      "n-dodecyl glucoside",
+      "lauryl glucoside"
+     ]
+    },
+    {
+     "answer": "Tetradecylphosphocholine",
+     "tier": "low",
+     "aliases": [
+      "Fos-Choline-14",
+      "FC14",
+      "Fos choline 14",
+      "n-tetradecylphosphocholine",
+      "TDPC"
+     ]
     }
    ],
    "reject": [
@@ -7549,7 +8180,8 @@
    "sources": [
     "Wikipedia: Model lipid bilayer, https://en.wikipedia.org/wiki/Model_lipid_bilayer",
     "Wikipedia: Nanodisc, https://en.wikipedia.org/wiki/Nanodisc",
-    "General knowledge: membrane biophysics and membrane protein methods"
+    "General knowledge: membrane biophysics and membrane protein methods",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
    ],
    "answers": [
     {
@@ -7687,7 +8319,12 @@
       "styrene maleic acid copolymer",
       "polymer nanodisc",
       "DIBMA",
-      "SMALP"
+      "SMALP",
+      "DIBMA lipid particle",
+      "DIBMALP",
+      "DIBMALPs",
+      "DIBMA nanodisc",
+      "diisobutylene maleic acid lipid particle"
      ]
     },
     {
@@ -7723,7 +8360,9 @@
       "erythrocyte ghost",
       "ghosts",
       "RBC ghosts",
-      "red cell ghosts"
+      "red cell ghosts",
+      "RBC ghost",
+      "erythrocyte ghosts"
      ]
     },
     {
@@ -7810,7 +8449,9 @@
       "unroofed cell",
       "plasma membrane sheet",
       "supported plasma membrane",
-      "plasma membrane sheets"
+      "plasma membrane sheets",
+      "cell membrane sheet",
+      "cell membrane sheets"
      ]
     },
     {
@@ -7961,7 +8602,11 @@
       "membrane prep",
       "membrane preparation",
       "isolated membranes",
-      "membrane fractions"
+      "membrane fractions",
+      "cell membrane fraction",
+      "membrane extract",
+      "isolated cell membranes",
+      "plasma membrane fraction"
      ]
     },
     {
@@ -8041,6 +8686,17 @@
      "aliases": [
       "cubosomes"
      ]
+    },
+    {
+     "answer": "Detergent-resistant membrane fraction",
+     "tier": "low",
+     "aliases": [
+      "detergent resistant membrane",
+      "detergent resistant membranes",
+      "DRM",
+      "DRMs",
+      "detergent resistant membrane preparation"
+     ]
     }
    ],
    "reject": [
@@ -8060,7 +8716,13 @@
    "sources": [
     "Wikipedia: Lipid storage disorder, https://en.wikipedia.org/wiki/Lipid_storage_disorder",
     "Wikipedia: Gaucher's disease, https://en.wikipedia.org/wiki/Gaucher%27s_disease",
-    "General knowledge: sphingolipidoses, sterol and fatty acid disorders, taught in biochemistry and medical genetics courses"
+    "General knowledge: sphingolipidoses, sterol and fatty acid disorders, taught in biochemistry and medical genetics courses",
+    "Kloska et al., Lipophagy and Lipolysis Status in Lipid Storage and Lipid Metabolism Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7504288/pdf/#page=16",
+    "Decoding the muscle transcriptome of patients with late-onset Pompe disease reveals markers of disease progression, https://pmc.ncbi.nlm.nih.gov/articles/PMC11629704/pdf/#page=10",
+    "Pitto et al., Impairment of ganglioside metabolism in cultured fibroblasts from Salla patients, https://www.boa.unimib.it/handle/10281/149544",
+    "Gahl et al., Oral carnitine therapy in children with cystinosis and renal Fanconi syndrome, https://www.jci.org/articles/view/113353",
+    "MedlinePlus Genetics, Neutral lipid storage disease with myopathy, https://medlineplus.gov/genetics/condition/neutral-lipid-storage-disease-with-myopathy/",
+    "Karasinska and Hayden, Cholesterol metabolism in Huntington disease, https://www.nature.com/articles/nrneurol.2011.132"
    ],
    "answers": [
     {
@@ -8212,7 +8874,9 @@
      "aliases": [
       "GM1",
       "Landing disease",
-      "gangliosidosis"
+      "gangliosidosis",
+      "beta-galactosidase deficiency",
+      "GLB1 deficiency"
      ]
     },
     {
@@ -8260,7 +8924,10 @@
       "lipoprotein lipase deficiency",
       "LPL deficiency",
       "chylomicronemia",
-      "type I hyperlipoproteinemia"
+      "type I hyperlipoproteinemia",
+      "familial chylomicronemia",
+      "familial chylomicronaemia",
+      "familial chylomicronaemia syndrome"
      ]
     },
     {
@@ -8379,7 +9046,6 @@
       "Chanarin Dorfman",
       "neutral lipid storage disease with ichthyosis",
       "NLSD",
-      "neutral lipid storage disease with myopathy",
       "Dorfman-Chanarin",
       "Dorfman-Chanarin syndrome"
      ]
@@ -8505,17 +9171,153 @@
     {
      "answer": "Neonatal adrenoleukodystrophy",
      "tier": "low"
+    },
+    {
+     "answer": "Hunter syndrome",
+     "tier": "low",
+     "aliases": [
+      "Hunter disease",
+      "MPS II",
+      "mucopolysaccharidosis type II",
+      "iduronate-2-sulfatase deficiency"
+     ]
+    },
+    {
+     "answer": "Hurler syndrome",
+     "tier": "low",
+     "aliases": [
+      "Hurler disease",
+      "MPS I",
+      "mucopolysaccharidosis type I",
+      "Hurler-Scheie syndrome",
+      "Scheie syndrome"
+     ]
+    },
+    {
+     "answer": "Sanfilippo syndrome",
+     "tier": "low",
+     "aliases": [
+      "Sanfilippo disease",
+      "MPS III",
+      "mucopolysaccharidosis type III"
+     ]
+    },
+    {
+     "answer": "Sly syndrome",
+     "tier": "low",
+     "aliases": [
+      "Sly disease",
+      "MPS VII",
+      "mucopolysaccharidosis type VII"
+     ]
+    },
+    {
+     "answer": "Maroteaux-Lamy syndrome",
+     "tier": "low",
+     "aliases": [
+      "MPS VI",
+      "mucopolysaccharidosis type VI"
+     ]
+    },
+    {
+     "answer": "Alpha-mannosidosis",
+     "tier": "low",
+     "aliases": [
+      "mannosidosis",
+      "alpha mannosidase deficiency"
+     ]
+    },
+    {
+     "answer": "Sialidosis",
+     "tier": "low",
+     "aliases": [
+      "neuraminidase deficiency",
+      "mucolipidosis I",
+      "mucolipidosis type I"
+     ]
+    },
+    {
+     "answer": "Galactosialidosis",
+     "tier": "low",
+     "aliases": [
+      "Goldberg syndrome",
+      "protective protein cathepsin A deficiency"
+     ]
+    },
+    {
+     "answer": "Mucolipidosis III",
+     "tier": "low",
+     "aliases": [
+      "mucolipidosis type III",
+      "pseudo-Hurler polydystrophy",
+      "ML III"
+     ]
+    },
+    {
+     "answer": "Pompe disease",
+     "tier": "low",
+     "aliases": [
+      "Pompe",
+      "acid maltase deficiency",
+      "GAA deficiency",
+      "glycogen storage disease type II",
+      "GSD II"
+     ]
+    },
+    {
+     "answer": "Salla disease",
+     "tier": "low",
+     "aliases": [
+      "Salla",
+      "free sialic acid storage disorder",
+      "free sialic acid storage disease",
+      "SLC17A5 deficiency"
+     ]
+    },
+    {
+     "answer": "Cystinosis",
+     "tier": "low",
+     "aliases": [
+      "nephropathic cystinosis",
+      "CTNS deficiency"
+     ]
+    },
+    {
+     "answer": "Lowe syndrome",
+     "tier": "low",
+     "aliases": [
+      "Lowe disease",
+      "oculocerebrorenal syndrome",
+      "OCRL deficiency"
+     ]
+    },
+    {
+     "answer": "Neutral lipid storage disease with myopathy",
+     "tier": "low",
+     "aliases": [
+      "PNPLA2 deficiency",
+      "ATGL deficiency",
+      "adipose triglyceride lipase deficiency",
+      "NLSDM",
+      "neutral lipid storage myopathy",
+      "neutral lipid storage disease without ichthyosis"
+     ]
+    },
+    {
+     "answer": "Huntington disease",
+     "tier": "low",
+     "aliases": [
+      "Huntington's disease",
+      "Huntington",
+      "Huntingtons",
+      "HD"
+     ]
     }
    ],
    "reject": [
-    "Pompe disease",
-    "Hurler syndrome",
-    "Hunter syndrome",
     "phenylketonuria",
-    "cystinosis",
     "alkaptonuria",
     "Parkinson disease",
-    "Sanfilippo syndrome",
     "McArdle disease",
     "von Gierke disease",
     "Morquio syndrome",
@@ -8531,7 +9333,8 @@
    "sources": [
     "Wikipedia: Nile red, https://en.wikipedia.org/wiki/Nile_red",
     "Wikipedia: Lipid raft (filipin and other sterol probes), https://en.wikipedia.org/wiki/Lipid_raft",
-    "General knowledge: lipid histology and membrane fluorescence microscopy methods"
+    "General knowledge: lipid histology and membrane fluorescence microscopy methods",
+    "Koushik et al., Localization of Phosphatidylinositol 4,5-Bisphosphate to Lipid Rafts, https://citeseerx.ist.psu.edu/document?doi=ddbe32abf0e4d2f3495aaa4b470da1aa36f21809&repid=rep1&type=pdf"
    ],
    "answers": [
     {
@@ -9014,6 +9817,15 @@
     {
      "answer": "PKH67",
      "tier": "low"
+    },
+    {
+     "answer": "DiIC16",
+     "tier": "low",
+     "aliases": [
+      "DiIC16(3)",
+      "DiI C16",
+      "1,1-dihexadecyl-3,3,3,3-tetramethylindocarbocyanine perchlorate"
+     ]
     }
    ],
    "reject": [
@@ -9039,7 +9851,8 @@
    "sources": [
     "Wikipedia: Sphingolipid, https://en.wikipedia.org/wiki/Sphingolipid",
     "Wikipedia: Ganglioside, https://en.wikipedia.org/wiki/Ganglioside",
-    "General knowledge: sphingolipid biochemistry"
+    "General knowledge: sphingolipid biochemistry",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
    ],
    "answers": [
     {
@@ -9341,7 +10154,9 @@
      "tier": "off",
      "aliases": [
       "IPC",
-      "inositol phosphoceramide"
+      "inositol phosphoceramide",
+      "ceramide phosphoinositol",
+      "ceramide phosphorylinositol"
      ]
     },
     {
@@ -9554,7 +10369,8 @@
    "note": "ApoB-48 is the first 48% of apoB-100: in the gut, editing a single base of the mRNA creates an early stop codon.",
    "sources": [
     "Wikipedia: Apolipoprotein, https://en.wikipedia.org/wiki/Apolipoprotein",
-    "General knowledge: plasma lipoproteins and apoB mRNA editing, taught in biochemistry courses"
+    "General knowledge: plasma lipoproteins and apoB mRNA editing, taught in biochemistry courses",
+    "Characterization of LP-Z Lipoprotein Particles and Quantification in Subjects with Liver Disease Using a Newly Developed NMR-Based Assay, https://pmc.ncbi.nlm.nih.gov/articles/PMC7564541/pdf/#page=1"
    ],
    "answers": [
     {
@@ -9625,8 +10441,6 @@
       "apoA1",
       "apolipoprotein A1",
       "apolipoprotein A-I",
-      "apoA",
-      "apolipoprotein A",
       "A-I",
       "A1"
      ]
@@ -9835,6 +10649,14 @@
     {
      "answer": "Beta-VLDL",
      "tier": "low"
+    },
+    {
+     "answer": "Lipoprotein Z",
+     "tier": "low",
+     "aliases": [
+      "LpZ",
+      "LP-Z"
+     ]
     }
    ],
    "reject": [
@@ -9845,7 +10667,10 @@
     "transferrin",
     "PCSK9",
     "lipopolysaccharide",
-    "LDL receptor"
+    "LDL receptor",
+    "apoN",
+    "apoA",
+    "apolipoprotein A"
    ]
   },
   {
@@ -9858,7 +10683,10 @@
     "A Review of Liposomes as a Drug Delivery System, Table 2, https://pmc.ncbi.nlm.nih.gov/articles/PMC8879473/",
     "Pfizer Medical, COVID-19 vaccine description, https://www.pfizermedical.com/pfizer-biontech-covid-19-vaccine/description",
     "openFDA drug labels for Onpattro, AmBisome, Doxil, Vyxeos, Onivyde, Exparel, Visudyne and Arikayce, https://api.fda.gov/drug/label.json",
-    "General knowledge: SM-102 in the Moderna vaccines; lipids of the amphotericin B complexes Abelcet and Amphotec; MPL in AS01 adjuvant"
+    "General knowledge: SM-102 in the Moderna vaccines; lipids of the amphotericin B complexes Abelcet and Amphotec; MPL in AS01 adjuvant",
+    "DailyMed, NUVAXOVID prescribing information revised August 2025, https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=1a20513c-d255-46d7-8e6b-294cec4b44f4&type=pdf#page=52",
+    "EMA, Nuvaxovid assessment report: egg-yolk phosphatidylcholine in Matrix-M nanoparticles, https://www.ema.europa.eu/en/documents/assessment-report/nuvaxovid-epar-public-assessment-report_en.pdf#page=35",
+    "DailyMed, EXPAREL: DEPC, DPPG, cholesterol and tricaprylin, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66"
    ],
    "answers": [
     {
@@ -9925,7 +10753,8 @@
       "phosphatidylcholine",
       "lecithin",
       "hydrogenated soybean phosphatidylcholine",
-      "phosphatidylcholines"
+      "phosphatidylcholines",
+      "hydrogenated soy lecithin"
      ]
     },
     {
@@ -10048,6 +10877,17 @@
     {
      "answer": "Ascorbyl palmitate",
      "tier": "off"
+    },
+    {
+     "answer": "Egg phosphatidylcholine",
+     "tier": "low",
+     "aliases": [
+      "egg PC",
+      "EPC",
+      "egg lecithin",
+      "egg phospholipids",
+      "egg yolk phosphatidylcholine"
+     ]
     }
    ],
    "reject": [
@@ -10061,7 +10901,9 @@
     "triolean",
     "DLinDMA",
     "tricaprin",
-    "lipid A"
+    "lipid A",
+    "DPPE PEG 2000",
+    "DPPE-PEG"
    ]
   },
   {
@@ -10073,7 +10915,12 @@
    "sources": [
     "Wikipedia: FYVE domain, https://en.wikipedia.org/wiki/FYVE_domain",
     "Wikipedia: C1 domain, https://en.wikipedia.org/wiki/C1_domain",
-    "General knowledge: membrane-targeting domains, taught in cell signaling and membrane biology courses"
+    "General knowledge: membrane-targeting domains, taught in cell signaling and membrane biology courses",
+    "Novel Roles of SH2 and SH3 Domains in Lipid Binding, https://pmc.ncbi.nlm.nih.gov/articles/PMC8152464/",
+    "GLTP-fold interaction with planar phosphatidylcholine surfaces is synergistically stimulated by phosphatidic acid and phosphatidylethanolamine, https://www.jlr.org/article/S0022-2275(20)42213-8/fulltext",
+    "Mammalian PITPs at the Golgi and ER-Golgi Membrane Contact Sites, https://www.weizmann.ac.il/mcb/Lev/sites/mcb.Lev/files/publications/Sima.Lev_.Rev_.contact.2020%20pdf.pdf#page=2",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology",
+    "Kim et al., The phosphatidylinositol-transfer protein Nir2 binds phosphatidic acid and positively regulates phosphoinositide signalling, https://pmc.ncbi.nlm.nih.gov/articles/PMC3807235/"
    ],
    "answers": [
     {
@@ -10095,7 +10942,8 @@
       "C2A",
       "C2B",
       "C2A domain",
-      "C2B domain"
+      "C2B domain",
+      "C2-like domain"
      ]
     },
     {
@@ -10193,7 +11041,9 @@
      "aliases": [
       "START",
       "StAR-related lipid transfer domain",
-      "StARD"
+      "StARD",
+      "StAR related lipid transfer",
+      "steroidogenic acute regulatory protein related lipid transfer domain"
      ]
     },
     {
@@ -10492,10 +11342,61 @@
       "gasdermins",
       "gasdermin D"
      ]
+    },
+    {
+     "answer": "SH2 domain",
+     "tier": "low",
+     "aliases": [
+      "SH2",
+      "Src homology 2 domain",
+      "Src homology 2"
+     ]
+    },
+    {
+     "answer": "Lipid-binding SH3 domain",
+     "tier": "low",
+     "aliases": [
+      "SH3",
+      "SH3 domain",
+      "hSH3",
+      "helically extended SH3 domain",
+      "Caskin1 SH3 domain",
+      "ADAP hSH3 domain"
+     ]
+    },
+    {
+     "answer": "GLTP domain",
+     "tier": "low",
+     "aliases": [
+      "GLTP",
+      "GLTP fold",
+      "glycolipid transfer protein domain",
+      "glycolipid transfer domain"
+     ]
+    },
+    {
+     "answer": "PITP domain",
+     "tier": "low",
+     "aliases": [
+      "PITP",
+      "PITP-like domain",
+      "phosphatidylinositol transfer protein domain",
+      "PI transfer domain",
+      "PITD"
+     ]
+    },
+    {
+     "answer": "LNS2 domain",
+     "tier": "low",
+     "aliases": [
+      "LNS2",
+      "Lipin Ned1 Smp2 domain",
+      "Lipin Nde1 Smp2 domain",
+      "Nir2 LNS2"
+     ]
     }
    ],
    "reject": [
-    "SH3",
     "WW domain",
     "bromodomain",
     "zinc finger",
@@ -10506,7 +11407,8 @@
     "ankyrin repeat",
     "C3 domain",
     "homeobox",
-    "leucine zipper"
+    "leucine zipper",
+    "GOLD domain"
    ]
   },
   {
@@ -10517,7 +11419,8 @@
    "note": "E. coli ships its outer-membrane barrels across the periplasm unfolded; the BAM machine, itself built on a barrel, folds them in.",
    "sources": [
     "UniProt, reviewed proteins with keyword Transmembrane beta strand (KW-1134), https://www.uniprot.org/keywords/KW-1134",
-    "Wikipedia: Beta barrel, https://en.wikipedia.org/wiki/Beta_barrel"
+    "Wikipedia: Beta barrel, https://en.wikipedia.org/wiki/Beta_barrel",
+    "General knowledge: biochemical structures, nomenclature and membrane laboratory terminology taught in graduate biochemistry and cell biology"
    ],
    "answers": [
     {
@@ -10562,7 +11465,10 @@
       "alpha toxin",
       "Hla",
       "alpha-haemolysin",
-      "haemolysin"
+      "haemolysin",
+      "staphylococcal alpha toxin",
+      "staphylococcus aureus alpha toxin",
+      "staphylococcal alpha haemolysin"
      ]
     },
     {
@@ -11403,7 +12309,8 @@
     "TIM barrel",
     "BAK",
     "BAX",
-    "AcrB"
+    "AcrB",
+    "Msp1"
    ]
   },
   {
@@ -11416,7 +12323,10 @@
     "WHO ATC index, G02AD, S01EE, A02BB, B01AC and C01EA, https://atcddd.fhi.no/atc_ddd_index/?code=G02AD",
     "WHO ATCvet index, QG02AD, https://atcddd.fhi.no/atcvet/atcvet_index/?code=QG02AD",
     "Wikipedia: Bimatoprost, https://en.wikipedia.org/wiki/Bimatoprost",
-    "General knowledge: lubiprostone and the veterinary drug fluprostenol"
+    "General knowledge: lubiprostone and the veterinary drug fluprostenol",
+    "Universidad de la Republica, veterinary study using delprostenate (Glandinex) for estrus synchronization, https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/10476/1/FV-30747.pdf#page=30",
+    "Hong Kong Department of Health, Guide to Class Entries: prostaglandin medicines including ornoprostil and rioprostil, https://www.drugoffice.gov.hk/eps/do/en/doc/guidelines_forms/Guide_to_Class_Entries.pdf?v=pvh2h",
+    "WHO, INN stems: anti-ulcer prostaglandins (-prostil), https://www.who.int/docs/default-source/international-nonproprietary-names-%28inn%29/stembook-2011-final.pdf"
    ],
    "answers": [
     {
@@ -11558,7 +12468,9 @@
      "tier": "low",
      "aliases": [
       "Estrumate",
-      "d-cloprostenol"
+      "d-cloprostenol",
+      "cloprostenol sodium",
+      "Estrumate injection"
      ]
     },
     {
@@ -11617,7 +12529,10 @@
     },
     {
      "answer": "Alfaprostol",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "Gabbrostim"
+     ]
     },
     {
      "answer": "Enprostil",
@@ -11634,6 +12549,39 @@
     {
      "answer": "Fenprostalene",
      "tier": "low"
+    },
+    {
+     "answer": "Delprostenate",
+     "tier": "low",
+     "aliases": [
+      "Glandinex"
+     ]
+    },
+    {
+     "answer": "Ornoprostil",
+     "tier": "low",
+     "aliases": [
+      "Ronok",
+      "Alloca",
+      "ONO-1308"
+     ]
+    },
+    {
+     "answer": "Rioprostil",
+     "tier": "low",
+     "aliases": [
+      "Bay o 6893",
+      "ORF 15927"
+     ]
+    },
+    {
+     "answer": "Arbaprostil",
+     "tier": "low",
+     "aliases": [
+      "Arbacet",
+      "15(R)-15-methylprostaglandin E2",
+      "15R methyl PGE2"
+     ]
     }
    ],
    "reject": [
@@ -11661,7 +12609,8 @@
    "sources": [
     "UniProt, human and yeast proteins annotated with flippase, floppase or scramblase activity (GO:0140303, GO:0140326, GO:0017128), https://www.uniprot.org/",
     "Wikipedia: Flippase, https://en.wikipedia.org/wiki/Flippase",
-    "General knowledge: bacterial flippases MsbA, MurJ, Wzx and MmpL3; floppase activity of ABCC1, ABCG2 and ABCG5/8; XKR scramblases"
+    "General knowledge: bacterial flippases MsbA, MurJ, Wzx and MmpL3; floppase activity of ABCC1, ABCG2 and ABCG5/8; XKR scramblases",
+    "Sakuragi and Nagata, Regulation of phospholipid distribution in the lipid bilayer by flippases and scramblases, https://pmc.ncbi.nlm.nih.gov/articles/PMC10134735/"
    ],
    "answers": [
     {
@@ -12197,6 +13146,41 @@
     {
      "answer": "ALA3",
      "tier": "low"
+    },
+    {
+     "answer": "XK",
+     "tier": "low",
+     "aliases": [
+      "XKR1",
+      "Kell blood group precursor",
+      "XK protein"
+     ]
+    },
+    {
+     "answer": "VPS13A",
+     "tier": "low",
+     "aliases": [
+      "chorein",
+      "vacuolar protein sorting associated protein 13A"
+     ]
+    },
+    {
+     "answer": "Basigin",
+     "tier": "low",
+     "aliases": [
+      "BSG",
+      "CD147",
+      "EMMPRIN"
+     ]
+    },
+    {
+     "answer": "Neuroplastin",
+     "tier": "low",
+     "aliases": [
+      "NPTN",
+      "Np55",
+      "Np65"
+     ]
     }
    ],
    "reject": [
@@ -13721,13 +14705,14 @@
   },
   {
    "id": "lipids-membranes-28",
-   "text": "Name a Nobel laureate whose prize citation mentions cholesterol, sterols, bile acids, prostaglandins, carotenoids or vitamin K",
+   "text": "Name a Nobel laureate whose citation by 2025 mentions cholesterol, sterols, bile acids, prostaglandins, carotenoids or vitamin K",
    "difficulty": "hard",
    "family": "lipid-laureates",
-   "note": "The sterol-vitamin link in the 1928 citation is real chemistry: sunlight turns 7-dehydrocholesterol in skin into vitamin D3.",
+   "note": "Sunlight first turns 7-dehydrocholesterol in skin into previtamin D3, which then becomes vitamin D3.",
    "sources": [
     "Nobel Prize API, all laureate citations, https://api.nobelprize.org/2.1/nobelPrizes",
-    "Wikipedia: Vitamin D, https://en.wikipedia.org/wiki/Vitamin_D"
+    "Wikipedia: Vitamin D, https://en.wikipedia.org/wiki/Vitamin_D",
+    "National Academies, Overview of Vitamin D, https://www.ncbi.nlm.nih.gov/sites/books/NBK56061/"
    ],
    "answers": [
     {
@@ -13857,7 +14842,10 @@
    "sources": [
     "Wikipedia: Lipid raft, https://en.wikipedia.org/wiki/Lipid_raft",
     "UniProt, human proteins located in membrane rafts or caveolae, https://www.uniprot.org/",
-    "General knowledge: raft-disrupting drugs, detergents and sterol-binding toxins used in membrane cell biology"
+    "General knowledge: raft-disrupting drugs, detergents and sterol-binding toxins used in membrane cell biology",
+    "What Can Mushroom Proteins Teach Us about Lipid Rafts?, https://pmc.ncbi.nlm.nih.gov/articles/PMC8067419/pdf/#page=9",
+    "Molecular Biology of the Cell, The Lipid Bilayer, https://www.ncbi.nlm.nih.gov/sites/books/NBK26871/",
+    "Koushik et al., Localization of Phosphatidylinositol 4,5-Bisphosphate to Lipid Rafts, https://citeseerx.ist.psu.edu/document?doi=ddbe32abf0e4d2f3495aaa4b470da1aa36f21809&repid=rep1&type=pdf"
    ],
    "answers": [
     {
@@ -13915,7 +14903,11 @@
       "ganglioside GM1",
       "ganglioside",
       "gangliosides",
-      "GM1 ganglioside"
+      "GM1 ganglioside",
+      "glycosphingolipids",
+      "glycosphingolipid",
+      "GSL",
+      "GSLs"
      ]
     },
     {
@@ -14349,6 +15341,42 @@
      "aliases": [
       "anti-GM1",
       "GM1 antibody"
+     ]
+    },
+    {
+     "answer": "GM3",
+     "tier": "low",
+     "aliases": [
+      "ganglioside GM3",
+      "GM3 ganglioside",
+      "anti-GM3",
+      "anti-GM3 antibody"
+     ]
+    },
+    {
+     "answer": "Pleurotolysin A2",
+     "tier": "low",
+     "aliases": [
+      "PlyA2",
+      "PlyA2-EGFP",
+      "pleurotolysin A2 GFP"
+     ]
+    },
+    {
+     "answer": "Nakanori",
+     "tier": "low",
+     "aliases": [
+      "nkanori",
+      "nakanori-EGFP"
+     ]
+    },
+    {
+     "answer": "DiIC16",
+     "tier": "low",
+     "aliases": [
+      "DiIC16(3)",
+      "DiI C16",
+      "1,1-dihexadecyl-3,3,3,3-tetramethylindocarbocyanine perchlorate"
      ]
     }
    ],

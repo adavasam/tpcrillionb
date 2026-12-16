@@ -83,7 +83,10 @@
       "sample DNA",
       "colony",
       "bacteria",
-      "bacterial colony"
+      "bacterial colony",
+      "cells",
+      "bacterial cells",
+      "amplicon"
      ]
     },
     {
@@ -476,6 +479,44 @@
      "aliases": [
       "inorganic pyrophosphatase"
      ]
+    },
+    {
+     "answer": "Random hexamers",
+     "tier": "low",
+     "aliases": [
+      "random primers",
+      "random hexamer"
+     ]
+    },
+    {
+     "answer": "Oligo dT",
+     "tier": "low",
+     "aliases": [
+      "oligo(dT) primer"
+     ]
+    },
+    {
+     "answer": "GC enhancer",
+     "tier": "low",
+     "aliases": [
+      "PCR enhancer",
+      "high GC enhancer",
+      "enhancer"
+     ]
+    },
+    {
+     "answer": "Ethylene glycol",
+     "tier": "low",
+     "aliases": [
+      "ethanediol"
+     ]
+    },
+    {
+     "answer": "1,2-Propanediol",
+     "tier": "low",
+     "aliases": [
+      "propylene glycol"
+     ]
     }
    ]
   },
@@ -508,7 +549,8 @@
       "immuno blots",
       "WB blot",
       "WB blotting",
-      "WB blots"
+      "WB blots",
+      "protein"
      ]
     },
     {
@@ -518,7 +560,8 @@
       "DNA blot",
       "Southern blot",
       "Southern blotting",
-      "Southern blots"
+      "Southern blots",
+      "DNA"
      ]
     },
     {
@@ -528,7 +571,8 @@
       "RNA blot",
       "Northern blot",
       "Northern blotting",
-      "Northern blots"
+      "Northern blots",
+      "RNA"
      ]
     },
     {
@@ -1007,7 +1051,15 @@
       "drug resistance gene",
       "marker gene",
       "TetR gene",
-      "NeoR/KanR"
+      "NeoR/KanR",
+      "hygromycin",
+      "puromycin",
+      "neoR",
+      "marker",
+      "neomycin",
+      "kanamycin",
+      "blasticidin",
+      "zeocin"
      ]
     },
     {
@@ -1566,6 +1618,21 @@
       "transposon end",
       "terminal repeat of a transposon"
      ]
+    },
+    {
+     "answer": "Cas9",
+     "tier": "low",
+     "aliases": [
+      "SpCas9",
+      "Cas protein"
+     ]
+    },
+    {
+     "answer": "Plasmid name",
+     "tier": "low",
+     "aliases": [
+      "name"
+     ]
     }
    ]
   },
@@ -1865,7 +1932,9 @@
       "Western blot imager",
       "Amersham imager",
       "gel doc",
-      "CCD camera"
+      "CCD camera",
+      "scanner",
+      "gel scanner"
      ]
     },
     {
@@ -1919,7 +1988,8 @@
       "block",
       "blocking agent",
       "blocker",
-      "blocking reagent"
+      "blocking reagent",
+      "blocking"
      ]
     },
     {
@@ -2222,6 +2292,74 @@
       "luminescent marker",
       "glow stickers"
      ]
+    },
+    {
+     "answer": "Water",
+     "tier": "mid",
+     "aliases": [
+      "deionized water",
+      "distilled water",
+      "milliQ water"
+     ]
+    },
+    {
+     "answer": "Loading control antibody",
+     "tier": "mid",
+     "aliases": [
+      "loading control",
+      "GAPDH",
+      "GAPDH antibody",
+      "actin",
+      "actin antibody",
+      "anti-actin",
+      "tubulin antibody"
+     ]
+    },
+    {
+     "answer": "Gloves",
+     "tier": "low",
+     "aliases": [
+      "nitrile gloves"
+     ]
+    },
+    {
+     "answer": "ImageJ",
+     "tier": "low",
+     "aliases": [
+      "Fiji",
+      "image analysis software",
+      "software",
+      "computer"
+     ]
+    },
+    {
+     "answer": "Vortex mixer",
+     "tier": "low",
+     "aliases": [
+      "vortex"
+     ]
+    },
+    {
+     "answer": "Paper towels",
+     "tier": "low",
+     "aliases": [
+      "paper towel",
+      "kimwipes"
+     ]
+    },
+    {
+     "answer": "Stain-free gel",
+     "tier": "low",
+     "aliases": [
+      "stain free"
+     ]
+    },
+    {
+     "answer": "Timer",
+     "tier": "low",
+     "aliases": [
+      "lab timer"
+     ]
     }
    ]
   },
@@ -2308,7 +2446,8 @@
       "70% ethanol",
       "wash buffer",
       "PE buffer",
-      "buffer PE"
+      "buffer PE",
+      "PE"
      ]
     },
     {
@@ -2750,6 +2889,17 @@
       "lysate filter",
       "filter syringe"
      ]
+    },
+    {
+     "answer": "Gloves",
+     "tier": "low",
+     "aliases": [
+      "nitrile gloves"
+     ]
+    },
+    {
+     "answer": "Sucrose",
+     "tier": "low"
     }
    ]
   },
@@ -2790,7 +2940,13 @@
       "strand of hair",
       "eyelash",
       "eyebrow hair",
-      "hair strand"
+      "hair strand",
+      "eyebrow",
+      "eyebrows",
+      "beard",
+      "mustache",
+      "facial hair",
+      "body hair"
      ]
     },
     {
@@ -2804,7 +2960,9 @@
       "cheek cells",
       "buccal cells",
       "mouth swab",
-      "mouth"
+      "mouth",
+      "cheek",
+      "inner cheek"
      ]
     },
     {
@@ -2877,7 +3035,9 @@
       "cigarette end",
       "cigarette filter",
       "used cigarette",
-      "cig butt"
+      "cig butt",
+      "cigar",
+      "cigar butt"
      ]
     },
     {
@@ -3362,7 +3522,9 @@
       "lip balm",
       "chapstick",
       "makeup brush",
-      "lip print"
+      "lip print",
+      "makeup",
+      "cosmetics"
      ]
     },
     {
@@ -3383,7 +3545,9 @@
       "retainer",
       "mouthguard",
       "denture",
-      "dental impression mold"
+      "dental impression mold",
+      "invisalign",
+      "aligner"
      ]
     },
     {
@@ -3421,6 +3585,126 @@
       "trumpet",
       "harmonica",
       "whistle"
+     ]
+    },
+    {
+     "answer": "Scab",
+     "tier": "low",
+     "aliases": [
+      "scabs"
+     ]
+    },
+    {
+     "answer": "Computer mouse",
+     "tier": "low",
+     "aliases": [
+      "mouse"
+     ]
+    },
+    {
+     "answer": "Keys",
+     "tier": "low",
+     "aliases": [
+      "key",
+      "car key",
+      "car keys"
+     ]
+    },
+    {
+     "answer": "Wallet",
+     "tier": "low",
+     "aliases": [
+      "purse"
+     ]
+    },
+    {
+     "answer": "Bag or backpack",
+     "tier": "low",
+     "aliases": [
+      "backpack",
+      "bag",
+      "handbag"
+     ]
+    },
+    {
+     "answer": "Light switch",
+     "tier": "low",
+     "aliases": [
+      "switch"
+     ]
+    },
+    {
+     "answer": "TV remote",
+     "tier": "low",
+     "aliases": [
+      "remote",
+      "remote control"
+     ]
+    },
+    {
+     "answer": "Pen or pencil",
+     "tier": "low",
+     "aliases": [
+      "pen",
+      "pencil"
+     ]
+    },
+    {
+     "answer": "Money",
+     "tier": "low",
+     "aliases": [
+      "cash",
+      "coin",
+      "coins",
+      "banknote",
+      "bill"
+     ]
+    },
+    {
+     "answer": "Credit card",
+     "tier": "low",
+     "aliases": [
+      "debit card",
+      "bank card",
+      "ID card"
+     ]
+    },
+    {
+     "answer": "Pus",
+     "tier": "low"
+    },
+    {
+     "answer": "Cerebrospinal fluid",
+     "tier": "low",
+     "aliases": [
+      "spinal fluid",
+      "CSF"
+     ]
+    },
+    {
+     "answer": "Hair tie",
+     "tier": "low",
+     "aliases": [
+      "scrunchie",
+      "hair clip"
+     ]
+    },
+    {
+     "answer": "Book or paper",
+     "tier": "low",
+     "aliases": [
+      "paper",
+      "book",
+      "note"
+     ]
+    },
+    {
+     "answer": "Bicycle",
+     "tier": "low",
+     "aliases": [
+      "bike",
+      "handlebars",
+      "handlebar"
      ]
     }
    ]
@@ -7834,7 +8118,8 @@
       "d",
       "chip-based digital",
       "Digital PCR",
-      "chip-based digital PCR"
+      "chip-based digital PCR",
+      "crystal digital"
      ]
     },
     {
@@ -7868,7 +8153,8 @@
      "aliases": [
       "TD",
       "Touchdown PCR",
-      "TD PCR"
+      "TD PCR",
+      "step down"
      ]
     },
     {
@@ -8012,7 +8298,8 @@
       "Site-directed mutagenesis PCR",
       "mutagenesis PCR",
       "QuikChange PCR",
-      "SDM PCR"
+      "SDM PCR",
+      "quickchange"
      ]
     },
     {
@@ -8506,7 +8793,8 @@
      "aliases": [
       "co-amplification at lower denaturation temperature",
       "COLD-PCR",
-      "co-amplification at lower denaturation temperature PCR"
+      "co-amplification at lower denaturation temperature PCR",
+      "ice-COLD"
      ]
     },
     {
@@ -8610,6 +8898,82 @@
       "laser PCR",
       "plasmonic PCR"
      ]
+    },
+    {
+     "answer": "Insulated isothermal",
+     "tier": "low",
+     "aliases": [
+      "ii",
+      "iiPCR"
+     ]
+    },
+    {
+     "answer": "Continuous-flow",
+     "tier": "low"
+    },
+    {
+     "answer": "Microfluidic",
+     "tier": "low",
+     "aliases": [
+      "on-chip"
+     ]
+    },
+    {
+     "answer": "RNase H-dependent",
+     "tier": "low",
+     "aliases": [
+      "rh",
+      "rhPCR",
+      "RNase H2-dependent"
+     ]
+    },
+    {
+     "answer": "ChIP",
+     "tier": "low",
+     "aliases": [
+      "chromatin immunoprecipitation",
+      "ChIP-q",
+      "ChIP-quantitative"
+     ]
+    },
+    {
+     "answer": "AFLP",
+     "tier": "low",
+     "aliases": [
+      "amplified fragment length polymorphism"
+     ]
+    },
+    {
+     "answer": "Species-specific",
+     "tier": "low"
+    },
+    {
+     "answer": "Quadruplex",
+     "tier": "low",
+     "aliases": [
+      "4-plex"
+     ]
+    },
+    {
+     "answer": "Preamplification",
+     "tier": "low",
+     "aliases": [
+      "pre-amp"
+     ]
+    },
+    {
+     "answer": "Snapback",
+     "tier": "low",
+     "aliases": [
+      "snapback primer"
+     ]
+    },
+    {
+     "answer": "Drop-off",
+     "tier": "low",
+     "aliases": [
+      "drop-off digital"
+     ]
     }
    ]
   },
@@ -8695,7 +9059,10 @@
      "aliases": [
       "TA ligation",
       "A-tailing cloning",
-      "pGEM-T cloning"
+      "pGEM-T cloning",
+      "TA",
+      "pGEM-T",
+      "T-vector cloning"
      ]
     },
     {
@@ -8706,7 +9073,8 @@
       "blunt end ligation",
       "blunt ligation",
       "Zero Blunt",
-      "CloneJET"
+      "CloneJET",
+      "blunt"
      ]
     },
     {
@@ -8724,7 +9092,8 @@
       "HiFi assembly",
       "HiFi DNA assembly",
       "NEB HiFi",
-      "NEBuilder HiFi DNA Assembly"
+      "NEBuilder HiFi DNA Assembly",
+      "hifi"
      ]
     },
     {
@@ -8778,7 +9147,8 @@
       "lambda red",
       "Red/ET recombination",
       "lambda Red recombination",
-      "homologous recombination"
+      "homologous recombination",
+      "Red/ET"
      ]
     },
     {
@@ -8814,7 +9184,9 @@
       "GeneArt Seamless",
       "seamless assembly",
       "overlap assembly",
-      "homology-based assembly"
+      "homology-based assembly",
+      "GeneArt",
+      "GeneArt seamless cloning"
      ]
     },
     {
@@ -9102,6 +9474,57 @@
       "linker cloning",
       "adapter ligation"
      ]
+    },
+    {
+     "answer": "BAC cloning",
+     "tier": "low",
+     "aliases": [
+      "bacterial artificial chromosome cloning"
+     ]
+    },
+    {
+     "answer": "YAC cloning",
+     "tier": "low",
+     "aliases": [
+      "YAC",
+      "yeast artificial chromosome cloning"
+     ]
+    },
+    {
+     "answer": "PCR cloning",
+     "tier": "low",
+     "aliases": [
+      "PCR-based cloning"
+     ]
+    },
+    {
+     "answer": "ExoCET",
+     "tier": "low",
+     "aliases": [
+      "ExoCET cloning"
+     ]
+    },
+    {
+     "answer": "AQUA cloning",
+     "tier": "low",
+     "aliases": [
+      "AQUA"
+     ]
+    },
+    {
+     "answer": "MEGAWHOP",
+     "tier": "low",
+     "aliases": [
+      "MEGAWHOP cloning"
+     ]
+    },
+    {
+     "answer": "Twin primer assembly",
+     "tier": "low",
+     "aliases": [
+      "TPA",
+      "twin primer"
+     ]
     }
    ]
   },
@@ -9123,7 +9546,10 @@
       "DH5",
       "DH5a",
       "NEB 5-alpha",
-      "NEB5a"
+      "NEB5a",
+      "DH5a T1R",
+      "MAX efficiency DH5a",
+      "DH5alpha T1 resistant"
      ]
     },
     {
@@ -9209,7 +9635,8 @@
      "answer": "NEB Stable",
      "tier": "mid",
      "aliases": [
-      "NEB Stable competent"
+      "NEB Stable competent",
+      "stable"
      ]
     },
     {
@@ -9243,7 +9670,9 @@
       "RIPL",
       "BL21(DE3)-RIPL",
       "RIL",
-      "BL21 CodonPlus RIL"
+      "BL21 CodonPlus RIL",
+      "BL21-RIL",
+      "BL21 RIPL"
      ]
     },
     {
@@ -9364,7 +9793,9 @@
      "tier": "low",
      "aliases": [
       "Keio parent strain",
-      "Keio strain"
+      "Keio strain",
+      "Keio",
+      "Keio parent"
      ]
     },
     {
@@ -9409,7 +9840,10 @@
      "answer": "Tuner",
      "tier": "low",
      "aliases": [
-      "Tuner(DE3)"
+      "Tuner(DE3)",
+      "BL21 tuner",
+      "BL21 Tuner(DE3)",
+      "Tuner BL21"
      ]
     },
     {
@@ -9769,6 +10203,138 @@
      "aliases": [
       "AD494(DE3)"
      ]
+    },
+    {
+     "answer": "HT115",
+     "tier": "low",
+     "aliases": [
+      "HT115(DE3)",
+      "E. coli HT115"
+     ]
+    },
+    {
+     "answer": "OP50",
+     "tier": "low",
+     "aliases": [
+      "E. coli OP50"
+     ]
+    },
+    {
+     "answer": "Stellar",
+     "tier": "low",
+     "aliases": [
+      "Stellar cells",
+      "HST08",
+      "E. coli HST08"
+     ]
+    },
+    {
+     "answer": "SCS1",
+     "tier": "low"
+    },
+    {
+     "answer": "TG2",
+     "tier": "low"
+    },
+    {
+     "answer": "BMH71-18",
+     "tier": "low",
+     "aliases": [
+      "BMH 71-18 mutS"
+     ]
+    },
+    {
+     "answer": "DH11S",
+     "tier": "low"
+    },
+    {
+     "answer": "DH12S",
+     "tier": "low"
+    },
+    {
+     "answer": "BW27783",
+     "tier": "low"
+    },
+    {
+     "answer": "ET12567",
+     "tier": "low",
+     "aliases": [
+      "ET12567/pUZ8002"
+     ]
+    },
+    {
+     "answer": "UT5600",
+     "tier": "low"
+    },
+    {
+     "answer": "WK6",
+     "tier": "low"
+    },
+    {
+     "answer": "SG13009",
+     "tier": "low"
+    },
+    {
+     "answer": "GC10",
+     "tier": "low"
+    },
+    {
+     "answer": "EL350",
+     "tier": "low"
+    },
+    {
+     "answer": "EL250",
+     "tier": "low"
+    },
+    {
+     "answer": "SW102",
+     "tier": "low"
+    },
+    {
+     "answer": "DY380",
+     "tier": "low"
+    },
+    {
+     "answer": "LMG194",
+     "tier": "low"
+    },
+    {
+     "answer": "KC6",
+     "tier": "low"
+    },
+    {
+     "answer": "Endura",
+     "tier": "low",
+     "aliases": [
+      "Lucigen Endura"
+     ]
+    },
+    {
+     "answer": "Marionette",
+     "tier": "low",
+     "aliases": [
+      "Marionette-Wild",
+      "Marionette-Clo"
+     ]
+    },
+    {
+     "answer": "DH5αZ1",
+     "tier": "low",
+     "aliases": [
+      "DH5aZ1"
+     ]
+    },
+    {
+     "answer": "WM6026",
+     "tier": "low"
+    },
+    {
+     "answer": "BW23474",
+     "tier": "low"
+    },
+    {
+     "answer": "BNN93",
+     "tier": "low"
     }
    ]
   },
@@ -9790,7 +10356,8 @@
      "tier": "well",
      "aliases": [
       "T7 phage promoter",
-      "T7 promoter"
+      "T7 promoter",
+      "T7lac"
      ]
     },
     {
@@ -9843,7 +10410,9 @@
       "U6 promoter",
       "hU6 promoter",
       "U6 snRNA promoter",
-      "mU6 promoter"
+      "mU6 promoter",
+      "mouse U6",
+      "human U6"
      ]
     },
     {
@@ -9862,7 +10431,10 @@
       "elongation factor 1 alpha promoter",
       "EF1 promoter",
       "EFS promoter",
-      "EF1A short promoter"
+      "EF1A short promoter",
+      "hEF1a",
+      "human EF1a",
+      "EF1 alpha short"
      ]
     },
     {
@@ -9951,7 +10523,9 @@
       "PGK1 promoter",
       "phosphoglycerate kinase promoter",
       "mPGK promoter",
-      "hPGK promoter"
+      "hPGK promoter",
+      "PGK1 yeast",
+      "PGK (yeast)"
      ]
     },
     {
@@ -10020,7 +10594,9 @@
       "TRE3GS promoter",
       "tight TRE promoter",
       "pTight promoter",
-      "Tet-off promoter"
+      "Tet-off promoter",
+      "tetracycline inducible",
+      "tet-inducible"
      ]
     },
     {
@@ -10631,10 +11207,7 @@
      "answer": "LP1",
      "tier": "low",
      "aliases": [
-      "HLP",
-      "hybrid liver promoter",
-      "LP1 promoter",
-      "HLP promoter"
+      "LP1 promoter"
      ]
     },
     {
@@ -10860,6 +11433,312 @@
      "aliases": [
       "araE promoter"
      ]
+    },
+    {
+     "answer": "Desmin",
+     "tier": "low",
+     "aliases": [
+      "DES"
+     ]
+    },
+    {
+     "answer": "CD19",
+     "tier": "low"
+    },
+    {
+     "answer": "CD11b",
+     "tier": "low",
+     "aliases": [
+      "ITGAM"
+     ]
+    },
+    {
+     "answer": "F4/80",
+     "tier": "low",
+     "aliases": [
+      "Emr1"
+     ]
+    },
+    {
+     "answer": "Tie2",
+     "tier": "low",
+     "aliases": [
+      "Tek"
+     ]
+    },
+    {
+     "answer": "Villin",
+     "tier": "low",
+     "aliases": [
+      "Vil1"
+     ]
+    },
+    {
+     "answer": "Pdx1",
+     "tier": "low"
+    },
+    {
+     "answer": "Nkx2.5",
+     "tier": "low"
+    },
+    {
+     "answer": "CBH1",
+     "tier": "low",
+     "aliases": [
+      "Pcbh1",
+      "cbh1 (Trichoderma)"
+     ]
+    },
+    {
+     "answer": "JeT",
+     "tier": "low"
+    },
+    {
+     "answer": "Minimal promoter",
+     "tier": "low",
+     "aliases": [
+      "minP",
+      "mini CMV",
+      "minimal CMV"
+     ]
+    },
+    {
+     "answer": "TPH",
+     "tier": "low",
+     "aliases": [
+      "TPH2",
+      "tryptophan hydroxylase"
+     ]
+    },
+    {
+     "answer": "elt-2",
+     "tier": "low"
+    },
+    {
+     "answer": "myo-2",
+     "tier": "low"
+    },
+    {
+     "answer": "myo-3",
+     "tier": "low"
+    },
+    {
+     "answer": "hsp-16",
+     "tier": "low",
+     "aliases": [
+      "hsp-16.2",
+      "hsp-16.41"
+     ]
+    },
+    {
+     "answer": "unc-54",
+     "tier": "low"
+    },
+    {
+     "answer": "copia",
+     "tier": "low"
+    },
+    {
+     "answer": "HXT7",
+     "tier": "low"
+    },
+    {
+     "answer": "FMV",
+     "tier": "low",
+     "aliases": [
+      "figwort mosaic virus",
+      "FMV 34S"
+     ]
+    },
+    {
+     "answer": "Rice actin",
+     "tier": "low",
+     "aliases": [
+      "OsAct1",
+      "Act1 rice"
+     ]
+    },
+    {
+     "answer": "E1b",
+     "tier": "low",
+     "aliases": [
+      "adenovirus E1b",
+      "E1b TATA"
+     ]
+    },
+    {
+     "answer": "Adenovirus major late",
+     "tier": "low",
+     "aliases": [
+      "AdMLP",
+      "AMLP",
+      "major late promoter",
+      "MLP"
+     ]
+    },
+    {
+     "answer": "hAAT",
+     "tier": "low",
+     "aliases": [
+      "alpha-1 antitrypsin",
+      "A1AT",
+      "SERPINA1"
+     ]
+    },
+    {
+     "answer": "ApoE",
+     "tier": "low",
+     "aliases": [
+      "apolipoprotein E"
+     ]
+    },
+    {
+     "answer": "APOA2",
+     "tier": "low",
+     "aliases": [
+      "ApoA-II"
+     ]
+    },
+    {
+     "answer": "Beta-globin",
+     "tier": "low",
+     "aliases": [
+      "HBB",
+      "HBB promoter"
+     ]
+    },
+    {
+     "answer": "Dlx",
+     "tier": "low",
+     "aliases": [
+      "mDlx",
+      "Dlx5/6"
+     ]
+    },
+    {
+     "answer": "Tyrosine hydroxylase",
+     "tier": "low",
+     "aliases": [
+      "TH"
+     ]
+    },
+    {
+     "answer": "DAT",
+     "tier": "low",
+     "aliases": [
+      "Slc6a3",
+      "dopamine transporter"
+     ]
+    },
+    {
+     "answer": "ChAT",
+     "tier": "low",
+     "aliases": [
+      "choline acetyltransferase"
+     ]
+    },
+    {
+     "answer": "Emx1",
+     "tier": "low"
+    },
+    {
+     "answer": "VE-cadherin",
+     "tier": "low",
+     "aliases": [
+      "Cdh5"
+     ]
+    },
+    {
+     "answer": "aP2",
+     "tier": "low",
+     "aliases": [
+      "Fabp4"
+     ]
+    },
+    {
+     "answer": "Adiponectin",
+     "tier": "low",
+     "aliases": [
+      "Adipoq"
+     ]
+    },
+    {
+     "answer": "PSA",
+     "tier": "low",
+     "aliases": [
+      "KLK3",
+      "prostate-specific antigen"
+     ]
+    },
+    {
+     "answer": "Probasin",
+     "tier": "low",
+     "aliases": [
+      "PB",
+      "ARR2PB"
+     ]
+    },
+    {
+     "answer": "hTERT",
+     "tier": "low",
+     "aliases": [
+      "TERT"
+     ]
+    },
+    {
+     "answer": "Survivin",
+     "tier": "low",
+     "aliases": [
+      "BIRC5"
+     ]
+    },
+    {
+     "answer": "c-fos",
+     "tier": "low",
+     "aliases": [
+      "Fos"
+     ]
+    },
+    {
+     "answer": "Hb9",
+     "tier": "low",
+     "aliases": [
+      "Mnx1"
+     ]
+    },
+    {
+     "answer": "MBP",
+     "tier": "low",
+     "aliases": [
+      "myelin basic protein"
+     ]
+    },
+    {
+     "answer": "Prion",
+     "tier": "low",
+     "aliases": [
+      "Prnp",
+      "PrP"
+     ]
+    },
+    {
+     "answer": "Oct4",
+     "tier": "low",
+     "aliases": [
+      "Pou5f1"
+     ]
+    },
+    {
+     "answer": "HLP",
+     "tier": "low",
+     "aliases": [
+      "hybrid liver promoter",
+      "HLP promoter"
+     ]
+    },
+    {
+     "answer": "Foxg1",
+     "tier": "low"
     }
    ]
   },
@@ -10911,7 +11790,10 @@
       "AMV reverse transcriptase",
       "ProtoScript",
       "Maxima",
-      "M-MuLV reverse transcriptase"
+      "M-MuLV reverse transcriptase",
+      "MMLV",
+      "AMV",
+      "M-MuLV"
      ]
     },
     {
@@ -10962,8 +11844,7 @@
       "phosphatase",
       "calf intestinal alkaline phosphatase",
       "Quick CIP",
-      "AP",
-      "FastAP"
+      "AP"
      ]
     },
     {
@@ -11024,7 +11905,8 @@
      "answer": "Exonuclease I",
      "tier": "mid",
      "aliases": [
-      "Exo I"
+      "Exo I",
+      "exonuclease"
      ]
     },
     {
@@ -11176,7 +12058,10 @@
      "tier": "mid",
      "aliases": [
       "UDG",
-      "UNG"
+      "UNG",
+      "thermolabile UDG",
+      "antarctic thermolabile UDG",
+      "heat-labile UDG"
      ]
     },
     {
@@ -11766,8 +12651,6 @@
      "answer": "Cryonase",
      "tier": "off",
      "aliases": [
-      "salt active nuclease",
-      "SAN",
       "cryonase cold-active nuclease"
      ]
     },
@@ -11807,6 +12690,96 @@
     {
      "answer": "Cusativin",
      "tier": "off"
+    },
+    {
+     "answer": "Exonuclease T",
+     "tier": "low",
+     "aliases": [
+      "RNase T"
+     ]
+    },
+    {
+     "answer": "Bacterial alkaline phosphatase",
+     "tier": "low",
+     "aliases": [
+      "BAP"
+     ]
+    },
+    {
+     "answer": "hOGG1",
+     "tier": "low",
+     "aliases": [
+      "OGG1"
+     ]
+    },
+    {
+     "answer": "ExoSAP-IT",
+     "tier": "low",
+     "aliases": [
+      "ExoSAP"
+     ]
+    },
+    {
+     "answer": "Dpo4",
+     "tier": "low",
+     "aliases": [
+      "Sulfolobus DNA polymerase IV"
+     ]
+    },
+    {
+     "answer": "Therminator",
+     "tier": "low",
+     "aliases": [
+      "Therminator polymerase"
+     ]
+    },
+    {
+     "answer": "DNase II",
+     "tier": "low"
+    },
+    {
+     "answer": "DNA gyrase",
+     "tier": "low",
+     "aliases": [
+      "gyrase"
+     ]
+    },
+    {
+     "answer": "DNA polymerase beta",
+     "tier": "low",
+     "aliases": [
+      "pol beta",
+      "polymerase beta"
+     ]
+    },
+    {
+     "answer": "EcoRI methyltransferase",
+     "tier": "low",
+     "aliases": [
+      "M.EcoRI"
+     ]
+    },
+    {
+     "answer": "5' Deadenylase",
+     "tier": "low",
+     "aliases": [
+      "yeast 5' deadenylase"
+     ]
+    },
+    {
+     "answer": "SAN",
+     "tier": "low",
+     "aliases": [
+      "Salt Active Nuclease",
+      "SAN HQ"
+     ]
+    },
+    {
+     "answer": "FastAP",
+     "tier": "low",
+     "aliases": [
+      "FastAP phosphatase"
+     ]
     }
    ]
   },
@@ -11827,7 +12800,8 @@
      "tier": "well",
      "aliases": [
       "glyceraldehyde-3-phosphate dehydrogenase",
-      "G3PDH"
+      "G3PDH",
+      "GADPH"
      ]
     },
     {
@@ -11847,7 +12821,8 @@
       "TUBA",
       "TUBA1A",
       "TUBA1B",
-      "TUBA1C"
+      "TUBA1C",
+      "a-tubulin"
      ]
     },
     {
@@ -11963,8 +12938,6 @@
      "answer": "HSP70",
      "tier": "mid",
      "aliases": [
-      "HSC70",
-      "HSPA8",
       "heat shock protein 70"
      ]
     },
@@ -12183,14 +13156,16 @@
      "answer": "Ppib",
      "tier": "low",
      "aliases": [
-      "cyclophilin B"
+      "cyclophilin B",
+      "CyPB"
      ]
     },
     {
      "answer": "EEF2",
      "tier": "low",
      "aliases": [
-      "elongation factor 2"
+      "elongation factor 2",
+      "EF-2"
      ]
     },
     {
@@ -12199,7 +13174,8 @@
      "aliases": [
       "RNA polymerase II",
       "RPB1",
-      "Pol II"
+      "Pol II",
+      "RPII"
      ]
     },
     {
@@ -12643,6 +13619,182 @@
       "EIF4A2",
       "eIF4A1"
      ]
+    },
+    {
+     "answer": "Histone H4",
+     "tier": "low",
+     "aliases": [
+      "H4"
+     ]
+    },
+    {
+     "answer": "Histone H2B",
+     "tier": "low",
+     "aliases": [
+      "H2B"
+     ]
+    },
+    {
+     "answer": "HSP60",
+     "tier": "low",
+     "aliases": [
+      "HSPD1"
+     ]
+    },
+    {
+     "answer": "ERK",
+     "tier": "low",
+     "aliases": [
+      "ERK1/2",
+      "ERK2",
+      "total ERK",
+      "MAPK1"
+     ]
+    },
+    {
+     "answer": "Ku80",
+     "tier": "low",
+     "aliases": [
+      "XRCC5"
+     ]
+    },
+    {
+     "answer": "Ku70",
+     "tier": "low",
+     "aliases": [
+      "XRCC6"
+     ]
+    },
+    {
+     "answer": "GRP78",
+     "tier": "low",
+     "aliases": [
+      "BiP",
+      "HSPA5"
+     ]
+    },
+    {
+     "answer": "PDI",
+     "tier": "low",
+     "aliases": [
+      "protein disulfide isomerase",
+      "P4HB"
+     ]
+    },
+    {
+     "answer": "Calreticulin",
+     "tier": "low",
+     "aliases": [
+      "CALR"
+     ]
+    },
+    {
+     "answer": "TIM23",
+     "tier": "low",
+     "aliases": [
+      "TIMM23"
+     ]
+    },
+    {
+     "answer": "Citrate synthase",
+     "tier": "low",
+     "aliases": [
+      "CS"
+     ]
+    },
+    {
+     "answer": "Profilin",
+     "tier": "low",
+     "aliases": [
+      "PFN1"
+     ]
+    },
+    {
+     "answer": "Pyruvate kinase",
+     "tier": "low",
+     "aliases": [
+      "PKM",
+      "PKM2"
+     ]
+    },
+    {
+     "answer": "RPS9",
+     "tier": "low"
+    },
+    {
+     "answer": "RPS20",
+     "tier": "low"
+    },
+    {
+     "answer": "RPS3",
+     "tier": "low"
+    },
+    {
+     "answer": "RPL37",
+     "tier": "low"
+    },
+    {
+     "answer": "RPLP1",
+     "tier": "low"
+    },
+    {
+     "answer": "ACT2",
+     "tier": "low",
+     "aliases": [
+      "Arabidopsis ACTIN2"
+     ]
+    },
+    {
+     "answer": "Clathrin heavy chain",
+     "tier": "low",
+     "aliases": [
+      "clathrin",
+      "CLTC"
+     ]
+    },
+    {
+     "answer": "NONO",
+     "tier": "low",
+     "aliases": [
+      "p54nrb"
+     ]
+    },
+    {
+     "answer": "p38",
+     "tier": "low",
+     "aliases": [
+      "p38 MAPK",
+      "total p38"
+     ]
+    },
+    {
+     "answer": "rho",
+     "tier": "low"
+    },
+    {
+     "answer": "ihfB",
+     "tier": "low"
+    },
+    {
+     "answer": "gapA",
+     "tier": "low"
+    },
+    {
+     "answer": "HSC70",
+     "tier": "low",
+     "aliases": [
+      "HSPA8",
+      "heat shock cognate 70"
+     ]
+    },
+    {
+     "answer": "TUBB3",
+     "tier": "low",
+     "aliases": [
+      "beta-3 tubulin",
+      "beta-III tubulin",
+      "Tuj1"
+     ]
     }
    ]
   },
@@ -12687,7 +13839,8 @@
       "bicinchoninic acid assay",
       "bicinchoninic acid",
       "BCA protein assay",
-      "Pierce BCA"
+      "Pierce BCA",
+      "bicinchoninic"
      ]
     },
     {
@@ -12713,7 +13866,9 @@
       "260 nm",
       "UV-vis spectroscopy",
       "absorbance",
-      "UV-vis spectrophotometer"
+      "UV-vis spectrophotometer",
+      "UV-Vis spectrophotometry",
+      "ultraviolet spectroscopy"
      ]
     },
     {
@@ -12744,7 +13899,9 @@
       "Folin-Ciocalteu",
       "Folin reagent",
       "DC assay",
-      "DC protein assay"
+      "DC protein assay",
+      "Bio-Rad DC",
+      "RC DC"
      ]
     },
     {
@@ -12775,7 +13932,8 @@
      "tier": "mid",
      "aliases": [
       "enzyme-linked immunosorbent assay",
-      "sandwich ELISA"
+      "sandwich ELISA",
+      "immunoassay"
      ]
     },
     {
@@ -12808,7 +13966,8 @@
       "fluorimeter",
       "fluorescence assay",
       "fluorometry",
-      "spectrofluorometer"
+      "spectrofluorometer",
+      "fluorescence"
      ]
     },
     {
@@ -12908,7 +14067,8 @@
      "aliases": [
       "660 nm assay",
       "660 nm protein assay",
-      "Pierce 660"
+      "Pierce 660",
+      "660 nm"
      ]
     },
     {
@@ -13169,8 +14329,7 @@
      "tier": "low",
      "aliases": [
       "Ponceau",
-      "Ponceau stain",
-      "amido black"
+      "Ponceau stain"
      ]
     },
     {
@@ -13226,8 +14385,7 @@
      "aliases": [
       "phosphate assay",
       "molybdate assay",
-      "total phosphorus",
-      "ICP-MS"
+      "total phosphorus"
      ]
     },
     {
@@ -13256,6 +14414,124 @@
       "weighing",
       "gravimetric",
       "microbalance"
+     ]
+    },
+    {
+     "answer": "Surface plasmon resonance",
+     "tier": "low",
+     "aliases": [
+      "SPR",
+      "Biacore"
+     ]
+    },
+    {
+     "answer": "AlphaLISA",
+     "tier": "low",
+     "aliases": [
+      "AlphaScreen"
+     ]
+    },
+    {
+     "answer": "HTRF",
+     "tier": "low",
+     "aliases": [
+      "homogeneous time-resolved fluorescence",
+      "TR-FRET"
+     ]
+    },
+    {
+     "answer": "Simple Western",
+     "tier": "low",
+     "aliases": [
+      "Wes",
+      "Jess",
+      "ProteinSimple"
+     ]
+    },
+    {
+     "answer": "Radioimmunoassay",
+     "tier": "low",
+     "aliases": [
+      "RIA"
+     ]
+    },
+    {
+     "answer": "Turbidity",
+     "tier": "low",
+     "aliases": [
+      "turbidimetry",
+      "turbidimetric assay"
+     ]
+    },
+    {
+     "answer": "Nephelometry",
+     "tier": "low",
+     "aliases": [
+      "nephelometer"
+     ]
+    },
+    {
+     "answer": "Scintillation counting",
+     "tier": "low",
+     "aliases": [
+      "scintillation counter",
+      "liquid scintillation"
+     ]
+    },
+    {
+     "answer": "EZQ",
+     "tier": "low",
+     "aliases": [
+      "EZQ protein quantitation"
+     ]
+    },
+    {
+     "answer": "KAPA library quantification",
+     "tier": "low",
+     "aliases": [
+      "KAPA library quant"
+     ]
+    },
+    {
+     "answer": "Stain-free gel",
+     "tier": "low",
+     "aliases": [
+      "stain free"
+     ]
+    },
+    {
+     "answer": "YOYO-1",
+     "tier": "low",
+     "aliases": [
+      "YOYO"
+     ]
+    },
+    {
+     "answer": "Propidium iodide",
+     "tier": "low",
+     "aliases": [
+      "PI"
+     ]
+    },
+    {
+     "answer": "Tryptophan fluorescence",
+     "tier": "low",
+     "aliases": [
+      "intrinsic fluorescence"
+     ]
+    },
+    {
+     "answer": "Amido black",
+     "tier": "low",
+     "aliases": [
+      "amido black assay"
+     ]
+    },
+    {
+     "answer": "ICP-MS",
+     "tier": "low",
+     "aliases": [
+      "inductively coupled plasma mass spectrometry"
      ]
     }
    ]
@@ -13291,7 +14567,9 @@
       "chain termination",
       "chain-termination sequencing",
       "dye terminator",
-      "dideoxy"
+      "dideoxy",
+      "BigDye",
+      "dye-terminator sequencing"
      ]
     },
     {
@@ -13313,7 +14591,10 @@
       "SMRT",
       "single-molecule real-time sequencing",
       "HiFi sequencing",
-      "HiFi"
+      "HiFi",
+      "single molecule real time",
+      "circular consensus",
+      "circular consensus sequencing"
      ]
     },
     {
@@ -13372,7 +14653,9 @@
       "high-throughput sequencing",
       "second-generation sequencing",
       "short-read sequencing",
-      "deep sequencing"
+      "deep sequencing",
+      "massively parallel",
+      "second generation"
      ]
     },
     {
@@ -13380,7 +14663,8 @@
      "tier": "mid",
      "aliases": [
       "third-generation sequencing",
-      "long read"
+      "long read",
+      "third generation"
      ]
     },
     {
@@ -13416,7 +14700,9 @@
      "tier": "mid",
      "aliases": [
       "PromethION 2 Solo",
-      "P2 Solo"
+      "P2 Solo",
+      "Promethion 2",
+      "P2"
      ]
     },
     {
@@ -13453,7 +14739,8 @@
       "ABI SOLiD",
       "SOLiD sequencing",
       "sequencing by ligation",
-      "5500xl"
+      "5500xl",
+      "SOLiD 5500"
      ]
     },
     {
@@ -13505,7 +14792,9 @@
       "ABI 3500",
       "SeqStudio",
       "ABI 3100",
-      "ABI 370"
+      "ABI 370",
+      "3500",
+      "ABI 3500xL"
      ]
     },
     {
@@ -13517,7 +14806,8 @@
      "tier": "mid",
      "aliases": [
       "Thermo Fisher Scientific",
-      "Life Technologies"
+      "Life Technologies",
+      "Thermo"
      ]
     },
     {
@@ -13543,7 +14833,8 @@
      "aliases": [
       "Sequel II",
       "Sequel IIe",
-      "PacBio Sequel"
+      "PacBio Sequel",
+      "PacBio Sequel II"
      ]
     },
     {
@@ -13625,7 +14916,8 @@
       "SBX",
       "Roche SBX",
       "Stratos Genomics",
-      "AXELIOS"
+      "AXELIOS",
+      "Stratos"
      ]
     },
     {
@@ -13647,7 +14939,8 @@
       "linked-read sequencing",
       "10x",
       "Chromium",
-      "linked reads"
+      "linked reads",
+      "linked-read"
      ]
     },
     {
@@ -13664,7 +14957,8 @@
      "aliases": [
       "whole exome sequencing",
       "WES",
-      "targeted sequencing"
+      "targeted sequencing",
+      "whole exome"
      ]
     },
     {
@@ -13763,7 +15057,8 @@
      "tier": "low",
      "aliases": [
       "BGI CycloneSEQ",
-      "CycloneSEQ-WT02"
+      "CycloneSEQ-WT02",
+      "cyclone"
      ]
     },
     {
@@ -13859,6 +15154,69 @@
       "Halcyon Molecular",
       "TEM sequencing"
      ]
+    },
+    {
+     "answer": "Amplicon sequencing",
+     "tier": "low",
+     "aliases": [
+      "amplicon"
+     ]
+    },
+    {
+     "answer": "Duplex sequencing",
+     "tier": "low"
+    },
+    {
+     "answer": "Clone-by-clone sequencing",
+     "tier": "low",
+     "aliases": [
+      "clone-by-clone",
+      "hierarchical shotgun sequencing"
+     ]
+    },
+    {
+     "answer": "ABI 377",
+     "tier": "low",
+     "aliases": [
+      "ABI PRISM 377"
+     ]
+    },
+    {
+     "answer": "ABI 3700",
+     "tier": "low"
+    },
+    {
+     "answer": "Genia Technologies",
+     "tier": "low",
+     "aliases": [
+      "Genia"
+     ]
+    },
+    {
+     "answer": "Plasmidsaurus",
+     "tier": "low"
+    },
+    {
+     "answer": "Azenta",
+     "tier": "low",
+     "aliases": [
+      "Genewiz"
+     ]
+    },
+    {
+     "answer": "Eurofins",
+     "tier": "low",
+     "aliases": [
+      "Eurofins Genomics"
+     ]
+    },
+    {
+     "answer": "Novogene",
+     "tier": "low"
+    },
+    {
+     "answer": "Macrogen",
+     "tier": "low"
     }
    ]
   },
@@ -14229,7 +15587,8 @@
       "Fe",
       "Fe3+",
       "iron chloride",
-      "ferric iron"
+      "ferric iron",
+      "rust"
      ]
     },
     {
@@ -14326,7 +15685,9 @@
       "FFPE tissue",
       "paraformaldehyde",
       "FFPE",
-      "fixative"
+      "fixative",
+      "paraffin",
+      "paraffin-embedded tissue"
      ]
     },
     {
@@ -14359,7 +15720,8 @@
      "answer": "Potassium chloride",
      "tier": "low",
      "aliases": [
-      "KCl"
+      "KCl",
+      "potassium"
      ]
     },
     {
@@ -14591,6 +15953,81 @@
     {
      "answer": "Actinomycin D",
      "tier": "off"
+    },
+    {
+     "answer": "Excess magnesium",
+     "tier": "low",
+     "aliases": [
+      "magnesium",
+      "too much magnesium",
+      "Mg2+"
+     ]
+    },
+    {
+     "answer": "Lithium chloride",
+     "tier": "low",
+     "aliases": [
+      "LiCl",
+      "lithium"
+     ]
+    },
+    {
+     "answer": "dUTP",
+     "tier": "low",
+     "aliases": [
+      "uracil",
+      "uracil in template"
+     ]
+    },
+    {
+     "answer": "Agarose",
+     "tier": "low",
+     "aliases": [
+      "gel slice"
+     ]
+    },
+    {
+     "answer": "Saliva",
+     "tier": "low",
+     "aliases": [
+      "spit"
+     ]
+    },
+    {
+     "answer": "Sputum",
+     "tier": "low",
+     "aliases": [
+      "mucus",
+      "phlegm"
+     ]
+    },
+    {
+     "answer": "Serum or plasma",
+     "tier": "low",
+     "aliases": [
+      "serum",
+      "plasma"
+     ]
+    },
+    {
+     "answer": "Algae",
+     "tier": "low",
+     "aliases": [
+      "seaweed",
+      "alginate"
+     ]
+    },
+    {
+     "answer": "Sodium hydroxide",
+     "tier": "low",
+     "aliases": [
+      "NaOH",
+      "base"
+     ]
+    },
+    {
+     "answer": "Formamide",
+     "tier": "low"
     }
    ]
   },
@@ -14637,7 +16074,13 @@
       "SDS gel electrophoresis",
       "denaturing PAGE electrophoresis",
       "denaturing PAGE gel electrophoresis",
-      "denaturing PAGE gel"
+      "denaturing PAGE gel",
+      "tris-glycine",
+      "tris-glycine SDS-PAGE",
+      "bis-tris",
+      "bis-tris PAGE",
+      "reducing",
+      "reducing SDS-PAGE"
      ]
     },
     {
@@ -14776,7 +16219,8 @@
       "bandshift gel",
       "gel retardation electrophoresis",
       "gel retardation gel electrophoresis",
-      "gel retardation gel"
+      "gel retardation gel",
+      "mobility shift"
      ]
     },
     {
@@ -14815,7 +16259,9 @@
       "urea gel electrophoresis",
       "denaturing urea PAGE electrophoresis",
       "denaturing urea PAGE gel electrophoresis",
-      "denaturing urea PAGE gel"
+      "denaturing urea PAGE gel",
+      "DNA sequencing gel",
+      "sequencing"
      ]
     },
     {
@@ -14843,7 +16289,8 @@
       "SCGE gel",
       "comet electrophoresis",
       "comet gel electrophoresis",
-      "comet gel"
+      "comet gel",
+      "single cell gel"
      ]
     },
     {
@@ -15138,7 +16585,8 @@
       "MECC gel",
       "micellar electrokinetic electrophoresis",
       "micellar electrokinetic gel electrophoresis",
-      "micellar electrokinetic gel"
+      "micellar electrokinetic gel",
+      "micellar"
      ]
     },
     {
@@ -15429,7 +16877,8 @@
       "QPNC-PAGE gel",
       "preparative native PAGE electrophoresis",
       "preparative native PAGE gel electrophoresis",
-      "preparative native PAGE gel"
+      "preparative native PAGE gel",
+      "QPNC"
      ]
     },
     {
@@ -15486,6 +16935,100 @@
       "CDGE electrophoresis",
       "CDGE gel electrophoresis",
       "CDGE gel"
+     ]
+    },
+    {
+     "answer": "Denaturing gel",
+     "tier": "low",
+     "aliases": [
+      "denaturing"
+     ]
+    },
+    {
+     "answer": "Non-reducing SDS-PAGE",
+     "tier": "low",
+     "aliases": [
+      "nonreducing"
+     ]
+    },
+    {
+     "answer": "Horizontal",
+     "tier": "low",
+     "aliases": [
+      "submarine",
+      "submarine gel"
+     ]
+    },
+    {
+     "answer": "Capillary zone",
+     "tier": "low"
+    },
+    {
+     "answer": "Zone electrophoresis",
+     "tier": "low",
+     "aliases": [
+      "zone"
+     ]
+    },
+    {
+     "answer": "Preparative",
+     "tier": "low",
+     "aliases": [
+      "prep gel",
+      "preparative gel"
+     ]
+    },
+    {
+     "answer": "Tube gel",
+     "tier": "low"
+    },
+    {
+     "answer": "High-voltage",
+     "tier": "low"
+    },
+    {
+     "answer": "Thin-layer",
+     "tier": "low"
+    },
+    {
+     "answer": "Glyoxal agarose gel",
+     "tier": "low",
+     "aliases": [
+      "glyoxal"
+     ]
+    },
+    {
+     "answer": "Fluorophore-assisted carbohydrate electrophoresis",
+     "tier": "low",
+     "aliases": [
+      "FACE",
+      "fluorophore-assisted carbohydrate"
+     ]
+    },
+    {
+     "answer": "Capillary array",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipoprotein electrophoresis",
+     "tier": "low",
+     "aliases": [
+      "lipoprotein"
+     ]
+    },
+    {
+     "answer": "OFFGEL",
+     "tier": "low",
+     "aliases": [
+      "offgel electrophoresis"
+     ]
+    },
+    {
+     "answer": "Heteroduplex analysis",
+     "tier": "low",
+     "aliases": [
+      "heteroduplex",
+      "heteroduplex mobility assay"
      ]
     }
    ]
@@ -16375,6 +17918,14 @@
      "aliases": [
       "Sfc1"
      ]
+    },
+    {
+     "answer": "MspJI",
+     "tier": "low"
+    },
+    {
+     "answer": "SgeI",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -17823,7 +19374,9 @@
      "aliases": [
       "sodium chloride",
       "NaCl",
-      "osmotic shock"
+      "osmotic shock",
+      "osmotic stress",
+      "osmolarity"
      ]
     },
     {
@@ -17856,6 +19409,95 @@
       "vitamin B12",
       "coenzyme B12"
      ]
+    },
+    {
+     "answer": "Ultraviolet light",
+     "tier": "low",
+     "aliases": [
+      "UV"
+     ]
+    },
+    {
+     "answer": "Hydrogen peroxide",
+     "tier": "low",
+     "aliases": [
+      "H2O2",
+      "peroxide"
+     ]
+    },
+    {
+     "answer": "Iron",
+     "tier": "low",
+     "aliases": [
+      "iron starvation"
+     ]
+    },
+    {
+     "answer": "Mercury",
+     "tier": "low",
+     "aliases": [
+      "mercuric chloride"
+     ]
+    },
+    {
+     "answer": "Arsenic",
+     "tier": "low",
+     "aliases": [
+      "arsenite",
+      "arsenate"
+     ]
+    },
+    {
+     "answer": "Acid or low pH",
+     "tier": "low",
+     "aliases": [
+      "pH",
+      "acid",
+      "low pH",
+      "acidic pH"
+     ]
+    },
+    {
+     "answer": "Ionizing radiation",
+     "tier": "low",
+     "aliases": [
+      "radiation",
+      "x-rays",
+      "x-ray"
+     ]
+    },
+    {
+     "answer": "Electricity",
+     "tier": "low",
+     "aliases": [
+      "electric current",
+      "electrical stimulation"
+     ]
+    },
+    {
+     "answer": "Nitrogen starvation",
+     "tier": "low",
+     "aliases": [
+      "nitrogen",
+      "ammonium",
+      "nitrogen limitation"
+     ]
+    },
+    {
+     "answer": "Maltose",
+     "tier": "low"
+    },
+    {
+     "answer": "Lactate",
+     "tier": "low"
+    },
+    {
+     "answer": "Camphor",
+     "tier": "low"
+    },
+    {
+     "answer": "Guanine",
+     "tier": "low"
     }
    ]
   },
@@ -17884,7 +19526,9 @@
       "amp",
       "blaTEM-1",
       "TEM-1",
-      "carbenicillin resistance"
+      "carbenicillin resistance",
+      "ampicillin",
+      "carbenicillin"
      ]
     },
     {
@@ -17906,7 +19550,11 @@
       "NeoR/KanR",
       "aminoglycoside phosphotransferase",
       "aph",
-      "nptI"
+      "nptI",
+      "kanamycin",
+      "neomycin",
+      "G418",
+      "geneticin"
      ]
     },
     {
@@ -18006,7 +19654,8 @@
       "Tn10",
       "TcR",
       "tet",
-      "tetA(C)"
+      "tetA(C)",
+      "tetracycline"
      ]
     },
     {
@@ -18073,12 +19722,7 @@
      "aliases": [
       "aadA",
       "SpecR",
-      "SmR",
-      "streptomycin resistance",
-      "spectinomycin",
-      "StrepR",
-      "rpsL wild type",
-      "strA"
+      "spectinomycin"
      ]
     },
     {
@@ -18108,7 +19752,9 @@
       "luc",
       "firefly luciferase",
       "Fluc",
-      "NanoLuc"
+      "NanoLuc",
+      "iLux",
+      "lux"
      ]
     },
     {
@@ -18199,7 +19845,10 @@
       "NrsR",
       "ClonNAT resistance",
       "nourseothricin acetyltransferase",
-      "sat"
+      "sat",
+      "nourseothricin",
+      "clonNAT",
+      "NTC"
      ]
     },
     {
@@ -18262,7 +19911,8 @@
      "answer": "rpsL",
      "tier": "low",
      "aliases": [
-      "ribosomal protein S12"
+      "ribosomal protein S12",
+      "rpsL wild type"
      ]
     },
     {
@@ -18514,6 +20164,108 @@
      "aliases": [
       "mercury resistance"
      ]
+    },
+    {
+     "answer": "Alkaline phosphatase",
+     "tier": "low",
+     "aliases": [
+      "SEAP",
+      "phoA",
+      "PLAP"
+     ]
+    },
+    {
+     "answer": "xylE",
+     "tier": "low",
+     "aliases": [
+      "catechol 2,3-dioxygenase"
+     ]
+    },
+    {
+     "answer": "fabI",
+     "tier": "low",
+     "aliases": [
+      "triclosan resistance",
+      "mutant fabI"
+     ]
+    },
+    {
+     "answer": "Apramycin resistance",
+     "tier": "low",
+     "aliases": [
+      "apramycin",
+      "aac(3)IV",
+      "apmR"
+     ]
+    },
+    {
+     "answer": "Thiostrepton resistance",
+     "tier": "low",
+     "aliases": [
+      "thiostrepton",
+      "tsr"
+     ]
+    },
+    {
+     "answer": "upp",
+     "tier": "low"
+    },
+    {
+     "answer": "argB",
+     "tier": "low"
+    },
+    {
+     "answer": "URA5",
+     "tier": "low"
+    },
+    {
+     "answer": "FUR1",
+     "tier": "low"
+    },
+    {
+     "answer": "SUP4",
+     "tier": "low",
+     "aliases": [
+      "SUP4-o"
+     ]
+    },
+    {
+     "answer": "crtI",
+     "tier": "low",
+     "aliases": [
+      "carotenoid genes",
+      "crtE"
+     ]
+    },
+    {
+     "answer": "vioA",
+     "tier": "low",
+     "aliases": [
+      "violacein"
+     ]
+    },
+    {
+     "answer": "CD19",
+     "tier": "low",
+     "aliases": [
+      "truncated CD19",
+      "tCD19"
+     ]
+    },
+    {
+     "answer": "ebony",
+     "tier": "low"
+    },
+    {
+     "answer": "Streptomycin resistance",
+     "tier": "mid",
+     "aliases": [
+      "strA",
+      "StrepR",
+      "SmR",
+      "streptomycin",
+      "strB"
+     ]
     }
    ]
   },
@@ -18537,7 +20289,8 @@
       "loop-mediated isothermal amplification",
       "RT-LAMP",
       "reverse transcription LAMP",
-      "isothermal amplification"
+      "isothermal amplification",
+      "loop mediated"
      ]
     },
     {
@@ -18568,7 +20321,10 @@
       "T7 in vitro transcription",
       "aRNA amplification",
       "Eberwine method",
-      "antisense RNA amplification"
+      "antisense RNA amplification",
+      "eberwine",
+      "aRNA",
+      "linear amplification"
      ]
     },
     {
@@ -18591,7 +20347,12 @@
       "grow it in E. coli",
       "transform E. coli",
       "bacterial culture",
-      "molecular cloning"
+      "molecular cloning",
+      "bacteria",
+      "cloning in E. coli",
+      "miniprep",
+      "plasmid prep",
+      "culture"
      ]
     },
     {
@@ -18715,7 +20476,8 @@
      "tier": "low",
      "aliases": [
       "single primer isothermal amplification",
-      "Ribo-SPIA"
+      "Ribo-SPIA",
+      "single primer isothermal"
      ]
     },
     {
@@ -18810,7 +20572,8 @@
      "aliases": [
       "hyperbranched rolling circle amplification",
       "ramification amplification",
-      "RAM"
+      "RAM",
+      "ramification"
      ]
     },
     {
@@ -18856,6 +20619,29 @@
      "aliases": [
       "Q beta replicase amplification"
      ]
+    },
+    {
+     "answer": "Immuno-RCA",
+     "tier": "low"
+    },
+    {
+     "answer": "clampFISH",
+     "tier": "low"
+    },
+    {
+     "answer": "Entropy-driven catalysis",
+     "tier": "low",
+     "aliases": [
+      "entropy driven",
+      "entropy-driven amplification"
+     ]
+    },
+    {
+     "answer": "DNAzyme cascade",
+     "tier": "low",
+     "aliases": [
+      "DNAzyme amplification"
+     ]
     }
    ]
   },
@@ -18899,7 +20685,11 @@
       "Q5 Hot Start",
       "Q5U",
       "Q5 polymerase",
-      "Q5 DNA polymerase"
+      "Q5 DNA polymerase",
+      "ultra II Q5",
+      "NEBNext Ultra II Q5",
+      "Ultra II",
+      "NEBNext"
      ]
     },
     {
@@ -18930,7 +20720,8 @@
      "tier": "high",
      "aliases": [
       "Platinum",
-      "Platinum II Taq"
+      "Platinum II Taq",
+      "Platinum II"
      ]
     },
     {
@@ -18983,7 +20774,8 @@
      "aliases": [
       "PrimeSTAR GXL",
       "PrimeSTAR Max",
-      "PrimeSTAR HS"
+      "PrimeSTAR HS",
+      "GXL"
      ]
     },
     {
@@ -19064,9 +20856,7 @@
      "tier": "mid",
      "aliases": [
       "Expand",
-      "Expand Long Template",
-      "FastStart Taq",
-      "FastStart"
+      "Expand Long Template"
      ]
     },
     {
@@ -19081,7 +20871,8 @@
      "answer": "LA Taq",
      "tier": "mid",
      "aliases": [
-      "TaKaRa LA Taq"
+      "TaKaRa LA Taq",
+      "TaKaRa LA"
      ]
     },
     {
@@ -19095,7 +20886,8 @@
      "answer": "Phire",
      "tier": "low",
      "aliases": [
-      "Phire Hot Start II"
+      "Phire Hot Start II",
+      "phire hot start"
      ]
     },
     {
@@ -19301,7 +21093,8 @@
      "answer": "Hot Start Taq",
      "tier": "low",
      "aliases": [
-      "hot start polymerase"
+      "hot start polymerase",
+      "hotstart"
      ]
     },
     {
@@ -19522,6 +21315,66 @@
       "OmniAmp",
       "PyroScript"
      ]
+    },
+    {
+     "answer": "SsoFast",
+     "tier": "low",
+     "aliases": [
+      "SsoAdvanced"
+     ]
+    },
+    {
+     "answer": "SapphireAmp",
+     "tier": "low"
+    },
+    {
+     "answer": "Pyrobest",
+     "tier": "low"
+    },
+    {
+     "answer": "KAPA Robust",
+     "tier": "low",
+     "aliases": [
+      "KAPA2G Fast"
+     ]
+    },
+    {
+     "answer": "Bsm",
+     "tier": "low"
+    },
+    {
+     "answer": "OmniTaq",
+     "tier": "low"
+    },
+    {
+     "answer": "Rapid Taq",
+     "tier": "low",
+     "aliases": [
+      "2x Rapid Taq",
+      "Vazyme Rapid Taq"
+     ]
+    },
+    {
+     "answer": "Luna",
+     "tier": "low",
+     "aliases": [
+      "Luna qPCR"
+     ]
+    },
+    {
+     "answer": "PowerUp",
+     "tier": "low",
+     "aliases": [
+      "PowerUp SYBR",
+      "Dual-Lock Taq"
+     ]
+    },
+    {
+     "answer": "FastStart Taq",
+     "tier": "low",
+     "aliases": [
+      "FastStart"
+     ]
     }
    ]
   },
@@ -19548,7 +21401,8 @@
       "RNA sequencing",
       "bulk RNA sequencing",
       "mRNA sequencing",
-      "total RNA sequencing"
+      "total RNA sequencing",
+      "RNA"
      ]
     },
     {
@@ -19556,7 +21410,8 @@
      "tier": "well",
      "aliases": [
       "chromatin immunoprecipitation sequencing",
-      "ChIP sequencing"
+      "ChIP sequencing",
+      "ChIP"
      ]
     },
     {
@@ -19565,14 +21420,16 @@
      "aliases": [
       "single-cell RNA-seq",
       "scRNA sequencing",
-      "single-cell RNA sequencing"
+      "single-cell RNA sequencing",
+      "scRNA"
      ]
     },
     {
      "answer": "ATAC-seq",
      "tier": "high",
      "aliases": [
-      "ATAC sequencing"
+      "ATAC sequencing",
+      "ATAC"
      ]
     },
     {
@@ -19580,7 +21437,8 @@
      "tier": "high",
      "aliases": [
       "ribosome profiling",
-      "Ribo sequencing"
+      "Ribo sequencing",
+      "Ribo"
      ]
     },
     {
@@ -19588,7 +21446,8 @@
      "tier": "high",
      "aliases": [
       "HITS-CLIP",
-      "CLIP sequencing"
+      "CLIP sequencing",
+      "CLIP"
      ]
     },
     {
@@ -19599,28 +21458,32 @@
       "sNuc-seq",
       "snRNA sequencing",
       "single-nucleus RNA sequencing",
-      "sNuc sequencing"
+      "sNuc sequencing",
+      "snRNA"
      ]
     },
     {
      "answer": "Perturb-seq",
      "tier": "high",
      "aliases": [
-      "Perturb sequencing"
+      "Perturb sequencing",
+      "Perturb"
      ]
     },
     {
      "answer": "Drop-seq",
      "tier": "high",
      "aliases": [
-      "Drop sequencing"
+      "Drop sequencing",
+      "Drop"
      ]
     },
     {
      "answer": "CITE-seq",
      "tier": "high",
      "aliases": [
-      "CITE sequencing"
+      "CITE sequencing",
+      "CITE"
      ]
     },
     {
@@ -19631,21 +21494,24 @@
       "snATAC-seq",
       "scATAC sequencing",
       "single-cell ATAC sequencing",
-      "snATAC sequencing"
+      "snATAC sequencing",
+      "scATAC"
      ]
     },
     {
      "answer": "DNase-seq",
      "tier": "mid",
      "aliases": [
-      "DNase sequencing"
+      "DNase sequencing",
+      "DNase"
      ]
     },
     {
      "answer": "MNase-seq",
      "tier": "mid",
      "aliases": [
-      "MNase sequencing"
+      "MNase sequencing",
+      "MNase"
      ]
     },
     {
@@ -19669,28 +21535,32 @@
       "Smart-seq3",
       "Smart-seq v4",
       "Smart-seq3xpress",
-      "Smart sequencing"
+      "Smart sequencing",
+      "Smart"
      ]
     },
     {
      "answer": "PRO-seq",
      "tier": "mid",
      "aliases": [
-      "PRO sequencing"
+      "PRO sequencing",
+      "PRO"
      ]
     },
     {
      "answer": "GRO-seq",
      "tier": "mid",
      "aliases": [
-      "GRO sequencing"
+      "GRO sequencing",
+      "GRO"
      ]
     },
     {
      "answer": "RIP-seq",
      "tier": "mid",
      "aliases": [
-      "RIP sequencing"
+      "RIP sequencing",
+      "RIP"
      ]
     },
     {
@@ -19699,7 +21569,8 @@
      "aliases": [
       "sRNA-seq",
       "Small RNA sequencing",
-      "sRNA sequencing"
+      "sRNA sequencing",
+      "Small RNA"
      ]
     },
     {
@@ -19710,7 +21581,8 @@
       "miR-seq",
       "miRNA sequencing",
       "microRNA sequencing",
-      "miR sequencing"
+      "miR sequencing",
+      "miRNA"
      ]
     },
     {
@@ -19719,7 +21591,8 @@
      "aliases": [
       "scTCR-seq",
       "TCR sequencing",
-      "scTCR sequencing"
+      "scTCR sequencing",
+      "TCR"
      ]
     },
     {
@@ -19728,14 +21601,16 @@
      "aliases": [
       "Ig-seq",
       "BCR sequencing",
-      "Ig sequencing"
+      "Ig sequencing",
+      "BCR"
      ]
     },
     {
      "answer": "SHAPE-seq",
      "tier": "mid",
      "aliases": [
-      "SHAPE sequencing"
+      "SHAPE sequencing",
+      "SHAPE"
      ]
     },
     {
@@ -19743,7 +21618,8 @@
      "tier": "mid",
      "aliases": [
       "Slide-seqV2",
-      "Slide sequencing"
+      "Slide sequencing",
+      "Slide"
      ]
     },
     {
@@ -19752,84 +21628,96 @@
      "aliases": [
       "m6A-seq",
       "MeRIP sequencing",
-      "m6A sequencing"
+      "m6A sequencing",
+      "MeRIP"
      ]
     },
     {
      "answer": "CROP-seq",
      "tier": "mid",
      "aliases": [
-      "CROP sequencing"
+      "CROP sequencing",
+      "CROP"
      ]
     },
     {
      "answer": "GUIDE-seq",
      "tier": "mid",
      "aliases": [
-      "GUIDE sequencing"
+      "GUIDE sequencing",
+      "GUIDE"
      ]
     },
     {
      "answer": "CUT&Tag-seq",
      "tier": "mid",
      "aliases": [
-      "CUT&Tag sequencing"
+      "CUT&Tag sequencing",
+      "CUT&Tag"
      ]
     },
     {
      "answer": "CUT&RUN-seq",
      "tier": "mid",
      "aliases": [
-      "CUT&RUN sequencing"
+      "CUT&RUN sequencing",
+      "CUT&RUN"
      ]
     },
     {
      "answer": "Patch-seq",
      "tier": "mid",
      "aliases": [
-      "Patch sequencing"
+      "Patch sequencing",
+      "Patch"
      ]
     },
     {
      "answer": "PAR-CLIP-seq",
      "tier": "mid",
      "aliases": [
-      "PAR-CLIP sequencing"
+      "PAR-CLIP sequencing",
+      "PAR-CLIP"
      ]
     },
     {
      "answer": "iCLIP-seq",
      "tier": "mid",
      "aliases": [
-      "iCLIP sequencing"
+      "iCLIP sequencing",
+      "iCLIP"
      ]
     },
     {
      "answer": "eCLIP-seq",
      "tier": "mid",
      "aliases": [
-      "eCLIP sequencing"
+      "eCLIP sequencing",
+      "eCLIP"
      ]
     },
     {
      "answer": "DMS-seq",
      "tier": "mid",
      "aliases": [
-      "DMS sequencing"
+      "DMS sequencing",
+      "DMS"
      ]
     },
     {
      "answer": "STARR-seq",
      "tier": "mid",
      "aliases": [
-      "STARR sequencing"
+      "STARR sequencing",
+      "STARR"
      ]
     },
     {
      "answer": "SLAM-seq",
      "tier": "mid",
      "aliases": [
-      "SLAM sequencing"
+      "SLAM sequencing",
+      "SLAM"
      ]
     },
     {
@@ -19847,7 +21735,8 @@
      "aliases": [
       "WES-seq",
       "Exome sequencing",
-      "WES sequencing"
+      "WES sequencing",
+      "Exome"
      ]
     },
     {
@@ -19856,28 +21745,32 @@
      "aliases": [
       "WGS-seq",
       "DNA sequencing",
-      "WGS sequencing"
+      "WGS sequencing",
+      "DNA"
      ]
     },
     {
      "answer": "CAGE-seq",
      "tier": "mid",
      "aliases": [
-      "CAGE sequencing"
+      "CAGE sequencing",
+      "CAGE"
      ]
     },
     {
      "answer": "Hi-C-seq",
      "tier": "mid",
      "aliases": [
-      "Hi-C sequencing"
+      "Hi-C sequencing",
+      "Hi-C"
      ]
     },
     {
      "answer": "Spatial RNA-seq",
      "tier": "mid",
      "aliases": [
-      "Spatial RNA sequencing"
+      "Spatial RNA sequencing",
+      "Spatial RNA"
      ]
     },
     {
@@ -19886,7 +21779,8 @@
      "aliases": [
       "full-length RNA-seq",
       "Long-read RNA sequencing",
-      "full-length RNA sequencing"
+      "full-length RNA sequencing",
+      "Long-read RNA"
      ]
     },
     {
@@ -19897,14 +21791,16 @@
       "dRNA-seq",
       "Direct RNA sequencing",
       "nanopore RNA sequencing",
-      "dRNA sequencing"
+      "dRNA sequencing",
+      "Direct RNA"
      ]
     },
     {
      "answer": "Amplicon-seq",
      "tier": "mid",
      "aliases": [
-      "Amplicon sequencing"
+      "Amplicon sequencing",
+      "Amplicon"
      ]
     },
     {
@@ -19913,77 +21809,88 @@
      "aliases": [
       "16S rRNA-seq",
       "16S sequencing",
-      "16S rRNA sequencing"
+      "16S rRNA sequencing",
+      "16S"
      ]
     },
     {
      "answer": "RAD-seq",
      "tier": "low",
      "aliases": [
-      "RAD sequencing"
+      "RAD sequencing",
+      "RAD"
      ]
     },
     {
      "answer": "ddRAD-seq",
      "tier": "low",
      "aliases": [
-      "ddRAD sequencing"
+      "ddRAD sequencing",
+      "ddRAD"
      ]
     },
     {
      "answer": "MeDIP-seq",
      "tier": "low",
      "aliases": [
-      "MeDIP sequencing"
+      "MeDIP sequencing",
+      "MeDIP"
      ]
     },
     {
      "answer": "hMeDIP-seq",
      "tier": "low",
      "aliases": [
-      "hMeDIP sequencing"
+      "hMeDIP sequencing",
+      "hMeDIP"
      ]
     },
     {
      "answer": "MBD-seq",
      "tier": "low",
      "aliases": [
-      "MBD sequencing"
+      "MBD sequencing",
+      "MBD"
      ]
     },
     {
      "answer": "RRBS-seq",
      "tier": "low",
      "aliases": [
-      "RRBS sequencing"
+      "RRBS sequencing",
+      "RRBS"
      ]
     },
     {
      "answer": "FAIRE-seq",
      "tier": "low",
      "aliases": [
-      "FAIRE sequencing"
+      "FAIRE sequencing",
+      "FAIRE"
      ]
     },
     {
      "answer": "NET-seq",
      "tier": "low",
      "aliases": [
-      "NET sequencing"
+      "NET sequencing",
+      "NET"
      ]
     },
     {
      "answer": "mNET-seq",
      "tier": "low",
      "aliases": [
-      "mNET sequencing"
+      "mNET sequencing",
+      "mNET"
      ]
     },
     {
      "answer": "ChRO-seq",
      "tier": "low",
      "aliases": [
-      "ChRO sequencing"
+      "ChRO sequencing",
+      "ChRO"
      ]
     },
     {
@@ -19997,21 +21904,24 @@
      "answer": "TTchem-seq",
      "tier": "low",
      "aliases": [
-      "TTchem sequencing"
+      "TTchem sequencing",
+      "TTchem"
      ]
     },
     {
      "answer": "TimeLapse-seq",
      "tier": "low",
      "aliases": [
-      "TimeLapse sequencing"
+      "TimeLapse sequencing",
+      "TimeLapse"
      ]
     },
     {
      "answer": "TUC-seq",
      "tier": "low",
      "aliases": [
-      "TUC sequencing"
+      "TUC sequencing",
+      "TUC"
      ]
     },
     {
@@ -20025,63 +21935,72 @@
      "answer": "EdU-seq",
      "tier": "low",
      "aliases": [
-      "EdU sequencing"
+      "EdU sequencing",
+      "EdU"
      ]
     },
     {
      "answer": "BruDRB-seq",
      "tier": "low",
      "aliases": [
-      "BruDRB sequencing"
+      "BruDRB sequencing",
+      "BruDRB"
      ]
     },
     {
      "answer": "Bru-seq",
      "tier": "low",
      "aliases": [
-      "Bru sequencing"
+      "Bru sequencing",
+      "Bru"
      ]
     },
     {
      "answer": "BruChase-seq",
      "tier": "low",
      "aliases": [
-      "BruChase sequencing"
+      "BruChase sequencing",
+      "BruChase"
      ]
     },
     {
      "answer": "BruUV-seq",
      "tier": "low",
      "aliases": [
-      "BruUV sequencing"
+      "BruUV sequencing",
+      "BruUV"
      ]
     },
     {
      "answer": "BRIC-seq",
      "tier": "low",
      "aliases": [
-      "BRIC sequencing"
+      "BRIC sequencing",
+      "BRIC"
      ]
     },
     {
      "answer": "DART-seq",
      "tier": "low",
      "aliases": [
-      "DART sequencing"
+      "DART sequencing",
+      "DART"
      ]
     },
     {
      "answer": "Degradome-seq",
      "tier": "low",
      "aliases": [
-      "Degradome sequencing"
+      "Degradome sequencing",
+      "Degradome"
      ]
     },
     {
      "answer": "PARE-seq",
      "tier": "low",
      "aliases": [
-      "PARE sequencing"
+      "PARE sequencing",
+      "PARE"
      ]
     },
     {
@@ -20089,7 +22008,8 @@
      "tier": "low",
      "aliases": [
       "CEL-seq2",
-      "CEL sequencing"
+      "CEL sequencing",
+      "CEL"
      ]
     },
     {
@@ -20097,7 +22017,8 @@
      "tier": "low",
      "aliases": [
       "MARS-seq2.0",
-      "MARS sequencing"
+      "MARS sequencing",
+      "MARS"
      ]
     },
     {
@@ -20105,7 +22026,8 @@
      "tier": "low",
      "aliases": [
       "STRT-seq-2i",
-      "STRT sequencing"
+      "STRT sequencing",
+      "STRT"
      ]
     },
     {
@@ -20113,14 +22035,16 @@
      "tier": "low",
      "aliases": [
       "Quartz-seq2",
-      "Quartz sequencing"
+      "Quartz sequencing",
+      "Quartz"
      ]
     },
     {
      "answer": "SPLiT-seq",
      "tier": "low",
      "aliases": [
-      "SPLiT sequencing"
+      "SPLiT sequencing",
+      "SPLiT"
      ]
     },
     {
@@ -20128,14 +22052,16 @@
      "tier": "low",
      "aliases": [
       "sci-RNA-seq3",
-      "sci-RNA sequencing"
+      "sci-RNA sequencing",
+      "sci-RNA"
      ]
     },
     {
      "answer": "DroNc-seq",
      "tier": "low",
      "aliases": [
-      "DroNc sequencing"
+      "DroNc sequencing",
+      "DroNc"
      ]
     },
     {
@@ -20144,35 +22070,40 @@
      "aliases": [
       "mcSCRB-seq",
       "SCRB sequencing",
-      "mcSCRB sequencing"
+      "mcSCRB sequencing",
+      "SCRB"
      ]
     },
     {
      "answer": "prime-seq",
      "tier": "low",
      "aliases": [
-      "prime sequencing"
+      "prime sequencing",
+      "prime"
      ]
     },
     {
      "answer": "VASA-seq",
      "tier": "low",
      "aliases": [
-      "VASA sequencing"
+      "VASA sequencing",
+      "VASA"
      ]
     },
     {
      "answer": "MATQ-seq",
      "tier": "low",
      "aliases": [
-      "MATQ sequencing"
+      "MATQ sequencing",
+      "MATQ"
      ]
     },
     {
      "answer": "SUPeR-seq",
      "tier": "low",
      "aliases": [
-      "SUPeR sequencing"
+      "SUPeR sequencing",
+      "SUPeR"
      ]
     },
     {
@@ -20186,35 +22117,40 @@
      "answer": "G&T-seq",
      "tier": "low",
      "aliases": [
-      "G&T sequencing"
+      "G&T sequencing",
+      "G&T"
      ]
     },
     {
      "answer": "FLASH-seq",
      "tier": "low",
      "aliases": [
-      "FLASH sequencing"
+      "FLASH sequencing",
+      "FLASH"
      ]
     },
     {
      "answer": "scM&T-seq",
      "tier": "low",
      "aliases": [
-      "scM&T sequencing"
+      "scM&T sequencing",
+      "scM&T"
      ]
     },
     {
      "answer": "scNMT-seq",
      "tier": "low",
      "aliases": [
-      "scNMT sequencing"
+      "scNMT sequencing",
+      "scNMT"
      ]
     },
     {
      "answer": "scBS-seq",
      "tier": "low",
      "aliases": [
-      "scBS sequencing"
+      "scBS sequencing",
+      "scBS"
      ]
     },
     {
@@ -20222,7 +22158,8 @@
      "tier": "low",
      "aliases": [
       "snmC-seq2",
-      "snmC sequencing"
+      "snmC sequencing",
+      "snmC"
      ]
     },
     {
@@ -20230,203 +22167,232 @@
      "tier": "low",
      "aliases": [
       "SNARE-seq2",
-      "SNARE sequencing"
+      "SNARE sequencing",
+      "SNARE"
      ]
     },
     {
      "answer": "SHARE-seq",
      "tier": "low",
      "aliases": [
-      "SHARE sequencing"
+      "SHARE sequencing",
+      "SHARE"
      ]
     },
     {
      "answer": "Paired-seq",
      "tier": "low",
      "aliases": [
-      "Paired sequencing"
+      "Paired sequencing",
+      "Paired"
      ]
     },
     {
      "answer": "REAP-seq",
      "tier": "low",
      "aliases": [
-      "REAP sequencing"
+      "REAP sequencing",
+      "REAP"
      ]
     },
     {
      "answer": "ECCITE-seq",
      "tier": "low",
      "aliases": [
-      "ECCITE sequencing"
+      "ECCITE sequencing",
+      "ECCITE"
      ]
     },
     {
      "answer": "TEA-seq",
      "tier": "low",
      "aliases": [
-      "TEA sequencing"
+      "TEA sequencing",
+      "TEA"
      ]
     },
     {
      "answer": "DOGMA-seq",
      "tier": "low",
      "aliases": [
-      "DOGMA sequencing"
+      "DOGMA sequencing",
+      "DOGMA"
      ]
     },
     {
      "answer": "ASAP-seq",
      "tier": "low",
      "aliases": [
-      "ASAP sequencing"
+      "ASAP sequencing",
+      "ASAP"
      ]
     },
     {
      "answer": "MULTI-seq",
      "tier": "low",
      "aliases": [
-      "MULTI sequencing"
+      "MULTI sequencing",
+      "MULTI"
      ]
     },
     {
      "answer": "CRISP-seq",
      "tier": "low",
      "aliases": [
-      "CRISP sequencing"
+      "CRISP sequencing",
+      "CRISP"
      ]
     },
     {
      "answer": "TARGET-seq",
      "tier": "low",
      "aliases": [
-      "TARGET sequencing"
+      "TARGET sequencing",
+      "TARGET"
      ]
     },
     {
      "answer": "TAP-seq",
      "tier": "low",
      "aliases": [
-      "TAP sequencing"
+      "TAP sequencing",
+      "TAP"
      ]
     },
     {
      "answer": "LIBRA-seq",
      "tier": "low",
      "aliases": [
-      "LIBRA sequencing"
+      "LIBRA sequencing",
+      "LIBRA"
      ]
     },
     {
      "answer": "Geo-seq",
      "tier": "low",
      "aliases": [
-      "Geo sequencing"
+      "Geo sequencing",
+      "Geo"
      ]
     },
     {
      "answer": "DBiT-seq",
      "tier": "low",
      "aliases": [
-      "DBiT sequencing"
+      "DBiT sequencing",
+      "DBiT"
      ]
     },
     {
      "answer": "Stereo-seq",
      "tier": "low",
      "aliases": [
-      "Stereo sequencing"
+      "Stereo sequencing",
+      "Stereo"
      ]
     },
     {
      "answer": "Tomo-seq",
      "tier": "low",
      "aliases": [
-      "Tomo sequencing"
+      "Tomo sequencing",
+      "Tomo"
      ]
     },
     {
      "answer": "Pixel-seq",
      "tier": "low",
      "aliases": [
-      "Pixel sequencing"
+      "Pixel sequencing",
+      "Pixel"
      ]
     },
     {
      "answer": "BLISS-seq",
      "tier": "low",
      "aliases": [
-      "BLISS sequencing"
+      "BLISS sequencing",
+      "BLISS"
      ]
     },
     {
      "answer": "END-seq",
      "tier": "low",
      "aliases": [
-      "END sequencing"
+      "END sequencing",
+      "END"
      ]
     },
     {
      "answer": "BLESS-seq",
      "tier": "low",
      "aliases": [
-      "BLESS sequencing"
+      "BLESS sequencing",
+      "BLESS"
      ]
     },
     {
      "answer": "BREAK-seq",
      "tier": "low",
      "aliases": [
-      "BREAK sequencing"
+      "BREAK sequencing",
+      "BREAK"
      ]
     },
     {
      "answer": "DISCOVER-seq",
      "tier": "low",
      "aliases": [
-      "DISCOVER sequencing"
+      "DISCOVER sequencing",
+      "DISCOVER"
      ]
     },
     {
      "answer": "CIRCLE-seq",
      "tier": "low",
      "aliases": [
-      "CIRCLE sequencing"
+      "CIRCLE sequencing",
+      "CIRCLE"
      ]
     },
     {
      "answer": "CHANGE-seq",
      "tier": "low",
      "aliases": [
-      "CHANGE sequencing"
+      "CHANGE sequencing",
+      "CHANGE"
      ]
     },
     {
      "answer": "SITE-seq",
      "tier": "low",
      "aliases": [
-      "SITE sequencing"
+      "SITE sequencing",
+      "SITE"
      ]
     },
     {
      "answer": "Digenome-seq",
      "tier": "low",
      "aliases": [
-      "Digenome sequencing"
+      "Digenome sequencing",
+      "Digenome"
      ]
     },
     {
      "answer": "DRIP-seq",
      "tier": "low",
      "aliases": [
-      "DRIP sequencing"
+      "DRIP sequencing",
+      "DRIP"
      ]
     },
     {
      "answer": "DRIPc-seq",
      "tier": "low",
      "aliases": [
-      "DRIPc sequencing"
+      "DRIPc sequencing",
+      "DRIPc"
      ]
     },
     {
@@ -20442,21 +22408,24 @@
      "answer": "Repli-seq",
      "tier": "low",
      "aliases": [
-      "Repli sequencing"
+      "Repli sequencing",
+      "Repli"
      ]
     },
     {
      "answer": "SNS-seq",
      "tier": "low",
      "aliases": [
-      "SNS sequencing"
+      "SNS sequencing",
+      "SNS"
      ]
     },
     {
      "answer": "Ini-seq",
      "tier": "low",
      "aliases": [
-      "Ini sequencing"
+      "Ini sequencing",
+      "Ini"
      ]
     },
     {
@@ -20465,21 +22434,24 @@
      "aliases": [
       "scNOMe-seq",
       "NOMe sequencing",
-      "scNOMe sequencing"
+      "scNOMe sequencing",
+      "NOMe"
      ]
     },
     {
      "answer": "oxBS-seq",
      "tier": "low",
      "aliases": [
-      "oxBS sequencing"
+      "oxBS sequencing",
+      "oxBS"
      ]
     },
     {
      "answer": "TAB-seq",
      "tier": "low",
      "aliases": [
-      "TAB sequencing"
+      "TAB sequencing",
+      "TAB"
      ]
     },
     {
@@ -20495,14 +22467,16 @@
      "answer": "TAPS-seq",
      "tier": "low",
      "aliases": [
-      "TAPS sequencing"
+      "TAPS sequencing",
+      "TAPS"
      ]
     },
     {
      "answer": "ACE-seq",
      "tier": "low",
      "aliases": [
-      "ACE sequencing"
+      "ACE sequencing",
+      "ACE"
      ]
     },
     {
@@ -20516,35 +22490,40 @@
      "answer": "Damage-seq",
      "tier": "low",
      "aliases": [
-      "Damage sequencing"
+      "Damage sequencing",
+      "Damage"
      ]
     },
     {
      "answer": "CPD-seq",
      "tier": "low",
      "aliases": [
-      "CPD sequencing"
+      "CPD sequencing",
+      "CPD"
      ]
     },
     {
      "answer": "Iso-seq",
      "tier": "low",
      "aliases": [
-      "Iso sequencing"
+      "Iso sequencing",
+      "Iso"
      ]
     },
     {
      "answer": "MAS-seq",
      "tier": "low",
      "aliases": [
-      "MAS sequencing"
+      "MAS sequencing",
+      "MAS"
      ]
     },
     {
      "answer": "PAS-seq",
      "tier": "low",
      "aliases": [
-      "PAS sequencing"
+      "PAS sequencing",
+      "PAS"
      ]
     },
     {
@@ -20560,70 +22539,80 @@
      "aliases": [
       "3'-seq",
       "PolyA sequencing",
-      "3' sequencing"
+      "3' sequencing",
+      "PolyA"
      ]
     },
     {
      "answer": "QuantSeq",
      "tier": "low",
      "aliases": [
-      "Quant sequencing"
+      "Quant sequencing",
+      "Quant"
      ]
     },
     {
      "answer": "TAIL-seq",
      "tier": "low",
      "aliases": [
-      "TAIL sequencing"
+      "TAIL sequencing",
+      "TAIL"
      ]
     },
     {
      "answer": "PAL-seq",
      "tier": "low",
      "aliases": [
-      "PAL sequencing"
+      "PAL sequencing",
+      "PAL"
      ]
     },
     {
      "answer": "TIF-seq",
      "tier": "low",
      "aliases": [
-      "TIF sequencing"
+      "TIF sequencing",
+      "TIF"
      ]
     },
     {
      "answer": "TSS-seq",
      "tier": "low",
      "aliases": [
-      "TSS sequencing"
+      "TSS sequencing",
+      "TSS"
      ]
     },
     {
      "answer": "STRIPE-seq",
      "tier": "low",
      "aliases": [
-      "STRIPE sequencing"
+      "STRIPE sequencing",
+      "STRIPE"
      ]
     },
     {
      "answer": "PARS-seq",
      "tier": "low",
      "aliases": [
-      "PARS sequencing"
+      "PARS sequencing",
+      "PARS"
      ]
     },
     {
      "answer": "Frag-seq",
      "tier": "low",
      "aliases": [
-      "Frag sequencing"
+      "Frag sequencing",
+      "Frag"
      ]
     },
     {
      "answer": "dsRNA-seq",
      "tier": "low",
      "aliases": [
-      "dsRNA sequencing"
+      "dsRNA sequencing",
+      "dsRNA"
      ]
     },
     {
@@ -20631,175 +22620,200 @@
      "tier": "low",
      "aliases": [
       "Structure-seq2",
-      "Structure sequencing"
+      "Structure sequencing",
+      "Structure"
      ]
     },
     {
      "answer": "Mod-seq",
      "tier": "low",
      "aliases": [
-      "Mod sequencing"
+      "Mod sequencing",
+      "Mod"
      ]
     },
     {
      "answer": "CIRS-seq",
      "tier": "low",
      "aliases": [
-      "CIRS sequencing"
+      "CIRS sequencing",
+      "CIRS"
      ]
     },
     {
      "answer": "icSHAPE-seq",
      "tier": "low",
      "aliases": [
-      "icSHAPE sequencing"
+      "icSHAPE sequencing",
+      "icSHAPE"
      ]
     },
     {
      "answer": "LASER-seq",
      "tier": "low",
      "aliases": [
-      "LASER sequencing"
+      "LASER sequencing",
+      "LASER"
      ]
     },
     {
      "answer": "CLASH-seq",
      "tier": "low",
      "aliases": [
-      "CLASH sequencing"
+      "CLASH sequencing",
+      "CLASH"
      ]
     },
     {
      "answer": "RIC-seq",
      "tier": "low",
      "aliases": [
-      "RIC sequencing"
+      "RIC sequencing",
+      "RIC"
      ]
     },
     {
      "answer": "GRID-seq",
      "tier": "low",
      "aliases": [
-      "GRID sequencing"
+      "GRID sequencing",
+      "GRID"
      ]
     },
     {
      "answer": "ChAR-seq",
      "tier": "low",
      "aliases": [
-      "ChAR sequencing"
+      "ChAR sequencing",
+      "ChAR"
      ]
     },
     {
      "answer": "ChIRP-seq",
      "tier": "low",
      "aliases": [
-      "ChIRP sequencing"
+      "ChIRP sequencing",
+      "ChIRP"
      ]
     },
     {
      "answer": "CHART-seq",
      "tier": "low",
      "aliases": [
-      "CHART sequencing"
+      "CHART sequencing",
+      "CHART"
      ]
     },
     {
      "answer": "RAP-seq",
      "tier": "low",
      "aliases": [
-      "RAP sequencing"
+      "RAP sequencing",
+      "RAP"
      ]
     },
     {
      "answer": "CRAC-seq",
      "tier": "low",
      "aliases": [
-      "CRAC sequencing"
+      "CRAC sequencing",
+      "CRAC"
      ]
     },
     {
      "answer": "RBNS-seq",
      "tier": "low",
      "aliases": [
-      "RBNS sequencing"
+      "RBNS sequencing",
+      "RBNS"
      ]
     },
     {
      "answer": "APEX-seq",
      "tier": "low",
      "aliases": [
-      "APEX sequencing"
+      "APEX sequencing",
+      "APEX"
      ]
     },
     {
      "answer": "miCLIP-seq",
      "tier": "low",
      "aliases": [
-      "miCLIP sequencing"
+      "miCLIP sequencing",
+      "miCLIP"
      ]
     },
     {
      "answer": "GLORI-seq",
      "tier": "low",
      "aliases": [
-      "GLORI sequencing"
+      "GLORI sequencing",
+      "GLORI"
      ]
     },
     {
      "answer": "MAZTER-seq",
      "tier": "low",
      "aliases": [
-      "MAZTER sequencing"
+      "MAZTER sequencing",
+      "MAZTER"
      ]
     },
     {
      "answer": "Pseudo-seq",
      "tier": "low",
      "aliases": [
-      "Pseudo sequencing"
+      "Pseudo sequencing",
+      "Pseudo"
      ]
     },
     {
      "answer": "CeU-seq",
      "tier": "low",
      "aliases": [
-      "CeU sequencing"
+      "CeU sequencing",
+      "CeU"
      ]
     },
     {
      "answer": "BID-seq",
      "tier": "low",
      "aliases": [
-      "BID sequencing"
+      "BID sequencing",
+      "BID"
      ]
     },
     {
      "answer": "m1A-seq",
      "tier": "low",
      "aliases": [
-      "m1A sequencing"
+      "m1A sequencing",
+      "m1A"
      ]
     },
     {
      "answer": "m7G-seq",
      "tier": "low",
      "aliases": [
-      "m7G sequencing"
+      "m7G sequencing",
+      "m7G"
      ]
     },
     {
      "answer": "ac4C-seq",
      "tier": "low",
      "aliases": [
-      "ac4C sequencing"
+      "ac4C sequencing",
+      "ac4C"
      ]
     },
     {
      "answer": "acRIP-seq",
      "tier": "low",
      "aliases": [
-      "acRIP sequencing"
+      "acRIP sequencing",
+      "acRIP"
      ]
     },
     {
@@ -20813,140 +22827,160 @@
      "answer": "RiboMeth-seq",
      "tier": "low",
      "aliases": [
-      "RiboMeth sequencing"
+      "RiboMeth sequencing",
+      "RiboMeth"
      ]
     },
     {
      "answer": "AlkAniline-seq",
      "tier": "low",
      "aliases": [
-      "AlkAniline sequencing"
+      "AlkAniline sequencing",
+      "AlkAniline"
      ]
     },
     {
      "answer": "tRNA-seq",
      "tier": "low",
      "aliases": [
-      "tRNA sequencing"
+      "tRNA sequencing",
+      "tRNA"
      ]
     },
     {
      "answer": "mim-tRNAseq",
      "tier": "low",
      "aliases": [
-      "mim-tRNA sequencing"
+      "mim-tRNA sequencing",
+      "mim-tRNA"
      ]
     },
     {
      "answer": "ARM-seq",
      "tier": "low",
      "aliases": [
-      "ARM sequencing"
+      "ARM sequencing",
+      "ARM"
      ]
     },
     {
      "answer": "DM-tRNA-seq",
      "tier": "low",
      "aliases": [
-      "DM-tRNA sequencing"
+      "DM-tRNA sequencing",
+      "DM-tRNA"
      ]
     },
     {
      "answer": "Disome-seq",
      "tier": "low",
      "aliases": [
-      "Disome sequencing"
+      "Disome sequencing",
+      "Disome"
      ]
     },
     {
      "answer": "Monosome-seq",
      "tier": "low",
      "aliases": [
-      "Monosome sequencing"
+      "Monosome sequencing",
+      "Monosome"
      ]
     },
     {
      "answer": "Polysome-seq",
      "tier": "low",
      "aliases": [
-      "Polysome sequencing"
+      "Polysome sequencing",
+      "Polysome"
      ]
     },
     {
      "answer": "TRAP-seq",
      "tier": "low",
      "aliases": [
-      "TRAP sequencing"
+      "TRAP sequencing",
+      "TRAP"
      ]
     },
     {
      "answer": "TRIP-seq",
      "tier": "low",
      "aliases": [
-      "TRIP sequencing"
+      "TRIP sequencing",
+      "TRIP"
      ]
     },
     {
      "answer": "TCP-seq",
      "tier": "low",
      "aliases": [
-      "TCP sequencing"
+      "TCP sequencing",
+      "TCP"
      ]
     },
     {
      "answer": "QTI-seq",
      "tier": "low",
      "aliases": [
-      "QTI sequencing"
+      "QTI sequencing",
+      "QTI"
      ]
     },
     {
      "answer": "GTI-seq",
      "tier": "low",
      "aliases": [
-      "GTI sequencing"
+      "GTI sequencing",
+      "GTI"
      ]
     },
     {
      "answer": "Bar-seq",
      "tier": "low",
      "aliases": [
-      "Bar sequencing"
+      "Bar sequencing",
+      "Bar"
      ]
     },
     {
      "answer": "DAP-seq",
      "tier": "low",
      "aliases": [
-      "DAP sequencing"
+      "DAP sequencing",
+      "DAP"
      ]
     },
     {
      "answer": "SELEX-seq",
      "tier": "low",
      "aliases": [
-      "SELEX sequencing"
+      "SELEX sequencing",
+      "SELEX"
      ]
     },
     {
      "answer": "SMiLE-seq",
      "tier": "low",
      "aliases": [
-      "SMiLE sequencing"
+      "SMiLE sequencing",
+      "SMiLE"
      ]
     },
     {
      "answer": "ORGANIC-seq",
      "tier": "low",
      "aliases": [
-      "ORGANIC sequencing"
+      "ORGANIC sequencing",
+      "ORGANIC"
      ]
     },
     {
      "answer": "DamID-seq",
      "tier": "low",
      "aliases": [
-      "DamID sequencing"
+      "DamID sequencing",
+      "DamID"
      ]
     },
     {
@@ -20974,21 +23008,24 @@
      "answer": "Capture-C-seq",
      "tier": "low",
      "aliases": [
-      "Capture-C sequencing"
+      "Capture-C sequencing",
+      "Capture-C"
      ]
     },
     {
      "answer": "ACT-seq",
      "tier": "low",
      "aliases": [
-      "ACT sequencing"
+      "ACT sequencing",
+      "ACT"
      ]
     },
     {
      "answer": "itChIP-seq",
      "tier": "low",
      "aliases": [
-      "itChIP sequencing"
+      "itChIP sequencing",
+      "itChIP"
      ]
     },
     {
@@ -20997,245 +23034,280 @@
      "aliases": [
       "ChIC-seq",
       "scChIC sequencing",
-      "ChIC sequencing"
+      "ChIC sequencing",
+      "scChIC"
      ]
     },
     {
      "answer": "scChIP-seq",
      "tier": "low",
      "aliases": [
-      "scChIP sequencing"
+      "scChIP sequencing",
+      "scChIP"
      ]
     },
     {
      "answer": "Capture-seq",
      "tier": "low",
      "aliases": [
-      "Capture sequencing"
+      "Capture sequencing",
+      "Capture"
      ]
     },
     {
      "answer": "PhIP-seq",
      "tier": "low",
      "aliases": [
-      "PhIP sequencing"
+      "PhIP sequencing",
+      "PhIP"
      ]
     },
     {
      "answer": "Duplex-seq",
      "tier": "low",
      "aliases": [
-      "Duplex sequencing"
+      "Duplex sequencing",
+      "Duplex"
      ]
     },
     {
      "answer": "NanoSeq",
      "tier": "low",
      "aliases": [
-      "Nano sequencing"
+      "Nano sequencing",
+      "Nano"
      ]
     },
     {
      "answer": "CAPP-Seq",
      "tier": "low",
      "aliases": [
-      "CAPP sequencing"
+      "CAPP sequencing",
+      "CAPP"
      ]
     },
     {
      "answer": "CytoSeq",
      "tier": "low",
      "aliases": [
-      "Cyto sequencing"
+      "Cyto sequencing",
+      "Cyto"
      ]
     },
     {
      "answer": "Term-seq",
      "tier": "low",
      "aliases": [
-      "Term sequencing"
+      "Term sequencing",
+      "Term"
      ]
     },
     {
      "answer": "Rend-seq",
      "tier": "low",
      "aliases": [
-      "Rend sequencing"
+      "Rend sequencing",
+      "Rend"
      ]
     },
     {
      "answer": "Cappable-seq",
      "tier": "low",
      "aliases": [
-      "Cappable sequencing"
+      "Cappable sequencing",
+      "Cappable"
      ]
     },
     {
      "answer": "PETRI-seq",
      "tier": "low",
      "aliases": [
-      "PETRI sequencing"
+      "PETRI sequencing",
+      "PETRI"
      ]
     },
     {
      "answer": "RASL-seq",
      "tier": "low",
      "aliases": [
-      "RASL sequencing"
+      "RASL sequencing",
+      "RASL"
      ]
     },
     {
      "answer": "TempO-seq",
      "tier": "low",
      "aliases": [
-      "TempO sequencing"
+      "TempO sequencing",
+      "TempO"
      ]
     },
     {
      "answer": "DRUG-seq",
      "tier": "low",
      "aliases": [
-      "DRUG sequencing"
+      "DRUG sequencing",
+      "DRUG"
      ]
     },
     {
      "answer": "PLATE-seq",
      "tier": "low",
      "aliases": [
-      "PLATE sequencing"
+      "PLATE sequencing",
+      "PLATE"
      ]
     },
     {
      "answer": "Live-seq",
      "tier": "low",
      "aliases": [
-      "Live sequencing"
+      "Live sequencing",
+      "Live"
      ]
     },
     {
      "answer": "scTrio-seq",
      "tier": "low",
      "aliases": [
-      "scTrio sequencing"
+      "scTrio sequencing",
+      "scTrio"
      ]
     },
     {
      "answer": "sci-ATAC-seq",
      "tier": "low",
      "aliases": [
-      "sci-ATAC sequencing"
+      "sci-ATAC sequencing",
+      "sci-ATAC"
      ]
     },
     {
      "answer": "Dual RNA-seq",
      "tier": "low",
      "aliases": [
-      "Dual RNA sequencing"
+      "Dual RNA sequencing",
+      "Dual RNA"
      ]
     },
     {
      "answer": "SCAN-seq",
      "tier": "low",
      "aliases": [
-      "SCAN sequencing"
+      "SCAN sequencing",
+      "SCAN"
      ]
     },
     {
      "answer": "RAGE-seq",
      "tier": "low",
      "aliases": [
-      "RAGE sequencing"
+      "RAGE sequencing",
+      "RAGE"
      ]
     },
     {
      "answer": "scISOr-seq",
      "tier": "low",
      "aliases": [
-      "scISOr sequencing"
+      "scISOr sequencing",
+      "scISOr"
      ]
     },
     {
      "answer": "PAIso-seq",
      "tier": "low",
      "aliases": [
-      "PAIso sequencing"
+      "PAIso sequencing",
+      "PAIso"
      ]
     },
     {
      "answer": "FLAM-seq",
      "tier": "low",
      "aliases": [
-      "FLAM sequencing"
+      "FLAM sequencing",
+      "FLAM"
      ]
     },
     {
      "answer": "CLEVER-seq",
      "tier": "low",
      "aliases": [
-      "CLEVER sequencing"
+      "CLEVER sequencing",
+      "CLEVER"
      ]
     },
     {
      "answer": "BRIF-seq",
      "tier": "low",
      "aliases": [
-      "BRIF sequencing"
+      "BRIF sequencing",
+      "BRIF"
      ]
     },
     {
      "answer": "BRB-seq",
      "tier": "low",
      "aliases": [
-      "BRB sequencing"
+      "BRB sequencing",
+      "BRB"
      ]
     },
     {
      "answer": "BART-seq",
      "tier": "low",
      "aliases": [
-      "BART sequencing"
+      "BART sequencing",
+      "BART"
      ]
     },
     {
      "answer": "Tag-seq",
      "tier": "low",
      "aliases": [
-      "Tag sequencing"
+      "Tag sequencing",
+      "Tag"
      ]
     },
     {
      "answer": "DGE-seq",
      "tier": "low",
      "aliases": [
-      "DGE sequencing"
+      "DGE sequencing",
+      "DGE"
      ]
     },
     {
      "answer": "circRNA-seq",
      "tier": "low",
      "aliases": [
-      "circRNA sequencing"
+      "circRNA sequencing",
+      "circRNA"
      ]
     },
     {
      "answer": "lncRNA-seq",
      "tier": "low",
      "aliases": [
-      "lncRNA sequencing"
+      "lncRNA sequencing",
+      "lncRNA"
      ]
     },
     {
      "answer": "cDNA-seq",
      "tier": "low",
      "aliases": [
-      "cDNA sequencing"
+      "cDNA sequencing",
+      "cDNA"
      ]
     },
     {
      "answer": "MPRA-seq",
      "tier": "low",
      "aliases": [
-      "MPRA sequencing"
+      "MPRA sequencing",
+      "MPRA"
      ]
     },
     {
@@ -21244,14 +23316,16 @@
      "aliases": [
       "Rep-seq",
       "AIRR sequencing",
-      "Rep sequencing"
+      "Rep sequencing",
+      "AIRR"
      ]
     },
     {
      "answer": "VDJ-seq",
      "tier": "low",
      "aliases": [
-      "VDJ sequencing"
+      "VDJ sequencing",
+      "VDJ"
      ]
     },
     {
@@ -21265,14 +23339,16 @@
      "answer": "TIS-seq",
      "tier": "low",
      "aliases": [
-      "TIS sequencing"
+      "TIS sequencing",
+      "TIS"
      ]
     },
     {
      "answer": "Pool-seq",
      "tier": "low",
      "aliases": [
-      "Pool sequencing"
+      "Pool sequencing",
+      "Pool"
      ]
     },
     {
@@ -21286,84 +23362,96 @@
      "answer": "KAS-seq",
      "tier": "low",
      "aliases": [
-      "KAS sequencing"
+      "KAS sequencing",
+      "KAS"
      ]
     },
     {
      "answer": "Nuc-seq",
      "tier": "low",
      "aliases": [
-      "Nuc sequencing"
+      "Nuc sequencing",
+      "Nuc"
      ]
     },
     {
      "answer": "Div-seq",
      "tier": "low",
      "aliases": [
-      "Div sequencing"
+      "Div sequencing",
+      "Div"
      ]
     },
     {
      "answer": "Fiber-seq",
      "tier": "low",
      "aliases": [
-      "Fiber sequencing"
+      "Fiber sequencing",
+      "Fiber"
      ]
     },
     {
      "answer": "Micro-C-seq",
      "tier": "low",
      "aliases": [
-      "Micro-C sequencing"
+      "Micro-C sequencing",
+      "Micro-C"
      ]
     },
     {
      "answer": "STAMP-seq",
      "tier": "low",
      "aliases": [
-      "STAMP sequencing"
+      "STAMP sequencing",
+      "STAMP"
      ]
     },
     {
      "answer": "MIX-seq",
      "tier": "low",
      "aliases": [
-      "MIX sequencing"
+      "MIX sequencing",
+      "MIX"
      ]
     },
     {
      "answer": "emRiboSeq",
      "tier": "low",
      "aliases": [
-      "emRibo sequencing"
+      "emRibo sequencing",
+      "emRibo"
      ]
     },
     {
      "answer": "Ribose-seq",
      "tier": "low",
      "aliases": [
-      "Ribose sequencing"
+      "Ribose sequencing",
+      "Ribose"
      ]
     },
     {
      "answer": "SIDR-seq",
      "tier": "off",
      "aliases": [
-      "SIDR sequencing"
+      "SIDR sequencing",
+      "SIDR"
      ]
     },
     {
      "answer": "DiMeLo-seq",
      "tier": "off",
      "aliases": [
-      "DiMeLo sequencing"
+      "DiMeLo sequencing",
+      "DiMeLo"
      ]
     },
     {
      "answer": "SMAC-seq",
      "tier": "off",
      "aliases": [
-      "SMAC sequencing"
+      "SMAC sequencing",
+      "SMAC"
      ]
     },
     {
@@ -21372,21 +23460,24 @@
      "aliases": [
       "scGET-seq",
       "GET sequencing",
-      "scGET sequencing"
+      "scGET sequencing",
+      "GET"
      ]
     },
     {
      "answer": "PIP-seq",
      "tier": "off",
      "aliases": [
-      "PIP sequencing"
+      "PIP sequencing",
+      "PIP"
      ]
     },
     {
      "answer": "RiboTag-seq",
      "tier": "off",
      "aliases": [
-      "RiboTag sequencing"
+      "RiboTag sequencing",
+      "RiboTag"
      ]
     },
     {
@@ -21400,7 +23491,8 @@
      "answer": "UDG-seq",
      "tier": "off",
      "aliases": [
-      "UDG sequencing"
+      "UDG sequencing",
+      "UDG"
      ]
     },
     {
@@ -21428,126 +23520,254 @@
      "answer": "TrAEL-seq",
      "tier": "off",
      "aliases": [
-      "TrAEL sequencing"
+      "TrAEL sequencing",
+      "TrAEL"
      ]
     },
     {
      "answer": "GLOE-seq",
      "tier": "off",
      "aliases": [
-      "GLOE sequencing"
+      "GLOE sequencing",
+      "GLOE"
      ]
     },
     {
      "answer": "HydEn-seq",
      "tier": "off",
      "aliases": [
-      "HydEn sequencing"
+      "HydEn sequencing",
+      "HydEn"
      ]
     },
     {
      "answer": "Permanganate-seq",
      "tier": "off",
      "aliases": [
-      "Permanganate sequencing"
+      "Permanganate sequencing",
+      "Permanganate"
      ]
     },
     {
      "answer": "ssDNA-seq",
      "tier": "off",
      "aliases": [
-      "ssDNA sequencing"
+      "ssDNA sequencing",
+      "ssDNA"
      ]
     },
     {
      "answer": "MOWChIP-seq",
      "tier": "off",
      "aliases": [
-      "MOWChIP sequencing"
+      "MOWChIP sequencing",
+      "MOWChIP"
      ]
     },
     {
      "answer": "rG4-seq",
      "tier": "off",
      "aliases": [
-      "rG4 sequencing"
+      "rG4 sequencing",
+      "rG4"
      ]
     },
     {
      "answer": "Nascent-seq",
      "tier": "off",
      "aliases": [
-      "Nascent sequencing"
+      "Nascent sequencing",
+      "Nascent"
      ]
     },
     {
      "answer": "LACE-seq",
      "tier": "off",
      "aliases": [
-      "LACE sequencing"
+      "LACE sequencing",
+      "LACE"
      ]
     },
     {
      "answer": "ASTAR-seq",
      "tier": "off",
      "aliases": [
-      "ASTAR sequencing"
+      "ASTAR sequencing",
+      "ASTAR"
      ]
     },
     {
      "answer": "scCOOL-seq",
      "tier": "off",
      "aliases": [
-      "scCOOL sequencing"
+      "scCOOL sequencing",
+      "scCOOL"
      ]
     },
     {
      "answer": "scCAT-seq",
      "tier": "off",
      "aliases": [
-      "scCAT sequencing"
+      "scCAT sequencing",
+      "scCAT"
      ]
     },
     {
      "answer": "ISSAAC-seq",
      "tier": "off",
      "aliases": [
-      "ISSAAC sequencing"
+      "ISSAAC sequencing",
+      "ISSAAC"
      ]
     },
     {
      "answer": "Convert-seq",
      "tier": "off",
      "aliases": [
-      "Convert sequencing"
+      "Convert sequencing",
+      "Convert"
      ]
     },
     {
      "answer": "SiC-seq",
      "tier": "off",
      "aliases": [
-      "SiC sequencing"
+      "SiC sequencing",
+      "SiC"
      ]
     },
     {
      "answer": "MeSMLR-seq",
      "tier": "off",
      "aliases": [
-      "MeSMLR sequencing"
+      "MeSMLR sequencing",
+      "MeSMLR"
      ]
     },
     {
      "answer": "FIN-seq",
      "tier": "off",
      "aliases": [
-      "FIN sequencing"
+      "FIN sequencing",
+      "FIN"
      ]
     },
     {
      "answer": "TracerSeq",
      "tier": "off",
      "aliases": [
-      "Tracer sequencing"
+      "Tracer sequencing",
+      "Tracer"
+     ]
+    },
+    {
+     "answer": "Methyl-seq",
+     "tier": "low",
+     "aliases": [
+      "methylation-seq",
+      "Methyl"
+     ]
+    },
+    {
+     "answer": "ClickSeq",
+     "tier": "low",
+     "aliases": [
+      "Click"
+     ]
+    },
+    {
+     "answer": "csRNA-seq",
+     "tier": "low",
+     "aliases": [
+      "csRNA"
+     ]
+    },
+    {
+     "answer": "CRISPRi-seq",
+     "tier": "low",
+     "aliases": [
+      "CRISPRi"
+     ]
+    },
+    {
+     "answer": "PLAC-seq",
+     "tier": "low",
+     "aliases": [
+      "PLAC"
+     ]
+    },
+    {
+     "answer": "AbSeq",
+     "tier": "low"
+    },
+    {
+     "answer": "BRAP-seq",
+     "tier": "low",
+     "aliases": [
+      "BRAP"
+     ]
+    },
+    {
+     "answer": "VISTA-seq",
+     "tier": "low",
+     "aliases": [
+      "VISTA"
+     ]
+    },
+    {
+     "answer": "piRNA-seq",
+     "tier": "low",
+     "aliases": [
+      "piRNA"
+     ]
+    },
+    {
+     "answer": "ChEC-seq",
+     "tier": "low",
+     "aliases": [
+      "ChEC"
+     ]
+    },
+    {
+     "answer": "NicE-seq",
+     "tier": "low",
+     "aliases": [
+      "NicE"
+     ]
+    },
+    {
+     "answer": "TIP-seq",
+     "tier": "low",
+     "aliases": [
+      "TIP"
+     ]
+    },
+    {
+     "answer": "FiTAc-seq",
+     "tier": "low",
+     "aliases": [
+      "FiTAc"
+     ]
+    },
+    {
+     "answer": "HiChIP-seq",
+     "tier": "low",
+     "aliases": [
+      "HiChIP"
+     ]
+    },
+    {
+     "answer": "NAD-seq",
+     "tier": "low",
+     "aliases": [
+      "NAD"
+     ]
+    },
+    {
+     "answer": "immunoSEQ",
+     "tier": "low",
+     "aliases": [
+      "immuno"
      ]
     }
    ]
@@ -21930,7 +24150,7 @@
    "text": "Name a genus of microbe that supplied, and gave its initials to, a restriction enzyme (species names work too)",
    "difficulty": "hard",
    "family": "restriction-enzyme-sources",
-   "note": "The first letter of a restriction enzyme comes from the genus and the next two from the species, so HindIII is Haemophilus influenzae strain d.",
+   "note": "The first letter of a restriction enzyme comes from the genus and the next two from the species: HindIII is from Haemophilus influenzae strain Rd.",
    "sources": [
     "REBASE, list of restriction enzymes with sites, source organisms and suppliers (version 612), http://rebase.neb.com/rebase/link_allenz",
     "General knowledge: Smith and Nathans naming convention for restriction enzymes"
@@ -22075,7 +24295,8 @@
       "Staphylococcus sciuri",
       "S. sciuri",
       "Staphylococcus warneri",
-      "S. warneri"
+      "S. warneri",
+      "staph aureus"
      ]
     },
     {
@@ -22362,7 +24583,8 @@
       "Vibrio harveyi",
       "V. harveyi",
       "Vibrio nereis",
-      "V. nereis"
+      "V. nereis",
+      "Vibrio cholerae"
      ]
     },
     {
@@ -23742,7 +25964,10 @@
     },
     {
      "answer": "Borrelia",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "Borrelia burgdorferi"
+     ]
     },
     {
      "answer": "Beggiatoa",
@@ -23965,7 +26190,8 @@
       "pET28a Cas9-Cys",
       "pETite C-His Kan",
       "pETite N-His Kan",
-      "pETite N-His SUMO Kan"
+      "pETite N-His SUMO Kan",
+      "pET32"
      ]
     },
     {
@@ -24172,7 +26398,8 @@
       "pSpCas9n(BB)-2A-Puro (PX462) V2.0",
       "pX330A-1x2",
       "pX330S-2",
-      "pX334"
+      "pX334",
+      "pSpCas9"
      ]
     },
     {
@@ -25191,8 +27418,7 @@
      "answer": "pCTCON2",
      "tier": "low",
      "aliases": [
-      "pCTCON",
-      "pYD1"
+      "pCTCON"
      ]
     },
     {
@@ -25286,11 +27512,7 @@
     },
     {
      "answer": "pmirGLO",
-     "tier": "low",
-     "aliases": [
-      "psiCHECK-2",
-      "psiCHECK"
-     ]
+     "tier": "low"
     },
     {
      "answer": "pTrcHis",
@@ -25442,11 +27664,7 @@
      "answer": "pLXSN",
      "tier": "low",
      "aliases": [
-      "pLNCX",
-      "pLPCX",
-      "pLXIN",
-      "pLNCX2",
-      "pLHCX"
+      "pLXIN"
      ]
     },
     {
@@ -25527,9 +27745,6 @@
      "tier": "low",
      "aliases": [
       "pShuttle-CMV",
-      "pAdTrack",
-      "pAdEasy-1",
-      "pAdEasy",
       "pShuttle2"
      ]
     },
@@ -25680,9 +27895,7 @@
      "tier": "low",
      "aliases": [
       "pKD4",
-      "pKD3",
-      "pCP20",
-      "pSIM5"
+      "pKD3"
      ]
     },
     {
@@ -25693,9 +27906,7 @@
      "answer": "pRARE",
      "tier": "low",
      "aliases": [
-      "pRARE2",
-      "pLysS",
-      "pLysE"
+      "pRARE2"
      ]
     },
     {
@@ -25723,9 +27934,7 @@
      "tier": "low",
      "aliases": [
       "pCW57",
-      "pCW-Cas9",
-      "pINDUCER20",
-      "pINDUCER"
+      "pCW-Cas9"
      ]
     },
     {
@@ -25837,7 +28046,8 @@
       "pEF6 V5-His A",
       "pEF6 V5-His B",
       "pEF6 V5-His C",
-      "pEF6 V5-His-TOPO"
+      "pEF6 V5-His-TOPO",
+      "pEF"
      ]
     },
     {
@@ -25876,11 +28086,7 @@
     },
     {
      "answer": "pSELECT",
-     "tier": "low",
-     "aliases": [
-      "pBudCE4.1",
-      "pBudCE4"
-     ]
+     "tier": "low"
     },
     {
      "answer": "pTK-neo",
@@ -25955,14 +28161,7 @@
     },
     {
      "answer": "pBT",
-     "tier": "low",
-     "aliases": [
-      "pTRG",
-      "pUT18",
-      "pKT25",
-      "pKNT25",
-      "pUT18C"
-     ]
+     "tier": "low"
     },
     {
      "answer": "pGLO",
@@ -25979,11 +28178,7 @@
     },
     {
      "answer": "pMB1",
-     "tier": "off",
-     "aliases": [
-      "pColE1",
-      "ColE1"
-     ]
+     "tier": "off"
     },
     {
      "answer": "p15A",
@@ -26042,12 +28237,7 @@
     },
     {
      "answer": "pUB110",
-     "tier": "off",
-     "aliases": [
-      "pE194",
-      "pC194",
-      "pHY300PLK"
-     ]
+     "tier": "off"
     },
     {
      "answer": "pDD162",
@@ -26146,6 +28336,286 @@
     {
      "answer": "pJL1",
      "tier": "off"
+    },
+    {
+     "answer": "pRSV-Rev",
+     "tier": "low"
+    },
+    {
+     "answer": "pMDLg/pRRE",
+     "tier": "low",
+     "aliases": [
+      "pMDLg"
+     ]
+    },
+    {
+     "answer": "pCMV-dR8.2",
+     "tier": "low",
+     "aliases": [
+      "pCMV-dR8.91",
+      "pCMVR8.74",
+      "pCMV delta R8.2"
+     ]
+    },
+    {
+     "answer": "pHelper",
+     "tier": "low",
+     "aliases": [
+      "AAV pHelper"
+     ]
+    },
+    {
+     "answer": "pZsGreen",
+     "tier": "low",
+     "aliases": [
+      "pZsGreen1"
+     ]
+    },
+    {
+     "answer": "pCas9",
+     "tier": "low"
+    },
+    {
+     "answer": "pRK2",
+     "tier": "low"
+    },
+    {
+     "answer": "pMIR-REPORT",
+     "tier": "low",
+     "aliases": [
+      "pMIR"
+     ]
+    },
+    {
+     "answer": "pEVOL",
+     "tier": "low"
+    },
+    {
+     "answer": "pULTRA",
+     "tier": "low"
+    },
+    {
+     "answer": "pDule",
+     "tier": "low"
+    },
+    {
+     "answer": "pCDH",
+     "tier": "low",
+     "aliases": [
+      "pCDH-CMV"
+     ]
+    },
+    {
+     "answer": "pSuperior",
+     "tier": "low"
+    },
+    {
+     "answer": "pSUMO",
+     "tier": "low",
+     "aliases": [
+      "pE-SUMO"
+     ]
+    },
+    {
+     "answer": "pASK-IBA",
+     "tier": "low",
+     "aliases": [
+      "pASK"
+     ]
+    },
+    {
+     "answer": "pLVTHM",
+     "tier": "low"
+    },
+    {
+     "answer": "pPROEX HTb",
+     "tier": "low",
+     "aliases": [
+      "pPROEX"
+     ]
+    },
+    {
+     "answer": "pTol2",
+     "tier": "low"
+    },
+    {
+     "answer": "pFUSE",
+     "tier": "low"
+    },
+    {
+     "answer": "pBI",
+     "tier": "low"
+    },
+    {
+     "answer": "pLJM1",
+     "tier": "low"
+    },
+    {
+     "answer": "pRRL",
+     "tier": "low",
+     "aliases": [
+      "pRRLSIN"
+     ]
+    },
+    {
+     "answer": "pHIV",
+     "tier": "low"
+    },
+    {
+     "answer": "pFLAG-CMV",
+     "tier": "low",
+     "aliases": [
+      "pFLAG"
+     ]
+    },
+    {
+     "answer": "pMXs",
+     "tier": "low"
+    },
+    {
+     "answer": "pMX",
+     "tier": "low"
+    },
+    {
+     "answer": "pVITRO",
+     "tier": "low"
+    },
+    {
+     "answer": "pXPR",
+     "tier": "low"
+    },
+    {
+     "answer": "pNZ8048",
+     "tier": "low"
+    },
+    {
+     "answer": "pHT01",
+     "tier": "low"
+    },
+    {
+     "answer": "pMK4",
+     "tier": "low"
+    },
+    {
+     "answer": "pIJ101",
+     "tier": "low",
+     "aliases": [
+      "pIJ"
+     ]
+    },
+    {
+     "answer": "pSET152",
+     "tier": "low"
+    },
+    {
+     "answer": "pYD1",
+     "tier": "low"
+    },
+    {
+     "answer": "psiCHECK-2",
+     "tier": "low",
+     "aliases": [
+      "psiCHECK"
+     ]
+    },
+    {
+     "answer": "pLNCX",
+     "tier": "low",
+     "aliases": [
+      "pLNCX2"
+     ]
+    },
+    {
+     "answer": "pLPCX",
+     "tier": "low"
+    },
+    {
+     "answer": "pLHCX",
+     "tier": "low"
+    },
+    {
+     "answer": "pAdEasy-1",
+     "tier": "mid",
+     "aliases": [
+      "pAdEasy"
+     ]
+    },
+    {
+     "answer": "pAdTrack",
+     "tier": "low",
+     "aliases": [
+      "pAdTrack-CMV"
+     ]
+    },
+    {
+     "answer": "pCP20",
+     "tier": "low"
+    },
+    {
+     "answer": "pSIM5",
+     "tier": "low"
+    },
+    {
+     "answer": "pLysS",
+     "tier": "mid"
+    },
+    {
+     "answer": "pLysE",
+     "tier": "low"
+    },
+    {
+     "answer": "pINDUCER",
+     "tier": "low",
+     "aliases": [
+      "pINDUCER20"
+     ]
+    },
+    {
+     "answer": "pBudCE4.1",
+     "tier": "low",
+     "aliases": [
+      "pBudCE4"
+     ]
+    },
+    {
+     "answer": "pUT18",
+     "tier": "low",
+     "aliases": [
+      "pUT18C"
+     ]
+    },
+    {
+     "answer": "pKT25",
+     "tier": "low",
+     "aliases": [
+      "pKNT25"
+     ]
+    },
+    {
+     "answer": "pTRG",
+     "tier": "low"
+    },
+    {
+     "answer": "pColE1",
+     "tier": "low",
+     "aliases": [
+      "ColE1"
+     ]
+    },
+    {
+     "answer": "pE194",
+     "tier": "low"
+    },
+    {
+     "answer": "pC194",
+     "tier": "low"
+    },
+    {
+     "answer": "pHY300PLK",
+     "tier": "low",
+     "aliases": [
+      "pHY300"
+     ]
     }
    ]
   }

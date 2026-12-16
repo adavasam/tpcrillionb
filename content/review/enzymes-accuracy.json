@@ -1,0 +1,862 @@
+{
+ "changes": [
+  {
+   "id": "enzymes-01",
+   "what": "removed answer: Angiotensin-converting enzyme",
+   "why": "ACE is a vascular enzyme and saliva lysozyme is antibacterial; neither digests food",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-01",
+   "what": "removed answer: Lysozyme",
+   "why": "ACE is a vascular enzyme and saliva lysozyme is antibacterial; neither digests food",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-01",
+   "what": "removed aliases from Sucrase: invertase",
+   "why": "Invertase is beta-fructofuranosidase (EC 3.2.1.26), a different enzyme from sucrase (EC 3.2.1.48)",
+   "source": "Expasy ENZYME enzyme.dat, EC 3.2.1.26 and 3.2.1.48, https://ftp.expasy.org/databases/enzyme/enzyme.dat"
+  },
+  {
+   "id": "enzymes-01",
+   "what": "removed aliases from Elastase: neutral elastase",
+   "why": "Neutral elastase is neutrophil/bacterial elastase, not the pancreatic digestive enzyme",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-01",
+   "what": "removed aliases from Cholesterol esterase: carboxylesterase",
+   "why": "Carboxylesterases (CES1/2) are different enzymes",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-01",
+   "what": "removed aliases from Lactase: beta-galactosidase; b-galactosidase",
+   "why": "Beta-galactosidase (EC 3.2.1.23) is the broader class, a different enzyme entry from lactase (EC 3.2.1.108)",
+   "source": "Expasy ENZYME enzyme.dat, https://ftp.expasy.org/databases/enzyme/enzyme.dat"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed answer: Hydroperoxidase",
+   "why": "Not an established kind of enzyme named for its reaction (substrate-named, rare coinage, or a product trademark); could not confirm",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed answer: Disproportionase",
+   "why": "Not an established kind of enzyme named for its reaction (substrate-named, rare coinage, or a product trademark); could not confirm",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed answer: Condensase",
+   "why": "Not an established kind of enzyme named for its reaction (substrate-named, rare coinage, or a product trademark); could not confirm",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed answer: Cleavase",
+   "why": "Not an established kind of enzyme named for its reaction (substrate-named, rare coinage, or a product trademark); could not confirm",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed aliases from Reverse transcriptase: transcriptase",
+   "why": "Transcriptase alone means RNA polymerase, a different enzyme",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed aliases from Dehydratase: anhydrase",
+   "why": "Anhydrase means carbonic anhydrase, which the prompt rejects",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed aliases from Unfoldase: foldase",
+   "why": "Foldase is the opposite activity",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "removed aliases from Adenylyltransferase: guanylyltransferase",
+   "why": "A different nucleotidyltransferase",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-02",
+   "what": "note: dropped the claim that Emile Duclaux proposed the -ase ending",
+   "why": "Could not confirm the attribution; the diastase origin of -ase is confirmed",
+   "source": "Wikipedia, Diastase, https://en.wikipedia.org/wiki/Diastase"
+  },
+  {
+   "id": "enzymes-03",
+   "what": "removed answer: Enolase",
+   "why": "Enolase is named for its enol product and aldolase for the aldol reaction; laccase is named for lacquer (its source), not a substrate",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-03",
+   "what": "removed answer: Aldolase",
+   "why": "Enolase is named for its enol product and aldolase for the aldol reaction; laccase is named for lacquer (its source), not a substrate",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-03",
+   "what": "removed answer: Laccase",
+   "why": "Enolase is named for its enol product and aldolase for the aldol reaction; laccase is named for lacquer (its source), not a substrate",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-03",
+   "what": "removed aliases from Creatininase: creatinase",
+   "why": "Creatinase is a different enzyme (creatine amidinohydrolase)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-03",
+   "what": "removed aliases from Heparinase: heparanase",
+   "why": "Heparanase cleaves heparan sulfate, a different enzyme",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-03",
+   "what": "removed aliases from Galactosidase: lactase-phlorizin",
+   "why": "Lactase-phlorizin hydrolase is lactase, which has its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-04",
+   "what": "removed aliases from Mpro: 3C",
+   "why": "\"3C\" is the picornavirus 3C protease, a different enzyme from SARS-CoV-2 Mpro (3CL)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Lactose-free milk: milk",
+   "why": "Ordinary milk has no enzymes added",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Meat tenderizer: meat; steak; marinade",
+   "why": "Plain meat, steak and marinades do not have enzymes added",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Dishwasher detergent: dish soap",
+   "why": "Hand dish soap rarely contains enzymes",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Stain remover: OxiClean",
+   "why": "Standard OxiClean is a percarbonate product without enzymes",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from High-fructose corn syrup: soda; soft drinks; Coke; Coca-Cola; energy drinks; sports drinks; gummy candy; gummies",
+   "why": "These are products that contain the syrup, not products made with added enzymes themselves",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Ethanol fuel: gasoline; gas",
+   "why": "Gasoline is not made with enzymes",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Coffee: decaf",
+   "why": "Decaffeination is not enzymatic",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Iced tea: tea",
+   "why": "Plain tea has no added enzymes (instant tea does)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Skin exfoliant: cosmetics; lotion",
+   "why": "Cosmetics and lotions generally have no enzymes",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-05",
+   "what": "removed aliases from Soy sauce: MSG",
+   "why": "MSG is made by bacterial fermentation, not added enzymes",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-06",
+   "what": "removed aliases from AST: transaminase; transaminases; aminotransferase",
+   "why": "Generic transaminase names fit ALT equally; ambiguous within the prompt",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-06",
+   "what": "removed aliases from ALT: AST/ALT; ALT/AST; liver enzymes; hepatic enzymes",
+   "why": "Ambiguous within the prompt (point to AST or ALP/GGT as well)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-06",
+   "what": "removed aliases from Creatine kinase: cardiac enzymes",
+   "why": "Generic group term",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-06",
+   "what": "removed aliases from Alkaline phosphatase: phosphatase",
+   "why": "Generic; acid phosphatase is a separate answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-06",
+   "what": "removed aliases from Lp-PLA2: phospholipase A2; PLA2",
+   "why": "Generic PLA2 names other phospholipases",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-06",
+   "what": "removed aliases from Chitotriosidase: chitinase",
+   "why": "Chitinase is the broader family (AMCase)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-06",
+   "what": "removed aliases from Pepsinogen: pepsin",
+   "why": "Pepsin is the active enzyme, not what is measured in blood",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed answer: Cold",
+   "why": "Cooling and dilution slow or dilute an enzyme but do not denature or kill it; room-temperature standing, drying and plastic adsorption are not reliable ways to denature it",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed answer: Dilution",
+   "why": "Cooling and dilution slow or dilute an enzyme but do not denature or kill it; room-temperature standing, drying and plastic adsorption are not reliable ways to denature it",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed answer: Adsorption to plastic",
+   "why": "Cooling and dilution slow or dilute an enzyme but do not denature or kill it; room-temperature standing, drying and plastic adsorption are not reliable ways to denature it",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed answer: Leave it at room temperature",
+   "why": "Cooling and dilution slow or dilute an enzyme but do not denature or kill it; room-temperature standing, drying and plastic adsorption are not reliable ways to denature it",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed answer: Drying",
+   "why": "Cooling and dilution slow or dilute an enzyme but do not denature or kill it; room-temperature standing, drying and plastic adsorption are not reliable ways to denature it",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed aliases from SDS: detergent; run it on a gel; run a gel",
+   "why": "Generic detergent includes non-denaturing Triton and Tween (listed as rejects)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed aliases from High salt: ammonium sulfate; salt out",
+   "why": "Ammonium sulfate precipitation is gentle and normally preserves activity",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed aliases from Hydrogen peroxide: bubble air through it",
+   "why": "Bubbling air does not reliably inactivate an enzyme",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-07",
+   "what": "removed aliases from Guanidine: thiocyanate",
+   "why": "Plain thiocyanate (salt) is a weak chaotrope only; guanidine thiocyanate has its own alias",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-08",
+   "what": "removed answer: Secretion",
+   "why": "Could not confirm these as ways cells switch an enzyme on or off",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-08",
+   "what": "removed answer: Tyrosine sulfation",
+   "why": "Could not confirm these as ways cells switch an enzyme on or off",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-08",
+   "what": "removed answer: Deamidation",
+   "why": "Could not confirm these as ways cells switch an enzyme on or off",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-08",
+   "what": "removed answer: Glutamylation",
+   "why": "Could not confirm these as ways cells switch an enzyme on or off",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-08",
+   "what": "removed aliases from Transcription: synthesis; circadian clock; lncRNA",
+   "why": "Too loose to mean transcription",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-08",
+   "what": "removed aliases from Carbamylation: carboxylation",
+   "why": "Carboxylation is a different modification",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-08",
+   "what": "removed aliases from Alternative splicing: isozymes; isoenzymes",
+   "why": "Isozymes come from different genes, not from splicing",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-10",
+   "what": "removed answer: Protransglutaminase",
+   "why": "Not an established term; only factor XIII is a transglutaminase zymogen and it has its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-10",
+   "what": "removed aliases from Prothrombin: prethrombin; prethrombin-2",
+   "why": "Prethrombins are cleavage intermediates, not the zymogen",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-10",
+   "what": "removed aliases from Trypsinogen: preprotrypsin; pretrypsinogen",
+   "why": "Signal-peptide-bearing precursors are not the zymogen",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-10",
+   "what": "removed aliases from Proelastase: preproelastase",
+   "why": "Signal-peptide-bearing precursor, not the zymogen",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-10",
+   "what": "removed aliases from MASP-2: MASP-1; MASP1; MASP-3; MASP",
+   "why": "Different proteases (MASP-1, MASP-3)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-10",
+   "what": "added answer: MASP-1 <low>",
+   "why": "MASP-1 is a complement zymogen cleaved to the active protease; was an alias of MASP-2",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-11",
+   "what": "removed aliases from CYP11B1: CYP11B",
+   "why": "Ambiguous between CYP11B1 and CYP11B2",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-11",
+   "what": "removed aliases from CYP2R1: 25-hydroxylase",
+   "why": "Also names CYP27A1 and CH25H",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-12",
+   "what": "removed aliases from C: J; cathepsin J",
+   "why": "Cathepsin J is not a human cathepsin",
+   "source": "UniProt reviewed human entries (protein names), https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(reviewed:true)+AND+(protein_name:cathepsin)"
+  },
+  {
+   "id": "enzymes-12",
+   "what": "removed aliases from Z: Y; cathepsin Y",
+   "why": "No human cathepsin Y entry in UniProt",
+   "source": "UniProt reviewed human entries (protein names), https://rest.uniprot.org/uniprotkb/search?query=(organism_id:9606)+AND+(reviewed:true)+AND+(protein_name:cathepsin)"
+  },
+  {
+   "id": "enzymes-13",
+   "what": "removed answer: Histidine",
+   "why": "Not a preferred P1 residue for trypsin, chymotrypsin or pancreatic elastase",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-14",
+   "what": "removed aliases from Iodoacetamide: IAA",
+   "why": "IAA also abbreviates iodoacetic acid, which is a separate answer; ambiguous",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-14",
+   "what": "removed aliases from Alpha-1-antitrypsin: serpin; serpins",
+   "why": "Generic serpin includes other serpins (antithrombin, PAI-1 have their own answers)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-15",
+   "what": "removed answer: Tyramide",
+   "why": "Tyramide conjugates are deposited labels (biotin-phenol gives no color) and tyrosine is not a standard color-giving substrate",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-15",
+   "what": "removed answer: Tyrosine",
+   "why": "Tyramide conjugates are deposited labels (biotin-phenol gives no color) and tyrosine is not a standard color-giving substrate",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-15",
+   "what": "removed aliases from 4-MUG: 4-methylumbelliferone; methylumbelliferone; 4-MU",
+   "why": "These name the fluorescent product, not the substrate",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-15",
+   "what": "removed aliases from p-Nitroanilide peptide: p-nitroaniline",
+   "why": "That is the released dye (product), not the substrate",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-15",
+   "what": "removed aliases from Calcein AM: calcein",
+   "why": "Calcein is the fluorescent product; the substrate is the AM ester",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "text: added \"or virus\"",
+   "why": "The list includes viruses and phages (MMLV, T4, HIV), which are not microbes in the strict sense",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed answer: Lobster",
+   "why": "Could not confirm these as classic purified-enzyme sources",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed answer: Micrococcus luteus",
+   "why": "Could not confirm these as classic purified-enzyme sources",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed answer: Peanut",
+   "why": "Could not confirm these as classic purified-enzyme sources",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed answer: Cabbage",
+   "why": "Could not confirm these as classic purified-enzyme sources",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from E. coli: bacteria",
+   "why": "Generic; many answers are bacteria",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Bacteriophage T4: phage; bacteriophage",
+   "why": "Ambiguous among several phages in the list",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Bacillus subtilis: Bacillus",
+   "why": "Ambiguous among several Bacillus answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Clostridium histolyticum: Clostridium",
+   "why": "Ambiguous with Clostridium perfringens",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Streptococcus pyogenes: strep",
+   "why": "Ambiguous with Streptomyces and other strep species",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Thermus aquaticus: Thermus",
+   "why": "Ambiguous with Thermus thermophilus",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Thermococcus litoralis: Thermococcus kodakarensis; KOD",
+   "why": "A different species (KOD polymerase); moved to its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "added answer: Thermococcus kodakarensis <low>",
+   "why": "KOD DNA polymerase comes from T. kodakarensis; was an alias of T. litoralis",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Aspergillus mold: mold; fungus; black mold",
+   "why": "Ambiguous with Penicillium, Rhizopus and Trichoderma",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Squash: cucumber",
+   "why": "Cucumber is a different plant",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-16",
+   "what": "removed aliases from Lacquer tree: sumac",
+   "why": "Sumac (Rhus) is a related but different tree",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-17",
+   "what": "removed aliases from Thrombin: Tisseel; Evicel",
+   "why": "These are fibrin sealants (thrombin plus fibrinogen), different products",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-18",
+   "what": "removed aliases from Tay-Sachs disease: GM2 gangliosidosis; gangliosidosis; hexosaminidase deficiency; GM2",
+   "why": "GM2 gangliosidosis also covers Sandhoff disease, a separate answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-18",
+   "what": "removed aliases from Hurler syndrome: mucopolysaccharidosis; MPS",
+   "why": "Generic MPS fits every mucopolysaccharidosis answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-18",
+   "what": "removed aliases from I-cell disease: mucolipidosis",
+   "why": "Generic; sialidosis (mucolipidosis I) is a separate answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-18",
+   "what": "removed aliases from Gaucher disease: sphingolipidosis",
+   "why": "Generic class term",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from HIV: retrovirus; retroviruses; retroviridae; lentivirus",
+   "why": "Generic virus groups fit many answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from SARS-CoV-2: coronaviruses; coronaviridae",
+   "why": "Generic virus family",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Dengue virus: flavivirus; flaviviridae; flaviviruses",
+   "why": "Generic virus group fits many answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Poliovirus: picornavirus; picornaviridae; picornaviruses",
+   "why": "Generic virus group fits many answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Norovirus: calicivirus; caliciviridae; caliciviruses",
+   "why": "Generic virus group fits several answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Smallpox virus: poxvirus; poxviridae; poxviruses; pox",
+   "why": "Generic virus group fits several answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Sindbis virus: alphavirus; alphaviruses; togaviridae",
+   "why": "Generic virus group fits several answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Tobacco etch virus: potyvirus; potyviridae; potyviruses",
+   "why": "Generic virus group fits several answers",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Bacteriophage T4: phage; bacteriophage; HK97; bacteriophage lambda; lambda phage; lambda",
+   "why": "Generic phage; HK97 and lambda are different phages",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Tick-borne encephalitis virus: Powassan virus; Powassan",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Powassan virus <low>",
+   "why": "Its genome encodes a protease; was an alias of Tick-borne encephalitis virus",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Sindbis virus: Semliki Forest virus; Semliki Forest",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Semliki Forest virus <low>",
+   "why": "Its genome encodes a protease; was an alias of Sindbis virus",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Venezuelan equine encephalitis virus: eastern equine encephalitis virus; EEEV; eastern equine encephalitis",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Eastern equine encephalitis virus <low>",
+   "why": "Its genome encodes a protease; was an alias of Venezuelan equine encephalitis virus",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Venezuelan equine encephalitis virus: western equine encephalitis virus; western equine encephalitis",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Western equine encephalitis virus <low>",
+   "why": "Its genome encodes a protease; was an alias of Venezuelan equine encephalitis virus",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Human coronavirus 229E: OC43; HCoV-OC43",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Human coronavirus OC43 <low>",
+   "why": "Its genome encodes a protease; was an alias of Human coronavirus 229E",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Human coronavirus 229E: NL63",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Human coronavirus NL63 <low>",
+   "why": "Its genome encodes a protease; was an alias of Human coronavirus 229E",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Human coronavirus 229E: HKU1",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Human coronavirus HKU1 <low>",
+   "why": "Its genome encodes a protease; was an alias of Human coronavirus 229E",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Bovine viral diarrhea virus: classical swine fever virus; CSFV; classical swine fever",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Classical swine fever virus <low>",
+   "why": "Its genome encodes a protease; was an alias of Bovine viral diarrhea virus",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from PRRSV: equine arteritis virus; equine arteritis",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Equine arteritis virus <off>",
+   "why": "Its genome encodes a protease; was an alias of PRRSV",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from Porcine epidemic diarrhea virus: transmissible gastroenteritis virus; TGEV; transmissible gastroenteritis",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: Transmissible gastroenteritis virus <low>",
+   "why": "Its genome encodes a protease; was an alias of Porcine epidemic diarrhea virus",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "removed aliases from HHV-6: HHV-7",
+   "why": "Different virus than the answer it was attached to; now its own answer",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-19",
+   "what": "added answer: HHV-7 <low>",
+   "why": "Its genome encodes a protease; was an alias of HHV-6",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-21",
+   "what": "removed answer: RNA helicase",
+   "why": "Most RNA helicases (DEAD-box DDX3X, DDX5, DDX6, eIF4A) are EC 3.6.4.13 hydrolases, not isomerases; only a few such as UPF1 and senataxin are class 5",
+   "source": "UniProt: DDX3X and EIF4A1 EC 3.6.4.13; UPF1 and SETX EC 5.6.2.3; MOV10 EC 5.6.2.5, https://rest.uniprot.org/uniprotkb/search?query=gene_exact:UPF1+AND+organism_id:9606+AND+reviewed:true&fields=gene_primary,ec&format=tsv"
+  },
+  {
+   "id": "enzymes-21",
+   "what": "added answer: UPF1 <low>",
+   "why": "These RNA helicases carry EC 5.6.2.x in UniProt (replaces the too-broad \"RNA helicase\")",
+   "source": "UniProt reviewed human entries with EC 5, https://rest.uniprot.org/uniprotkb/stream?query=(ec:5.*)+AND+(organism_id:9606)+AND+(reviewed:true)"
+  },
+  {
+   "id": "enzymes-21",
+   "what": "removed aliases from Hsp60: TRiC; CCT",
+   "why": "TRiC/CCT subunits are EC 3.6.1.- in UniProt, not class 5",
+   "source": "UniProt CCT2 entry, https://rest.uniprot.org/uniprotkb/search?query=gene_exact:CCT2+AND+organism_id:9606+AND+reviewed:true&fields=gene_primary,ec&format=tsv"
+  },
+  {
+   "id": "enzymes-22",
+   "what": "note: replaced \"turned out to be known enzymes\" with \"retired because no gene matched them\"",
+   "why": "The earlier wording was not supported; sources say the numbers are redundant and unused",
+   "source": "R&D Systems, Matrix Metalloproteinases (MMPs), https://www.rndsystems.com/resources/articles/matrix-metalloproteinases-mmps"
+  },
+  {
+   "id": "enzymes-22",
+   "what": "removed aliases from MMP-9: gelatinase",
+   "why": "Ambiguous with MMP-2 (gelatinase A)",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-23",
+   "what": "removed answer: Pregnancy-associated glycoprotein",
+   "why": "PAGs are largely catalytically inactive aspartic protease relatives",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-23",
+   "what": "removed aliases from Cathepsin D: cathepsin",
+   "why": "Generic; other cathepsins are not aspartic proteases",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-23",
+   "what": "removed aliases from Pepsin: pepsin B",
+   "why": "Pepsin B (parapepsin) is a different enzyme",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-24",
+   "what": "removed answer: Alkaline phosphatase",
+   "why": "Alkaline phosphatase is a metallo-phosphatase, not a serine hydrolase; \"amidase\" is a generic class mostly cysteine/other; PREPL belongs to the serine peptidase family",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-24",
+   "what": "removed answer: Amidase",
+   "why": "Alkaline phosphatase is a metallo-phosphatase, not a serine hydrolase; \"amidase\" is a generic class mostly cysteine/other; PREPL belongs to the serine peptidase family",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-24",
+   "what": "removed answer: PREPL",
+   "why": "Alkaline phosphatase is a metallo-phosphatase, not a serine hydrolase; \"amidase\" is a generic class mostly cysteine/other; PREPL belongs to the serine peptidase family",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-24",
+   "what": "removed aliases from Phospholipase A2: PLA2; phospholipase",
+   "why": "Generic names include secretory PLA2s, which are not serine hydrolases",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-24",
+   "what": "removed aliases from Candida antarctica lipase B: Candida rugosa lipase; Pseudomonas lipase",
+   "why": "Different lipases from CalB",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-28",
+   "what": "removed reject: renin",
+   "why": "Renin was discovered and named in 1898 by Tigerstedt and Bergman",
+   "source": "Wikipedia, Renin, https://en.wikipedia.org/wiki/Renin"
+  },
+  {
+   "id": "enzymes-28",
+   "what": "added answer: Renin <low>",
+   "why": "Renin was discovered and named in 1898 by Tigerstedt and Bergman",
+   "source": "Wikipedia, Renin, https://en.wikipedia.org/wiki/Renin"
+  },
+  {
+   "id": "enzymes-28",
+   "what": "removed aliases from Cellulase: hemicellulase",
+   "why": "Hemicellulase is a different enzyme",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-28",
+   "what": "removed aliases from Lactase: beta-galactosidase",
+   "why": "Beta-galactosidase is the broader class",
+   "source": "General knowledge: standard biochemistry"
+  },
+  {
+   "id": "enzymes-29",
+   "what": "removed aliases from Peptide: antigens",
+   "why": "Antigens are not necessarily peptides",
+   "source": "General knowledge: standard biochemistry"
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+  "changes": [
+    {
+      "id": "cofactors-vitamins-01",
+      "what": "Removed aliases from Folate: vitamin M",
+      "why": "\"vitamin M\" is in this prompt's reject list and is a separate answer in prompt 18; the alias contradicted the reject",
+      "source": "Wikipedia Vitamin nomenclature table (opened)"
+    },
+    {
+      "id": "cofactors-vitamins-01",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-02",
+      "what": "Removed answers: Hyponatremia; Hypoparathyroidism",
+      "why": "Not a deficiency disease from getting too little of a mineral: hyponatremia is mostly water excess or sodium loss; hypoparathyroidism is a gland disorder",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-02",
+      "what": "Removed aliases from Anemia: pallor",
+      "why": "Pallor is a sign, not the condition",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-02",
+      "what": "Removed aliases from Pancytopenia: thrombocytopenia",
+      "why": "Thrombocytopenia is a different, narrower cytopenia",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-02",
+      "what": "Removed aliases from Ophthalmoplegia: nystagmus",
+      "why": "Nystagmus is a different sign",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-02",
+      "what": "Removed aliases from Confusion: psychosis; hallucinations; irritability",
+      "why": "Different symptoms from confusion",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-02",
+      "what": "Removed aliases from Osteoporosis: fractures; broken bones; bone fractures",
+      "why": "Fractures are a consequence, not the disease",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-02",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-03",
+      "what": "Rewrote sources",
+      "why": "Opened and confirmed the list",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-04",
+      "what": "Removed aliases from American persimmon: persimmon; persimmons",
+      "why": "Japanese persimmon has only about 7.5 mg per 100 g in USDA SR Legacy; only the native/American persimmon (66 mg) qualifies",
+      "source": "USDA FoodData Central SR Legacy (API, this session): Persimmons, japanese, raw = 7.5; Persimmons, native, raw = 66"
+    },
+    {
+      "id": "cofactors-vitamins-04",
+      "what": "Renamed answer Mint to Peppermint (alias mint kept); rejected spearmint and Japanese persimmon",
+      "why": "USDA lists peppermint about 32 mg per 100 g but spearmint only about 13 mg",
+      "source": "General knowledge: USDA SR Legacy values for mint (not re-queried this session; API rate limit)"
+    },
+    {
+      "id": "cofactors-vitamins-04",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-05",
+      "what": "Removed aliases from Joint pain: arthritis",
+      "why": "Arthritis is a different condition from joint pain/bleeding",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-05",
+      "what": "Removed aliases from Bleeding gums: mouth sores",
+      "why": "Mouth sores are not gum bleeding",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-05",
+      "what": "Removed aliases from Fractures: osteoporosis; osteopenia",
+      "why": "These are bone diseases, not fractures",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-05",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-06",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-07",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-08",
+      "what": "Rewrote sources",
+      "why": "Opened Wikipedia; the Drouin 2011 PMC page could not be read",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-09",
+      "what": "Removed aliases from Pyridoxal phosphate: vitamin B6; B6",
+      "why": "The vitamin (pyridoxine family) is the parent, not the coenzyme",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-09",
+      "what": "Removed aliases from Tetrahydrofolate: folate; B9; vitamin B9",
+      "why": "Folate is the parent vitamin, not the coenzyme (and folic acid is rejected)",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-09",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-10",
+      "what": "Removed answers: Heme c",
+      "why": "Heme c itself has no sulfur; its thioether links are to the protein cysteines",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-10",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-11",
+      "what": "Removed aliases from Aminoacyl-tRNA: tRNA; transfer RNA",
+      "why": "Uncharged tRNA is not a carrier of an amino acid",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-12",
+      "what": "Removed answers: Asc",
+      "why": "\"Asc\" is not a usual abbreviation (AsA is more common); weak for an exactly-three-letters prompt",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-12",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-13",
+      "what": "Removed aliases from Amino: ammonia; NH3",
+      "why": "Ammonia is not what PLP-type carriers hand over; amino group is",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-16",
+      "what": "Removed aliases from Proguanil: chlorproguanil; cycloguanil",
+      "why": "Different drugs (chlorproguanil, the active metabolite cycloguanil); added as their own answers",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-16",
+      "what": "Added Chlorproguanil and Cycloguanil as separate answers",
+      "why": "Both are DHFR-inhibiting antifolates, previously only aliases of proguanil",
+      "source": "General knowledge: pharmacology of biguanide antimalarials"
+    },
+    {
+      "id": "cofactors-vitamins-16",
+      "what": "Removed answers: Ketotrexate",
+      "why": "Could not confirm that this is a real antifolate drug",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-16",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-17",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-18",
+      "what": "Removed answers: Vitamin O; Vitamin R; Vitamin V; Vitamin W; Vitamin X; Vitamin Y; Vitamin Z",
+      "why": "Wikipedia says there is no consensus these letters were ever given to a supposed vitamin and the Straight Dope calls them nonexistent or unexplained; unconfirmed, so left out",
+      "source": "Wikipedia, Vitamin (opened); Connect Savannah/Straight Dope (opened)"
+    },
+    {
+      "id": "cofactors-vitamins-18",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-19",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-20",
+      "what": "Removed answers: Huppke-Brendel syndrome",
+      "why": "SLC33A1 is an acetyl-CoA transporter; the copper link is not a confirmed vitamin or trace-metal disorder",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-20",
+      "what": "Removed aliases from Vitamin D-dependent rickets: hereditary rickets; inherited rickets; genetic rickets",
+      "why": "Generic terms also cover X-linked hypophosphatemic rickets, which is not a vitamin disorder",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-20",
+      "what": "Removed aliases from Hemochromatosis: iron overload",
+      "why": "Iron overload also arises from transfusion and is not necessarily inherited",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-24",
+      "what": "Removed answers: Carboxylic acid reductase; Ergothioneine synthase; Glycerol-1-phosphate dehydrogenase; Uracil/thymine dehydrogenase",
+      "why": "Could not confirm a nickel, molybdenum, tungsten or vanadium cofactor (carboxylic acid reductase uses Mg, ATP, NADPH and phosphopantetheine)",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-24",
+      "what": "Removed aliases from Nickel superoxide dismutase: superoxide dismutase; SOD",
+      "why": "Generic names cover the Cu/Zn, Mn and Fe enzymes",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-24",
+      "what": "Removed aliases from Vanadium haloperoxidase: chloroperoxidase; bromoperoxidase; haloperoxidase; haloperoxidases; iodoperoxidase",
+      "why": "Most haloperoxidases are heme or metal-free; only the vanadium ones fit",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-24",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-25",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-26",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-27",
+      "what": "Removed aliases from Streptomyces griseus broth: bacteria",
+      "why": "Far too generic; most bacteria are not the source of any vitamin",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-27",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-28",
+      "what": "Removed answers: Mesoporphyrin; Deuteroporphyrin",
+      "why": "Semisynthetic laboratory derivatives of heme, not natural tetrapyrroles",
+      "source": "General knowledge"
+    },
+    {
+      "id": "cofactors-vitamins-28",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    },
+    {
+      "id": "cofactors-vitamins-29",
+      "what": "Removed answers: UTY",
+      "why": "UTY has essentially no demethylase activity in vitro, so it does not oxidize a substrate with Fe(II) and 2-oxoglutarate",
+      "source": "General knowledge: Walport et al. 2014 on KDM6C/UTY activity; UniProt KW-0223 (queried)"
+    },
+    {
+      "id": "cofactors-vitamins-29",
+      "what": "Rewrote sources",
+      "why": "Earlier sources were not opened or could not be confirmed; kept only what was opened this session, marked the rest as general knowledge",
+      "source": "n/a"
+    }
+  ]
+}

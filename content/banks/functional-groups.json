@@ -906,6 +906,13 @@
     {
      "answer": "-uide",
      "tier": "off"
+    },
+    {
+     "answer": "-ite",
+     "tier": "low",
+     "aliases": [
+      "ite"
+     ]
     }
    ]
   },
@@ -938,11 +945,17 @@
     },
     {
      "answer": "Pyrimidine",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "pyrimidine ring"
+     ]
     },
     {
      "answer": "Purine",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "purines"
+     ]
     },
     {
      "answer": "Piperidine",
@@ -969,7 +982,8 @@
      "tier": "mid",
      "aliases": [
       "porphine",
-      "porphin"
+      "porphin",
+      "porphyrin ring"
      ]
     },
     {
@@ -1003,7 +1017,10 @@
     },
     {
      "answer": "Pteridine",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "pteridines"
+     ]
     },
     {
      "answer": "Pterin",
@@ -2163,7 +2180,8 @@
      "tier": "well",
      "aliases": [
       "methylbenzene",
-      "PhMe"
+      "PhMe",
+      "toluol"
      ]
     },
     {
@@ -2796,7 +2814,8 @@
       "E/Z",
       "Z/E isomer",
       "cis",
-      "trans"
+      "trans",
+      "geometrical isomerism"
      ]
     },
     {
@@ -2851,7 +2870,8 @@
       "positional isomerism",
       "regioisomerism",
       "ortho/meta/para",
-      "ortho-meta-para isomer"
+      "ortho-meta-para isomer",
+      "position isomerism"
      ]
     },
     {
@@ -3345,6 +3365,20 @@
     {
      "answer": "ido",
      "tier": "low"
+    },
+    {
+     "answer": "chiro",
+     "tier": "low",
+     "aliases": [
+      "chiro-"
+     ]
+    },
+    {
+     "answer": "muco",
+     "tier": "low",
+     "aliases": [
+      "muco-"
+     ]
     }
    ],
    "reject": [
@@ -3380,7 +3414,8 @@
       "chair conformation",
       "4C1",
       "chair form",
-      "1C4"
+      "1C4",
+      "cyclohexane chair"
      ]
     },
     {
@@ -3433,7 +3468,10 @@
     },
     {
      "answer": "Half-chair",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "half chair conformation"
+     ]
     },
     {
      "answer": "Envelope",
@@ -3498,7 +3536,8 @@
      "aliases": [
       "2'-endo",
       "south pucker",
-      "S-type pucker"
+      "S-type pucker",
+      "south"
      ]
     },
     {
@@ -3507,7 +3546,8 @@
      "aliases": [
       "3'-endo",
       "north pucker",
-      "N-type pucker"
+      "N-type pucker",
+      "north"
      ]
     },
     {
@@ -3878,7 +3918,8 @@
      "answer": "Tartaric acid",
      "tier": "high",
      "aliases": [
-      "tartrate"
+      "tartrate",
+      "tartaric"
      ]
     },
     {
@@ -3910,7 +3951,9 @@
      "tier": "high",
      "aliases": [
       "aspartate",
-      "Asp"
+      "Asp",
+      "L-aspartic acid",
+      "L-aspartate"
      ]
     },
     {
@@ -3918,7 +3961,9 @@
      "tier": "high",
      "aliases": [
       "glutamate",
-      "Glu"
+      "Glu",
+      "L-glutamic acid",
+      "L-glutamate"
      ]
     },
     {
@@ -3953,7 +3998,8 @@
      "tier": "mid",
      "aliases": [
       "oxaloacetate",
-      "OAA"
+      "OAA",
+      "oxalacetic acid"
      ]
     },
     {
@@ -4064,7 +4110,8 @@
      "aliases": [
       "2-hydroxyglutarate",
       "2HG",
-      "alpha-hydroxyglutaric acid"
+      "alpha-hydroxyglutaric acid",
+      "hydroxyglutarate"
      ]
     },
     {
@@ -4665,7 +4712,8 @@
       "fullerene",
       "C60",
       "footballene",
-      "buckyballs"
+      "buckyballs",
+      "fullerenes"
      ]
     },
     {
@@ -4767,7 +4815,10 @@
      "tier": "mid",
      "aliases": [
       "nanotube",
-      "nanotubes"
+      "nanotubes",
+      "buckytube",
+      "bucky tube",
+      "carbon nanotubes"
      ]
     },
     {
@@ -5079,6 +5130,14 @@
      "aliases": [
       "brush polymer"
      ]
+    },
+    {
+     "answer": "Diamantane",
+     "tier": "low"
+    },
+    {
+     "answer": "Triamantane",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -5574,6 +5633,42 @@
      "aliases": [
       "Henry Bent"
      ]
+    },
+    {
+     "answer": "Walden",
+     "tier": "mid"
+    },
+    {
+     "answer": "Ruzicka",
+     "tier": "low"
+    },
+    {
+     "answer": "Taft",
+     "tier": "low"
+    },
+    {
+     "answer": "Corey",
+     "tier": "low"
+    },
+    {
+     "answer": "Pauling",
+     "tier": "low"
+    },
+    {
+     "answer": "Koltun",
+     "tier": "off"
+    },
+    {
+     "answer": "Pitzer",
+     "tier": "low"
+    },
+    {
+     "answer": "Cremer",
+     "tier": "low"
+    },
+    {
+     "answer": "Pople",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5601,7 +5696,10 @@
      "answer": "Esomeprazole",
      "tier": "well",
      "aliases": [
-      "Nexium"
+      "Nexium",
+      "(S)-omeprazole",
+      "S-omeprazole",
+      "esomeprazole magnesium"
      ]
     },
     {
@@ -5610,14 +5708,17 @@
      "aliases": [
       "Lexapro",
       "Cipralex",
-      "escitalopram oxalate"
+      "escitalopram oxalate",
+      "(S)-citalopram",
+      "S-citalopram"
      ]
     },
     {
      "answer": "Levofloxacin",
      "tier": "high",
      "aliases": [
-      "Levaquin"
+      "Levaquin",
+      "levofloxacine"
      ]
     },
     {
@@ -5719,7 +5820,10 @@
     },
     {
      "answer": "Dexketoprofen",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "dexketoprofen trometamol"
+     ]
     },
     {
      "answer": "Cisatracurium",
@@ -5877,6 +5981,14 @@
     {
      "answer": "Levocloperastine",
      "tier": "off"
+    },
+    {
+     "answer": "Levoamphetamine",
+     "tier": "low",
+     "aliases": [
+      "L-amphetamine",
+      "levamfetamine"
+     ]
     }
    ],
    "reject": [
@@ -6141,7 +6253,8 @@
      "tier": "low",
      "aliases": [
       "sulfenate",
-      "sulfenate group"
+      "sulfenate group",
+      "sulfenic"
      ]
     },
     {
@@ -6588,6 +6701,30 @@
     {
      "answer": "Thiosemicarbazide",
      "tier": "low"
+    },
+    {
+     "answer": "Thiocarbonyl",
+     "tier": "low",
+     "aliases": [
+      "thiocarbonyl group",
+      "C=S"
+     ]
+    },
+    {
+     "answer": "Sulfamoyl",
+     "tier": "low"
+    },
+    {
+     "answer": "Thioimidate",
+     "tier": "off"
+    },
+    {
+     "answer": "Isothiourea",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiohydroxamic acid",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -6625,7 +6762,8 @@
       "nitrile",
       "CN",
       "Cyano group",
-      "nitrile group"
+      "nitrile group",
+      "cyanide"
      ]
     },
     {
@@ -6691,7 +6829,11 @@
       "Esters",
       "methyl ester group",
       "alkoxycarbonyl group",
-      "CO2Me group"
+      "CO2Me group",
+      "carboxylate ester",
+      "COOMe",
+      "COOEt",
+      "CO2Et"
      ]
     },
     {
@@ -6733,7 +6875,8 @@
       "Amide group",
       "Amides",
       "carboxamide group",
-      "carbamoyl group"
+      "carbamoyl group",
+      "CONR2"
      ]
     },
     {
@@ -6779,7 +6922,8 @@
       "sulfonyl group",
       "mesyl group",
       "alkylsulfonyl group",
-      "trifluoromethylsulfonyl group"
+      "trifluoromethylsulfonyl group",
+      "SO2Me"
      ]
     },
     {
@@ -6844,6 +6988,20 @@
       "Phosphonate group",
       "dialkyl phosphonate group"
      ]
+    },
+    {
+     "answer": "Diazonium",
+     "tier": "low",
+     "aliases": [
+      "N2+"
+     ]
+    },
+    {
+     "answer": "Acid anhydride",
+     "tier": "low",
+     "aliases": [
+      "anhydride"
+     ]
     }
    ],
    "reject": [
@@ -6890,7 +7048,9 @@
       "5-substituted tetrazole",
       "Tetrazole group",
       "1H-tetrazole group",
-      "5-substituted tetrazole group"
+      "5-substituted tetrazole group",
+      "tetrazolyl",
+      "tetrazol"
      ]
     },
     {
@@ -6915,7 +7075,8 @@
      "tier": "high",
      "aliases": [
       "hydroxamate",
-      "hydroxamate group"
+      "hydroxamate group",
+      "hydroxamic"
      ]
     },
     {
@@ -6923,7 +7084,8 @@
      "tier": "high",
      "aliases": [
       "phosphonate",
-      "phosphonate group"
+      "phosphonate group",
+      "phosphonic"
      ]
     },
     {
@@ -6953,7 +7115,8 @@
       "2,4-thiazolidinedione",
       "Thiazolidinedione group",
       "glitazone group",
-      "2,4-thiazolidinedione group"
+      "2,4-thiazolidinedione group",
+      "thiazolidine-2,4-dione"
      ]
     },
     {
@@ -6961,7 +7124,8 @@
      "tier": "mid",
      "aliases": [
       "boronate",
-      "boronate group"
+      "boronate group",
+      "boronic"
      ]
     },
     {
@@ -7006,7 +7170,9 @@
       "Oxadiazolone group",
       "1,2,4-oxadiazolone group",
       "5-oxo-1,2,4-oxadiazole group",
-      "oxadiazol-5-one group"
+      "oxadiazol-5-one group",
+      "1,2,4-oxadiazol-5-one",
+      "1,2,4-oxadiazol-5(4H)-one"
      ]
     },
     {
@@ -7220,7 +7386,8 @@
      "answer": "Citalopram",
      "tier": "high",
      "aliases": [
-      "Celexa"
+      "Celexa",
+      "citalopram hydrobromide"
      ]
     },
     {
@@ -7774,6 +7941,17 @@
      "aliases": [
       "cefacetrile"
      ]
+    },
+    {
+     "answer": "Pyrotinib",
+     "tier": "low"
+    },
+    {
+     "answer": "Calcium carbimide",
+     "tier": "off",
+     "aliases": [
+      "cyanamide"
+     ]
     }
    ],
    "reject": [
@@ -7852,7 +8030,8 @@
      "aliases": [
       "norethisterone",
       "norethindrone acetate",
-      "norethisterone acetate"
+      "norethisterone acetate",
+      "Aygestin"
      ]
     },
     {
@@ -7918,12 +8097,16 @@
      "tier": "mid",
      "aliases": [
       "Nexplanon",
-      "NuvaRing"
+      "NuvaRing",
+      "Implanon"
      ]
     },
     {
      "answer": "Desogestrel",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Cerazette"
+     ]
     },
     {
      "answer": "Lenacapavir",
@@ -8051,7 +8234,8 @@
      "tier": "low",
      "aliases": [
       "etynodiol diacetate",
-      "ethynodiol"
+      "ethynodiol",
+      "ethinodiol diacetate"
      ]
     },
     {
@@ -8101,7 +8285,8 @@
      "answer": "Methylpentynol",
      "tier": "off",
      "aliases": [
-      "meparfynol"
+      "meparfynol",
+      "methylparafynol"
      ]
     },
     {
@@ -8126,6 +8311,17 @@
     {
      "answer": "Moxestrol",
      "tier": "off"
+    },
+    {
+     "answer": "Parsalmide",
+     "tier": "low"
+    },
+    {
+     "answer": "Quingestanol acetate",
+     "tier": "off",
+     "aliases": [
+      "quingestanol"
+     ]
     }
    ],
    "reject": [
@@ -8166,7 +8362,8 @@
      "tier": "well",
      "aliases": [
       "1H-indole",
-      "indolyl"
+      "indolyl",
+      "benzopyrrole"
      ]
     },
     {
@@ -8185,7 +8382,8 @@
      "answer": "Benzofuran",
      "tier": "high",
      "aliases": [
-      "1-benzofuran"
+      "1-benzofuran",
+      "benzo[b]furan"
      ]
     },
     {
@@ -8193,7 +8391,8 @@
      "tier": "high",
      "aliases": [
       "1H-benzimidazole",
-      "benzoimidazole"
+      "benzoimidazole",
+      "benzo[d]imidazole"
      ]
     },
     {
@@ -8219,20 +8418,26 @@
     },
     {
      "answer": "Quinoxaline",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "benzopyrazine"
+     ]
     },
     {
      "answer": "Benzoxazole",
      "tier": "mid",
      "aliases": [
-      "1,3-benzoxazole"
+      "1,3-benzoxazole",
+      "benzo[d]oxazole"
      ]
     },
     {
      "answer": "Benzothiazole",
      "tier": "mid",
      "aliases": [
-      "1,3-benzothiazole"
+      "1,3-benzothiazole",
+      "benzthiazole",
+      "benzo[d]thiazole"
      ]
     },
     {
@@ -8241,7 +8446,8 @@
      "aliases": [
       "7-azaindole",
       "pyrrolopyridine",
-      "pyrrolo[2,3-b]pyridine"
+      "pyrrolo[2,3-b]pyridine",
+      "1H-pyrrolo[2,3-b]pyridine"
      ]
     },
     {
@@ -8269,7 +8475,11 @@
      "aliases": [
       "1,8-naphthyridine",
       "1,5-naphthyridine",
-      "1,6-naphthyridine"
+      "1,6-naphthyridine",
+      "1,7-naphthyridine",
+      "2,6-naphthyridine",
+      "2,7-naphthyridine",
+      "pyridopyridine"
      ]
     },
     {
@@ -8324,7 +8534,8 @@
      "answer": "Thienopyrimidine",
      "tier": "low",
      "aliases": [
-      "thieno[3,2-d]pyrimidine"
+      "thieno[3,2-d]pyrimidine",
+      "thieno[2,3-d]pyrimidine"
      ]
     },
     {
@@ -8332,7 +8543,8 @@
      "tier": "low",
      "aliases": [
       "1,2-benzisoxazole",
-      "benzoisoxazole"
+      "benzoisoxazole",
+      "benzo[d]isoxazole"
      ]
     },
     {
@@ -8363,7 +8575,11 @@
     },
     {
      "answer": "Triazolopyridine",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "triazolo[4,3-a]pyridine",
+      "[1,2,4]triazolo[1,5-a]pyridine"
+     ]
     },
     {
      "answer": "Imidazopyridazine",
@@ -8508,7 +8724,10 @@
     },
     {
      "answer": "Imidazothiazole",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "imidazo[2,1-b]thiazole"
+     ]
     },
     {
      "answer": "Furopyrimidine",
@@ -8527,7 +8746,10 @@
     },
     {
      "answer": "Imidazopyrimidine",
-     "tier": "off"
+     "tier": "off",
+     "aliases": [
+      "imidazo[1,2-a]pyrimidine"
+     ]
     },
     {
      "answer": "Pyrazolotriazine",
@@ -8552,6 +8774,18 @@
     {
      "answer": "Triazolopyridazine",
      "tier": "off"
+    },
+    {
+     "answer": "Tetrazolopyridine",
+     "tier": "low"
+    },
+    {
+     "answer": "Thienofuran",
+     "tier": "low"
+    },
+    {
+     "answer": "Isothiazolopyridine",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -8593,7 +8827,9 @@
      "tier": "well",
      "aliases": [
       "THF",
-      "oxolane"
+      "oxolane",
+      "oxacyclopentane",
+      "tetramethylene oxide"
      ]
     },
     {
@@ -8601,7 +8837,8 @@
      "tier": "well",
      "aliases": [
       "azinane",
-      "piperidinyl"
+      "piperidinyl",
+      "azacyclohexane"
      ]
     },
     {
@@ -8609,7 +8846,8 @@
      "tier": "high",
      "aliases": [
       "azolidine",
-      "azacyclopentane"
+      "azacyclopentane",
+      "tetrahydropyrrole"
      ]
     },
     {
@@ -8668,7 +8906,8 @@
      "tier": "mid",
      "aliases": [
       "THP",
-      "oxane"
+      "oxane",
+      "oxacyclohexane"
      ]
     },
     {
@@ -8680,7 +8919,9 @@
      "tier": "mid",
      "aliases": [
       "thiolane",
-      "THT"
+      "THT",
+      "thiacyclopentane",
+      "tetramethylene sulfide"
      ]
     },
     {
@@ -8700,7 +8941,8 @@
      "tier": "low",
      "aliases": [
       "homopiperidine",
-      "hexamethyleneimine"
+      "hexamethyleneimine",
+      "azacycloheptane"
      ]
     },
     {
@@ -8758,7 +9000,8 @@
      "tier": "low",
      "aliases": [
       "tetrahydrothiopyran",
-      "pentamethylene sulfide"
+      "pentamethylene sulfide",
+      "thiacyclohexane"
      ]
     },
     {
@@ -8893,7 +9136,8 @@
      "answer": "Thiazinane",
      "tier": "low",
      "aliases": [
-      "1,3-thiazinane"
+      "1,3-thiazinane",
+      "tetrahydrothiazine"
      ]
     },
     {
@@ -8968,6 +9212,10 @@
     {
      "answer": "Thiepane",
      "tier": "off"
+    },
+    {
+     "answer": "1,2-Dioxolane",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -8994,7 +9242,11 @@
     "dihydropyran",
     "tetrahydroquinoline",
     "imidazole",
-    "thiazole"
+    "thiazole",
+    "pyrrolidinone",
+    "piperidone",
+    "caprolactam",
+    "butyrolactone"
    ]
   },
   {
@@ -9079,7 +9331,8 @@
       "chiral phosphine",
       "P-stereogenic phosphine",
       "phosphines",
-      "DIPAMP"
+      "DIPAMP",
+      "P-chiral phosphine"
      ]
     },
     {
@@ -9147,12 +9400,18 @@
       "iridium complex",
       "chiral metal complex",
       "tris(bidentate) complex",
-      "Ru(phen)3"
+      "Ru(phen)3",
+      "octahedral complex"
      ]
     },
     {
      "answer": "Tröger's base",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "troger base",
+      "troger's base",
+      "tröger base"
+     ]
     },
     {
      "answer": "Cyclophane",
@@ -9386,6 +9645,34 @@
       "phosphotriester",
       "phosphate ester"
      ]
+    },
+    {
+     "answer": "SPINOL",
+     "tier": "low"
+    },
+    {
+     "answer": "NOBIN",
+     "tier": "low"
+    },
+    {
+     "answer": "VANOL",
+     "tier": "off"
+    },
+    {
+     "answer": "VAPOL",
+     "tier": "off"
+    },
+    {
+     "answer": "Ansa compound",
+     "tier": "off"
+    },
+    {
+     "answer": "Sulfilimine",
+     "tier": "low"
+    },
+    {
+     "answer": "Phosphonium",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -9414,7 +9701,10 @@
    "answers": [
     {
      "answer": "Acridine",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "benzo[b]quinoline"
+     ]
     },
     {
      "answer": "Carbazole",
@@ -9442,7 +9732,9 @@
      "tier": "high",
      "aliases": [
       "1,10-phenanthroline",
-      "phen"
+      "phen",
+      "4,7-phenanthroline",
+      "1,7-phenanthroline"
      ]
     },
     {
@@ -9468,7 +9760,11 @@
       "alpha-carboline",
       "gamma-carboline",
       "pyrido[3,4-b]indole",
-      "azacarbazole"
+      "azacarbazole",
+      "delta-carboline",
+      "pyrido[2,3-b]indole",
+      "pyrido[4,3-b]indole",
+      "pyrido[3,2-b]indole"
      ]
     },
     {
@@ -9477,7 +9773,10 @@
     },
     {
      "answer": "Phenanthridine",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "benzo[c]quinoline"
+     ]
     },
     {
      "answer": "Dibenzazepine",
@@ -9578,14 +9877,18 @@
     },
     {
      "answer": "Pyrroloquinoline",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "pyrrolo[3,2,1-ij]quinoline"
+     ]
     },
     {
      "answer": "Benzoquinoline",
      "tier": "low",
      "aliases": [
       "benzo[h]quinoline",
-      "benzo[g]quinoline"
+      "benzo[g]quinoline",
+      "benzo[f]quinoline"
      ]
     },
     {
@@ -9594,7 +9897,10 @@
     },
     {
      "answer": "Dibenzoxepin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "dibenzoxepine"
+     ]
     },
     {
      "answer": "Pyrimidoindole",
@@ -9799,6 +10105,33 @@
     {
      "answer": "Alloxazine",
      "tier": "low"
+    },
+    {
+     "answer": "Phenarsazine",
+     "tier": "off"
+    },
+    {
+     "answer": "Dibenzothiepine",
+     "tier": "low",
+     "aliases": [
+      "dibenzothiepin"
+     ]
+    },
+    {
+     "answer": "Pyrazinoindole",
+     "tier": "low"
+    },
+    {
+     "answer": "Furoindole",
+     "tier": "off"
+    },
+    {
+     "answer": "Imidazobenzimidazole",
+     "tier": "off"
+    },
+    {
+     "answer": "Pyrimidobenzimidazole",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -9848,7 +10181,8 @@
       "phosphoester group",
       "phosphoric acid ester group",
       "phosphomonoester group",
-      "phospho group"
+      "phospho group",
+      "phosphate monoester"
      ]
     },
     {
@@ -9910,7 +10244,8 @@
       "phosphonium ion",
       "Phosphonium group",
       "phosphonium salt group",
-      "phosphonium ion group"
+      "phosphonium ion group",
+      "tetraalkylphosphonium"
      ]
     },
     {
@@ -10312,6 +10647,10 @@
     {
      "answer": "Phospholane",
      "tier": "low"
+    },
+    {
+     "answer": "Phosphine borane",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -10491,7 +10830,8 @@
      "answer": "Pyridine",
      "tier": "well",
      "aliases": [
-      "pyridyl"
+      "pyridyl",
+      "pyridines"
      ]
     },
     {
@@ -10500,7 +10840,9 @@
      "aliases": [
       "BCP",
       "bicyclopentane",
-      "bicyclo[1.1.1]pentyl"
+      "bicyclo[1.1.1]pentyl",
+      "BCPs",
+      "BCP ring"
      ]
     },
     {
@@ -10508,14 +10850,16 @@
      "tier": "high",
      "aliases": [
       "cubyl",
-      "1,4-cubane"
+      "1,4-cubane",
+      "cubanes"
      ]
     },
     {
      "answer": "Thiophene",
      "tier": "high",
      "aliases": [
-      "thienyl"
+      "thienyl",
+      "thiophenes"
      ]
     },
     {
@@ -10623,7 +10967,8 @@
      "answer": "Norbornane",
      "tier": "low",
      "aliases": [
-      "bicyclo[2.2.1]heptane"
+      "bicyclo[2.2.1]heptane",
+      "norbornyl"
      ]
     },
     {
@@ -10644,7 +10989,8 @@
      "answer": "Spiro[3.3]heptane",
      "tier": "low",
      "aliases": [
-      "spiroheptane"
+      "spiroheptane",
+      "spiro[3.3]heptyl"
      ]
     },
     {
@@ -10652,7 +10998,8 @@
      "tier": "low",
      "aliases": [
       "2-oxabicyclo[2.1.1]hexane",
-      "oxa-BCH"
+      "oxa-BCH",
+      "oxabicyclohexane"
      ]
     },
     {
@@ -10715,7 +11062,10 @@
      "tier": "off",
      "aliases": [
       "carboranes",
-      "dicarba-closo-dodecaborane"
+      "dicarba-closo-dodecaborane",
+      "o-carborane",
+      "m-carborane",
+      "p-carborane"
      ]
     },
     {
@@ -10733,7 +11083,8 @@
      "answer": "Oxabicyclo[2.2.2]octane",
      "tier": "off",
      "aliases": [
-      "2-oxabicyclo[2.2.2]octane"
+      "2-oxabicyclo[2.2.2]octane",
+      "oxabicyclooctane"
      ]
     },
     {
@@ -10813,7 +11164,9 @@
       "azo compound group",
       "diazene group",
       "azobenzene group",
-      "diimide group"
+      "diimide group",
+      "azo dye",
+      "azobenzenes"
      ]
     },
     {
@@ -10854,7 +11207,8 @@
       "Diazonium group",
       "diazonium salt group",
       "diazonium ion group",
-      "aryldiazonium group"
+      "aryldiazonium group",
+      "alkyl diazonium"
      ]
     },
     {
@@ -10875,7 +11229,8 @@
      "answer": "Pyrazole",
      "tier": "high",
      "aliases": [
-      "Pyrazole group"
+      "Pyrazole group",
+      "1,2-diazole"
      ]
     },
     {
@@ -10909,7 +11264,8 @@
      "answer": "Pyridazine",
      "tier": "mid",
      "aliases": [
-      "Pyridazine group"
+      "Pyridazine group",
+      "1,2-diazine"
      ]
     },
     {
@@ -10929,14 +11285,16 @@
       "Nitrosamine group",
       "N-nitrosamine group",
       "N-nitroso group",
-      "nitrosoamine group"
+      "nitrosoamine group",
+      "nitrosamines"
      ]
     },
     {
      "answer": "Acylhydrazone",
      "tier": "low",
      "aliases": [
-      "Acylhydrazone group"
+      "Acylhydrazone group",
+      "N-acyl hydrazone"
      ]
     },
     {
@@ -10964,7 +11322,9 @@
      "answer": "Benzotriazole",
      "tier": "low",
      "aliases": [
-      "Benzotriazole group"
+      "Benzotriazole group",
+      "1H-benzotriazole",
+      "benzo[d][1,2,3]triazole"
      ]
     },
     {
@@ -11115,7 +11475,8 @@
      "aliases": [
       "sulfonohydrazide",
       "Sulfonyl hydrazide group",
-      "sulfonohydrazide group"
+      "sulfonohydrazide group",
+      "tosylhydrazide"
      ]
     },
     {
@@ -11136,14 +11497,16 @@
      "answer": "Carbazate",
      "tier": "low",
      "aliases": [
-      "Carbazate group"
+      "Carbazate group",
+      "hydrazinecarboxylate"
      ]
     },
     {
      "answer": "Pentazole",
      "tier": "low",
      "aliases": [
-      "Pentazole group"
+      "Pentazole group",
+      "pentazolate"
      ]
     },
     {
@@ -11355,6 +11718,10 @@
     {
      "answer": "Thiosemicarbazide",
      "tier": "low"
+    },
+    {
+     "answer": "Aminoguanidine",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -11398,7 +11765,8 @@
      "tier": "high",
      "aliases": [
       "Macrobid",
-      "Macrodantin"
+      "Macrodantin",
+      "Furadantin"
      ]
     },
     {
@@ -11770,6 +12138,10 @@
     {
      "answer": "Aranidipine",
      "tier": "off"
+    },
+    {
+     "answer": "Furaltadone",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -11826,7 +12198,13 @@
       "enone group",
       "enones",
       "α,β-unsaturated carbonyl group",
-      "alpha,beta-unsaturated ketone group"
+      "alpha,beta-unsaturated ketone group",
+      "ynone",
+      "enal",
+      "acrolein",
+      "cyanoacrylamide",
+      "cyanoacrylate",
+      "aza-Michael acceptor"
      ]
     },
     {
@@ -11842,7 +12220,10 @@
       "nitroaromatic group",
       "nitroarene group",
       "nitrobenzene group",
-      "aryl nitro group"
+      "aryl nitro group",
+      "aromatic nitro",
+      "aliphatic nitro",
+      "nitroalkane"
      ]
     },
     {
@@ -11851,7 +12232,8 @@
      "aliases": [
       "formaldehyde",
       "Aldehyde group",
-      "formaldehyde group"
+      "formaldehyde group",
+      "aldehydes"
      ]
     },
     {
@@ -11875,7 +12257,8 @@
       "Aniline group",
       "aromatic amine group",
       "arylamine group",
-      "benzidine group"
+      "benzidine group",
+      "primary aromatic amine"
      ]
     },
     {
@@ -12010,7 +12393,8 @@
       "Azo group",
       "azo compound group",
       "diazo dye group",
-      "aryl azo group"
+      "aryl azo group",
+      "azo dye"
      ]
     },
     {
@@ -12172,7 +12556,8 @@
      "aliases": [
       "acyl hydrazide",
       "Hydrazide group",
-      "acyl hydrazide group"
+      "acyl hydrazide group",
+      "acylhydrazine"
      ]
     },
     {
@@ -12405,7 +12790,8 @@
      "answer": "Beta-lactam",
      "tier": "low",
      "aliases": [
-      "Beta-lactam group"
+      "Beta-lactam group",
+      "azetidinone"
      ]
     },
     {
@@ -12506,6 +12892,56 @@
       "2-halopyridine group",
       "halopyrimidine"
      ]
+    },
+    {
+     "answer": "Phenylenediamine",
+     "tier": "low"
+    },
+    {
+     "answer": "Triazene",
+     "tier": "low"
+    },
+    {
+     "answer": "Thione",
+     "tier": "low",
+     "aliases": [
+      "thioketone"
+     ]
+    },
+    {
+     "answer": "Isonitrile",
+     "tier": "low",
+     "aliases": [
+      "isocyanide"
+     ]
+    },
+    {
+     "answer": "Sulfonic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Acyl cyanide",
+     "tier": "off"
+    },
+    {
+     "answer": "Long alkyl chain",
+     "tier": "off",
+     "aliases": [
+      "aliphatic long chain",
+      "long aliphatic chain"
+     ]
+    },
+    {
+     "answer": "Phenylhydrazine",
+     "tier": "low"
+    },
+    {
+     "answer": "Heavy metal",
+     "tier": "off"
+    },
+    {
+     "answer": "Pyrogallol",
+     "tier": "off"
     }
    ]
   }

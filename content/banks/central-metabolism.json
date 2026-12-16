@@ -569,6 +569,13 @@
             "para-cresol",
             "cresol"
           ]
+        },
+        {
+          "answer": "Ethyl acetate",
+          "tier": "off",
+          "aliases": [
+            "ethyl ethanoate"
+          ]
         }
       ],
       "reject": [
@@ -1901,7 +1908,9 @@
           "aliases": [
             "insulin-like growth factor 1",
             "IGF1",
-            "somatomedin C"
+            "somatomedin C",
+            "insulin-like growth factor",
+            "IGF"
           ]
         },
         {
@@ -2783,6 +2792,18 @@
             "aluminum phosphide",
             "AlP"
           ]
+        },
+        {
+          "answer": "Funiculosin",
+          "tier": "off"
+        },
+        {
+          "answer": "Ossamycin",
+          "tier": "off"
+        },
+        {
+          "answer": "Cytovaricin",
+          "tier": "off"
         }
       ],
       "reject": [
@@ -2825,14 +2846,17 @@
           "answer": "Krebs",
           "tier": "well",
           "aliases": [
-            "Hans Krebs"
+            "Hans Krebs",
+            "Krebs cycle",
+            "Krebs-Henseleit"
           ]
         },
         {
           "answer": "Calvin",
           "tier": "high",
           "aliases": [
-            "Melvin Calvin"
+            "Melvin Calvin",
+            "Calvin cycle"
           ]
         },
         {
@@ -2841,21 +2865,24 @@
           "aliases": [
             "Gerty Cori",
             "Carl Cori",
-            "Cori and Cori"
+            "Cori and Cori",
+            "Cori cycle"
           ]
         },
         {
           "answer": "Warburg",
           "tier": "high",
           "aliases": [
-            "Otto Warburg"
+            "Otto Warburg",
+            "Warburg effect"
           ]
         },
         {
           "answer": "Pasteur",
           "tier": "mid",
           "aliases": [
-            "Louis Pasteur"
+            "Louis Pasteur",
+            "Pasteur effect"
           ]
         },
         {
@@ -2878,7 +2905,8 @@
           "answer": "Crabtree",
           "tier": "mid",
           "aliases": [
-            "Herbert Crabtree"
+            "Herbert Crabtree",
+            "Crabtree effect"
           ]
         },
         {
@@ -2900,7 +2928,8 @@
           "answer": "Randle",
           "tier": "mid",
           "aliases": [
-            "Philip Randle"
+            "Philip Randle",
+            "Randle cycle"
           ]
         },
         {
@@ -2959,7 +2988,8 @@
           "tier": "low",
           "aliases": [
             "Marshall Hatch",
-            "Hal Hatch"
+            "Hal Hatch",
+            "Hatch-Slack"
           ]
         },
         {
@@ -2981,7 +3011,8 @@
           "tier": "low",
           "aliases": [
             "Samuel Rapoport",
-            "Samuel Mitja Rapoport"
+            "Samuel Mitja Rapoport",
+            "Rapoport-Luebering"
           ]
         },
         {
@@ -3197,6 +3228,28 @@
           "tier": "off",
           "aliases": [
             "Helge Holo"
+          ]
+        },
+        {
+          "answer": "Werkman",
+          "tier": "low",
+          "aliases": [
+            "Chester Werkman"
+          ]
+        },
+        {
+          "answer": "Lohmann",
+          "tier": "low",
+          "aliases": [
+            "Karl Lohmann",
+            "Lohmann reaction"
+          ]
+        },
+        {
+          "answer": "Horecker",
+          "tier": "low",
+          "aliases": [
+            "Bernard Horecker"
           ]
         }
       ],
@@ -3458,7 +3511,10 @@
             "acetylated protein",
             "acetylated tubulin",
             "acetylated p53",
-            "acetyl histones"
+            "acetyl histones",
+            "lysine acetylation",
+            "protein acetylation",
+            "acetylated lysine residue"
           ]
         },
         {
@@ -3917,7 +3973,8 @@
             "type IV glycogen storage disease",
             "type 4 glycogen storage disease",
             "Andersen's",
-            "Andersen"
+            "Andersen",
+            "Anderson disease"
           ]
         },
         {
@@ -4379,6 +4436,72 @@
             "POLG disease",
             "POLG disorders"
           ]
+        },
+        {
+          "answer": "Diabetes mellitus",
+          "tier": "high",
+          "aliases": [
+            "diabetes",
+            "type 1 diabetes",
+            "type 2 diabetes",
+            "T1D",
+            "T2D",
+            "neonatal diabetes",
+            "monogenic diabetes"
+          ]
+        },
+        {
+          "answer": "Glycogen storage disease",
+          "tier": "high",
+          "aliases": [
+            "GSD",
+            "glycogen storage diseases",
+            "glycogenosis"
+          ]
+        },
+        {
+          "answer": "Mitochondrial disease",
+          "tier": "mid",
+          "aliases": [
+            "mitochondrial disorder",
+            "respiratory chain disorder",
+            "OXPHOS disease"
+          ]
+        },
+        {
+          "answer": "Chronic progressive external ophthalmoplegia",
+          "tier": "low",
+          "aliases": [
+            "CPEO",
+            "PEO"
+          ]
+        },
+        {
+          "answer": "Hereditary leiomyomatosis and renal cell cancer",
+          "tier": "low",
+          "aliases": [
+            "HLRCC"
+          ]
+        },
+        {
+          "answer": "Hereditary paraganglioma",
+          "tier": "low",
+          "aliases": [
+            "SDH-deficient paraganglioma",
+            "familial paraganglioma",
+            "paraganglioma",
+            "pheochromocytoma-paraganglioma syndrome",
+            "SDH deficiency",
+            "complex II deficiency"
+          ]
+        },
+        {
+          "answer": "Glucose-galactose malabsorption",
+          "tier": "low",
+          "aliases": [
+            "SGLT1 deficiency",
+            "congenital glucose-galactose malabsorption"
+          ]
         }
       ],
       "reject": [
@@ -4411,7 +4534,10 @@
           "aliases": [
             "lactic acid",
             "L-lactate",
-            "D-lactate"
+            "D-lactate",
+            "2-hydroxypropanoate",
+            "2-hydroxypropionate",
+            "2-hydroxypropanoic acid"
           ]
         },
         {
@@ -4455,7 +4581,9 @@
           "tier": "mid",
           "aliases": [
             "DHAP",
-            "glycerone phosphate"
+            "glycerone phosphate",
+            "triose phosphate",
+            "triosephosphate"
           ]
         },
         {
@@ -4473,7 +4601,10 @@
             "3PG",
             "3-PG",
             "3-PGA",
-            "3-phosphoglyceric acid"
+            "3-phosphoglyceric acid",
+            "phosphoglycerate",
+            "phosphoglyceric acid",
+            "PGA"
           ]
         },
         {
@@ -4542,7 +4673,9 @@
             "glycerol 3 phosphate",
             "sn-glycerol-3-phosphate",
             "glycerol phosphate",
-            "Gro3P"
+            "Gro3P",
+            "alpha-glycerophosphate",
+            "glycerophosphate"
           ]
         },
         {
@@ -4885,7 +5018,8 @@
             "C4 pathway",
             "C4 carbon fixation",
             "C4 photosynthesis",
-            "C4"
+            "C4",
+            "Hatch-Slack"
           ]
         },
         {
@@ -4922,7 +5056,11 @@
         },
         {
           "answer": "Purine nucleotide cycle",
-          "tier": "low"
+          "tier": "low",
+          "aliases": [
+            "nucleotide cycle",
+            "adenylosuccinate cycle"
+          ]
         },
         {
           "answer": "Gamma-glutamyl cycle",
@@ -4964,7 +5102,8 @@
           "tier": "low",
           "aliases": [
             "astrocyte-neuron lactate shuttle",
-            "cell-cell lactate shuttle"
+            "cell-cell lactate shuttle",
+            "ANLS"
           ]
         },
         {
@@ -5015,7 +5154,10 @@
           "aliases": [
             "Foyer-Halliwell-Asada pathway",
             "Foyer-Halliwell-Asada cycle",
-            "glutathione-ascorbate cycle"
+            "glutathione-ascorbate cycle",
+            "Halliwell-Asada cycle",
+            "Halliwell-Asada pathway",
+            "Halliwell-Asada"
           ]
         },
         {
@@ -5050,7 +5192,12 @@
         },
         {
           "answer": "Proline cycle",
-          "tier": "low"
+          "tier": "low",
+          "aliases": [
+            "P5C cycle",
+            "proline-P5C cycle",
+            "proline-pyrroline-5-carboxylate cycle"
+          ]
         },
         {
           "answer": "Phosphoinositide cycle",
@@ -5161,6 +5308,30 @@
           "aliases": [
             "Lynen cycle",
             "hydroxymethylglutaryl-CoA cycle"
+          ]
+        },
+        {
+          "answer": "Pyruvate cycling",
+          "tier": "low",
+          "aliases": [
+            "pyruvate cycle",
+            "pyruvate-citrate cycle",
+            "pyruvate-isocitrate cycle"
+          ]
+        },
+        {
+          "answer": "Glycogen shunt",
+          "tier": "low",
+          "aliases": [
+            "glycogen cycle"
+          ]
+        },
+        {
+          "answer": "Kok cycle",
+          "tier": "off",
+          "aliases": [
+            "S-state cycle",
+            "Kok-Joliot cycle"
           ]
         }
       ],
@@ -5521,6 +5692,36 @@
           "answer": "HEX",
           "tier": "low",
           "aliases": []
+        },
+        {
+          "answer": "Succinyl phosphonate",
+          "tier": "low",
+          "aliases": [
+            "SP",
+            "carboxyethyl succinyl phosphonate",
+            "CESP",
+            "triethyl succinyl phosphonate",
+            "TESP"
+          ]
+        },
+        {
+          "answer": "Acetyl phosphinate",
+          "tier": "off",
+          "aliases": [
+            "AcPMe",
+            "methyl acetylphosphonate"
+          ]
+        },
+        {
+          "answer": "PFKFB3 inhibitors",
+          "tier": "low",
+          "aliases": [
+            "3PO",
+            "PFK15",
+            "PFK158",
+            "KAN0438757",
+            "PFKFB3 inhibitor"
+          ]
         }
       ],
       "reject": [
@@ -5533,7 +5734,8 @@
         "telaglenastat",
         "acetoacetate",
         "idelalisib",
-        "enolase"
+        "enolase",
+        "dichloroacetic acid"
       ]
     },
     {
@@ -5560,7 +5762,9 @@
           "tier": "high",
           "aliases": [
             "FAD",
-            "flavin adenine dinucleotide"
+            "flavin adenine dinucleotide",
+            "flavin",
+            "flavoprotein"
           ]
         },
         {
@@ -5583,7 +5787,8 @@
           "answer": "Cytochrome c",
           "tier": "high",
           "aliases": [
-            "cyt c"
+            "cyt c",
+            "cytochrome"
           ]
         },
         {
@@ -5607,7 +5812,14 @@
             "iron-sulfur center",
             "2Fe-2S",
             "4Fe-4S",
-            "iron-sulfur"
+            "iron-sulfur",
+            "3Fe-4S",
+            "Fe3S4",
+            "Fe2S2",
+            "Fe4S4",
+            "iron-sulphur cluster",
+            "iron sulphur cluster",
+            "iron-sulphur"
           ]
         },
         {
@@ -5706,7 +5918,11 @@
             "cytochrome bH",
             "cytochrome bL",
             "cytochrome b562",
-            "cytochrome b566"
+            "cytochrome b566",
+            "b562",
+            "b566",
+            "bL",
+            "bH"
           ]
         },
         {
@@ -5761,6 +5977,25 @@
             "Fe",
             "heme iron",
             "iron ion"
+          ]
+        },
+        {
+          "answer": "Electron transfer flavoprotein",
+          "tier": "low",
+          "aliases": [
+            "ETF",
+            "ETFA",
+            "ETFB"
+          ]
+        },
+        {
+          "answer": "ETF-ubiquinone oxidoreductase",
+          "tier": "off",
+          "aliases": [
+            "ETF-QO",
+            "ETFQO",
+            "ETFDH",
+            "electron transfer flavoprotein-ubiquinone oxidoreductase"
           ]
         }
       ],
@@ -6632,6 +6867,124 @@
             "carotenes",
             "alpha-carotene"
           ]
+        },
+        {
+          "answer": "Glucuronate",
+          "tier": "low",
+          "aliases": [
+            "glucuronic acid",
+            "glucuronide"
+          ]
+        },
+        {
+          "answer": "Mannose",
+          "tier": "low",
+          "aliases": [
+            "D-mannose"
+          ]
+        },
+        {
+          "answer": "Xylose",
+          "tier": "low",
+          "aliases": [
+            "D-xylose"
+          ]
+        },
+        {
+          "answer": "Sorbitol",
+          "tier": "low",
+          "aliases": [
+            "glucitol"
+          ]
+        },
+        {
+          "answer": "Mannitol",
+          "tier": "low",
+          "aliases": [
+            "D-mannitol"
+          ]
+        },
+        {
+          "answer": "Sphingomyelin",
+          "tier": "low",
+          "aliases": [
+            "sphingomyelins"
+          ]
+        },
+        {
+          "answer": "Ceramide",
+          "tier": "off",
+          "aliases": [
+            "ceramides"
+          ]
+        },
+        {
+          "answer": "Acetoacetate",
+          "tier": "low",
+          "aliases": [
+            "acetoacetic acid"
+          ]
+        },
+        {
+          "answer": "Glycocholate",
+          "tier": "low",
+          "aliases": [
+            "glycocholic acid"
+          ]
+        },
+        {
+          "answer": "Heparin",
+          "tier": "low"
+        },
+        {
+          "answer": "Chondroitin sulfate",
+          "tier": "off",
+          "aliases": [
+            "chondroitin",
+            "chondroitin sulphate"
+          ]
+        },
+        {
+          "answer": "Dermatan sulfate",
+          "tier": "off",
+          "aliases": [
+            "dermatan",
+            "dermatan sulphate"
+          ]
+        },
+        {
+          "answer": "Keratan sulfate",
+          "tier": "off",
+          "aliases": [
+            "keratan",
+            "keratan sulphate"
+          ]
+        },
+        {
+          "answer": "Pipecolate",
+          "tier": "off",
+          "aliases": [
+            "pipecolic acid",
+            "homopipecolic acid"
+          ]
+        },
+        {
+          "answer": "Stercobilin",
+          "tier": "off",
+          "aliases": [
+            "stercobilinogen"
+          ]
+        },
+        {
+          "answer": "Cystathionine",
+          "tier": "off"
+        },
+        {
+          "answer": "Palmitoleate",
+          "tier": "low",
+          "aliases": [
+            "palmitoleic acid"
+          ]
         }
       ],
       "reject": [
@@ -6690,7 +7043,13 @@
             "PKM2",
             "PKM",
             "PKLR",
-            "PKM1"
+            "PKM1",
+            "pyruvate kinase M2",
+            "pyruvate kinase M1",
+            "pyruvate kinase L",
+            "pyruvate kinase R",
+            "PKR",
+            "PKL"
           ]
         },
         {
@@ -6700,7 +7059,11 @@
             "PDH",
             "PDC",
             "pyruvate dehydrogenase complex",
-            "PDHA1"
+            "PDHA1",
+            "PDHB",
+            "pyruvate dehydrogenase E1",
+            "pyruvate dehydrogenase E1 component",
+            "E1 component"
           ]
         },
         {
@@ -6735,7 +7098,11 @@
             "ALAT",
             "transaminase",
             "aminotransferase",
-            "alanine-pyruvate transaminase"
+            "alanine-pyruvate transaminase",
+            "pyruvate transaminase",
+            "pyruvate aminotransferase",
+            "GPT1",
+            "GPT2"
           ]
         },
         {
@@ -6769,7 +7136,8 @@
             "PFOR",
             "pyruvate ferredoxin oxidoreductase",
             "pyruvate synthase",
-            "POR"
+            "POR",
+            "nifJ"
           ]
         },
         {
@@ -6809,12 +7177,19 @@
             "serine deaminase",
             "L-serine dehydratase",
             "SDS",
-            "D-serine dehydratase"
+            "D-serine dehydratase",
+            "L-serine ammonia-lyase",
+            "serine/threonine dehydratase"
           ]
         },
         {
           "answer": "Pyruvate oxidase",
-          "tier": "mid"
+          "tier": "mid",
+          "aliases": [
+            "pyruvate:quinone oxidoreductase",
+            "PoxB",
+            "pyruvate dehydrogenase (quinone)"
+          ]
         },
         {
           "answer": "KDPG aldolase",
@@ -7102,6 +7477,28 @@
           "aliases": [
             "2-keto-3-deoxygluconate aldolase"
           ]
+        },
+        {
+          "answer": "Lactate oxidase",
+          "tier": "low",
+          "aliases": [
+            "L-lactate oxidase",
+            "lactate oxidase LOX"
+          ]
+        },
+        {
+          "answer": "Pyruvate-flavodoxin oxidoreductase",
+          "tier": "low",
+          "aliases": [
+            "YdbK"
+          ]
+        },
+        {
+          "answer": "Pyruvate:NADP+ oxidoreductase",
+          "tier": "off",
+          "aliases": [
+            "PNO"
+          ]
         }
       ],
       "reject": [
@@ -7120,7 +7517,8 @@
         "DAHP synthase",
         "FPP synthetase",
         "amine dehydrogenase",
-        "UPP synthetase"
+        "UPP synthetase",
+        "pyruvate dehydrogenase phosphatase"
       ]
     },
     {
@@ -7494,7 +7892,8 @@
           "answer": "Humanin",
           "tier": "low",
           "aliases": [
-            "HN"
+            "HN",
+            "humanin peptide"
           ]
         },
         {
@@ -7502,7 +7901,8 @@
           "tier": "off",
           "aliases": [
             "MOTSc",
-            "MOTS"
+            "MOTS",
+            "MOTS-c peptide"
           ]
         },
         {
@@ -7580,7 +7980,8 @@
             "uncoupling protein 1",
             "uncoupling protein",
             "UCP",
-            "uncoupling proteins"
+            "uncoupling proteins",
+            "SLC25A7"
           ]
         },
         {
@@ -7604,7 +8005,8 @@
           "tier": "mid",
           "aliases": [
             "salicylic acid",
-            "salicylates"
+            "salicylates",
+            "sodium salicylate"
           ]
         },
         {
@@ -7618,7 +8020,12 @@
             "oleate",
             "linoleic acid",
             "oleic acid",
-            "palmitic acid"
+            "palmitic acid",
+            "free fatty acid",
+            "LCFA",
+            "lauric acid",
+            "stearic acid",
+            "arachidonic acid"
           ]
         },
         {
@@ -7632,14 +8039,16 @@
           "answer": "UCP2",
           "tier": "mid",
           "aliases": [
-            "uncoupling protein 2"
+            "uncoupling protein 2",
+            "SLC25A8"
           ]
         },
         {
           "answer": "UCP3",
           "tier": "mid",
           "aliases": [
-            "uncoupling protein 3"
+            "uncoupling protein 3",
+            "SLC25A9"
           ]
         },
         {
@@ -7745,7 +8154,8 @@
             "SF-6847",
             "malonoben",
             "AG17",
-            "AG-17"
+            "AG-17",
+            "tyrphostin"
           ]
         },
         {
@@ -7777,7 +8187,12 @@
             "AAC",
             "ADP/ATP carrier",
             "ANT1",
-            "ANT2"
+            "ANT2",
+            "ANT3",
+            "SLC25A4",
+            "SLC25A5",
+            "SLC25A6",
+            "SLC25A31"
           ]
         },
         {
@@ -7931,6 +8346,10 @@
           "aliases": [
             "gramicidin-S"
           ]
+        },
+        {
+          "answer": "Fluazinam",
+          "tier": "low"
         }
       ],
       "reject": [
@@ -7972,7 +8391,9 @@
           "tier": "well",
           "aliases": [
             "CS",
-            "citrate synthetase"
+            "citrate synthetase",
+            "citrate (Si)-synthase",
+            "citrate synthase (Si)"
           ]
         },
         {
@@ -7982,7 +8403,10 @@
             "MDH",
             "MDH1",
             "MDH2",
-            "malic dehydrogenase"
+            "malic dehydrogenase",
+            "mitochondrial malate dehydrogenase",
+            "cytosolic malate dehydrogenase",
+            "S-malate dehydrogenase"
           ]
         },
         {
@@ -7990,7 +8414,10 @@
           "tier": "high",
           "aliases": [
             "PC",
-            "PCase"
+            "PCase",
+            "Pyc",
+            "PCX",
+            "Pcx"
           ]
         },
         {
@@ -8001,7 +8428,14 @@
             "phosphoenolpyruvate carboxykinase",
             "PCK1",
             "PCK2",
-            "PCK"
+            "PCK",
+            "PEPCK-C",
+            "PEPCK-M",
+            "PEPCK1",
+            "PEPCK2",
+            "phosphoenolpyruvate carboxykinase (GTP)",
+            "PckA",
+            "PEPCK (ATP)"
           ]
         },
         {
@@ -8028,7 +8462,8 @@
           "aliases": [
             "PEPC",
             "phosphoenolpyruvate carboxylase",
-            "PPC"
+            "PPC",
+            "PEPCase"
           ]
         },
         {
@@ -8046,7 +8481,11 @@
           "tier": "low",
           "aliases": [
             "CitF",
-            "citrate (pro-3S)-lyase"
+            "citrate (pro-3S)-lyase",
+            "CitE",
+            "citrate lyase complex",
+            "CitDEF",
+            "citryl-ACP lyase"
           ]
         },
         {
@@ -8055,7 +8494,11 @@
           "aliases": [
             "OAD",
             "FAHD1",
-            "OAA decarboxylase"
+            "OAA decarboxylase",
+            "oxalacetate decarboxylase",
+            "sodium-pumping oxaloacetate decarboxylase",
+            "oxaloacetate decarboxylase Na+ pump",
+            "OadA"
           ]
         },
         {
@@ -8064,7 +8507,10 @@
           "aliases": [
             "ME1",
             "ME2",
-            "malate dehydrogenase (decarboxylating)"
+            "malate dehydrogenase (decarboxylating)",
+            "malate dehydrogenase (oxaloacetate-decarboxylating)",
+            "MaeB",
+            "SfcA"
           ]
         },
         {
@@ -8095,7 +8541,10 @@
           "answer": "Methylmalonyl-CoA carboxytransferase",
           "tier": "low",
           "aliases": [
-            "transcarboxylase"
+            "transcarboxylase",
+            "oxaloacetate transcarboxylase",
+            "methylmalonyl-CoA transcarboxylase",
+            "methylmalonyl-CoA:pyruvate transcarboxylase"
           ]
         },
         {
@@ -8111,7 +8560,8 @@
           "answer": "Oxaloacetate tautomerase",
           "tier": "low",
           "aliases": [
-            "OAA tautomerase"
+            "OAA tautomerase",
+            "oxaloacetate keto-enol tautomerase"
           ]
         },
         {
@@ -8124,7 +8574,8 @@
           "aliases": [
             "oxaloacetate acetylhydrolase",
             "oxaloacetate hydrolase",
-            "OAH"
+            "OAH",
+            "oxalacetase"
           ]
         },
         {
@@ -8183,6 +8634,13 @@
           "aliases": [
             "pyridoxamine-oxaloacetate aminotransferase"
           ]
+        },
+        {
+          "answer": "PEP carboxytransphosphorylase",
+          "tier": "off",
+          "aliases": [
+            "phosphoenolpyruvate carboxytransphosphorylase"
+          ]
         }
       ],
       "reject": [
@@ -8228,7 +8686,11 @@
             "PDH",
             "PDC",
             "pyruvate dehydrogenase complex",
-            "PDHA1"
+            "PDHA1",
+            "PDHc",
+            "PDH complex",
+            "PDHB",
+            "pyruvate dehydrogenase E1"
           ]
         },
         {
@@ -8241,7 +8703,12 @@
             "IDH3",
             "isocitrate dehydrogenase 1",
             "isocitrate dehydrogenase 2",
-            "isocitrate dehydrogenase 3"
+            "isocitrate dehydrogenase 3",
+            "IDH3A",
+            "IDH3B",
+            "IDH3G",
+            "ICDH",
+            "isocitrate dehydrogenase NADP"
           ]
         },
         {
@@ -8279,7 +8746,8 @@
             "6PGD",
             "PGD",
             "6PGDH",
-            "phosphogluconate dehydrogenase"
+            "phosphogluconate dehydrogenase",
+            "6-phosphogluconate dehydrogenase (decarboxylating)"
           ]
         },
         {
@@ -8318,7 +8786,10 @@
             "GAD67",
             "GAD1",
             "GAD2",
-            "glutamic acid decarboxylase"
+            "glutamic acid decarboxylase",
+            "glutamate decarboxylase 1",
+            "glutamate decarboxylase 2",
+            "glutamate decarboxylase 65"
           ]
         },
         {
@@ -8358,7 +8829,9 @@
             "UMPS",
             "UMP synthase",
             "orotidine-5-monophosphate decarboxylase",
-            "orotidylate decarboxylase"
+            "orotidylate decarboxylase",
+            "uridine monophosphate synthase",
+            "UMP synthetase"
           ]
         },
         {
@@ -8371,7 +8844,8 @@
             "branched chain alpha-keto acid dehydrogenase",
             "BCKDHA",
             "BCKDHB",
-            "BCKD"
+            "BCKD",
+            "2-oxoisovalerate dehydrogenase"
           ]
         },
         {
@@ -8445,14 +8919,16 @@
           "answer": "Uroporphyrinogen decarboxylase",
           "tier": "low",
           "aliases": [
-            "UROD"
+            "UROD",
+            "uroporphyrinogen III decarboxylase"
           ]
         },
         {
           "answer": "Coproporphyrinogen oxidase",
           "tier": "low",
           "aliases": [
-            "CPOX"
+            "CPOX",
+            "coproporphyrinogen III oxidase"
           ]
         },
         {
@@ -8482,7 +8958,8 @@
             "glycine dehydrogenase",
             "glycine cleavage system",
             "P protein",
-            "glycine cleavage enzyme"
+            "glycine cleavage enzyme",
+            "glycine dehydrogenase (decarboxylating)"
           ]
         },
         {
@@ -8588,7 +9065,8 @@
           "tier": "low",
           "aliases": [
             "DHTKD1",
-            "alpha-ketoadipate dehydrogenase"
+            "alpha-ketoadipate dehydrogenase",
+            "OADH"
           ]
         },
         {
@@ -8668,7 +9146,8 @@
           "answer": "Ethylmalonyl-CoA decarboxylase",
           "tier": "off",
           "aliases": [
-            "ECHDC1"
+            "ECHDC1",
+            "methylmalonyl-CoA decarboxylase"
           ]
         },
         {
@@ -8851,7 +9330,8 @@
           "aliases": [
             "aa-tRNA",
             "charged tRNA",
-            "aminoacylated tRNA"
+            "aminoacylated tRNA",
+            "glycyl-tRNA"
           ]
         },
         {
@@ -8862,7 +9342,13 @@
             "palmitoyl-CoA",
             "thioester",
             "thioesters",
-            "acyl-CoAs"
+            "acyl-CoAs",
+            "butyryl-CoA",
+            "acetoacetyl-CoA",
+            "crotonyl-CoA",
+            "citryl-CoA",
+            "myristoyl-CoA",
+            "oleoyl-CoA"
           ]
         },
         {
@@ -8940,7 +9426,9 @@
             "SAM",
             "AdoMet",
             "SAMe",
-            "S-adenosyl-L-methionine"
+            "S-adenosyl-L-methionine",
+            "active methionine",
+            "activated methionine"
           ]
         },
         {
@@ -8965,7 +9453,9 @@
             "aminoacyl-AMP",
             "acyl adenylate",
             "acyl-AMP",
-            "acyladenylate"
+            "acyladenylate",
+            "acetyl adenylate",
+            "acetyl-AMP"
           ]
         },
         {
@@ -8994,7 +9484,11 @@
             "phosphoaspartate",
             "phosphorylated aspartate",
             "acyl phosphate",
-            "acyl phosphates"
+            "acyl phosphates",
+            "glutamyl phosphate",
+            "gamma-glutamyl phosphate",
+            "succinyl phosphate",
+            "beta-aspartyl phosphate"
           ]
         },
         {
@@ -9057,7 +9551,8 @@
           "aliases": [
             "acyl-ACP",
             "acetyl-ACP",
-            "malonyl-ACP"
+            "malonyl-ACP",
+            "S-acyl-ACP"
           ]
         },
         {
@@ -9075,6 +9570,107 @@
             "dNTPs",
             "deoxynucleotide triphosphate",
             "deoxyribonucleoside triphosphate"
+          ]
+        },
+        {
+          "answer": "PRPP",
+          "tier": "low",
+          "aliases": [
+            "phosphoribosyl pyrophosphate",
+            "5-phosphoribosyl-1-pyrophosphate",
+            "phosphoribosyl diphosphate"
+          ]
+        },
+        {
+          "answer": "Nucleoside triphosphates",
+          "tier": "low",
+          "aliases": [
+            "NTP",
+            "NTPs",
+            "nucleotide triphosphates",
+            "nucleoside triphosphate",
+            "nucleotide triphosphate"
+          ]
+        },
+        {
+          "answer": "FAD",
+          "tier": "low",
+          "aliases": [
+            "flavin adenine dinucleotide"
+          ]
+        },
+        {
+          "answer": "NADP+",
+          "tier": "low",
+          "aliases": [
+            "nicotinamide adenine dinucleotide phosphate"
+          ]
+        },
+        {
+          "answer": "UDP-glucuronate",
+          "tier": "low",
+          "aliases": [
+            "UDP-glucuronic acid",
+            "UDPGA"
+          ]
+        },
+        {
+          "answer": "CDP-choline",
+          "tier": "low",
+          "aliases": [
+            "citicoline",
+            "cytidine diphosphate choline"
+          ]
+        },
+        {
+          "answer": "CDP-diacylglycerol",
+          "tier": "off",
+          "aliases": [
+            "CDP-DAG",
+            "CDP-diglyceride"
+          ]
+        },
+        {
+          "answer": "Isopentenyl pyrophosphate",
+          "tier": "low",
+          "aliases": [
+            "IPP",
+            "isopentenyl diphosphate"
+          ]
+        },
+        {
+          "answer": "Dimethylallyl pyrophosphate",
+          "tier": "low",
+          "aliases": [
+            "DMAPP",
+            "dimethylallyl diphosphate"
+          ]
+        },
+        {
+          "answer": "Farnesyl pyrophosphate",
+          "tier": "low",
+          "aliases": [
+            "FPP",
+            "farnesyl diphosphate"
+          ]
+        },
+        {
+          "answer": "Carboxybiotin",
+          "tier": "off",
+          "aliases": [
+            "N-carboxybiotin",
+            "carboxylated biotin"
+          ]
+        },
+        {
+          "answer": "Ubiquitin thioester",
+          "tier": "off",
+          "aliases": [
+            "E2-ubiquitin",
+            "E1-ubiquitin thioester",
+            "ubiquitin-E1 thioester",
+            "SUMO thioester",
+            "ubiquitin-E2 thioester"
           ]
         }
       ],
@@ -9116,7 +9712,11 @@
           "aliases": [
             "NO3",
             "NO3-",
-            "nitrates"
+            "nitrates",
+            "sodium nitrate",
+            "potassium nitrate",
+            "KNO3",
+            "NaNO3"
           ]
         },
         {
@@ -9145,7 +9745,31 @@
             "ferric oxide",
             "iron oxides",
             "hematite",
-            "ferric citrate"
+            "ferric citrate",
+            "goethite",
+            "lepidocrocite",
+            "akaganeite",
+            "schwertmannite",
+            "jarosite",
+            "magnetite",
+            "FeOOH",
+            "Fe(OH)3",
+            "Fe2O3",
+            "Fe3O4",
+            "iron(III) oxide",
+            "iron oxyhydroxide",
+            "iron hydroxide",
+            "Fe(III)-citrate",
+            "Fe(III)-NTA",
+            "Fe(III)-EDTA",
+            "ferric chloride",
+            "FeCl3",
+            "clay minerals",
+            "structural Fe(III)",
+            "nontronite",
+            "smectite",
+            "iron minerals",
+            "oxidized iron"
           ]
         },
         {
@@ -9194,7 +9818,15 @@
             "manganese dioxide",
             "manganese oxide",
             "manganese(IV)",
-            "Mn"
+            "Mn",
+            "Mn(III)",
+            "Mn3+",
+            "manganese(III)",
+            "birnessite",
+            "manganese oxides",
+            "Mn oxide",
+            "Mn oxides",
+            "manganese(IV) oxide"
           ]
         },
         {
@@ -9307,7 +9939,13 @@
             "anode",
             "graphite electrode",
             "graphite",
-            "anodes"
+            "anodes",
+            "carbon cloth",
+            "carbon electrode",
+            "poised electrode",
+            "electrode surface",
+            "solid electrode",
+            "carbon felt"
           ]
         },
         {
@@ -9338,7 +9976,28 @@
             "halogenated organics",
             "chlorinated ethenes",
             "tetrachloroethylene",
-            "haloalkanes"
+            "haloalkanes",
+            "chlorophenol",
+            "3-chlorobenzoate",
+            "chlorobenzoate",
+            "hexachlorobenzene",
+            "polychlorinated biphenyls",
+            "PCB",
+            "dioxins",
+            "chloroform",
+            "trichloroethane",
+            "1,1,1-trichloroethane",
+            "dichloroethene",
+            "DCE",
+            "cis-DCE",
+            "trans-DCE",
+            "dichloroethylene",
+            "halorespiration",
+            "organohalide respiration",
+            "chlorinated compounds",
+            "chlorinated hydrocarbons",
+            "chlorinated organics",
+            "halogenated compounds"
           ]
         },
         {
@@ -9425,7 +10084,8 @@
           "aliases": [
             "anthraquinone-2,6-disulfonate",
             "anthraquinone-2,6-disulfonic acid",
-            "quinones"
+            "quinones",
+            "anthraquinone"
           ]
         }
       ],
@@ -9497,7 +10157,10 @@
             "F0 subunit",
             "membrane domain",
             "F zero",
-            "base"
+            "base",
+            "F(0) complex",
+            "Fo complex",
+            "ATP synthase F(0) complex"
           ]
         },
         {
@@ -9509,7 +10172,10 @@
             "β",
             "ATP5F1B",
             "ATP5B",
-            "catalytic subunit"
+            "catalytic subunit",
+            "ATP synthase beta",
+            "ATP synthase subunit beta",
+            "ATP synthase beta subunit"
           ]
         },
         {
@@ -9521,7 +10187,10 @@
             "α",
             "ATP5F1A",
             "ATP5A",
-            "ATP5A1"
+            "ATP5A1",
+            "ATP synthase alpha",
+            "ATP synthase subunit alpha",
+            "ATP synthase alpha subunit"
           ]
         },
         {
@@ -9534,7 +10203,10 @@
             "ATP5F1C",
             "ATP5C1",
             "gamma stalk",
-            "gamma shaft"
+            "gamma shaft",
+            "ATP synthase gamma",
+            "ATP synthase subunit gamma",
+            "ATP synthase gamma subunit"
           ]
         },
         {
@@ -9551,7 +10223,8 @@
             "ATP5MC2",
             "ATP5MC3",
             "proteolipid",
-            "ATP5G1"
+            "ATP5G1",
+            "ATP synthase subunit c"
           ]
         },
         {
@@ -9593,7 +10266,9 @@
             "subunit delta",
             "δ",
             "ATP5F1D",
-            "ATP5D"
+            "ATP5D",
+            "ATP synthase delta",
+            "ATP synthase subunit delta"
           ]
         },
         {
@@ -9604,7 +10279,9 @@
             "subunit epsilon",
             "ε",
             "ATP5F1E",
-            "ATP5E"
+            "ATP5E",
+            "ATP synthase epsilon",
+            "ATP synthase subunit epsilon"
           ]
         },
         {
@@ -9621,7 +10298,8 @@
             "proton half-channel",
             "half channels",
             "proton pore",
-            "proton half-channels"
+            "proton half-channels",
+            "ATP synthase subunit a"
           ]
         },
         {
@@ -9631,7 +10309,8 @@
             "b",
             "b subunit",
             "ATP5PB",
-            "ATP5F1"
+            "ATP5F1",
+            "ATP synthase subunit b"
           ]
         },
         {
@@ -9652,7 +10331,8 @@
             "d",
             "d subunit",
             "ATP5PD",
-            "ATP5H"
+            "ATP5H",
+            "ATP synthase subunit d"
           ]
         },
         {
@@ -9674,7 +10354,11 @@
             "ATP5IF1",
             "ATPIF1",
             "ATPase inhibitor",
-            "inhibitor protein"
+            "inhibitor protein",
+            "IF1 protein",
+            "IF1 inhibitor",
+            "ATP synthase inhibitory factor",
+            "ATPase inhibitory factor"
           ]
         },
         {
@@ -9694,7 +10378,8 @@
             "e",
             "e subunit",
             "ATP5ME",
-            "ATP5I"
+            "ATP5I",
+            "ATP synthase subunit e"
           ]
         },
         {
@@ -9704,7 +10389,8 @@
             "f",
             "f subunit",
             "ATP5MF",
-            "ATP5J2"
+            "ATP5J2",
+            "ATP synthase subunit f"
           ]
         },
         {
@@ -9714,7 +10400,8 @@
             "g",
             "g subunit",
             "ATP5MG",
-            "ATP5L"
+            "ATP5L",
+            "ATP synthase subunit g"
           ]
         },
         {
@@ -9724,7 +10411,8 @@
             "subunit k",
             "ATP5MK",
             "k subunit",
-            "USMG5"
+            "USMG5",
+            "ATP5MD"
           ]
         },
         {
@@ -9746,7 +10434,18 @@
             "DMAC2L",
             "factor B",
             "ATP5S",
-            "ATPW"
+            "ATPW",
+            "coupling factor B"
+          ]
+        },
+        {
+          "answer": "Cyclophilin D",
+          "tier": "low",
+          "aliases": [
+            "CypD",
+            "PPIF",
+            "cyclophilin F",
+            "CyPD"
           ]
         }
       ],

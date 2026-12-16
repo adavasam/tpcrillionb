@@ -1,0 +1,958 @@
+{
+ "changes": [
+  {
+   "id": "model-organisms-genetics-01",
+   "what": "add answer NALM-6 (low)",
+   "why": "Human pre-B ALL line used in knockout screens, typed as NALM6",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-03",
+   "what": "alias wrinkled seed, wrinkled pea, wrinkled form -> Wrinkled seeds",
+   "why": "Singular phrasing of the same form",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-03",
+   "what": "alias round seed, round pea, round form -> Round seeds",
+   "why": "Singular phrasing of the same form",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-03",
+   "what": "alias yellow seed, yellow pea -> Yellow seeds",
+   "why": "Singular phrasing of the same form",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-03",
+   "what": "alias green seed, green pea -> Green seeds",
+   "why": "Singular phrasing of the same form",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-03",
+   "what": "alias dwarf stem, dwarf plant -> Short plants",
+   "why": "Mendel called the short form dwarf",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-04",
+   "what": "alias CC the cat, CC cat -> Cat",
+   "why": "Name of first cloned cat",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-04",
+   "what": "alias cynomolgus -> Crab-eating macaque",
+   "why": "Zhong Zhong and Hua Hua were cloned cynomolgus macaques",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "what": "alias taste of PTC, PTC taste, PTC tasting ability -> Bitter taste",
+   "why": "Same trait",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "what": "alias sneezing in sun, sneezing when looking at the sun -> Photic sneeze reflex",
+   "why": "Same trait",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "what": "alias dark skin, light skin -> Skin color",
+   "why": "Same trait",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "what": "alias asparagus smell, smelling asparagus pee, asparagus urine smell -> Asparagus pee smell",
+   "why": "Same trait",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "what": "alias coffee consumption, how much coffee you drink, caffeine habit -> Caffeine metabolism",
+   "why": "Same trait, other wording",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "what": "add answer Tetrachromacy (off)",
+   "why": "Extra opsin variants linked in some carriers of X-linked opsin variants",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-06",
+   "what": "alias sweet taste -> Sweet tooth",
+   "why": "Same trait",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-07",
+   "what": "add answer Heteroploid (low)",
+   "why": "Word ending in -ploid",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-07",
+   "what": "reject polyploidy",
+   "why": "Close in spelling to accepted -ploid words but end in -ploidy, not -ploid",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-07",
+   "what": "reject aneuploidy",
+   "why": "Close in spelling to accepted -ploid words but end in -ploidy, not -ploid",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-07",
+   "what": "reject tetraploidy",
+   "why": "Close in spelling to accepted -ploid words but end in -ploidy, not -ploid",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-08",
+   "what": "alias Royal disease, royal hemophilia -> Hemophilia B",
+   "why": "The royal disease is hemophilia B in Victoria descendants",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-08",
+   "what": "add answer Thrombophilia (low)",
+   "why": "Inherited clotting tendency",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-08",
+   "what": "add answer Ferroportin disease (off)",
+   "why": "Inherited iron overload condition (type 4 hemochromatosis)",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer Fischer rat thyroid (FRT) (low)",
+   "why": "Rat thyroid epithelial line used for polarized transport studies",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer PAC2 (off)",
+   "why": "Zebrafish embryonic fibroblast line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer ZFL (off)",
+   "why": "Zebrafish liver cell line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer BY-2 (low)",
+   "why": "Tobacco suspension cell line used as the plant HeLa",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer J558 (off)",
+   "why": "Mouse myeloma line used for antibody expression",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer ST cells (off)",
+   "why": "Pig testis cell line used in virology",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer Marc-145 (off)",
+   "why": "Monkey kidney line used for PRRSV",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer BSC-40 (off)",
+   "why": "African green monkey kidney line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer MLE-12 (off)",
+   "why": "Mouse lung epithelial line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer FL5.12 (off)",
+   "why": "Mouse IL-3 dependent pro-B line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer BW5147 (off)",
+   "why": "Mouse T lymphoma line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer NG108-15 (off)",
+   "why": "Mouse neuroblastoma x rat glioma hybrid line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "add answer N1E-115 (off)",
+   "why": "Mouse neuroblastoma line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "alias NSO, NSO cells -> NS0",
+   "why": "Same mouse myeloma line, common misspelling",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-09",
+   "what": "alias Swiss 3T3, Swiss 3T3 cells -> NIH 3T3",
+   "why": "Swiss 3T3 is the original 3T3 line",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "add answer MECP2 duplication syndrome (low)",
+   "why": "X-linked neurodevelopmental disorder from MECP2 gain",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias fragile X-associated tremor ataxia, Fragile X-associated tremor ataxia syndrome -> Fragile X tremor/ataxia syndrome",
+   "why": "Same disease, longer name",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias Menke, Menke disease -> Menkes disease",
+   "why": "Spelling variants",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias Immune dysregulation polyendocrinopathy enteropathy X-linked, immune dysregulation polyendocrinopathy enteropathy X-linked syndrome -> IPEX syndrome",
+   "why": "Spelled-out name of IPEX",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias Hunter's, Hunter's syndrome, Hunters syndrome -> Hunter syndrome",
+   "why": "Possessive form",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias Rett's syndrome -> Rett syndrome",
+   "why": "Possessive form",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias X-linked adrenal hypoplasia, NR0B1 adrenal hypoplasia, DAX1 -> Adrenal hypoplasia congenita",
+   "why": "Same disease, other names (NR0B1/DAX1, Xp21)",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "add answer X-linked congenital stationary night blindness (off)",
+   "why": "Caused by NYX or CACNA1F variants on the X chromosome",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "add answer X-linked amelogenesis imperfecta (off)",
+   "why": "AMELX variants on Xp22 cause enamel defects",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias CFNS -> Craniofrontonasal syndrome",
+   "why": "Same disease",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "add answer Allan-Herndon-Dudley syndrome (off)",
+   "why": "SLC16A2 (MCT8) variants on Xq13 cause it",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias X-linked creatine deficiency, creatine transporter defect -> Creatine transporter deficiency",
+   "why": "Same disease",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-10",
+   "what": "alias Charcot-Marie-Tooth X -> Charcot-Marie-Tooth disease type X",
+   "why": "Same disease",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-11",
+   "what": "add answer fat facets (low)",
+   "why": "Real Drosophila gene name (deubiquitinase)",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-11",
+   "what": "add answer stoned (low)",
+   "why": "Real Drosophila gene (stoned), synaptic vesicle recycling",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-11",
+   "what": "add answer torpedo (low)",
+   "why": "Torpedo is the classic allele name for Egfr in Drosophila",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-11",
+   "what": "add answer gigas (low)",
+   "why": "Drosophila gigas is the Tsc2 gene (tuberous sclerosis complex 2)",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-11",
+   "what": "add answer Daughters against dpp (low)",
+   "why": "Dad is a real Drosophila gene (Smad6/7-like), named after Mad",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "alias Looptail, Loop-tail, Vangl2 Lp -> LP/J",
+   "why": "Same mutant, spelled-out name",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Danforth's short tail (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Curly tail (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Crooked tail (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Flexed tail (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Leaden (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Ashen (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Pink-eyed dilution (low)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Caracul (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Wellhaarig (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Jolting (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Leaner (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Rolling Nagoya (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer Patch (off)",
+   "why": "Classic named mouse mutant listed in Mouse Genome Informatics",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "add answer NCG (off)",
+   "why": "Immunodeficient strain: NOD CRISPR Prkdc Il2rg (NCG) from GemPharmatech",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-12",
+   "what": "alias Pax3 Splotch, Sp mouse -> Splotch",
+   "why": "Splotch is a Pax3 mutant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-13",
+   "what": "add answer Euglena (low)",
+   "why": "Photosynthetic euglenoid commonly grouped with algae in research",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-13",
+   "what": "alias Lathyrus -> Sweet pea",
+   "why": "Latin name; sweet pea studied by Bateson and Punnett",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-14",
+   "what": "alias Herpes simplex, herpes simplex virus 1 -> Herpes simplex virus",
+   "why": "Same virus",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-14",
+   "what": "alias Mu -> Mu phage",
+   "why": "Same phage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-15",
+   "what": "alias epigenetic inheritance, epigenetic transmission -> Transgenerational epigenetic inheritance",
+   "why": "Same concept",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "add answer Mann-Whitney U test (off)",
+   "why": "Statistical test named for H. Mann and D. Whitney, used in genetics too",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "add answer Mendelian randomization (low)",
+   "why": "Genetic epidemiology method named after Mendel",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "alias Chargaff's -> Chargaff's rules",
+   "why": "Same rule",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "alias Haldane's -> Haldane's rule",
+   "why": "Same rule",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "reject Mullerian",
+   "why": "Close to Muller / Southern blot but not named after a person",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "reject Northern blot",
+   "why": "Close to Muller / Southern blot but not named after a person",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "reject Western blot",
+   "why": "Close to Muller / Southern blot but not named after a person",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "add answer Bloom syndrome (off)",
+   "why": "Named after dermatologist David Bloom; recessive chromosome instability disorder",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "add answer Werner syndrome (off)",
+   "why": "Named after Otto Werner, adult progeroid syndrome from WRN",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "add answer Cockayne syndrome (off)",
+   "why": "Named after Edward Cockayne, DNA repair disorder",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-16",
+   "what": "add answer Wiskott-Aldrich syndrome (off)",
+   "why": "Named after Wiskott and Aldrich, X-linked immunodeficiency",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-17",
+   "what": "alias hereditary breast cancer, familial breast cancer -> Hereditary breast and ovarian cancer",
+   "why": "BRCA-related cancer is autosomal dominant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-17",
+   "what": "alias familial hypertrophic cardiomyopathy, familial HCM -> Hypertrophic cardiomyopathy",
+   "why": "Same disease, mostly autosomal dominant sarcomere variants",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-17",
+   "what": "alias hereditary motor and sensory neuropathy, HMSN -> Charcot-Marie-Tooth disease",
+   "why": "CMT is also called HMSN",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-17",
+   "what": "alias PTEN hamartoma, PTEN hamartoma tumour syndrome -> Cowden syndrome",
+   "why": "Same disease",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-17",
+   "what": "add answer Hereditary neuralgic amyotrophy (off)",
+   "why": "Autosomal dominant SEPT9-related",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-17",
+   "what": "alias hereditary leiomyomatosis, hereditary leiomyomatosis and renal cell carcinoma -> Hereditary leiomyomatosis and renal cell cancer",
+   "why": "Same disease",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-17",
+   "what": "add answer Familial combined hyperlipidemia (off)",
+   "why": "Common autosomal dominant lipid disorder",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-19",
+   "what": "add answer Blastoderm (low)",
+   "why": "Early Drosophila embryo tissue layer",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-19",
+   "what": "alias clasper, genital clasper -> Genitalia",
+   "why": "Singular",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-19",
+   "what": "alias anal pad, larval anal pads -> Anus",
+   "why": "Singular",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-20",
+   "what": "alias hearing screening -> Hearing loss",
+   "why": "Hearing screen is the newborn test for hearing loss",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-20",
+   "what": "alias CCHD screening, critical heart defects, critical congenital heart defects, pulse oximetry screening -> Congenital heart disease",
+   "why": "Pulse oximetry screen for critical congenital heart disease",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer American Bobtail (low)",
+   "why": "Cat breed defined by a dominant short-tail variant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "alias merle, merle coat, red merle -> Australian shepherd",
+   "why": "Merle coat pattern comes from a SILV/PMEL insertion",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Brindle (low)",
+   "why": "Brindle coat is a K locus (CBD103/ Agouti) variant in dogs",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Sable (off)",
+   "why": "Dog sable coat from agouti locus variants",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Piebald (low)",
+   "why": "MITF variants underlie piebald white spotting in dogs",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Tuxedo cat (low)",
+   "why": "White spotting gene (KIT) in cats",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Orange cat (low)",
+   "why": "Orange coat from the sex-linked O (ARHGAP36) variant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Mackerel tabby (off)",
+   "why": "Mackerel versus blotched tabby is a Taqpep variant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Tobiano (off)",
+   "why": "Horse pattern from a KIT inversion",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "alias Overo, frame overo -> American Paint Horse",
+   "why": "Frame overo is an EDNRB variant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Sabino (off)",
+   "why": "Horse sabino 1 is a KIT variant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Splash white (off)",
+   "why": "Horse splash white is an MITF variant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "alias Roan, roan horse, roan coat -> Shorthorn cattle",
+   "why": "Roan is a KIT variant in horses and cattle",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Dun (off)",
+   "why": "Dun dilution is a TBX3 variant in horses",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Dutch rabbit (off)",
+   "why": "Dutch marking pattern comes from a single locus",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Lionhead (off)",
+   "why": "Mane is a dominant allele",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Mulefoot pig (off)",
+   "why": "Solid-hoofed pig trait is a single dominant allele",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-21",
+   "what": "add answer Polled cattle (off)",
+   "why": "Hornless polled trait is a single locus variant",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-22",
+   "what": "add answer stardust (low)",
+   "why": "Real zebrafish mutant (stardust, a Crb/Mpp5 gene)",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-22",
+   "what": "alias bon, bonnie & clyde -> bonnie and clyde",
+   "why": "Symbol",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-22",
+   "what": "alias nok -> nagie oko",
+   "why": "Official gene symbol",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-22",
+   "what": "alias pgy -> piggytail",
+   "why": "Symbol",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-22",
+   "what": "alias sih -> silent heart",
+   "why": "Symbol",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer goa (off)",
+   "why": "C. elegans gene class (e.g. goa-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer sos (off)",
+   "why": "C. elegans gene class (e.g. sos-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer ama (off)",
+   "why": "C. elegans gene class (e.g. ama-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer apl (off)",
+   "why": "C. elegans gene class (e.g. apl-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer ast (off)",
+   "why": "C. elegans gene class (e.g. ast-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer clr (off)",
+   "why": "C. elegans gene class (e.g. clr-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer cog (off)",
+   "why": "C. elegans gene class (e.g. cog-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer drp (off)",
+   "why": "C. elegans gene class (e.g. drp-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer eef (off)",
+   "why": "C. elegans gene class (e.g. eef-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer fox (off)",
+   "why": "C. elegans gene class (e.g. fox-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer isw (off)",
+   "why": "C. elegans gene class (e.g. isw-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer jkk (off)",
+   "why": "C. elegans gene class (e.g. jkk-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer ket (off)",
+   "why": "C. elegans gene class (e.g. ket-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-23",
+   "what": "add answer pry (off)",
+   "why": "C. elegans gene class (e.g. pry-1) listed in WormBase gene class list",
+   "source": "WormBase gene classes, https://wormbase.org/"
+  },
+  {
+   "id": "model-organisms-genetics-24",
+   "what": "alias Friedreich -> Friedreich's ataxia",
+   "why": "Short form",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-25",
+   "what": "add answer Missense (mid)",
+   "why": "Standard mutation-effect term, consistent with accepted nonsense and silent",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-25",
+   "what": "alias nonsense mutation -> Truncating (nonsense or frameshift)",
+   "why": "Same term",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-25",
+   "what": "add answer Dominant lethal (low)",
+   "why": "Mutation lethal in one copy",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "add answer IMD3 (off)",
+   "why": "Yeast IMP dehydrogenase paralog (guanine nucleotide synthesis) like IMD2",
+   "source": "SGD, https://www.yeastgenome.org/"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "add answer IMD4 (off)",
+   "why": "Yeast IMP dehydrogenase paralog (guanine nucleotide synthesis) like IMD2",
+   "source": "SGD, https://www.yeastgenome.org/"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "alias ura3-52, URA3 marker -> URA3",
+   "why": "Allele/marker usage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "alias leu2-3,112, leu2-3112, LEU2 marker -> LEU2",
+   "why": "Allele/marker usage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "alias his3-11, his3-1, HIS3 marker -> HIS3",
+   "why": "Allele/marker usage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "alias trp1-1, trp1-289, TRP1 marker -> TRP1",
+   "why": "Allele/marker usage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "alias ade2-1, ade2-101, ADE2 marker -> ADE2",
+   "why": "Allele/marker usage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "alias LYS2 marker -> LYS2",
+   "why": "Marker usage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-27",
+   "what": "alias MET15 marker -> MET17",
+   "why": "Marker usage",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-28",
+   "what": "alias Mgf, Mast cell growth factor -> Steel",
+   "why": "Mgf is the old name of Kitl",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-28",
+   "what": "alias Mucolipin 3, Mucolipin-3, TRPML3 -> Varitint-waddler",
+   "why": "Gene name of Mcoln3",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-28",
+   "what": "alias Mobr -> Mottled",
+   "why": "Same allele",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-28",
+   "what": "alias Bl, blotchy mouse -> Mottled",
+   "why": "Same allele",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-28",
+   "what": "alias Lethal yellow mouse, yellow mouse, yellow lethal -> Yellow",
+   "why": "Same allele",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-28",
+   "what": "alias Aiapy, A(iapy), viable yellow agouti -> Viable yellow",
+   "why": "Same allele",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-28",
+   "what": "alias Tyrp1 brown, Tyrp1 b -> Brown",
+   "why": "Same locus",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-29",
+   "what": "alias Robertsonian fusion -> Robertsonian chromosome",
+   "why": "Same chromosome",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-29",
+   "what": "add answer Active X (low)",
+   "why": "The active X versus inactive X (Xi) chromosome, defined by role",
+   "source": "General knowledge"
+  },
+  {
+   "id": "model-organisms-genetics-24",
+   "what": "alias Fragile X premature ovarian insufficiency, fragile X primary ovarian insufficiency -> Fragile X-associated primary ovarian insufficiency",
+   "why": "Spelled-out name of FXPOI",
+   "source": "General knowledge"
+  }
+ ]
+}

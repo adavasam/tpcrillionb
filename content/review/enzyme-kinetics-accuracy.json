@@ -1,0 +1,514 @@
+{
+ "changes": [
+  {
+   "id": "enzyme-kinetics-02",
+   "what": "Note reworded: symbols \"are capitals\" -> \"start with a capital\"",
+   "why": "Symbols such as Pa, Hz, kDa and cd contain lower-case letters; only the first letter is capital for person-named units.",
+   "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+  },
+  {
+   "id": "enzyme-kinetics-03",
+   "what": "Removed alias(es) from \"Chemical\": chemical potential; chemical bond",
+   "why": "\"Chemical potential\" (a partial molar Gibbs energy) and \"chemical bond\" are not the same term as \"chemical energy\".",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-03",
+   "what": "Removed alias(es) from \"Rest\": mass",
+   "why": "\"Mass\" alone is not \"rest energy\"; only \"rest mass energy\"/\"mass energy\" mean it.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-03",
+   "what": "Removed alias(es) from \"Transfer\": resonance energy transfer; resonance energy transfer energy; resonance energy transfer energies",
+   "why": "\"Resonance energy transfer\" is a process, not the term \"___ energy\"; it does not mean \"transfer energy\".",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-04",
+   "what": "Removed alias(es) from \"Rate\": reaction; reaction constant; reaction constants",
+   "why": "\"Reaction constant\" is also the Hammett rho constant (listed under Substituent); the bare word \"reaction\" points to several things.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-04",
+   "what": "Removed alias(es) from \"Association\": Ka; Ka constant; Ka constants",
+   "why": "Ka is ambiguous: it is equally the acid dissociation constant, which is a separate answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-04",
+   "what": "Removed answer: Dalziel",
+   "why": "No source uses \"Dalziel constant\"; Dalziel coefficients (phi) are called coefficients, and a PubMed search found no \"Dalziel constant\".",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/ (search \"Dalziel constant enzyme\", no hits)"
+  },
+  {
+   "id": "enzyme-kinetics-06",
+   "what": "Removed alias(es) from \"kcat\": k2",
+   "why": "k2 is the acylation step in a three-step mechanism and equals kcat only in a two-step one; it names a different constant.",
+   "source": "https://iubmb.qmul.ac.uk/kinetics/ek7.html"
+  },
+  {
+   "id": "enzyme-kinetics-07",
+   "what": "Removed alias(es) from \"Cofactor\": vitamin",
+   "why": "A vitamin is not a cofactor; only its coenzyme form is.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-07",
+   "what": "Removed alias(es) from \"Metal ion\": mg",
+   "why": "\"mg\" is the milligram symbol, not magnesium (Mg).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-07",
+   "what": "Removed alias(es) from \"ATP\": GTP",
+   "why": "GTP is a different nucleotide, not ATP concentration.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-07",
+   "what": "Removed alias(es) from \"Inhibitor\": ligand",
+   "why": "\"Ligand\" is any binding partner, not necessarily an inhibitor.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-09",
+   "what": "Removed alias(es) from \"Binding energy\": active site; active site binding",
+   "why": "The active site is a place, not the strategy of using binding energy.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-09",
+   "what": "Removed alias(es) from \"Coupling to ATP hydrolysis\": phosphorylation",
+   "why": "Bare \"phosphorylation\" mostly means regulatory covalent modification, a different thing.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-10",
+   "what": "Removed alias(es) from \"Boltzmann distribution\": boltzmann equation; boltzmann's entropy formula; boltzmann entropy",
+   "why": "The Boltzmann equation (kinetic theory) and S = k ln W are different laws from the Boltzmann distribution.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-10",
+   "what": "Removed alias(es) from \"Joule-Thomson effect\": joule",
+   "why": "\"Joule\" alone is ambiguous (Joule heating, Joule's laws, the unit); Joule-Thomson is one of several.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-11",
+   "what": "Removed alias(es) from \"Oxidation\": redox; redox state; redox states",
+   "why": "\"Redox state\" is a different term from \"oxidation state\" (e.g. NADH/NAD+ ratio).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-12",
+   "what": "Removed alias(es) from \"Monod-Wyman-Changeux\": allosteric; allostery; allosteric model; allostery model; allosteric mechanism; allostery mechanism; allosteric theory; allostery theory",
+   "why": "\"Allosteric\" alone also names the Koshland-Nemethy-Filmer sequential model; it does not identify MWC.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-12",
+   "what": "Removed alias(es) from \"Hysteretic\": mnemonical",
+   "why": "Mnemonical enzymes (Ricard) are a different model from hysteretic enzymes (Frieden).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Carbocation\": carbonium ion; carbonium ion intermediate; carbonium ion intermediates",
+   "why": "A carbonium ion is a five-coordinate cation, not a carbenium (classical carbocation).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Compound I\": ferryl; iron(IV)-oxo; ferryl-oxo; Fe(IV)=O; oxoferryl; metal-oxo; ferryl intermediate; iron(IV)-oxo intermediate; ferryl-oxo intermediate; Fe(IV)=O intermediate; oxoferryl intermediate; metal-oxo intermediate; ferryl intermediates; iron(IV)-oxo intermediates; ferryl-oxo intermediates; Fe(IV)=O intermediates; oxoferryl intermediates; metal-oxo intermediates",
+   "why": "These Fe(IV)=O terms equally describe Compound II (a separate answer) and non-heme species; they do not identify Compound I.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Superoxide\": ROS; reactive oxygen species; ROS intermediate; reactive oxygen species intermediate; ROS intermediates; reactive oxygen species intermediates",
+   "why": "ROS is a class that includes peroxide and hydroxyl radical, which are separate answers.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Michael adduct\": thioether; thioether adduct; thioether intermediate; thioether adduct intermediate; thioether intermediates; thioether adduct intermediates",
+   "why": "A thioether is a functional group, not a Michael adduct.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Methylcobalamin\": organometallic; organometallic intermediate; organometallic intermediates",
+   "why": "\"Organometallic\" is a whole class.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Oxocarbenium ion\": oxonium; oxonium ion; oxonium intermediate; oxonium ion intermediate; oxonium intermediates; oxonium ion intermediates",
+   "why": "Oxonium ions (R3O+) are a different species from oxocarbenium ions (C=O+R).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Peroxide\": peroxy; peroxy intermediate; peroxy intermediates",
+   "why": "\"Peroxy\" is the prefix of the peroxyl radical, a separate answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Iron nitrenoid\": nitrene; nitrene intermediate; nitrene intermediates",
+   "why": "A free nitrene is a different species from a metal nitrenoid.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-13",
+   "what": "Removed alias(es) from \"Oxazolinium ion\": oxazoline; oxazoline intermediate; oxazoline intermediates",
+   "why": "Oxazoline is the neutral heterocycle, not the protonated oxazolinium ion.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-15",
+   "what": "Removed alias(es) from \"Carnitine palmitoyltransferase I\": CAT1",
+   "why": "CAT1 is also catalase and the cationic amino acid transporter 1.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-15",
+   "what": "Removed alias(es) from \"Ribonucleotide reductase\": RRM1; RRM2",
+   "why": "RRM1 and RRM2 are the two subunits, not the whole enzyme.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-15",
+   "what": "Removed alias(es) from \"Pyruvate dehydrogenase\": PDHA1",
+   "why": "PDHA1 is one subunit (E1 alpha) gene.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-15",
+   "what": "Removed alias(es) from \"Carbamoyl phosphate synthetase I\": CPS",
+   "why": "\"CPS\" is ambiguous with carbamoyl phosphate synthetase II, a separate answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-16",
+   "what": "Removed answer: cGAMP",
+   "why": "cGAMP activates STING, which is a receptor, not an enzyme; no enzyme allosteric site for cGAMP could be confirmed.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/ (searched \"cGAMP allosteric enzyme\")"
+  },
+  {
+   "id": "enzyme-kinetics-16",
+   "what": "Removed answer: Carbamoyl phosphate",
+   "why": "No enzyme allosterically regulated by carbamoyl phosphate could be confirmed (it is a substrate/product of CPS and ATCase).",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/ (searched \"carbamoyl phosphate allosteric activator\")"
+  },
+  {
+   "id": "enzyme-kinetics-16",
+   "what": "Removed alias(es) from \"Palmitoyl-CoA\": fatty acyl-CoA; acyl-CoA",
+   "why": "These name the whole acyl-CoA class, not palmitoyl-CoA.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-16",
+   "what": "Removed alias(es) from \"Heme\": hemin",
+   "why": "Hemin is the Fe(III) chloride form, a different compound from heme (Fe(II)).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-16",
+   "what": "Removed alias(es) from \"Ammonium\": ammonia",
+   "why": "Ammonia (NH3) is a different species from ammonium (NH4+).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-16",
+   "what": "Removed alias(es) from \"AICAR monophosphate (ZMP)\": AICAR",
+   "why": "AICAR (acadesine) is the unphosphorylated parent nucleoside; ZMP is the AMPK-activating monophosphate.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-17",
+   "what": "Removed alias(es) from \"KRAS G12C\": RAS",
+   "why": "RAS also means HRAS and NRAS, which approved drugs do not target.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-17",
+   "what": "Removed alias(es) from \"Acetylcholinesterase\": cholinesterase",
+   "why": "\"Cholinesterase\" is ambiguous with butyrylcholinesterase, a separate answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-17",
+   "what": "Removed answer: Xanthine oxidase",
+   "why": "Oxypurinol binds the molybdenum centre by coordination; whether this counts as a covalent bond is arguable, so it is dropped from a prompt that says covalent bond.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/ (alloxanthine-XDH structure: \"direct coordination of alloxanthine to the molybdenum\")"
+  },
+  {
+   "id": "enzyme-kinetics-18",
+   "what": "Removed answer: Lovastatin",
+   "why": "Statins are competitive HMG-CoA analogs; no source describing lovastatin as a transition-state analog could be found.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/ (searched \"statin transition-state analog HMG-CoA reductase\", no support)"
+  },
+  {
+   "id": "enzyme-kinetics-18",
+   "what": "Removed answer: Fosamprenavir",
+   "why": "Fosamprenavir is an inactive phosphate prodrug; the transition-state mimic is amprenavir, already an answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-18",
+   "what": "Removed alias(es) from \"Deoxynojirimycin\": nojirimycin",
+   "why": "Nojirimycin is the parent hemiaminal sugar, a different compound from 1-deoxynojirimycin.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-18",
+   "what": "Removed alias(es) from \"DANA\": sialic acid analog; sialic acid analogue",
+   "why": "Far too general: sialic acid analogs include many compounds (e.g. zanamivir).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-18",
+   "what": "Removed alias(es) from \"Vanadate\": vanadium",
+   "why": "Vanadium is the element, not vanadate.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-18",
+   "what": "Removed alias(es) from \"Enalaprilat\": enalapril; vasotec",
+   "why": "Enalapril (Vasotec) is the ethyl-ester prodrug, a different compound from enalaprilat.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-18",
+   "what": "Removed alias(es) from \"Nitrate\": TSAC",
+   "why": "Unrecognised abbreviation that could not be confirmed.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-19",
+   "what": "Removed alias(es) from \"Nicotinic acetylcholine receptor\": ligand-gated ion channel",
+   "why": "Names the whole receptor class, not the nicotinic receptor.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-19",
+   "what": "Removed alias(es) from \"P-glycoprotein\": ABC transporter",
+   "why": "Names a huge family of transporters.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-19",
+   "what": "Removed alias(es) from \"GroEL\": chaperonin",
+   "why": "\"Chaperonin\" also names TRiC/CCT, a separate answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-19",
+   "what": "Note reworded: \"described ... in 1904\" -> \"early student ... around 1900\"",
+   "why": "Bohr, Hasselbalch and Krogh published the effect in 1904, but the sigmoid curve was observed earlier, so a single year was not safe.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-20",
+   "what": "Removed answer: Thermal shift",
+   "why": "Differential scanning fluorimetry measures protein melting and ligand binding, not the progress of an enzyme reaction.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-20",
+   "what": "Added aliases to Isothermal titration calorimetry: thermometer; temperature change; thermocouple",
+   "why": "Reaction heat (temperature change) belongs to calorimetry, not thermal shift.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-21",
+   "what": "Removed alias(es) from \"Redox cycling\": quinone; catechol",
+   "why": "These are chemical classes (some of which cycle), not the mechanism of interference.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-22",
+   "what": "Removed alias(es) from \"Glyoxalase I\": glyoxalase",
+   "why": "Ambiguous with glyoxalase II, a separate answer.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-23",
+   "what": "Removed answer: Easson-Stedman",
+   "why": "Easson-Stedman is a three-point attachment hypothesis, not a named plot; no \"Easson-Stedman plot\" turned up in PubMed.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/ (search \"Easson-Stedman plot\", no hits)"
+  },
+  {
+   "id": "enzyme-kinetics-23",
+   "what": "Removed alias(es) from \"Reaction coordinate\": energy diagram; free energy; reaction energy; energy; free energy plot; reaction energy plot; energy plot; free energy graph; reaction energy graph; energy graph; free energy diagram; reaction energy diagram",
+   "why": "Bare \"energy\"/\"free energy\" is a quantity, not a named plot.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-25",
+   "what": "Removed alias(es) from \"Vanadate\": vanadium",
+   "why": "Vanadium is the element, not vanadate.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-25",
+   "what": "Removed alias(es) from \"Methylenediphosphonate\": bisphosphonate; methylene bisphosphonate",
+   "why": "\"Bisphosphonate\" is a whole drug class (and many are not used to freeze enzymes).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-25",
+   "what": "Removed alias(es) from \"Nitrate\": TSAC",
+   "why": "Unrecognised abbreviation that could not be confirmed.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-25",
+   "what": "Removed alias(es) from \"dUpNHpp\": dCMPNPP; dAMPNPP; dCpNHpp; dATPNPP; dTMPNPP",
+   "why": "These are the cytidine, adenosine and thymidine analogs, different compounds from the uridine analog dUpNHpp.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Time-resolved mass spectrometry\": mass spectrometry; electrospray; DESI; mass spec",
+   "why": "Plain mass spectrometry is not a sub-second technique; only the rapid-mixing/time-resolved form is.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Time-resolved infrared\": FTIR; ir spectroscopy; infrared spectroscopy",
+   "why": "Plain FTIR/IR is not time-resolved.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Time-resolved Raman\": raman",
+   "why": "Plain Raman is not time-resolved.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Time-resolved SAXS\": SAXS; x-ray scattering",
+   "why": "Plain SAXS is a static technique unless time-resolved.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Time-resolved cryo-EM\": cryo-EM",
+   "why": "Plain cryo-EM is a static technique unless time-resolved.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Time-resolved crystallography\": synchrotron",
+   "why": "A synchrotron is a light source, not a technique.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Femtosecond spectroscopy\": laser spectroscopy; laser",
+   "why": "Far too general: lasers are used for many slow techniques.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Cyclic voltammetry\": electrochemistry",
+   "why": "Names a whole field.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Pulsed hydrogen-deuterium exchange\": hydrogen deuterium exchange; HDX; HDX-MS",
+   "why": "Ordinary HDX takes seconds to days; only the pulsed/quenched-flow form is sub-second.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Ultrafast electron diffraction\": electron diffraction; attosecond spectroscopy; attosecond laser",
+   "why": "Plain electron diffraction is static; attosecond spectroscopy is a different technique.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Single-molecule FRET\": FRET",
+   "why": "Bulk FRET is a different technique.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Zero-mode waveguide\": SMRT sequencing",
+   "why": "SMRT sequencing is one application, not the waveguide technique.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"Optical tweezers\": force spectroscopy",
+   "why": "Force spectroscopy also covers AFM and magnetic tweezers.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-26",
+   "what": "Removed alias(es) from \"High-speed AFM\": AFM; atomic force microscopy",
+   "why": "Ordinary AFM is slow (minutes per image).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-27",
+   "what": "Removed alias(es) from \"Penicillin\": beta-lactam",
+   "why": "Names the whole beta-lactam class.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-27",
+   "what": "Removed alias(es) from \"Parathion\": organophosphate",
+   "why": "Names the whole organophosphate class.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-27",
+   "what": "Removed alias(es) from \"Acyclovir\": valacyclovir",
+   "why": "Valacyclovir is the valine-ester prodrug, a different compound.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-27",
+   "what": "Removed alias(es) from \"Omeprazole\": proton pump inhibitor; PPI",
+   "why": "Names the whole drug class (esomeprazole, lansoprazole and pantoprazole are separate answers).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-27",
+   "what": "Removed answer: Capecitabine",
+   "why": "Capecitabine is a prodrug of 5-fluorouracil; it is not itself the mechanism-based inhibitor (5-fluorouracil is already an answer).",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-27",
+   "what": "Removed answer: Carbimazole",
+   "why": "Carbimazole is a prodrug converted to methimazole (already an answer); it is not itself called a suicide inhibitor.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-28",
+   "what": "Removed alias(es) from \"SNAr\": addition-elimination; addition-elimination reaction",
+   "why": "Addition-elimination also describes nucleophilic acyl substitution (SNAc) and other mechanisms.",
+   "source": "General knowledge"
+  },
+  {
+   "id": "enzyme-kinetics-16",
+   "what": "Relabelled source for PMID 26961873",
+   "why": "The abstract (a bithionol paper) states that soluble adenylyl cyclase is uniquely activated by bicarbonate; the old label implied a different paper.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/26961873/"
+  },
+  {
+   "id": "enzyme-kinetics-all",
+   "what": "Opened and checked sources: IUBMB ek4t6/ek7 (non-competitive note, section 9/11, Table 1), Nobel Prize API (all 27 laureates for P29 confirmed, none missing through 2025), Wikipedia Suicide inhibition, Diffusion-limited enzyme, Transition state analog, and about 50 PubMed abstracts cited in P15-P27",
+   "why": "Confirmed each source supports its prompt; none needed replacing.",
+   "source": "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeCategory=che&limit=200"
+  }
+ ]
+}

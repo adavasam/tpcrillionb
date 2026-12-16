@@ -49,7 +49,7 @@ function animateScore(from, to) {
   countUp = requestAnimationFrame(frame);
 }
 async function begin() {
-  if (busy || !api) return; busy = true; $('start-btn').disabled = true; $('boot-error').hidden = true; openCard(today.prompts[0].text); void sound.init();
+  if (busy || !api) return; busy = true; $('start-btn').disabled = true; $('boot-error').hidden = true; openCard(today.prompts[0].text); sound.init();
   try { setGame(await api('start')); review = null; setScore(total); sound.event('begin'); showRound(); }
   catch (e) { setPhase('intro'); $('boot-error').textContent = e.message; $('boot-error').hidden = false; }
   finally { busy = false; $('start-btn').disabled = false; }
@@ -155,13 +155,13 @@ $('tier-lines').innerHTML = tierLines; $('help-tiers').innerHTML = TIER_ORDER.ma
 $('start-btn').addEventListener('click', begin); $('next-btn').addEventListener('click', next);
 $('answer-form').addEventListener('submit', e => { e.preventDefault(); void submit(false); });
 $('answer').addEventListener('input', () => { gel.type(); if (correction !== $('answer').value) { correction = null; if (phase === 'answering') status(''); } tick(); });
-$('mute-btn').addEventListener('click', async () => { await sound.init(); const m = !sound.muted; setMute(m); try { localStorage.setItem('tpcrillionb:muted', m ? '1' : '0'); } catch { /* storage can be blocked */ } });
+$('mute-btn').addEventListener('click', () => { const m = !sound.muted; setMute(m); if (!m) { sound.init(); sound.event('high'); }  try { localStorage.setItem('tpcrillionb:muted', m ? '1' : '0'); } catch { /* storage can be blocked */ } });
 $('help-btn').addEventListener('click', () => { $('help-dialog').showModal(); void pause(true); });
 $('help-dialog').addEventListener('close', () => void pause(false));
 $('help-dialog').addEventListener('click', e => { if (e.target === $('help-dialog') || e.target.closest('[data-close]')) $('help-dialog').close(); });
 $('results').addEventListener('toggle', e => { if (e.target.matches('details[open]')) fillLane(e.target); }, true);
 $('results').addEventListener('click', e => { if (e.target.closest('#copy-btn')) void copyResult(e.target.closest('#copy-btn')); if (e.target.closest('#share-btn')) navigator.share({ text: shareText(game.dayNumber, game.results) }).catch(() => {}); });
-$('submit-btn').addEventListener('mousedown', e => e.preventDefault()); // keep the keyboard open when Load is tapped
+for (const id of ['submit-btn', 'mute-btn']) $(id).addEventListener('mousedown', e => e.preventDefault()); // keep the keyboard open when Load or the sound button is tapped
 new ResizeObserver(placeTierLines).observe($('gel'));
 applyMute(); setPhase('intro'); setInterval(tick, 80);
 (async () => {
@@ -171,4 +171,4 @@ applyMute(); setPhase('intro'); setInterval(tick, 80);
     today = await api('today'); $('day-line').textContent = `Gel #${today.dayNumber} · same seven prompts for everyone today`; $('beta').hidden = !config.beta;
   } catch (e) { $('boot-error').textContent = e.message; $('boot-error').hidden = false; $('start-btn').disabled = true; }
 })();
-if (local) window.tpcb = { state: () => ({ phase, total, shown, paused, correction, game }), gel };
+if (local) window.tpcb = { state: () => ({ phase, total, shown, paused, correction, game }), gel, sound };

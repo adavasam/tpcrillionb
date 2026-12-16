@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "channels-transporters-01",
-   "text": "Name something that can open or close an ion channel: a stimulus, force, molecule or condition",
+   "text": "Name something that can open or close an ion channel",
    "difficulty": "easy",
    "family": "channel-gating",
    "note": "Inner-ear hair cells open their channels by tugging on tiny protein threads called tip links, which makes hearing a mechanical event.",
@@ -30,7 +30,10 @@
       "hyperpolarization",
       "electrical",
       "electrical stimulation",
-      "electrical stimulus"
+      "electrical stimulus",
+      "electric shock",
+      "electric current",
+      "current"
      ]
     },
     {
@@ -41,7 +44,9 @@
       "ligands",
       "agonist",
       "binding of a ligand",
-      "chemical"
+      "chemical",
+      "binding",
+      "agonist binding"
      ]
     },
     {
@@ -83,7 +88,8 @@
       "force",
       "membrane stretch",
       "poking",
-      "mechanosensation"
+      "mechanosensation",
+      "mechanical stretch"
      ]
     },
     {
@@ -245,9 +251,12 @@
     },
     {
      "answer": "Menthol",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "mint"
+      "mint",
+      "peppermint",
+      "minty",
+      "mint gum"
      ]
     },
     {
@@ -400,7 +409,8 @@
      "tier": "low",
      "aliases": [
       "Na+",
-      "intracellular sodium"
+      "intracellular sodium",
+      "salt"
      ]
     },
     {
@@ -435,25 +445,25 @@
     },
     {
      "answer": "Diacylglycerol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DAG"
      ]
     },
     {
      "answer": "NAADP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ADP-ribose",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ADPR"
      ]
     },
     {
      "answer": "Chloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cl-",
       "chloride ions"
@@ -461,7 +471,7 @@
     },
     {
      "answer": "Inactivation ball",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ball and chain",
       "inactivation gate",
@@ -471,7 +481,7 @@
     },
     {
      "answer": "Polyamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spermine",
       "spermidine",
@@ -480,14 +490,14 @@
     },
     {
      "answer": "Carbon dioxide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CO2"
      ]
     },
     {
      "answer": "Ultrasound",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sonogenetics",
       "focused ultrasound"
@@ -495,13 +505,82 @@
     },
     {
      "answer": "Ivermectin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Hormone",
+     "tier": "mid",
+     "aliases": [
+      "hormones",
+      "insulin",
+      "peptide hormone"
+     ]
+    },
+    {
+     "answer": "Antibody",
+     "tier": "low",
+     "aliases": [
+      "antibodies",
+      "autoantibody"
+     ]
+    },
+    {
+     "answer": "Odorant",
+     "tier": "low",
+     "aliases": [
+      "odor",
+      "smell",
+      "odour",
+      "scent",
+      "odorants"
+     ]
+    },
+    {
+     "answer": "Benzodiazepine",
+     "tier": "low",
+     "aliases": [
+      "benzodiazepines",
+      "Valium",
+      "diazepam",
+      "Xanax"
+     ]
+    },
+    {
+     "answer": "Caffeine",
+     "tier": "low",
+     "aliases": [
+      "coffee"
+     ]
+    },
+    {
+     "answer": "Ketamine",
+     "tier": "low"
+    },
+    {
+     "answer": "Garlic",
+     "tier": "low",
+     "aliases": [
+      "allicin"
+     ]
+    },
+    {
+     "answer": "Adrenaline",
+     "tier": "low",
+     "aliases": [
+      "epinephrine",
+      "noradrenaline",
+      "norepinephrine"
+     ]
+    },
+    {
+     "answer": "Dopamine",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "channels-transporters-02",
-   "text": "Name an inorganic ion that some channel, pump or transporter carries across a membrane, in any living thing",
+   "text": "Name an ion that moves across cell membranes",
    "difficulty": "easy",
    "family": "transported-ions",
    "note": "Many potassium channels favor potassium over sodium by a hundredfold or more, even though sodium is the smaller ion.",
@@ -680,7 +759,7 @@
     },
     {
      "answer": "Lithium",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Li+",
       "Li"
@@ -836,7 +915,7 @@
     },
     {
      "answer": "Gold",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Au+",
       "gold ion",
@@ -845,7 +924,7 @@
     },
     {
      "answer": "Silver",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ag+",
       "Ag"
@@ -853,7 +932,7 @@
     },
     {
      "answer": "Perchlorate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ClO4-",
       "ClO4"
@@ -861,7 +940,7 @@
     },
     {
      "answer": "Thallium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tl+",
       "Tl"
@@ -869,7 +948,7 @@
     },
     {
      "answer": "Tungstate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tungsten",
       "WO4"
@@ -877,7 +956,7 @@
     },
     {
      "answer": "Molybdate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "molybdenum",
       "MoO4"
@@ -885,14 +964,14 @@
     },
     {
      "answer": "Selenate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "selenium"
      ]
     },
     {
      "answer": "Aluminum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aluminium",
       "Al3+",
@@ -901,7 +980,7 @@
     },
     {
      "answer": "Borate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "boron",
       "boric acid"
@@ -909,11 +988,81 @@
     },
     {
      "answer": "Hydrosulfide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HS-",
       "bisulfide"
      ]
+    },
+    {
+     "answer": "Hydroxide",
+     "tier": "low",
+     "aliases": [
+      "OH-",
+      "hydroxyl ion"
+     ]
+    },
+    {
+     "answer": "Lactate",
+     "tier": "low",
+     "aliases": [
+      "lactic acid",
+      "lactate anion"
+     ]
+    },
+    {
+     "answer": "Acetate",
+     "tier": "low"
+    },
+    {
+     "answer": "Citrate",
+     "tier": "low",
+     "aliases": [
+      "citric acid"
+     ]
+    },
+    {
+     "answer": "Choline",
+     "tier": "low"
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "low",
+     "aliases": [
+      "glutamic acid"
+     ]
+    },
+    {
+     "answer": "Urate",
+     "tier": "low",
+     "aliases": [
+      "uric acid"
+     ]
+    },
+    {
+     "answer": "Oxalate",
+     "tier": "low",
+     "aliases": [
+      "oxalic acid"
+     ]
+    },
+    {
+     "answer": "Pyruvate",
+     "tier": "low",
+     "aliases": [
+      "pyruvic acid"
+     ]
+    },
+    {
+     "answer": "Succinate",
+     "tier": "low",
+     "aliases": [
+      "succinic acid"
+     ]
+    },
+    {
+     "answer": "Superoxide",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -925,7 +1074,7 @@
   },
   {
    "id": "channels-transporters-03",
-   "text": "Name a spice, herb or other plant with a natural compound that activates a TRP channel (a heat, cold or sting sensor)",
+   "text": "Name a spice, herb or plant that sets off a heat, cold or sting sensor in nerves",
    "difficulty": "easy",
    "family": "trp-foods",
    "note": "Birds do not feel the burn of chili peppers because their version of the heat-sensing TRPV1 channel ignores capsaicin.",
@@ -966,7 +1115,12 @@
       "capsicum",
       "sriracha",
       "tabasco",
-      "serrano"
+      "serrano",
+      "capsaicin",
+      "hot chili",
+      "jalapeno pepper",
+      "chilli pepper",
+      "chiles"
      ]
     },
     {
@@ -977,7 +1131,8 @@
       "peppermint oil",
       "mint leaves",
       "mint plant",
-      "menthol"
+      "menthol",
+      "peppermint plant"
      ]
     },
     {
@@ -1034,7 +1189,7 @@
     },
     {
      "answer": "Cannabis",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "marijuana",
       "weed",
@@ -1071,7 +1226,7 @@
     },
     {
      "answer": "Sichuan pepper",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Sichuan",
       "Szechuan",
@@ -1079,7 +1234,9 @@
       "Sichuan peppercorn",
       "Szechuan peppercorn",
       "sansho",
-      "sichuan peppercorns"
+      "sichuan peppercorns",
+      "hydroxy-alpha-sanshool",
+      "sanshool"
      ]
     },
     {
@@ -1098,7 +1255,10 @@
     },
     {
      "answer": "Thyme",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "thymol"
+     ]
     },
     {
      "answer": "Oregano",
@@ -1282,14 +1442,6 @@
      ]
     },
     {
-     "answer": "St John's wort",
-     "tier": "low",
-     "aliases": [
-      "Saint John's wort",
-      "Hypericum"
-     ]
-    },
-    {
      "answer": "Saffron",
      "tier": "low"
     },
@@ -1331,30 +1483,26 @@
      ]
     },
     {
-     "answer": "Stevia",
-     "tier": "low"
-    },
-    {
      "answer": "Perilla",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "shiso"
      ]
     },
     {
      "answer": "Moringa",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "drumstick tree"
      ]
     },
     {
      "answer": "Galangal",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Grains of paradise",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "melegueta pepper",
       "alligator pepper"
@@ -1362,7 +1510,7 @@
     },
     {
      "answer": "Resin spurge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Euphorbia resinifera",
       "euphorbia"
@@ -1370,7 +1518,7 @@
     },
     {
      "answer": "Frankincense",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "incense",
       "Boswellia",
@@ -1379,7 +1527,7 @@
     },
     {
      "answer": "Dorrigo pepper",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mountain pepper",
       "Tasmanian pepper",
@@ -1388,7 +1536,7 @@
     },
     {
      "answer": "Papaya seed",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "papaya",
       "papaya seeds"
@@ -1396,7 +1544,7 @@
     },
     {
      "answer": "California bay laurel",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "headache tree",
       "Umbellularia",
@@ -1405,11 +1553,11 @@
     },
     {
      "answer": "Nasturtium",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bitter orange",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "daidai",
       "Seville orange"
@@ -1417,10 +1565,24 @@
     },
     {
      "answer": "Rue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ruta graveolens"
      ]
+    },
+    {
+     "answer": "Stinging nettle",
+     "tier": "low",
+     "aliases": [
+      "nettle",
+      "nettles",
+      "gympie-gympie",
+      "stinging tree"
+     ]
+    },
+    {
+     "answer": "Citronella",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1430,7 +1592,7 @@
   },
   {
    "id": "channels-transporters-04",
-   "text": "Name an animal that can give an electric shock or sense electric fields",
+   "text": "Name an animal that makes or senses electricity",
    "difficulty": "easy",
    "family": "electric-animals",
    "note": "An electric eel stacks thousands of cells like batteries in series, and its ion channels fire them together for up to 860 volts.",
@@ -1555,7 +1717,9 @@
       "glass knifefish",
       "Apteronotus",
       "Eigenmannia",
-      "gymnotiform"
+      "gymnotiform",
+      "black ghost",
+      "electric knifefish"
      ]
     },
     {
@@ -1588,7 +1752,7 @@
     },
     {
      "answer": "Bumblebee",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "bee",
       "honeybee",
@@ -1629,11 +1793,11 @@
     },
     {
      "answer": "Caecilian",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bichir",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "reedfish",
       "ropefish"
@@ -1641,7 +1805,7 @@
     },
     {
      "answer": "Chimaera",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ghost shark",
       "ratfish",
@@ -1651,11 +1815,53 @@
     },
     {
      "answer": "African knifefish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aba aba",
       "Gymnarchus",
       "aba"
+     ]
+    },
+    {
+     "answer": "Electric fish",
+     "tier": "mid",
+     "aliases": [
+      "weakly electric fish",
+      "electric fishes",
+      "fish"
+     ]
+    },
+    {
+     "answer": "Human",
+     "tier": "low",
+     "aliases": [
+      "humans",
+      "people",
+      "homo sapiens",
+      "person"
+     ]
+    },
+    {
+     "answer": "Caterpillar",
+     "tier": "low",
+     "aliases": [
+      "caterpillars"
+     ]
+    },
+    {
+     "answer": "Oriental hornet",
+     "tier": "low",
+     "aliases": [
+      "hornet",
+      "hornets"
+     ]
+    },
+    {
+     "answer": "Crayfish",
+     "tier": "low",
+     "aliases": [
+      "yabby",
+      "crawfish"
      ]
     }
    ],
@@ -1667,7 +1873,7 @@
   },
   {
    "id": "channels-transporters-05",
-   "text": "Name an organ, gland or body part that cystic fibrosis can affect",
+   "text": "Name an organ or body part that cystic fibrosis affects",
    "difficulty": "easy",
    "family": "cystic-fibrosis",
    "note": "Salty sweat is the basis of the classic test: without working CFTR, sweat ducts cannot take chloride back in.",
@@ -1684,7 +1890,8 @@
       "respiratory system",
       "respiratory tract",
       "alveoli",
-      "chest"
+      "chest",
+      "breathing system"
      ]
     },
     {
@@ -1730,7 +1937,9 @@
       "bowels",
       "digestive tract",
       "duodenum",
-      "digestive system"
+      "digestive system",
+      "digestive organs",
+      "GI"
      ]
     },
     {
@@ -1811,7 +2020,9 @@
       "male reproductive tract",
       "testicle",
       "reproductive organs",
-      "reproductive system"
+      "reproductive system",
+      "reproductive tract",
+      "fertility organs"
      ]
     },
     {
@@ -1847,14 +2058,17 @@
     },
     {
      "answer": "Fingers",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "fingertips",
       "fingernails",
       "nails",
       "fingernail",
       "finger",
-      "toes"
+      "toes",
+      "clubbed fingers",
+      "fingertip",
+      "hands"
      ]
     },
     {
@@ -1911,7 +2125,7 @@
     },
     {
      "answer": "Pancreatic islets",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "islets of Langerhans",
       "beta cells",
@@ -1921,24 +2135,36 @@
     },
     {
      "answer": "Seminal vesicles",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "seminal vesicle"
      ]
     },
     {
      "answer": "Epididymis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Appendix",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Epithelium",
+     "tier": "low",
+     "aliases": [
+      "epithelial tissue",
+      "epithelial cells",
+      "mucous membranes",
+      "mucosa",
+      "mucous membrane",
+      "mucus membranes"
+     ]
     }
    ]
   },
   {
    "id": "channels-transporters-06",
-   "text": "Name a type of cell or tissue, in any living thing, that has been recorded firing action potentials",
+   "text": "Name a type of cell that fires action potentials",
    "difficulty": "easy",
    "family": "excitable-cells",
    "note": "A Venus flytrap counts: its trap usually snaps shut only after two action potentials arrive within about 20 seconds.",
@@ -2110,11 +2336,14 @@
     },
     {
      "answer": "Venus flytrap",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "flytrap",
       "Dionaea",
-      "venus fly trap"
+      "venus fly trap",
+      "venus flytrap cell",
+      "carnivorous plant",
+      "Venus fly-trap"
      ]
     },
     {
@@ -2352,14 +2581,14 @@
     },
     {
      "answer": "Diatom",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Odontella"
      ]
     },
     {
      "answer": "Neurospora",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fungus",
       "fungal hypha",
@@ -2369,21 +2598,21 @@
     },
     {
      "answer": "Glass sponge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sponge"
      ]
     },
     {
      "answer": "Osteoblast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bone cell"
      ]
     },
     {
      "answer": "Small-cell lung cancer cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "small cell lung cancer",
       "lung cancer cell",
@@ -2392,7 +2621,7 @@
     },
     {
      "answer": "Oligodendrocyte precursor cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OPC",
       "NG2 cell",
@@ -2402,11 +2631,11 @@
     },
     {
      "answer": "Chlamydomonas",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pinealocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pineal gland",
       "pineal cell"
@@ -2414,10 +2643,52 @@
     },
     {
      "answer": "Jellyfish nerve net",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nerve net",
       "jellyfish"
+     ]
+    },
+    {
+     "answer": "Neuroendocrine cell",
+     "tier": "low",
+     "aliases": [
+      "neuroendocrine",
+      "pituitary endocrine cell"
+     ]
+    },
+    {
+     "answer": "Amacrine cell",
+     "tier": "low",
+     "aliases": [
+      "amacrine cells"
+     ]
+    },
+    {
+     "answer": "Stellate cell",
+     "tier": "low",
+     "aliases": [
+      "stellate cells"
+     ]
+    },
+    {
+     "answer": "Chandelier cell",
+     "tier": "low"
+    },
+    {
+     "answer": "Mirror neuron",
+     "tier": "low",
+     "aliases": [
+      "mirror neurons"
+     ]
+    },
+    {
+     "answer": "Bacterium",
+     "tier": "low",
+     "aliases": [
+      "bacteria",
+      "bacterial cell",
+      "Bacillus subtilis"
      ]
     }
    ],
@@ -2432,7 +2703,7 @@
   },
   {
    "id": "channels-transporters-07",
-   "text": "Name a word that goes right before 'potential' in a physiology, electrochemistry or chemistry textbook",
+   "text": "Name a word that goes before \"potential\" in science",
    "difficulty": "easy",
    "family": "potential-words",
    "note": "At body temperature a tenfold difference in a singly charged ion's concentration is worth about 61 millivolts.",
@@ -2498,7 +2769,9 @@
      "answer": "Electric",
      "tier": "high",
      "aliases": [
-      "electrical"
+      "electrical",
+      "bioelectric",
+      "bioelectrical"
      ]
     },
     {
@@ -2710,7 +2983,10 @@
     },
     {
      "answer": "Gravitational",
-     "tier": "low"
+     "tier": "off",
+     "aliases": [
+      "gravity"
+     ]
     },
     {
      "answer": "Holding",
@@ -2759,66 +3035,126 @@
     },
     {
      "answer": "Morse",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Readiness",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Endocochlear",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cochlear"
      ]
     },
     {
      "answer": "Matric",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "matrix"
      ]
     },
     {
      "answer": "Yukawa",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Event-related",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Streaming",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Corrosion",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cardiac action",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cardiac"
      ]
     },
     {
      "answer": "Half-wave",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Injury",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hyperpolarizing",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Local",
+     "tier": "low",
+     "aliases": [
+      "local potential"
+     ]
+    },
+    {
+     "answer": "Magnetic",
+     "tier": "low"
+    },
+    {
+     "answer": "Biotic",
+     "tier": "low"
+    },
+    {
+     "answer": "Velocity",
+     "tier": "low"
+    },
+    {
+     "answer": "Nuclear",
+     "tier": "low"
+    },
+    {
+     "answer": "Harmonic",
+     "tier": "low"
+    },
+    {
+     "answer": "Developmental",
+     "tier": "low",
+     "aliases": [
+      "differentiation"
+     ]
+    },
+    {
+     "answer": "Therapeutic",
+     "tier": "low"
+    },
+    {
+     "answer": "Global warming",
+     "tier": "low",
+     "aliases": [
+      "warming"
+     ]
+    },
+    {
+     "answer": "Motor unit",
+     "tier": "low",
+     "aliases": [
+      "motor"
+     ]
+    },
+    {
+     "answer": "Proton",
+     "tier": "low"
+    },
+    {
+     "answer": "Nerve",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "channels-transporters-08",
-   "text": "Name a phase, event or property of an action potential, as taught in a physiology class",
+   "text": "Name a phase or event of an action potential",
    "difficulty": "easy",
    "family": "action-potential",
    "note": "Hodgkin and Huxley worked out the action potential on the squid's giant axon, which can be half a millimeter or more across.",
@@ -2899,7 +3235,11 @@
       "sodium channel activation",
       "sodium in",
       "sodium",
-      "voltage-gated sodium channels open"
+      "voltage-gated sodium channels open",
+      "activation",
+      "channels open",
+      "channel opening",
+      "voltage-gated channel opening"
      ]
     },
     {
@@ -2999,10 +3339,14 @@
     },
     {
      "answer": "Saltatory conduction",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "saltatory",
-      "jumping between nodes"
+      "jumping between nodes",
+      "jumping",
+      "jumping between nodes of Ranvier",
+      "node jumping",
+      "saltation"
      ]
     },
     {
@@ -3108,12 +3452,15 @@
      "aliases": [
       "recovery",
       "restoration",
-      "return to resting potential"
+      "return to resting potential",
+      "reset",
+      "resetting",
+      "back to resting"
      ]
     },
     {
      "answer": "Notch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phase 1",
       "early repolarization",
@@ -3122,7 +3469,7 @@
     },
     {
      "answer": "Backpropagation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "back propagation",
       "backpropagating"
@@ -3130,19 +3477,19 @@
     },
     {
      "answer": "Rheobase",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chronaxie",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Accommodation",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Local circuit currents",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "local current",
       "local currents",
@@ -3322,7 +3669,7 @@
   },
   {
    "id": "channels-transporters-10",
-   "text": "Name a calcium channel blocker used as a heart, blood-pressure or brain-vessel drug in any country (by the end of 2025)",
+   "text": "Name a blood pressure or heart drug that blocks ion channels",
    "difficulty": "medium",
    "family": "calcium-blockers",
    "note": "Grapefruit's boost to drug levels was found by accident, when its juice hid the taste of alcohol in a felodipine study.",
@@ -3496,49 +3843,233 @@
     },
     {
      "answer": "Etripamil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cardamyst"
      ]
     },
     {
      "answer": "Aranidipine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sapresta"
      ]
     },
     {
      "answer": "Pranidipine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Acalas"
      ]
     },
     {
      "answer": "Fendiline",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lidoflazine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Perhexiline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pexsig"
+     ]
+    },
+    {
+     "answer": "Amiodarone",
+     "tier": "high",
+     "aliases": [
+      "Cordarone",
+      "Pacerone",
+      "Nexterone"
+     ]
+    },
+    {
+     "answer": "Lidocaine",
+     "tier": "off",
+     "aliases": [
+      "lignocaine",
+      "Xylocaine"
+     ]
+    },
+    {
+     "answer": "Flecainide",
+     "tier": "mid",
+     "aliases": [
+      "Tambocor"
+     ]
+    },
+    {
+     "answer": "Procainamide",
+     "tier": "low",
+     "aliases": [
+      "Procanbid",
+      "Pronestyl"
+     ]
+    },
+    {
+     "answer": "Quinidine",
+     "tier": "low",
+     "aliases": [
+      "Quinaglute"
+     ]
+    },
+    {
+     "answer": "Sotalol",
+     "tier": "mid",
+     "aliases": [
+      "Betapace",
+      "Sotalex"
+     ]
+    },
+    {
+     "answer": "Dronedarone",
+     "tier": "low",
+     "aliases": [
+      "Multaq"
+     ]
+    },
+    {
+     "answer": "Propafenone",
+     "tier": "low",
+     "aliases": [
+      "Rythmol"
+     ]
+    },
+    {
+     "answer": "Mexiletine",
+     "tier": "low",
+     "aliases": [
+      "Mexitil"
+     ]
+    },
+    {
+     "answer": "Dofetilide",
+     "tier": "low",
+     "aliases": [
+      "Tikosyn"
+     ]
+    },
+    {
+     "answer": "Ibutilide",
+     "tier": "low",
+     "aliases": [
+      "Corvert"
+     ]
+    },
+    {
+     "answer": "Ranolazine",
+     "tier": "low",
+     "aliases": [
+      "Ranexa"
+     ]
+    },
+    {
+     "answer": "Disopyramide",
+     "tier": "low",
+     "aliases": [
+      "Norpace"
+     ]
+    },
+    {
+     "answer": "Tocainide",
+     "tier": "low"
+    },
+    {
+     "answer": "Amiloride",
+     "tier": "low",
+     "aliases": [
+      "Midamor"
+     ]
+    },
+    {
+     "answer": "Triamterene",
+     "tier": "low",
+     "aliases": [
+      "Dyrenium",
+      "Maxzide"
+     ]
+    },
+    {
+     "answer": "Calcium channel blocker",
+     "tier": "mid",
+     "aliases": [
+      "CCB",
+      "CCBs",
+      "calcium channel blockers",
+      "calcium blocker",
+      "calcium antagonist",
+      "calcium channel antagonist"
+     ]
+    },
+    {
+     "answer": "Sodium channel blocker",
+     "tier": "low",
+     "aliases": [
+      "class I antiarrhythmic",
+      "class 1 antiarrhythmic"
+     ]
+    },
+    {
+     "answer": "Potassium channel blocker",
+     "tier": "low",
+     "aliases": [
+      "class III antiarrhythmic",
+      "class 3 antiarrhythmic"
+     ]
+    },
+    {
+     "answer": "Ivabradine",
+     "tier": "low",
+     "aliases": [
+      "Corlanor",
+      "Procoralan"
+     ]
+    },
+    {
+     "answer": "Vernakalant",
+     "tier": "low",
+     "aliases": [
+      "Brinavess"
+     ]
+    },
+    {
+     "answer": "Ajmaline",
+     "tier": "low"
+    },
+    {
+     "answer": "Moricizine",
+     "tier": "low",
+     "aliases": [
+      "Ethmozine"
+     ]
+    },
+    {
+     "answer": "Magnesium sulfate",
+     "tier": "low",
+     "aliases": [
+      "magnesium"
+     ]
+    },
+    {
+     "answer": "Phenytoin",
+     "tier": "low",
+     "aliases": [
+      "Dilantin"
      ]
     }
    ],
    "reject": [
-    "amiloride",
-    "olodaterol"
+    "olodaterol",
+    "beta blocker",
+    "digoxin"
    ]
   },
   {
    "id": "channels-transporters-11",
-   "text": "Name an inherited human disease or syndrome caused by mutations in an ion channel gene",
+   "text": "Name a disease caused by a faulty ion channel",
    "difficulty": "medium",
    "family": "channelopathies",
    "note": "Different mutations in one sodium channel, Nav1.7, can cause burning pain in the feet or an inability to feel any pain.",
@@ -3574,7 +4105,8 @@
       "seizures",
       "genetic epilepsy",
       "seizure disorder",
-      "epileptic encephalopathy"
+      "epileptic encephalopathy",
+      "generalized epilepsy"
      ]
     },
     {
@@ -3599,7 +4131,9 @@
      "aliases": [
       "Thomsen disease",
       "Becker disease",
-      "myotonia"
+      "myotonia",
+      "fainting goat syndrome",
+      "fainting goats"
      ]
     },
     {
@@ -3615,7 +4149,8 @@
      "aliases": [
       "periodic paralysis",
       "hypoPP",
-      "hypokalaemic periodic paralysis"
+      "hypokalaemic periodic paralysis",
+      "paralysis"
      ]
     },
     {
@@ -3648,7 +4183,10 @@
     },
     {
      "answer": "Timothy syndrome",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Timothy"
+     ]
     },
     {
      "answer": "Catecholaminergic polymorphic ventricular tachycardia",
@@ -3677,11 +4215,17 @@
     },
     {
      "answer": "Congenital insensitivity to pain",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "CIP",
       "pain insensitivity",
-      "insensitivity to pain"
+      "insensitivity to pain",
+      "no pain",
+      "inability to feel pain",
+      "painlessness",
+      "congenital analgesia",
+      "can't feel pain",
+      "feeling no pain"
      ]
     },
     {
@@ -3748,7 +4292,8 @@
      "tier": "low",
      "aliases": [
       "JLNS",
-      "Jervell Lange-Nielsen syndrome"
+      "Jervell Lange-Nielsen syndrome",
+      "Jervell and Lange-Nielsen"
      ]
     },
     {
@@ -3756,7 +4301,8 @@
      "tier": "low",
      "aliases": [
       "Andersen syndrome",
-      "ATS"
+      "ATS",
+      "Andersen-Tawil"
      ]
     },
     {
@@ -3770,14 +4316,16 @@
      "answer": "Paramyotonia congenita",
      "tier": "low",
      "aliases": [
-      "Eulenburg disease"
+      "Eulenburg disease",
+      "paramyotonia"
      ]
     },
     {
      "answer": "Paroxysmal extreme pain disorder",
      "tier": "low",
      "aliases": [
-      "PEPD"
+      "PEPD",
+      "Paroxysmal extreme pain"
      ]
     },
     {
@@ -3840,7 +4388,10 @@
     },
     {
      "answer": "Central core disease",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Central core"
+     ]
     },
     {
      "answer": "Mucolipidosis type IV",
@@ -3862,7 +4413,8 @@
      "answer": "Congenital myasthenic syndrome",
      "tier": "low",
      "aliases": [
-      "congenital myasthenia"
+      "congenital myasthenia",
+      "Congenital myasthenic"
      ]
     },
     {
@@ -3964,7 +4516,8 @@
      "tier": "low",
      "aliases": [
       "autism",
-      "SCN2A-related autism"
+      "SCN2A-related autism",
+      "SCN2A-related"
      ]
     },
     {
@@ -4004,65 +4557,143 @@
     },
     {
      "answer": "EAST syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "SeSAME syndrome"
+      "SeSAME syndrome",
+      "EAST"
      ]
     },
     {
      "answer": "Temple-Baraitser syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Temple-Baraitser"
+     ]
     },
     {
      "answer": "Birk-Barel syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Birk-Barel"
+     ]
     },
     {
      "answer": "Olmsted syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Olmsted"
+     ]
     },
     {
      "answer": "Scott syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": []
     },
     {
      "answer": "Oculodentodigital dysplasia",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Familial episodic pain syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Familial episodic pain"
+     ]
     },
     {
      "answer": "Clouston syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "hidrotic ectodermal dysplasia"
+      "hidrotic ectodermal dysplasia",
+      "Clouston"
      ]
     },
     {
      "answer": "Stormorken syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Stormorken"
+     ]
     },
     {
      "answer": "Gillespie syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Gillespie"
+     ]
     },
     {
      "answer": "Vohwinkel syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Vohwinkel"
+     ]
     },
     {
      "answer": "Metatropic dysplasia",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Keppen-Lubinsky syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Keppen-Lubinsky"
+     ]
     },
     {
      "answer": "Zimmermann-Laband syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Zimmermann-Laband"
+     ]
+    },
+    {
+     "answer": "Arrhythmia",
+     "tier": "mid",
+     "aliases": [
+      "cardiac arrhythmia",
+      "heart arrhythmia",
+      "irregular heartbeat",
+      "arrhythmias"
+     ]
+    },
+    {
+     "answer": "Channelopathy",
+     "tier": "low",
+     "aliases": [
+      "channelopathies",
+      "ion channelopathy"
+     ]
+    },
+    {
+     "answer": "Diabetes",
+     "tier": "low",
+     "aliases": [
+      "MODY",
+      "maturity-onset diabetes of the young",
+      "MODY13"
+     ]
+    },
+    {
+     "answer": "Sudden cardiac death",
+     "tier": "low",
+     "aliases": [
+      "sudden infant death syndrome",
+      "SIDS",
+      "cardiac arrest",
+      "sudden death"
+     ]
+    },
+    {
+     "answer": "Male infertility",
+     "tier": "low",
+     "aliases": [
+      "infertility"
+     ]
+    },
+    {
+     "answer": "Nephrotic syndrome",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -4074,8 +4705,8 @@
   },
   {
    "id": "channels-transporters-12",
-   "text": "Name a diuretic used as a medicine (loop, thiazide, K-sparing, osmotic, mercurial, vaptan or carbonic anhydrase type)",
-   "difficulty": "medium",
+   "text": "Name a diuretic, as a drug or an everyday drink or food",
+   "difficulty": "easy",
    "family": "diuretics",
    "note": "Furosemide's brand name Lasix is said to come from 'lasts six' hours, roughly how long the drug works.",
    "sources": [
@@ -4090,16 +4721,22 @@
      "tier": "well",
      "aliases": [
       "Lasix",
-      "frusemide"
+      "frusemide",
+      "loop diuretic",
+      "loop diuretics",
+      "water pill"
      ]
     },
     {
      "answer": "Hydrochlorothiazide",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "HCTZ",
       "Microzide",
-      "HCT"
+      "HCT",
+      "thiazide",
+      "thiazides",
+      "thiazide diuretic"
      ]
     },
     {
@@ -4320,54 +4957,292 @@
     },
     {
      "answer": "Tienilic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ticrynafen"
      ]
     },
     {
      "answer": "Merbaphen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Novasurol"
      ]
     },
     {
      "answer": "Muzolimine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Altizide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cyclothiazide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mefruside",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chlormerodrin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mozavaptan",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Etozolin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Epitizide",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Coffee",
+     "tier": "well",
+     "aliases": [
+      "espresso",
+      "latte",
+      "cup of coffee",
+      "joe"
+     ]
+    },
+    {
+     "answer": "Caffeine",
+     "tier": "high",
+     "aliases": [
+      "energy drink",
+      "energy drinks",
+      "Red Bull",
+      "Monster",
+      "cola",
+      "soda",
+      "caffeinated drinks"
+     ]
+    },
+    {
+     "answer": "Tea",
+     "tier": "high",
+     "aliases": [
+      "green tea",
+      "black tea",
+      "herbal tea",
+      "iced tea",
+      "chai",
+      "matcha"
+     ]
+    },
+    {
+     "answer": "Alcohol",
+     "tier": "well",
+     "aliases": [
+      "wine",
+      "ethanol",
+      "booze",
+      "liquor",
+      "vodka",
+      "whiskey",
+      "champagne",
+      "cocktail"
+     ]
+    },
+    {
+     "answer": "Beer",
+     "tier": "high",
+     "aliases": [
+      "lager",
+      "ale",
+      "IPA"
+     ]
+    },
+    {
+     "answer": "Water",
+     "tier": "low",
+     "aliases": [
+      "lemon water",
+      "drinking water",
+      "water intake"
+     ]
+    },
+    {
+     "answer": "Watermelon",
+     "tier": "mid",
+     "aliases": [
+      "melon",
+      "cantaloupe"
+     ]
+    },
+    {
+     "answer": "Cranberry juice",
+     "tier": "low",
+     "aliases": [
+      "cranberry",
+      "cranberries"
+     ]
+    },
+    {
+     "answer": "Cucumber",
+     "tier": "low",
+     "aliases": [
+      "cucumbers"
+     ]
+    },
+    {
+     "answer": "Celery",
+     "tier": "low",
+     "aliases": [
+      "celery juice"
+     ]
+    },
+    {
+     "answer": "Asparagus",
+     "tier": "low"
+    },
+    {
+     "answer": "Parsley",
+     "tier": "low",
+     "aliases": [
+      "parsley tea"
+     ]
+    },
+    {
+     "answer": "Hibiscus",
+     "tier": "low",
+     "aliases": [
+      "hibiscus tea"
+     ]
+    },
+    {
+     "answer": "Dandelion",
+     "tier": "off",
+     "aliases": [
+      "dandelion tea",
+      "dandelion root",
+      "dandelion leaf",
+      "dandelion greens",
+      "dandelions"
+     ]
+    },
+    {
+     "answer": "SGLT2 inhibitor",
+     "tier": "low",
+     "aliases": [
+      "empagliflozin",
+      "Jardiance",
+      "dapagliflozin",
+      "Farxiga",
+      "canagliflozin",
+      "gliflozin",
+      "SGLT2"
+     ]
+    },
+    {
+     "answer": "Lemon",
+     "tier": "low",
+     "aliases": [
+      "lemon juice",
+      "lemons"
+     ]
+    },
+    {
+     "answer": "Pineapple",
+     "tier": "low"
+    },
+    {
+     "answer": "Ginger",
+     "tier": "low",
+     "aliases": [
+      "ginger tea"
+     ]
+    },
+    {
+     "answer": "Grape",
+     "tier": "low",
+     "aliases": [
+      "grapes",
+      "grape juice"
+     ]
+    },
+    {
+     "answer": "Nettle",
+     "tier": "low",
+     "aliases": [
+      "stinging nettle"
+     ]
+    },
+    {
+     "answer": "Juniper",
+     "tier": "low",
+     "aliases": [
+      "juniper berry"
+     ]
+    },
+    {
+     "answer": "Horsetail",
+     "tier": "low"
+    },
+    {
+     "answer": "Yerba mate",
+     "tier": "low",
+     "aliases": [
+      "mate"
+     ]
+    },
+    {
+     "answer": "Theophylline",
+     "tier": "low"
+    },
+    {
+     "answer": "Chocolate",
+     "tier": "low",
+     "aliases": [
+      "cocoa",
+      "theobromine",
+      "hot chocolate"
+     ]
+    },
+    {
+     "answer": "Coconut water",
+     "tier": "low",
+     "aliases": [
+      "coconut"
+     ]
+    },
+    {
+     "answer": "Garlic",
+     "tier": "low"
+    },
+    {
+     "answer": "Onion",
+     "tier": "low",
+     "aliases": [
+      "onions"
+     ]
+    },
+    {
+     "answer": "Apple cider vinegar",
+     "tier": "low",
+     "aliases": [
+      "vinegar"
+     ]
+    },
+    {
+     "answer": "Beet",
+     "tier": "low",
+     "aliases": [
+      "beets",
+      "beetroot"
+     ]
     }
    ],
    "reject": [
     "isosorbide dinitrate",
-    "furazolidone"
+    "furazolidone",
+    "lasik"
    ]
   },
   {
@@ -5438,7 +6313,7 @@
   },
   {
    "id": "channels-transporters-16",
-   "text": "Name a drug, supplement, device or procedure used to treat people with cystic fibrosis",
+   "text": "Name a treatment for cystic fibrosis",
    "difficulty": "medium",
    "family": "cystic-fibrosis",
    "note": "The first CFTR modulator was aimed at one mutation, G551D, that only about one in twenty patients carries.",
@@ -5488,7 +6363,7 @@
     },
     {
      "answer": "Antibiotics",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "antibiotic",
       "inhaled antibiotics"
@@ -5515,7 +6390,10 @@
       "lipase",
       "digestive enzymes",
       "enzyme supplements",
-      "pancreatin"
+      "pancreatin",
+      "enzyme replacement",
+      "enzyme replacement therapy",
+      "PERT"
      ]
     },
     {
@@ -5575,14 +6453,20 @@
      ]
     },
     {
-     "answer": "Airway clearance vest",
-     "tier": "mid",
+     "answer": "Vibrating vest",
+     "tier": "off",
      "aliases": [
       "vest",
-      "high-frequency chest wall oscillation",
-      "vibrating vest",
+      "airway clearance vest",
       "the vest",
-      "oscillating vest"
+      "shaking vest",
+      "oscillating vest",
+      "vest therapy",
+      "high-frequency chest wall oscillation",
+      "HFCWO",
+      "chest vest",
+      "percussion vest",
+      "shaky vest"
      ]
     },
     {
@@ -5615,7 +6499,8 @@
       "Ventolin",
       "bronchodilators",
       "inhaler",
-      "salmeterol"
+      "salmeterol",
+      "inhalers"
      ]
     },
     {
@@ -5855,11 +6740,11 @@
     },
     {
      "answer": "Deutivacaftor",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bisphosphonate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alendronate",
       "zoledronate",
@@ -5868,7 +6753,7 @@
     },
     {
      "answer": "Meconium surgery",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bowel surgery",
       "bowel resection",
@@ -5877,14 +6762,14 @@
     },
     {
      "answer": "Liver transplant",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "liver transplantation"
      ]
     },
     {
      "answer": "Appetite stimulant",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "megestrol",
       "megestrol acetate",
@@ -5893,7 +6778,7 @@
     },
     {
      "answer": "Huff cough",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "huffing",
       "huff",
@@ -5905,14 +6790,14 @@
     },
     {
      "answer": "Bronchial artery embolization",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "embolization"
      ]
     },
     {
      "answer": "PICC line",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "port",
       "central line",
@@ -5921,18 +6806,100 @@
     },
     {
      "answer": "Phage therapy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bacteriophage",
       "phage",
       "phages"
+     ]
+    },
+    {
+     "answer": "CFTR modulators",
+     "tier": "well",
+     "aliases": [
+      "CFTR modulator",
+      "modulator therapy",
+      "modulators",
+      "highly effective modulator therapy",
+      "HEMT",
+      "CFTR correctors",
+      "CFTR potentiators",
+      "corrector",
+      "potentiator"
+     ]
+    },
+    {
+     "answer": "Gene therapy",
+     "tier": "low",
+     "aliases": [
+      "gene editing",
+      "CRISPR",
+      "mRNA therapy",
+      "genetic therapy"
+     ]
+    },
+    {
+     "answer": "Mucolytics",
+     "tier": "mid",
+     "aliases": [
+      "mucolytic",
+      "mucus thinners",
+      "mucus thinner",
+      "mucus-thinning drugs"
+     ]
+    },
+    {
+     "answer": "Airway clearance",
+     "tier": "mid",
+     "aliases": [
+      "chest clearance",
+      "airway clearance techniques",
+      "mucus clearance"
+     ]
+    },
+    {
+     "answer": "Amoxicillin",
+     "tier": "low",
+     "aliases": [
+      "Augmentin",
+      "amoxicillin-clavulanate"
+     ]
+    },
+    {
+     "answer": "Piperacillin-tazobactam",
+     "tier": "low",
+     "aliases": [
+      "Zosyn",
+      "piperacillin"
+     ]
+    },
+    {
+     "answer": "Cefepime",
+     "tier": "low"
+    },
+    {
+     "answer": "Hydration",
+     "tier": "low",
+     "aliases": [
+      "fluids",
+      "drinking water",
+      "water"
+     ]
+    },
+    {
+     "answer": "Nasal steroid spray",
+     "tier": "low",
+     "aliases": [
+      "nasal spray",
+      "nasal rinse",
+      "sinus rinse"
      ]
     }
    ]
   },
   {
    "id": "channels-transporters-17",
-   "text": "Name a human ion channel of the TRP family (heat, cold, pain, taste and more), by symbol or nickname",
+   "text": "Name a TRP channel",
    "difficulty": "medium",
    "family": "trp-channels",
    "note": "The family is named after a fruit fly mutant whose eyes gave only a brief, transient response to steady light.",
@@ -5950,7 +6917,9 @@
       "vanilloid receptor 1",
       "vanilloid receptor",
       "TRPV",
-      "heat receptor"
+      "heat receptor",
+      "TRPV1 channel",
+      "TRPV1 ion channel"
      ]
     },
     {
@@ -5961,7 +6930,9 @@
       "cold and menthol receptor",
       "CMR1",
       "cold receptor",
-      "TRPM"
+      "TRPM",
+      "TRPM8 channel",
+      "TRPM8 ion channel"
      ]
     },
     {
@@ -5971,7 +6942,9 @@
       "wasabi receptor",
       "ANKTM1",
       "TRPA",
-      "mustard oil receptor"
+      "mustard oil receptor",
+      "TRPA1 channel",
+      "TRPA1 ion channel"
      ]
     },
     {
@@ -5980,7 +6953,9 @@
      "aliases": [
       "VRL-2",
       "OTRPC4",
-      "VR-OAC"
+      "VR-OAC",
+      "TRPV4 channel",
+      "TRPV4 ion channel"
      ]
     },
     {
@@ -5989,43 +6964,61 @@
      "aliases": [
       "VRL-1",
       "VRL1",
-      "VRL"
+      "VRL",
+      "TRPV2 channel",
+      "TRPV2 ion channel"
      ]
     },
     {
      "answer": "TRPV3",
      "tier": "mid",
      "aliases": [
-      "VRL-3"
+      "VRL-3",
+      "TRPV3 channel",
+      "TRPV3 ion channel"
      ]
     },
     {
      "answer": "TRPC1",
      "tier": "mid",
      "aliases": [
-      "TRPC"
+      "TRPC",
+      "TRPC1 channel",
+      "TRPC1 ion channel"
      ]
     },
     {
      "answer": "TRPC6",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "TRPC6 channel",
+      "TRPC6 ion channel"
+     ]
     },
     {
      "answer": "TRPC3",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "TRPC3 channel",
+      "TRPC3 ion channel"
+     ]
     },
     {
      "answer": "TRPM2",
      "tier": "mid",
      "aliases": [
-      "LTRPC2"
+      "LTRPC2",
+      "TRPM2 channel",
+      "TRPM2 ion channel"
      ]
     },
     {
      "answer": "TRPM5",
      "tier": "mid",
      "aliases": [
-      "MTR1"
+      "MTR1",
+      "TRPM5 channel",
+      "TRPM5 ion channel"
      ]
     },
     {
@@ -6034,16 +7027,26 @@
      "aliases": [
       "CHAK1",
       "TRP-PLIK",
-      "LTRPC7"
+      "LTRPC7",
+      "TRPM7 channel",
+      "TRPM7 ion channel"
      ]
     },
     {
      "answer": "TRPM4",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "TRPM4 channel",
+      "TRPM4 ion channel"
+     ]
     },
     {
      "answer": "TRPM3",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "TRPM3 channel",
+      "TRPM3 ion channel"
+     ]
     },
     {
      "answer": "TRPV5",
@@ -6051,7 +7054,9 @@
      "aliases": [
       "ECaC1",
       "CaT2",
-      "ECaC"
+      "ECaC",
+      "TRPV5 channel",
+      "TRPV5 ion channel"
      ]
     },
     {
@@ -6059,7 +7064,9 @@
      "tier": "mid",
      "aliases": [
       "ECaC2",
-      "CaT1"
+      "CaT1",
+      "TRPV6 channel",
+      "TRPV6 ion channel"
      ]
     },
     {
@@ -6076,30 +7083,46 @@
     },
     {
      "answer": "TRPC4",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "TRPC4 channel",
+      "TRPC4 ion channel"
+     ]
     },
     {
      "answer": "TRPC5",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "TRPC5 channel",
+      "TRPC5 ion channel"
+     ]
     },
     {
      "answer": "TRPM1",
      "tier": "low",
      "aliases": [
       "melastatin",
-      "MLSN1"
+      "MLSN1",
+      "TRPM1 channel",
+      "TRPM1 ion channel"
      ]
     },
     {
      "answer": "TRPM6",
      "tier": "low",
      "aliases": [
-      "CHAK2"
+      "CHAK2",
+      "TRPM6 channel",
+      "TRPM6 ion channel"
      ]
     },
     {
      "answer": "TRPC7",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "TRPC7 channel",
+      "TRPC7 ion channel"
+     ]
     },
     {
      "answer": "TRPML1",
@@ -6109,29 +7132,35 @@
       "MCOLN1",
       "mucolipin",
       "TRPML",
-      "ML4"
+      "ML4",
+      "TRPML1 channel",
+      "TRPML1 ion channel"
      ]
     },
     {
      "answer": "TRPML2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MCOLN2",
-      "mucolipin-2"
+      "mucolipin-2",
+      "TRPML2 channel",
+      "TRPML2 ion channel"
      ]
     },
     {
      "answer": "TRPML3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MCOLN3",
       "mucolipin-3",
-      "varitint-waddler"
+      "varitint-waddler",
+      "TRPML3 channel",
+      "TRPML3 ion channel"
      ]
     },
     {
      "answer": "PKD2L1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TRPP3",
       "polycystin-L",
@@ -6140,24 +7169,55 @@
     },
     {
      "answer": "PKD2L2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TRPP5",
       "polycystin-2L2"
      ]
+    },
+    {
+     "answer": "TRPC2",
+     "tier": "low",
+     "aliases": [
+      "TRP2",
+      "TRPC2 channel",
+      "TRPC2 ion channel"
+     ]
+    },
+    {
+     "answer": "TRPN1",
+     "tier": "off",
+     "aliases": [
+      "TRPN",
+      "NOMPC",
+      "no mechanoreceptor potential C",
+      "TRPN channel",
+      "TRPN1 channel",
+      "TRPN1 ion channel"
+     ]
+    },
+    {
+     "answer": "TRPY1",
+     "tier": "low",
+     "aliases": [
+      "TRPY",
+      "yeast TRP",
+      "TRPY1 channel",
+      "TRPY1 ion channel"
+     ]
     }
    ],
    "reject": [
-    "TRPC2",
     "PKD1",
-    "TRPN1",
     "TRPM9",
-    "TRPA2"
+    "TRPA2",
+    "TRP",
+    "TRPC8"
    ]
   },
   {
    "id": "channels-transporters-18",
-   "text": "Name a method, instrument or sensor used to record ion channel activity, ion flow or membrane voltage",
+   "text": "Name a way to measure voltage or ion flow across a membrane",
    "difficulty": "medium",
    "family": "ephys-tools",
    "note": "The patch clamp's tight seal between glass and cell, called a gigaseal, has a resistance of over a billion ohms.",
@@ -6183,7 +7243,11 @@
      "answer": "Electrophysiology",
      "tier": "well",
      "aliases": [
-      "ephys"
+      "ephys",
+      "ion channel recording",
+      "recording",
+      "electrophysiological recording",
+      "electrical recording"
      ]
     },
     {
@@ -6304,7 +7368,10 @@
       "membrane potential dye",
       "DiBAC",
       "di-4-ANEPPS",
-      "FluoVolt"
+      "FluoVolt",
+      "membrane potential assay",
+      "membrane potential dye assay",
+      "voltage imaging"
      ]
     },
     {
@@ -6328,7 +7395,7 @@
     },
     {
      "answer": "Oscilloscope",
-     "tier": "mid"
+     "tier": "off"
     },
     {
      "answer": "Voltmeter",
@@ -6344,7 +7411,10 @@
       "Xenopus oocytes",
       "oocyte recording",
       "frog oocytes",
-      "oocyte"
+      "oocyte",
+      "Xenopus oocyte",
+      "oocytes",
+      "oocyte expression"
      ]
     },
     {
@@ -6354,7 +7424,12 @@
       "fluorescence imaging",
       "fluorescent dye",
       "fluorescence microscopy",
-      "flux assay"
+      "flux assay",
+      "dye",
+      "fluorescent dyes",
+      "fluorescent indicator",
+      "fluorescent indicators",
+      "fluorescence assay"
      ]
     },
     {
@@ -6560,7 +7635,7 @@
     },
     {
      "answer": "Solid-supported membrane electrophysiology",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SSM",
       "SSME",
@@ -6570,7 +7645,7 @@
     },
     {
      "answer": "Macropatch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "giant patch",
       "macropatch recording"
@@ -6578,21 +7653,21 @@
     },
     {
      "answer": "Magnetoencephalography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MEG"
      ]
     },
     {
      "answer": "Nanopore recording",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nanopore"
      ]
     },
     {
      "answer": "Diamond magnetometry",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NV center",
       "nitrogen-vacancy magnetometry",
@@ -6601,14 +7676,14 @@
     },
     {
      "answer": "Sucrose gap",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sucrose gap recording"
      ]
     },
     {
      "answer": "Vibrating probe",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MIFE",
       "self-referencing electrode"
@@ -6616,21 +7691,21 @@
     },
     {
      "answer": "Loose patch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "loose-patch clamp"
      ]
     },
     {
      "answer": "In vivo patch clamp",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "blind patch clamp"
      ]
     },
     {
      "answer": "Squid axon wire clamp",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "space clamp",
       "axial wire"
@@ -6638,7 +7713,7 @@
     },
     {
      "answer": "Tetrode",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetrodes",
       "silicon probe",
@@ -6647,20 +7722,30 @@
     },
     {
      "answer": "Optopatch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "all-optical electrophysiology"
      ]
     },
     {
      "answer": "ICP-MS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Atomic absorption spectroscopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "atomic absorption"
+     ]
+    },
+    {
+     "answer": "Ion flux assay",
+     "tier": "mid",
+     "aliases": [
+      "radioactive flux",
+      "radiotracer flux",
+      "ion flux",
+      "flux measurement"
      ]
     }
    ],

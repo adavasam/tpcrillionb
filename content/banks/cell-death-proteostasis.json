@@ -3,8 +3,8 @@
  "prompts": [
   {
    "id": "cell-death-proteostasis-01",
-   "text": "Name a form of cell death that has its own name in the scientific literature (by the end of 2025)",
-   "difficulty": "easy",
+   "text": "Name a form of cell death with its own name",
+   "difficulty": "medium",
    "family": "cell-death-types",
    "note": "\"Apoptosis\" comes from a Greek word for falling off, as leaves drop from a tree; the term was coined in 1972.",
    "sources": [
@@ -22,7 +22,13 @@
       "intrinsic apoptosis",
       "extrinsic apoptosis",
       "type I cell death",
-      "cell suicide"
+      "cell suicide",
+      "programmed cell death",
+      "apoptotic",
+      "PCD",
+      "apoptotic death",
+      "apoptosis death",
+      "programmed death"
      ]
     },
     {
@@ -35,7 +41,11 @@
       "coagulative necrosis",
       "liquefactive necrosis",
       "caseous necrosis",
-      "type III cell death"
+      "type III cell death",
+      "necrotic",
+      "unprogrammed cell death",
+      "uncontrolled cell death",
+      "cell lysis necrosis"
      ]
     },
     {
@@ -43,7 +53,9 @@
      "tier": "well",
      "aliases": [
       "iron-dependent cell death",
-      "ferroptotic cell death"
+      "ferroptotic cell death",
+      "ferroptotic",
+      "lipid peroxidation cell death"
      ]
     },
     {
@@ -52,7 +64,10 @@
      "aliases": [
       "programmed necrosis",
       "regulated necrosis",
-      "necroptotic cell death"
+      "necroptotic cell death",
+      "necroptotic",
+      "RIPK3 cell death",
+      "MLKL cell death"
      ]
     },
     {
@@ -60,7 +75,11 @@
      "tier": "high",
      "aliases": [
       "pyroptotic cell death",
-      "gasdermin-mediated cell death"
+      "gasdermin-mediated cell death",
+      "pyroptotic",
+      "inflammatory cell death",
+      "inflammasome cell death",
+      "caspase-1 cell death"
      ]
     },
     {
@@ -70,7 +89,9 @@
       "autophagy",
       "autophagy-dependent cell death",
       "type II cell death",
-      "death by autophagy"
+      "death by autophagy",
+      "autophagy cell death",
+      "autophagic death"
      ]
     },
     {
@@ -86,12 +107,14 @@
      "answer": "Anoikis",
      "tier": "mid",
      "aliases": [
-      "detachment-induced apoptosis"
+      "detachment-induced apoptosis",
+      "anoikis cell death",
+      "detachment death"
      ]
     },
     {
      "answer": "NETosis",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "NETotic cell death",
       "neutrophil extracellular trap formation",
@@ -118,7 +141,7 @@
     },
     {
      "answer": "Entosis",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "entotic cell death",
       "cell cannibalism",
@@ -219,28 +242,23 @@
     },
     {
      "answer": "Oxeiptosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Alkaliptosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Mitoptosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Pyronecrosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Karyoptosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Calcicoptosis",
@@ -251,13 +269,11 @@
     },
     {
      "answer": "Chondroptosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Trogoptosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "ETosis",
@@ -268,8 +284,7 @@
     },
     {
      "answer": "Triaptosis",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "MPT-driven necrosis",
@@ -294,55 +309,50 @@
      "aliases": [
       "cell lysis",
       "lysis",
-      "self-digestion"
+      "self-digestion",
+      "self lysis"
      ]
     },
     {
      "answer": "Autosis",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Erebosis",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Lysozincrosis",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Mitoxyperilysis",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Phagoptosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cell murder by phagocytosis"
      ]
     },
     {
      "answer": "Linker cell-type death",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "linker cell death",
-      "linker-cell-type death",
       "LCD cell death"
      ]
     },
     {
      "answer": "Sarmoptosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SARM1-dependent cell death"
      ]
     }
    ],
    "reject": [
-    "programmed cell death",
     "regulated cell death",
     "senescence",
     "phagocytosis",
@@ -361,7 +371,7 @@
   },
   {
    "id": "cell-death-proteostasis-02",
-   "text": "Name something that can stress a cell enough to switch on a stress response",
+   "text": "Name something that can stress out a cell",
    "difficulty": "easy",
    "family": "stress-responses",
    "note": "The heat shock response was found by chance in 1962, when overheated fruit fly larvae showed new puffs on their giant chromosomes.",
@@ -395,7 +405,12 @@
       "oxidation",
       "free radicals",
       "superoxide",
-      "peroxide"
+      "peroxide",
+      "oxygen radicals",
+      "oxygen species",
+      "radicals",
+      "oxidative damage",
+      "peroxides"
      ]
     },
     {
@@ -408,12 +423,19 @@
       "oxygen deprivation",
       "ischemia",
       "no oxygen",
-      "hypoxic stress"
+      "hypoxic stress",
+      "oxygen",
+      "oxygen levels",
+      "low O2",
+      "hypoxia chamber",
+      "oxygen shortage",
+      "ischaemia",
+      "lack of O2"
      ]
     },
     {
      "answer": "Starvation",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "nutrient deprivation",
       "amino acid starvation",
@@ -442,7 +464,15 @@
       "ultraviolet light",
       "sunlight",
       "UV damage",
-      "UVB"
+      "UVB",
+      "sun",
+      "sunburn",
+      "sun exposure",
+      "tanning",
+      "solar radiation",
+      "sunshine",
+      "UVA",
+      "UVC"
      ]
     },
     {
@@ -455,7 +485,13 @@
       "mutagens",
       "carcinogens",
       "DNA damaging agents",
-      "replication stress"
+      "replication stress",
+      "mutation",
+      "mutations",
+      "mutagen",
+      "point mutations",
+      "genetic damage",
+      "DNA breakage"
      ]
     },
     {
@@ -472,7 +508,15 @@
       "double-stranded RNA",
       "dsRNA",
       "LPS",
-      "microbes"
+      "microbes",
+      "pathogen infection",
+      "virus infection",
+      "parasites",
+      "parasite",
+      "toxin from bacteria",
+      "sepsis",
+      "viral",
+      "bacterial"
      ]
     },
     {
@@ -486,7 +530,12 @@
       "protein misfolding",
       "protein aggregation",
       "proteotoxicity",
-      "unfolded protein"
+      "unfolded protein",
+      "protein folding problems",
+      "improper folding",
+      "unfolded protein response",
+      "UPR",
+      "protein stress"
      ]
     },
     {
@@ -498,7 +547,12 @@
       "freezing",
       "cold temperature",
       "cold stress",
-      "hypothermia"
+      "hypothermia",
+      "freeze thaw",
+      "freeze thaw cycles",
+      "cryopreservation",
+      "liquid nitrogen",
+      "ice"
      ]
     },
     {
@@ -517,7 +571,10 @@
       "osmolarity",
       "osmolality",
       "sorbitol",
-      "tonicity"
+      "tonicity",
+      "water",
+      "distilled water",
+      "too much water"
      ]
     },
     {
@@ -530,7 +587,14 @@
       "gamma irradiation",
       "irradiation",
       "ionising radiation",
-      "radioactivity"
+      "radioactivity",
+      "gamma radiation",
+      "gamma rays radiation",
+      "radiotherapy",
+      "radiation therapy",
+      "radioactive",
+      "nuclear radiation",
+      "radiation exposure"
      ]
     },
     {
@@ -551,11 +615,10 @@
      ]
     },
     {
-     "answer": "Drugs or toxins",
+     "answer": "Toxins",
      "tier": "mid",
      "aliases": [
       "chemotherapy",
-      "toxins",
       "toxin",
       "drugs",
       "chemicals",
@@ -564,7 +627,22 @@
       "xenobiotics",
       "chemical stress",
       "antibiotics",
-      "cytotoxic drugs"
+      "cytotoxic drugs",
+      "Drugs or toxins",
+      "DMSO",
+      "detergent",
+      "detergents",
+      "bleach",
+      "SDS",
+      "Triton",
+      "soap",
+      "solvents",
+      "solvent",
+      "organic solvents",
+      "venom",
+      "snake venom",
+      "bacterial toxin",
+      "bacterial toxins"
      ]
     },
     {
@@ -598,7 +676,17 @@
       "compression",
       "shear",
       "mechanical strain",
-      "high pressure"
+      "high pressure",
+      "sonication",
+      "vortexing",
+      "centrifugation",
+      "spinning",
+      "shaking",
+      "shearing",
+      "trypsinization",
+      "scraping",
+      "trypsin",
+      "trypsin treatment"
      ]
     },
     {
@@ -653,7 +741,17 @@
       "free fatty acids",
       "lipid overload",
       "high fat diet",
-      "obesity"
+      "obesity",
+      "lipids",
+      "excess lipids",
+      "too much fat",
+      "fatty acids",
+      "high fat",
+      "fat",
+      "cholesterol",
+      "lipid accumulation",
+      "oxidized LDL",
+      "free fatty acid"
      ]
     },
     {
@@ -760,7 +858,13 @@
       "oncogenic stress",
       "oncogenes",
       "cancer",
-      "RAS activation"
+      "RAS activation",
+      "oncogene",
+      "oncogene overexpression",
+      "Myc",
+      "Ras",
+      "Myc overexpression",
+      "oncogenic Ras"
      ]
     },
     {
@@ -786,10 +890,9 @@
      ]
     },
     {
-     "answer": "Stalled or colliding ribosomes",
-     "tier": "off",
+     "answer": "Ribosome stalling",
+     "tier": "low",
      "aliases": [
-      "ribosome stalling",
       "ribosome collisions",
       "ribotoxic stress",
       "translation stress",
@@ -798,25 +901,30 @@
       "ribosomal stress",
       "nucleolar stress",
       "translation inhibitors",
-      "cycloheximide"
+      "cycloheximide",
+      "Stalled or colliding ribosomes",
+      "puromycin",
+      "emetine",
+      "protein synthesis inhibitor",
+      "protein synthesis inhibitors",
+      "ribosome inhibitors"
      ]
     },
     {
      "answer": "Heme shortage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "heme deficiency",
       "iron deficiency",
       "low iron",
       "lack of heme",
       "low heme",
-      "iron starvation",
-      "iron overload"
+      "iron starvation"
      ]
     },
     {
      "answer": "Too much oxygen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hyperoxia",
       "high oxygen",
@@ -826,7 +934,7 @@
     },
     {
      "answer": "Spaceflight",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "microgravity",
       "weightlessness",
@@ -836,13 +944,85 @@
     },
     {
      "answer": "Overcrowding",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "crowding",
       "confluence",
       "overconfluence",
       "quorum",
       "high cell density"
+     ]
+    },
+    {
+     "answer": "Phototoxicity",
+     "tier": "low",
+     "aliases": [
+      "light",
+      "bright light",
+      "blue light",
+      "laser",
+      "laser light",
+      "intense light",
+      "photodamage",
+      "photobleaching",
+      "imaging light",
+      "illumination",
+      "photostress"
+     ]
+    },
+    {
+     "answer": "Stress hormones",
+     "tier": "low",
+     "aliases": [
+      "cortisol",
+      "glucocorticoids",
+      "adrenaline",
+      "epinephrine",
+      "corticosterone",
+      "dexamethasone",
+      "steroids",
+      "stress hormone"
+     ]
+    },
+    {
+     "answer": "Transfection",
+     "tier": "low",
+     "aliases": [
+      "electroporation",
+      "lipofection",
+      "lipofectamine",
+      "transfecting cells",
+      "nucleofection",
+      "viral transduction",
+      "transduction"
+     ]
+    },
+    {
+     "answer": "Iron overload",
+     "tier": "low",
+     "aliases": [
+      "iron",
+      "excess iron",
+      "too much iron",
+      "high iron",
+      "iron toxicity",
+      "iron excess"
+     ]
+    },
+    {
+     "answer": "Rough pipetting",
+     "tier": "off",
+     "aliases": [
+      "pipetting",
+      "harsh pipetting",
+      "pipetting too hard",
+      "hard pipetting",
+      "vigorous pipetting",
+      "pipetting up and down",
+      "aggressive pipetting",
+      "pipet",
+      "pipetting too fast",
+      "resuspending too hard"
      ]
     }
    ],
@@ -853,7 +1033,7 @@
   },
   {
    "id": "cell-death-proteostasis-03",
-   "text": "Name a number that completes the name of a caspase found in some mammal, as in \"caspase-__\"",
+   "text": "Name a number that completes \"caspase-__\"",
    "difficulty": "easy",
    "family": "caspase-numbers",
    "note": "Caspase-13 was first reported as a human enzyme, but the sequence turned out to come from a cow.",
@@ -888,7 +1068,7 @@
     },
     {
      "answer": "9",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "caspase-9",
       "casp9",
@@ -1004,7 +1184,7 @@
     },
     {
      "answer": "13",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "caspase-13",
       "casp13",
@@ -1015,7 +1195,7 @@
     },
     {
      "answer": "15",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "caspase-15",
       "casp15",
@@ -1025,7 +1205,7 @@
     },
     {
      "answer": "16",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "caspase-16",
       "casp16",
@@ -1036,7 +1216,7 @@
     },
     {
      "answer": "17",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "caspase-17",
       "casp17",
@@ -1046,7 +1226,7 @@
     },
     {
      "answer": "18",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "caspase-18",
       "casp18",
@@ -1058,8 +1238,8 @@
   },
   {
    "id": "cell-death-proteostasis-04",
-   "text": "Name a change you could see or measure in a cell as it dies by apoptosis",
-   "difficulty": "easy",
+   "text": "Name a change you would see in a cell dying by apoptosis",
+   "difficulty": "medium",
    "family": "apoptosis-features",
    "note": "A caspase frees the DNA-cutting enzyme CAD from its inhibitor, and CAD then cuts between nucleosomes, about every 180 base pairs.",
    "sources": [
@@ -1078,7 +1258,17 @@
       "bubbles",
       "membrane blebs",
       "budding",
-      "zeiosis"
+      "zeiosis",
+      "cell blebbing",
+      "bubbling",
+      "bubbles on surface",
+      "membrane bubbles",
+      "blebs forming",
+      "plasma membrane bubbles",
+      "surface blebs",
+      "bubbly membrane",
+      "cell bubbles",
+      "membrane protrusions"
      ]
     },
     {
@@ -1095,7 +1285,22 @@
       "cell volume decrease",
       "decrease in size",
       "low forward scatter",
-      "smaller size"
+      "smaller size",
+      "cell shrinks",
+      "shrunken cell",
+      "dying cell shrinks",
+      "cell gets smaller",
+      "cytoplasm condensation",
+      "dense cytoplasm",
+      "condensed cytoplasm",
+      "cytoplasmic condensation",
+      "shrinks",
+      "becomes smaller",
+      "cell volume loss",
+      "reduced cell size",
+      "cell smaller",
+      "cell size decreases",
+      "cell size decrease"
      ]
     },
     {
@@ -1112,7 +1317,14 @@
       "fragmented DNA",
       "laddering",
       "DNA cut up",
-      "internucleosomal cleavage"
+      "internucleosomal cleavage",
+      "fragmentation",
+      "DNA fragments",
+      "nuclease activity",
+      "endonuclease activity",
+      "DNA cutting",
+      "CAD activation",
+      "chromosomal DNA breakdown"
      ]
     },
     {
@@ -1163,7 +1375,17 @@
       "condensed nucleus",
       "DNA condensation",
       "nuclear shrinkage",
-      "condensed DNA"
+      "condensed DNA",
+      "nucleus shrinks",
+      "nuclear shrinking",
+      "dense nucleus",
+      "nucleus condenses",
+      "nucleus gets dense",
+      "condensed nuclei",
+      "compact nucleus",
+      "chromosome condensation",
+      "DNA clumping",
+      "chromatin clumping"
      ]
     },
     {
@@ -1187,7 +1409,21 @@
       "cell breaks into pieces",
       "breaks into fragments",
       "extracellular vesicles",
-      "apoptotic vesicles"
+      "apoptotic vesicles",
+      "vesicles",
+      "cell breaks apart",
+      "cell breaks up",
+      "breaks into pieces",
+      "cell disintegration",
+      "budding off vesicles",
+      "membrane-bound fragments",
+      "small vesicles",
+      "fragments",
+      "cell fragments",
+      "cell pieces",
+      "packaged fragments",
+      "membrane vesicles",
+      "blebs break off"
      ]
     },
     {
@@ -1241,21 +1477,26 @@
      ]
     },
     {
-     "answer": "Detachment or rounding up",
+     "answer": "Rounding up or detaching",
      "tier": "mid",
      "aliases": [
+      "Detachment or rounding up",
       "detachment",
       "cell rounding",
       "rounding",
       "rounding up",
-      "cells float",
-      "floating",
-      "floating cells",
       "loss of adhesion",
-      "cells lift off",
       "loss of cell contacts",
       "round shape",
-      "lifting off"
+      "cell detachment",
+      "detaches",
+      "cell detaching",
+      "cells detach",
+      "detached cells",
+      "rounded cells",
+      "round cells",
+      "peeling off",
+      "pulls away"
      ]
     },
     {
@@ -1269,7 +1510,18 @@
       "eaten",
       "macrophage uptake",
       "being eaten",
-      "clearance by phagocytes"
+      "clearance by phagocytes",
+      "macrophages eat it",
+      "eaten by phagocytes",
+      "macrophage engulfment",
+      "macrophages engulf",
+      "phagocytes eat it",
+      "cleared by macrophages",
+      "recognition by macrophages",
+      "phagocyte recognition",
+      "dying cell eaten",
+      "macrophage clearance",
+      "phagocytic clearance"
      ]
     },
     {
@@ -1296,7 +1548,13 @@
       "reduced MTT",
       "decreased ATP",
       "metabolic activity",
-      "lower ATP"
+      "lower ATP",
+      "ATP loss",
+      "energy loss",
+      "metabolic shutdown",
+      "loss of ATP production",
+      "energy depletion",
+      "lower energy"
      ]
     },
     {
@@ -1315,7 +1573,13 @@
       "LDH release",
       "permeable membrane",
       "DAPI uptake",
-      "7-AAD uptake"
+      "7-AAD uptake",
+      "leaky membrane",
+      "membrane leakiness",
+      "membrane permeability",
+      "loses membrane integrity",
+      "permeable membrane late",
+      "secondary necrosis late"
      ]
     },
     {
@@ -1418,8 +1682,7 @@
      "aliases": [
       "mitochondrial fission",
       "fragmented mitochondria",
-      "cristae remodeling",
-      "mitochondrial swelling"
+      "cristae remodeling"
      ]
     },
     {
@@ -1436,7 +1699,7 @@
     },
     {
      "answer": "Golgi fragmentation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Golgi breakdown",
       "golgi dispersal",
@@ -1446,7 +1709,7 @@
     },
     {
      "answer": "Protein synthesis shutdown",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "translation shutdown",
       "loss of translation",
@@ -1461,7 +1724,7 @@
     },
     {
      "answer": "Potassium loss",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "potassium efflux",
       "loss of potassium",
@@ -1472,19 +1735,23 @@
     },
     {
      "answer": "Sub-G1 peak",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sub-G1 DNA content",
       "sub G1 population",
       "hypodiploid DNA",
       "sub-G1 cells",
       "DNA content loss",
-      "hypodiploid peak"
+      "hypodiploid peak",
+      "sub-G1",
+      "less DNA",
+      "low DNA content",
+      "hypodiploid"
      ]
     },
     {
      "answer": "Loss of microvilli",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "microvilli loss",
       "loss of surface microvilli",
@@ -1493,7 +1760,7 @@
     },
     {
      "answer": "Cytosol turns acidic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "intracellular acidification",
       "acidification",
@@ -1502,19 +1769,51 @@
       "drop in pH",
       "lower pH"
      ]
+    },
+    {
+     "answer": "Floating in the dish",
+     "tier": "off",
+     "aliases": [
+      "floating",
+      "cells float",
+      "floating cells",
+      "floaters",
+      "floats",
+      "lifting off",
+      "cells lift off",
+      "floating away",
+      "floats off",
+      "floating in the media",
+      "floating in media",
+      "floats away",
+      "floating dead cells"
+     ]
+    },
+    {
+     "answer": "Mitochondrial swelling",
+     "tier": "low",
+     "aliases": [
+      "swollen mitochondria"
+     ]
     }
    ],
    "reject": [
     "mitosis",
     "cell division",
     "cell swelling",
-    "oncosis"
+    "oncosis",
+    "necrosis",
+    "cell lysis",
+    "swelling",
+    "bursting",
+    "cell bursting",
+    "lysis"
    ]
   },
   {
    "id": "cell-death-proteostasis-05",
-   "text": "Name a body part, tissue or cell type that cell death normally shapes, renews or trims in a healthy animal",
-   "difficulty": "easy",
+   "text": "Name a body part or tissue that cell death helps shape or renew",
+   "difficulty": "medium",
    "family": "programmed-death-in-the-body",
    "note": "Exactly 131 of the 1,090 somatic cells made by a C. elegans hermaphrodite die on schedule, always the same ones.",
    "sources": [
@@ -1543,7 +1842,22 @@
       "webbing",
       "paws",
       "skin between fingers",
-      "finger"
+      "finger",
+      "foot",
+      "between toes",
+      "interdigital",
+      "digit separation",
+      "toes separating",
+      "finger separation",
+      "fingers separating",
+      "limb morphogenesis",
+      "interdigital cell death",
+      "webbed toes",
+      "hands and feet",
+      "feet and hands",
+      "digit formation",
+      "digit development",
+      "hand and foot"
      ]
     },
     {
@@ -1560,7 +1874,12 @@
       "self-reactive T cells",
       "autoreactive T cells",
       "lymphocyte",
-      "T lymphocyte"
+      "T lymphocyte",
+      "thymus selection",
+      "immune selection",
+      "lymphocyte selection",
+      "activated T cells",
+      "immune cell turnover"
      ]
     },
     {
@@ -1574,7 +1893,13 @@
       "motor neurons",
       "spinal cord",
       "central nervous system",
-      "nerves"
+      "nerves",
+      "neural cells",
+      "neurones",
+      "developing brain",
+      "brain cells",
+      "nerve tissue",
+      "sympathetic neurons"
      ]
     },
     {
@@ -1605,19 +1930,28 @@
       "stomach lining",
       "stomach",
       "colonocytes",
-      "intestinal cells"
+      "intestinal cells",
+      "intestinal lining",
+      "lining of the gut",
+      "intestine lining",
+      "villus tips",
+      "villus",
+      "intestinal villus"
      ]
     },
     {
-     "answer": "Tail of a tadpole or early human embryo",
-     "tier": "high",
+     "answer": "Tadpole tail",
+     "tier": "mid",
      "aliases": [
-      "tadpole tail",
-      "tail",
       "frog tail",
       "tadpole",
-      "embryonic tail",
-      "human tail",
+      "tail of tadpole",
+      "tail of a tadpole",
+      "tadpole tail resorption",
+      "frog tadpole",
+      "tail resorption",
+      "tadpole tails",
+      "tail",
       "tails"
      ]
     },
@@ -1670,7 +2004,14 @@
       "milk ducts",
       "mammary epithelium",
       "breast tissue",
-      "milk glands"
+      "milk glands",
+      "milk duct",
+      "mammary ducts",
+      "lactation",
+      "involution",
+      "mammary involution",
+      "breast involution",
+      "after breastfeeding"
      ]
     },
     {
@@ -1882,7 +2223,10 @@
       "adipocytes",
       "fat",
       "adipose tissue",
-      "fat cells"
+      "fat cells",
+      "adipose",
+      "adipose cells",
+      "body fat"
      ]
     },
     {
@@ -1923,7 +2267,12 @@
       "alveoli",
       "lung epithelium",
       "airway",
-      "airways"
+      "airways",
+      "trachea",
+      "windpipe",
+      "bronchi",
+      "bronchioles",
+      "airway lining"
      ]
     },
     {
@@ -1998,30 +2347,45 @@
     },
     {
      "answer": "Reproductive ducts",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mullerian duct",
       "Wolffian duct",
       "Mullerian ducts",
       "Wolffian ducts",
       "vagina",
-      "reproductive tract"
+      "reproductive tract",
+      "genital ridge",
+      "genitals",
+      "genital tract",
+      "Mullerian duct regression",
+      "sex organs",
+      "reproductive organs",
+      "reproductive system"
      ]
     },
     {
      "answer": "Roof of the mouth",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "palate",
       "palatal shelves",
       "palate fusion",
       "medial edge epithelium",
-      "face"
+      "face",
+      "cleft palate",
+      "lip",
+      "cleft lip",
+      "upper lip",
+      "mouth roof",
+      "facial fusion",
+      "secondary palate",
+      "cleft"
      ]
     },
     {
      "answer": "Corpus luteum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "luteal cells",
       "luteal tissue"
@@ -2029,7 +2393,7 @@
     },
     {
      "answer": "Teeth",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "enamel knot",
       "ameloblasts",
@@ -2041,19 +2405,23 @@
     },
     {
      "answer": "Insect wings",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butterfly wings",
       "wing",
       "wings",
       "moth wings",
       "fly wings",
-      "butterfly wing"
+      "butterfly wing",
+      "fly wing",
+      "insect wing",
+      "wing disc",
+      "wing development"
      ]
     },
     {
      "answer": "Pancreas",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "beta cells",
       "islets",
@@ -2064,7 +2432,7 @@
     },
     {
      "answer": "Adrenal gland",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "adrenal cortex",
       "adrenal",
@@ -2073,10 +2441,56 @@
     },
     {
      "answer": "Prostate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "prostate gland",
       "prostate epithelium"
+     ]
+    },
+    {
+     "answer": "Hollow tubes and cavities",
+     "tier": "low",
+     "aliases": [
+      "cavity",
+      "cavities",
+      "lumen",
+      "lumens",
+      "tube",
+      "tubes",
+      "duct lumen",
+      "hollowing",
+      "hollow organs",
+      "hollow tubes",
+      "lumen formation",
+      "duct",
+      "ducts",
+      "tubule lumen"
+     ]
+    },
+    {
+     "answer": "Pharyngeal arches",
+     "tier": "low",
+     "aliases": [
+      "gill slits",
+      "gills",
+      "branchial arches",
+      "pharyngeal pouches",
+      "pharynx"
+     ]
+    },
+    {
+     "answer": "Human tail",
+     "tier": "off",
+     "aliases": [
+      "human embryo tail",
+      "embryonic tail",
+      "embryo tail",
+      "your tail",
+      "tail bud",
+      "tail of an embryo",
+      "tail of a human embryo",
+      "embryonic human tail",
+      "human tails"
      ]
     }
    ],
@@ -2089,8 +2503,8 @@
   },
   {
    "id": "cell-death-proteostasis-06",
-   "text": "Name a dye, assay or marker used in the lab to tell living cells from dead or dying ones",
-   "difficulty": "easy",
+   "text": "Name a dye or test that tells living cells from dead ones",
+   "difficulty": "medium",
    "family": "viability-assays",
    "note": "Trypan blue is named after trypanosomes, the parasites behind sleeping sickness, because it can kill them.",
    "sources": [
@@ -2106,7 +2520,19 @@
       "trypan blue exclusion",
       "trypan",
       "tryptan blue",
-      "dye exclusion"
+      "dye exclusion",
+      "trypan exclusion",
+      "exclusion dye",
+      "dye exclusion assay",
+      "blue dye",
+      "blue stain",
+      "trypan blue staining",
+      "trypan blue test",
+      "trypan blue assay",
+      "the blue dye",
+      "blue dye test",
+      "tryphan blue",
+      "trypan blue count"
      ]
     },
     {
@@ -2116,7 +2542,12 @@
       "PI",
       "PI staining",
       "propidium",
-      "propidium iodide staining"
+      "propidium iodide staining",
+      "membrane impermeable dye",
+      "membrane-impermeant dye",
+      "DNA intercalating dye PI",
+      "PI/annexin",
+      "PI uptake"
      ]
     },
     {
@@ -2130,7 +2561,10 @@
       "annexin V/PI",
       "phosphatidylserine staining",
       "phosphatidylserine",
-      "annexin A5"
+      "annexin A5",
+      "annexin v and PI",
+      "annexin V apoptosis assay",
+      "apoptosis detection kit"
      ]
     },
     {
@@ -2141,7 +2575,12 @@
       "tetrazolium",
       "thiazolyl blue",
       "formazan",
-      "tetrazolium assay"
+      "tetrazolium assay",
+      "MTT test",
+      "MTT viability",
+      "MTT reduction",
+      "MTT cell viability assay",
+      "CellTiter 96"
      ]
     },
     {
@@ -2161,14 +2600,18 @@
      "tier": "high",
      "aliases": [
       "CTG",
-      "cell titer glo",
       "ATP assay",
       "ATP",
       "ATP luminescence",
       "ATPlite",
       "CellTiter Glo assay",
       "luminescent ATP assay",
-      "luciferase ATP assay"
+      "luciferase ATP assay",
+      "luciferase",
+      "luminescence",
+      "luminescence assay",
+      "luciferase assay viability",
+      "luminescent viability"
      ]
     },
     {
@@ -2203,7 +2646,11 @@
       "active caspase-3",
       "caspase staining",
       "caspase-3 cleavage",
-      "CellEvent"
+      "CellEvent",
+      "caspase assay kit",
+      "apoptosis assay kit",
+      "apoptosis assay",
+      "apoptosis kit"
      ]
     },
     {
@@ -2216,16 +2663,21 @@
       "calcein acetoxymethyl ester",
       "live-dead assay",
       "live dead staining",
-      "live/dead assay"
+      "live cell stain",
+      "dead cell stain",
+      "live/dead kit",
+      "LIVE/DEAD viability kit",
+      "live dead viability",
+      "calcein AM and ethidium",
+      "viability stain",
+      "viability staining"
      ]
     },
     {
      "answer": "7-AAD",
      "tier": "high",
      "aliases": [
-      "7AAD",
-      "7-aminoactinomycin D",
-      "7-amino-actinomycin D"
+      "7-aminoactinomycin D"
      ]
     },
     {
@@ -2237,16 +2689,16 @@
      ]
     },
     {
-     "answer": "SYTOX or CellTox dyes",
+     "answer": "SYTOX",
      "tier": "mid",
      "aliases": [
-      "SYTOX",
       "SYTOX Green",
       "SYTOX Blue",
       "SYTOX Red",
       "SYTOX Orange",
       "CellTox Green",
-      "CellTox"
+      "CellTox",
+      "SYTOX or CellTox dyes"
      ]
     },
     {
@@ -2254,11 +2706,11 @@
      "tier": "mid",
      "aliases": [
       "resazurin",
-      "alamar blue",
       "PrestoBlue",
       "resazurin assay",
       "CellTiter-Blue",
-      "resorufin"
+      "resorufin",
+      "resazurin reduction"
      ]
     },
     {
@@ -2266,8 +2718,7 @@
      "tier": "mid",
      "aliases": [
       "MTS assay",
-      "CellTiter 96 AQueous",
-      "CellTiter 96"
+      "CellTiter 96 AQueous"
      ]
     },
     {
@@ -2284,8 +2735,7 @@
       "WST-8",
       "cell counting kit-8",
       "CCK8 assay",
-      "cell counting kit",
-      "WST8"
+      "cell counting kit"
      ]
     },
     {
@@ -2313,22 +2763,22 @@
       "colony counting",
       "colony assay",
       "plate count",
-      "clonogenic"
+      "clonogenic",
+      "colony formation",
+      "colony forming assay clonogenic",
+      "clonogenicity",
+      "colony formation test",
+      "colony forming"
      ]
     },
     {
      "answer": "Fixable viability dye",
      "tier": "mid",
      "aliases": [
-      "Zombie dye",
-      "Zombie Aqua",
       "amine-reactive dye",
-      "Zombie Violet",
       "fixable live/dead",
       "viability dye",
-      "Zombie",
       "Ghost dye",
-      "Zombie NIR",
       "LIVE/DEAD Fixable Aqua"
      ]
     },
@@ -2353,8 +2803,7 @@
      "tier": "low",
      "aliases": [
       "EthD-1",
-      "ethidium homodimer-1",
-      "ethidium homodimer 1"
+      "ethidium homodimer-1"
      ]
     },
     {
@@ -2371,7 +2820,11 @@
      "aliases": [
       "AO",
       "AO/PI",
-      "acridine orange/ethidium bromide"
+      "acridine orange/ethidium bromide",
+      "AO/EB",
+      "AO/EtBr",
+      "AO EB staining",
+      "acridine orange staining"
      ]
     },
     {
@@ -2386,16 +2839,14 @@
      "answer": "JC-1",
      "tier": "low",
      "aliases": [
-      "JC1",
       "JC-1 dye"
      ]
     },
     {
-     "answer": "Mitochondrial potential dyes (TMRM, TMRE and others)",
+     "answer": "TMRM",
      "tier": "low",
      "aliases": [
       "TMRM or TMRE",
-      "TMRM",
       "TMRE",
       "mitochondrial membrane potential",
       "tetramethylrhodamine methyl ester",
@@ -2405,15 +2856,16 @@
       "MitoTracker",
       "MitoTracker Red",
       "rhodamine 123",
-      "DiOC6"
+      "DiOC6",
+      "Mitochondrial potential dyes (TMRM, TMRE and others)"
      ]
     },
     {
      "answer": "WST-1",
      "tier": "low",
      "aliases": [
-      "WST1",
-      "WST-1 assay"
+      "WST-1 assay",
+      "WST"
      ]
     },
     {
@@ -2449,8 +2901,7 @@
      "answer": "YO-PRO-1",
      "tier": "low",
      "aliases": [
-      "YO-PRO",
-      "YOPRO"
+      "YO-PRO"
      ]
     },
     {
@@ -2458,17 +2909,12 @@
      "tier": "low",
      "aliases": [
       "TO-PRO",
-      "TO-PRO-1",
-      "TOPRO3",
-      "TOPRO"
+      "TO-PRO-1"
      ]
     },
     {
      "answer": "DRAQ7",
-     "tier": "low",
-     "aliases": [
-      "DRAQ-7"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Fluorescein diacetate",
@@ -2489,7 +2935,10 @@
       "flow",
       "forward and side scatter",
       "forward scatter",
-      "flow cytometer"
+      "flow cytometer",
+      "flow cytometry viability",
+      "FACS viability",
+      "flow viability"
      ]
     },
     {
@@ -2503,7 +2952,13 @@
       "haemocytometer",
       "automated cell counter",
       "Countess",
-      "cell number"
+      "cell number",
+      "cell viability count",
+      "viable cell count",
+      "live cell count",
+      "manual count",
+      "manual counting",
+      "trypan count"
      ]
     },
     {
@@ -2526,61 +2981,54 @@
      "answer": "RealTime-Glo",
      "tier": "low",
      "aliases": [
-      "RealTime Glo",
-      "RealTime-Glo MT",
-      "real time glo"
+      "RealTime-Glo MT"
      ]
     },
     {
-     "answer": "Gasdermin D cleavage or MLKL phosphorylation",
+     "answer": "Gasdermin D cleavage",
      "tier": "low",
      "aliases": [
       "GSDMD cleavage",
       "gasdermin D",
-      "gasdermin D cleavage",
       "cleaved gasdermin D",
-      "GSDMD",
-      "phospho-MLKL",
-      "pMLKL",
-      "MLKL phosphorylation"
+      "GSDMD"
      ]
     },
     {
      "answer": "Erythrosin B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "erythrosin",
       "erythrosine B",
-      "erythrosine"
+      "erythrosine",
+      "red dye no. 3",
+      "red 3",
+      "red dye 3",
+      "FD&C Red No. 3",
+      "red no. 3"
      ]
     },
     {
-     "answer": "Eosin or nigrosin",
-     "tier": "off",
+     "answer": "Eosin",
+     "tier": "low",
      "aliases": [
-      "Eosin",
-      "eosin Y",
-      "eosin-nigrosin",
-      "nigrosin",
-      "eosin nigrosin"
+      "eosin Y"
      ]
     },
     {
      "answer": "Evans blue",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Methylene blue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "methylene blue staining",
-      "methylene violet"
+      "methylene blue staining"
      ]
     },
     {
      "answer": "Impedance",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "xCELLigence",
       "electrical impedance",
@@ -2592,14 +3040,14 @@
     },
     {
      "answer": "Phloxine B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phloxine"
      ]
     },
     {
      "answer": "Cytokeratin 18 fragment",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "M30",
       "M65",
@@ -2612,14 +3060,50 @@
      ]
     },
     {
-     "answer": "Adenylate kinase or HMGB1 release",
+     "answer": "Adenylate kinase release",
+     "tier": "low",
+     "aliases": [
+      "adenylate kinase",
+      "ToxiLight"
+     ]
+    },
+    {
+     "answer": "Zombie dye",
      "tier": "off",
      "aliases": [
-      "Adenylate kinase release",
-      "adenylate kinase",
-      "ToxiLight",
-      "HMGB1 release",
+      "Zombie",
+      "Zombie Aqua",
+      "Zombie Violet",
+      "Zombie NIR",
+      "Zombie Green",
+      "Zombie Yellow",
+      "Zombie Red",
+      "Zombie UV",
+      "Zombie dyes",
+      "Zombie stain",
+      "Zombie viability dye"
+     ]
+    },
+    {
+     "answer": "Nigrosin",
+     "tier": "low",
+     "aliases": [
+      "eosin-nigrosin"
+     ]
+    },
+    {
+     "answer": "HMGB1 release",
+     "tier": "low",
+     "aliases": [
       "HMGB1"
+     ]
+    },
+    {
+     "answer": "MLKL phosphorylation",
+     "tier": "low",
+     "aliases": [
+      "phospho-MLKL",
+      "pMLKL"
      ]
     }
    ],
@@ -2631,18 +3115,25 @@
     "Coomassie blue",
     "Bradford",
     "BCA",
-    "bromophenol blue"
+    "bromophenol blue",
+    "LysoTracker",
+    "western blot",
+    "Ki67",
+    "proliferation assay",
+    "BCA assay",
+    "CFSE staining"
    ]
   },
   {
    "id": "cell-death-proteostasis-07",
-   "text": "Name a disease linked to a protein that misfolds or clumps together",
+   "text": "Name a disease caused by proteins that misfold or clump together",
    "difficulty": "easy",
    "family": "misfolding-diseases",
    "note": "In many prion diseases the infectious agent is a protein with the same amino acid sequence as the healthy one, only folded differently.",
    "sources": [
     "General knowledge: protein misfolding and conformational diseases as taught in biochemistry and cell biology courses",
-    "Second-Generation Pharmacological Chaperones: Beyond Inhibitors (Gaucher, Fabry, Pompe, PKU), https://pmc.ncbi.nlm.nih.gov/articles/PMC7397201/"
+    "Second-Generation Pharmacological Chaperones: Beyond Inhibitors (Gaucher, Fabry, Pompe, PKU), https://pmc.ncbi.nlm.nih.gov/articles/PMC7397201/",
+    "CDC, About Chronic Wasting Disease, https://www.cdc.gov/chronic-wasting/about/index.html"
    ],
    "answers": [
     {
@@ -2652,7 +3143,11 @@
       "Alzheimers",
       "Alzheimer",
       "Alzheimer disease",
-      "AD"
+      "AD",
+      "Alzheimer's disease dementia",
+      "Alzheimer's dementia",
+      "senile plaques",
+      "AD dementia"
      ]
     },
     {
@@ -2662,7 +3157,9 @@
       "Parkinsons",
       "Parkinson",
       "Parkinson disease",
-      "PD"
+      "PD",
+      "Parkinson syndrome",
+      "parkinsonism"
      ]
     },
     {
@@ -2681,13 +3178,9 @@
      "tier": "high",
      "aliases": [
       "CJD",
-      "prion disease",
-      "prion diseases",
       "vCJD",
       "Creutzfeldt Jakob",
-      "variant CJD",
-      "transmissible spongiform encephalopathy",
-      "spongiform encephalopathy"
+      "variant CJD"
      ]
     },
     {
@@ -2696,7 +3189,10 @@
      "aliases": [
       "BSE",
       "bovine spongiform encephalopathy",
-      "mad cow"
+      "mad cow",
+      "bovine prion disease",
+      "cow prion disease",
+      "BSE prion"
      ]
     },
     {
@@ -2707,14 +3203,27 @@
       "Lou Gehrig's disease",
       "motor neuron disease",
       "motor neurone disease",
-      "Lou Gehrig disease"
+      "Lou Gehrig disease",
+      "Lou Gehrigs",
+      "Lou Gehrig",
+      "ALS disease",
+      "Charcot disease",
+      "motor neurone"
      ]
     },
     {
      "answer": "Cystic fibrosis",
      "tier": "high",
      "aliases": [
-      "CF"
+      "CF",
+      "CFTR",
+      "cystic fibrosis CFTR",
+      "CF disease",
+      "mucoviscidosis",
+      "delta F508",
+      "F508del",
+      "DF508",
+      "CFTR misfolding"
      ]
     },
     {
@@ -2724,7 +3233,9 @@
       "sickle cell anemia",
       "sickle cell",
       "sickle cell anaemia",
-      "sickle-cell"
+      "HbS",
+      "sickle hemoglobin",
+      "sickle cells"
      ]
     },
     {
@@ -2735,7 +3246,14 @@
       "T2D",
       "type II diabetes",
       "diabetes mellitus",
-      "type 2 diabetes mellitus"
+      "type 2 diabetes mellitus",
+      "diabetes type 2",
+      "adult onset diabetes",
+      "type two diabetes",
+      "T2DM",
+      "diabetes type II",
+      "non-insulin-dependent diabetes",
+      "NIDDM"
      ]
     },
     {
@@ -2745,7 +3263,15 @@
       "systemic amyloidosis",
       "AA amyloidosis",
       "amyloid disease",
-      "serum amyloid A amyloidosis"
+      "serum amyloid A amyloidosis",
+      "amyloid",
+      "amyloid deposits",
+      "amyloid plaques",
+      "amyloid diseases",
+      "amyloidoses",
+      "AL amyloid",
+      "amyloid disorder",
+      "systemic amyloid disease"
      ]
     },
     {
@@ -2781,9 +3307,7 @@
      "aliases": [
       "FTD",
       "frontotemporal lobar degeneration",
-      "FTLD",
-      "tauopathy",
-      "tauopathies"
+      "FTLD"
      ]
     },
     {
@@ -2793,7 +3317,11 @@
       "dementia with Lewy bodies",
       "DLB",
       "LBD",
-      "Lewy body disease"
+      "Lewy body disease",
+      "Lewy body",
+      "Lewy bodies",
+      "dementia Lewy bodies",
+      "Lewy body dementias"
      ]
     },
     {
@@ -2806,18 +3334,22 @@
       "alpha 1",
       "antitrypsin deficiency",
       "hereditary emphysema",
-      "serpinopathy"
+      "serpinopathy",
+      "emphysema",
+      "alpha one antitrypsin",
+      "A1AT",
+      "AATD emphysema",
+      "alpha-1 deficiency",
+      "antitrypsin"
      ]
     },
     {
      "answer": "Kuru",
-     "tier": "mid",
-     "aliases": []
+     "tier": "mid"
     },
     {
      "answer": "Scrapie",
-     "tier": "mid",
-     "aliases": []
+     "tier": "mid"
     },
     {
      "answer": "Chronic traumatic encephalopathy",
@@ -2831,7 +3363,12 @@
      "tier": "mid",
      "aliases": [
       "cataract",
-      "lens cataract"
+      "lens cataract",
+      "cloudy lens",
+      "lens clouding",
+      "lens opacity",
+      "age-related cataract",
+      "senile cataract"
      ]
     },
     {
@@ -2840,15 +3377,26 @@
      "aliases": [
       "senile dementia",
       "neurodegeneration",
-      "neurodegenerative disease"
+      "neurodegenerative disease",
+      "vascular dementia",
+      "neurodegenerative",
+      "neurodegenerative diseases",
+      "neurodegenerative disorders",
+      "neurodegenerative disorder",
+      "neurodegeneration diseases",
+      "mixed dementia"
      ]
     },
     {
-     "answer": "Chronic wasting disease",
-     "tier": "low",
+     "answer": "Zombie deer disease",
+     "tier": "off",
      "aliases": [
+      "Chronic wasting disease",
       "CWD",
-      "zombie deer disease"
+      "zombie deer",
+      "deer wasting disease",
+      "deer prion disease",
+      "zombie deer syndrome"
      ]
     },
     {
@@ -2895,7 +3443,6 @@
      "answer": "Pick's disease",
      "tier": "low",
      "aliases": [
-      "Picks disease",
       "Pick disease"
      ]
     },
@@ -2910,7 +3457,19 @@
       "spinocerebellar ataxia type 3",
       "SCA1",
       "polyglutamine disease",
-      "polyQ disease"
+      "polyQ disease",
+      "Machado-Joseph",
+      "SCA2",
+      "SCA6",
+      "SCA7",
+      "cerebellar ataxia",
+      "spinocerebellar ataxias",
+      "polyglutamine",
+      "polyQ",
+      "polyglutamine diseases",
+      "CAG repeat disease",
+      "CAG repeat diseases",
+      "ataxias"
      ]
     },
     {
@@ -2919,8 +3478,7 @@
      "aliases": [
       "SBMA",
       "Kennedy's disease",
-      "Kennedy disease",
-      "Kennedys disease"
+      "Kennedy disease"
      ]
     },
     {
@@ -2943,8 +3501,7 @@
      "tier": "low",
      "aliases": [
       "Gaucher's disease",
-      "Gaucher",
-      "Gauchers disease"
+      "Gaucher"
      ]
     },
     {
@@ -2952,8 +3509,7 @@
      "tier": "low",
      "aliases": [
       "Fabry's disease",
-      "Fabry",
-      "Fabrys disease"
+      "Fabry"
      ]
     },
     {
@@ -3051,7 +3607,6 @@
      "tier": "low",
      "aliases": [
       "beta thalassemia",
-      "beta-thalassemia",
       "thalassaemia",
       "alpha thalassemia",
       "Heinz body anemia"
@@ -3085,13 +3640,12 @@
      "answer": "Wilson disease",
      "tier": "low",
      "aliases": [
-      "Wilson's disease",
-      "Wilsons disease"
+      "Wilson's disease"
      ]
     },
     {
      "answer": "Oculopharyngeal muscular dystrophy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OPMD",
       "muscular dystrophy"
@@ -3099,15 +3653,14 @@
     },
     {
      "answer": "Alexander disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Alexander's disease",
-      "Alexanders disease"
+      "Alexander's disease"
      ]
     },
     {
      "answer": "Nephrogenic diabetes insipidus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "diabetes insipidus",
       "arginine vasopressin resistance"
@@ -3115,7 +3668,7 @@
     },
     {
      "answer": "Familial hypercholesterolemia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hypercholesterolemia",
       "familial hypercholesterolaemia",
@@ -3124,55 +3677,118 @@
     },
     {
      "answer": "Tay-Sachs disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Tay-Sachs",
-      "Tay Sachs"
+      "Tay-Sachs"
      ]
     },
     {
      "answer": "Preeclampsia",
-     "tier": "off",
-     "aliases": [
-      "pre-eclampsia"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Lattice corneal dystrophy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "corneal dystrophy"
      ]
     },
     {
-     "answer": "Polycystic kidney or liver disease",
-     "tier": "off",
+     "answer": "Polycystic kidney disease",
+     "tier": "low",
      "aliases": [
-      "polycystic kidney disease",
       "PKD",
       "polycystic liver disease",
-      "ADPKD"
+      "ADPKD",
+      "Polycystic kidney or liver disease"
      ]
     },
     {
-     "answer": "Pulmonary alveolar proteinosis or surfactant lung disease",
-     "tier": "off",
+     "answer": "Surfactant lung disease",
+     "tier": "low",
      "aliases": [
       "interstitial lung disease",
       "pulmonary fibrosis",
       "surfactant protein C deficiency",
-      "idiopathic pulmonary fibrosis"
+      "idiopathic pulmonary fibrosis",
+      "Pulmonary alveolar proteinosis or surfactant lung disease"
      ]
     },
     {
      "answer": "Medullary cystic kidney disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "familial juvenile hyperuricemic nephropathy",
       "uromodulin kidney disease",
       "UMOD kidney disease",
       "MUC1 kidney disease",
       "ADTKD"
+     ]
+    },
+    {
+     "answer": "Prion disease",
+     "tier": "high",
+     "aliases": [
+      "prion",
+      "prions",
+      "prion diseases",
+      "TSE",
+      "TSEs",
+      "transmissible spongiform encephalopathy",
+      "transmissible spongiform encephalopathies",
+      "spongiform encephalopathy",
+      "spongiform encephalopathies",
+      "prion protein disease",
+      "PrP disease",
+      "PrP",
+      "prion infection",
+      "prion disorders",
+      "prion disorder",
+      "human prion disease",
+      "animal prion disease"
+     ]
+    },
+    {
+     "answer": "Niemann-Pick disease",
+     "tier": "low",
+     "aliases": [
+      "Niemann Pick",
+      "Niemann-Pick type C",
+      "NPC disease",
+      "NPC1 disease"
+     ]
+    },
+    {
+     "answer": "Lysosomal storage disease",
+     "tier": "low",
+     "aliases": [
+      "lysosomal storage diseases",
+      "lysosomal storage disorder",
+      "lysosomal storage disorders",
+      "LSD",
+      "storage disease",
+      "storage diseases"
+     ]
+    },
+    {
+     "answer": "Tauopathy",
+     "tier": "low",
+     "aliases": [
+      "tauopathies"
+     ]
+    },
+    {
+     "answer": "Synucleinopathy",
+     "tier": "low",
+     "aliases": [
+      "synucleinopathies"
+     ]
+    },
+    {
+     "answer": "Krabbe disease",
+     "tier": "low",
+     "aliases": [
+      "Krabbe"
      ]
     }
    ],
@@ -3185,7 +3801,7 @@
   },
   {
    "id": "cell-death-proteostasis-08",
-   "text": "Name an enzyme, vitamin or other molecule that helps protect human cells from oxidative damage",
+   "text": "Name a molecule or enzyme that protects cells from oxidative damage",
    "difficulty": "easy",
    "family": "antioxidant-defense",
    "note": "Hydrogen peroxide fizzes on a cut because catalase in blood and tissue splits it into water and oxygen gas.",
@@ -3200,7 +3816,12 @@
      "tier": "well",
      "aliases": [
       "GSH",
-      "reduced glutathione"
+      "reduced glutathione",
+      "GSH glutathione",
+      "glutathione reduced",
+      "gamma-glutamylcysteinylglycine",
+      "glutathione tripeptide",
+      "tripeptide glutathione"
      ]
     },
     {
@@ -3210,7 +3831,10 @@
       "ascorbic acid",
       "ascorbate",
       "vit C",
-      "L-ascorbic acid"
+      "L-ascorbic acid",
+      "vitamin C ascorbate",
+      "ascorbic",
+      "L-ascorbate"
      ]
     },
     {
@@ -3223,14 +3847,21 @@
       "SOD3",
       "MnSOD",
       "Cu/Zn SOD",
-      "superoxide dismutase 1"
+      "superoxide dismutase 1",
+      "SOD enzyme",
+      "superoxide dismutases",
+      "extracellular SOD"
      ]
     },
     {
      "answer": "Catalase",
      "tier": "well",
      "aliases": [
-      "CAT"
+      "CAT",
+      "catalase enzyme",
+      "CAT enzyme",
+      "H2O2 enzyme",
+      "hydrogen peroxide breakdown enzyme"
      ]
     },
     {
@@ -3240,7 +3871,10 @@
       "tocopherol",
       "alpha-tocopherol",
       "vit E",
-      "tocotrienol"
+      "tocotrienol",
+      "vitamin E acetate",
+      "tocopherols",
+      "gamma-tocopherol"
      ]
     },
     {
@@ -3255,26 +3889,22 @@
      ]
     },
     {
-     "answer": "Vitamin A and carotenoids",
+     "answer": "Beta-carotene",
      "tier": "high",
      "aliases": [
-      "beta-carotene",
-      "vitamin A",
       "carotenoids",
-      "lutein",
-      "lycopene",
-      "retinol",
-      "zeaxanthin",
       "carotene",
-      "carotenoid",
-      "astaxanthin"
+      "carotenoid"
      ]
     },
     {
      "answer": "NADPH",
      "tier": "high",
      "aliases": [
-      "nicotinamide adenine dinucleotide phosphate"
+      "nicotinamide adenine dinucleotide phosphate",
+      "NADPH reducing power",
+      "NADP",
+      "reduced NADP"
      ]
     },
     {
@@ -3287,7 +3917,10 @@
       "PRDX1",
       "PRDX6",
       "PRDX2",
-      "PRDX3"
+      "PRDX3",
+      "peroxiredoxin enzyme",
+      "PRDX4",
+      "PRDX5"
      ]
     },
     {
@@ -3308,7 +3941,9 @@
       "ubiquinol",
       "ubiquinone",
       "coenzyme Q",
-      "CoQ"
+      "CoQ",
+      "ubidecarenone",
+      "Q10"
      ]
     },
     {
@@ -3325,8 +3960,9 @@
      "aliases": [
       "NAC",
       "acetylcysteine",
-      "N-acetyl cysteine",
-      "Mucomyst"
+      "Mucomyst",
+      "NAC supplement",
+      "Acetadote"
      ]
     },
     {
@@ -3336,20 +3972,31 @@
       "selenocysteine",
       "selenoproteins",
       "selenoprotein",
-      "selenoprotein P"
+      "selenoprotein P",
+      "Se",
+      "selenocysteine enzymes",
+      "selenium mineral",
+      "selenium supplement"
      ]
     },
     {
      "answer": "Uric acid",
      "tier": "mid",
      "aliases": [
-      "urate"
+      "urate",
+      "uric",
+      "uric acid urate",
+      "serum urate"
      ]
     },
     {
      "answer": "Melatonin",
      "tier": "mid",
-     "aliases": []
+     "aliases": [
+      "N-acetyl-5-methoxytryptamine",
+      "sleep hormone",
+      "melatonin hormone"
+     ]
     },
     {
      "answer": "Cysteine",
@@ -3367,15 +4014,13 @@
       "HO-1",
       "HMOX1",
       "heme oxygenase",
-      "haem oxygenase",
-      "HO1"
+      "haem oxygenase"
      ]
     },
     {
      "answer": "Polyphenols",
      "tier": "mid",
      "aliases": [
-      "resveratrol",
       "quercetin",
       "flavonoids",
       "curcumin",
@@ -3385,7 +4030,26 @@
       "flavonoid",
       "polyphenol",
       "epigallocatechin gallate",
-      "green tea"
+      "green tea",
+      "anthocyanin",
+      "blueberry",
+      "blueberries",
+      "flavanols",
+      "tea polyphenols",
+      "red wine",
+      "tannins",
+      "phenolics",
+      "phenolic compounds",
+      "berries",
+      "chocolate",
+      "cocoa",
+      "coffee",
+      "kaempferol",
+      "apigenin",
+      "genistein",
+      "luteolin",
+      "rutin",
+      "catechin"
      ]
     },
     {
@@ -3426,13 +4090,11 @@
      ]
     },
     {
-     "answer": "Bilirubin or biliverdin",
+     "answer": "Bilirubin",
      "tier": "low",
      "aliases": [
-      "Bilirubin",
-      "biliverdin",
-      "biliverdin reductase",
-      "BVRA"
+      "billirubin",
+      "bile pigment"
      ]
     },
     {
@@ -3490,17 +4152,8 @@
      ]
     },
     {
-     "answer": "Metal-binding blood proteins (transferrin, ceruloplasmin and others)",
-     "tier": "low",
-     "aliases": [
-      "Transferrin or ceruloplasmin",
-      "transferrin",
-      "ceruloplasmin",
-      "lactoferrin",
-      "haptoglobin",
-      "hemopexin",
-      "caeruloplasmin"
-     ]
+     "answer": "Transferrin",
+     "tier": "low"
     },
     {
      "answer": "Glucose-6-phosphate dehydrogenase",
@@ -3517,24 +4170,24 @@
      "tier": "low",
      "aliases": [
       "Zn",
-      "zinc ion"
+      "zinc ion",
+      "Zn2+",
+      "zinc supplement"
      ]
     },
     {
-     "answer": "Manganese or copper",
+     "answer": "Manganese",
      "tier": "low",
      "aliases": [
       "Mn",
-      "copper",
-      "manganese",
-      "Cu"
+      "manganese ion",
+      "Mn2+"
      ]
     },
     {
-     "answer": "Taurine or hypotaurine",
+     "answer": "Taurine",
      "tier": "low",
      "aliases": [
-      "Taurine",
       "hypotaurine"
      ]
     },
@@ -3581,8 +4234,7 @@
       "GCLM",
       "gamma-glutamylcysteine synthetase",
       "glutathione synthetase",
-      "GSS",
-      "glutamate cysteine ligase"
+      "GSS"
      ]
     },
     {
@@ -3592,8 +4244,7 @@
       "SLC7A11",
       "system xc-",
       "cystine/glutamate antiporter",
-      "cystine transporter",
-      "system xc"
+      "cystine transporter"
      ]
     },
     {
@@ -3607,27 +4258,17 @@
      ]
     },
     {
-     "answer": "Pyruvate and other keto acids",
+     "answer": "Pyruvate",
      "tier": "low",
      "aliases": [
-      "pyruvic acid",
-      "alpha-ketoglutarate",
-      "pyruvate",
-      "keto acids"
+      "pyruvic acid"
      ]
     },
     {
-     "answer": "Vitamin B2 or B3",
+     "answer": "Riboflavin",
      "tier": "low",
      "aliases": [
-      "riboflavin",
-      "niacin",
       "vitamin B2",
-      "vitamin B3",
-      "nicotinamide",
-      "NAD+",
-      "niacinamide",
-      "NADH",
       "FAD"
      ]
     },
@@ -3676,7 +4317,7 @@
     },
     {
      "answer": "DJ-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PARK7",
       "protein deglycase DJ-1"
@@ -3684,7 +4325,7 @@
     },
     {
      "answer": "Metallothionein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MT1",
       "metallothioneins",
@@ -3694,16 +4335,15 @@
     },
     {
      "answer": "Ergothioneine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "L-ergothioneine"
      ]
     },
     {
-     "answer": "Carnosine or anserine",
-     "tier": "off",
+     "answer": "Carnosine",
+     "tier": "low",
      "aliases": [
-      "Carnosine",
       "anserine",
       "L-carnosine",
       "homocarnosine"
@@ -3711,7 +4351,7 @@
     },
     {
      "answer": "Sestrin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SESN1",
       "SESN2",
@@ -3722,7 +4362,7 @@
     },
     {
      "answer": "Paraoxonase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PON1",
       "PON2",
@@ -3731,7 +4371,7 @@
     },
     {
      "answer": "Hydrogen sulfide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "persulfides",
       "H2S",
@@ -3742,7 +4382,7 @@
     },
     {
      "answer": "Sulfiredoxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SRXN1",
       "SRX1"
@@ -3750,7 +4390,7 @@
     },
     {
      "answer": "Plasmalogens",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "plasmalogen",
       "ether lipids"
@@ -3758,14 +4398,14 @@
     },
     {
      "answer": "7-Dehydrocholesterol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "7-DHC"
      ]
     },
     {
      "answer": "Nicotinamide nucleotide transhydrogenase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NNT",
       "transhydrogenase"
@@ -3773,8 +4413,7 @@
     },
     {
      "answer": "Squalene",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "MitoQ",
@@ -3782,6 +4421,227 @@
      "aliases": [
       "mitoquinone",
       "mitoquinol"
+     ]
+    },
+    {
+     "answer": "Copper",
+     "tier": "low",
+     "aliases": [
+      "Cu",
+      "copper ion",
+      "Cu2+"
+     ]
+    },
+    {
+     "answer": "Ferrostatin-1",
+     "tier": "low",
+     "aliases": [
+      "ferrostatin",
+      "Fer-1",
+      "ferrostatins"
+     ]
+    },
+    {
+     "answer": "Liproxstatin-1",
+     "tier": "low",
+     "aliases": [
+      "liproxstatin",
+      "Lip-1"
+     ]
+    },
+    {
+     "answer": "BHT",
+     "tier": "low",
+     "aliases": [
+      "butylated hydroxytoluene",
+      "synthetic antioxidant",
+      "food preservative"
+     ]
+    },
+    {
+     "answer": "Edaravone",
+     "tier": "low",
+     "aliases": [
+      "Radicava",
+      "MCI-186"
+     ]
+    },
+    {
+     "answer": "Tempol",
+     "tier": "low",
+     "aliases": [
+      "Tempo",
+      "SOD mimetic"
+     ]
+    },
+    {
+     "answer": "Superoxide reductase",
+     "tier": "low",
+     "aliases": [
+      "SOR",
+      "desulfoferrodoxin",
+      "rubredoxin"
+     ]
+    },
+    {
+     "answer": "Hydrogen gas",
+     "tier": "low",
+     "aliases": [
+      "H2",
+      "molecular hydrogen",
+      "hydrogen",
+      "hydrogen water",
+      "dihydrogen"
+     ]
+    },
+    {
+     "answer": "DHODH",
+     "tier": "low",
+     "aliases": [
+      "dihydroorotate dehydrogenase",
+      "DHODH enzyme"
+     ]
+    },
+    {
+     "answer": "Trolox",
+     "tier": "low",
+     "aliases": [
+      "Trolox C",
+      "6-hydroxy-2,5,7,8-tetramethylchroman-2-carboxylic acid"
+     ]
+    },
+    {
+     "answer": "Biliverdin",
+     "tier": "low",
+     "aliases": [
+      "biliverdin reductase",
+      "BVRA"
+     ]
+    },
+    {
+     "answer": "Vitamin A",
+     "tier": "high",
+     "aliases": [
+      "retinol",
+      "vit A"
+     ]
+    },
+    {
+     "answer": "Lycopene",
+     "tier": "off",
+     "aliases": [
+      "tomato pigment",
+      "lycopine"
+     ]
+    },
+    {
+     "answer": "Lutein",
+     "tier": "low",
+     "aliases": [
+      "zeaxanthin"
+     ]
+    },
+    {
+     "answer": "Astaxanthin",
+     "tier": "low"
+    },
+    {
+     "answer": "Niacin",
+     "tier": "low",
+     "aliases": [
+      "vitamin B3",
+      "nicotinamide",
+      "niacinamide",
+      "NAD+",
+      "NADH",
+      "nicotinic acid"
+     ]
+    },
+    {
+     "answer": "Resveratrol",
+     "tier": "low"
+    },
+    {
+     "answer": "Ceruloplasmin",
+     "tier": "low",
+     "aliases": [
+      "caeruloplasmin"
+     ]
+    },
+    {
+     "answer": "Lactoferrin",
+     "tier": "low"
+    },
+    {
+     "answer": "Haptoglobin",
+     "tier": "low"
+    },
+    {
+     "answer": "Hemopexin",
+     "tier": "low"
+    },
+    {
+     "answer": "BHA",
+     "tier": "low",
+     "aliases": [
+      "butylated hydroxyanisole"
+     ]
+    },
+    {
+     "answer": "Alpha-ketoglutarate",
+     "tier": "low"
+    },
+    {
+     "answer": "Methionine",
+     "tier": "low"
+    },
+    {
+     "answer": "Heat shock proteins",
+     "tier": "low",
+     "aliases": [
+      "HSP70",
+      "heat shock protein",
+      "chaperones",
+      "chaperone"
+     ]
+    },
+    {
+     "answer": "Iron chelator",
+     "tier": "low",
+     "aliases": [
+      "iron chelators",
+      "deferoxamine",
+      "desferrioxamine"
+     ]
+    },
+    {
+     "answer": "Beta-mercaptoethanol",
+     "tier": "low",
+     "aliases": [
+      "BME",
+      "2-mercaptoethanol"
+     ]
+    },
+    {
+     "answer": "FOXO",
+     "tier": "low",
+     "aliases": [
+      "FOXO3"
+     ]
+    },
+    {
+     "answer": "PGC-1 alpha",
+     "tier": "low",
+     "aliases": [
+      "PGC-1",
+      "PGC1a"
+     ]
+    },
+    {
+     "answer": "Dithiothreitol",
+     "tier": "low",
+     "aliases": [
+      "DTT"
      ]
     }
    ],
@@ -3797,7 +4657,7 @@
   },
   {
    "id": "cell-death-proteostasis-09",
-   "text": "Name a kind of selective autophagy, a word ending in \"-phagy\" that says what gets eaten",
+   "text": "Name a word that ends in \"-phagy\"",
    "difficulty": "medium",
    "family": "phagy-words",
    "note": "The \"-phagy\" ending comes from the Greek for eating, and autophagy means eating yourself.",
@@ -3805,7 +4665,8 @@
     "Selective autophagy of intracellular organelles: recent research advances, https://pmc.ncbi.nlm.nih.gov/articles/PMC7681076/",
     "Review with a glossary of selective autophagy types, https://pmc.ncbi.nlm.nih.gov/articles/PMC6971693/",
     "Golgiphagy: a novel selective autophagy to the fore, https://pmc.ncbi.nlm.nih.gov/articles/PMC11495120/",
-    "PubMed searches for the rarer terms (allophagy, clockophagy, melanophagy, doryphagy, ciliophagy), https://pubmed.ncbi.nlm.nih.gov/"
+    "PubMed searches for the rarer terms (allophagy, clockophagy, melanophagy, doryphagy, ciliophagy), https://pubmed.ncbi.nlm.nih.gov/",
+    "Wikipedia, List of feeding behaviours, https://en.wikipedia.org/wiki/List_of_feeding_behaviours"
    ],
    "answers": [
     {
@@ -3813,10 +4674,11 @@
      "tier": "well",
      "aliases": [
       "mito",
-      "mitochondria",
       "mitochondrial autophagy",
       "macromitophagy",
-      "mitochondriophagy"
+      "mitochondriophagy",
+      "PINK1 mitophagy",
+      "Parkin mitophagy"
      ]
     },
     {
@@ -3824,29 +4686,24 @@
      "tier": "high",
      "aliases": [
       "reticulophagy",
-      "ER",
-      "endoplasmic reticulum",
-      "ERphagy",
-      "ER phagy",
-      "reticulo"
+      "reticulo",
+      "endoplasmic reticulum phagy",
+      "ER-autophagy"
      ]
     },
     {
      "answer": "Lipophagy",
      "tier": "high",
      "aliases": [
-      "lipid droplets",
       "lipo",
       "macrolipophagy",
-      "microlipophagy",
-      "lipids"
+      "microlipophagy"
      ]
     },
     {
      "answer": "Ribophagy",
      "tier": "high",
      "aliases": [
-      "ribosomes",
       "ribo",
       "ribosome autophagy"
      ]
@@ -3855,7 +4712,6 @@
      "answer": "Pexophagy",
      "tier": "mid",
      "aliases": [
-      "peroxisomes",
       "pexo",
       "macropexophagy",
       "micropexophagy"
@@ -3865,19 +4721,16 @@
      "answer": "Xenophagy",
      "tier": "mid",
      "aliases": [
-      "bacteria",
       "xeno",
       "bacterial autophagy",
-      "pathogens",
-      "bacteriophagy"
+      "bacteriophagy",
+      "bacterial phagy"
      ]
     },
     {
      "answer": "Aggrephagy",
      "tier": "mid",
      "aliases": [
-      "aggregates",
-      "protein aggregates",
       "aggre",
       "aggregophagy"
      ]
@@ -3886,7 +4739,6 @@
      "answer": "Nucleophagy",
      "tier": "mid",
      "aliases": [
-      "nucleus",
       "nuclear autophagy",
       "nucleo",
       "macronucleophagy",
@@ -3898,7 +4750,6 @@
      "answer": "Lysophagy",
      "tier": "mid",
      "aliases": [
-      "lysosomes",
       "lyso",
       "lysosomophagy"
      ]
@@ -3907,7 +4758,6 @@
      "answer": "Ferritinophagy",
      "tier": "mid",
      "aliases": [
-      "ferritin",
       "ferritino"
      ]
     },
@@ -3915,7 +4765,6 @@
      "answer": "Glycophagy",
      "tier": "low",
      "aliases": [
-      "glycogen",
       "glyco"
      ]
     },
@@ -3923,17 +4772,15 @@
      "answer": "Proteaphagy",
      "tier": "low",
      "aliases": [
-      "proteasomes",
       "protea",
-      "proteasome autophagy"
+      "proteasome autophagy",
+      "proteophagy"
      ]
     },
     {
      "answer": "Golgiphagy",
      "tier": "low",
      "aliases": [
-      "Golgi",
-      "golgi-phagy",
       "Golgi autophagy"
      ]
     },
@@ -3941,7 +4788,6 @@
      "answer": "Chlorophagy",
      "tier": "low",
      "aliases": [
-      "chloroplasts",
       "chloro",
       "chloroplast autophagy"
      ]
@@ -3950,7 +4796,6 @@
      "answer": "Granulophagy",
      "tier": "low",
      "aliases": [
-      "stress granules",
       "granulo"
      ]
     },
@@ -3958,7 +4803,6 @@
      "answer": "Virophagy",
      "tier": "low",
      "aliases": [
-      "viruses",
       "viro"
      ]
     },
@@ -3966,17 +4810,13 @@
      "answer": "Zymophagy",
      "tier": "low",
      "aliases": [
-      "zymogen granules",
-      "zymo",
-      "zymogen"
+      "zymo"
      ]
     },
     {
      "answer": "Crinophagy",
      "tier": "low",
      "aliases": [
-      "secretory granules",
-      "insulin granules",
       "crino"
      ]
     },
@@ -3984,7 +4824,6 @@
      "answer": "Myelinophagy",
      "tier": "low",
      "aliases": [
-      "myelin",
       "myelino"
      ]
     },
@@ -3992,7 +4831,6 @@
      "answer": "RNautophagy",
      "tier": "low",
      "aliases": [
-      "RNA",
       "RNA autophagy",
       "RNAphagy"
      ]
@@ -4001,75 +4839,311 @@
      "answer": "DNautophagy",
      "tier": "low",
      "aliases": [
-      "DNA",
       "DNA autophagy",
       "DNAphagy"
      ]
     },
     {
      "answer": "Ciliophagy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "cilia",
       "cilio"
      ]
     },
     {
      "answer": "Allophagy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "paternal mitochondria",
-      "sperm mitochondria",
       "allogeneic organelle autophagy"
      ]
     },
     {
      "answer": "Melanophagy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "melanosomes",
       "melano"
      ]
     },
     {
      "answer": "Clockophagy",
-     "tier": "off",
-     "aliases": [
-      "clock proteins",
-      "ARNTL",
-      "BMAL1"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Doryphagy",
-     "tier": "off",
-     "aliases": [
-      "centriolar satellites"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Fluidophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Autophagy",
+     "tier": "well",
+     "aliases": [
+      "macroautophagy",
+      "autophagy process",
+      "autophagocytosis"
+     ]
+    },
+    {
+     "answer": "Microautophagy",
+     "tier": "mid"
+    },
+    {
+     "answer": "Chaperone-mediated autophagy",
+     "tier": "mid",
+     "aliases": [
+      "CMA",
+      "chaperone-mediated"
+     ]
+    },
+    {
+     "answer": "Coprophagy",
+     "tier": "low",
+     "aliases": [
+      "coprophagia",
+      "scatophagy"
+     ]
+    },
+    {
+     "answer": "Geophagy",
+     "tier": "low",
+     "aliases": [
+      "geophagia"
+     ]
+    },
+    {
+     "answer": "Necrophagy",
+     "tier": "low",
+     "aliases": [
+      "necrophagia"
+     ]
+    },
+    {
+     "answer": "Entomophagy",
+     "tier": "low",
+     "aliases": [
+      "entomophagia"
+     ]
+    },
+    {
+     "answer": "Mycophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Oophagy",
+     "tier": "low",
+     "aliases": [
+      "oophagia"
+     ]
+    },
+    {
+     "answer": "Hematophagy",
      "tier": "off",
      "aliases": [
-      "liquid droplets",
-      "condensates"
+      "haematophagy",
+      "hematophagia",
+      "hemophagy"
      ]
+    },
+    {
+     "answer": "Anthropophagy",
+     "tier": "low",
+     "aliases": [
+      "anthropophagia"
+     ]
+    },
+    {
+     "answer": "Zoophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Xylophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Phytophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Pagophagy",
+     "tier": "low",
+     "aliases": [
+      "pagophagia"
+     ]
+    },
+    {
+     "answer": "Lithophagy",
+     "tier": "low",
+     "aliases": [
+      "lithophagia"
+     ]
+    },
+    {
+     "answer": "Ophiophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Exophagy",
+     "tier": "low",
+     "aliases": [
+      "exophagia"
+     ]
+    },
+    {
+     "answer": "Ichthyophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Heterophagy",
+     "tier": "low",
+     "aliases": [
+      "heterophagy lysosomal"
+     ]
+    },
+    {
+     "answer": "Polyphagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Monophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Oligophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Saprophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Placentophagy",
+     "tier": "low",
+     "aliases": [
+      "placentophagia"
+     ]
+    },
+    {
+     "answer": "Hyperphagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Durophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Lepidophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Myrmecophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Mucophagy",
+     "tier": "low",
+     "aliases": [
+      "mucophagia"
+     ]
+    },
+    {
+     "answer": "Osteophagy",
+     "tier": "low",
+     "aliases": [
+      "osteophagia"
+     ]
+    },
+    {
+     "answer": "Keratophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Arachnophagy",
+     "tier": "low",
+     "aliases": [
+      "araneophagy"
+     ]
+    },
+    {
+     "answer": "Onychophagy",
+     "tier": "low",
+     "aliases": [
+      "onychophagia"
+     ]
+    },
+    {
+     "answer": "Detritophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Trichophagy",
+     "tier": "low",
+     "aliases": [
+      "trichophagia"
+     ]
+    },
+    {
+     "answer": "Omophagy",
+     "tier": "low",
+     "aliases": [
+      "omophagia"
+     ]
+    },
+    {
+     "answer": "Kleptopharmacophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Theophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Embryophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Organellophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Cytophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Selective autophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Macrophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Microphagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Adelphophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Synaptophagy",
+     "tier": "low"
     }
    ],
    "reject": [
-    "autophagy",
-    "macroautophagy",
-    "microautophagy",
-    "chaperone-mediated autophagy",
     "phagocytosis",
-    "exophagy",
     "plasmophagy",
-    "organellophagy",
-    "coprophagy",
-    "hyperphagy",
     "dysphagia",
     "bacteriophage",
-    "entomophagy"
+    "phage",
+    "hyperphagia",
+    "geophagic",
+    "pinocytosis",
+    "endocytosis",
+    "efferocytosis",
+    "trogocytosis",
+    "phagy-"
    ]
   },
   {
@@ -6259,7 +7333,7 @@
   },
   {
    "id": "cell-death-proteostasis-14",
-   "text": "Name a cell-death, autophagy or stress protein, any species, whose short name or nickname is an English word",
+   "text": "Name a cell-death or stress protein whose name is also an English word",
    "difficulty": "medium",
    "family": "word-named-death-proteins",
    "note": "Fly geneticists named a trio of killer genes reaper, hid and grim: lose all three together and almost no cells die in the embryo.",
@@ -6273,19 +7347,25 @@
     {
      "answer": "BAD",
      "tier": "well",
-     "aliases": []
+     "aliases": [
+      "Bcl-2-associated agonist of cell death",
+      "BCL2 antagonist of cell death"
+     ]
     },
     {
      "answer": "PUMA",
      "tier": "well",
      "aliases": [
-      "BBC3"
+      "BBC3",
+      "p53 upregulated modulator of apoptosis"
      ]
     },
     {
      "answer": "BID",
      "tier": "high",
-     "aliases": []
+     "aliases": [
+      "BH3 interacting domain death agonist"
+     ]
     },
     {
      "answer": "TRAIL",
@@ -6299,7 +7379,9 @@
      "answer": "PERK",
      "tier": "high",
      "aliases": [
-      "EIF2AK3"
+      "EIF2AK3",
+      "PKR-like ER kinase",
+      "PERK kinase"
      ]
     },
     {
@@ -6315,7 +7397,6 @@
      "tier": "high",
      "aliases": [
       "cFLIP",
-      "c-FLIP",
       "CFLAR"
      ]
     },
@@ -6335,21 +7416,25 @@
     },
     {
      "answer": "Reaper",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "rpr"
+      "rpr",
+      "grim reaper",
+      "reaper protein",
+      "rpr protein",
+      "Reaper Drosophila"
      ]
     },
     {
      "answer": "Grim",
-     "tier": "mid",
-     "aliases": []
+     "tier": "mid"
     },
     {
      "answer": "STING",
      "tier": "mid",
      "aliases": [
-      "STING1"
+      "STING1",
+      "stimulator of interferon genes"
      ]
     },
     {
@@ -6381,11 +7466,10 @@
      ]
     },
     {
-     "answer": "BAG (BAG1 to BAG6)",
+     "answer": "BAG",
      "tier": "mid",
      "aliases": [
       "BAG1",
-      "BAG",
       "BAG2",
       "BAG3",
       "BAG4",
@@ -6395,11 +7479,10 @@
      ]
     },
     {
-     "answer": "RIP (the RIP kinases)",
+     "answer": "RIP",
      "tier": "mid",
      "aliases": [
       "RIP1",
-      "RIP",
       "RIPK1",
       "RIP kinase",
       "RIPK3",
@@ -6408,15 +7491,12 @@
      ]
     },
     {
-     "answer": "LAMP (LAMP1, LAMP2)",
+     "answer": "LAMP",
      "tier": "mid",
      "aliases": [
       "LAMP2",
-      "LAMP",
       "LAMP1",
-      "LAMP2A",
-      "LAMP-2A",
-      "LAMP-1"
+      "LAMP2A"
      ]
     },
     {
@@ -6466,7 +7546,9 @@
      "aliases": [
       "ARK",
       "Apaf-1-related killer",
-      "HAC-1"
+      "HAC-1",
+      "Drosophila Apaf-1",
+      "DARK Apaf1"
      ]
     },
     {
@@ -6514,8 +7596,7 @@
     },
     {
      "answer": "TANK",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "DRAM",
@@ -6548,11 +7629,10 @@
      ]
     },
     {
-     "answer": "CARD (CARD8, CARD9 and others)",
+     "answer": "CARD",
      "tier": "low",
      "aliases": [
       "CARD9",
-      "CARD",
       "CARD8",
       "CARD11",
       "CARD14",
@@ -6568,8 +7648,7 @@
     },
     {
      "answer": "Spy",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "ARC",
@@ -6580,21 +7659,18 @@
     },
     {
      "answer": "CASH",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Harakiri",
      "tier": "low",
      "aliases": [
-      "HRK",
-      "hara-kiri"
+      "HRK"
      ]
     },
     {
      "answer": "Buffy",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Hippo",
@@ -6612,8 +7688,7 @@
     },
     {
      "answer": "Decay",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Thread",
@@ -6704,8 +7779,7 @@
     },
     {
      "answer": "PERP",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "GRASP55",
@@ -6726,14 +7800,14 @@
     },
     {
      "answer": "Scythe",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BAT3"
      ]
     },
     {
      "answer": "Diva",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BCL-B",
       "BCL2L10"
@@ -6741,19 +7815,18 @@
     },
     {
      "answer": "Botch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CHAC1"
      ]
     },
     {
      "answer": "Morgue",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Skinhead",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "skn-1",
       "skinhead-1"
@@ -6761,28 +7834,28 @@
     },
     {
      "answer": "Hype",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FICD"
      ]
     },
     {
      "answer": "Jumpy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MTMR14"
      ]
     },
     {
      "answer": "Acinus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ACIN1"
      ]
     },
     {
      "answer": "AMID",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FSP1",
       "AIFM2"
@@ -7491,14 +8564,15 @@
   },
   {
    "id": "cell-death-proteostasis-17",
-   "text": "Name an organism famous for surviving being frozen, dried out, boiled or blasted with radiation",
-   "difficulty": "medium",
+   "text": "Name a living thing famous for surviving extreme conditions",
+   "difficulty": "easy",
    "family": "extreme-survivors",
    "note": "Deinococcus radiodurans was discovered in 1956 in canned meat that had been irradiated to sterilize it and spoiled anyway.",
    "sources": [
     "Extremophiles and extreme environments, https://pmc.ncbi.nlm.nih.gov/articles/PMC4187170/",
     "Wikipedia, Extremophile, https://en.wikipedia.org/wiki/Extremophile",
-    "General knowledge: cryptobiosis, freeze tolerance and resurrection plants, from biology courses"
+    "General knowledge: cryptobiosis, freeze tolerance and resurrection plants, from biology courses",
+    "Wikipedia, Artemia, https://en.wikipedia.org/wiki/Artemia"
    ],
    "answers": [
     {
@@ -7508,7 +8582,13 @@
       "water bear",
       "tardigrades",
       "moss piglet",
-      "water bears"
+      "water bears",
+      "tardigrades water bear",
+      "water bear tardigrade",
+      "Milnesium tardigradum",
+      "Hypsibius dujardini",
+      "Ramazzottius varieornatus",
+      "Ramazzottius"
      ]
     },
     {
@@ -7518,16 +8598,24 @@
       "Deinococcus",
       "Conan the Bacterium",
       "D. radiodurans",
-      "Deinococcus bacteria"
+      "Deinococcus bacteria",
+      "radiation resistant bacteria"
      ]
     },
     {
      "answer": "Cockroach",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "cockroaches",
       "roach",
-      "roaches"
+      "roaches",
+      "American cockroach",
+      "German cockroach",
+      "Blattodea",
+      "Periplaneta americana",
+      "Blattella germanica",
+      "cockroaches roaches",
+      "roach insect"
      ]
     },
     {
@@ -7558,14 +8646,15 @@
      ]
     },
     {
-     "answer": "Brine shrimp",
-     "tier": "mid",
+     "answer": "Sea monkeys",
+     "tier": "off",
      "aliases": [
-      "sea monkeys",
+      "Brine shrimp",
       "Artemia",
-      "sea-monkeys",
       "sea monkey",
-      "brine shrimp eggs"
+      "brine shrimp eggs",
+      "artemia cysts",
+      "brine shrimps"
      ]
     },
     {
@@ -7627,7 +8716,6 @@
       "hyperthermophile",
       "archaeon",
       "archaebacteria",
-      "extremophiles",
       "Sulfolobus",
       "Sulfolobus solfataricus",
       "Sulfolobus acidocaldarius"
@@ -7658,8 +8746,7 @@
       "Saccharomyces cerevisiae",
       "brewer's yeast",
       "dry yeast",
-      "S. cerevisiae",
-      "bakers yeast"
+      "S. cerevisiae"
      ]
     },
     {
@@ -7768,9 +8855,6 @@
       "Alvinella pompejana",
       "Alvinella",
       "hydrothermal vent worm",
-      "tube worm",
-      "tube worms",
-      "Paralvinella sulfincola",
       "vent worm"
      ]
     },
@@ -7875,7 +8959,6 @@
       "Drosophila melanogaster",
       "Belgica antarctica",
       "Antarctic midge",
-      "flies",
       "fly"
      ]
     },
@@ -7943,11 +9026,23 @@
     },
     {
      "answer": "Cactus",
-     "tier": "low",
+     "tier": "high",
      "aliases": [
       "cacti",
       "saguaro",
-      "Welwitschia"
+      "Welwitschia",
+      "succulent",
+      "succulents",
+      "desert plant",
+      "desert plants",
+      "saguaro cactus",
+      "prickly pear",
+      "agave",
+      "aloe",
+      "aloe vera",
+      "Joshua tree",
+      "baobab",
+      "baobab tree"
      ]
     },
     {
@@ -7979,47 +9074,48 @@
     },
     {
      "answer": "Sleeping chironomid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Polypedilum vanderplanki",
       "midge",
       "African midge",
       "chironomid",
       "sleeping midge",
-      "midge larva"
+      "midge larva",
+      "Polypedilum"
      ]
     },
     {
      "answer": "Rubrobacter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rubrobacter radiotolerans",
       "Rubrobacter xylanophilus"
      ]
     },
     {
-     "answer": "Triops, fairy shrimp or water fleas",
-     "tier": "off",
+     "answer": "Triops",
+     "tier": "low",
      "aliases": [
-      "Triops",
       "tadpole shrimp",
       "fairy shrimp",
       "shield shrimp",
       "daphnia",
       "Daphnia eggs",
-      "water flea"
+      "water flea",
+      "Triops, fairy shrimp or water fleas"
      ]
     },
     {
      "answer": "Kineococcus radiotolerans",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Kineococcus"
      ]
     },
     {
      "answer": "Acinetobacter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Acinetobacter baumannii",
       "Acinetobacter radioresistens"
@@ -8027,23 +9123,426 @@
     },
     {
      "answer": "Camel",
-     "tier": "low",
+     "tier": "high",
      "aliases": [
       "camels",
-      "dromedary"
+      "dromedary",
+      "Bactrian camel",
+      "dromedary camel",
+      "Camelus"
      ]
+    },
+    {
+     "answer": "Polar bear",
+     "tier": "mid",
+     "aliases": [
+      "polar bears",
+      "Ursus maritimus",
+      "arctic bear"
+     ]
+    },
+    {
+     "answer": "Penguin",
+     "tier": "mid",
+     "aliases": [
+      "penguins",
+      "emperor penguin",
+      "emperor penguins",
+      "Antarctic penguin",
+      "Adelie penguin"
+     ]
+    },
+    {
+     "answer": "Naked mole rat",
+     "tier": "mid",
+     "aliases": [
+      "mole rat",
+      "mole rats",
+      "naked mole rats",
+      "Heterocephalus glaber"
+     ]
+    },
+    {
+     "answer": "Antarctic icefish",
+     "tier": "low",
+     "aliases": [
+      "icefish",
+      "Antarctic fish",
+      "crocodile icefish",
+      "antifreeze fish",
+      "Notothenioid",
+      "notothenioids",
+      "Chionodraco"
+     ]
+    },
+    {
+     "answer": "Extremophile",
+     "tier": "mid",
+     "aliases": [
+      "psychrophile",
+      "psychrophiles",
+      "acidophile",
+      "acidophiles",
+      "alkaliphile",
+      "piezophile",
+      "barophile",
+      "piezophiles",
+      "polyextremophile",
+      "polyextremophiles",
+      "extremotolerant organisms",
+      "extremotolerant",
+      "extremophiles",
+      "bacteria",
+      "bacterium",
+      "hydrothermal vent bacteria",
+      "deep sea bacteria"
+     ]
+    },
+    {
+     "answer": "Saharan silver ant",
+     "tier": "low",
+     "aliases": [
+      "silver ant",
+      "desert ant",
+      "desert ants",
+      "Cataglyphis",
+      "Cataglyphis bombycina",
+      "Sahara ant",
+      "Saharan ant"
+     ]
+    },
+    {
+     "answer": "Kangaroo rat",
+     "tier": "low",
+     "aliases": [
+      "kangaroo rats",
+      "Dipodomys",
+      "desert kangaroo rat"
+     ]
+    },
+    {
+     "answer": "Giant tube worm",
+     "tier": "low",
+     "aliases": [
+      "Riftia",
+      "Riftia pachyptila",
+      "tube worm vent",
+      "vent tubeworm",
+      "tube worm",
+      "tube worms"
+     ]
+    },
+    {
+     "answer": "Yeti crab",
+     "tier": "low",
+     "aliases": [
+      "Kiwa",
+      "Kiwa hirsuta",
+      "hairy crab vent",
+      "vent crab"
+     ]
+    },
+    {
+     "answer": "Glacier ice worm",
+     "tier": "low",
+     "aliases": [
+      "ice worm",
+      "ice worms",
+      "Mesenchytraeus solifugus",
+      "snow worm"
+     ]
+    },
+    {
+     "answer": "Himalayan jumping spider",
+     "tier": "low",
+     "aliases": [
+      "jumping spider",
+      "Euophrys omnisuperstes",
+      "Everest spider",
+      "Everest jumping spider"
+     ]
+    },
+    {
+     "answer": "Bar-headed goose",
+     "tier": "low",
+     "aliases": [
+      "Anser indicus",
+      "Himalayan goose",
+      "geese"
+     ]
+    },
+    {
+     "answer": "Arctic fox",
+     "tier": "low",
+     "aliases": [
+      "Vulpes lagopus",
+      "polar fox",
+      "white fox",
+      "snow fox"
+     ]
+    },
+    {
+     "answer": "Yak",
+     "tier": "low",
+     "aliases": [
+      "yaks",
+      "Bos grunniens",
+      "Himalayan yak"
+     ]
+    },
+    {
+     "answer": "Bristlecone pine",
+     "tier": "low",
+     "aliases": [
+      "bristlecone",
+      "Pinus longaeva",
+      "Methuselah",
+      "Methuselah tree",
+      "Great Basin bristlecone pine",
+      "Pinus aristata",
+      "old pine"
+     ]
+    },
+    {
+     "answer": "Snow algae",
+     "tier": "low",
+     "aliases": [
+      "watermelon snow",
+      "red snow algae",
+      "snow alga",
+      "Chlamydomonas nivalis",
+      "algae",
+      "alga",
+      "Chlamydomonas",
+      "diatoms",
+      "diatom",
+      "Sanguina"
+     ]
+    },
+    {
+     "answer": "Reindeer",
+     "tier": "low",
+     "aliases": [
+      "caribou",
+      "Rangifer",
+      "Rangifer tarandus",
+      "Santa deer"
+     ]
+    },
+    {
+     "answer": "Musk ox",
+     "tier": "low",
+     "aliases": [
+      "Ovibos moschatus",
+      "musk oxen"
+     ]
+    },
+    {
+     "answer": "Fennec fox",
+     "tier": "low",
+     "aliases": [
+      "fennec",
+      "Vulpes zerda",
+      "desert fox"
+     ]
+    },
+    {
+     "answer": "Thorny devil",
+     "tier": "low",
+     "aliases": [
+      "thorny dragon",
+      "Moloch horridus",
+      "Moloch"
+     ]
+    },
+    {
+     "answer": "Snailfish",
+     "tier": "low",
+     "aliases": [
+      "Mariana snailfish",
+      "deep sea fish",
+      "deep-sea snailfish"
+     ]
+    },
+    {
+     "answer": "Anglerfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Ginkgo tree",
+     "tier": "low",
+     "aliases": [
+      "ginkgo",
+      "gingko"
+     ]
+    },
+    {
+     "answer": "Tick",
+     "tier": "low",
+     "aliases": [
+      "ticks"
+     ]
+    },
+    {
+     "answer": "Alligator",
+     "tier": "low",
+     "aliases": [
+      "alligators",
+      "crocodile",
+      "crocodiles"
+     ]
+    },
+    {
+     "answer": "Seal",
+     "tier": "low",
+     "aliases": [
+      "Weddell seal",
+      "seals",
+      "elephant seal",
+      "walrus"
+     ]
+    },
+    {
+     "answer": "Desert tortoise",
+     "tier": "low",
+     "aliases": [
+      "tortoise",
+      "tortoises"
+     ]
+    },
+    {
+     "answer": "Immortal jellyfish",
+     "tier": "low",
+     "aliases": [
+      "jellyfish",
+      "Turritopsis",
+      "Turritopsis dohrnii"
+     ]
+    },
+    {
+     "answer": "Sidewinder",
+     "tier": "low",
+     "aliases": [
+      "sidewinder snake",
+      "desert snake",
+      "rattlesnake",
+      "snake"
+     ]
+    },
+    {
+     "answer": "Snow leopard",
+     "tier": "low",
+     "aliases": [
+      "snow leopards"
+     ]
+    },
+    {
+     "answer": "Mountain goat",
+     "tier": "low",
+     "aliases": [
+      "mountain goats",
+      "ibex"
+     ]
+    },
+    {
+     "answer": "Whale",
+     "tier": "low",
+     "aliases": [
+      "whales",
+      "sperm whale",
+      "Cuvier's beaked whale",
+      "bowhead whale"
+     ]
+    },
+    {
+     "answer": "Bed bug",
+     "tier": "low",
+     "aliases": [
+      "bed bugs"
+     ]
+    },
+    {
+     "answer": "Mangrove",
+     "tier": "low",
+     "aliases": [
+      "mangroves",
+      "mangrove tree"
+     ]
+    },
+    {
+     "answer": "Greenland shark",
+     "tier": "low",
+     "aliases": [
+      "sleeper shark"
+     ]
+    },
+    {
+     "answer": "Sulfide worm",
+     "tier": "low",
+     "aliases": [
+      "Paralvinella",
+      "Paralvinella sulfincola"
+     ]
+    },
+    {
+     "answer": "Oryx",
+     "tier": "low"
+    },
+    {
+     "answer": "Jerboa",
+     "tier": "low"
+    },
+    {
+     "answer": "Desert lizard",
+     "tier": "low",
+     "aliases": [
+      "lizard",
+      "lizards",
+      "horned lizard",
+      "Gila monster"
+     ]
+    },
+    {
+     "answer": "Krill",
+     "tier": "low",
+     "aliases": [
+      "Antarctic krill"
+     ]
+    },
+    {
+     "answer": "Vent shrimp",
+     "tier": "low",
+     "aliases": [
+      "hydrothermal vent shrimp"
+     ]
+    },
+    {
+     "answer": "Llama",
+     "tier": "low",
+     "aliases": [
+      "alpaca",
+      "vicuna"
+     ]
+    },
+    {
+     "answer": "Ant",
+     "tier": "low",
+     "aliases": [
+      "ants"
+     ]
+    },
+    {
+     "answer": "Arctic tern",
+     "tier": "low"
     }
    ],
    "reject": [
-    "human",
-    "naked mole rat",
-    "polar bear",
-    "penguin"
+    "human"
    ]
   },
   {
    "id": "cell-death-proteostasis-18",
-   "text": "Name something that leaks out of dying cells and serves as a danger signal, lab readout or blood marker",
+   "text": "Name something that leaks out of a dying cell",
    "difficulty": "medium",
    "family": "dying-cell-leaks",
    "note": "The protein HMGB1 packs DNA inside a healthy nucleus, but once it escapes from a dying cell it works as an alarm for immune cells.",
@@ -8066,7 +9565,19 @@
       "ctDNA",
       "circulating tumor DNA",
       "genomic DNA",
-      "extracellular DNA"
+      "extracellular DNA",
+      "DNA fragments",
+      "nucleic acid fragments",
+      "chromatin DNA",
+      "fragmented DNA",
+      "DNA pieces",
+      "genetic material",
+      "genome",
+      "chromosomal DNA",
+      "nuclear genome",
+      "dsDNA fragments",
+      "apoptotic DNA",
+      "cytosolic DNA"
      ]
     },
     {
@@ -8074,14 +9585,29 @@
      "tier": "well",
      "aliases": [
       "adenosine triphosphate",
-      "extracellular ATP"
+      "extracellular ATP",
+      "adenosine 5-triphosphate",
+      "ATP release",
+      "extracellular ATP release",
+      "eATP",
+      "adenosine triphosphate release",
+      "ATP leakage",
+      "ATP efflux",
+      "ATP/ADP"
      ]
     },
     {
      "answer": "LDH",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
-      "lactate dehydrogenase"
+      "lactate dehydrogenase",
+      "LDH release",
+      "LDH leakage",
+      "LDH leak",
+      "lactate dehydrogenase leakage",
+      "lactate dehydrogenase release",
+      "LDH enzyme",
+      "LDH activity"
      ]
     },
     {
@@ -8090,15 +9616,20 @@
      "aliases": [
       "high mobility group box 1",
       "HMG1",
-      "high-mobility group box 1"
+      "high mobility group protein B1",
+      "amphoterin",
+      "HMGB1 protein",
+      "HMGB1 alarmin"
      ]
     },
     {
      "answer": "Cytochrome c",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "cyt c",
-      "cytochrome"
+      "cytochrome",
+      "cytochrome c protein",
+      "cyto c"
      ]
     },
     {
@@ -8112,7 +9643,14 @@
       "HSPs",
       "chaperones",
       "HSP60",
-      "GP96"
+      "GP96",
+      "heat shock protein 70",
+      "HSP70 release",
+      "HSP90 release",
+      "chaperone proteins",
+      "chaperone",
+      "heat shock",
+      "molecular chaperones"
      ]
     },
     {
@@ -8127,7 +9665,24 @@
       "U1 snRNA",
       "small nuclear RNA",
       "circulating RNA",
-      "ribosomal RNA"
+      "ribosomal RNA",
+      "tRNA",
+      "rRNA",
+      "ribosomal RNAs",
+      "transfer RNA",
+      "transcripts",
+      "nucleic acids",
+      "nucleic acid",
+      "RNA fragments",
+      "RNA molecules",
+      "long noncoding RNA",
+      "lncRNA",
+      "circRNA",
+      "nuclear RNA",
+      "extracellular RNA",
+      "exRNA",
+      "cell-free RNA",
+      "cfRNA"
      ]
     },
     {
@@ -8137,7 +9692,15 @@
       "cardiac troponin",
       "troponin I",
       "troponin T",
-      "cTnI"
+      "cTnI",
+      "cTnT",
+      "cTnI cTnT",
+      "troponin C",
+      "troponin I and T",
+      "high-sensitivity troponin",
+      "hs-troponin",
+      "cardiac troponins",
+      "troponins"
      ]
     },
     {
@@ -8146,7 +9709,13 @@
      "aliases": [
       "potassium ions",
       "K+",
-      "potassium ion"
+      "potassium ion",
+      "potassium K+",
+      "potassium efflux",
+      "K+ efflux",
+      "K+ ions",
+      "potassium leak",
+      "potassium leakage"
      ]
     },
     {
@@ -8173,7 +9742,7 @@
     },
     {
      "answer": "Uric acid",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "urate",
       "monosodium urate",
@@ -8186,9 +9755,7 @@
      "tier": "mid",
      "aliases": [
       "IL-1a",
-      "interleukin-1 alpha",
-      "IL1A",
-      "interleukin 1 alpha"
+      "interleukin-1 alpha"
      ]
     },
     {
@@ -8197,19 +9764,16 @@
      "aliases": [
       "IL-1b",
       "interleukin-1 beta",
-      "IL1B",
       "IL-1",
-      "interleukin-1",
-      "interleukin 1 beta"
+      "interleukin-1"
      ]
     },
     {
-     "answer": "ALT or AST",
+     "answer": "Liver enzymes",
      "tier": "mid",
      "aliases": [
       "ALT",
       "AST",
-      "liver enzymes",
       "alanine aminotransferase",
       "aspartate aminotransferase",
       "transaminases",
@@ -8218,7 +9782,8 @@
       "aspartate transaminase",
       "aminotransferase",
       "transaminase",
-      "liver enzyme"
+      "liver enzyme",
+      "ALT or AST"
      ]
     },
     {
@@ -8246,17 +9811,13 @@
     },
     {
      "answer": "Myoglobin",
-     "tier": "mid",
-     "aliases": []
+     "tier": "mid"
     },
     {
-     "answer": "Amylase or lipase",
+     "answer": "Amylase",
      "tier": "mid",
      "aliases": [
-      "lipase",
-      "amylase",
-      "pancreatic enzymes",
-      "pancreatic lipase"
+      "pancreatic enzymes"
      ]
     },
     {
@@ -8307,17 +9868,14 @@
      "answer": "IL-33",
      "tier": "low",
      "aliases": [
-      "interleukin-33",
-      "IL33",
-      "interleukin 33"
+      "interleukin-33"
      ]
     },
     {
      "answer": "IL-18",
      "tier": "low",
      "aliases": [
-      "interleukin-18",
-      "interleukin 18"
+      "interleukin-18"
      ]
     },
     {
@@ -8333,8 +9891,7 @@
     },
     {
      "answer": "Cardiolipin",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Actin",
@@ -8345,44 +9902,34 @@
      ]
     },
     {
-     "answer": "Smac or Omi",
+     "answer": "Smac",
      "tier": "low",
      "aliases": [
-      "Smac",
       "Smac/DIABLO",
-      "DIABLO",
-      "Omi",
-      "HTRA2"
+      "DIABLO"
      ]
     },
     {
-     "answer": "AIF or endonuclease G",
+     "answer": "AIF",
      "tier": "low",
      "aliases": [
-      "AIF",
-      "apoptosis-inducing factor",
-      "endonuclease G",
-      "EndoG"
+      "apoptosis-inducing factor"
      ]
     },
     {
-     "answer": "Heme or iron",
+     "answer": "Heme",
      "tier": "low",
      "aliases": [
-      "heme",
       "haem",
-      "iron",
       "hemin"
      ]
     },
     {
-     "answer": "Calcium or magnesium",
+     "answer": "Calcium",
      "tier": "low",
      "aliases": [
-      "calcium",
       "calcium ions",
-      "Ca2+",
-      "magnesium"
+      "Ca2+"
      ]
     },
     {
@@ -8393,17 +9940,14 @@
      ]
     },
     {
-     "answer": "Glutamate and other amino acids",
+     "answer": "Amino acids",
      "tier": "low",
      "aliases": [
-      "Glutamate",
-      "glutamic acid",
-      "amino acids",
       "aspartate"
      ]
     },
     {
-     "answer": "Other nucleotides (UTP, ADP, NAD+)",
+     "answer": "Nucleotides",
      "tier": "low",
      "aliases": [
       "UTP",
@@ -8411,11 +9955,17 @@
       "adenosine",
       "UDP",
       "AMP",
-      "nucleotides",
       "UDP-glucose",
       "NAD+",
       "GTP",
-      "NAD"
+      "Other nucleotides (UTP, ADP, NAD+)",
+      "NADH",
+      "NADPH",
+      "NADP",
+      "NAD+ NADH",
+      "ATP breakdown products",
+      "ADP-ribose",
+      "nucleotide"
      ]
     },
     {
@@ -8430,8 +9980,7 @@
      "answer": "Sphingosine 1-phosphate",
      "tier": "low",
      "aliases": [
-      "S1P",
-      "sphingosine-1-phosphate"
+      "S1P"
      ]
     },
     {
@@ -8455,16 +10004,12 @@
      ]
     },
     {
-     "answer": "Neurofilament light chain or tau",
+     "answer": "Neurofilament light chain",
      "tier": "low",
      "aliases": [
-      "Neurofilament light chain",
       "NfL",
       "neurofilament",
-      "tau",
-      "neurofilament light",
-      "phospho-tau",
-      "p-tau"
+      "neurofilament light"
      ]
     },
     {
@@ -8507,11 +10052,20 @@
       "apoptotic bodies",
       "vesicles",
       "microparticles",
-      "apoptotic vesicles"
+      "apoptotic vesicles",
+      "microvesicles",
+      "microvesicle",
+      "blebs vesicle",
+      "apoptotic bodies vesicles",
+      "ectosomes",
+      "extracellular vesicle",
+      "EVs",
+      "small EVs",
+      "membrane vesicles"
      ]
     },
     {
-     "answer": "PSA or other tumor markers",
+     "answer": "Tumor markers",
      "tier": "low",
      "aliases": [
       "PSA",
@@ -8519,9 +10073,9 @@
       "CEA",
       "antigens",
       "autoantigens",
-      "tumor markers",
       "neoantigens",
-      "tumour antigens"
+      "tumour antigens",
+      "PSA or other tumor markers"
      ]
     },
     {
@@ -8536,7 +10090,18 @@
      "tier": "low",
      "aliases": [
       "ROS",
-      "hydrogen peroxide"
+      "hydrogen peroxide",
+      "peroxide",
+      "superoxide",
+      "oxygen radicals",
+      "free radical",
+      "oxidants",
+      "nitric oxide",
+      "NO",
+      "radicals",
+      "O2-",
+      "hydroxyl radical",
+      "peroxynitrite"
      ]
     },
     {
@@ -8548,32 +10113,47 @@
      ]
     },
     {
-     "answer": "Alkaline phosphatase or GGT",
+     "answer": "Alkaline phosphatase",
      "tier": "low",
      "aliases": [
-      "Alkaline phosphatase",
-      "ALP",
-      "GGT"
+      "ALP"
      ]
     },
     {
      "answer": "Adenylate kinase",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "AK",
+      "AK1",
+      "adenylate kinase 1",
+      "AK2"
+     ]
     },
     {
-     "answer": "Other metabolic enzymes",
+     "answer": "Metabolic enzymes",
      "tier": "low",
      "aliases": [
+      "GAPDH",
       "G6PD",
       "glucose-6-phosphate dehydrogenase",
-      "GAPDH",
       "glyceraldehyde-3-phosphate dehydrogenase",
       "aldolase",
       "enolase",
       "neuron-specific enolase",
       "NSE",
-      "pyruvate kinase"
+      "pyruvate kinase",
+      "Other metabolic enzymes",
+      "PK",
+      "pyruvate kinase M2",
+      "PKM2",
+      "phosphoglycerate kinase",
+      "PGK1",
+      "triose phosphate isomerase",
+      "TPI",
+      "glycolytic enzymes",
+      "glycolytic enzyme",
+      "metabolic enzyme",
+      "cytosolic enzymes"
      ]
     },
     {
@@ -8585,37 +10165,33 @@
       "4-HNE",
       "cholesterol",
       "cholesterol crystals",
-      "lipids",
       "phospholipids",
       "oxPAPC"
      ]
     },
     {
-     "answer": "Peroxiredoxin or thioredoxin",
+     "answer": "Peroxiredoxin",
      "tier": "low",
      "aliases": [
-      "peroxiredoxin",
       "PRDX1",
-      "thioredoxin",
       "peroxiredoxins",
       "PRDX5"
      ]
     },
     {
      "answer": "TFAM",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mitochondrial transcription factor A"
      ]
     },
     {
      "answer": "HMGN1",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "SAP130",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SF3B3",
       "SIN3A-associated protein 130"
@@ -8623,7 +10199,7 @@
     },
     {
      "answer": "Spermidine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spermine",
       "polyamines"
@@ -8631,7 +10207,7 @@
     },
     {
      "answer": "FABP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fatty acid-binding protein",
       "H-FABP",
@@ -8642,36 +10218,35 @@
      ]
     },
     {
-     "answer": "Cold-inducible RNA-binding protein",
-     "tier": "off",
+     "answer": "CIRP",
+     "tier": "low",
      "aliases": [
-      "CIRP",
       "CIRBP",
-      "eCIRP"
+      "eCIRP",
+      "Cold-inducible RNA-binding protein"
      ]
     },
     {
      "answer": "Vimentin",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "HDGF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hepatoma-derived growth factor"
      ]
     },
     {
      "answer": "Methylated DNA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methylated cell-free DNA"
      ]
     },
     {
      "answer": "tRNA synthetases",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tyrosyl-tRNA synthetase",
       "tRNA synthetase",
@@ -8680,6 +10255,303 @@
       "tryptophanyl-tRNA synthetase",
       "EMAPII"
      ]
+    },
+    {
+     "answer": "Cytoplasm",
+     "tier": "well",
+     "aliases": [
+      "cytosol",
+      "contents",
+      "cell contents",
+      "intracellular contents",
+      "cytoplasmic contents",
+      "insides",
+      "guts",
+      "everything",
+      "innards",
+      "cell insides",
+      "the cell contents",
+      "cellular contents",
+      "intracellular material",
+      "intracellular components",
+      "cytoplasmic material",
+      "stuff inside the cell",
+      "organelle contents",
+      "cell innards",
+      "organelles",
+      "organelle",
+      "mitochondria contents"
+     ]
+    },
+    {
+     "answer": "Proteins",
+     "tier": "high",
+     "aliases": [
+      "protein",
+      "intracellular proteins",
+      "cellular proteins",
+      "cytosolic proteins",
+      "cytoplasmic proteins",
+      "nuclear proteins",
+      "proteins in general",
+      "cell proteins",
+      "soluble proteins",
+      "peptides",
+      "polypeptides"
+     ]
+    },
+    {
+     "answer": "DAMPs",
+     "tier": "high",
+     "aliases": [
+      "damage-associated molecular patterns",
+      "alarmins",
+      "alarmin",
+      "danger signals",
+      "danger signal",
+      "damage signals",
+      "DAMP",
+      "danger-associated molecular patterns",
+      "endogenous danger signals",
+      "immune danger signals",
+      "alarm signals",
+      "alarm signal"
+     ]
+    },
+    {
+     "answer": "Ions",
+     "tier": "mid",
+     "aliases": [
+      "ion",
+      "electrolytes",
+      "electrolyte",
+      "Mg2+",
+      "magnesium ion",
+      "magnesium ions",
+      "chloride",
+      "Cl-",
+      "phosphate ions",
+      "small ions",
+      "inorganic ions"
+     ]
+    },
+    {
+     "answer": "Metabolites",
+     "tier": "mid",
+     "aliases": [
+      "metabolite",
+      "small molecules",
+      "small molecule",
+      "metabolic intermediates",
+      "metabolic products",
+      "cellular metabolites",
+      "intracellular metabolites",
+      "glucose",
+      "pyruvate",
+      "citrate"
+     ]
+    },
+    {
+     "answer": "Cell debris",
+     "tier": "mid",
+     "aliases": [
+      "debris",
+      "cellular debris",
+      "blebs",
+      "junk",
+      "garbage",
+      "trash",
+      "cell fragments",
+      "corpse",
+      "cell corpse",
+      "cell remnants",
+      "remains",
+      "remnants",
+      "scraps",
+      "cell waste",
+      "waste",
+      "cell parts",
+      "cellular fragments",
+      "fragments"
+     ]
+    },
+    {
+     "answer": "Viruses",
+     "tier": "off",
+     "aliases": [
+      "virus",
+      "virions",
+      "virion",
+      "virus particles",
+      "viral particles",
+      "viral progeny",
+      "progeny virus",
+      "phage",
+      "phages",
+      "viral progeny release",
+      "new viruses",
+      "baby viruses",
+      "virus particle"
+     ]
+    },
+    {
+     "answer": "Neurotransmitters",
+     "tier": "low",
+     "aliases": [
+      "neurotransmitter",
+      "dopamine",
+      "GABA",
+      "serotonin",
+      "acetylcholine",
+      "norepinephrine",
+      "adrenaline",
+      "histamine",
+      "glycine",
+      "aspartate neurotransmitter"
+     ]
+    },
+    {
+     "answer": "Glutathione",
+     "tier": "low",
+     "aliases": [
+      "GSH",
+      "reduced glutathione"
+     ]
+    },
+    {
+     "answer": "Ferritin",
+     "tier": "low",
+     "aliases": [
+      "serum ferritin",
+      "iron storage protein",
+      "iron storage"
+     ]
+    },
+    {
+     "answer": "Tubulin",
+     "tier": "low",
+     "aliases": [
+      "microtubules",
+      "microtubule proteins",
+      "alpha-tubulin",
+      "beta-tubulin",
+      "cytoskeleton",
+      "cytoskeletal proteins",
+      "cytoskeletal",
+      "tubulin protein"
+     ]
+    },
+    {
+     "answer": "Myosin",
+     "tier": "low",
+     "aliases": [
+      "myosin light chain",
+      "MLC",
+      "cardiac myosin",
+      "myosin heavy chain",
+      "myosin binding protein C",
+      "cMyBP-C",
+      "MYBPC3",
+      "muscle proteins",
+      "cardiac proteins",
+      "muscle protein"
+     ]
+    },
+    {
+     "answer": "Synuclein",
+     "tier": "low",
+     "aliases": [
+      "alpha-syn",
+      "aSyn",
+      "SNCA protein",
+      "Alpha-synuclein"
+     ]
+    },
+    {
+     "answer": "Succinate",
+     "tier": "low",
+     "aliases": [
+      "succinic acid"
+     ]
+    },
+    {
+     "answer": "Fatty acids",
+     "tier": "low",
+     "aliases": [
+      "free fatty acids",
+      "FFA",
+      "fatty acid",
+      "long-chain fatty acids",
+      "palmitate",
+      "arachidonic acid",
+      "oleic acid",
+      "omega-3",
+      "FFAs"
+     ]
+    },
+    {
+     "answer": "Bacteria or parasites",
+     "tier": "low",
+     "aliases": [
+      "bacteria",
+      "parasites",
+      "pathogens",
+      "pathogen",
+      "intracellular pathogens",
+      "intracellular bacteria"
+     ]
+    },
+    {
+     "answer": "Lipase",
+     "tier": "mid",
+     "aliases": [
+      "pancreatic lipase"
+     ]
+    },
+    {
+     "answer": "Iron",
+     "tier": "low"
+    },
+    {
+     "answer": "Tau",
+     "tier": "low",
+     "aliases": [
+      "phospho-tau",
+      "p-tau"
+     ]
+    },
+    {
+     "answer": "Thioredoxin",
+     "tier": "low"
+    },
+    {
+     "answer": "GGT",
+     "tier": "low"
+    },
+    {
+     "answer": "Endonuclease G",
+     "tier": "low",
+     "aliases": [
+      "EndoG"
+     ]
+    },
+    {
+     "answer": "Omi",
+     "tier": "low",
+     "aliases": [
+      "HTRA2"
+     ]
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "low",
+     "aliases": [
+      "glutamic acid"
+     ]
+    },
+    {
+     "answer": "Water",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -9878,7 +11750,7 @@
   },
   {
    "id": "cell-death-proteostasis-21",
-   "text": "Name a human protein that helps other proteins fold or assemble: a chaperone, a co-chaperone or a folding enzyme",
+   "text": "Name a protein that helps other proteins fold",
    "difficulty": "medium",
    "family": "human-chaperones",
    "note": "The human chaperonin TRiC is a double ring of eight different subunits that folds an estimated tenth of new proteins, including actin.",
@@ -9897,9 +11769,16 @@
       "HSPA1",
       "HSPA1B",
       "HSPA",
-      "heat shock protein",
       "HSPA2",
-      "HSPA6"
+      "HSPA6",
+      "Hsp70 family",
+      "Hsp70 chaperone",
+      "heat shock protein 70 kDa",
+      "70 kDa heat shock protein",
+      "HSPA family",
+      "Hsp70s",
+      "DnaK/Hsp70",
+      "Hsp70 proteins"
      ]
     },
     {
@@ -9911,7 +11790,14 @@
       "HSP90AB1",
       "HSP90 alpha",
       "HSP90 beta",
-      "HSP90A"
+      "HSP90A",
+      "Hsp90 family",
+      "Hsp90 chaperone",
+      "heat shock protein 90 kDa",
+      "90 kDa heat shock protein",
+      "Hsp90s",
+      "Hsp90 proteins",
+      "Hsp83"
      ]
     },
     {
@@ -9922,7 +11808,12 @@
       "heat shock protein 60",
       "mitochondrial chaperonin",
       "chaperonin",
-      "chaperonins"
+      "chaperonins",
+      "Hsp60 family",
+      "60 kDa heat shock protein",
+      "Hsp60 chaperone",
+      "mitochondrial Hsp60",
+      "Cpn60 mitochondrial"
      ]
     },
     {
@@ -9931,14 +11822,21 @@
      "aliases": [
       "GRP78",
       "HSPA5",
-      "binding immunoglobulin protein"
+      "binding immunoglobulin protein",
+      "GRP78 BiP",
+      "BiP/GRP78",
+      "BiP chaperone",
+      "Kar2",
+      "immunoglobulin heavy chain binding protein",
+      "immunoglobulin binding protein",
+      "HSPA5 BiP",
+      "78 kDa glucose-regulated protein"
      ]
     },
     {
-     "answer": "Hsp40 or DnaJ proteins",
+     "answer": "Hsp40",
      "tier": "high",
      "aliases": [
-      "Hsp40",
       "DNAJ",
       "J-domain protein",
       "DNAJB1",
@@ -9963,7 +11861,20 @@
       "J proteins",
       "DNAJC13",
       "CSP alpha",
-      "HDJ2"
+      "HDJ2",
+      "Hsp40 or DnaJ proteins",
+      "Hsp40 family",
+      "DnaJ family",
+      "DnaJ homolog",
+      "DNAJ proteins",
+      "J-domain proteins",
+      "Hsp40 proteins",
+      "heat shock protein 40",
+      "Hsp40s",
+      "ERdj",
+      "ERdj4",
+      "ERdj5 ER",
+      "DNAJC1"
      ]
     },
     {
@@ -9979,14 +11890,34 @@
       "PDIA6",
       "ERp72",
       "P5",
-      "PDIA2"
+      "PDIA2",
+      "PDI protein",
+      "PDI family",
+      "protein disulphide isomerases",
+      "PDIs",
+      "protein disulfide isomerases",
+      "disulfide isomerases",
+      "disulfide isomerase enzyme",
+      "PDI enzyme",
+      "PDIA3 ERp57",
+      "Prolyl 4-hydroxylase beta subunit",
+      "P4HB subunit",
+      "PDIA",
+      "PDI proteins",
+      "thiol isomerase",
+      "thiol-disulfide isomerase",
+      "thiol disulfide oxidoreductase"
      ]
     },
     {
      "answer": "Calnexin",
      "tier": "high",
      "aliases": [
-      "CANX"
+      "CANX",
+      "CNX",
+      "calnexin chaperone",
+      "CANX protein",
+      "calnexin cycle"
      ]
     },
     {
@@ -9994,7 +11925,11 @@
      "tier": "high",
      "aliases": [
       "CALR",
-      "CRT"
+      "CRT",
+      "CRT calreticulin",
+      "calreticulin chaperone",
+      "CALR protein",
+      "calreticulin ER"
      ]
     },
     {
@@ -10003,7 +11938,6 @@
      "aliases": [
       "CCT",
       "TCP-1",
-      "TCP1",
       "TRiC/CCT",
       "CCT1",
       "CCT2",
@@ -10015,7 +11949,14 @@
       "CCT8",
       "T-complex protein 1",
       "T-complex protein",
-      "chaperonin containing TCP-1"
+      "chaperonin containing TCP-1",
+      "TCP-1 ring complex",
+      "T-complex",
+      "TCP-1 ring",
+      "TRiC chaperonin",
+      "CCT complex",
+      "CCT chaperonin",
+      "T complex protein 1 ring complex"
      ]
     },
     {
@@ -10026,7 +11967,15 @@
       "heat shock protein 27",
       "small heat shock protein",
       "small heat shock proteins",
-      "sHSP"
+      "sHSP",
+      "small HSP",
+      "small HSPs",
+      "sHSPs",
+      "Hsp25",
+      "HSPB",
+      "small heat shock protein family",
+      "heat shock protein beta-1",
+      "HSPB1 Hsp27"
      ]
     },
     {
@@ -10035,7 +11984,14 @@
      "aliases": [
       "HSPE1",
       "chaperonin 10",
-      "heat shock protein 10"
+      "heat shock protein 10",
+      "10 kDa heat shock protein",
+      "Cpn10 protein",
+      "chaperonin 10 kDa",
+      "early pregnancy factor",
+      "EPF",
+      "mitochondrial Hsp10",
+      "heat shock protein 10 kDa"
      ]
     },
     {
@@ -10044,14 +12000,23 @@
      "aliases": [
       "HSP90B1",
       "gp96",
-      "endoplasmin"
+      "endoplasmin",
+      "endoplasmin ER",
+      "94 kDa glucose-regulated protein"
      ]
     },
     {
      "answer": "CDC37",
      "tier": "mid",
      "aliases": [
-      "p50"
+      "p50",
+      "Cdc37p",
+      "Cdc37 co-chaperone",
+      "kinase chaperone",
+      "kinase-specific chaperone",
+      "Hsp90 kinase co-chaperone",
+      "CDC37 protein",
+      "p50Cdc37"
      ]
     },
     {
@@ -10059,7 +12024,12 @@
      "tier": "mid",
      "aliases": [
       "HSP75",
-      "tumor necrosis factor receptor-associated protein 1"
+      "tumor necrosis factor receptor-associated protein 1",
+      "HSP75 TRAP1",
+      "mitochondrial Hsp90",
+      "mtHsp90",
+      "TRAP1 chaperone",
+      "Hsp90L"
      ]
     },
     {
@@ -10071,12 +12041,17 @@
       "HSPA4",
       "APG-2",
       "HSPA4L",
-      "Apg-1"
+      "Apg-1",
+      "Sse1",
+      "Sse2",
+      "heat shock protein 110",
+      "heat shock 105 kDa",
+      "Hsp110 family"
      ]
     },
     {
      "answer": "Alpha-crystallin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "CRYAB",
       "alphaB-crystallin",
@@ -10085,14 +12060,28 @@
       "alphaA-crystallin",
       "HSPB5",
       "alpha crystallin B",
-      "HSPB4"
+      "HSPB4",
+      "crystallins",
+      "eye lens crystallin",
+      "lens crystallin",
+      "lens protein",
+      "lens proteins",
+      "crystalin",
+      "alpha crystalin"
      ]
     },
     {
      "answer": "CHIP",
      "tier": "mid",
      "aliases": [
-      "STUB1"
+      "STUB1",
+      "CHIP protein",
+      "C-terminus of Hsc70-interacting protein",
+      "carboxy terminus of Hsp70 interacting protein",
+      "C-terminal Hsp70 interacting protein",
+      "CHIP E3 ligase",
+      "Hsp70-interacting protein",
+      "STUB1 protein"
      ]
     },
     {
@@ -10101,7 +12090,12 @@
      "aliases": [
       "STIP1",
       "STI1",
-      "Hsp70-Hsp90 organizing protein"
+      "Hsp70-Hsp90 organizing protein",
+      "STI1 protein",
+      "Hsp70-Hsp90 organising protein",
+      "stress-inducible phosphoprotein 1",
+      "p60",
+      "Hop protein"
      ]
     },
     {
@@ -10115,7 +12109,14 @@
       "VBP1",
       "PFDN6",
       "PFDN4",
-      "PFDN3"
+      "PFDN3",
+      "PFD",
+      "prefoldin complex",
+      "GimC complex",
+      "PFDN complex",
+      "Prefoldin chaperone",
+      "prefoldins",
+      "PFDN"
      ]
     },
     {
@@ -10125,7 +12126,12 @@
       "HSPA8",
       "HSC71",
       "heat shock cognate 70",
-      "HSP73"
+      "HSP73",
+      "heat shock cognate protein 70",
+      "heat shock 70 kDa protein 8",
+      "constitutive Hsp70",
+      "Ssa1",
+      "Ssa2"
      ]
     },
     {
@@ -10147,7 +12153,24 @@
       "proline isomerase",
       "PPIH",
       "cyclophilins",
-      "cyclophilin 40"
+      "cyclophilin 40",
+      "PPI",
+      "PPIs",
+      "prolyl cis-trans isomerase",
+      "proline cis-trans isomerase",
+      "peptidyl prolyl isomerases",
+      "PPIases",
+      "immunophilin",
+      "immunophilins",
+      "FK506 binding protein",
+      "cyclosporin A binding protein",
+      "cyclophilins family",
+      "rotamase",
+      "Cyp A",
+      "CypA protein",
+      "CypB",
+      "isomerase",
+      "isomerases"
      ]
     },
     {
@@ -10171,7 +12194,15 @@
      "answer": "Hsp47",
      "tier": "mid",
      "aliases": [
-      "SERPINH1"
+      "SERPINH1",
+      "collagen-binding protein",
+      "collagen specific chaperone",
+      "collagen chaperone",
+      "colligin",
+      "Colligin-1",
+      "CBP2",
+      "47 kDa heat shock protein",
+      "SERPINH1 protein"
      ]
     },
     {
@@ -10181,7 +12212,13 @@
       "HSPA9",
       "GRP75",
       "mtHsp70",
-      "mitochondrial Hsp70"
+      "mitochondrial Hsp70",
+      "mitochondrial Hsp70 Mortalin",
+      "mitochondrial heat shock protein 70",
+      "Ssc1",
+      "stress-70 protein mitochondrial",
+      "HSPA9B",
+      "PBP74"
      ]
     },
     {
@@ -10189,31 +12226,61 @@
      "tier": "mid",
      "aliases": [
       "PDIA3",
-      "GRP58"
+      "GRP58",
+      "PDIA3 ERp57 protein",
+      "ER60",
+      "ERp60",
+      "ER protein 57",
+      "thiol oxidoreductase ERp57",
+      "glycoprotein-specific PDI",
+      "calnexin partner",
+      "calreticulin partner"
      ]
     },
     {
      "answer": "PIN1",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "Pin1 isomerase",
+      "Pin1 protein",
+      "peptidyl-prolyl cis/trans isomerase NIMA-interacting 1",
+      "parvulin",
+      "Ess1",
+      "Parvulin family"
+     ]
     },
     {
      "answer": "p23",
      "tier": "low",
      "aliases": [
       "PTGES3",
-      "TEBP"
+      "TEBP",
+      "p23 protein",
+      "p23 co-chaperone",
+      "Sba1",
+      "prostaglandin E synthase 3",
+      "cytosolic prostaglandin E synthase",
+      "cPGES",
+      "telomerase-binding protein p23",
+      "p23 chaperone",
+      "co-chaperone p23",
+      "Hsp90 co-chaperone p23"
      ]
     },
     {
      "answer": "AHA1",
      "tier": "low",
      "aliases": [
-      "AHSA1"
+      "AHSA1",
+      "Aha1p",
+      "activator of Hsp90 ATPase",
+      "Aha1 protein",
+      "AHSA1 protein",
+      "Hch1"
      ]
     },
     {
-     "answer": "BAG proteins",
+     "answer": "BAG",
      "tier": "low",
      "aliases": [
       "BAG1",
@@ -10222,7 +12289,7 @@
       "BAG2",
       "BAG5",
       "BAG4",
-      "BAG"
+      "BAG proteins"
      ]
     },
     {
@@ -10239,7 +12306,13 @@
       "ERO1A",
       "ERO1L",
       "ERO1B",
-      "ERO1-alpha"
+      "ERO1-alpha",
+      "Ero1p",
+      "Ero1-L alpha",
+      "ERO1-like protein alpha",
+      "Ero1 oxidase",
+      "ER oxidoreductin",
+      "ER oxidoreductin 1"
      ]
     },
     {
@@ -10256,7 +12329,14 @@
       "NPM1",
       "B23",
       "nucleoplasmin",
-      "NPM2"
+      "NPM2",
+      "NPM",
+      "NPM1 protein",
+      "nucleoplasmin protein",
+      "NPM1 chaperone",
+      "B23 protein",
+      "numatrin",
+      "NO38"
      ]
     },
     {
@@ -10278,21 +12358,21 @@
      ]
     },
     {
-     "answer": "Other histone chaperones",
+     "answer": "Histone chaperone",
      "tier": "low",
      "aliases": [
       "HIRA",
       "HJURP",
       "NAP1",
       "NAP1L1",
-      "histone chaperone",
       "histone chaperones",
       "FACT",
       "NASP",
       "DAXX",
       "SUPT16H",
       "SPT6",
-      "NAP1L4"
+      "NAP1L4",
+      "Other histone chaperones"
      ]
     },
     {
@@ -10301,7 +12381,13 @@
      "aliases": [
       "CLU",
       "apolipoprotein J",
-      "APOJ"
+      "APOJ",
+      "apolipoprotein J clusterin",
+      "CLU protein",
+      "extracellular chaperone",
+      "clusterin chaperone",
+      "TRPM-2",
+      "SGP-2"
      ]
     },
     {
@@ -10313,15 +12399,17 @@
      ]
     },
     {
-     "answer": "Nucleotide exchange factors",
+     "answer": "Nucleotide exchange factor",
      "tier": "low",
      "aliases": [
       "SIL1",
       "GRPEL1",
-      "nucleotide exchange factor",
       "GRPEL2",
       "HSPBP1",
-      "mitochondrial GrpE"
+      "mitochondrial GrpE",
+      "Nucleotide exchange factors",
+      "GrpE",
+      "BAG1 exchange factor"
      ]
     },
     {
@@ -10339,14 +12427,15 @@
      ]
     },
     {
-     "answer": "Mitochondrial AAA+ chaperones",
+     "answer": "Mitochondrial AAA+ chaperone",
      "tier": "low",
      "aliases": [
+      "Skd3",
       "CLPB",
       "CLPX",
-      "Skd3",
       "LONP1",
-      "Lon"
+      "Lon",
+      "Mitochondrial AAA+ chaperones"
      ]
     },
     {
@@ -10362,22 +12451,21 @@
      "answer": "AHSP",
      "tier": "low",
      "aliases": [
-      "alpha hemoglobin stabilizing protein",
-      "alpha-hemoglobin-stabilizing protein"
+      "alpha hemoglobin stabilizing protein"
      ]
     },
     {
-     "answer": "Copper chaperones",
+     "answer": "Copper chaperone",
      "tier": "low",
      "aliases": [
       "CCS",
       "copper chaperone for superoxide dismutase",
-      "copper chaperone",
       "ATOX1",
       "COX17",
       "SCO1",
       "SCO2",
-      "metallochaperone"
+      "metallochaperone",
+      "Copper chaperones"
      ]
     },
     {
@@ -10385,8 +12473,7 @@
      "tier": "low",
      "aliases": [
       "UNC45A",
-      "UNC45B",
-      "UNC-45"
+      "UNC45B"
      ]
     },
     {
@@ -10402,7 +12489,12 @@
      "tier": "low",
      "aliases": [
       "VCP",
-      "valosin-containing protein"
+      "valosin-containing protein",
+      "Cdc48",
+      "p97/VCP",
+      "VCP/p97",
+      "TER ATPase",
+      "AAA ATPase p97"
      ]
     },
     {
@@ -10413,7 +12505,7 @@
      ]
     },
     {
-     "answer": "Proteasome assembly chaperones",
+     "answer": "Proteasome assembly chaperone",
      "tier": "low",
      "aliases": [
       "POMP",
@@ -10424,17 +12516,16 @@
       "gankyrin",
       "proteasome maturation protein",
       "UMP1",
-      "PSMG2"
+      "PSMG2",
+      "Proteasome assembly chaperones"
      ]
     },
     {
-     "answer": "LDL-receptor family chaperones",
+     "answer": "RAP",
      "tier": "low",
      "aliases": [
-      "RAP",
       "LRPAP1",
-      "receptor-associated protein",
-      "MESD"
+      "receptor-associated protein"
      ]
     },
     {
@@ -10457,7 +12548,9 @@
       "TOR1A",
       "torsinA",
       "TOR1B",
-      "torsin A"
+      "torsin proteins",
+      "TOR1A protein",
+      "torsin ATPase"
      ]
     },
     {
@@ -10467,7 +12560,12 @@
       "UGGT1",
       "UDP-glucose glycoprotein glucosyltransferase",
       "UGGT2",
-      "UGT1"
+      "UGT1",
+      "glucosyltransferase",
+      "folding sensor",
+      "glycoprotein glucosyltransferase",
+      "UGGT enzyme",
+      "UGGT1 enzyme"
      ]
     },
     {
@@ -10512,7 +12610,17 @@
       "karyopherin",
       "IPO9",
       "importin 9",
-      "importin beta"
+      "importin beta",
+      "importin alpha",
+      "Kapβ",
+      "Kap alpha",
+      "karyopherins",
+      "karyopherin beta",
+      "transportin 1",
+      "Kap121",
+      "Kap104",
+      "nuclear import receptors",
+      "nuclear import receptor"
      ]
     },
     {
@@ -10523,13 +12631,13 @@
      ]
     },
     {
-     "answer": "BBS chaperonin-like proteins",
+     "answer": "BBS10",
      "tier": "low",
      "aliases": [
       "MKKS",
-      "BBS10",
       "BBS6",
-      "BBS12"
+      "BBS12",
+      "BBS chaperonin-like proteins"
      ]
     },
     {
@@ -10548,40 +12656,41 @@
     },
     {
      "answer": "BCS1L",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
-     "answer": "MHC loading chaperones",
+     "answer": "Tapasin",
      "tier": "low",
      "aliases": [
-      "invariant chain",
-      "CD74",
-      "HLA-DM",
-      "tapasin",
       "TAPBP",
       "TAPBPR",
-      "Ii"
+      "MHC loading chaperones"
      ]
     },
     {
-     "answer": "RuvBL and R2TP",
+     "answer": "R2TP",
      "tier": "low",
      "aliases": [
       "RUVBL1",
       "RUVBL2",
-      "R2TP",
       "pontin",
       "reptin",
       "RPAP3",
-      "PIH1D1"
+      "PIH1D1",
+      "RuvBL and R2TP"
      ]
     },
     {
      "answer": "14-3-3 proteins",
      "tier": "low",
      "aliases": [
-      "14-3-3"
+      "14-3-3",
+      "14-3-3 protein",
+      "14-3-3s",
+      "YWHA",
+      "YWHAZ",
+      "14-3-3 sigma",
+      "14-3-3 zeta"
      ]
     },
     {
@@ -10594,14 +12703,14 @@
     },
     {
      "answer": "COSMC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C1GALT1C1"
      ]
     },
     {
      "answer": "Canopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CNPY3",
       "PRAT4A",
@@ -10611,7 +12720,7 @@
     },
     {
      "answer": "7B2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SCG5",
       "secretogranin V",
@@ -10620,10 +12729,9 @@
     },
     {
      "answer": "RIC3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RIC8A",
-      "RIC-3",
       "NACHO",
       "TMEM35A",
       "RIC8B"
@@ -10631,21 +12739,21 @@
     },
     {
      "answer": "SPARC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "osteonectin"
      ]
     },
     {
      "answer": "Hikeshi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HIKESHI protein"
      ]
     },
     {
      "answer": "EMC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ER membrane protein complex",
       "PAT complex",
@@ -10655,7 +12763,7 @@
     },
     {
      "answer": "Prohibitin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PHB",
       "PHB2",
@@ -10664,22 +12772,220 @@
     },
     {
      "answer": "CDC123",
-     "tier": "off",
-     "aliases": []
+     "tier": "low"
+    },
+    {
+     "answer": "Chaperone",
+     "tier": "well",
+     "aliases": [
+      "chaperones",
+      "molecular chaperone",
+      "molecular chaperones",
+      "protein chaperone",
+      "protein chaperones",
+      "chaperone protein",
+      "chaperone proteins",
+      "chaperon",
+      "foldase",
+      "foldases",
+      "folding chaperone",
+      "folding helper",
+      "folding factor",
+      "folding factors",
+      "protein folding helper",
+      "helper protein",
+      "foldosome",
+      "general chaperone",
+      "cytosolic chaperone",
+      "mitochondrial chaperone",
+      "ER chaperone",
+      "ER chaperones",
+      "cytosolic chaperones",
+      "mitochondrial chaperones",
+      "chaperone family"
+     ]
+    },
+    {
+     "answer": "Heat shock protein",
+     "tier": "well",
+     "aliases": [
+      "HSP",
+      "HSPs",
+      "heat shock proteins",
+      "heat shock",
+      "stress protein",
+      "stress proteins",
+      "heat stress protein",
+      "Hsp family",
+      "heat shock protein family"
+     ]
+    },
+    {
+     "answer": "GroEL",
+     "tier": "high",
+     "aliases": [
+      "GroES",
+      "GroEL/GroES",
+      "chaperonin 60",
+      "Cpn60",
+      "GroEL chaperonin",
+      "bacterial chaperonin",
+      "Cpn10"
+     ]
+    },
+    {
+     "answer": "DnaK",
+     "tier": "mid",
+     "aliases": [
+      "bacterial Hsp70",
+      "DnaK chaperone",
+      "E. coli Hsp70",
+      "DnaK/DnaJ/GrpE"
+     ]
+    },
+    {
+     "answer": "Trigger factor",
+     "tier": "low",
+     "aliases": [
+      "TF",
+      "trigger",
+      "tig",
+      "ribosome-associated chaperone",
+      "bacterial trigger factor"
+     ]
+    },
+    {
+     "answer": "Hsp104",
+     "tier": "mid",
+     "aliases": [
+      "Hsp104 disaggregase",
+      "disaggregase",
+      "yeast Hsp104",
+      "ClpB disaggregase",
+      "Hsp100"
+     ]
+    },
+    {
+     "answer": "SecB",
+     "tier": "low",
+     "aliases": [
+      "SecB chaperone"
+     ]
+    },
+    {
+     "answer": "HtpG",
+     "tier": "low",
+     "aliases": [
+      "HtpG chaperone",
+      "bacterial Hsp90",
+      "E. coli Hsp90"
+     ]
+    },
+    {
+     "answer": "DsbA",
+     "tier": "low",
+     "aliases": [
+      "DsbC",
+      "DsbG",
+      "Dsb proteins",
+      "disulfide bond protein A",
+      "Dsb"
+     ]
+    },
+    {
+     "answer": "Periplasmic chaperone",
+     "tier": "low",
+     "aliases": [
+      "SurA",
+      "Skp",
+      "Spy",
+      "DegP",
+      "periplasmic chaperones",
+      "Skp chaperone",
+      "SurA chaperone",
+      "HtrA",
+      "HdeA"
+     ]
+    },
+    {
+     "answer": "Hsp33",
+     "tier": "low",
+     "aliases": [
+      "Hsp31",
+      "redox-regulated chaperone"
+     ]
+    },
+    {
+     "answer": "Thermosome",
+     "tier": "low",
+     "aliases": [
+      "archaeal chaperonin",
+      "archaeal chaperone",
+      "group II chaperonin",
+      "Group I chaperonin",
+      "archaeal thermosome"
+     ]
+    },
+    {
+     "answer": "ERp29",
+     "tier": "low",
+     "aliases": [
+      "ERp28",
+      "ERP29 chaperone"
+     ]
+    },
+    {
+     "answer": "Invariant chain",
+     "tier": "low",
+     "aliases": [
+      "CD74",
+      "Ii"
+     ]
+    },
+    {
+     "answer": "HLA-DM",
+     "tier": "low"
+    },
+    {
+     "answer": "MESD",
+     "tier": "low"
+    },
+    {
+     "answer": "Co-chaperone",
+     "tier": "mid",
+     "aliases": [
+      "cochaperones"
+     ]
+    },
+    {
+     "answer": "TXNDC5",
+     "tier": "low"
+    },
+    {
+     "answer": "TMX1",
+     "tier": "low",
+     "aliases": [
+      "TMX"
+     ]
+    },
+    {
+     "answer": "Ubiquilin",
+     "tier": "low",
+     "aliases": [
+      "UBQLN2",
+      "UBQLN1"
+     ]
     }
    ],
    "reject": [
-    "GroEL",
-    "GroES",
-    "DnaK",
     "HSF1",
-    "trigger factor",
-    "Hsp104",
-    "SecB",
-    "GrpE",
     "ubiquitin",
-    "HSPG",
-    "calcineurin"
+    "calcineurin",
+    "heat shock factor 1",
+    "proteasome",
+    "ribosome",
+    "SRP",
+    "HSPG"
    ]
   },
   {

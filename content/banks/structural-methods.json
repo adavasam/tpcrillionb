@@ -3,10 +3,10 @@
  "prompts": [
   {
    "id": "structural-methods-01",
-   "text": "Name a technique with a three-letter abbreviation that reveals a molecule's structure, size, stability or binding",
+   "text": "Name a technique known by three letters",
    "difficulty": "easy",
    "family": "biophysics-methods",
-   "note": "EPR and ESR are two names for one technique: it does for unpaired electrons what NMR does for nuclei.",
+   "note": "MRI is NMR with the word \"nuclear\" dropped from its name, because it made patients nervous.",
    "sources": [
     "General knowledge: standard structural and biophysical methods, taught in biophysics and biochemistry courses",
     "Wikipedia: Bio-layer interferometry, https://en.wikipedia.org/wiki/Bio-layer_interferometry",
@@ -294,35 +294,35 @@
     },
     {
      "answer": "PRE",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "paramagnetic relaxation enhancement"
      ]
     },
     {
      "answer": "ORD",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "optical rotatory dispersion"
      ]
     },
     {
      "answer": "VCD",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vibrational circular dichroism"
      ]
     },
     {
      "answer": "ROA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Raman optical activity"
      ]
     },
     {
      "answer": "DPI",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dual polarization interferometry",
       "dual polarisation interferometry"
@@ -330,7 +330,7 @@
     },
     {
      "answer": "GCI",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "grating-coupled interferometry",
       "grating coupled interferometry"
@@ -338,20 +338,411 @@
     },
     {
      "answer": "TDA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Taylor dispersion analysis"
      ]
+    },
+    {
+     "answer": "PCR",
+     "tier": "well",
+     "aliases": [
+      "polymerase chain reaction"
+     ]
+    },
+    {
+     "answer": "MRI",
+     "tier": "high",
+     "aliases": [
+      "magnetic resonance imaging"
+     ]
+    },
+    {
+     "answer": "TLC",
+     "tier": "high",
+     "aliases": [
+      "thin layer chromatography"
+     ]
+    },
+    {
+     "answer": "PET",
+     "tier": "mid",
+     "aliases": [
+      "positron emission tomography",
+      "PET scan"
+     ]
+    },
+    {
+     "answer": "NGS",
+     "tier": "mid",
+     "aliases": [
+      "next-generation sequencing"
+     ]
+    },
+    {
+     "answer": "IHC",
+     "tier": "mid",
+     "aliases": [
+      "immunohistochemistry"
+     ]
+    },
+    {
+     "answer": "OCT",
+     "tier": "low",
+     "aliases": [
+      "optical coherence tomography"
+     ]
+    },
+    {
+     "answer": "SIM",
+     "tier": "low",
+     "aliases": [
+      "structured illumination microscopy"
+     ]
+    },
+    {
+     "answer": "PCA",
+     "tier": "low",
+     "aliases": [
+      "principal component analysis"
+     ]
+    },
+    {
+     "answer": "DFT",
+     "tier": "low",
+     "aliases": [
+      "density functional theory"
+     ]
+    },
+    {
+     "answer": "SAX",
+     "tier": "low",
+     "aliases": [
+      "strong anion exchange"
+     ]
+    },
+    {
+     "answer": "SCX",
+     "tier": "low",
+     "aliases": [
+      "strong cation exchange"
+     ]
+    },
+    {
+     "answer": "HIC",
+     "tier": "low",
+     "aliases": [
+      "hydrophobic interaction chromatography"
+     ]
+    },
+    {
+     "answer": "IEX",
+     "tier": "low",
+     "aliases": [
+      "ion exchange chromatography"
+     ]
+    },
+    {
+     "answer": "IEF",
+     "tier": "low",
+     "aliases": [
+      "isoelectric focusing"
+     ]
+    },
+    {
+     "answer": "FEP",
+     "tier": "low",
+     "aliases": [
+      "free energy perturbation"
+     ]
+    },
+    {
+     "answer": "WGS",
+     "tier": "low",
+     "aliases": [
+      "whole genome sequencing"
+     ]
+    },
+    {
+     "answer": "CPR",
+     "tier": "off",
+     "aliases": [
+      "cardiopulmonary resuscitation"
+     ]
+    },
+    {
+     "answer": "IVF",
+     "tier": "mid",
+     "aliases": [
+      "in vitro fertilization",
+      "in vitro fertilisation"
+     ]
+    },
+    {
+     "answer": "EEG",
+     "tier": "mid",
+     "aliases": [
+      "electroencephalogram",
+      "electroencephalography"
+     ]
+    },
+    {
+     "answer": "ECG",
+     "tier": "mid",
+     "aliases": [
+      "EKG",
+      "electrocardiogram"
+     ]
+    },
+    {
+     "answer": "CAT scan",
+     "tier": "mid",
+     "aliases": [
+      "CAT",
+      "computed axial tomography"
+     ]
+    },
+    {
+     "answer": "BCA",
+     "tier": "low",
+     "aliases": [
+      "BCA assay",
+      "bicinchoninic acid assay"
+     ]
+    },
+    {
+     "answer": "MTT",
+     "tier": "low",
+     "aliases": [
+      "MTT assay"
+     ]
+    },
+    {
+     "answer": "PLA",
+     "tier": "low",
+     "aliases": [
+      "proximity ligation assay"
+     ]
+    },
+    {
+     "answer": "RCA",
+     "tier": "low",
+     "aliases": [
+      "rolling circle amplification"
+     ]
+    },
+    {
+     "answer": "LCM",
+     "tier": "low",
+     "aliases": [
+      "laser capture microdissection"
+     ]
+    },
+    {
+     "answer": "LFA",
+     "tier": "low",
+     "aliases": [
+      "lateral flow assay"
+     ]
+    },
+    {
+     "answer": "ISH",
+     "tier": "low",
+     "aliases": [
+      "in situ hybridization"
+     ]
+    },
+    {
+     "answer": "ICC",
+     "tier": "low",
+     "aliases": [
+      "immunocytochemistry"
+     ]
+    },
+    {
+     "answer": "IVT",
+     "tier": "low",
+     "aliases": [
+      "in vitro transcription"
+     ]
+    },
+    {
+     "answer": "SPE",
+     "tier": "low",
+     "aliases": [
+      "solid-phase extraction"
+     ]
+    },
+    {
+     "answer": "LLE",
+     "tier": "low",
+     "aliases": [
+      "liquid-liquid extraction"
+     ]
+    },
+    {
+     "answer": "DIC",
+     "tier": "low",
+     "aliases": [
+      "differential interference contrast"
+     ]
+    },
+    {
+     "answer": "SDM",
+     "tier": "low",
+     "aliases": [
+      "site-directed mutagenesis"
+     ]
+    },
+    {
+     "answer": "WES",
+     "tier": "low",
+     "aliases": [
+      "whole exome sequencing"
+     ]
+    },
+    {
+     "answer": "FPP",
+     "tier": "low",
+     "aliases": [
+      "fast parallel proteolysis"
+     ]
+    },
+    {
+     "answer": "CID",
+     "tier": "low",
+     "aliases": [
+      "collision-induced dissociation"
+     ]
+    },
+    {
+     "answer": "ETD",
+     "tier": "low",
+     "aliases": [
+      "electron transfer dissociation"
+     ]
+    },
+    {
+     "answer": "HCD",
+     "tier": "low",
+     "aliases": [
+      "higher-energy collisional dissociation"
+     ]
+    },
+    {
+     "answer": "MRM",
+     "tier": "low",
+     "aliases": [
+      "multiple reaction monitoring",
+      "SRM",
+      "selected reaction monitoring"
+     ]
+    },
+    {
+     "answer": "DDA",
+     "tier": "low",
+     "aliases": [
+      "data-dependent acquisition"
+     ]
+    },
+    {
+     "answer": "DIA",
+     "tier": "low",
+     "aliases": [
+      "data-independent acquisition"
+     ]
+    },
+    {
+     "answer": "ESI",
+     "tier": "mid",
+     "aliases": [
+      "electrospray ionization"
+     ]
+    },
+    {
+     "answer": "TOF",
+     "tier": "mid",
+     "aliases": [
+      "time of flight"
+     ]
+    },
+    {
+     "answer": "ICP",
+     "tier": "low",
+     "aliases": [
+      "inductively coupled plasma"
+     ]
+    },
+    {
+     "answer": "EDX",
+     "tier": "low",
+     "aliases": [
+      "EDS",
+      "energy-dispersive X-ray spectroscopy"
+     ]
+    },
+    {
+     "answer": "XRF",
+     "tier": "low",
+     "aliases": [
+      "X-ray fluorescence"
+     ]
+    },
+    {
+     "answer": "CVD",
+     "tier": "low",
+     "aliases": [
+      "chemical vapor deposition"
+     ]
+    },
+    {
+     "answer": "ALD",
+     "tier": "low",
+     "aliases": [
+      "atomic layer deposition"
+     ]
+    },
+    {
+     "answer": "TMS",
+     "tier": "low",
+     "aliases": [
+      "transcranial magnetic stimulation"
+     ]
+    },
+    {
+     "answer": "CBT",
+     "tier": "low",
+     "aliases": [
+      "cognitive behavioral therapy"
+     ]
+    },
+    {
+     "answer": "MAS",
+     "tier": "low",
+     "aliases": [
+      "magic angle spinning"
+     ]
+    },
+    {
+     "answer": "CZE",
+     "tier": "low",
+     "aliases": [
+      "capillary zone electrophoresis"
+     ]
+    },
+    {
+     "answer": "SPT",
+     "tier": "low",
+     "aliases": [
+      "single-particle tracking"
+     ]
     }
-   ],
-   "reject": [
-    "PCR"
    ]
   },
   {
    "id": "structural-methods-02",
-   "text": "Name a word or abbreviation chemists use for the splitting pattern of an NMR peak",
-   "difficulty": "easy",
+   "text": "Name a word for how an NMR peak is split",
+   "difficulty": "medium",
    "family": "nmr-peaks",
    "note": "A proton with n equivalent neighbors splits into n+1 lines, and their heights follow a row of Pascal's triangle.",
    "sources": [
@@ -545,7 +936,10 @@
     },
     {
      "answer": "Quartet of triplets",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "qt"
+     ]
     },
     {
      "answer": "Doublet of doublet of triplets",
@@ -579,7 +973,7 @@
     },
     {
      "answer": "AA'BB' pattern",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AABB",
       "AA'BB' system",
@@ -587,22 +981,24 @@
      ]
     },
     {
-     "answer": "Doublet of doublet of doublet of doublets",
+     "answer": "Doublet of doublets of doublets of doublets",
      "tier": "off",
      "aliases": [
-      "dddd"
+      "dddd",
+      "Doublet of doublet of doublet of doublets",
+      "double double double doublet"
      ]
     },
     {
      "answer": "Doublet of multiplets",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dm"
      ]
     },
     {
      "answer": "ABX pattern",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ABX",
       "ABX system"
@@ -610,23 +1006,23 @@
     },
     {
      "answer": "Doublet of triplet of doublets",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dtd"
      ]
     },
     {
      "answer": "Decet",
-     "tier": "off"
+     "tier": "low"
     }
    ]
   },
   {
    "id": "structural-methods-03",
-   "text": "Name a solvent, gas or other impurity listed in the Fulmer (2010) tables of common contaminants in NMR spectra",
-   "difficulty": "easy",
+   "text": "Name an impurity or solvent you might see in an NMR spectrum",
+   "difficulty": "medium",
    "family": "nmr-impurities",
-   "note": "The 2010 paper grew out of a 1997 table, whose authors Gottlieb and Nudelman also signed the update.",
+   "note": "The chart taped up in many synthesis labs is from a 2010 paper. It grew out of a 1997 table, and two of the authors, Gottlieb and Nudelman, worked on both.",
    "sources": [
     "Fulmer et al. 2010, NMR Chemical Shifts of Trace Impurities, supporting information Tables S1 to S26, https://www.stoltz2.caltech.edu/publications/103-s-2010.pdf"
    ],
@@ -636,16 +1032,22 @@
      "tier": "well",
      "aliases": [
       "H2O",
-      "HDO"
+      "HDO",
+      "D2O",
+      "water peak",
+      "H2O peak"
      ]
     },
     {
      "answer": "Acetone",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "acetone-d6"
+     ]
     },
     {
      "answer": "Dichloromethane",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "DCM",
       "methylene chloride",
@@ -654,9 +1056,14 @@
     },
     {
      "answer": "Chloroform",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "CHCl3"
+      "CHCl3",
+      "CDCl3",
+      "chloroform-d",
+      "deuterochloroform",
+      "CHCl3 peak",
+      "CDCl3 residual"
      ]
     },
     {
@@ -672,7 +1079,10 @@
      "tier": "high",
      "aliases": [
       "MeOH",
-      "methyl alcohol"
+      "methyl alcohol",
+      "MeOH-d4",
+      "CD3OD",
+      "CD3OH"
      ]
     },
     {
@@ -680,7 +1090,10 @@
      "tier": "high",
      "aliases": [
       "dimethyl sulfoxide",
-      "dimethyl sulphoxide"
+      "dimethyl sulphoxide",
+      "DMSO-d6",
+      "DMSO-d5",
+      "DMSO-d6 residual"
      ]
     },
     {
@@ -708,7 +1121,11 @@
       "H grease",
       "hydrocarbon grease",
       "Apiezon grease",
-      "Apiezon"
+      "Apiezon",
+      "stopcock grease",
+      "grease peak",
+      "paraffin",
+      "hydrocarbons"
      ]
     },
     {
@@ -757,7 +1174,12 @@
     },
     {
      "answer": "Benzene",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "benzene-d6",
+      "C6D6",
+      "C6D5H"
+     ]
     },
     {
      "answer": "2-Propanol",
@@ -792,7 +1214,7 @@
     },
     {
      "answer": "BHT",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "butylated hydroxytoluene"
      ]
@@ -997,37 +1419,192 @@
     },
     {
      "answer": "Hexamethyldisiloxane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HMDSO"
      ]
     },
     {
      "answer": "Hexamethylbenzene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Allyl acetate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Diallyl carbonate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dimethyl malonate",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Heptane",
+     "tier": "mid",
+     "aliases": [
+      "n-heptane",
+      "heptanes"
+     ]
+    },
+    {
+     "answer": "Butanol",
+     "tier": "low",
+     "aliases": [
+      "n-butanol",
+      "1-butanol",
+      "butyl alcohol"
+     ]
+    },
+    {
+     "answer": "Tetramethylsilane",
+     "tier": "mid",
+     "aliases": [
+      "TMS",
+      "SiMe4"
+     ]
+    },
+    {
+     "answer": "Trifluoroacetic acid",
+     "tier": "mid",
+     "aliases": [
+      "TFA",
+      "trifluoroacetate"
+     ]
+    },
+    {
+     "answer": "Petroleum ether",
+     "tier": "low",
+     "aliases": [
+      "pet ether",
+      "petrol ether",
+      "light petroleum"
+     ]
+    },
+    {
+     "answer": "Phthalate",
+     "tier": "low",
+     "aliases": [
+      "phthalates",
+      "plasticizer",
+      "plasticiser",
+      "dibutyl phthalate",
+      "DEHP",
+      "dioctyl phthalate",
+      "DBP"
+     ]
+    },
+    {
+     "answer": "Formic acid",
+     "tier": "low",
+     "aliases": [
+      "HCOOH",
+      "FA",
+      "methanoic acid"
+     ]
+    },
+    {
+     "answer": "DIPEA",
+     "tier": "low",
+     "aliases": [
+      "Hunig base",
+      "Hünig's base",
+      "diisopropylethylamine",
+      "N,N-diisopropylethylamine",
+      "Huenig base"
+     ]
+    },
+    {
+     "answer": "NMP",
+     "tier": "low",
+     "aliases": [
+      "N-methylpyrrolidone",
+      "N-methyl-2-pyrrolidone",
+      "methylpyrrolidone"
+     ]
+    },
+    {
+     "answer": "MTBE",
+     "tier": "mid",
+     "aliases": [
+      "methyl tert-butyl ether",
+      "tert-butyl methyl ether",
+      "t-butyl methyl ether",
+      "tBuOMe"
+     ]
+    },
+    {
+     "answer": "Polyethylene glycol",
+     "tier": "low",
+     "aliases": [
+      "PEG",
+      "polyethylene oxide",
+      "PEO"
+     ]
+    },
+    {
+     "answer": "Glycerol",
+     "tier": "low",
+     "aliases": [
+      "glycerin",
+      "glycerine"
+     ]
+    },
+    {
+     "answer": "Trifluoroethanol",
+     "tier": "low",
+     "aliases": [
+      "TFE",
+      "2,2,2-trifluoroethanol"
+     ]
+    },
+    {
+     "answer": "HFIP",
+     "tier": "low",
+     "aliases": [
+      "hexafluoroisopropanol",
+      "hexafluoro-2-propanol"
+     ]
+    },
+    {
+     "answer": "DSS",
+     "tier": "low",
+     "aliases": [
+      "sodium trimethylsilylpropanesulfonate"
+     ]
+    },
+    {
+     "answer": "TSP",
+     "tier": "low",
+     "aliases": [
+      "trimethylsilylpropionate",
+      "TMSP"
+     ]
+    },
+    {
+     "answer": "Formaldehyde",
+     "tier": "low",
+     "aliases": [
+      "methanal",
+      "formalin"
+     ]
+    },
+    {
+     "answer": "Acetaldehyde",
+     "tier": "low",
+     "aliases": [
+      "ethanal"
+     ]
     }
    ],
    "reject": [
-    "Butanol",
-    "Heptane",
     "Butane"
    ]
   },
   {
    "id": "structural-methods-04",
-   "text": "Name something you should keep away from a strong NMR magnet",
+   "text": "Name something you should keep away from an NMR magnet",
    "difficulty": "easy",
    "family": "nmr-magnet-safety",
    "note": "A superconducting NMR magnet has no off switch: its field stays on overnight, over holidays and through a power cut.",
@@ -1091,18 +1668,19 @@
       "debit card",
       "card",
       "credit cards",
-      "metrocard",
-      "metro card",
       "magnetic stripe card",
       "hotel key card",
       "key card",
       "bank cards",
       "debit cards",
       "cards",
-      "metrocards",
-      "metro cards",
       "magnetic stripe cards",
-      "hotel key cards"
+      "hotel key cards",
+      "hotel key",
+      "magnetic stripe",
+      "magnet strip",
+      "magstripe",
+      "key fob"
      ]
     },
     {
@@ -1117,7 +1695,9 @@
       "wristwatches",
       "mechanical watches",
       "smartwatches",
-      "apple watches"
+      "apple watches",
+      "fitbit",
+      "fitness tracker"
      ]
     },
     {
@@ -1385,7 +1965,8 @@
       "tools",
       "tool",
       "Toolboxes",
-      "tool boxes"
+      "tool boxes",
+      "tools metal"
      ]
     },
     {
@@ -1741,7 +2322,7 @@
     },
     {
      "answer": "Ring stand",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "retort stand",
       "clamp stand",
@@ -1754,7 +2335,7 @@
     },
     {
      "answer": "Forklift",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pallet jack",
       "Forklifts",
@@ -1763,11 +2344,11 @@
     },
     {
      "answer": "Compass",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nerve stimulator",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neurostimulator",
       "deep brain stimulator",
@@ -1780,7 +2361,7 @@
     },
     {
      "answer": "Magnetic nanoparticles",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "iron filings",
       "magnetic beads",
@@ -1791,7 +2372,7 @@
     },
     {
      "answer": "Flashlight",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "torch",
       "battery",
@@ -1802,7 +2383,7 @@
     },
     {
      "answer": "Mop bucket",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bucket",
       "metal bucket",
@@ -1812,7 +2393,7 @@
      ]
     },
     {
-     "answer": "Loose metal objects",
+     "answer": "Metal",
      "tier": "well",
      "aliases": [
       "metal",
@@ -1826,7 +2407,11 @@
       "magnetic objects",
       "metal objects",
       "magnetic metals",
-      "ferrous metals"
+      "ferrous metals",
+      "Loose metal objects",
+      "loose metal",
+      "ferromagnetic",
+      "stainless steel"
      ]
     },
     {
@@ -1870,12 +2455,40 @@
      "aliases": [
       "Umbrellas"
      ]
+    },
+    {
+     "answer": "Speaker",
+     "tier": "low",
+     "aliases": [
+      "speakers",
+      "loudspeaker",
+      "bluetooth speaker"
+     ]
+    },
+    {
+     "answer": "Cane",
+     "tier": "low",
+     "aliases": [
+      "metal cane",
+      "walking stick",
+      "crutches",
+      "crutch"
+     ]
+    },
+    {
+     "answer": "MetroCard",
+     "tier": "off",
+     "aliases": [
+      "metro cards",
+      "subway card",
+      "subway pass"
+     ]
     }
    ]
   },
   {
    "id": "structural-methods-05",
-   "text": "Name a kind of wave, radiation or particle that scientists aim at molecules to learn their structure or motion",
+   "text": "Name something scientists shoot at molecules to learn their structure",
    "difficulty": "easy",
    "family": "probes-of-matter",
    "note": "X-rays suit crystallography because a wavelength near 1 angstrom is about the distance between bonded atoms.",
@@ -1892,12 +2505,14 @@
       "xray",
       "xrays",
       "hard x-rays",
-      "soft x-rays"
+      "soft x-rays",
+      "X-ray beam",
+      "Cu K-alpha"
      ]
     },
     {
      "answer": "Electrons",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "electron",
       "electron beam",
@@ -1934,7 +2549,9 @@
       "photons",
       "green light",
       "blue light",
-      "optical light"
+      "optical light",
+      "light beam",
+      "beam of light"
      ]
     },
     {
@@ -1946,7 +2563,8 @@
       "infrared radiation",
       "near infrared",
       "NIR",
-      "mid-infrared"
+      "mid-infrared",
+      "IR light"
      ]
     },
     {
@@ -1963,7 +2581,7 @@
     },
     {
      "answer": "Microwaves",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "microwave",
       "microwave radiation"
@@ -2022,7 +2640,8 @@
      "answer": "Synchrotron light",
      "tier": "low",
      "aliases": [
-      "synchrotron radiation"
+      "synchrotron radiation",
+      "synchrotron"
      ]
     },
     {
@@ -2037,26 +2656,78 @@
     },
     {
      "answer": "Muons",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "muon"
      ]
     },
     {
      "answer": "Positrons",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "positron"
      ]
     },
     {
      "answer": "Helium atoms",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "helium atom",
       "helium beam",
       "atom beam",
-      "helium"
+      "helium",
+      "atoms",
+      "atom",
+      "helium beams"
+     ]
+    },
+    {
+     "answer": "Electromagnetic radiation",
+     "tier": "low",
+     "aliases": [
+      "EM waves",
+      "EM radiation",
+      "electromagnetic waves",
+      "radiation",
+      "electromagnetic wave"
+     ]
+    },
+    {
+     "answer": "X-ray laser",
+     "tier": "low",
+     "aliases": [
+      "XFEL",
+      "free electron laser",
+      "FEL",
+      "X-ray free electron laser",
+      "XFEL pulse"
+     ]
+    },
+    {
+     "answer": "Protons",
+     "tier": "low",
+     "aliases": [
+      "proton",
+      "proton beam",
+      "protons beam"
+     ]
+    },
+    {
+     "answer": "Ions",
+     "tier": "low",
+     "aliases": [
+      "ion beam",
+      "ion beams",
+      "ion"
+     ]
+    },
+    {
+     "answer": "Alpha particles",
+     "tier": "low",
+     "aliases": [
+      "alpha particle",
+      "helium nuclei",
+      "alpha rays"
      ]
     }
    ]
@@ -2768,8 +3439,8 @@
   },
   {
    "id": "structural-methods-08",
-   "text": "Name a country or region that had a working synchrotron light source in 2025",
-   "difficulty": "easy",
+   "text": "Name a country that has a synchrotron",
+   "difficulty": "medium",
    "family": "light-sources",
    "note": "SESAME, the Middle East's synchrotron, counts Iran, Israel, Pakistan, the Palestinian Authority and Cyprus among its members.",
    "sources": [
@@ -2802,7 +3473,10 @@
     },
     {
      "answer": "Germany",
-     "tier": "high"
+     "tier": "well",
+     "aliases": [
+      "Deutschland"
+     ]
     },
     {
      "answer": "France",
@@ -2810,7 +3484,7 @@
     },
     {
      "answer": "Japan",
-     "tier": "high"
+     "tier": "well"
     },
     {
      "answer": "China",
@@ -2870,7 +3544,9 @@
      "answer": "Taiwan",
      "tier": "low",
      "aliases": [
-      "Chinese Taipei"
+      "Chinese Taipei",
+      "Republic of China",
+      "Taiwan ROC"
      ]
     },
     {
@@ -2883,19 +3559,20 @@
     },
     {
      "answer": "Thailand",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Poland",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Singapore",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Austria",
+     "tier": "low"
     }
-   ],
-   "reject": [
-    "Austria"
    ]
   },
   {
@@ -3132,7 +3809,7 @@
   },
   {
    "id": "structural-methods-10",
-   "text": "Name an NMR experiment known by an acronym (plain 1D proton and carbon do not count)",
+   "text": "Name an NMR experiment known by an acronym",
    "difficulty": "medium",
    "family": "nmr-experiments",
    "note": "Jean Jeener first proposed two-dimensional NMR at a 1971 summer school, and his idea grew into COSY.",
@@ -3149,7 +3826,10 @@
      "aliases": [
       "correlation spectroscopy",
       "gCOSY",
-      "H-H COSY"
+      "H-H COSY",
+      "1H-1H COSY",
+      "H1-H1 COSY",
+      "proton COSY"
      ]
     },
     {
@@ -3224,7 +3904,8 @@
       "transverse relaxation optimized spectroscopy",
       "TROSY-HSQC",
       "methyl TROSY",
-      "methyl-TROSY"
+      "methyl-TROSY",
+      "BEST-TROSY"
      ]
     },
     {
@@ -3236,7 +3917,7 @@
     },
     {
      "answer": "INEPT",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "insensitive nuclei enhanced by polarization transfer"
      ]
@@ -3246,7 +3927,8 @@
      "tier": "mid",
      "aliases": [
       "STD NMR",
-      "saturation transfer difference"
+      "saturation transfer difference",
+      "saturation transfer difference NMR"
      ]
     },
     {
@@ -3377,14 +4059,16 @@
      "answer": "HBHA(CO)NH",
      "tier": "low",
      "aliases": [
-      "HBHACONH"
+      "HBHACONH",
+      "HBHA"
      ]
     },
     {
      "answer": "CC(CO)NH",
      "tier": "low",
      "aliases": [
-      "CCCONH"
+      "CCCONH",
+      "CCONH"
      ]
     },
     {
@@ -3482,47 +4166,47 @@
     },
     {
      "answer": "DEST",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dark-state exchange saturation transfer"
      ]
     },
     {
      "answer": "PDSD",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "proton-driven spin diffusion"
      ]
     },
     {
      "answer": "DARR",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "REDOR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rotational echo double resonance"
      ]
     },
     {
      "answer": "NCACX",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NCOCX"
      ]
     },
     {
      "answer": "H2BC",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ADEQUATE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "JRES",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "J-resolved",
       "HOMO2DJ",
@@ -3531,22 +4215,22 @@
     },
     {
      "answer": "PSYCHE",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pure shift"
      ]
     },
     {
      "answer": "CRINEPT",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MQMAS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CIDNP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "photo-CIDNP"
      ]
@@ -3564,6 +4248,24 @@
      "tier": "low",
      "aliases": [
       "quantitative NMR"
+     ]
+    },
+    {
+     "answer": "COLOC",
+     "tier": "low",
+     "aliases": [
+      "correlation spectroscopy via long-range coupling"
+     ]
+    },
+    {
+     "answer": "HNHB",
+     "tier": "low"
+    },
+    {
+     "answer": "CT-HSQC",
+     "tier": "low",
+     "aliases": [
+      "constant time HSQC"
      ]
     }
    ]
@@ -4440,7 +5142,7 @@
   },
   {
    "id": "structural-methods-14",
-   "text": "Name a number, symbol or label reported in a crystal structure's 'Table 1' of data collection and refinement",
+   "text": "Name a number you would report for a crystal structure",
    "difficulty": "medium",
    "family": "crystal-statistics",
    "note": "CC1/2, introduced by Karplus and Diederichs in 2012, rescued weak high-resolution data that R-merge had told people to discard.",
@@ -4455,7 +5157,11 @@
      "aliases": [
       "resolution range",
       "high resolution limit",
-      "angstroms"
+      "angstroms",
+      "Å",
+      "angstrom",
+      "dmin",
+      "high resolution cutoff"
      ]
     },
     {
@@ -4469,7 +5175,7 @@
     },
     {
      "answer": "R-work",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Rwork",
       "R-factor",
@@ -4497,7 +5203,9 @@
       "unit cell parameters",
       "a, b, c",
       "cell parameters",
-      "unit cell lengths"
+      "unit cell lengths",
+      "a b c",
+      "cell lengths"
      ]
     },
     {
@@ -4531,7 +5239,11 @@
       "Ramachandran favoured",
       "Ramachandran allowed",
       "Ramachandran plot",
-      "outliers"
+      "outliers",
+      "percent favored",
+      "percent favoured",
+      "% favored",
+      "Ramachandran favored percent"
      ]
     },
     {
@@ -4570,7 +5282,9 @@
      "answer": "Wavelength",
      "tier": "mid",
      "aliases": [
-      "X-ray wavelength"
+      "X-ray wavelength",
+      "wavelength of source",
+      "source wavelength"
      ]
     },
     {
@@ -4673,7 +5387,9 @@
      "tier": "low",
      "aliases": [
       "alpha, beta, gamma",
-      "cell angles"
+      "cell angles",
+      "angles",
+      "cell angle"
      ]
     },
     {
@@ -4711,25 +5427,28 @@
     },
     {
      "answer": "MolProbity score",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "MolProbity"
+     ]
     },
     {
      "answer": "Mosaicity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mosaic spread"
      ]
     },
     {
      "answer": "CC*",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CC star"
      ]
     },
     {
      "answer": "Figure of merit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FOM",
       "phasing power"
@@ -4737,17 +5456,22 @@
     },
     {
      "answer": "Molecules per asymmetric unit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "copies per asymmetric unit",
       "chains per asymmetric unit",
       "Z prime",
-      "monomers per asymmetric unit"
+      "monomers per asymmetric unit",
+      "number of molecules",
+      "asymmetric unit",
+      "molecules in asymmetric unit",
+      "copies in ASU",
+      "ASU contents"
      ]
     },
     {
      "answer": "C-beta outliers",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C-beta deviations",
       "Cbeta deviations"
@@ -4755,28 +5479,31 @@
     },
     {
      "answer": "TLS groups",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TLS"
      ]
     },
     {
      "answer": "Data collection temperature",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "temperature"
      ]
     },
     {
      "answer": "Detector",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Solvent content",
      "tier": "low",
      "aliases": [
       "Matthews coefficient",
-      "percent solvent"
+      "percent solvent",
+      "Vm",
+      "Matthews",
+      "matthews volume"
      ]
     },
     {
@@ -4803,12 +5530,74 @@
       "twinning",
       "twin law"
      ]
+    },
+    {
+     "answer": "Occupancy",
+     "tier": "low",
+     "aliases": [
+      "occupancies",
+      "ligand occupancy",
+      "atomic occupancy"
+     ]
+    },
+    {
+     "answer": "Real-space correlation coefficient",
+     "tier": "low",
+     "aliases": [
+      "RSCC",
+      "real space correlation",
+      "RSR"
+     ]
+    },
+    {
+     "answer": "LLG",
+     "tier": "low",
+     "aliases": [
+      "log-likelihood gain",
+      "TFZ",
+      "TFZ score",
+      "molecular replacement score"
+     ]
+    },
+    {
+     "answer": "Detector distance",
+     "tier": "low",
+     "aliases": [
+      "crystal-to-detector distance"
+     ]
+    },
+    {
+     "answer": "Anomalous signal",
+     "tier": "low",
+     "aliases": [
+      "anomalous correlation",
+      "anomalous",
+      "DelAnom",
+      "anomalous difference"
+     ]
+    },
+    {
+     "answer": "Map-model correlation",
+     "tier": "low",
+     "aliases": [
+      "map-model CC",
+      "model-map correlation"
+     ]
+    },
+    {
+     "answer": "Crystallization pH",
+     "tier": "low",
+     "aliases": [
+      "pH",
+      "crystallisation pH",
+      "crystal pH"
+     ]
     }
    ]
   },
   {
    "id": "structural-methods-15",
-   "text": "Name a step of single-particle cryo-EM, from purified protein to finished model",
+   "text": "Name a step in solving a cryo-EM structure",
    "difficulty": "medium",
    "family": "cryoem-workflow",
    "note": "Vitrification beats ice by speed: water must cool on the order of 100,000 degrees per second so crystals have no time to form.",
@@ -4834,7 +5623,11 @@
       "cryo-cooling",
       "freezing sample",
       "freeze",
-      "freeze the sample"
+      "freeze the sample",
+      "Vitrobot",
+      "liquid ethane",
+      "ethane",
+      "cooling in ethane"
      ]
     },
     {
@@ -4847,7 +5640,12 @@
       "template picking",
       "blob picking",
       "automated particle picking",
-      "particle selection"
+      "particle selection",
+      "manual picking",
+      "manual particle picking",
+      "picking by hand",
+      "Topaz",
+      "topaz picking"
      ]
     },
     {
@@ -4858,7 +5656,9 @@
       "2D classes",
       "2D class averages",
       "class averaging",
-      "2D averaging"
+      "2D averaging",
+      "class averages",
+      "2D class average"
      ]
     },
     {
@@ -4885,7 +5685,13 @@
       "applying sample to the grid",
       "sample application",
       "making grids",
-      "sample prep"
+      "sample prep",
+      "applying sample",
+      "pipetting",
+      "applying sample to grid",
+      "pipetting sample",
+      "grids",
+      "grid"
      ]
     },
     {
@@ -4907,7 +5713,9 @@
       "ab initio",
       "ab initio model",
       "initial model",
-      "initial model generation"
+      "initial model generation",
+      "initial reference",
+      "initial volume"
      ]
     },
     {
@@ -4921,7 +5729,10 @@
       "docking a model",
       "fitting",
       "model docking",
-      "solve structure"
+      "solve structure",
+      "docking",
+      "atomic model",
+      "Coot"
      ]
     },
     {
@@ -4945,7 +5756,9 @@
       "contrast transfer function correction",
       "CTF fitting",
       "contrast transfer function estimation",
-      "patch CTF"
+      "patch CTF",
+      "CTF refinement",
+      "per-particle CTF refinement"
      ]
     },
     {
@@ -4974,7 +5787,7 @@
     },
     {
      "answer": "Glow discharge",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "glow discharging",
       "plasma cleaning",
@@ -5003,7 +5816,12 @@
       "buffer exchange",
       "concentration",
       "concentrate protein",
-      "centrifugation"
+      "centrifugation",
+      "gel filtration",
+      "concentrating",
+      "expression and purification",
+      "purify",
+      "purified"
      ]
     },
     {
@@ -5062,7 +5880,10 @@
       "Fourier shell correlation",
       "gold-standard FSC",
       "gold standard FSC",
-      "local resolution estimation"
+      "local resolution estimation",
+      "local resolution",
+      "resolution",
+      "map resolution"
      ]
     },
     {
@@ -5090,12 +5911,15 @@
       "PDB deposition",
       "deposit the map",
       "EMDB deposition",
-      "depositing"
+      "depositing",
+      "deposit",
+      "deposit model",
+      "PDB EMDB deposition"
      ]
     },
     {
      "answer": "Grid clipping",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clipping",
       "clipping the grids",
@@ -5104,7 +5928,7 @@
     },
     {
      "answer": "Masking",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mask creation",
       "mask"
@@ -5112,7 +5936,7 @@
     },
     {
      "answer": "Microscope alignment",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "beam alignment",
       "aligning the microscope",
@@ -5122,18 +5946,18 @@
     },
     {
      "answer": "Symmetry expansion",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Signal subtraction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "particle subtraction"
      ]
     },
     {
      "answer": "Focused classification",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "focused refinement",
       "masked classification"
@@ -5141,7 +5965,7 @@
     },
     {
      "answer": "Duplicate removal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "remove duplicates"
      ]
@@ -5170,7 +5994,9 @@
      "tier": "low",
      "aliases": [
       "data processing",
-      "processing"
+      "processing",
+      "preprocessing",
+      "processing pipeline"
      ]
     },
     {
@@ -5180,12 +6006,57 @@
       "map denoising",
       "micrograph denoising"
      ]
+    },
+    {
+     "answer": "Gain correction",
+     "tier": "low",
+     "aliases": [
+      "gain reference",
+      "gain normalization"
+     ]
+    },
+    {
+     "answer": "Dose weighting",
+     "tier": "low",
+     "aliases": [
+      "exposure weighting",
+      "radiation damage weighting"
+     ]
+    },
+    {
+     "answer": "Binning",
+     "tier": "low",
+     "aliases": [
+      "downsampling",
+      "downsample",
+      "Fourier cropping",
+      "binning micrographs"
+     ]
+    },
+    {
+     "answer": "Low-pass filtering",
+     "tier": "low",
+     "aliases": [
+      "low pass filter"
+     ]
+    },
+    {
+     "answer": "Particle cleaning",
+     "tier": "low",
+     "aliases": [
+      "clean up",
+      "cleaning",
+      "junk removal",
+      "particle curation",
+      "clean particles",
+      "cleaning particles"
+     ]
     }
    ]
   },
   {
    "id": "structural-methods-16",
-   "text": "Name a part of a transmission electron microscope, from the electron source to the camera",
+   "text": "Name a part of an electron microscope",
    "difficulty": "medium",
    "family": "em-hardware",
    "note": "At 300 kV an electron's wavelength is about 0.02 angstrom, so lenses and beam damage limit the picture, not wavelength.",
@@ -5205,7 +6076,10 @@
       "gun",
       "cold FEG",
       "cold field emission gun",
-      "emitter"
+      "emitter",
+      "source",
+      "electron emitter",
+      "electron beam source"
      ]
     },
     {
@@ -5231,7 +6105,10 @@
     },
     {
      "answer": "Objective lens",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "objective"
+     ]
     },
     {
      "answer": "Condenser lens",
@@ -5240,7 +6117,8 @@
       "condenser",
       "condensor lens",
       "C2 lens",
-      "C1 lens"
+      "C1 lens",
+      "condensor"
      ]
     },
     {
@@ -5253,7 +6131,9 @@
       "turbo pump",
       "turbomolecular pump",
       "diffusion pump",
-      "vacuum chamber"
+      "vacuum chamber",
+      "pump",
+      "vacuum pumps"
      ]
     },
     {
@@ -5269,7 +6149,9 @@
       "lens coil",
       "electromagnetic coil",
       "magnet",
-      "electromagnets"
+      "electromagnets",
+      "lens system",
+      "lenses system"
      ]
     },
     {
@@ -5279,7 +6161,10 @@
       "specimen holder",
       "holder",
       "cryo holder",
-      "side-entry holder"
+      "side-entry holder",
+      "specimen",
+      "specimen rod",
+      "sample rod"
      ]
     },
     {
@@ -5291,7 +6176,9 @@
       "goniometer",
       "compustage",
       "cryostage",
-      "cryo stage"
+      "cryo stage",
+      "tilt stage",
+      "goniometer stage"
      ]
     },
     {
@@ -5388,7 +6275,8 @@
      "tier": "low",
      "aliases": [
       "Volta phase plate",
-      "laser phase plate"
+      "laser phase plate",
+      "Volta"
      ]
     },
     {
@@ -5427,7 +6315,8 @@
       "beam deflectors",
       "scan coils",
       "deflection coils",
-      "beam tilt coils"
+      "beam tilt coils",
+      "deflector"
      ]
     },
     {
@@ -5437,7 +6326,9 @@
       "spherical aberration corrector",
       "aberration corrector",
       "image corrector",
-      "probe corrector"
+      "probe corrector",
+      "corrector",
+      "aberration correction"
      ]
     },
     {
@@ -5453,7 +6344,12 @@
      "tier": "low",
      "aliases": [
       "dewar",
-      "liquid nitrogen dewar"
+      "liquid nitrogen dewar",
+      "LN2",
+      "liquid nitrogen",
+      "nitrogen",
+      "nitrogen tank",
+      "LN2 dewar"
      ]
     },
     {
@@ -5470,12 +6366,15 @@
       "high voltage supply",
       "high voltage tank",
       "power supply",
-      "high-voltage generator"
+      "high-voltage generator",
+      "high voltage",
+      "HT",
+      "HV tank"
      ]
     },
     {
      "answer": "Wehnelt cylinder",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Wehnelt",
       "Wehnelt cap",
@@ -5484,18 +6383,18 @@
     },
     {
      "answer": "Monochromator",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pole piece",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pole pieces"
      ]
     },
     {
      "answer": "Selected area aperture",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SA aperture",
       "selected area diffraction aperture"
@@ -5503,7 +6402,7 @@
     },
     {
      "answer": "Faraday cup",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "faraday cage"
      ]
@@ -5518,7 +6417,7 @@
     },
     {
      "answer": "Biprism",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "electron biprism"
      ]
@@ -5551,17 +6450,59 @@
     },
     {
      "answer": "Beam blanker",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "shutter",
       "blanker"
+     ]
+    },
+    {
+     "answer": "Chiller",
+     "tier": "low",
+     "aliases": [
+      "water cooling",
+      "cooling",
+      "water chiller",
+      "cooling system",
+      "water cooler"
+     ]
+    },
+    {
+     "answer": "STEM detector",
+     "tier": "low",
+     "aliases": [
+      "HAADF",
+      "HAADF detector",
+      "BF detector",
+      "ADF detector",
+      "bright field detector",
+      "dark field detector"
+     ]
+    },
+    {
+     "answer": "EDS detector",
+     "tier": "low",
+     "aliases": [
+      "X-ray detector",
+      "EDX",
+      "EDS",
+      "EDX detector",
+      "detector EDX"
+     ]
+    },
+    {
+     "answer": "EELS spectrometer",
+     "tier": "low",
+     "aliases": [
+      "EELS",
+      "electron energy loss spectrometer"
      ]
     }
    ]
   },
   {
    "id": "structural-methods-17",
-   "text": "Name a method that can watch, pull on or measure single biomolecules one at a time",
+   "text": "Name a way to study one molecule at a time",
    "difficulty": "medium",
    "family": "single-molecule-methods",
    "note": "Biology's first single-molecule recordings came in 1976, when Neher and Sakmann heard individual ion channels open and close.",
@@ -5641,7 +6582,8 @@
       "single molecule TIRF",
       "single molecule imaging",
       "single-molecule imaging",
-      "single-molecule fluorescence microscopy"
+      "single-molecule fluorescence microscopy",
+      "single molecule"
      ]
     },
     {
@@ -5652,7 +6594,13 @@
       "single-channel recording",
       "patch clamping",
       "single channel recording",
-      "electrophysiology"
+      "electrophysiology",
+      "single channel",
+      "lipid bilayer recording",
+      "planar lipid bilayer",
+      "bilayer recording",
+      "planar bilayer recording",
+      "ion channel recording"
      ]
     },
     {
@@ -5716,7 +6664,7 @@
     },
     {
      "answer": "DNA curtains",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "DNA curtain",
       "curtains"
@@ -5824,7 +6772,7 @@
     },
     {
      "answer": "ABEL trap",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anti-Brownian electrokinetic trap",
       "anti-Brownian trap"
@@ -5832,14 +6780,14 @@
     },
     {
      "answer": "Centrifuge force microscopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CFM"
      ]
     },
     {
      "answer": "Polarization microscopy of single molecules",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polTIRF",
       "fluorescence polarization microscopy"
@@ -5847,16 +6795,18 @@
     },
     {
      "answer": "Tip-enhanced Raman spectroscopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TERS",
       "SERS",
-      "surface-enhanced Raman"
+      "surface-enhanced Raman",
+      "single-molecule SERS",
+      "surface enhanced Raman spectroscopy"
      ]
     },
     {
      "answer": "Biomembrane force probe",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BFP",
       "glass microneedle",
@@ -5865,7 +6815,7 @@
     },
     {
      "answer": "Dark-field gold nanoparticle tracking",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dark-field microscopy",
       "gold nanoparticle tracking",
@@ -5874,7 +6824,7 @@
     },
     {
      "answer": "Whispering gallery mode sensor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "whispering gallery",
       "optical microcavity",
@@ -5903,7 +6853,7 @@
   },
   {
    "id": "structural-methods-18",
-   "text": "Name a motor protein, enzyme or molecular machine whose action has been followed one molecule at a time",
+   "text": "Name a protein that moves or works like a tiny machine",
    "difficulty": "medium",
    "family": "single-molecule-machines",
    "note": "Kinesin walks along a microtubule in 8-nanometer steps and spends one ATP on each.",
@@ -5937,7 +6887,8 @@
      "answer": "Dynein",
      "tier": "high",
      "aliases": [
-      "cytoplasmic dynein"
+      "cytoplasmic dynein",
+      "dynein-dynactin"
      ]
     },
     {
@@ -5979,7 +6930,12 @@
       "phi29 DNA polymerase",
       "DNA pol",
       "polymerase III",
-      "DNA polymerase III"
+      "DNA polymerase III",
+      "Pol III",
+      "pol delta",
+      "pol epsilon",
+      "polymerase delta",
+      "polymerase epsilon"
      ]
     },
     {
@@ -6033,11 +6989,14 @@
     },
     {
      "answer": "Bacterial flagellar motor",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "flagellar motor",
       "flagellum",
-      "flagella"
+      "flagella",
+      "bacterial flagellum",
+      "flagellar motors",
+      "bacterial flagella"
      ]
     },
     {
@@ -6060,7 +7019,9 @@
       "phage packaging motor",
       "phi29 motor",
       "portal motor",
-      "viral DNA packaging motor"
+      "viral DNA packaging motor",
+      "packaging motor",
+      "portal motor protein"
      ]
     },
     {
@@ -6068,7 +7029,9 @@
      "tier": "mid",
      "aliases": [
       "HIV reverse transcriptase",
-      "HIV-1 RT"
+      "HIV-1 RT",
+      "HIV RT",
+      "RT"
      ]
     },
     {
@@ -6089,7 +7052,9 @@
       "ClpX",
       "ClpX unfoldase",
       "ClpAP",
-      "unfoldase"
+      "unfoldase",
+      "ClpP",
+      "ClpX/ClpP"
      ]
     },
     {
@@ -6148,7 +7113,10 @@
       "chromatin remodeller",
       "ACF",
       "chromatin remodeling complex",
-      "SWI2/SNF2"
+      "SWI2/SNF2",
+      "nucleosome remodeler",
+      "nucleosome remodeller",
+      "chromatin remodelling"
      ]
     },
     {
@@ -6207,10 +7175,6 @@
      ]
     },
     {
-     "answer": "Cholesterol oxidase",
-     "tier": "low"
-    },
-    {
      "answer": "Adenylate kinase",
      "tier": "low"
     },
@@ -6218,7 +7182,9 @@
      "answer": "Argonaute",
      "tier": "low",
      "aliases": [
-      "Ago2"
+      "Ago2",
+      "RISC",
+      "RNA-induced silencing complex"
      ]
     },
     {
@@ -6230,7 +7196,7 @@
     },
     {
      "answer": "Site-specific recombinase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cre recombinase",
       "Cre",
@@ -6240,7 +7206,7 @@
     },
     {
      "answer": "V-ATPase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vacuolar ATPase",
       "V1-ATPase"
@@ -6248,11 +7214,11 @@
     },
     {
      "answer": "Dicer",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ribozyme",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hairpin ribozyme",
       "Tetrahymena ribozyme",
@@ -6261,7 +7227,7 @@
     },
     {
      "answer": "Cellulase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cel7A",
       "cellobiohydrolase"
@@ -6269,33 +7235,46 @@
     },
     {
      "answer": "Chitinase",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Beta-galactosidase",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Membrane transporter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "transporter",
       "LeuT",
       "GltPh",
-      "ABC transporter"
+      "ABC transporter",
+      "pump",
+      "pumps",
+      "ion pump",
+      "ion pumps",
+      "sodium potassium pump",
+      "Na/K ATPase",
+      "proton pump",
+      "proton pumps",
+      "bacteriorhodopsin",
+      "P-type ATPase",
+      "SERCA",
+      "calcium pump",
+      "transporters"
      ]
     },
     {
      "answer": "Smc5/6",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dynamin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MutS",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mismatch repair proteins"
      ]
@@ -6392,6 +7371,154 @@
      "aliases": [
       "SRP"
      ]
+    },
+    {
+     "answer": "Chaperone",
+     "tier": "mid",
+     "aliases": [
+      "chaperones",
+      "molecular chaperone"
+     ]
+    },
+    {
+     "answer": "Lon protease",
+     "tier": "low",
+     "aliases": [
+      "Lon",
+      "AAA+ protease",
+      "FtsH"
+     ]
+    },
+    {
+     "answer": "NSF",
+     "tier": "low",
+     "aliases": [
+      "N-ethylmaleimide-sensitive factor"
+     ]
+    },
+    {
+     "answer": "Complex I",
+     "tier": "low",
+     "aliases": [
+      "respiratory complex I",
+      "NADH dehydrogenase",
+      "NADH:ubiquinone oxidoreductase",
+      "respiratory chain complex",
+      "respiratory chain"
+     ]
+    },
+    {
+     "answer": "Type III secretion system",
+     "tier": "low",
+     "aliases": [
+      "T3SS",
+      "injectisome",
+      "molecular syringe",
+      "type 3 secretion system"
+     ]
+    },
+    {
+     "answer": "RNA exosome",
+     "tier": "low",
+     "aliases": [
+      "exosome",
+      "exosome complex"
+     ]
+    },
+    {
+     "answer": "Primase",
+     "tier": "low",
+     "aliases": [
+      "DnaG",
+      "DNA primase"
+     ]
+    },
+    {
+     "answer": "Arp2/3 complex",
+     "tier": "low",
+     "aliases": [
+      "Arp2/3"
+     ]
+    },
+    {
+     "answer": "Motor protein",
+     "tier": "high",
+     "aliases": [
+      "motor proteins",
+      "molecular motor",
+      "molecular machine",
+      "nanomachine",
+      "ATPase",
+      "AAA+ ATPase"
+     ]
+    },
+    {
+     "answer": "Actin",
+     "tier": "mid",
+     "aliases": [
+      "actin filament",
+      "F-actin",
+      "microfilament"
+     ]
+    },
+    {
+     "answer": "Tubulin",
+     "tier": "mid",
+     "aliases": [
+      "microtubule",
+      "microtubules"
+     ]
+    },
+    {
+     "answer": "Titin",
+     "tier": "low",
+     "aliases": [
+      "connectin"
+     ]
+    },
+    {
+     "answer": "Hemoglobin",
+     "tier": "low",
+     "aliases": [
+      "haemoglobin"
+     ]
+    },
+    {
+     "answer": "FtsZ",
+     "tier": "low"
+    },
+    {
+     "answer": "Photosystem II",
+     "tier": "low",
+     "aliases": [
+      "photosystem",
+      "PSII",
+      "photosystem I"
+     ]
+    },
+    {
+     "answer": "Cytochrome c oxidase",
+     "tier": "low",
+     "aliases": [
+      "complex IV"
+     ]
+    },
+    {
+     "answer": "Prestin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pilus motor",
+     "tier": "low",
+     "aliases": [
+      "pilus",
+      "type IV pilus",
+      "pili"
+     ]
+    },
+    {
+     "answer": "Formin",
+     "tier": "low"
     }
    ]
   },
@@ -7009,7 +8136,7 @@
   },
   {
    "id": "structural-methods-20",
-   "text": "Name a lab method used to measure how tightly a small molecule or partner binds a protein",
+   "text": "Name a way to measure how tightly something binds to a protein",
    "difficulty": "medium",
    "family": "biophysics-methods",
    "note": "One ITC run can give affinity, stoichiometry and enthalpy together, with nothing labeled and nothing tethered.",
@@ -7180,7 +8307,9 @@
      "aliases": [
       "native MS",
       "mass spectrometry",
-      "mass spec"
+      "mass spec",
+      "ESI-MS",
+      "native ESI-MS"
      ]
     },
     {
@@ -7190,7 +8319,11 @@
       "intrinsic fluorescence",
       "fluorescence quenching",
       "intrinsic tryptophan fluorescence",
-      "fluorescence titration"
+      "fluorescence titration",
+      "tryptophan fluorescence",
+      "Trp fluorescence",
+      "fluorescence",
+      "intrinsic fluorescence quenching"
      ]
     },
     {
@@ -7205,7 +8338,11 @@
       "IC50",
       "dose response",
       "dose-response curve",
-      "enzyme kinetics"
+      "enzyme kinetics",
+      "Ki",
+      "EC50",
+      "Ki measurement",
+      "kinetic inhibition assay"
      ]
     },
     {
@@ -7268,7 +8405,9 @@
       "absorbance titration",
       "UV-vis spectroscopy",
       "absorbance",
-      "UV-vis"
+      "UV-vis",
+      "UV titration",
+      "absorbance spectroscopy titration"
      ]
     },
     {
@@ -7289,7 +8428,8 @@
      "aliases": [
       "AS-MS",
       "ASMS",
-      "affinity selection"
+      "affinity selection",
+      "affinity selection MS"
      ]
     },
     {
@@ -7297,7 +8437,6 @@
      "tier": "low",
      "aliases": [
       "force spectroscopy",
-      "optical tweezers",
       "atomic force microscopy",
       "AFM"
      ]
@@ -7325,7 +8464,8 @@
       "pull-down",
       "affinity pulldown",
       "kinobeads",
-      "KINOMEscan"
+      "KINOMEscan",
+      "biotin pulldown"
      ]
     },
     {
@@ -7344,7 +8484,7 @@
     },
     {
      "answer": "Grating-coupled interferometry",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GCI",
       "Creoptix"
@@ -7352,21 +8492,21 @@
     },
     {
      "answer": "Quartz crystal microbalance",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "QCM"
      ]
     },
     {
      "answer": "Kinetic exclusion assay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KinExA"
      ]
     },
     {
      "answer": "Switchable biosurface assay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "switchSENSE",
       "heliX"
@@ -7374,7 +8514,7 @@
     },
     {
      "answer": "Fluorescence correlation spectroscopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FCS",
       "FCCS",
@@ -7383,21 +8523,23 @@
     },
     {
      "answer": "Back-scattering interferometry",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BSI"
      ]
     },
     {
      "answer": "Spectral shift",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Dianthus"
+      "Dianthus",
+      "TRIC",
+      "temperature-related intensity change"
      ]
     },
     {
      "answer": "Affinity capillary electrophoresis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ACE",
       "capillary electrophoresis"
@@ -7405,7 +8547,7 @@
     },
     {
      "answer": "Taylor dispersion analysis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FIDA",
       "flow-induced dispersion analysis"
@@ -7413,7 +8555,7 @@
     },
     {
      "answer": "Hydrogen-deuterium exchange",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HDX-MS",
       "HDX"
@@ -7438,6 +8580,25 @@
       "Hummel-Dreyer method",
       "SEC-MALS",
       "gel filtration"
+     ]
+    },
+    {
+     "answer": "Scatchard analysis",
+     "tier": "low",
+     "aliases": [
+      "Scatchard plot",
+      "Scatchard",
+      "Hill plot",
+      "saturation binding analysis"
+     ]
+    },
+    {
+     "answer": "Optical tweezers",
+     "tier": "off",
+     "aliases": [
+      "optical trap",
+      "laser tweezers",
+      "optical trapping"
      ]
     }
    ],

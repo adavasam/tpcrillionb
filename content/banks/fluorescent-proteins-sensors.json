@@ -3,8 +3,8 @@
  "prompts": [
   {
    "id": "fluorescent-proteins-sensors-01",
-   "text": "Name a fluorescent protein, published by the end of 2025, named after a fruit, spice, flower or other plant",
-   "difficulty": "easy",
+   "text": "Name a fluorescent protein named after a fruit or other plant",
+   "difficulty": "medium",
    "family": "fp-names",
    "note": "The 2004 fruit series was evolved from mRFP1, itself made from DsRed, a red protein found in a Discosoma coral.",
    "sources": [
@@ -27,7 +27,8 @@
       "LSSmCherry1",
       "LSSmCherry",
       "rsCherry",
-      "RDSmCherry1"
+      "RDSmCherry1",
+      "RFP"
      ]
     },
     {
@@ -36,7 +37,8 @@
      "aliases": [
       "tomato",
       "dTomato",
-      "tandem dimer tomato"
+      "tandem dimer tomato",
+      "Td tomato"
      ]
     },
     {
@@ -115,7 +117,7 @@
     },
     {
      "answer": "mWasabi",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "wasabi"
      ]
@@ -220,28 +222,28 @@
     },
     {
      "answer": "YuzuFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yuzu"
      ]
     },
     {
      "answer": "MintFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mint"
      ]
     },
     {
      "answer": "Azalea",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AzaleaB5"
      ]
     },
     {
      "answer": "mJuniper",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "juniper",
       "mJun"
@@ -249,14 +251,14 @@
     },
     {
      "answer": "Rosmarinus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rosemary"
      ]
     },
     {
      "answer": "Bluebonnet2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bluebonnet",
       "Bluebonnet"
@@ -264,7 +266,7 @@
     },
     {
      "answer": "Sumire",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "violet flower",
       "sumire violet"
@@ -272,9 +274,16 @@
     },
     {
      "answer": "SHardonnay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chardonnay"
+     ]
+    },
+    {
+     "answer": "StayRose",
+     "tier": "low",
+     "aliases": [
+      "Rose"
      ]
     }
    ],
@@ -293,7 +302,7 @@
   },
   {
    "id": "fluorescent-proteins-sensors-02",
-   "text": "Name a color word, plain or fancy, that appears in the name of a fluorescent protein published by the end of 2025",
+   "text": "Name a color in the name of a fluorescent protein",
    "difficulty": "easy",
    "family": "fp-colors",
    "note": "Color is set by the chromophore and its surroundings: mutating one or two amino acids can turn a green protein blue, cyan or yellow.",
@@ -325,7 +334,7 @@
     },
     {
      "answer": "Yellow",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "YFP",
       "ZsYellow",
@@ -334,7 +343,7 @@
     },
     {
      "answer": "Blue",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "BFP",
       "mTagBFP2",
@@ -387,7 +396,7 @@
     },
     {
      "answer": "Cerulean",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "mCerulean",
       "mCerulean3"
@@ -428,7 +437,8 @@
      "tier": "mid",
      "aliases": [
       "mGold",
-      "mGold2s"
+      "mGold2s",
+      "Golden"
      ]
     },
     {
@@ -561,14 +571,14 @@
     },
     {
      "answer": "Carmine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mCarmine"
      ]
     },
     {
      "answer": "Vermilion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mVermilion",
       "vermillion"
@@ -576,21 +586,21 @@
     },
     {
      "answer": "Chartreuse",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mChartreuse"
      ]
     },
     {
      "answer": "Rouge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mRouge"
      ]
     },
     {
      "answer": "Rojo",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mRojoA",
       "mRojoB"
@@ -598,14 +608,14 @@
     },
     {
      "answer": "Honeydew",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mHoneydew"
      ]
     },
     {
      "answer": "Kelly",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mKelly1",
       "mKelly2",
@@ -614,17 +624,35 @@
     },
     {
      "answer": "Rose",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "StayRose"
      ]
     },
     {
      "answer": "Garnet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mGarnet",
       "mGarnet2"
+     ]
+    },
+    {
+     "answer": "Far-red",
+     "tier": "low",
+     "aliases": [
+      "Far red",
+      "Farred"
+     ]
+    },
+    {
+     "answer": "Infrared",
+     "tier": "low",
+     "aliases": [
+      "Near-infrared",
+      "Near infrared",
+      "NIR",
+      "IR"
      ]
     }
    ],
@@ -638,7 +666,7 @@
   },
   {
    "id": "fluorescent-proteins-sensors-03",
-   "text": "Name a living thing that makes its own light: any animal, fungus or microbe, common or scientific name",
+   "text": "Name a living thing that glows in the dark",
    "difficulty": "easy",
    "family": "bioluminescent-life",
    "note": "In 17 years of deep-sea video off California, 76% of the individual animals seen in the water column belonged to light-making kinds.",
@@ -684,7 +712,9 @@
       "angler fish",
       "deep-sea anglerfish",
       "black seadevil",
-      "football fish"
+      "football fish",
+      "Deep sea anglerfish",
+      "Angler"
      ]
     },
     {
@@ -701,7 +731,9 @@
       "plankton",
       "algae",
       "Pyrodinium",
-      "phytoplankton"
+      "phytoplankton",
+      "Bioluminescent algae",
+      "Bioluminescent plankton"
      ]
     },
     {
@@ -733,7 +765,8 @@
       "ghost mushroom",
       "Neonothopanus",
       "Neonothopanus nambi",
-      "bitter oyster"
+      "bitter oyster",
+      "Jack-o-lantern mushroom"
      ]
     },
     {
@@ -764,7 +797,10 @@
       "Shewanella",
       "V. fischeri",
       "V. harveyi",
-      "Photobacterium phosphoreum"
+      "Photobacterium phosphoreum",
+      "Bioluminescent bacteria",
+      "Glowing bacteria",
+      "Aliivibrio"
      ]
     },
     {
@@ -828,7 +864,8 @@
       "kitefin shark",
       "velvet dogfish",
       "pygmy shark",
-      "velvet belly lanternshark"
+      "velvet belly lanternshark",
+      "Sharks"
      ]
     },
     {
@@ -860,7 +897,7 @@
     },
     {
      "answer": "Vampire squid",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Vampyroteuthis",
       "Vampyroteuthis infernalis"
@@ -1004,7 +1041,7 @@
     },
     {
      "answer": "Pyrosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sea pickle",
       "Pyrosoma",
@@ -1014,7 +1051,7 @@
     },
     {
      "answer": "Fireworm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bermuda fireworm",
       "Odontosyllis",
@@ -1028,7 +1065,7 @@
     },
     {
      "answer": "Centipede",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Geophilus",
       "Orphnaeus"
@@ -1036,7 +1073,7 @@
     },
     {
      "answer": "Pineconefish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pinecone fish",
       "Monocentris",
@@ -1045,7 +1082,7 @@
     },
     {
      "answer": "Common piddock",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "piddock",
       "Pholas",
@@ -1057,7 +1094,7 @@
     },
     {
      "answer": "Hydroid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Obelia",
       "Clytia",
@@ -1068,7 +1105,7 @@
     },
     {
      "answer": "Arrow worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chaetognath",
       "Caecosagitta"
@@ -1076,7 +1113,7 @@
     },
     {
      "answer": "Sea slug",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nudibranch",
       "Plocamopherus",
@@ -1085,7 +1122,7 @@
     },
     {
      "answer": "Sea cucumber",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "holothurian",
       "Enypniastes"
@@ -1093,10 +1130,22 @@
     },
     {
      "answer": "Sponge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carnivorous sponge",
       "Cladorhizidae"
+     ]
+    },
+    {
+     "answer": "Glowing plant",
+     "tier": "low",
+     "aliases": [
+      "Firefly petunia",
+      "Petunia",
+      "Glow plant",
+      "Luminescent plant",
+      "Bioluminescent plant",
+      "Tobacco plant"
      ]
     }
    ],
@@ -1105,12 +1154,14 @@
     "Cuttlefish",
     "Scorpion",
     "Lionfish",
-    "Clownfish"
+    "Clownfish",
+    "Luciferase",
+    "Tonic water"
    ]
   },
   {
    "id": "fluorescent-proteins-sensors-04",
-   "text": "Name an animal that scientists have genetically engineered to make a fluorescent protein",
+   "text": "Name an animal that scientists have made glow with a fluorescent protein",
    "difficulty": "easy",
    "family": "fp-animals",
    "note": "GloFish, glowing zebrafish first sold in late 2003, reached US pet stores as the first genetically modified pet.",
@@ -1164,7 +1215,8 @@
       "roundworm",
       "Caenorhabditis elegans",
       "worms",
-      "elegans"
+      "elegans",
+      "C elegans"
      ]
     },
     {
@@ -1213,7 +1265,9 @@
       "rhesus monkey",
       "primate",
       "monkeys",
-      "rhesus"
+      "rhesus",
+      "Cynomolgus",
+      "ANDi"
      ]
     },
     {
@@ -1271,12 +1325,13 @@
       "cattle",
       "calf",
       "bovine",
-      "cows"
+      "cows",
+      "Bull"
      ]
     },
     {
      "answer": "Axolotl",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "salamander",
       "Ambystoma",
@@ -1398,7 +1453,7 @@
     },
     {
      "answer": "Betta fish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "betta",
       "Siamese fighting fish",
@@ -1407,7 +1462,7 @@
     },
     {
      "answer": "Tiger barb",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "barb",
       "Puntius tetrazona",
@@ -1416,7 +1471,7 @@
     },
     {
      "answer": "Rainbow shark",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GloFish shark",
       "shark"
@@ -1424,7 +1479,7 @@
     },
     {
      "answer": "Corydoras catfish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cory",
       "corydoras",
@@ -1434,7 +1489,7 @@
     },
     {
      "answer": "Zebra finch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "finch",
       "songbird"
@@ -1442,7 +1497,7 @@
     },
     {
      "answer": "Sea squirt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ciona",
       "tunicate",
@@ -1452,7 +1507,7 @@
     },
     {
      "answer": "Butterfly",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bicyclus",
       "Bicyclus anynana",
@@ -1461,7 +1516,7 @@
     },
     {
      "answer": "Killifish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "turquoise killifish",
       "African turquoise killifish",
@@ -1470,17 +1525,57 @@
     },
     {
      "answer": "Tilapia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Nile tilapia"
+     ]
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "low",
+     "aliases": [
+      "Urchin"
+     ]
+    },
+    {
+     "answer": "Hamster",
+     "tier": "low",
+     "aliases": [
+      "Syrian hamster",
+      "Golden hamster",
+      "Hamsters"
+     ]
+    },
+    {
+     "answer": "Trout",
+     "tier": "low",
+     "aliases": [
+      "Rainbow trout"
+     ]
+    },
+    {
+     "answer": "Jellyfish",
+     "tier": "low",
+     "aliases": [
+      "Clytia",
+      "Clytia hemisphaerica"
+     ]
+    },
+    {
+     "answer": "Moth",
+     "tier": "low",
+     "aliases": [
+      "Diamondback moth",
+      "Pink bollworm",
+      "Moths"
      ]
     }
    ]
   },
   {
    "id": "fluorescent-proteins-sensors-05",
-   "text": "Name a word you get when you spell out GFP, FRET, BRET, FRAP, FLIM, BiFC, PALM, GECI or FACS",
-   "difficulty": "easy",
+   "text": "Name a word in the full name behind GFP, FRET, FRAP, FLIM, PALM or FACS",
+   "difficulty": "medium",
    "family": "acronym-words",
    "note": "Energy transfer in FRET falls off with the sixth power of distance, so it reports on gaps of about 1 to 10 nanometers.",
    "sources": [
@@ -1491,7 +1586,14 @@
      "answer": "Fluorescence",
      "tier": "well",
      "aliases": [
-      "fluorescent"
+      "fluorescent",
+      "Florescent",
+      "Fluorescence resonance energy transfer",
+      "Fluorescence recovery",
+      "Fluorescence lifetime",
+      "Fluorescence-activated cell sorting",
+      "Flourescent",
+      "Flourescence"
      ]
     },
     {
@@ -1516,21 +1618,25 @@
     },
     {
      "answer": "Cell",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Cells"
+     ]
     },
     {
      "answer": "Microscopy",
-     "tier": "high"
-    },
-    {
-     "answer": "Calcium",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Microscope"
+     ]
     },
     {
      "answer": "Forster",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
-      "Foerster"
+      "Foerster",
+      "Förster",
+      "Theodor Forster"
      ]
     },
     {
@@ -1549,41 +1655,27 @@
      ]
     },
     {
-     "answer": "Indicator",
-     "tier": "mid",
-     "aliases": [
-      "indicators"
-     ]
-    },
-    {
      "answer": "Photobleaching",
      "tier": "mid",
      "aliases": [
-      "bleaching"
+      "bleaching",
+      "Bleach",
+      "Photo bleaching"
      ]
     },
     {
-     "answer": "Bioluminescence",
-     "tier": "low"
-    },
-    {
      "answer": "After",
-     "tier": "low"
+     "tier": "off"
     },
     {
      "answer": "Lifetime",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Lifetime imaging"
+     ]
     },
     {
      "answer": "Activated",
-     "tier": "low"
-    },
-    {
-     "answer": "Complementation",
-     "tier": "low"
-    },
-    {
-     "answer": "Encoded",
      "tier": "low"
     },
     {
@@ -1594,19 +1686,8 @@
      ]
     },
     {
-     "answer": "Genetically",
-     "tier": "off",
-     "aliases": [
-      "genetic"
-     ]
-    },
-    {
-     "answer": "Bimolecular",
-     "tier": "off"
-    },
-    {
      "answer": "Photoactivated",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "photoactivatable",
       "photo-activated",
@@ -1619,12 +1700,16 @@
     "Depletion",
     "Emission",
     "Reconstruction",
-    "Confocal"
+    "Confocal",
+    "Excitation",
+    "Calcium",
+    "Bioluminescence",
+    "Complementation"
    ]
   },
   {
    "id": "fluorescent-proteins-sensors-06",
-   "text": "Name a cell structure or compartment biologists routinely light up by fusing GFP to a protein or targeting signal",
+   "text": "Name a part of the cell you could light up with GFP",
    "difficulty": "easy",
    "family": "fp-targeting",
    "note": "H2B-GFP lights up chromatin so cleanly that it has become a standard way to film mitosis in living cells.",
@@ -1687,7 +1772,6 @@
       "actin cytoskeleton",
       "F-actin",
       "microfilaments",
-      "cytoskeleton",
       "microfilament",
       "LifeAct"
      ]
@@ -1705,8 +1789,7 @@
      "answer": "Lysosome",
      "tier": "high",
      "aliases": [
-      "lysosomes",
-      "vacuole"
+      "lysosomes"
      ]
     },
     {
@@ -1718,7 +1801,9 @@
       "DNA",
       "histones",
       "nucleosomes",
-      "H2B"
+      "H2B",
+      "Histone",
+      "Nucleosome"
      ]
     },
     {
@@ -1783,7 +1868,10 @@
       "presynaptic terminal",
       "synaptic vesicle",
       "synaptic vesicles",
-      "dendritic spine"
+      "dendritic spine",
+      "Spine",
+      "Spines",
+      "Dendritic spines"
      ]
     },
     {
@@ -1816,9 +1904,7 @@
      "tier": "low",
      "aliases": [
       "cilia",
-      "primary cilium",
-      "flagellum",
-      "flagella"
+      "primary cilium"
      ]
     },
     {
@@ -1832,11 +1918,9 @@
     },
     {
      "answer": "Stress granule",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "stress granules",
-      "biomolecular condensate",
-      "condensates",
       "granule",
       "granules"
      ]
@@ -1864,10 +1948,7 @@
       "clathrin",
       "coated pit",
       "clathrin-coated vesicle",
-      "clathrin coated pits",
-      "vesicle",
-      "vesicles",
-      "transport vesicle"
+      "clathrin coated pits"
      ]
     },
     {
@@ -1911,7 +1992,7 @@
     },
     {
      "answer": "P-body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "P bodies",
       "processing body",
@@ -1920,7 +2001,7 @@
     },
     {
      "answer": "Caveolae",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "caveola",
       "caveolin",
@@ -1929,7 +2010,7 @@
     },
     {
      "answer": "Replication focus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "replication foci",
       "PCNA foci",
@@ -1939,28 +2020,23 @@
     },
     {
      "answer": "Nuclear speckle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nuclear speckles",
-      "speckles",
-      "Cajal body",
-      "PML body",
-      "PML bodies",
-      "Cajal bodies"
+      "speckles"
      ]
     },
     {
      "answer": "Contractile ring",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cleavage furrow",
-      "cytokinetic ring",
-      "midbody"
+      "cytokinetic ring"
      ]
     },
     {
      "answer": "DNA damage focus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DNA damage foci",
       "DNA repair foci",
@@ -1970,20 +2046,148 @@
     },
     {
      "answer": "Membrane contact site",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ER exit site",
       "ER-mitochondria contact site",
       "contact sites",
       "COPII"
      ]
+    },
+    {
+     "answer": "Cell wall",
+     "tier": "low",
+     "aliases": [
+      "Wall",
+      "Plant cell wall"
+     ]
+    },
+    {
+     "answer": "Filopodia",
+     "tier": "low",
+     "aliases": [
+      "Filopodium",
+      "Protrusions"
+     ]
+    },
+    {
+     "answer": "Ribosome",
+     "tier": "low",
+     "aliases": [
+      "Ribosomes"
+     ]
+    },
+    {
+     "answer": "Exosome",
+     "tier": "low",
+     "aliases": [
+      "Extracellular vesicle",
+      "Extracellular vesicles",
+      "Exosomes"
+     ]
+    },
+    {
+     "answer": "Secretory granule",
+     "tier": "low",
+     "aliases": [
+      "Secretory vesicle",
+      "Dense core vesicle"
+     ]
+    },
+    {
+     "answer": "Axon",
+     "tier": "low",
+     "aliases": [
+      "Axons"
+     ]
+    },
+    {
+     "answer": "Dendrite",
+     "tier": "low",
+     "aliases": [
+      "Dendrites"
+     ]
+    },
+    {
+     "answer": "Nucleoplasm",
+     "tier": "low"
+    },
+    {
+     "answer": "Inner mitochondrial membrane",
+     "tier": "low",
+     "aliases": [
+      "Inner membrane"
+     ]
+    },
+    {
+     "answer": "Cytoskeleton",
+     "tier": "high"
+    },
+    {
+     "answer": "Vacuole",
+     "tier": "low",
+     "aliases": [
+      "Vacuoles"
+     ]
+    },
+    {
+     "answer": "Biomolecular condensate",
+     "tier": "low",
+     "aliases": [
+      "Condensate",
+      "Condensates"
+     ]
+    },
+    {
+     "answer": "Vesicle",
+     "tier": "low",
+     "aliases": [
+      "vesicles",
+      "transport vesicle"
+     ]
+    },
+    {
+     "answer": "PML body",
+     "tier": "low",
+     "aliases": [
+      "PML bodies"
+     ]
+    },
+    {
+     "answer": "Cajal body",
+     "tier": "low",
+     "aliases": [
+      "Cajal bodies"
+     ]
+    },
+    {
+     "answer": "Lamellipodia",
+     "tier": "low",
+     "aliases": [
+      "Lamellipodium"
+     ]
+    },
+    {
+     "answer": "Midbody",
+     "tier": "low"
+    },
+    {
+     "answer": "Flagellum",
+     "tier": "low",
+     "aliases": [
+      "Flagella"
+     ]
     }
+   ],
+   "reject": [
+    "Gene",
+    "Promoter"
    ]
   },
   {
    "id": "fluorescent-proteins-sensors-07",
-   "text": "Name an abbreviation for a fluorescent protein that ends in FP (a version number may follow)",
-   "difficulty": "easy",
+   "text": "Name a fluorescent protein whose name ends in \"FP\"",
+   "difficulty": "medium",
    "family": "fp-abbreviations",
    "note": "The original jellyfish GFP prefers near-UV light near 395 nm; the S65T mutation moved its peak to the blue near 488 nm.",
    "sources": [
@@ -2004,19 +2208,20 @@
      "answer": "RFP",
      "tier": "well",
      "aliases": [
-      "red fluorescent protein"
+      "red fluorescent protein",
+      "DsRed-FP"
      ]
     },
     {
      "answer": "YFP",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "yellow fluorescent protein"
      ]
     },
     {
      "answer": "CFP",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "cyan fluorescent protein"
      ]
@@ -2034,7 +2239,8 @@
      "aliases": [
       "enhanced GFP",
       "eGFP",
-      "mEGFP"
+      "mEGFP",
+      "Enhanced green fluorescent protein"
      ]
     },
     {
@@ -2042,7 +2248,9 @@
      "tier": "high",
      "aliases": [
       "superfolder GFP",
-      "superfolderGFP"
+      "superfolderGFP",
+      "Super folder GFP",
+      "Superfolder green fluorescent protein"
      ]
     },
     {
@@ -2113,7 +2321,9 @@
      "tier": "mid",
      "aliases": [
       "photoactivatable GFP",
-      "mPA-GFP"
+      "mPA-GFP",
+      "PAGFP",
+      "Photoactivatable green fluorescent protein"
      ]
     },
     {
@@ -2158,7 +2368,7 @@
     },
     {
      "answer": "TurboGFP",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "tGFP",
       "turbo GFP"
@@ -2326,7 +2536,7 @@
     },
     {
      "answer": "KFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KFP1",
       "kindling fluorescent protein"
@@ -2334,7 +2544,7 @@
     },
     {
      "answer": "PS-CFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PS-CFP2",
       "photoswitchable CFP"
@@ -2342,7 +2552,7 @@
     },
     {
      "answer": "EcFbFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FbFP",
       "flavin-based fluorescent protein",
@@ -2352,52 +2562,60 @@
     },
     {
      "answer": "IrisFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mIrisFP"
      ]
     },
     {
      "answer": "WasCFP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SNIFP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "LSSmGFP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "phiYFP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "NijiFP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "YuzuFP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MintFP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SBFP2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SBFP"
      ]
     },
     {
      "answer": "hfYFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hyperfolder YFP",
       "mhYFP"
+     ]
+    },
+    {
+     "answer": "TurboYFP",
+     "tier": "low",
+     "aliases": [
+      "tYFP",
+      "Turbo YFP"
      ]
     }
    ]
@@ -3019,7 +3237,7 @@
   },
   {
    "id": "fluorescent-proteins-sensors-11",
-   "text": "Name an ion, gas, sugar or metabolite (no neurotransmitters) with a genetically encoded fluorescent sensor by the end of 2025",
+   "text": "Name an ion or molecule in cells that has its own fluorescent sensor",
    "difficulty": "medium",
    "family": "biosensor-analytes",
    "note": "Roger Tsien's lab watched cAMP rise in single cells in 1991 using protein kinase A labeled with dyes, years before GFP-based sensors.",
@@ -3062,14 +3280,15 @@
     },
     {
      "answer": "Protons",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "pH",
       "H+",
       "proton",
       "acid",
       "hydrogen ion",
-      "hydrogen ions"
+      "hydrogen ions",
+      "pH sensor"
      ]
     },
     {
@@ -3091,7 +3310,8 @@
       "H2O2",
       "ROS",
       "reactive oxygen species",
-      "peroxide"
+      "peroxide",
+      "HyPer"
      ]
     },
     {
@@ -3306,7 +3526,7 @@
     },
     {
      "answer": "Hydrogen sulfide",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "H2S",
       "sulfide"
@@ -3452,7 +3672,7 @@
     },
     {
      "answer": "Fructose 1,6-bisphosphate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "F-1,6-BP",
       "FBP",
@@ -3463,11 +3683,11 @@
     },
     {
      "answer": "Arabinose",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sulfate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SO4",
       "sulphate"
@@ -3475,14 +3695,14 @@
     },
     {
      "answer": "Peroxynitrite",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ONOO-"
      ]
     },
     {
      "answer": "Hypochlorous acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HOCl",
       "hypochlorite"
@@ -3490,14 +3710,14 @@
     },
     {
      "answer": "Itaconate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "itaconic acid"
      ]
     },
     {
      "answer": "Malonyl-CoA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "malonyl CoA",
       "malonyl coenzyme A"
@@ -3505,14 +3725,14 @@
     },
     {
      "answer": "UDP-GlcNAc",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "UDP-N-acetylglucosamine"
      ]
     },
     {
      "answer": "Gibberellin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GA",
       "gibberellic acid"
@@ -3520,7 +3740,7 @@
     },
     {
      "answer": "Lanthanides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lanthanide",
       "terbium",
@@ -3530,19 +3750,237 @@
     },
     {
      "answer": "Long-chain acyl-CoA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "acyl-CoA",
       "LCACoA",
       "fatty acyl-CoA",
       "long chain fatty acyl-CoA esters"
      ]
+    },
+    {
+     "answer": "Sodium",
+     "tier": "mid",
+     "aliases": [
+      "Na+",
+      "Na",
+      "Sodium ion"
+     ]
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "mid",
+     "aliases": [
+      "Glu",
+      "iGluSnFR",
+      "Glutamic acid"
+     ]
+    },
+    {
+     "answer": "Dopamine",
+     "tier": "mid",
+     "aliases": [
+      "DA",
+      "dLight"
+     ]
+    },
+    {
+     "answer": "GABA",
+     "tier": "low",
+     "aliases": [
+      "Gamma-aminobutyric acid",
+      "iGABASnFR"
+     ]
+    },
+    {
+     "answer": "Serotonin",
+     "tier": "low",
+     "aliases": [
+      "5-HT",
+      "Serotonin sensor"
+     ]
+    },
+    {
+     "answer": "Acetylcholine",
+     "tier": "low",
+     "aliases": [
+      "ACh"
+     ]
+    },
+    {
+     "answer": "Norepinephrine",
+     "tier": "low",
+     "aliases": [
+      "Noradrenaline",
+      "NE"
+     ]
+    },
+    {
+     "answer": "ERK",
+     "tier": "low",
+     "aliases": [
+      "ERK activity",
+      "MAPK",
+      "EKAR"
+     ]
+    },
+    {
+     "answer": "PKA",
+     "tier": "low",
+     "aliases": [
+      "Protein kinase A",
+      "PKA activity",
+      "AKAR"
+     ]
+    },
+    {
+     "answer": "AMPK",
+     "tier": "low",
+     "aliases": [
+      "AMP-activated protein kinase",
+      "AMPK activity"
+     ]
+    },
+    {
+     "answer": "Rho",
+     "tier": "low",
+     "aliases": [
+      "RhoA",
+      "Rho GTPase"
+     ]
+    },
+    {
+     "answer": "Ras",
+     "tier": "low",
+     "aliases": [
+      "Ras GTPase"
+     ]
+    },
+    {
+     "answer": "Rac",
+     "tier": "low",
+     "aliases": [
+      "Rac1",
+      "Rac GTPase"
+     ]
+    },
+    {
+     "answer": "Cdc42",
+     "tier": "low"
+    },
+    {
+     "answer": "Caspase",
+     "tier": "low",
+     "aliases": [
+      "Caspase-3",
+      "Caspase 3",
+      "Caspase activity"
+     ]
+    },
+    {
+     "answer": "PIP2",
+     "tier": "low",
+     "aliases": [
+      "PI(4,5)P2",
+      "Phosphatidylinositol 4,5-bisphosphate"
+     ]
+    },
+    {
+     "answer": "Cholesterol",
+     "tier": "low"
+    },
+    {
+     "answer": "Superoxide",
+     "tier": "low",
+     "aliases": [
+      "Superoxide anion"
+     ]
+    },
+    {
+     "answer": "Iron",
+     "tier": "low",
+     "aliases": [
+      "Fe2+",
+      "Fe3+",
+      "Ferrous iron"
+     ]
+    },
+    {
+     "answer": "Redox potential",
+     "tier": "low",
+     "aliases": [
+      "Redox",
+      "Redox state"
+     ]
+    },
+    {
+     "answer": "Bicarbonate",
+     "tier": "low",
+     "aliases": [
+      "HCO3-"
+     ]
+    },
+    {
+     "answer": "Carbon dioxide",
+     "tier": "low",
+     "aliases": [
+      "CO2"
+     ]
+    },
+    {
+     "answer": "Adenosine",
+     "tier": "low",
+     "aliases": [
+      "Ado"
+     ]
+    },
+    {
+     "answer": "Histamine",
+     "tier": "low"
+    },
+    {
+     "answer": "D-serine",
+     "tier": "low",
+     "aliases": [
+      "D-Ser"
+     ]
+    },
+    {
+     "answer": "Amino acids",
+     "tier": "low",
+     "aliases": [
+      "Amino acid"
+     ]
+    },
+    {
+     "answer": "Glycine",
+     "tier": "low",
+     "aliases": [
+      "Gly"
+     ]
+    },
+    {
+     "answer": "Fructose",
+     "tier": "low"
+    },
+    {
+     "answer": "Oxytocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Opioid peptides",
+     "tier": "low",
+     "aliases": [
+      "Opioid",
+      "Enkephalin",
+      "Dynorphin"
+     ]
     }
    ]
   },
   {
    "id": "fluorescent-proteins-sensors-12",
-   "text": "Name a neurotransmitter, neuromodulator or neuropeptide with its own genetically encoded fluorescent sensor (by the end of 2025)",
+   "text": "Name a brain chemical that has its own fluorescent sensor",
    "difficulty": "medium",
    "family": "neuromodulator-sensors",
    "note": "Many of these sensors are the natural receptor with a rearranged GFP spliced into one of its inside loops, so ligand binding changes the glow.",
@@ -3606,7 +4044,8 @@
      "tier": "high",
      "aliases": [
       "noradrenaline",
-      "NE"
+      "NE",
+      "NA"
      ]
     },
     {
@@ -3631,14 +4070,17 @@
     },
     {
      "answer": "Endocannabinoids",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "endocannabinoid",
       "eCB",
       "anandamide",
       "2-AG",
       "2-arachidonoylglycerol",
-      "AEA"
+      "AEA",
+      "Cannabinoid",
+      "Cannabinoids",
+      "Endocannabinoid system"
      ]
     },
     {
@@ -3669,8 +4111,6 @@
      "aliases": [
       "dynorphin",
       "enkephalin",
-      "endorphin",
-      "beta-endorphin",
       "opioid",
       "opioids",
       "dynorphin A",
@@ -3760,14 +4200,14 @@
     },
     {
      "answer": "Neurotensin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NTS"
      ]
     },
     {
      "answer": "Nociceptin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "orphanin FQ",
       "N/OFQ",
@@ -3776,26 +4216,98 @@
     },
     {
      "answer": "D-serine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "serine"
      ]
     },
     {
      "answer": "Urocortin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "UCN"
      ]
     },
     {
      "answer": "Prostaglandin E2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PGE2",
       "prostaglandin"
      ]
+    },
+    {
+     "answer": "Epinephrine",
+     "tier": "low",
+     "aliases": [
+      "Adrenaline"
+     ]
+    },
+    {
+     "answer": "Calcium",
+     "tier": "mid",
+     "aliases": [
+      "Ca2+",
+      "Ca",
+      "GCaMP"
+     ]
+    },
+    {
+     "answer": "cAMP",
+     "tier": "low",
+     "aliases": [
+      "Cyclic AMP"
+     ]
+    },
+    {
+     "answer": "Melatonin",
+     "tier": "low"
+    },
+    {
+     "answer": "Tyramine",
+     "tier": "low"
+    },
+    {
+     "answer": "Aspartate",
+     "tier": "low"
+    },
+    {
+     "answer": "Glucose",
+     "tier": "low"
+    },
+    {
+     "answer": "Lactate",
+     "tier": "low"
+    },
+    {
+     "answer": "Endorphins",
+     "tier": "off",
+     "aliases": [
+      "Endorphin",
+      "Beta-endorphin"
+     ]
+    },
+    {
+     "answer": "Zinc",
+     "tier": "low",
+     "aliases": [
+      "Zn2+",
+      "Zn"
+     ]
+    },
+    {
+     "answer": "Potassium",
+     "tier": "low",
+     "aliases": [
+      "K+",
+      "K"
+     ]
     }
+   ],
+   "reject": [
+    "Neurotransmitter",
+    "Hormone",
+    "Peptide"
    ]
   },
   {
@@ -4191,7 +4703,7 @@
   },
   {
    "id": "fluorescent-proteins-sensors-14",
-   "text": "Name an opsin or light-gated channel or pump used by the end of 2025 to excite or silence neurons (lab names count)",
+   "text": "Name an opsin used in optogenetics",
    "difficulty": "medium",
    "family": "opsins",
    "note": "Jaws, a chloride pump that silences neurons with red light, comes from a strain of salt-loving microbe named Shark.",
@@ -4220,14 +4732,17 @@
     },
     {
      "answer": "Halorhodopsin",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "NpHR",
       "eNpHR3.0",
       "halo",
       "eNpHR",
       "eNpHR2.0",
-      "HR"
+      "HR",
+      "NpHR3.0",
+      "NpHR 3.0",
+      "Halo-rhodopsin"
      ]
     },
     {
@@ -4242,7 +4757,9 @@
       "eArchT3.0",
       "archaerhodopsin 3",
       "AR3",
-      "eArch"
+      "eArch",
+      "Arch3",
+      "ArchT3"
      ]
     },
     {
@@ -4266,7 +4783,8 @@
       "stGtACR2",
       "stGtACR1",
       "ACR1",
-      "ACR2"
+      "ACR2",
+      "stGtACR"
      ]
     },
     {
@@ -4275,7 +4793,7 @@
     },
     {
      "answer": "Jaws",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "cruxhalorhodopsin"
      ]
@@ -4371,7 +4889,8 @@
       "eMac3.0",
       "LR",
       "eMac",
-      "eMac 3.0"
+      "eMac 3.0",
+      "Mac3"
      ]
     },
     {
@@ -4467,7 +4986,8 @@
       "optoXR",
       "optoXRs",
       "bovine rhodopsin",
-      "rat rhodopsin"
+      "rat rhodopsin",
+      "Opsin"
      ]
     },
     {
@@ -4481,22 +5001,22 @@
     },
     {
      "answer": "Phobos",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Aurora",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PsChR2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PsChR"
      ]
     },
     {
      "answer": "PsACR1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PsuACR1",
       "PsChR1",
@@ -4505,7 +5025,7 @@
     },
     {
      "answer": "BLINK1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BLINK2",
       "BLINK"
@@ -4513,12 +5033,63 @@
     },
     {
      "answer": "PPO",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "parapinopsin",
       "lamprey parapinopsin"
      ]
+    },
+    {
+     "answer": "BiPOLES",
+     "tier": "low",
+     "aliases": [
+      "Bipoles"
+     ]
+    },
+    {
+     "answer": "bReaChES",
+     "tier": "low"
+    },
+    {
+     "answer": "Opto-β2AR",
+     "tier": "low",
+     "aliases": [
+      "Opto-b2AR",
+      "Opto-a1AR",
+      "Opto-α1AR",
+      "Optogenetic GPCR"
+     ]
+    },
+    {
+     "answer": "KR2",
+     "tier": "low",
+     "aliases": [
+      "Krokinobacter rhodopsin 2"
+     ]
+    },
+    {
+     "answer": "Proteorhodopsin",
+     "tier": "low",
+     "aliases": [
+      "PR",
+      "Green-absorbing proteorhodopsin"
+     ]
     }
+   ],
+   "reject": [
+    "Bpac",
+    "PAC",
+    "LOV",
+    "CRY2",
+    "Phytochrome",
+    "PhyB",
+    "BLUF",
+    "TRPA1",
+    "TRPV1",
+    "DREADD",
+    "hM3Dq",
+    "hM4Di",
+    "Chemogenetic"
    ]
   },
   {
@@ -5296,7 +5867,7 @@
   },
   {
    "id": "fluorescent-proteins-sensors-18",
-   "text": "Name a reporter gene or its protein, other than a fluorescent protein, that is used to show when or where a promoter is on",
+   "text": "Name a reporter gene other than GFP",
    "difficulty": "medium",
    "family": "reporter-genes",
    "note": "E. coli with a working lacZ turns blue on X-gal plates, the trick behind blue-white screening.",
@@ -5321,7 +5892,18 @@
       "Rluc",
       "Gaussia luciferase",
       "luxAB",
-      "Fluc"
+      "Fluc",
+      "Luc2",
+      "Gluc",
+      "Cluc",
+      "Gaussia",
+      "Cypridina",
+      "Cypridina luciferase",
+      "Bacterial luciferase",
+      "luxCDABE",
+      "lux operon",
+      "Nano-Glo",
+      "Firefly"
      ]
     },
     {
@@ -5334,7 +5916,13 @@
       "galactosidase",
       "LacZ alpha",
       "B-gal",
-      "b-galactosidase"
+      "b-galactosidase",
+      "X-gal",
+      "Blue-white screening",
+      "Blue white screening",
+      "Blue-white",
+      "Blue white",
+      "Beta gal"
      ]
     },
     {
@@ -5403,7 +5991,9 @@
      "answer": "Aequorin",
      "tier": "mid",
      "aliases": [
-      "apoaequorin"
+      "apoaequorin",
+      "Photoprotein",
+      "Obelin"
      ]
     },
     {
@@ -5417,12 +6007,17 @@
       "KanR",
       "puromycin resistance",
       "puroR",
-      "hygromycin resistance"
+      "hygromycin resistance",
+      "Blasticidin resistance",
+      "Antibiotic resistance",
+      "Resistance gene",
+      "Selection marker",
+      "Selectable marker"
      ]
     },
     {
      "answer": "RUBY",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "betalain",
       "betalain reporter",
@@ -5492,14 +6087,6 @@
      "tier": "low"
     },
     {
-     "answer": "Cre recombinase",
-     "tier": "low",
-     "aliases": [
-      "Cre",
-      "recombinase"
-     ]
-    },
-    {
      "answer": "mini-white",
      "tier": "low",
      "aliases": [
@@ -5510,7 +6097,7 @@
     },
     {
      "answer": "xylE",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "catechol 2,3-dioxygenase",
       "catechol dioxygenase"
@@ -5518,7 +6105,7 @@
     },
     {
      "answer": "Ice nucleation protein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "inaZ",
       "ice nucleation gene"
@@ -5526,7 +6113,7 @@
     },
     {
      "answer": "Truncated EGFR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EGFRt",
       "EGFRt surface marker"
@@ -5534,7 +6121,7 @@
     },
     {
      "answer": "Gas vesicles",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gas vesicle",
       "ARG",
@@ -5544,19 +6131,185 @@
     },
     {
      "answer": "MEL1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alpha-galactosidase",
       "mel1 gene"
      ]
+    },
+    {
+     "answer": "mCherry",
+     "tier": "well",
+     "aliases": [
+      "RFP",
+      "Red fluorescent protein",
+      "Cherry"
+     ]
+    },
+    {
+     "answer": "DsRed",
+     "tier": "low",
+     "aliases": [
+      "dsRed"
+     ]
+    },
+    {
+     "answer": "tdTomato",
+     "tier": "off",
+     "aliases": [
+      "Tomato",
+      "dTomato"
+     ]
+    },
+    {
+     "answer": "YFP",
+     "tier": "mid",
+     "aliases": [
+      "Yellow fluorescent protein",
+      "EYFP",
+      "Citrine"
+     ]
+    },
+    {
+     "answer": "Venus",
+     "tier": "low",
+     "aliases": [
+      "mVenus"
+     ]
+    },
+    {
+     "answer": "CFP",
+     "tier": "mid",
+     "aliases": [
+      "Cyan fluorescent protein",
+      "ECFP",
+      "Cerulean",
+      "mCerulean"
+     ]
+    },
+    {
+     "answer": "BFP",
+     "tier": "low",
+     "aliases": [
+      "Blue fluorescent protein",
+      "EBFP",
+      "mTagBFP"
+     ]
+    },
+    {
+     "answer": "ZsGreen",
+     "tier": "low"
+    },
+    {
+     "answer": "mNeonGreen",
+     "tier": "low",
+     "aliases": [
+      "Neon green"
+     ]
+    },
+    {
+     "answer": "Truncated NGFR",
+     "tier": "low",
+     "aliases": [
+      "LNGFR",
+      "tNGFR",
+      "NGFR"
+     ]
+    },
+    {
+     "answer": "Thy1.1",
+     "tier": "low",
+     "aliases": [
+      "Thy1",
+      "CD90.1"
+     ]
+    },
+    {
+     "answer": "CD34",
+     "tier": "low",
+     "aliases": [
+      "Surface marker"
+     ]
+    },
+    {
+     "answer": "Rosea1",
+     "tier": "low",
+     "aliases": [
+      "Delila",
+      "Ros1",
+      "Anthocyanin",
+      "Anthocyanin reporter"
+     ]
+    },
+    {
+     "answer": "Chromoprotein",
+     "tier": "low",
+     "aliases": [
+      "AmilCP",
+      "amilCP",
+      "Chromoproteins"
+     ]
+    },
+    {
+     "answer": "HaloTag",
+     "tier": "low",
+     "aliases": [
+      "Halo",
+      "Halo-tag",
+      "SNAP-tag",
+      "SNAP",
+      "SNAP tag"
+     ]
+    },
+    {
+     "answer": "Nano-Glo HiBiT",
+     "tier": "low",
+     "aliases": [
+      "HiBiT",
+      "NanoBiT",
+      "LgBiT"
+     ]
+    },
+    {
+     "answer": "CD4",
+     "tier": "low"
+    },
+    {
+     "answer": "CD2",
+     "tier": "low"
+    },
+    {
+     "answer": "CD19",
+     "tier": "low"
+    },
+    {
+     "answer": "CD8",
+     "tier": "low"
+    },
+    {
+     "answer": "mScarlet",
+     "tier": "low",
+     "aliases": [
+      "mScarlet-I"
+     ]
+    },
+    {
+     "answer": "mKate",
+     "tier": "low",
+     "aliases": [
+      "mKate2"
+     ]
+    },
+    {
+     "answer": "TagRFP",
+     "tier": "low"
     }
    ],
    "reject": [
     "GFP",
-    "mCherry",
-    "tdTomato",
-    "DsRed",
-    "Venus"
+    "EGFP",
+    "sfGFP",
+    "Green fluorescent protein"
    ]
   },
   {
@@ -5927,7 +6680,7 @@
   },
   {
    "id": "fluorescent-proteins-sensors-21",
-   "text": "Name something that dims, kills or prevents the green glow of GFP in a tube, cell or tissue sample",
+   "text": "Name something that can make GFP stop glowing",
    "difficulty": "medium",
    "family": "gfp-dimming",
    "note": "GFP keeps glowing in an SDS gel if you skip the boiling step, so you can see a fusion protein in the gel with no antibody.",
@@ -5950,7 +6703,15 @@
       "laser light",
       "overexposure",
       "excitation light",
-      "photo-bleaching"
+      "photo-bleaching",
+      "UV",
+      "UV light",
+      "Ultraviolet",
+      "Phototoxicity",
+      "Photodamage",
+      "Irradiation",
+      "Too much excitation",
+      "Light exposure"
      ]
     },
     {
@@ -5966,7 +6727,10 @@
       "acidic buffer",
       "pH",
       "lysosomes",
-      "low-pH"
+      "low-pH",
+      "Acetic acid",
+      "Acidic",
+      "Low pH buffer"
      ]
     },
     {
@@ -5979,7 +6743,10 @@
       "95 degrees",
       "autoclaving",
       "temperature",
-      "boil"
+      "boil",
+      "Boiling it",
+      "Autoclave",
+      "High heat"
      ]
     },
     {
@@ -6014,7 +6781,10 @@
       "inclusion bodies",
       "protein misfolding",
       "inclusion body",
-      "improper folding"
+      "improper folding",
+      "Misfolded",
+      "Unfolded",
+      "Unfolding protein"
      ]
     },
     {
@@ -6039,7 +6809,9 @@
       "PFA",
       "formalin",
       "glutaraldehyde",
-      "overfixation"
+      "overfixation",
+      "Aldehyde",
+      "Paraformaldehyde fixation"
      ]
     },
     {
@@ -6066,7 +6838,16 @@
       "proteinase K",
       "proteases",
       "ubiquitination",
-      "deGradFP"
+      "deGradFP",
+      "GFP degron",
+      "AID",
+      "Auxin-inducible degron",
+      "Auxin",
+      "dTAG",
+      "PROTAC",
+      "Degrader",
+      "Protein degradation",
+      "Trypsin"
      ]
     },
     {
@@ -6126,7 +6907,8 @@
       "metal ions",
       "copper sulfate",
       "heavy metals",
-      "Cu"
+      "Cu",
+      "Copper ions"
      ]
     },
     {
@@ -6137,7 +6919,9 @@
       "NaOH",
       "base",
       "sodium hydroxide",
-      "alkali"
+      "alkali",
+      "Alkaline",
+      "Basic pH"
      ]
     },
     {
@@ -6183,42 +6967,46 @@
     },
     {
      "answer": "Bleach",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sodium hypochlorite",
       "hypochlorite",
-      "hydrogen peroxide",
-      "H2O2",
       "chemical bleaching",
-      "oxidation"
+      "Chlorine",
+      "Chlorine bleach"
      ]
     },
     {
      "answer": "Trichloroacetic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TCA"
      ]
     },
     {
      "answer": "Nanobody",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GFP minimizer",
       "minimizer nanobody",
-      "anti-GFP nanobody"
+      "anti-GFP nanobody",
+      "Antibody",
+      "Anti-GFP antibody",
+      "Anti-GFP",
+      "GFP nanobody",
+      "Anti-GFP quencher"
      ]
     },
     {
      "answer": "High pressure",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pressure"
      ]
     },
     {
      "answer": "RNAi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "siRNA",
       "CRISPR knockout",
@@ -6226,7 +7014,83 @@
       "GFP siRNA",
       "knockdown"
      ]
+    },
+    {
+     "answer": "Nickel",
+     "tier": "low",
+     "aliases": [
+      "Ni2+",
+      "Nickel ions"
+     ]
+    },
+    {
+     "answer": "Cobalt",
+     "tier": "low",
+     "aliases": [
+      "Co2+"
+     ]
+    },
+    {
+     "answer": "Gene knockout",
+     "tier": "low",
+     "aliases": [
+      "Knockout",
+      "CRISPR",
+      "Knock out",
+      "Deleting the gene",
+      "Gene deletion"
+     ]
+    },
+    {
+     "answer": "Blinking",
+     "tier": "low",
+     "aliases": [
+      "Dark state",
+      "Photoswitching",
+      "Photoswitch",
+      "Reversible photoswitching"
+     ]
+    },
+    {
+     "answer": "Hydrogen peroxide",
+     "tier": "low",
+     "aliases": [
+      "H2O2",
+      "oxidation",
+      "Peroxide",
+      "ROS"
+     ]
+    },
+    {
+     "answer": "Turning off the light",
+     "tier": "off",
+     "aliases": [
+      "Darkness",
+      "Dark",
+      "In the dark",
+      "No light",
+      "Turn off the light",
+      "Turn off the lights",
+      "Lights off",
+      "Light off",
+      "Turn off the laser",
+      "Turning off the laser",
+      "Laser off",
+      "No excitation",
+      "No excitation light",
+      "Lack of light",
+      "Absence of light",
+      "Turn it off",
+      "Removing the light",
+      "Stop exciting it",
+      "Turn off light",
+      "Turning off light"
+     ]
     }
+   ],
+   "reject": [
+    "Cold",
+    "Freezing"
    ]
   },
   {

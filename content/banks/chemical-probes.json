@@ -3,8 +3,8 @@
  "prompts": [
   {
    "id": "chemical-probes-01",
-   "text": "Name a standard amino acid whose side chain has been targeted by a covalent inhibitor or covalent probe",
-   "difficulty": "easy",
+   "text": "Name an amino acid that covalent drugs can react with",
+   "difficulty": "medium",
    "family": "covalent-residues",
    "note": "Cysteine is one of the rarer amino acids in human proteins, yet its nucleophilic thiol makes it the favorite target of covalent drug designers.",
    "sources": [
@@ -21,7 +21,10 @@
      "tier": "well",
      "aliases": [
       "Cys",
-      "C"
+      "C",
+      "Cysteine residue",
+      "catalytic cysteine",
+      "cysteine thiol"
      ]
     },
     {
@@ -92,7 +95,7 @@
     },
     {
      "answer": "Tryptophan",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trp",
       "W"
@@ -100,30 +103,48 @@
     },
     {
      "answer": "Arginine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Arg",
       "R"
+     ]
+    },
+    {
+     "answer": "Selenocysteine",
+     "tier": "off",
+     "aliases": [
+      "Sec",
+      "U",
+      "21st amino acid"
+     ]
+    },
+    {
+     "answer": "Proline",
+     "tier": "low",
+     "aliases": [
+      "Pro",
+      "P",
+      "N-terminal proline"
      ]
     }
    ],
    "reject": [
     "glutamine",
-    "asparagine",
-    "selenocysteine"
+    "asparagine"
    ]
   },
   {
    "id": "chemical-probes-02",
-   "text": "Name a disease, infection or symptom treated by a drug (approved by the end of 2025) that bonds covalently to its target",
-   "difficulty": "easy",
+   "text": "Name a disease or symptom treated by a drug that bonds covalently to its target",
+   "difficulty": "medium",
    "family": "covalent-drugs",
    "note": "Covalent drugs were in medicine cabinets long before anyone designed them: aspirin went on sale in 1899, but its serine target was found only in the 1970s.",
    "sources": [
     "Boike, Henning and Nomura, Advances in covalent drug discovery, Nat Rev Drug Discov 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9403961/",
     "Recent Advances in Covalent Drug Discovery, Pharmaceuticals 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10220821/",
     "openFDA drug labels (indications and mechanisms), https://open.fda.gov/apis/drug/label/",
-    "General knowledge: indications of penicillins, MAO inhibitors, cholinesterase inhibitors and vigabatrin, taught in pharmacology courses"
+    "General knowledge: indications of penicillins, MAO inhibitors, cholinesterase inhibitors and vigabatrin, taught in pharmacology courses",
+    "Alka-Seltzer Hangover Relief label (aspirin 500 mg), https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc235b06-999e-221d-e053-2a95a90a0ce1"
    ],
    "answers": [
     {
@@ -134,7 +155,13 @@
       "headaches",
       "pain",
       "aches",
-      "minor aches and pains"
+      "minor aches and pains",
+      "cramps",
+      "period cramps",
+      "menstrual cramps",
+      "muscle aches",
+      "toothache",
+      "back pain"
      ]
     },
     {
@@ -166,7 +193,10 @@
      "aliases": [
       "strep",
       "strep infection",
-      "streptococcal pharyngitis"
+      "streptococcal pharyngitis",
+      "sore throat",
+      "tonsillitis",
+      "pharyngitis"
      ]
     },
     {
@@ -292,7 +322,10 @@
       "heart disease",
       "acute coronary syndrome",
       "coronary artery disease",
-      "ACS"
+      "ACS",
+      "cardiovascular disease",
+      "heart problems",
+      "cardiac disease"
      ]
     },
     {
@@ -664,7 +697,7 @@
     },
     {
      "answer": "Head lice",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lice",
       "pediculosis"
@@ -672,11 +705,11 @@
     },
     {
      "answer": "Anthrax",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Reversal of muscle relaxants",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neuromuscular blockade reversal",
       "reversal of paralysis",
@@ -698,18 +731,70 @@
     {
      "answer": "Gout",
      "tier": "low"
+    },
+    {
+     "answer": "Inflammation",
+     "tier": "high",
+     "aliases": [
+      "inflammatory disease",
+      "swelling",
+      "inflammatory conditions"
+     ]
+    },
+    {
+     "answer": "Skin infection",
+     "tier": "mid",
+     "aliases": [
+      "cellulitis",
+      "impetigo",
+      "skin and soft tissue infection",
+      "wound infection"
+     ]
+    },
+    {
+     "answer": "Hangover",
+     "tier": "off",
+     "aliases": [
+      "hangovers",
+      "hungover"
+     ]
+    },
+    {
+     "answer": "Testicular cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Ovarian cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Bladder cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Brain cancer",
+     "tier": "low",
+     "aliases": [
+      "brain tumor",
+      "glioblastoma",
+      "glioma",
+      "GBM"
+     ]
+    },
+    {
+     "answer": "Melanoma",
+     "tier": "low"
     }
    ],
    "reject": [
-    "melanoma",
     "HIV",
     "high cholesterol"
    ]
   },
   {
    "id": "chemical-probes-03",
-   "text": "Name a property, control or test that makes people trust a small molecule as a chemical probe",
-   "difficulty": "easy",
+   "text": "Name a sign that a small molecule is a good chemical probe",
+   "difficulty": "medium",
    "family": "probe-quality",
    "note": "The SGC asks its epigenetic probes for potency under 100 nM, over 30-fold selectivity within the protein family, and on-target effects in cells below 1 μM.",
    "sources": [
@@ -729,7 +814,10 @@
       "few off-targets",
       "target specificity",
       "high selectivity",
-      "good selectivity"
+      "good selectivity",
+      "clean off-target profile",
+      "clean profile",
+      "selective over related proteins"
      ]
     },
     {
@@ -753,7 +841,12 @@
       "binding",
       "strong affinity",
       "efficacy",
-      "activity"
+      "activity",
+      "low nM IC50",
+      "low nanomolar",
+      "sub-micromolar potency",
+      "nM potency",
+      "low IC50 value"
      ]
     },
     {
@@ -769,7 +862,10 @@
       "cell activity",
       "gets into cells",
       "cell penetration",
-      "bioavailability in cells"
+      "bioavailability in cells",
+      "gets into the cell",
+      "enters cells",
+      "cell uptake"
      ]
     },
     {
@@ -864,7 +960,10 @@
       "MOA",
       "understood mechanism",
       "mode of action",
-      "proven mechanism of action"
+      "proven mechanism of action",
+      "known target",
+      "defined target",
+      "known binding target"
      ]
     },
     {
@@ -881,7 +980,9 @@
       "no aggregation",
       "no assay interference",
       "no nuisance behavior",
-      "low reactivity"
+      "low reactivity",
+      "not PAINS",
+      "not a PAINS compound"
      ]
     },
     {
@@ -949,16 +1050,22 @@
      ]
     },
     {
-     "answer": "Open availability",
-     "tier": "low",
+     "answer": "Easy to buy",
+     "tier": "off",
      "aliases": [
+      "Open availability",
       "availability",
       "commercially available",
       "freely available",
-      "easy to buy",
       "available to everyone",
       "accessibility",
-      "commercial availability"
+      "commercial availability",
+      "available",
+      "you can buy it",
+      "cheap",
+      "low cost",
+      "affordable",
+      "free to share"
      ]
     },
     {
@@ -1017,7 +1124,7 @@
     },
     {
      "answer": "Reversibility",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "reversible",
       "washout",
@@ -1028,7 +1135,7 @@
     },
     {
      "answer": "Fast action",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "speed",
       "fast acting",
@@ -1037,6 +1144,28 @@
       "temporal control",
       "fast kinetics",
       "rapid"
+     ]
+    },
+    {
+     "answer": "Structure-activity relationship",
+     "tier": "low",
+     "aliases": [
+      "SAR",
+      "clear SAR",
+      "SAR series",
+      "analogs with SAR",
+      "related analogs"
+     ]
+    },
+    {
+     "answer": "Published characterization",
+     "tier": "low",
+     "aliases": [
+      "publication",
+      "published",
+      "well characterized",
+      "well-characterized",
+      "literature validation"
      ]
     }
    ]
@@ -1519,8 +1648,8 @@
   },
   {
    "id": "chemical-probes-05",
-   "text": "Name a nerve agent, pesticide or drug that works by modifying the active-site serine of acetylcholinesterase",
-   "difficulty": "easy",
+   "text": "Name a nerve agent, pesticide or drug that blocks acetylcholinesterase",
+   "difficulty": "medium",
    "family": "cholinesterase-inhibitors",
    "note": "Novichok is Russian for \"newcomer\". Nerve agents and organophosphate pesticides phosphorylate the same serine, which is why they share antidotes.",
    "sources": [
@@ -1536,7 +1665,8 @@
      "tier": "well",
      "aliases": [
       "GB",
-      "sarin gas"
+      "sarin gas",
+      "sarin nerve agent"
      ]
     },
     {
@@ -1549,7 +1679,7 @@
     },
     {
      "answer": "Organophosphates",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "organophosphate",
       "OPs",
@@ -1572,7 +1702,6 @@
      "answer": "Malathion",
      "tier": "high",
      "aliases": [
-      "malaoxon",
       "Ovide"
      ]
     },
@@ -1580,7 +1709,6 @@
      "answer": "Parathion",
      "tier": "high",
      "aliases": [
-      "paraoxon",
       "ethyl parathion",
       "parathion-ethyl"
      ]
@@ -1644,9 +1772,12 @@
     },
     {
      "answer": "Physostigmine",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "eserine"
+      "eserine",
+      "Calabar bean",
+      "Calabar bean alkaloid",
+      "Antilirium"
      ]
     },
     {
@@ -1925,64 +2056,144 @@
     },
     {
      "answer": "Ethyl sarin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GE"
      ]
     },
     {
      "answer": "Dicrotophos",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quinalphos",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phosalone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chlorpyrifos-methyl",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dimefox",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mipafox",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Schradan",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ethoprop",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ethoprophos"
      ]
     },
     {
      "answer": "Fosthiazate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Azamethiphos",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Promecarb",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Donepezil",
+     "tier": "well",
+     "aliases": [
+      "Aricept",
+      "Aricept ODT"
+     ]
+    },
+    {
+     "answer": "Nerve agents",
+     "tier": "high",
+     "aliases": [
+      "nerve agent",
+      "nerve gas",
+      "nerve gases",
+      "chemical weapon",
+      "nerve poison"
+     ]
+    },
+    {
+     "answer": "Galantamine",
+     "tier": "mid",
+     "aliases": [
+      "Razadyne",
+      "Reminyl",
+      "galanthamine"
+     ]
+    },
+    {
+     "answer": "Tacrine",
+     "tier": "mid",
+     "aliases": [
+      "Cognex",
+      "tetrahydroaminoacridine"
+     ]
+    },
+    {
+     "answer": "Huperzine A",
+     "tier": "low",
+     "aliases": [
+      "huperzine",
+      "Huperzia serrata alkaloid"
+     ]
+    },
+    {
+     "answer": "Edrophonium",
+     "tier": "low",
+     "aliases": [
+      "Enlon",
+      "Tensilon"
+     ]
+    },
+    {
+     "answer": "Cholinesterase inhibitors",
+     "tier": "mid",
+     "aliases": [
+      "cholinesterase inhibitor",
+      "AChE inhibitor",
+      "AChE inhibitors",
+      "acetylcholinesterase inhibitor",
+      "anticholinesterase",
+      "anticholinesterases",
+      "acetylcholinesterase inhibitors"
+     ]
+    },
+    {
+     "answer": "Malaoxon",
+     "tier": "low"
+    },
+    {
+     "answer": "Paraoxon",
+     "tier": "low",
+     "aliases": [
+      "paraoxon-ethyl"
+     ]
+    },
+    {
+     "answer": "Ambenonium",
+     "tier": "low"
+    },
+    {
+     "answer": "Demecarium",
+     "tier": "low"
     }
    ],
    "reject": [
-    "donepezil",
-    "galantamine",
-    "tacrine",
-    "edrophonium",
     "permethrin",
     "imidacloprid",
     "DDT",
@@ -1995,8 +2206,8 @@
   },
   {
    "id": "chemical-probes-06",
-   "text": "Name something in a cell, its culture medium or a lab buffer that can soak up a cysteine-reactive probe",
-   "difficulty": "easy",
+   "text": "Name something in a cell or buffer that can use up a cysteine-reactive probe",
+   "difficulty": "medium",
    "family": "thiol-scavengers",
    "note": "Glutathione sits at roughly 1 to 10 mM inside human cells, so it usually outnumbers a covalent probe by about a thousand to one.",
    "sources": [
@@ -2088,7 +2299,15 @@
       "thiols",
       "free thiols",
       "proteins",
-      "other cellular proteins"
+      "other cellular proteins",
+      "thiol",
+      "protein",
+      "cell lysate",
+      "lysate",
+      "cellular proteins",
+      "sulfhydryl",
+      "sulfhydryls",
+      "proteome"
      ]
     },
     {
@@ -2101,12 +2320,14 @@
     },
     {
      "answer": "Hydrogen sulfide",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "H2S",
       "sulfide",
       "hydrosulfide",
-      "sodium sulfide"
+      "sodium sulfide",
+      "hydrogen sulphide",
+      "rotten egg gas"
      ]
     },
     {
@@ -2239,7 +2460,7 @@
     },
     {
      "answer": "Metallothionein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "metallothioneins",
       "MT1"
@@ -2247,22 +2468,69 @@
     },
     {
      "answer": "Cysteinylglycine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cys-Gly"
      ]
     },
     {
      "answer": "Mycothiol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bacillithiol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Trypanothione",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Reducing agents",
+     "tier": "mid",
+     "aliases": [
+      "reducing agent",
+      "reductant",
+      "reductants",
+      "reducing reagent",
+      "thiol reducing agent"
+     ]
+    },
+    {
+     "answer": "Tris buffer",
+     "tier": "low",
+     "aliases": [
+      "Tris",
+      "Tris-HCl",
+      "Tris base",
+      "primary amine buffer",
+      "amine"
+     ]
+    },
+    {
+     "answer": "Nucleophiles",
+     "tier": "low",
+     "aliases": [
+      "nucleophile",
+      "other nucleophiles",
+      "amines",
+      "nucleophilic reagent"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "low",
+     "aliases": [
+      "lysines",
+      "lysine side chains"
+     ]
+    },
+    {
+     "answer": "Histidine",
+     "tier": "low",
+     "aliases": [
+      "histidines"
+     ]
     }
    ],
    "reject": [
@@ -2274,8 +2542,8 @@
   },
   {
    "id": "chemical-probes-07",
-   "text": "Name a company or lab that stamps its own letter code on compounds, like GSK in GSK-J4 (the code counts too)",
-   "difficulty": "easy",
+   "text": "Name a drug company whose initials appear in compound names, like GSK in GSK-J4",
+   "difficulty": "medium",
    "family": "compound-codes",
    "note": "ABT-199 kept its Abbott code in early papers, then Abbott spun off AbbVie and the compound became the leukemia drug venetoclax.",
    "sources": [
@@ -2312,7 +2580,8 @@
       "AZ",
       "Astra",
       "Zeneca",
-      "ZD"
+      "ZD",
+      "Astra Zeneca"
      ]
     },
     {
@@ -2323,7 +2592,9 @@
       "MRK",
       "Merck Sharp and Dohme",
       "MSD",
-      "L"
+      "L",
+      "Merck & Co",
+      "Merck and Co"
      ]
     },
     {
@@ -2368,7 +2639,8 @@
       "BMS",
       "Bristol-Myers Squibb",
       "Bristol Myers",
-      "BMY"
+      "BMY",
+      "Bristol"
      ]
     },
     {
@@ -2431,7 +2703,10 @@
      "answer": "Sanofi",
      "tier": "mid",
      "aliases": [
-      "SAR"
+      "SAR",
+      "Sanofi-Aventis",
+      "Aventis",
+      "Hoechst Marion Roussel"
      ]
     },
     {
@@ -2497,7 +2772,10 @@
       "ML",
       "NCGC",
       "National Institutes of Health",
-      "NIH Molecular Libraries"
+      "NIH Molecular Libraries",
+      "MLPCN",
+      "Molecular Libraries Probe Production Centers Network",
+      "ML probes"
      ]
     },
     {
@@ -2906,7 +3184,7 @@
     },
     {
      "answer": "Sterling-Winthrop",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "WIN",
       "Sterling Winthrop"
@@ -2914,14 +3192,14 @@
     },
     {
      "answer": "Ontario Institute for Cancer Research",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OICR"
      ]
     },
     {
      "answer": "Institute of Cancer Research",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CCT",
       "ICR",
@@ -2985,7 +3263,7 @@
     },
     {
      "answer": "Foghorn",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FHT",
       "Foghorn Therapeutics"
@@ -2993,7 +3271,7 @@
     },
     {
      "answer": "Emory",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EIDD",
       "Emory University"
@@ -3001,14 +3279,14 @@
     },
     {
      "answer": "Nurix",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NX"
      ]
     },
     {
      "answer": "Broad Institute",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BRD",
       "Broad"
@@ -3016,24 +3294,149 @@
     },
     {
      "answer": "Research Triangle Institute",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RTI"
      ]
     },
     {
      "answer": "Amersham",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AH"
+     ]
+    },
+    {
+     "answer": "University of Dundee",
+     "tier": "low",
+     "aliases": [
+      "Dundee",
+      "DDD",
+      "DDU",
+      "Drug Discovery Unit Dundee"
+     ]
+    },
+    {
+     "answer": "BioNTech",
+     "tier": "off",
+     "aliases": [
+      "BNT",
+      "BioNTech SE"
+     ]
+    },
+    {
+     "answer": "Agios",
+     "tier": "low",
+     "aliases": [
+      "Agios Pharmaceuticals"
+     ]
+    },
+    {
+     "answer": "Ono",
+     "tier": "low",
+     "aliases": [
+      "ONO Pharmaceutical",
+      "Ono Pharmaceuticals"
+     ]
+    },
+    {
+     "answer": "Loxo Oncology",
+     "tier": "low",
+     "aliases": [
+      "Loxo"
+     ]
+    },
+    {
+     "answer": "Ariad",
+     "tier": "low",
+     "aliases": [
+      "AP",
+      "Ariad Pharmaceuticals"
+     ]
+    },
+    {
+     "answer": "Relay Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "RLY",
+      "Relay"
+     ]
+    },
+    {
+     "answer": "Nuvalent",
+     "tier": "low",
+     "aliases": [
+      "NVL"
+     ]
+    },
+    {
+     "answer": "Nimbus",
+     "tier": "low",
+     "aliases": [
+      "NDI",
+      "Nimbus Therapeutics"
+     ]
+    },
+    {
+     "answer": "Deciphera",
+     "tier": "low",
+     "aliases": [
+      "DCC"
+     ]
+    },
+    {
+     "answer": "Biohaven",
+     "tier": "low",
+     "aliases": [
+      "BHV"
+     ]
+    },
+    {
+     "answer": "Alnylam",
+     "tier": "low",
+     "aliases": [
+      "ALN"
+     ]
+    },
+    {
+     "answer": "Denali",
+     "tier": "low",
+     "aliases": [
+      "DNL",
+      "Denali Therapeutics"
+     ]
+    },
+    {
+     "answer": "Cytokinetics",
+     "tier": "low",
+     "aliases": [
+      "CK"
+     ]
+    },
+    {
+     "answer": "Syndax",
+     "tier": "low",
+     "aliases": [
+      "SNDX"
+     ]
+    },
+    {
+     "answer": "Shionogi",
+     "tier": "low"
+    },
+    {
+     "answer": "C4 Therapeutics",
+     "tier": "low",
+     "aliases": [
+      "CFT"
      ]
     }
    ]
   },
   {
    "id": "chemical-probes-08",
-   "text": "Name a tag, handle or label built into a probe so the proteins it catches can be seen or fished out",
-   "difficulty": "easy",
+   "text": "Name a tag or handle built into a chemical probe",
+   "difficulty": "medium",
    "family": "probe-tags",
    "note": "Many labs now build in only a tiny alkyne and attach the bulky dye or biotin later by click chemistry, because big tags can keep a probe out of cells.",
    "sources": [
@@ -3044,7 +3447,12 @@
    "answers": [
     {
      "answer": "Biotin",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "affinity tag",
+      "biotin tag",
+      "biotinylated"
+     ]
     },
     {
      "answer": "Alkyne",
@@ -3054,7 +3462,9 @@
       "propargyl",
       "clickable alkyne",
       "click handle",
-      "propargyl group"
+      "propargyl group",
+      "alkyne tag",
+      "alkyne handle"
      ]
     },
     {
@@ -3065,14 +3475,20 @@
       "fluorescent tag",
       "dye",
       "fluorescent label",
-      "fluorescence"
+      "fluorescence",
+      "fluorescent probe",
+      "fluorescent handle",
+      "fluor",
+      "fluorescent"
      ]
     },
     {
      "answer": "Azide",
      "tier": "high",
      "aliases": [
-      "azido"
+      "azido",
+      "click azide",
+      "azido group"
      ]
     },
     {
@@ -3106,8 +3522,7 @@
      "tier": "mid",
      "aliases": [
       "FITC",
-      "FAM",
-      "FP-fluorescein"
+      "FAM"
      ]
     },
     {
@@ -3190,9 +3605,6 @@
      "aliases": [
       "strained alkyne",
       "cyclooctyne",
-      "BCN",
-      "DIBO",
-      "bicyclononyne",
       "dibenzocyclooctyne",
       "ADIBO"
      ]
@@ -3326,11 +3738,13 @@
     },
     {
      "answer": "Gold nanoparticle",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "gold",
       "nanogold",
-      "colloidal gold"
+      "colloidal gold",
+      "gold nanoparticles",
+      "gold particle"
      ]
     },
     {
@@ -3362,7 +3776,7 @@
     },
     {
      "answer": "Dinitrophenyl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DNP",
       "2,4-dinitrophenyl"
@@ -3370,14 +3784,14 @@
     },
     {
      "answer": "Digoxigenin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DIG"
      ]
     },
     {
      "answer": "Fluorous tag",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "perfluoroalkyl",
       "fluorous"
@@ -3385,7 +3799,7 @@
     },
     {
      "answer": "Phosphonic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phosphonate",
       "phosphonate handle",
@@ -3395,7 +3809,7 @@
     },
     {
      "answer": "Positron emitter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PET label",
       "fluorine-18",
@@ -3403,12 +3817,112 @@
       "18F",
       "PET isotope"
      ]
+    },
+    {
+     "answer": "Diazirine",
+     "tier": "mid",
+     "aliases": [
+      "diazirines",
+      "photo-diazirine",
+      "photocrosslinker",
+      "photo-crosslinker",
+      "photocrosslinking group",
+      "photoreactive group",
+      "photo-reactive group",
+      "photoaffinity group",
+      "trifluoromethylphenyl diazirine",
+      "aryl diazirine"
+     ]
+    },
+    {
+     "answer": "Benzophenone",
+     "tier": "low",
+     "aliases": [
+      "benzophenones",
+      "benzophenone photocrosslinker"
+     ]
+    },
+    {
+     "answer": "Aryl azide",
+     "tier": "low",
+     "aliases": [
+      "phenyl azide",
+      "photoreactive azide",
+      "aryl azides"
+     ]
+    },
+    {
+     "answer": "PEG linker",
+     "tier": "mid",
+     "aliases": [
+      "PEG",
+      "polyethylene glycol",
+      "linker",
+      "spacer",
+      "alkyl linker",
+      "PEG spacer",
+      "polyethylene glycol linker"
+     ]
+    },
+    {
+     "answer": "Cleavable linker",
+     "tier": "low",
+     "aliases": [
+      "TEV",
+      "TEV site",
+      "TEV cleavage site",
+      "disulfide linker",
+      "acid-cleavable linker",
+      "photocleavable linker",
+      "cleavable tag",
+      "cleavable handle"
+     ]
+    },
+    {
+     "answer": "Warhead",
+     "tier": "low",
+     "aliases": [
+      "reactive group",
+      "covalent warhead",
+      "electrophile",
+      "electrophilic warhead",
+      "reactive warhead"
+     ]
+    },
+    {
+     "answer": "Myc tag",
+     "tier": "low",
+     "aliases": [
+      "Myc",
+      "c-Myc tag",
+      "Myc epitope"
+     ]
+    },
+    {
+     "answer": "Spin label",
+     "tier": "low",
+     "aliases": [
+      "nitroxide",
+      "TEMPO",
+      "MTSL",
+      "nitroxide spin label"
+     ]
+    },
+    {
+     "answer": "BCN",
+     "tier": "low",
+     "aliases": [
+      "bicyclononyne"
+     ]
+    },
+    {
+     "answer": "DIBO",
+     "tier": "low"
     }
    ],
    "reject": [
     "streptavidin",
     "avidin",
-    "diazirine",
     "maleimide",
     "click chemistry"
    ]
@@ -4472,7 +4986,7 @@
   },
   {
    "id": "chemical-probes-11",
-   "text": "Name an electrophilic group or reagent used to form a covalent bond with a cysteine in a protein",
+   "text": "Name a reactive group that forms a covalent bond with cysteine",
    "difficulty": "medium",
    "family": "warheads",
    "note": "Adding a nitrile to an acrylamide makes it more electrophilic yet lets the thiol fall off again, the trick behind reversible cyanoacrylamide drugs.",
@@ -4481,7 +4995,8 @@
     "Boike, Henning and Nomura, Advances in covalent drug discovery, Nat Rev Drug Discov 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9403961/",
     "Covalent Modifiers: alpha,beta-unsaturated carbonyls and thiols, J Med Chem 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5308545/",
     "Ebselen bonds to Mpro cysteine, https://pubmed.ncbi.nlm.nih.gov/37748316/",
-    "General knowledge: thiol-reactive bioconjugation reagents"
+    "General knowledge: thiol-reactive bioconjugation reagents",
+    "Reversible thiol addition to 2-cyanoacrylates, Serafimova et al. 2012, https://pmc.ncbi.nlm.nih.gov/articles/PMC3657615"
    ],
    "answers": [
     {
@@ -4510,19 +5025,32 @@
       "alpha,beta-unsaturated ketone",
       "alpha beta unsaturated ketone",
       "enal",
-      "enals"
+      "enals",
+      "vinyl ketone",
+      "methyl vinyl ketone",
+      "chalcone",
+      "chalcones",
+      "alpha-beta unsaturated carbonyl",
+      "conjugated enone",
+      "Michael acceptors",
+      "conjugate acceptor",
+      "acrolein"
      ]
     },
     {
      "answer": "Iodoacetamide",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "IAA",
       "iodoacetic acid",
       "iodoacetamide alkyne",
       "IA-alkyne",
       "iodoacetate",
-      "haloacetamide"
+      "haloacetamide",
+      "haloacetamides",
+      "iodoacetamides",
+      "IAM",
+      "iodacetamide"
      ]
     },
     {
@@ -4570,7 +5098,8 @@
       "pyridyl disulfide",
       "2-pyridyl disulfide",
       "activated disulfide",
-      "dithiopyridine"
+      "dithiopyridine",
+      "thiol-disulfide exchange"
      ]
     },
     {
@@ -4586,7 +5115,8 @@
      "answer": "Aldehyde",
      "tier": "mid",
      "aliases": [
-      "aldehydes"
+      "aldehydes",
+      "formaldehyde"
      ]
     },
     {
@@ -4656,7 +5186,9 @@
       "isothiocyanates",
       "ITC",
       "sulforaphane",
-      "AITC"
+      "AITC",
+      "wasabi",
+      "allyl isothiocyanate"
      ]
     },
     {
@@ -4675,7 +5207,13 @@
       "heteroaryl halide",
       "dichlorotriazine",
       "fluoronitrobenzene",
-      "GW9662"
+      "GW9662",
+      "aryl halide",
+      "aryl halides",
+      "2-chloropyridine",
+      "nitroaryl halide",
+      "halopyridine",
+      "fluoroarene"
      ]
     },
     {
@@ -4694,8 +5232,7 @@
       "dimethyl fumarate",
       "fumarate ester",
       "fumaric ester",
-      "monomethyl fumarate",
-      "maleate"
+      "monomethyl fumarate"
      ]
     },
     {
@@ -4722,7 +5259,8 @@
      "tier": "low",
      "aliases": [
       "2-fluoroacrylamide",
-      "fluoroacrylamide"
+      "fluoroacrylamide",
+      "alpha-halo acrylamide"
      ]
     },
     {
@@ -4803,10 +5341,10 @@
      ]
     },
     {
-     "answer": "Vinyl ester",
+     "answer": "Acrylate",
      "tier": "low",
      "aliases": [
-      "acrylate",
+      "Vinyl ester",
       "vinylogous ester",
       "vinyl methyl ester",
       "acrylate ester",
@@ -4953,7 +5491,7 @@
     },
     {
      "answer": "Bicyclobutane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bicyclo[1.1.0]butane",
       "BCB",
@@ -4963,11 +5501,11 @@
     },
     {
      "answer": "Cyclopropenone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ethynylbenziodoxolone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EBX",
       "ethynyl benziodoxolone"
@@ -4975,23 +5513,119 @@
     },
     {
      "answer": "1,2,4-Thiadiazole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thiadiazole"
      ]
     },
     {
      "answer": "Alkynyl benzoxazine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Palladium oxidative addition complex",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "palladium",
       "organopalladium",
       "palladium reagent",
       "aryl palladium"
+     ]
+    },
+    {
+     "answer": "Electrophile",
+     "tier": "mid",
+     "aliases": [
+      "electrophiles",
+      "warhead",
+      "covalent warhead",
+      "electrophilic warhead"
+     ]
+    },
+    {
+     "answer": "Sulfonyl fluoride",
+     "tier": "low",
+     "aliases": [
+      "sulfonyl fluorides",
+      "SuFEx",
+      "fluorosulfate",
+      "SuFEx electrophile",
+      "sulfur fluoride exchange"
+     ]
+    },
+    {
+     "answer": "Acrylonitrile",
+     "tier": "low",
+     "aliases": [
+      "acrylonitriles",
+      "vinyl cyanide"
+     ]
+    },
+    {
+     "answer": "Thiocyanate",
+     "tier": "low",
+     "aliases": [
+      "thiocyanates",
+      "cyanyl group",
+      "SCN"
+     ]
+    },
+    {
+     "answer": "Cyanoenone",
+     "tier": "low",
+     "aliases": [
+      "bardoxolone",
+      "CDDO",
+      "CDDO-Me",
+      "cyano enone",
+      "cyanoenones"
+     ]
+    },
+    {
+     "answer": "Maleate",
+     "tier": "low",
+     "aliases": [
+      "maleic ester",
+      "maleic anhydride"
+     ]
+    },
+    {
+     "answer": "Cyanoacrylate (super glue)",
+     "tier": "off",
+     "aliases": [
+      "cyanoacrylate",
+      "cyanoacrylates",
+      "2-cyanoacrylate",
+      "super glue",
+      "superglue",
+      "krazy glue"
+     ]
+    },
+    {
+     "answer": "Thioester",
+     "tier": "low",
+     "aliases": [
+      "thioesters",
+      "native chemical ligation"
+     ]
+    },
+    {
+     "answer": "Cyanobenzothiazole",
+     "tier": "low",
+     "aliases": [
+      "2-cyanobenzothiazole",
+      "CBT"
+     ]
+    },
+    {
+     "answer": "Alkene",
+     "tier": "low",
+     "aliases": [
+      "alkenes",
+      "thiol-ene",
+      "olefin",
+      "vinyl group",
+      "vinyl"
      ]
     }
    ],
@@ -5008,7 +5642,7 @@
   },
   {
    "id": "chemical-probes-12",
-   "text": "Name a method scientists use to find out which protein a small molecule binds or acts through",
+   "text": "Name a way to find out which protein a small molecule binds",
    "difficulty": "medium",
    "family": "target-id",
    "note": "FKBP12, calcineurin and mTOR all came to light because chemists wanted to know how FK506, cyclosporine and rapamycin work.",
@@ -5049,7 +5683,7 @@
     },
     {
      "answer": "ABPP",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "activity-based protein profiling",
       "activity based protein profiling",
@@ -5085,7 +5719,13 @@
       "photo-crosslinking",
       "photoaffinity labelling",
       "photoaffinity probe",
-      "diazirine probe"
+      "diazirine probe",
+      "crosslinking",
+      "cross-linking",
+      "UV crosslinking",
+      "UV cross-linking",
+      "crosslinker",
+      "photo crosslinker"
      ]
     },
     {
@@ -5115,19 +5755,20 @@
     },
     {
      "answer": "Mass spectrometry",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "proteomics",
       "mass spec",
       "LC-MS",
       "quantitative proteomics",
       "LC-MS/MS",
-      "MS"
+      "MS",
+      "chemoproteomic mass spec"
      ]
     },
     {
      "answer": "DARTS",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "drug affinity responsive target stability"
      ]
@@ -5150,7 +5791,12 @@
       "siRNA screen",
       "shRNA screen",
       "RNAi",
-      "knockdown"
+      "knockdown",
+      "siRNA",
+      "shRNA",
+      "siRNA knockdown",
+      "gene knockdown",
+      "RNAi knockdown"
      ]
     },
     {
@@ -5182,7 +5828,7 @@
     },
     {
      "answer": "Docking",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "molecular docking",
       "inverse docking",
@@ -5193,7 +5839,15 @@
       "AI prediction",
       "machine learning",
       "target prediction",
-      "AlphaFold"
+      "AlphaFold",
+      "in silico",
+      "computational",
+      "virtual docking",
+      "molecular modeling",
+      "computational modeling",
+      "modeling",
+      "Glide",
+      "AutoDock"
      ]
     },
     {
@@ -5430,7 +6084,11 @@
       "crystallography",
       "cryo-EM",
       "structure determination",
-      "X-ray"
+      "X-ray",
+      "co-crystal structure",
+      "cocrystal",
+      "co-crystallography",
+      "structural biology"
      ]
     },
     {
@@ -5450,7 +6108,7 @@
     },
     {
      "answer": "Side-effect similarity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "side effect similarity",
       "side-effect profiling",
@@ -5460,21 +6118,84 @@
     },
     {
      "answer": "PISA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "proteome integral solubility alteration"
      ]
     },
     {
      "answer": "Biochemical suppression",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Drug Western",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "drug western",
       "far-western"
+     ]
+    },
+    {
+     "answer": "Isothermal titration calorimetry",
+     "tier": "low",
+     "aliases": [
+      "ITC",
+      "calorimetry",
+      "isothermal calorimetry"
+     ]
+    },
+    {
+     "answer": "NMR",
+     "tier": "low",
+     "aliases": [
+      "nuclear magnetic resonance",
+      "protein NMR",
+      "HSQC",
+      "ligand-observed NMR",
+      "chemical shift perturbation",
+      "NMR screening"
+     ]
+    },
+    {
+     "answer": "Fluorescence polarization",
+     "tier": "low",
+     "aliases": [
+      "FP",
+      "fluorescence anisotropy",
+      "FP assay",
+      "fluorescence polarisation"
+     ]
+    },
+    {
+     "answer": "NanoBRET",
+     "tier": "low",
+     "aliases": [
+      "BRET",
+      "nano-BRET",
+      "bioluminescence resonance energy transfer",
+      "NanoBRET target engagement"
+     ]
+    },
+    {
+     "answer": "Western blot",
+     "tier": "low",
+     "aliases": [
+      "western",
+      "immunoblot",
+      "western blotting",
+      "immunoblotting"
+     ]
+    },
+    {
+     "answer": "Knockout cells",
+     "tier": "mid",
+     "aliases": [
+      "knockout",
+      "knock out",
+      "CRISPR knockout",
+      "gene knockout",
+      "KO cells",
+      "knock-out"
      ]
     }
    ]
@@ -6251,14 +6972,15 @@
   },
   {
    "id": "chemical-probes-15",
-   "text": "Name a way a compound can look like a hit in a screening assay without truly and selectively acting on the target",
+   "text": "Name a way that a compound can fool you in a drug screen",
    "difficulty": "medium",
    "family": "screening-artifacts",
    "note": "A drop of detergent such as Triton X-100 is a classic test: if the \"inhibition\" vanishes, the compound was probably clumping into aggregates.",
    "sources": [
     "Dahlin et al., PAINS in the assay, J Med Chem 2015 (sources of assay interference), https://pmc.ncbi.nlm.nih.gov/articles/PMC4360378/",
     "Baell and Nissink, Seven Year Itch: PAINS in 2017, ACS Chem Biol 2018, https://pmc.ncbi.nlm.nih.gov/articles/PMC5778390/",
-    "Arrowsmith et al., The promise and peril of chemical probes, 2015, https://pmc.ncbi.nlm.nih.gov/articles/PMC4706458/"
+    "Arrowsmith et al., The promise and peril of chemical probes, 2015, https://pmc.ncbi.nlm.nih.gov/articles/PMC4706458/",
+    "Bosutinib isomer sold under the wrong name, https://www.chemistryworld.com/news/pfizers-response-to-compound-fraud-spotlights-quality-issues/9234.article"
    ],
    "answers": [
     {
@@ -6273,7 +6995,12 @@
       "forms aggregates",
       "micelle formation",
       "aggregating",
-      "colloid formation"
+      "colloid formation",
+      "aggregator",
+      "aggregators",
+      "compound aggregation",
+      "aggregate formation",
+      "aggregates in the assay"
      ]
     },
     {
@@ -6286,7 +7013,12 @@
       "it fluoresces",
       "fluorescent compound",
       "being fluorescent",
-      "fluorescent"
+      "fluorescent",
+      "fluorescent interference",
+      "fluorescence interference",
+      "optical interference",
+      "spectral interference",
+      "intrinsic color"
      ]
     },
     {
@@ -6322,7 +7054,9 @@
       "being toxic",
       "cell killing",
       "killing cells",
-      "cell lysis"
+      "cell lysis",
+      "cell stress",
+      "killing cells nonspecifically"
      ]
     },
     {
@@ -6466,7 +7200,9 @@
       "surfactant",
       "lyses cells",
       "detergent-like behavior",
-      "membrane perturbation"
+      "membrane perturbation",
+      "detergent",
+      "detergent-like effect"
      ]
     },
     {
@@ -6481,7 +7217,9 @@
       "hydrolysis",
       "degrades in DMSO",
       "decomposition",
-      "compound instability"
+      "compound instability",
+      "compound degradation",
+      "unstable in solution"
      ]
     },
     {
@@ -6532,7 +7270,8 @@
       "acidifying the buffer",
       "alters pH",
       "pH shift",
-      "pH effect"
+      "pH effect",
+      "pH"
      ]
     },
     {
@@ -6591,25 +7330,66 @@
     },
     {
      "answer": "Well-to-well carryover",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carryover",
       "cross-contamination",
-      "carry-over",
-      "mislabeled compound",
-      "wrong compound",
-      "compound mix-up"
+      "carry-over"
      ]
     },
     {
      "answer": "Lysosomal trapping",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phospholipidosis",
       "lysosomotropism",
       "cationic amphiphilic drug",
       "lysosomal accumulation",
       "cationic amphiphilic"
+     ]
+    },
+    {
+     "answer": "PAINS",
+     "tier": "high",
+     "aliases": [
+      "pan-assay interference compound",
+      "pan-assay interference compounds",
+      "PAIN",
+      "pan assay interference",
+      "PAINS compound",
+      "PAINS compounds",
+      "promiscuous compound"
+     ]
+    },
+    {
+     "answer": "Batch-to-batch variability",
+     "tier": "low",
+     "aliases": [
+      "batch variation",
+      "batch variability",
+      "lot variation",
+      "different batch",
+      "batch effects",
+      "lot-to-lot variability"
+     ]
+    },
+    {
+     "answer": "Mislabeled vial",
+     "tier": "off",
+     "aliases": [
+      "mislabeled compound",
+      "wrong compound",
+      "compound mix-up",
+      "mislabeled",
+      "mislabelled vial",
+      "mislabeling",
+      "wrong vial",
+      "wrong label",
+      "wrong structure",
+      "wrong isomer",
+      "wrong molecule",
+      "mislabeled tube",
+      "mix-up"
      ]
     }
    ]

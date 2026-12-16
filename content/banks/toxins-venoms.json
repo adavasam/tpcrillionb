@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "toxins-venoms-01",
-   "text": "Name an animal, other than a snake, that injects venom with a bite, sting or spine",
+   "text": "Name a venomous animal that is not a snake",
    "difficulty": "easy",
    "family": "venomous-animals",
    "note": "The platypus is one of the few venomous mammals: only adult males have working ankle spurs, and venom output peaks in the breeding season.",
@@ -35,7 +35,7 @@
     },
     {
      "answer": "Bee",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "bees",
       "honeybee",
@@ -43,7 +43,10 @@
       "bumblebee",
       "bumble bee",
       "killer bee",
-      "Apis mellifera"
+      "Apis mellifera",
+      "Africanized bee",
+      "Africanized honey bee",
+      "Africanized"
      ]
     },
     {
@@ -68,7 +71,7 @@
     },
     {
      "answer": "Jellyfish",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "jelly",
       "sea nettle",
@@ -145,7 +148,10 @@
       "cone shell",
       "Conus",
       "cone snails",
-      "snail"
+      "snail",
+      "textile cone",
+      "geography cone",
+      "cone"
      ]
     },
     {
@@ -177,7 +183,9 @@
      "tier": "mid",
      "aliases": [
       "Heloderma suspectum",
-      "Heloderma"
+      "Heloderma",
+      "Gila",
+      "Gila monster lizard"
      ]
     },
     {
@@ -193,7 +201,9 @@
      "tier": "mid",
      "aliases": [
       "centipedes",
-      "Scolopendra"
+      "Scolopendra",
+      "giant centipede",
+      "giant desert centipede"
      ]
     },
     {
@@ -219,7 +229,7 @@
     },
     {
      "answer": "Slow loris",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "loris",
       "pygmy slow loris",
@@ -355,7 +365,10 @@
       "puss caterpillar",
       "saddleback caterpillar",
       "asp caterpillar",
-      "moth caterpillar"
+      "moth caterpillar",
+      "hairy caterpillar",
+      "stinging caterpillar",
+      "Lonomia caterpillar"
      ]
     },
     {
@@ -392,22 +405,22 @@
     },
     {
      "answer": "Stargazer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "stargazer fish"
      ]
     },
     {
      "answer": "Toadfish",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rabbitfish",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fangblenny",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fang blenny",
       "blenny",
@@ -417,11 +430,11 @@
     },
     {
      "answer": "Remipede",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bloodworm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bristle worm",
       "Glycera"
@@ -429,14 +442,14 @@
     },
     {
      "answer": "European mole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mole"
      ]
     },
     {
      "answer": "Iberian ribbed newt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ribbed newt",
       "Pleurodeles",
@@ -445,7 +458,7 @@
     },
     {
      "answer": "Greening's frog",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bruno's casque-headed frog",
       "casque-headed frog"
@@ -453,7 +466,7 @@
     },
     {
      "answer": "Chimaera",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ratfish",
       "ghost shark"
@@ -461,7 +474,7 @@
     },
     {
      "answer": "Spiny dogfish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dogfish shark",
       "dogfish"
@@ -469,27 +482,77 @@
     },
     {
      "answer": "Assassin bug",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mouse spider",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Missulena"
      ]
     },
     {
      "answer": "Katipo",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "katipo spider"
+     ]
+    },
+    {
+     "answer": "Wolf spider",
+     "tier": "low",
+     "aliases": [
+      "wolf spiders",
+      "Lycosidae"
+     ]
+    },
+    {
+     "answer": "Huntsman spider",
+     "tier": "low",
+     "aliases": [
+      "huntsman",
+      "huntsman spiders"
+     ]
+    },
+    {
+     "answer": "Fireworm",
+     "tier": "low",
+     "aliases": [
+      "bearded fireworm",
+      "fireworms",
+      "Hermodice"
+     ]
+    },
+    {
+     "answer": "Blue dragon",
+     "tier": "low",
+     "aliases": [
+      "Glaucus atlanticus",
+      "blue glaucus",
+      "blue sea dragon",
+      "sea swallow"
+     ]
+    },
+    {
+     "answer": "Velvet ant",
+     "tier": "low",
+     "aliases": [
+      "cow killer"
+     ]
+    },
+    {
+     "answer": "Tick",
+     "tier": "low",
+     "aliases": [
+      "ticks",
+      "paralysis tick"
      ]
     }
    ]
   },
   {
    "id": "toxins-venoms-02",
-   "text": "Name a poison, venom or overdose that doctors can treat with a specific antidote",
+   "text": "Name a poison that has an antidote",
    "difficulty": "easy",
    "family": "antidotes",
    "note": "Plain ethanol can treat methanol poisoning: it keeps alcohol dehydrogenase busy, so less methanol is turned into toxic formic acid.",
@@ -515,7 +578,15 @@
       "narcotics",
       "methadone",
       "codeine",
-      "hydrocodone"
+      "hydrocodone",
+      "oxy",
+      "Percocet",
+      "Vicodin",
+      "Dilaudid",
+      "hydromorphone",
+      "tramadol",
+      "buprenorphine",
+      "Suboxone"
      ]
     },
     {
@@ -587,7 +658,7 @@
      ]
     },
     {
-     "answer": "Organophosphates (nerve agents and pesticides)",
+     "answer": "Organophosphates",
      "tier": "high",
      "aliases": [
       "organophosphate",
@@ -606,7 +677,8 @@
       "organophosphate pesticides",
       "pesticides",
       "insecticides",
-      "sarin gas"
+      "sarin gas",
+      "Organophosphates (nerve agents and pesticides)"
      ]
     },
     {
@@ -632,7 +704,13 @@
       "rat poison",
       "coumarin",
       "superwarfarin",
-      "brodifacoum"
+      "brodifacoum",
+      "blood thinners",
+      "blood thinner",
+      "blood thinner overdose",
+      "anticoagulant",
+      "anticoagulants",
+      "anticoagulant rodenticide"
      ]
     },
     {
@@ -648,7 +726,8 @@
      "tier": "high",
      "aliases": [
       "Hg",
-      "mercury poisoning"
+      "mercury poisoning",
+      "quicksilver"
      ]
     },
     {
@@ -668,7 +747,7 @@
      ]
     },
     {
-     "answer": "Digoxin and other cardiac glycosides",
+     "answer": "Digoxin",
      "tier": "mid",
      "aliases": [
       "digoxin",
@@ -678,7 +757,8 @@
       "digitoxin",
       "cardiac glycosides",
       "cardiac glycoside",
-      "digoxin overdose"
+      "digoxin overdose",
+      "Digoxin and other cardiac glycosides"
      ]
     },
     {
@@ -741,7 +821,9 @@
       "spider venom",
       "spider bite",
       "latrotoxin",
-      "spider"
+      "spider",
+      "widow bite",
+      "Latrodectus"
      ]
     },
     {
@@ -760,7 +842,7 @@
      ]
     },
     {
-     "answer": "Atropine and other anticholinergics",
+     "answer": "Atropine",
      "tier": "mid",
      "aliases": [
       "atropine",
@@ -771,7 +853,8 @@
       "Benadryl",
       "scopolamine",
       "jimsonweed",
-      "deadly nightshade"
+      "deadly nightshade",
+      "Atropine and other anticholinergics"
      ]
     },
     {
@@ -838,7 +921,7 @@
      ]
     },
     {
-     "answer": "Nitrites and other methemoglobin formers",
+     "answer": "Nitrites",
      "tier": "low",
      "aliases": [
       "nitrite",
@@ -848,7 +931,8 @@
       "dapsone",
       "methemoglobinemia",
       "benzocaine",
-      "nitrates"
+      "nitrates",
+      "Nitrites and other methemoglobin formers"
      ]
     },
     {
@@ -878,9 +962,7 @@
       "rocuronium",
       "vecuronium",
       "neuromuscular blocker",
-      "muscle relaxants",
-      "curare",
-      "tubocurarine"
+      "muscle relaxants"
      ]
     },
     {
@@ -922,12 +1004,13 @@
      ]
     },
     {
-     "answer": "Plutonium and americium",
+     "answer": "Plutonium",
      "tier": "low",
      "aliases": [
       "plutonium",
       "americium",
-      "curium"
+      "curium",
+      "Plutonium and americium"
      ]
     },
     {
@@ -996,40 +1079,41 @@
      ]
     },
     {
-     "answer": "False morel (gyromitrin)",
-     "tier": "off",
+     "answer": "False morel",
+     "tier": "low",
      "aliases": [
       "gyromitrin",
       "false morel",
       "Gyromitra",
       "monomethylhydrazine",
-      "hydrazine"
+      "hydrazine",
+      "False morel (gyromitrin)"
      ]
     },
     {
      "answer": "Diphtheria toxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "diphtheria"
      ]
     },
     {
      "answer": "Tetanus toxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetanus"
      ]
     },
     {
      "answer": "Anthrax toxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anthrax"
      ]
     },
     {
      "answer": "Doxorubicin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anthracycline",
       "daunorubicin",
@@ -1038,15 +1122,15 @@
     },
     {
      "answer": "Cobalt",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bismuth",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hydrogen sulfide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2S"
      ]
@@ -1054,6 +1138,24 @@
     {
      "answer": "Lewisite",
      "tier": "low"
+    },
+    {
+     "answer": "Heavy metals",
+     "tier": "low",
+     "aliases": [
+      "heavy metal",
+      "heavy metal poisoning",
+      "metal poisoning"
+     ]
+    },
+    {
+     "answer": "Curare",
+     "tier": "off",
+     "aliases": [
+      "tubocurarine",
+      "dart poison",
+      "arrow poison"
+     ]
     }
    ],
    "reject": [
@@ -1063,7 +1165,7 @@
   },
   {
    "id": "toxins-venoms-03",
-   "text": "Name a plant that is poisonous to people, in whole or in part",
+   "text": "Name a poisonous plant",
    "difficulty": "easy",
    "family": "poisonous-plants",
    "note": "Deadly nightshade, potato, tomato and tobacco are all in one plant family, the Solanaceae, and all of them make toxic alkaloids.",
@@ -1092,14 +1194,16 @@
      ]
     },
     {
-     "answer": "Poison ivy, oak or sumac",
+     "answer": "Poison ivy",
      "tier": "well",
      "aliases": [
       "poison ivy",
       "poison oak",
       "poison sumac",
       "Toxicodendron",
-      "Toxicodendron radicans"
+      "Toxicodendron radicans",
+      "Poison ivy, oak or sumac",
+      "poison ivy plant"
      ]
     },
     {
@@ -1118,7 +1222,9 @@
      "tier": "high",
      "aliases": [
       "Nerium",
-      "Nerium oleander"
+      "Nerium oleander",
+      "oleander leaves",
+      "oleander plant"
      ]
     },
     {
@@ -1150,7 +1256,9 @@
      "tier": "high",
      "aliases": [
       "Nicotiana",
-      "tree tobacco"
+      "tree tobacco",
+      "tobacco plant",
+      "tobacco leaves"
      ]
     },
     {
@@ -1159,7 +1267,12 @@
      "aliases": [
       "green potato",
       "potato sprouts",
-      "Solanum tuberosum"
+      "Solanum tuberosum",
+      "potato leaves",
+      "green potatoes",
+      "potato plant",
+      "potato sprout",
+      "potato eyes"
      ]
     },
     {
@@ -1214,7 +1327,7 @@
     },
     {
      "answer": "Rhubarb",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "rhubarb leaves"
      ]
@@ -1259,7 +1372,7 @@
      ]
     },
     {
-     "answer": "Peach, apricot or plum (the pits)",
+     "answer": "Peach pits",
      "tier": "mid",
      "aliases": [
       "peach",
@@ -1267,7 +1380,18 @@
       "apricot",
       "plum",
       "apricot pits",
-      "Prunus"
+      "Prunus",
+      "Peach, apricot or plum (the pits)",
+      "peach, apricot or plum pits",
+      "apricot kernels",
+      "apricot kernel",
+      "apricot seeds",
+      "cherry laurel pits",
+      "plum pits",
+      "peach seeds",
+      "fruit pits",
+      "stone fruit pits",
+      "almond pits"
      ]
     },
     {
@@ -1678,7 +1802,7 @@
     },
     {
      "answer": "Doll's eyes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "white baneberry",
       "baneberry"
@@ -1686,22 +1810,22 @@
     },
     {
      "answer": "Bittersweet nightshade",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bittersweet"
      ]
     },
     {
      "answer": "Black nightshade",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Jerusalem cherry",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Birthwort",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Aristolochia",
       "Dutchman's pipe"
@@ -1709,33 +1833,33 @@
     },
     {
      "answer": "Ragwort",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Privet",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bloodroot",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Desert rose",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Adenium"
      ]
     },
     {
      "answer": "Black locust",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "false acacia"
      ]
     },
     {
      "answer": "Cuckoo pint",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lords and ladies",
       "arum"
@@ -1743,40 +1867,40 @@
     },
     {
      "answer": "Grass pea",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Spindle tree",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spindle"
      ]
     },
     {
      "answer": "Daphne",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mezereon"
      ]
     },
     {
      "answer": "Tansy",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mescal bean",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Texas mountain laurel"
      ]
     },
     {
      "answer": "Moonseed",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hemlock water dropwort",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "water dropwort",
       "dead tongue"
@@ -1784,27 +1908,27 @@
     },
     {
      "answer": "Cocklebur",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chinaberry",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Darnel",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Corn cockle",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pasque flower",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Wood anemone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anemone",
       "windflower"
@@ -1906,7 +2030,10 @@
      "answer": "Wild parsnip",
      "tier": "low",
      "aliases": [
-      "parsnip"
+      "parsnip",
+      "poison parsnip",
+      "parsnip plant",
+      "Pastinaca"
      ]
     },
     {
@@ -1931,12 +2058,80 @@
      "aliases": [
       "liquorice"
      ]
+    },
+    {
+     "answer": "Jade plant",
+     "tier": "low",
+     "aliases": [
+      "Crassula",
+      "money plant",
+      "lucky plant",
+      "friendship tree"
+     ]
+    },
+    {
+     "answer": "Snake plant",
+     "tier": "low",
+     "aliases": [
+      "mother-in-law's tongue",
+      "Sansevieria",
+      "mother in law tongue"
+     ]
+    },
+    {
+     "answer": "Rubber plant",
+     "tier": "low",
+     "aliases": [
+      "Ficus",
+      "weeping fig",
+      "fig tree",
+      "rubber tree plant",
+      "ficus plant"
+     ]
+    },
+    {
+     "answer": "Fool's parsley",
+     "tier": "low",
+     "aliases": [
+      "Aethusa"
+     ]
+    },
+    {
+     "answer": "Eggplant",
+     "tier": "low",
+     "aliases": [
+      "eggplant leaves",
+      "aubergine"
+     ]
+    },
+    {
+     "answer": "Oak",
+     "tier": "low",
+     "aliases": [
+      "acorns",
+      "acorn"
+     ]
+    },
+    {
+     "answer": "Chrysanthemum",
+     "tier": "low",
+     "aliases": [
+      "chrysanthemums",
+      "mums"
+     ]
+    },
+    {
+     "answer": "Avocado",
+     "tier": "low",
+     "aliases": [
+      "avocado leaves"
+     ]
     }
    ]
   },
   {
    "id": "toxins-venoms-04",
-   "text": "Name a human disease or condition caused by a bacterial toxin",
+   "text": "Name a disease caused by a bacterial toxin",
    "difficulty": "easy",
    "family": "bacterial-toxins",
    "note": "Botulinum and tetanus toxins cut the same family of nerve proteins, yet one leaves muscles limp and the other locks them in spasm.",
@@ -1951,7 +2146,10 @@
      "tier": "well",
      "aliases": [
       "foodborne botulism",
-      "wound botulism"
+      "wound botulism",
+      "botulism poisoning",
+      "botulinum poisoning",
+      "botulinum"
      ]
     },
     {
@@ -1971,7 +2169,13 @@
     },
     {
      "answer": "Anthrax",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "cutaneous anthrax",
+      "inhalation anthrax",
+      "pulmonary anthrax",
+      "gastrointestinal anthrax"
+     ]
     },
     {
      "answer": "Whooping cough",
@@ -1985,7 +2189,10 @@
      "tier": "high",
      "aliases": [
       "TSS",
-      "toxic shock"
+      "toxic shock",
+      "strep toxic shock",
+      "streptococcal toxic shock syndrome",
+      "streptococcal TSS"
      ]
     },
     {
@@ -1994,7 +2201,11 @@
      "aliases": [
       "staph food poisoning",
       "staphylococcal food poisoning",
-      "staphylococcal enteritis"
+      "staphylococcal enteritis",
+      "foodborne illness",
+      "foodborne disease",
+      "gastroenteritis",
+      "stomach bug"
      ]
     },
     {
@@ -2008,7 +2219,10 @@
       "C difficile",
       "antibiotic-associated diarrhea",
       "C. difficile colitis",
-      "Clostridium difficile infection"
+      "Clostridium difficile infection",
+      "Clostridium difficile colitis",
+      "Clostridium difficile",
+      "antibiotic-associated colitis"
      ]
     },
     {
@@ -2035,7 +2249,10 @@
       "traveler's diarrhoea",
       "ETEC diarrhea",
       "Montezuma's revenge",
-      "diarrhea"
+      "diarrhea",
+      "diarrheal disease",
+      "diarrhoeal disease",
+      "bacterial diarrhea"
      ]
     },
     {
@@ -2070,7 +2287,8 @@
      "aliases": [
       "scalded skin syndrome",
       "SSSS",
-      "Ritter disease"
+      "Ritter disease",
+      "scalded skin"
      ]
     },
     {
@@ -2087,12 +2305,14 @@
       "E. coli O157:H7 infection",
       "bloody diarrhea",
       "STEC infection",
-      "E. coli food poisoning"
+      "E. coli food poisoning",
+      "E. coli",
+      "E. coli infection"
      ]
     },
     {
      "answer": "Fried rice syndrome",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Bacillus cereus food poisoning",
       "B. cereus food poisoning"
@@ -2108,18 +2328,18 @@
     },
     {
      "answer": "Buruli ulcer",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bullous impetigo",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "impetigo"
      ]
     },
     {
      "answer": "Pigbel",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "enteritis necroticans",
       "necrotizing enteritis",
@@ -2128,16 +2348,45 @@
     },
     {
      "answer": "Necrotizing pneumonia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PVL pneumonia"
+     ]
+    },
+    {
+     "answer": "Perfringens food poisoning",
+     "tier": "low",
+     "aliases": [
+      "Clostridium perfringens",
+      "C. perfringens",
+      "cafeteria germ",
+      "Clostridium perfringens food poisoning"
+     ]
+    },
+    {
+     "answer": "Typhoid fever",
+     "tier": "low",
+     "aliases": [
+      "typhoid"
+     ]
+    },
+    {
+     "answer": "Stomach ulcer",
+     "tier": "low",
+     "aliases": [
+      "ulcer",
+      "ulcers",
+      "peptic ulcer",
+      "stomach ulcers",
+      "H. pylori",
+      "Helicobacter pylori infection"
      ]
     }
    ]
   },
   {
    "id": "toxins-venoms-05",
-   "text": "Name a poison, irritant or herbicide that has been used, or made for use, as a chemical weapon",
+   "text": "Name a chemical weapon",
    "difficulty": "easy",
    "family": "chemical-weapons",
    "note": "Tabun, the first G-series nerve agent, was found by Gerhard Schrader in 1936 while he was looking for new insecticides.",
@@ -2161,7 +2410,9 @@
      "answer": "Sarin",
      "tier": "well",
      "aliases": [
-      "GB"
+      "GB",
+      "Sarin gas",
+      "sarin nerve agent"
      ]
     },
     {
@@ -2203,7 +2454,9 @@
      "tier": "high",
      "aliases": [
       "novichoks",
-      "A-234"
+      "A-234",
+      "Novichok agent",
+      "Novichok nerve agent"
      ]
     },
     {
@@ -2214,7 +2467,9 @@
       "Zyklon B",
       "HCN",
       "prussic acid",
-      "cyanide gas"
+      "cyanide gas",
+      "sodium cyanide",
+      "potassium cyanide"
      ]
     },
     {
@@ -2256,7 +2511,7 @@
     },
     {
      "answer": "Pepper spray",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "capsaicin",
       "OC spray",
@@ -2419,19 +2674,19 @@
     },
     {
      "answer": "Ethyl bromoacetate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Benzyl bromide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sesquimustard",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "VR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Russian VX",
       "VE",
@@ -2441,7 +2696,7 @@
     },
     {
      "answer": "Diphenylchloroarsine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Clark I",
       "Clark 1"
@@ -2449,7 +2704,7 @@
     },
     {
      "answer": "Diphenylcyanoarsine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Clark II",
       "Clark 2"
@@ -2457,33 +2712,33 @@
     },
     {
      "answer": "PCP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phencyclidine"
      ]
     },
     {
      "answer": "Agent Purple",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Agent Pink",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Agent Green",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ethyldichloroarsine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dick"
      ]
     },
     {
      "answer": "Bromobenzyl cyanide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "camite"
      ]
@@ -2494,19 +2749,62 @@
      "aliases": [
       "H2S"
      ]
+    },
+    {
+     "answer": "Nerve agent",
+     "tier": "mid",
+     "aliases": [
+      "nerve gas",
+      "nerve agents",
+      "nerve gases"
+     ]
+    },
+    {
+     "answer": "Blister agent",
+     "tier": "low",
+     "aliases": [
+      "blister agents",
+      "vesicant",
+      "vesicants"
+     ]
+    },
+    {
+     "answer": "Napalm",
+     "tier": "low",
+     "aliases": [
+      "incendiary",
+      "incendiary weapon"
+     ]
+    },
+    {
+     "answer": "White phosphorus",
+     "tier": "low",
+     "aliases": [
+      "Willie Pete",
+      "WP"
+     ]
+    },
+    {
+     "answer": "Choking agent",
+     "tier": "low",
+     "aliases": [
+      "choking agents",
+      "pulmonary agent"
+     ]
     }
    ]
   },
   {
    "id": "toxins-venoms-06",
-   "text": "Name something people eat, drink, chew or smoke that is poisonous to dogs or cats",
+   "text": "Name something people eat that is poisonous to dogs or cats",
    "difficulty": "easy",
    "family": "pet-poisons",
    "note": "Dogs clear theobromine, chocolate's main stimulant, far more slowly than people do, so a treat for you can be an overdose for them.",
    "sources": [
     "ASPCA, People Foods to Avoid Feeding Your Pets, https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets",
     "FDA, Potentially Dangerous Items for Your Pet, https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet",
-    "General knowledge: hops, tomato leaf, rhubarb and cream of tartar appear on standard veterinary poison lists"
+    "General knowledge: hops, tomato leaf, rhubarb and cream of tartar appear on standard veterinary poison lists",
+    "PetMD, Can Dogs Eat Cheese?, https://www.petmd.com/dog/nutrition/can-dogs-eat-cheese"
    ],
    "answers": [
     {
@@ -2530,7 +2828,11 @@
      "answer": "Onions",
      "tier": "well",
      "aliases": [
-      "onion"
+      "onion",
+      "onion powder",
+      "cooked onions",
+      "onion rings",
+      "French onion"
      ]
     },
     {
@@ -2542,10 +2844,14 @@
     },
     {
      "answer": "Garlic",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "garlic powder",
+      "garlic bread"
+     ]
     },
     {
-     "answer": "Xylitol (sugar-free gum and candy)",
+     "answer": "Xylitol",
      "tier": "high",
      "aliases": [
       "xylitol",
@@ -2554,7 +2860,11 @@
       "chewing gum",
       "birch sugar",
       "sugar-free candy",
-      "sugarfree gum"
+      "sugarfree gum",
+      "Xylitol (sugar-free gum and candy)",
+      "xylitol peanut butter",
+      "sugar free peanut butter",
+      "sugar-free sweets"
      ]
     },
     {
@@ -2673,7 +2983,7 @@
      ]
     },
     {
-     "answer": "Shallots or scallions",
+     "answer": "Scallions",
      "tier": "low",
      "aliases": [
       "shallots",
@@ -2682,11 +2992,12 @@
       "scallion",
       "green onion",
       "green onions",
-      "spring onion"
+      "spring onion",
+      "Shallots or scallions"
      ]
     },
     {
-     "answer": "Energy drinks or cola",
+     "answer": "Energy drinks",
      "tier": "low",
      "aliases": [
       "energy drinks",
@@ -2694,7 +3005,8 @@
       "energy drink",
       "cola",
       "Red Bull",
-      "Coke"
+      "Coke",
+      "Energy drinks or cola"
      ]
     },
     {
@@ -2707,7 +3019,7 @@
      ]
     },
     {
-     "answer": "Peach, apricot or plum pits",
+     "answer": "Peach pits",
      "tier": "low",
      "aliases": [
       "peach pits",
@@ -2719,7 +3031,9 @@
       "plums",
       "nectarine",
       "apricot pits",
-      "stone fruit pits"
+      "stone fruit pits",
+      "Peach, apricot or plum pits",
+      "fruit pits"
      ]
     },
     {
@@ -2743,22 +3057,28 @@
      ]
     },
     {
-     "answer": "Tomato leaves or green tomatoes",
+     "answer": "Green tomatoes",
      "tier": "low",
      "aliases": [
       "tomato",
       "tomatoes",
       "green tomatoes",
-      "unripe tomatoes"
+      "unripe tomatoes",
+      "Tomato leaves or green tomatoes",
+      "green tomato",
+      "tomato plant"
      ]
     },
     {
-     "answer": "Raw or green potato",
+     "answer": "Raw potato",
      "tier": "low",
      "aliases": [
       "potato",
       "potatoes",
-      "raw potato"
+      "raw potato",
+      "Raw or green potato",
+      "green potato",
+      "potato peels"
      ]
     },
     {
@@ -2799,31 +3119,30 @@
     },
     {
      "answer": "Hops",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rhubarb",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rhubarb leaves"
      ]
     },
     {
      "answer": "Cream of tartar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "tartaric acid",
-      "tamarind",
-      "tamarinds"
+      "tartaric acid"
      ]
     },
     {
-     "answer": "Moldy blue cheese",
+     "answer": "Blue cheese",
      "tier": "off",
      "aliases": [
-      "blue cheese",
-      "moldy food",
-      "mouldy food"
+      "Moldy blue cheese",
+      "Roquefort",
+      "Stilton",
+      "Gorgonzola"
      ]
     },
     {
@@ -2852,12 +3171,43 @@
      "aliases": [
       "Aleve"
      ]
+    },
+    {
+     "answer": "Liver",
+     "tier": "low",
+     "aliases": [
+      "raw liver",
+      "too much liver",
+      "beef liver"
+     ]
+    },
+    {
+     "answer": "Moldy food",
+     "tier": "low",
+     "aliases": [
+      "mouldy food",
+      "moldy bread",
+      "mouldy bread",
+      "spoiled food",
+      "rotten food",
+      "garbage",
+      "trash",
+      "spoiled meat",
+      "compost"
+     ]
+    },
+    {
+     "answer": "Tamarind",
+     "tier": "low",
+     "aliases": [
+      "tamarinds"
+     ]
     }
    ]
   },
   {
    "id": "toxins-venoms-07",
-   "text": "Name a chemical element that can poison people, as the element itself or in its salts",
+   "text": "Name an element that is poisonous to people",
    "difficulty": "easy",
    "family": "toxic-elements",
    "note": "Lead's Latin name, plumbum, gave us both the word plumber and plumbism, the old name for lead poisoning.",
@@ -3203,7 +3553,7 @@
     },
     {
      "answer": "Oxygen",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "O",
       "O2"
@@ -3211,91 +3561,91 @@
     },
     {
      "answer": "Germanium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ge"
      ]
     },
     {
      "answer": "Indium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "In"
      ]
     },
     {
      "answer": "Curium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cm"
      ]
     },
     {
      "answer": "Neptunium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Np"
      ]
     },
     {
      "answer": "Actinium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ac"
      ]
     },
     {
      "answer": "Californium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cf"
      ]
     },
     {
      "answer": "Protactinium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pa"
      ]
     },
     {
      "answer": "Astatine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "At"
      ]
     },
     {
      "answer": "Technetium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tc"
      ]
     },
     {
      "answer": "Berkelium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bk"
      ]
     },
     {
      "answer": "Francium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Fr"
      ]
     },
     {
      "answer": "Promethium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pm"
      ]
     },
     {
      "answer": "Einsteinium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Es"
      ]
@@ -3318,7 +3668,7 @@
   },
   {
    "id": "toxins-venoms-08",
-   "text": "Name a word, or the name of a molecule, that ends in 'toxin'",
+   "text": "Name a word that ends in \"toxin\"",
    "difficulty": "easy",
    "family": "toxin-names",
    "note": "'Toxin' goes back to the Greek word toxon, a bow: the original toxic stuff was poison for arrows.",
@@ -3341,7 +3691,12 @@
      "answer": "Tetrodotoxin",
      "tier": "well",
      "aliases": [
-      "TTX"
+      "TTX",
+      "fugu toxin",
+      "puffer toxin",
+      "pufferfish toxin",
+      "blowfish toxin",
+      "newt toxin"
      ]
     },
     {
@@ -3353,17 +3708,21 @@
     },
     {
      "answer": "Exotoxin",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "exotoxins",
-      "exotoxin A"
+      "exotoxin A",
+      "Pseudomonas exotoxin",
+      "Pseudomonas exotoxin A",
+      "pseudomonas toxin"
      ]
     },
     {
      "answer": "Botulinum toxin",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "botulinum neurotoxin"
+      "botulinum neurotoxin",
+      "botulism toxin"
      ]
     },
     {
@@ -3394,7 +3753,11 @@
      "aliases": [
       "enterotoxins",
       "heat-labile enterotoxin",
-      "staphylococcal enterotoxin"
+      "staphylococcal enterotoxin",
+      "heat-labile toxin",
+      "LT toxin",
+      "heat-stable toxin",
+      "ST toxin"
      ]
     },
     {
@@ -3410,14 +3773,20 @@
     },
     {
      "answer": "Batrachotoxin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "frog toxin",
+      "poison dart frog toxin",
+      "dart frog toxin"
+     ]
     },
     {
      "answer": "Bungarotoxin",
      "tier": "high",
      "aliases": [
       "alpha-bungarotoxin",
-      "beta-bungarotoxin"
+      "beta-bungarotoxin",
+      "krait toxin"
      ]
     },
     {
@@ -3425,7 +3794,10 @@
      "tier": "high",
      "aliases": [
       "alpha-conotoxin",
-      "omega-conotoxin"
+      "omega-conotoxin",
+      "cone snail toxin",
+      "cone shell toxin",
+      "conus toxin"
      ]
     },
     {
@@ -3457,11 +3829,18 @@
     },
     {
      "answer": "Pertussis toxin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "whooping cough toxin"
+     ]
     },
     {
      "answer": "Diphtheria toxin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "DT",
+      "diphtheria exotoxin"
+     ]
     },
     {
      "answer": "Tetanus toxin",
@@ -3469,7 +3848,12 @@
     },
     {
      "answer": "Anthrax toxin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "lethal toxin",
+      "edema toxin",
+      "anthrax lethal toxin"
+     ]
     },
     {
      "answer": "Picrotoxin",
@@ -3576,7 +3960,11 @@
     },
     {
      "answer": "Dendrotoxin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "mamba toxin",
+      "green mamba toxin"
+     ]
     },
     {
      "answer": "Agatoxin",
@@ -3602,7 +3990,10 @@
     },
     {
      "answer": "Cobratoxin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "alpha-cobratoxin"
+     ]
     },
     {
      "answer": "Bufotoxin",
@@ -3687,7 +4078,11 @@
     },
     {
      "answer": "Apitoxin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "bee toxin",
+      "bee venom toxin"
+     ]
     },
     {
      "answer": "Gonyautoxin",
@@ -3763,122 +4158,122 @@
     },
     {
      "answer": "Hanatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Psalmotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Philanthotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lyngbyatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Karlotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Zetekitoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Kaliotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Noxiustoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Maurotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Robustoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Versutoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phrixotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Heteropodatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Oenanthotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Convallatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phytolaccatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cooliatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nereistoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Aetokthonotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Atracotoxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "delta-atracotoxin"
      ]
     },
     {
      "answer": "Guangxitoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "HC-toxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Scyllatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tityustoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pahutoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ichthyotoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Erythrogenic toxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Adonitoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chiriquitoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bacterial toxin",
@@ -3910,7 +4305,10 @@
      "aliases": [
       "toxin B",
       "toxin A",
-      "C. difficile toxin"
+      "C. difficile toxin",
+      "Clostridium difficile toxin",
+      "Clostridioides difficile toxin",
+      "C. difficile toxins"
      ]
     },
     {
@@ -3975,6 +4373,33 @@
     {
      "answer": "Erythrotoxin",
      "tier": "low"
+    },
+    {
+     "answer": "Stonustoxin",
+     "tier": "low",
+     "aliases": [
+      "stonefish toxin"
+     ]
+    },
+    {
+     "answer": "Toxic shock syndrome toxin",
+     "tier": "low",
+     "aliases": [
+      "TSST-1",
+      "TSST"
+     ]
+    },
+    {
+     "answer": "Atrotoxin",
+     "tier": "low"
+    },
+    {
+     "answer": "Verrucotoxin",
+     "tier": "low"
+    },
+    {
+     "answer": "Vomitoxin",
+     "tier": "off"
     }
    ],
    "reject": [
@@ -3989,8 +4414,8 @@
   },
   {
    "id": "toxins-venoms-09",
-   "text": "Name a venomous snake, by common name, species or genus",
-   "difficulty": "medium",
+   "text": "Name a venomous snake",
+   "difficulty": "easy",
    "family": "venomous-snakes",
    "note": "In mouse tests the inland taipan of Australia has the most toxic venom of any snake, yet it is shy and rarely meets people.",
    "sources": [
@@ -4041,7 +4466,11 @@
      "aliases": [
       "Micrurus",
       "harlequin snake",
-      "blue coral snake"
+      "blue coral snake",
+      "Texas coral snake",
+      "eastern coral snake",
+      "western coral snake",
+      "coral snakes"
      ]
     },
     {
@@ -4074,7 +4503,8 @@
      "tier": "high",
      "aliases": [
       "coastal taipan",
-      "Oxyuranus"
+      "Oxyuranus",
+      "taipans"
      ]
     },
     {
@@ -4090,7 +4520,8 @@
      "aliases": [
       "common krait",
       "Bungarus",
-      "Bungarus caeruleus"
+      "Bungarus caeruleus",
+      "kraits"
      ]
     },
     {
@@ -4101,7 +4532,9 @@
       "Belcher's sea snake",
       "beaked sea snake",
       "yellow-bellied sea snake",
-      "hook-nosed sea snake"
+      "hook-nosed sea snake",
+      "Hydrophis",
+      "olive sea snake"
      ]
     },
     {
@@ -4126,7 +4559,8 @@
       "common adder",
       "European adder",
       "Vipera berus",
-      "common European viper"
+      "common European viper",
+      "Vipera"
      ]
     },
     {
@@ -4167,7 +4601,7 @@
     },
     {
      "answer": "Sidewinder",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Crotalus cerastes"
      ]
@@ -4212,7 +4646,9 @@
      "aliases": [
       "Echis",
       "Echis carinatus",
-      "carpet viper"
+      "carpet viper",
+      "Burton's carpet viper",
+      "carpet vipers"
      ]
     },
     {
@@ -4334,7 +4770,9 @@
      "tier": "low",
      "aliases": [
       "Sistrurus",
-      "Sistrurus miliarius"
+      "Sistrurus miliarius",
+      "ground rattler",
+      "ground rattlesnake"
      ]
     },
     {
@@ -4374,7 +4812,9 @@
      "tier": "low",
      "aliases": [
       "mulga snake",
-      "mulga"
+      "mulga",
+      "king brown",
+      "brown mulga"
      ]
     },
     {
@@ -4398,7 +4838,9 @@
      "aliases": [
       "desert horned viper",
       "Cerastes",
-      "horned desert viper"
+      "horned desert viper",
+      "Sahara horned viper",
+      "Saharan horned viper"
      ]
     },
     {
@@ -4420,7 +4862,9 @@
      "answer": "Eyelash viper",
      "tier": "low",
      "aliases": [
-      "eyelash pit viper"
+      "eyelash pit viper",
+      "palm viper",
+      "palm pit viper"
      ]
     },
     {
@@ -4432,7 +4876,8 @@
       "green pit viper",
       "bamboo pit viper",
       "white-lipped pit viper",
-      "tree viper"
+      "tree viper",
+      "green tree viper"
      ]
     },
     {
@@ -4475,7 +4920,7 @@
     },
     {
      "answer": "Hundred-pacer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sharp-nosed viper",
       "Chinese moccasin",
@@ -4485,16 +4930,18 @@
     },
     {
      "answer": "Tiger keelback",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yamakagashi",
       "Rhabdophis",
-      "red-necked keelback"
+      "red-necked keelback",
+      "keelback",
+      "Rhabdophis tigrinus"
      ]
     },
     {
      "answer": "Twig snake",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vine snake",
       "Thelotornis",
@@ -4503,14 +4950,14 @@
     },
     {
      "answer": "Night adder",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Causus"
      ]
     },
     {
      "answer": "Stiletto snake",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "burrowing asp",
       "Atractaspis",
@@ -4519,18 +4966,18 @@
     },
     {
      "answer": "Dugite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Water cobra",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "banded water cobra"
      ]
     },
     {
      "answer": "Temple viper",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Wagler's pit viper",
       "Tropidolaemus"
@@ -4538,7 +4985,7 @@
     },
     {
      "answer": "Mangrove snake",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Boiga",
       "boiga dendrophila"
@@ -4546,22 +4993,22 @@
     },
     {
      "answer": "Cantil",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Urutu",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mamushi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gloydius"
      ]
     },
     {
      "answer": "Hognose snake",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hognose",
       "Heterodon"
@@ -4569,11 +5016,11 @@
     },
     {
      "answer": "Rough-scaled snake",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bandy-bandy",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Philippine cobra",
@@ -4646,15 +5093,40 @@
     {
      "answer": "Neuwied's lancehead",
      "tier": "low"
+    },
+    {
+     "answer": "Jararacussu",
+     "tier": "low",
+     "aliases": [
+      "Bothrops jararacussa"
+     ]
+    },
+    {
+     "answer": "Hump-nosed viper",
+     "tier": "low",
+     "aliases": [
+      "Sri Lankan pit viper",
+      "Hypnale",
+      "Sri Lankan hump-nosed pit viper"
+     ]
+    },
+    {
+     "answer": "Cat snake",
+     "tier": "low",
+     "aliases": [
+      "cat snakes"
+     ]
     }
    ],
    "reject": [
-    "python"
+    "python",
+    "anaconda",
+    "boa"
    ]
   },
   {
    "id": "toxins-venoms-10",
-   "text": "Name a drug, compound or antibody product given as an antidote for a poisoning or overdose",
+   "text": "Name an antidote to a poison or overdose",
    "difficulty": "medium",
    "family": "antidotes",
    "note": "Pralidoxime can pull a nerve agent off acetylcholinesterase, but only until the trapped adduct 'ages' into a form it cannot remove.",
@@ -4716,7 +5188,9 @@
      "aliases": [
       "phytonadione",
       "vitamin K1",
-      "phytomenadione"
+      "phytomenadione",
+      "Mephyton",
+      "vitamin K2"
      ]
     },
     {
@@ -4726,7 +5200,10 @@
       "2-PAM",
       "2PAM",
       "pralidoxime chloride",
-      "Protopam"
+      "Protopam",
+      "DuoDote",
+      "ATNAA",
+      "nerve agent autoinjector"
      ]
     },
     {
@@ -4754,7 +5231,8 @@
       "vitamin B12a",
       "vitamin B12",
       "B12",
-      "hydroxycobalamin"
+      "hydroxycobalamin",
+      "cobalamin"
      ]
     },
     {
@@ -4779,7 +5257,8 @@
      "aliases": [
       "Antizol",
       "4-methylpyrazole",
-      "4-MP"
+      "4-MP",
+      "fomepizol"
      ]
     },
     {
@@ -4834,7 +5313,8 @@
      "tier": "mid",
      "aliases": [
       "hyperbaric oxygen",
-      "O2"
+      "O2",
+      "hyperbaric"
      ]
     },
     {
@@ -4891,19 +5371,20 @@
     },
     {
      "answer": "Prussian blue",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Radiogardase",
       "ferric hexacyanoferrate"
      ]
     },
     {
-     "answer": "Calcium (gluconate or chloride)",
+     "answer": "Calcium gluconate",
      "tier": "mid",
      "aliases": [
       "calcium",
       "calcium gluconate",
-      "calcium chloride"
+      "calcium chloride",
+      "Calcium (gluconate or chloride)"
      ]
     },
     {
@@ -5068,14 +5549,19 @@
      ]
     },
     {
-     "answer": "Benzodiazepines (diazepam, midazolam)",
+     "answer": "Benzodiazepines",
      "tier": "low",
      "aliases": [
       "diazepam",
       "midazolam",
       "Valium",
       "benzodiazepine",
-      "benzodiazepines"
+      "benzodiazepines",
+      "lorazepam",
+      "Ativan",
+      "Xanax",
+      "Valium diazepam",
+      "Benzodiazepines (diazepam, midazolam)"
      ]
     },
     {
@@ -5107,12 +5593,14 @@
      "tier": "low",
      "aliases": [
       "tetanus antitoxin",
-      "tetanus immunoglobulin"
+      "tetanus immunoglobulin",
+      "TIG",
+      "HyperTET"
      ]
     },
     {
      "answer": "Glucarpidase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Voraxaze",
       "carboxypeptidase G2"
@@ -5120,7 +5608,7 @@
     },
     {
      "answer": "Uridine triacetate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Vistogard",
       "uridine"
@@ -5128,14 +5616,14 @@
     },
     {
      "answer": "Dicobalt edetate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cobalt EDTA"
      ]
     },
     {
      "answer": "Dexrazoxane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Zinecard",
       "Totect"
@@ -5143,75 +5631,76 @@
     },
     {
      "answer": "4-DMAP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "4-dimethylaminophenol",
-      "DMAP"
+      "DMAP",
+      "dimethylaminophenol"
      ]
     },
     {
      "answer": "HI-6",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "asoxime"
      ]
     },
     {
      "answer": "Ammonium tetrathiomolybdate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetrathiomolybdate"
      ]
     },
     {
      "answer": "Folic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "folate"
      ]
     },
     {
      "answer": "Thiamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vitamin B1"
      ]
     },
     {
      "answer": "Raxibacumab",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Obiltoxaximab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Anthim"
      ]
     },
     {
      "answer": "Benztropine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cogentin"
      ]
     },
     {
      "answer": "Diphenhydramine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Benadryl"
      ]
     },
     {
      "answer": "Vitamin C",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ascorbic acid"
      ]
     },
     {
      "answer": "Desmopressin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Scorpion antivenom",
@@ -5225,14 +5714,68 @@
      "answer": "Black widow antivenom",
      "tier": "low",
      "aliases": [
-      "Latrodectus antivenom"
+      "Latrodectus antivenom",
+      "black widow antivenin",
+      "widow antivenin",
+      "Latrodectus antivenin"
+     ]
+    },
+    {
+     "answer": "Epinephrine",
+     "tier": "low",
+     "aliases": [
+      "adrenaline",
+      "EpiPen",
+      "epi",
+      "epinephrine auto-injector"
+     ]
+    },
+    {
+     "answer": "Tranexamic acid",
+     "tier": "low",
+     "aliases": [
+      "TXA",
+      "aminocaproic acid",
+      "Amicar",
+      "Cyklokapron"
+     ]
+    },
+    {
+     "answer": "Coral snake antivenom",
+     "tier": "low",
+     "aliases": [
+      "North American coral snake antivenin",
+      "coral snake antivenin"
+     ]
+    },
+    {
+     "answer": "Dantrolene",
+     "tier": "low",
+     "aliases": [
+      "Dantrium",
+      "Ryanodex"
+     ]
+    },
+    {
+     "answer": "Magnesium sulfate",
+     "tier": "low",
+     "aliases": [
+      "magnesium",
+      "Epsom salt"
+     ]
+    },
+    {
+     "answer": "Syrup of ipecac",
+     "tier": "low",
+     "aliases": [
+      "ipecac"
      ]
     }
    ]
   },
   {
    "id": "toxins-venoms-11",
-   "text": "Name a poisonous mushroom, by common name, species or genus",
+   "text": "Name a poisonous mushroom",
    "difficulty": "medium",
    "family": "poisonous-mushrooms",
    "note": "Cooking does not save you from a death cap: its amatoxins survive boiling, frying and drying.",
@@ -5283,7 +5826,9 @@
      "aliases": [
       "Gyromitra",
       "Gyromitra esculenta",
-      "brain mushroom"
+      "brain mushroom",
+      "turban fungus",
+      "beefsteak mushroom"
      ]
     },
     {
@@ -5301,7 +5846,7 @@
     },
     {
      "answer": "Jack-o'-lantern mushroom",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Omphalotus",
       "jack o lantern",
@@ -5337,7 +5882,9 @@
       "deadly webcap",
       "fool's webcap",
       "Cortinarius orellanus",
-      "Cortinarius rubellus"
+      "Cortinarius rubellus",
+      "Cortinarius speciosissimus",
+      "Cortinarius orellanus mushroom"
      ]
     },
     {
@@ -5371,7 +5918,9 @@
       "Clitocybe dealbata",
       "false champignon",
       "fool's funnel",
-      "Clitocybe rivulosa"
+      "Clitocybe rivulosa",
+      "ivory clitocybe",
+      "ivory funnel cap"
      ]
     },
     {
@@ -5381,7 +5930,8 @@
       "Lepiota",
       "dapperling",
       "deadly parasol",
-      "Lepiota brunneoincarnata"
+      "Lepiota brunneoincarnata",
+      "deadly Lepiota"
      ]
     },
     {
@@ -5463,7 +6013,8 @@
      "tier": "low",
      "aliases": [
       "Hebeloma",
-      "fairy cake hebeloma"
+      "fairy cake hebeloma",
+      "Hebeloma crustuliniforme"
      ]
     },
     {
@@ -5511,15 +6062,17 @@
     },
     {
      "answer": "Poison fire coral",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trichoderma cornu-damae",
-      "Podostroma cornu-damae"
+      "Podostroma cornu-damae",
+      "Podostroma",
+      "fire coral mushroom"
      ]
     },
     {
      "answer": "Conocybe",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Conocybe filaris",
       "Pholiotina",
@@ -5528,7 +6081,7 @@
     },
     {
      "answer": "Woolly milkcap",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lactarius torminosus",
       "Lactarius"
@@ -5536,14 +6089,14 @@
     },
     {
      "answer": "Elfin saddle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Helvella"
      ]
     },
     {
      "answer": "Little white mushroom",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trogia venenata",
       "Trogia"
@@ -5551,14 +6104,14 @@
     },
     {
      "answer": "Gemmed amanita",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Amanita gemmata"
      ]
     },
     {
      "answer": "Tiger tricholoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tricholoma pardinum",
       "dirty tricholoma"
@@ -5566,7 +6119,7 @@
     },
     {
      "answer": "Woolly false chanterelle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "scaly chanterelle",
       "Turbinellus",
@@ -5575,10 +6128,12 @@
     },
     {
      "answer": "Beautiful clavaria",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ramaria",
-      "salmon coral"
+      "salmon coral",
+      "Ramaria formosa",
+      "pinkish coral mushroom"
      ]
     },
     {
@@ -5609,6 +6164,16 @@
      "aliases": [
       "Rubroboletus pulcherrimus"
      ]
+    },
+    {
+     "answer": "Early false morel",
+     "tier": "low",
+     "aliases": [
+      "Verpa bohemica",
+      "Verpa",
+      "false morel early",
+      "wrinkled thimble-cap"
+     ]
     }
    ],
    "reject": [
@@ -5619,7 +6184,7 @@
   },
   {
    "id": "toxins-venoms-12",
-   "text": "Name an approved drug that came from animal venom or leech saliva, or was modeled on one (any ACE inhibitor counts)",
+   "text": "Name a drug that came from venom",
    "difficulty": "medium",
    "family": "venom-drugs",
    "note": "Captopril, approved in the US in 1981, was modeled on a peptide from the venom of a Brazilian pit viper, the jararaca.",
@@ -5634,7 +6199,10 @@
      "answer": "Captopril",
      "tier": "well",
      "aliases": [
-      "Capoten"
+      "Capoten",
+      "ACE inhibitor",
+      "ACE inhibitors",
+      "ACEi"
      ]
     },
     {
@@ -5665,7 +6233,7 @@
     },
     {
      "answer": "Ziconotide",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "Prialt"
      ]
@@ -5723,14 +6291,15 @@
      ]
     },
     {
-     "answer": "Hirudin (lepirudin or desirudin)",
+     "answer": "Hirudin",
      "tier": "mid",
      "aliases": [
       "hirudin",
       "lepirudin",
       "Refludan",
       "desirudin",
-      "Iprivask"
+      "Iprivask",
+      "Hirudin (lepirudin or desirudin)"
      ]
     },
     {
@@ -5788,12 +6357,16 @@
      "tier": "low",
      "aliases": [
       "Apitox",
-      "apitoxin"
+      "apitoxin",
+      "melittin",
+      "apamin",
+      "bee sting therapy",
+      "apitherapy"
      ]
     },
     {
      "answer": "Ancrod",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Arvin",
       "Viprinex"
@@ -5801,15 +6374,17 @@
     },
     {
      "answer": "Cobratide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cobrotoxin",
-      "cobra neurotoxin"
+      "cobra neurotoxin",
+      "cobra venom",
+      "cobra venom drug"
      ]
     },
     {
      "answer": "PEG-loxenatide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "loxenatide",
       "polyethylene glycol loxenatide"
@@ -5817,15 +6392,34 @@
     },
     {
      "answer": "Imidapril",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Spirapril",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Delapril",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Tozuleristide",
+     "tier": "low",
+     "aliases": [
+      "chlorotoxin",
+      "tumor paint",
+      "Blaze Bioscience",
+      "BLZ-100"
+     ]
+    },
+    {
+     "answer": "Teprotide",
+     "tier": "low",
+     "aliases": [
+      "bradykinin potentiating peptide",
+      "BPP",
+      "SQ 20881"
+     ]
     }
    ]
   },
@@ -6351,7 +6945,7 @@
   },
   {
    "id": "toxins-venoms-15",
-   "text": "Name a toxin made by a mold, mushroom or other fungus",
+   "text": "Name a toxin made by a mold or mushroom",
    "difficulty": "medium",
    "family": "fungal-toxins",
    "note": "Aflatoxin came to light after 'turkey X disease' killed more than 100,000 turkeys in England in 1960; moldy peanut meal was to blame.",
@@ -6371,7 +6965,8 @@
       "aflatoxins",
       "aflatoxin M1",
       "aflatoxin B2",
-      "aflatoxin G1"
+      "aflatoxin G1",
+      "AFB1"
      ]
     },
     {
@@ -6407,10 +7002,13 @@
     },
     {
      "answer": "Phalloidin",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "phallotoxin",
-      "phalloidins"
+      "phalloidins",
+      "phallotoxins",
+      "phallacidin",
+      "phalloin"
      ]
     },
     {
@@ -6426,7 +7024,10 @@
     },
     {
      "answer": "Ibotenic acid",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "ibotenic"
+     ]
     },
     {
      "answer": "T-2 toxin",
@@ -6442,7 +7043,9 @@
      "answer": "Trichothecene",
      "tier": "mid",
      "aliases": [
-      "trichothecenes"
+      "trichothecenes",
+      "macrocyclic trichothecenes",
+      "trichothecene mycotoxins"
      ]
     },
     {
@@ -6483,9 +7086,10 @@
     },
     {
      "answer": "Gyromitrin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
-      "monomethylhydrazine"
+      "monomethylhydrazine",
+      "MMH"
      ]
     },
     {
@@ -6594,10 +7198,6 @@
      ]
     },
     {
-     "answer": "Candidalysin",
-     "tier": "low"
-    },
-    {
      "answer": "Alpha-sarcin",
      "tier": "low",
      "aliases": [
@@ -6617,7 +7217,12 @@
     },
     {
      "answer": "Alternariol",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Alternaria toxin",
+      "Alternaria toxins",
+      "alternaria mycotoxin"
+     ]
     },
     {
      "answer": "Moniliformin",
@@ -6674,73 +7279,73 @@
     },
     {
      "answer": "Lolitrem B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lolitrem"
      ]
     },
     {
      "answer": "Sporidesmin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Slaframine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Acromelic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Polyporic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Aflatrem",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rubratoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fusicoccin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "HC-toxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Norcaperatic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fasciculol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fasciculol E"
      ]
     },
     {
      "answer": "Luteoskyrin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Verruculogen",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fusarin C",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Trichodermin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pleurocybellaziridine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "HT-2 toxin",
@@ -6783,10 +7388,6 @@
      ]
     },
     {
-     "answer": "Kojic acid",
-     "tier": "low"
-    },
-    {
      "answer": "Tentoxin",
      "tier": "low"
     },
@@ -6807,15 +7408,42 @@
     },
     {
      "answer": "Viriditoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Baeocystin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Isovelleral",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Mycotoxin",
+     "tier": "mid",
+     "aliases": [
+      "mycotoxins",
+      "black mold toxin",
+      "mold toxin",
+      "mould toxin",
+      "fungal toxin",
+      "mold toxins"
+     ]
+    },
+    {
+     "answer": "Fusaric acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Muscazone",
+     "tier": "low"
+    },
+    {
+     "answer": "Cortinarin",
+     "tier": "low",
+     "aliases": [
+      "cortinarins"
+     ]
     }
    ],
    "reject": [
@@ -6824,8 +7452,8 @@
   },
   {
    "id": "toxins-venoms-16",
-   "text": "Name an animal that is poisonous to eat or touch: its flesh, skin, blood or eggs can carry toxin",
-   "difficulty": "medium",
+   "text": "Name an animal that is poisonous to eat or touch",
+   "difficulty": "easy",
    "family": "poisonous-animals",
    "note": "Rough-skinned newts and garter snakes are in an arms race: some of the snakes have mutant sodium channels that shrug off tetrodotoxin.",
    "sources": [
@@ -6860,7 +7488,13 @@
       "frog",
       "frogs",
       "blue poison dart frog",
-      "strawberry poison dart frog"
+      "strawberry poison dart frog",
+      "Kokoi",
+      "Phyllobates terribilis",
+      "Oophaga",
+      "Epipedobates",
+      "poison dart",
+      "Phyllobates aurotaenia"
      ]
     },
     {
@@ -6874,7 +7508,12 @@
       "common toad",
       "Bufo",
       "American toad",
-      "bufo toad"
+      "bufo toad",
+      "Bufo alvarius",
+      "marine toad",
+      "Rhinella marina",
+      "giant toad",
+      "Bufo marinus"
      ]
     },
     {
@@ -6886,7 +7525,9 @@
       "Taricha",
       "California newt",
       "eastern newt",
-      "fire-bellied newt"
+      "fire-bellied newt",
+      "Taricha granulosa",
+      "rough-skinned newts"
      ]
     },
     {
@@ -6916,7 +7557,11 @@
     },
     {
      "answer": "Barracuda",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "ciguatera fish",
+      "ciguatera"
+     ]
     },
     {
      "answer": "Moray eel",
@@ -6956,7 +7601,11 @@
      "tier": "mid",
      "aliases": [
       "blue ringed octopus",
-      "octopus"
+      "octopus",
+      "ringed octopus",
+      "greater blue-ringed octopus",
+      "blue-lined octopus",
+      "Hapalochlaena"
      ]
     },
     {
@@ -6990,14 +7639,21 @@
      "aliases": [
       "xanthid crab",
       "coral reef crab",
-      "devil crab"
+      "devil crab",
+      "Zosimus aeneus",
+      "Atergatis floridus",
+      "Lophozozymus pictor",
+      "Demania",
+      "Atergatis",
+      "toxic reef crab"
      ]
     },
     {
      "answer": "Polar bear",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "polar bear liver"
+      "polar bear liver",
+      "bear liver"
      ]
     },
     {
@@ -7043,7 +7699,9 @@
      "tier": "low",
      "aliases": [
       "common quail",
-      "European quail"
+      "European quail",
+      "Coturnix",
+      "Coturnix coturnix"
      ]
     },
     {
@@ -7059,7 +7717,8 @@
      "aliases": [
       "ifrita",
       "blue-capped ifrit",
-      "blue-capped ifrita"
+      "blue-capped ifrita",
+      "Ifrita kowaldi"
      ]
     },
     {
@@ -7074,7 +7733,9 @@
      "answer": "Horseshoe crab",
      "tier": "low",
      "aliases": [
-      "mangrove horseshoe crab"
+      "mangrove horseshoe crab",
+      "horseshoe crabs",
+      "Carcinoscorpius rotundicauda"
      ]
     },
     {
@@ -7103,7 +7764,11 @@
      "aliases": [
       "hawksbill turtle",
       "hawksbill",
-      "turtle"
+      "turtle",
+      "Chelonia mydas",
+      "green sea turtle",
+      "Eretmochelys imbricata",
+      "green turtle"
      ]
     },
     {
@@ -7195,25 +7860,29 @@
     },
     {
      "answer": "Diamphidia beetle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Diamphidia",
       "bushman arrow-poison beetle"
      ]
     },
     {
-     "answer": "Seal or walrus (the liver)",
-     "tier": "off",
+     "answer": "Seal liver",
+     "tier": "low",
      "aliases": [
       "bearded seal",
       "seal liver",
       "seal",
-      "walrus"
+      "walrus",
+      "Seal or walrus (the liver)",
+      "seal or walrus liver",
+      "walrus liver",
+      "bearded seal liver"
      ]
     },
     {
      "answer": "Husky",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sled dog",
       "dog liver"
@@ -7221,7 +7890,7 @@
     },
     {
      "answer": "Gar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alligator gar",
       "longnose gar",
@@ -7230,11 +7899,11 @@
     },
     {
      "answer": "Cabezon",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Flatworm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hammerhead flatworm",
       "hammerhead worm"
@@ -7242,18 +7911,18 @@
     },
     {
      "answer": "Ribbon worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nemertean"
      ]
     },
     {
      "answer": "Sea hare",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Starfish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sea star",
       "Astropecten"
@@ -7261,11 +7930,11 @@
     },
     {
      "answer": "Surgeonfish",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lubber grasshopper",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "grasshopper"
      ]
@@ -7315,7 +7984,14 @@
     },
     {
      "answer": "Caterpillar",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "puss caterpillar",
+      "asp caterpillar",
+      "saddleback caterpillar",
+      "Lonomia",
+      "flannel moth caterpillar"
+     ]
     },
     {
      "answer": "Sponge",
@@ -7334,20 +8010,124 @@
     },
     {
      "answer": "Goby",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yellowfin goby"
      ]
     },
     {
      "answer": "Tomato frog",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Jellyfish",
+     "tier": "mid",
+     "aliases": [
+      "box jellyfish",
+      "Portuguese man o' war",
+      "man o' war",
+      "portuguese man of war",
+      "sea nettle",
+      "Irukandji",
+      "sea wasp",
+      "Physalia",
+      "Chironex",
+      "man of war",
+      "bluebottle",
+      "jelly",
+      "jellies"
+     ]
+    },
+    {
+     "answer": "Stonefish",
+     "tier": "mid",
+     "aliases": [
+      "Synanceia",
+      "reef stonefish"
+     ]
+    },
+    {
+     "answer": "Lionfish",
+     "tier": "mid",
+     "aliases": [
+      "red lionfish",
+      "Atlantic lionfish",
+      "Pterois",
+      "Pacific red lionfish",
+      "scorpionfish"
+     ]
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "low",
+     "aliases": [
+      "urchin",
+      "sea urchins",
+      "flower urchin"
+     ]
+    },
+    {
+     "answer": "Sea anemone",
+     "tier": "low",
+     "aliases": [
+      "anemone",
+      "anemones",
+      "sea anemones"
+     ]
+    },
+    {
+     "answer": "Fire coral",
+     "tier": "low",
+     "aliases": [
+      "coral",
+      "Millepora",
+      "corals",
+      "stinging coral"
+     ]
+    },
+    {
+     "answer": "Stingray",
+     "tier": "low",
+     "aliases": [
+      "ray",
+      "rays",
+      "stingrays"
+     ]
+    },
+    {
+     "answer": "Cone snail",
+     "tier": "low",
+     "aliases": [
+      "cone shell",
+      "Conus",
+      "cone snails",
+      "Conus geographus",
+      "geography cone"
+     ]
+    },
+    {
+     "answer": "Catfish",
+     "tier": "low",
+     "aliases": [
+      "stinging catfish"
+     ]
+    },
+    {
+     "answer": "Harlequin toad",
+     "tier": "low",
+     "aliases": [
+      "Atelopus",
+      "harlequin frog",
+      "Panamanian golden frog",
+      "golden frog",
+      "Atelopus zeteki"
+     ]
     }
    ]
   },
   {
    "id": "toxins-venoms-17",
-   "text": "Name a poison or drug used to kill, sicken or drug someone in an Agatha Christie story",
+   "text": "Name a poison from an Agatha Christie story or other murder mystery",
    "difficulty": "medium",
    "family": "christie-poisons",
    "note": "Christie knew her poisons from work: she served in hospital dispensaries in both world wars.",
@@ -7405,7 +8185,9 @@
      "tier": "high",
      "aliases": [
       "opium",
-      "morphia"
+      "morphia",
+      "laudanum",
+      "opium tincture"
      ]
     },
     {
@@ -7421,7 +8203,8 @@
      "tier": "high",
      "aliases": [
       "atropine",
-      "deadly nightshade"
+      "deadly nightshade",
+      "nightshade"
      ]
     },
     {
@@ -7464,7 +8247,7 @@
     },
     {
      "answer": "Snake venom",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "boomslang venom",
       "venom",
@@ -7539,7 +8322,7 @@
     },
     {
      "answer": "Yellow jasmine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gelsemium",
       "gelsemine",
@@ -7549,11 +8332,11 @@
     },
     {
      "answer": "Hat paint",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Calmo",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tranquilizer",
       "tranquilliser"
@@ -7565,12 +8348,146 @@
      "aliases": [
       "henbane"
      ]
+    },
+    {
+     "answer": "Mercury",
+     "tier": "low",
+     "aliases": [
+      "mercury poisoning",
+      "quicksilver",
+      "calomel",
+      "mercuric chloride",
+      "mercury chloride"
+     ]
+    },
+    {
+     "answer": "Lead",
+     "tier": "low",
+     "aliases": [
+      "lead poisoning",
+      "lead acetate",
+      "sugar of lead"
+     ]
+    },
+    {
+     "answer": "Antimony",
+     "tier": "low",
+     "aliases": [
+      "tartar emetic",
+      "antimony poisoning"
+     ]
+    },
+    {
+     "answer": "Carbon monoxide",
+     "tier": "mid",
+     "aliases": [
+      "CO",
+      "coal gas",
+      "gas",
+      "carbon monoxide poisoning",
+      "gas leak"
+     ]
+    },
+    {
+     "answer": "Death cap",
+     "tier": "mid",
+     "aliases": [
+      "Amanita phalloides",
+      "amanita",
+      "death cap mushroom",
+      "death cap mushrooms",
+      "poison mushroom",
+      "poisonous mushroom",
+      "mushrooms",
+      "mushroom poison",
+      "toadstool"
+     ]
+    },
+    {
+     "answer": "Chloroform",
+     "tier": "low",
+     "aliases": [
+      "chloroform rag"
+     ]
+    },
+    {
+     "answer": "Rat poison",
+     "tier": "low",
+     "aliases": [
+      "rodenticide",
+      "ratsbane",
+      "rat bane",
+      "warfarin"
+     ]
+    },
+    {
+     "answer": "Insulin",
+     "tier": "low",
+     "aliases": [
+      "insulin overdose"
+     ]
+    },
+    {
+     "answer": "Curare",
+     "tier": "low",
+     "aliases": [
+      "tubocurarine",
+      "dart poison",
+      "arrow poison",
+      "poison dart"
+     ]
+    },
+    {
+     "answer": "Oleander",
+     "tier": "low",
+     "aliases": [
+      "Nerium oleander",
+      "oleander leaves"
+     ]
+    },
+    {
+     "answer": "Antifreeze",
+     "tier": "low",
+     "aliases": [
+      "ethylene glycol"
+     ]
+    },
+    {
+     "answer": "Succinylcholine",
+     "tier": "low",
+     "aliases": [
+      "suxamethonium",
+      "sux"
+     ]
+    },
+    {
+     "answer": "Tetrodotoxin",
+     "tier": "low",
+     "aliases": [
+      "TTX",
+      "puffer fish",
+      "fugu poison"
+     ]
+    },
+    {
+     "answer": "Potassium chloride",
+     "tier": "low",
+     "aliases": [
+      "potassium"
+     ]
+    },
+    {
+     "answer": "Polonium",
+     "tier": "low",
+     "aliases": [
+      "polonium-210"
+     ]
     }
    ]
   },
   {
    "id": "toxins-venoms-18",
-   "text": "Name a symptom or sign of nerve agent or pesticide (organophosphate) poisoning",
+   "text": "Name a symptom of nerve agent poisoning",
    "difficulty": "medium",
    "family": "cholinergic-toxidrome",
    "note": "Atropine dries up the secretions, but it does nothing for the paralysis: skeletal muscle runs on nicotinic receptors, not muscarinic ones.",
@@ -7589,7 +8506,9 @@
       "foaming at the mouth",
       "hypersalivation",
       "saliva",
-      "foaming"
+      "foaming",
+      "salivating",
+      "dribbling"
      ]
     },
     {
@@ -7599,7 +8518,10 @@
       "convulsions",
       "seizure",
       "convulsion",
-      "fits"
+      "fits",
+      "convulsing",
+      "status epilepticus",
+      "epileptic fit"
      ]
     },
     {
@@ -7631,14 +8553,22 @@
       "lacrimation",
       "tears",
       "watery eyes",
-      "crying"
+      "crying",
+      "teary eyes",
+      "red eyes",
+      "watering eyes",
+      "eye tearing",
+      "weeping eyes"
      ]
     },
     {
      "answer": "Paralysis",
      "tier": "high",
      "aliases": [
-      "flaccid paralysis"
+      "flaccid paralysis",
+      "muscle paralysis",
+      "paralyzed",
+      "paralyses"
      ]
     },
     {
@@ -7656,7 +8586,10 @@
       "defecation",
       "diarrhoea",
       "pooping",
-      "loss of bowel control"
+      "loss of bowel control",
+      "bowel incontinence",
+      "loss of bowels",
+      "fecal incontinence"
      ]
     },
     {
@@ -7666,7 +8599,10 @@
       "diaphoresis",
       "perspiration",
       "sweat",
-      "cold sweat"
+      "cold sweat",
+      "clammy skin",
+      "cold clammy skin",
+      "clammy"
      ]
     },
     {
@@ -7680,7 +8616,12 @@
       "twitches",
       "twitch",
       "spasms",
-      "spasm"
+      "spasm",
+      "jerking",
+      "involuntary movements",
+      "muscle jerks",
+      "myoclonus",
+      "fits and twitches"
      ]
     },
     {
@@ -7710,7 +8651,11 @@
       "asphyxiation",
       "respiratory paralysis",
       "apnea",
-      "asphyxia"
+      "asphyxia",
+      "stopped breathing",
+      "stop breathing",
+      "breathing stops",
+      "respiratory depression"
      ]
     },
     {
@@ -7734,7 +8679,11 @@
       "abdominal pain",
       "stomach pain",
       "cramps",
-      "cramping"
+      "cramping",
+      "GI distress",
+      "gastrointestinal distress",
+      "GI upset",
+      "upset stomach"
      ]
     },
     {
@@ -7744,12 +8693,16 @@
       "unconsciousness",
       "loss of consciousness",
       "passing out",
-      "collapse"
+      "collapse",
+      "fainting",
+      "syncope",
+      "blackout",
+      "passed out"
      ]
     },
     {
      "answer": "Runny nose",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "rhinorrhea"
      ]
@@ -7758,7 +8711,12 @@
      "answer": "Blurred vision",
      "tier": "mid",
      "aliases": [
-      "blurry vision"
+      "blurry vision",
+      "dim vision",
+      "dim sight",
+      "visual disturbance",
+      "vision problems",
+      "trouble seeing"
      ]
     },
     {
@@ -7766,7 +8724,9 @@
      "tier": "mid",
      "aliases": [
       "altered mental status",
-      "disorientation"
+      "disorientation",
+      "delirium",
+      "mental confusion"
      ]
     },
     {
@@ -7840,7 +8800,14 @@
     },
     {
      "answer": "Eye pain",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "eye irritation",
+      "irritated eyes",
+      "eye discomfort",
+      "eyes hurt",
+      "sore eyes"
+     ]
     },
     {
      "answer": "High blood pressure",
@@ -7871,28 +8838,28 @@
     },
     {
      "answer": "Cardiac arrest",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "heart stops"
      ]
     },
     {
      "answer": "Rapid breathing",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tachypnea"
      ]
     },
     {
      "answer": "High blood sugar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hyperglycemia"
      ]
     },
     {
      "answer": "Dilated pupils",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mydriasis"
      ]
@@ -7921,14 +8888,53 @@
      "tier": "low",
      "aliases": [
       "ataxia",
-      "staggering"
+      "staggering",
+      "stumbling",
+      "clumsiness",
+      "incoordination"
+     ]
+    },
+    {
+     "answer": "Memory loss",
+     "tier": "low",
+     "aliases": [
+      "amnesia",
+      "memory problems",
+      "forgetfulness",
+      "poor memory"
+     ]
+    },
+    {
+     "answer": "Insomnia",
+     "tier": "low",
+     "aliases": [
+      "sleeplessness",
+      "trouble sleeping",
+      "sleep disturbance",
+      "nightmares"
+     ]
+    },
+    {
+     "answer": "Brain damage",
+     "tier": "low",
+     "aliases": [
+      "neurological damage",
+      "neurological problems"
+     ]
+    },
+    {
+     "answer": "Irritability",
+     "tier": "low",
+     "aliases": [
+      "mood changes",
+      "mood swings"
      ]
     }
    ]
   },
   {
    "id": "toxins-venoms-19",
-   "text": "Name a compound used, now or in the past, to poison rats or mice",
+   "text": "Name a rat poison",
    "difficulty": "medium",
    "family": "rodenticides",
    "note": "Warfarin is named after WARF, the Wisconsin Alumni Research Foundation, which paid for the work; it became a human drug afterwards.",
@@ -7943,7 +8949,13 @@
      "tier": "well",
      "aliases": [
       "Coumadin",
-      "warfarin sodium"
+      "warfarin sodium",
+      "Sakarat",
+      "blood thinner",
+      "anticoagulant",
+      "anticoagulants",
+      "anticoagulant rodenticide",
+      "first-generation anticoagulant"
      ]
     },
     {
@@ -7951,7 +8963,9 @@
      "tier": "high",
      "aliases": [
       "arsenic trioxide",
-      "white arsenic"
+      "white arsenic",
+      "ratsbane",
+      "rat bane"
      ]
     },
     {
@@ -7965,14 +8979,22 @@
       "hydrogen cyanide",
       "Zyklon B",
       "HCN",
-      "calcium cyanide"
+      "calcium cyanide",
+      "sodium cyanide",
+      "potassium cyanide"
      ]
     },
     {
      "answer": "Brodifacoum",
      "tier": "high",
      "aliases": [
-      "superwarfarin"
+      "superwarfarin",
+      "Talon",
+      "Havoc",
+      "Final",
+      "Klerat",
+      "second-generation anticoagulant",
+      "Talon-G"
      ]
     },
     {
@@ -7989,16 +9011,22 @@
     },
     {
      "answer": "Bromadiolone",
-     "tier": "mid"
-    },
-    {
-     "answer": "Vitamin D3",
      "tier": "mid",
      "aliases": [
+      "Contrac",
+      "Maki"
+     ]
+    },
+    {
+     "answer": "Vitamin D",
+     "tier": "off",
+     "aliases": [
       "cholecalciferol",
-      "vitamin D",
       "calciferol",
-      "ergocalciferol"
+      "ergocalciferol",
+      "Quintox",
+      "Terad3",
+      "Vitamin D3"
      ]
     },
     {
@@ -8012,7 +9040,8 @@
       "fluoroacetate",
       "1080",
       "compound 1080",
-      "fluoroacetic acid"
+      "fluoroacetic acid",
+      "sodium monofluoroacetate"
      ]
     },
     {
@@ -8027,12 +9056,16 @@
      "answer": "Diphacinone",
      "tier": "low",
      "aliases": [
-      "diphenadione"
+      "diphenadione",
+      "Ramik"
      ]
     },
     {
      "answer": "Chlorophacinone",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Rozol"
+     ]
     },
     {
      "answer": "Difenacoum",
@@ -8048,7 +9081,10 @@
     },
     {
      "answer": "Coumatetralyl",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Racumin"
+     ]
     },
     {
      "answer": "Pindone",
@@ -8069,7 +9105,11 @@
       "aluminum phosphide",
       "aluminium phosphide",
       "phosphine",
-      "calcium phosphide"
+      "calcium phosphide",
+      "Phostoxin",
+      "magnesium phosphide",
+      "Fumitoxin",
+      "Weevil-cide"
      ]
     },
     {
@@ -8103,21 +9143,21 @@
     },
     {
      "answer": "ANTU",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alpha-naphthylthiourea"
      ]
     },
     {
      "answer": "Alpha-chloralose",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chloralose"
      ]
     },
     {
      "answer": "Vacor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pyrinuron",
       "PNU"
@@ -8125,7 +9165,7 @@
     },
     {
      "answer": "Tetramethylenedisulfotetramine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TETS",
       "tetramine"
@@ -8133,15 +9173,15 @@
     },
     {
      "answer": "Crimidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Norbormide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Endrin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Coumachlor",
@@ -8175,6 +9215,20 @@
     {
      "answer": "DDT",
      "tier": "low"
+    },
+    {
+     "answer": "D-Con",
+     "tier": "low",
+     "aliases": [
+      "Decon"
+     ]
+    },
+    {
+     "answer": "Tomcat",
+     "tier": "low",
+     "aliases": [
+      "Tomcat rat poison"
+     ]
     }
    ],
    "reject": [
@@ -8186,8 +9240,8 @@
   },
   {
    "id": "toxins-venoms-20",
-   "text": "Name a condition or cosmetic complaint that an FDA-approved botulinum toxin product is labeled to treat (by end of 2025)",
-   "difficulty": "medium",
+   "text": "Name something that Botox is used to treat",
+   "difficulty": "easy",
    "family": "botulinum-uses",
    "note": "Botox won its first FDA approval in 1989 not for wrinkles but for crossed eyes and eyelid spasms.",
    "sources": [
@@ -8219,7 +9273,9 @@
       "migraine",
       "migraines",
       "headache",
-      "headaches"
+      "headaches",
+      "tension headache",
+      "headache disorder"
      ]
     },
     {
@@ -8231,7 +9287,16 @@
       "sweaty armpits",
       "axillary hyperhidrosis",
       "underarm sweating",
-      "axillary sweating"
+      "axillary sweating",
+      "armpit sweat",
+      "sweaty palms",
+      "sweaty hands",
+      "sweaty feet",
+      "palmar hyperhidrosis",
+      "plantar hyperhidrosis",
+      "sweaty underarms",
+      "facial sweating",
+      "scalp sweating"
      ]
     },
     {
@@ -8260,7 +9325,16 @@
       "limb spasticity",
       "upper limb spasticity",
       "lower limb spasticity",
-      "spasms"
+      "spasms",
+      "cerebral palsy",
+      "stroke spasticity",
+      "MS spasticity",
+      "multiple sclerosis spasticity",
+      "spinal cord injury spasticity",
+      "tight muscles",
+      "stiff muscles",
+      "muscle stiffness",
+      "CP"
      ]
     },
     {
@@ -8270,7 +9344,11 @@
       "urinary incontinence",
       "OAB",
       "incontinence",
-      "bladder dysfunction"
+      "bladder dysfunction",
+      "bladder",
+      "weak bladder",
+      "leaky bladder",
+      "bladder control"
      ]
     },
     {
@@ -8280,7 +9358,8 @@
       "neck spasms",
       "spasmodic torticollis",
       "torticollis",
-      "dystonia"
+      "dystonia",
+      "neck pain"
      ]
     },
     {
@@ -8290,7 +9369,10 @@
       "blepharospasm",
       "eye twitching",
       "eyelid twitching",
-      "eye spasm"
+      "eye spasm",
+      "facial spasm",
+      "hemifacial spasm",
+      "eye tics"
      ]
     },
     {
@@ -8298,7 +9380,11 @@
      "tier": "low",
      "aliases": [
       "strabismus",
-      "cross-eye"
+      "cross-eye",
+      "lazy eye",
+      "amblyopia",
+      "squint",
+      "wandering eye"
      ]
     },
     {
@@ -8307,12 +9393,15 @@
      "aliases": [
       "sialorrhea",
       "excess saliva",
-      "hypersalivation"
+      "hypersalivation",
+      "excessive salivation",
+      "excess salivation",
+      "spit"
      ]
     },
     {
      "answer": "Neck bands",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "platysma bands",
       "platysmal bands",
@@ -8321,12 +9410,220 @@
     },
     {
      "answer": "Neurogenic detrusor overactivity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "detrusor overactivity",
       "NDO",
       "neurogenic bladder"
      ]
+    },
+    {
+     "answer": "Teeth grinding",
+     "tier": "mid",
+     "aliases": [
+      "bruxism",
+      "jaw clenching",
+      "TMJ",
+      "TMD",
+      "TMJ disorder",
+      "temporomandibular disorder",
+      "clenching",
+      "jaw pain",
+      "jaw tension",
+      "grinding teeth"
+     ]
+    },
+    {
+     "answer": "Jaw slimming",
+     "tier": "low",
+     "aliases": [
+      "masseter reduction",
+      "masseter",
+      "masseter hypertrophy",
+      "jawline",
+      "square jaw",
+      "face slimming",
+      "slimming face",
+      "jaw reduction",
+      "facial slimming"
+     ]
+    },
+    {
+     "answer": "Gummy smile",
+     "tier": "low",
+     "aliases": [
+      "gummy grin",
+      "excessive gum show"
+     ]
+    },
+    {
+     "answer": "Lip lines",
+     "tier": "low",
+     "aliases": [
+      "smoker's lines",
+      "lip flip",
+      "barcode lines",
+      "perioral lines",
+      "lipstick lines"
+     ]
+    },
+    {
+     "answer": "Eyebrow lift",
+     "tier": "low",
+     "aliases": [
+      "brow lift",
+      "brow lifts",
+      "brow shaping",
+      "chemical brow lift"
+     ]
+    },
+    {
+     "answer": "Bunny lines",
+     "tier": "low",
+     "aliases": [
+      "nose wrinkles",
+      "nasal wrinkles"
+     ]
+    },
+    {
+     "answer": "Anal fissure",
+     "tier": "low",
+     "aliases": [
+      "fissure"
+     ]
+    },
+    {
+     "answer": "Achalasia",
+     "tier": "low",
+     "aliases": [
+      "esophageal spasm",
+      "swallowing disorder",
+      "esophagus spasm"
+     ]
+    },
+    {
+     "answer": "Vaginismus",
+     "tier": "low",
+     "aliases": [
+      "pelvic floor spasm"
+     ]
+    },
+    {
+     "answer": "Spasmodic dysphonia",
+     "tier": "low",
+     "aliases": [
+      "voice spasms",
+      "laryngeal dystonia",
+      "voice disorder"
+     ]
+    },
+    {
+     "answer": "Essential tremor",
+     "tier": "low",
+     "aliases": [
+      "tremor",
+      "tremors",
+      "head tremor",
+      "hand tremor"
+     ]
+    },
+    {
+     "answer": "Scars",
+     "tier": "low",
+     "aliases": [
+      "scar",
+      "scarring",
+      "scar healing",
+      "surgical scars",
+      "wound healing"
+     ]
+    },
+    {
+     "answer": "Interstitial cystitis",
+     "tier": "low",
+     "aliases": [
+      "painful bladder",
+      "bladder pain syndrome",
+      "bladder pain"
+     ]
+    },
+    {
+     "answer": "Trigeminal neuralgia",
+     "tier": "low",
+     "aliases": [
+      "facial pain",
+      "neuralgia"
+     ]
+    },
+    {
+     "answer": "Raynaud's",
+     "tier": "low",
+     "aliases": [
+      "Raynaud",
+      "Raynaud's phenomenon",
+      "cold fingers"
+     ]
+    },
+    {
+     "answer": "Rosacea",
+     "tier": "low",
+     "aliases": [
+      "facial flushing",
+      "oily skin",
+      "pores",
+      "large pores"
+     ]
+    },
+    {
+     "answer": "Chin dimpling",
+     "tier": "low",
+     "aliases": [
+      "chin dimples",
+      "orange peel chin"
+     ]
+    },
+    {
+     "answer": "Trapezius slimming",
+     "tier": "low",
+     "aliases": [
+      "trap botox",
+      "traps",
+      "trapezius",
+      "shoulder slimming"
+     ]
+    },
+    {
+     "answer": "Back pain",
+     "tier": "low",
+     "aliases": [
+      "lower back pain"
+     ]
+    },
+    {
+     "answer": "Pelvic pain",
+     "tier": "low"
+    },
+    {
+     "answer": "Calf slimming",
+     "tier": "low",
+     "aliases": [
+      "calf reduction"
+     ]
+    },
+    {
+     "answer": "Tennis elbow",
+     "tier": "low",
+     "aliases": [
+      "epicondylitis"
+     ]
+    },
+    {
+     "answer": "Marionette lines",
+     "tier": "low"
+    },
+    {
+     "answer": "Plantar fasciitis",
+     "tier": "low"
     }
    ]
   },

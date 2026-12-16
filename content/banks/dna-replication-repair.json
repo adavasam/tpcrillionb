@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "dna-replication-repair-01",
-   "text": "Name a protein or enzyme that helps copy DNA at a replication fork, in any cell or virus",
+   "text": "Name a protein that helps copy DNA",
    "difficulty": "easy",
    "family": "replication-proteins",
    "note": "Human Okazaki fragments are only about 100 to 200 nucleotides long, so copying one cell's DNA takes tens of millions of them.",
@@ -22,7 +22,11 @@
       "DNA-dependent DNA polymerase",
       "replicative polymerase",
       "DNA polymerases",
-      "replisome polymerase"
+      "replisome polymerase",
+      "polymerases",
+      "pol",
+      "DNA copier",
+      "DNA-polymerase"
      ]
     },
     {
@@ -83,7 +87,9 @@
       "single stranded binding proteins",
       "helix destabilizing protein",
       "gp32",
-      "ICP8"
+      "ICP8",
+      "SSB protein",
+      "ssDNA binding protein"
      ]
     },
     {
@@ -187,7 +193,9 @@
       "DNA pol 1",
       "pol 1",
       "Klenow fragment",
-      "Kornberg polymerase"
+      "Kornberg polymerase",
+      "Klenow",
+      "Klenow polymerase"
      ]
     },
     {
@@ -343,7 +351,7 @@
     },
     {
      "answer": "Twinkle",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "TWNK",
       "Twinkle helicase",
@@ -437,7 +445,7 @@
     },
     {
      "answer": "Topoisomerase IV",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "topo IV",
       "topoisomerase 4",
@@ -448,7 +456,7 @@
     },
     {
      "answer": "T7 gp4",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gp4",
       "T7 helicase",
@@ -458,7 +466,7 @@
     },
     {
      "answer": "Thioredoxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trx",
       "TrxA"
@@ -466,14 +474,111 @@
     },
     {
      "answer": "PrimPol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "phi29 DNA polymerase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phi29",
       "phi29 polymerase"
+     ]
+    },
+    {
+     "answer": "Taq polymerase",
+     "tier": "high",
+     "aliases": [
+      "Taq",
+      "Taq DNA polymerase",
+      "Thermus aquaticus polymerase",
+      "Taq pol"
+     ]
+    },
+    {
+     "answer": "Pfu polymerase",
+     "tier": "mid",
+     "aliases": [
+      "Pfu",
+      "Phusion",
+      "Phusion polymerase",
+      "Q5",
+      "Q5 polymerase",
+      "KOD",
+      "Vent polymerase",
+      "Deep Vent",
+      "high-fidelity polymerase",
+      "proofreading polymerase"
+     ]
+    },
+    {
+     "answer": "DnaA",
+     "tier": "mid",
+     "aliases": [
+      "DnaA protein",
+      "initiator protein",
+      "replication initiator"
+     ]
+    },
+    {
+     "answer": "ORC",
+     "tier": "mid",
+     "aliases": [
+      "origin recognition complex",
+      "Orc1",
+      "Orc2"
+     ]
+    },
+    {
+     "answer": "CDC6",
+     "tier": "low",
+     "aliases": [
+      "Cdc6 protein",
+      "Cdc18"
+     ]
+    },
+    {
+     "answer": "CDT1",
+     "tier": "low",
+     "aliases": [
+      "Cdt1 protein"
+     ]
+    },
+    {
+     "answer": "Telomerase",
+     "tier": "mid",
+     "aliases": [
+      "TERT",
+      "telomerase reverse transcriptase",
+      "hTERT"
+     ]
+    },
+    {
+     "answer": "Exonuclease",
+     "tier": "low",
+     "aliases": [
+      "exonucleases",
+      "3 to 5 exonuclease",
+      "proofreading exonuclease",
+      "exo domain",
+      "Exo I"
+     ]
+    },
+    {
+     "answer": "Ribonucleotide reductase",
+     "tier": "low",
+     "aliases": [
+      "RNR",
+      "ribonucleotide reductase RNR",
+      "RRM2"
+     ]
+    },
+    {
+     "answer": "Tus",
+     "tier": "low",
+     "aliases": [
+      "Tus protein",
+      "Ter-binding protein",
+      "replication terminator protein"
      ]
     }
    ],
@@ -1438,7 +1543,7 @@
   },
   {
    "id": "dna-replication-repair-03",
-   "text": "Name a kind of damage or copying mistake in DNA that repair enzymes can fix",
+   "text": "Name a kind of DNA damage or copying mistake",
    "difficulty": "easy",
    "family": "dna-damage",
    "note": "By common estimates, every human cell takes 10,000 to 1,000,000 hits to its DNA each day.",
@@ -1505,7 +1610,7 @@
     },
     {
      "answer": "Thymine dimer",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "pyrimidine dimer",
       "thymine dimers",
@@ -1675,15 +1780,16 @@
      ]
     },
     {
-     "answer": "Uracil in DNA",
-     "tier": "mid",
+     "answer": "Uracil",
+     "tier": "off",
      "aliases": [
-      "uracil",
+      "Uracil in DNA",
       "dU",
       "U in DNA",
       "misincorporated uracil",
       "deoxyuridine",
-      "dUTP incorporation"
+      "dUTP incorporation",
+      "U instead of T"
      ]
     },
     {
@@ -1697,8 +1803,7 @@
       "6-4 dimer",
       "photoproduct",
       "photoproducts",
-      "6-4 lesion",
-      "photodamage"
+      "6-4 lesion"
      ]
     },
     {
@@ -1784,7 +1889,9 @@
       "fork collapse",
       "broken fork",
       "single-ended DSB",
-      "fork stalling"
+      "fork stalling",
+      "replication fork collapse",
+      "replication stress"
      ]
     },
     {
@@ -1835,7 +1942,7 @@
     },
     {
      "answer": "Hypoxanthine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "inosine",
       "deoxyinosine"
@@ -1843,7 +1950,7 @@
     },
     {
      "answer": "Fapy lesion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FapyG",
       "FapyA",
@@ -1857,7 +1964,7 @@
     },
     {
      "answer": "Etheno adduct",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ethenoadenine",
       "ethenocytosine",
@@ -1867,7 +1974,7 @@
     },
     {
      "answer": "Clustered lesions",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clustered damage",
       "complex DNA damage",
@@ -1878,7 +1985,7 @@
     },
     {
      "answer": "Cyclopurine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cyclodeoxyadenosine",
       "8,5'-cyclopurine",
@@ -1888,7 +1995,7 @@
     },
     {
      "answer": "Dirty ends",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "damaged ends",
       "3'-phosphoglycolate",
@@ -1899,17 +2006,150 @@
       "5'-AMP end",
       "5' adenylate"
      ]
+    },
+    {
+     "answer": "Point mutation",
+     "tier": "high",
+     "aliases": [
+      "mutation",
+      "base substitution",
+      "substitution",
+      "wrong base copied",
+      "copying error",
+      "SNP",
+      "single base change",
+      "mutations"
+     ]
+    },
+    {
+     "answer": "Frameshift",
+     "tier": "mid",
+     "aliases": [
+      "frameshift mutation",
+      "frame shift",
+      "reading frame shift"
+     ]
+    },
+    {
+     "answer": "Tautomeric shift",
+     "tier": "low",
+     "aliases": [
+      "tautomerization",
+      "tautomer",
+      "tautomerism",
+      "rare tautomer",
+      "tautomeric base",
+      "imino tautomer",
+      "enol tautomer"
+     ]
+    },
+    {
+     "answer": "End-replication problem",
+     "tier": "low",
+     "aliases": [
+      "telomere shortening",
+      "shortening telomeres",
+      "telomere erosion",
+      "incomplete end replication",
+      "end replication problem",
+      "telomere attrition"
+     ]
+    },
+    {
+     "answer": "Base damage",
+     "tier": "mid",
+     "aliases": [
+      "damaged base",
+      "DNA base damage",
+      "modified base",
+      "base modification",
+      "chemical damage",
+      "lesion",
+      "DNA lesion",
+      "DNA lesions",
+      "chemical modification"
+     ]
+    },
+    {
+     "answer": "Photodamage",
+     "tier": "mid",
+     "aliases": [
+      "sunburn",
+      "sun damage",
+      "UV photodamage",
+      "UV mutation",
+      "UV-induced damage",
+      "light damage"
+     ]
+    },
+    {
+     "answer": "Ionizing radiation damage",
+     "tier": "mid",
+     "aliases": [
+      "radiation damage",
+      "X-ray damage",
+      "gamma ray damage",
+      "radiation",
+      "ionizing radiation",
+      "radiolysis damage"
+     ]
+    },
+    {
+     "answer": "Chemotherapy damage",
+     "tier": "low",
+     "aliases": [
+      "drug-induced damage",
+      "alkylating agent damage",
+      "chemical mutagen damage",
+      "mutagen damage",
+      "mutagens"
+     ]
+    },
+    {
+     "answer": "Duplication",
+     "tier": "low",
+     "aliases": [
+      "repeat expansion",
+      "duplications"
+     ]
+    },
+    {
+     "answer": "Translocation",
+     "tier": "low",
+     "aliases": [
+      "chromosome rearrangement",
+      "chromosomal rearrangement"
+     ]
+    },
+    {
+     "answer": "Inversion",
+     "tier": "low"
+    },
+    {
+     "answer": "Intercalation",
+     "tier": "low",
+     "aliases": [
+      "intercalated dye",
+      "intercalator"
+     ]
+    },
+    {
+     "answer": "Chromothripsis",
+     "tier": "low",
+     "aliases": [
+      "chromosome shattering",
+      "shattered chromosome"
+     ]
     }
    ],
    "reject": [
-    "mutation",
     "transcription",
     "supercoiling"
    ]
   },
   {
    "id": "dna-replication-repair-04",
-   "text": "Name a type of mutation, from a one-letter change to a whole-chromosome mistake",
+   "text": "Name a type of mutation",
    "difficulty": "easy",
    "family": "mutation-types",
    "note": "Every baby is born with dozens of small new mutations that neither parent carries in their own body cells.",
@@ -1924,7 +2164,9 @@
       "point",
       "point mutations",
       "single nucleotide mutation",
-      "single base mutation"
+      "single base mutation",
+      "small-scale mutation",
+      "single-base mutation"
      ]
     },
     {
@@ -1965,7 +2207,7 @@
     },
     {
      "answer": "Deletion",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "deletions",
       "deletion mutation",
@@ -2350,7 +2592,12 @@
       "chromosomal rearrangement",
       "chromosome rearrangement",
       "rearrangement",
-      "structural variant"
+      "structural variant",
+      "chromosomal",
+      "chromosome",
+      "large-scale mutation",
+      "large scale mutation",
+      "structural mutation"
      ]
     },
     {
@@ -2360,7 +2607,11 @@
       "pathogenic",
       "pathogenic variant",
       "deleterious mutation",
-      "deleterious"
+      "deleterious",
+      "harmful mutation",
+      "harmful",
+      "bad mutation",
+      "detrimental mutation"
      ]
     },
     {
@@ -2482,16 +2733,19 @@
      ]
     },
     {
-     "answer": "Transposon insertion",
-     "tier": "low",
+     "answer": "Jumping gene",
+     "tier": "off",
      "aliases": [
+      "Transposon insertion",
       "transposition",
       "transposable element insertion",
       "insertional mutation",
       "retrotransposition",
       "insertional mutagenesis",
       "transposon",
-      "LINE-1 insertion"
+      "LINE-1 insertion",
+      "jumping genes",
+      "jumping gene insertion"
      ]
     },
     {
@@ -2582,7 +2836,7 @@
     },
     {
      "answer": "Hypermorph",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hypermorphic",
       "hypermorphic mutation"
@@ -2590,7 +2844,7 @@
     },
     {
      "answer": "Neomorph",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neomorphic",
       "neomorphic mutation"
@@ -2598,14 +2852,15 @@
     },
     {
      "answer": "Chromothripsis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "chromosome shattering"
+      "chromosome shattering",
+      "shattered chromosome"
      ]
     },
     {
      "answer": "Kataegis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clustered mutation",
       "mutation shower"
@@ -2613,7 +2868,7 @@
     },
     {
      "answer": "Uniparental disomy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "UPD",
       "isodisomy"
@@ -2621,7 +2876,7 @@
     },
     {
      "answer": "Polar mutation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polar",
       "polarity mutation"
@@ -2629,11 +2884,28 @@
     },
     {
      "answer": "Double minute",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ecDNA",
       "extrachromosomal DNA",
       "double minutes"
+     ]
+    },
+    {
+     "answer": "Beneficial mutation",
+     "tier": "mid",
+     "aliases": [
+      "beneficial",
+      "advantageous mutation",
+      "adaptive mutation",
+      "good mutation"
+     ]
+    },
+    {
+     "answer": "Homeotic mutation",
+     "tier": "low",
+     "aliases": [
+      "homeotic"
      ]
     }
    ],
@@ -2645,8 +2917,8 @@
   },
   {
    "id": "dna-replication-repair-05",
-   "text": "Name a pathway or mechanism that cells, from bacteria to humans, use to fix or tolerate damaged DNA",
-   "difficulty": "easy",
+   "text": "Name a way that cells repair damaged DNA",
+   "difficulty": "medium",
    "family": "repair-pathways",
    "note": "The 2015 Nobel Prize in Chemistry went to Tomas Lindahl, Paul Modrich and Aziz Sancar for working out DNA repair mechanisms.",
    "sources": [
@@ -2668,7 +2940,11 @@
       "recombinational repair",
       "homologous directed repair",
       "BRCA pathway",
-      "BRCA"
+      "BRCA",
+      "RAD51",
+      "Rad51 pathway",
+      "Rad51 repair",
+      "BRCA1/2 repair"
      ]
     },
     {
@@ -2690,7 +2966,8 @@
      "aliases": [
       "BER",
       "base excision",
-      "base-excision"
+      "base-excision",
+      "base excision repair pathway"
      ]
     },
     {
@@ -2780,7 +3057,7 @@
     },
     {
      "answer": "SOS response",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "SOS",
       "SOS repair",
@@ -2815,7 +3092,10 @@
       "nick repair",
       "nick ligation",
       "ligation",
-      "PARP repair"
+      "PARP repair",
+      "PARP",
+      "PARP1",
+      "PARP1 repair"
      ]
     },
     {
@@ -2875,7 +3155,6 @@
       "O6-alkylguanine DNA alkyltransferase",
       "AGT",
       "methylguanine methyltransferase",
-      "suicide repair",
       "Ada response",
       "adaptive response",
       "MGMT repair",
@@ -2904,7 +3183,9 @@
       "Szostak model",
       "double strand break repair model",
       "strand break repair",
-      "double stranded break repair"
+      "double stranded break repair",
+      "Holliday junction",
+      "dHJ"
      ]
     },
     {
@@ -3028,7 +3309,7 @@
     },
     {
      "answer": "Very short patch repair",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "VSP repair",
       "VSR",
@@ -3037,7 +3318,7 @@
     },
     {
      "answer": "Nucleotide incision repair",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NIR",
       "alternative excision repair by AP endonuclease"
@@ -3045,7 +3326,7 @@
     },
     {
      "answer": "Nucleotide pool sanitation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MTH1",
       "MutT",
@@ -3059,7 +3340,7 @@
     },
     {
      "answer": "RNA-templated repair",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RNA-templated DNA repair",
       "transcript-templated repair",
@@ -3069,11 +3350,36 @@
     },
     {
      "answer": "Spore photoproduct lyase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SP lyase",
       "spore photoproduct repair",
       "SPL"
+     ]
+    },
+    {
+     "answer": "DNA damage response",
+     "tier": "mid",
+     "aliases": [
+      "DDR",
+      "DNA damage checkpoint",
+      "damage response",
+      "checkpoint signaling",
+      "DNA damage signaling",
+      "cell cycle checkpoint",
+      "checkpoint"
+     ]
+    },
+    {
+     "answer": "Glycosylase excision",
+     "tier": "low",
+     "aliases": [
+      "DNA glycosylase",
+      "glycosylase",
+      "uracil DNA glycosylase",
+      "UDG",
+      "OGG1",
+      "glycosylases"
      ]
     }
    ],
@@ -3085,8 +3391,8 @@
   },
   {
    "id": "dna-replication-repair-06",
-   "text": "Name an object, body part, creature or family member whose name is also used in DNA replication, repair or telomere biology",
-   "difficulty": "easy",
+   "text": "Name an everyday object or creature whose name is also a DNA structure or protein",
+   "difficulty": "medium",
    "family": "replication-words",
    "note": "In the trombone model, the lagging strand loops out and snaps back like a trombone slide with every Okazaki fragment.",
    "sources": [
@@ -3156,7 +3462,13 @@
       "caps",
       "hat",
       "bottle cap",
-      "end cap"
+      "end cap",
+      "telomere cap",
+      "telomeric cap",
+      "cap structure",
+      "5 cap",
+      "5-prime cap",
+      "lid"
      ]
     },
     {
@@ -3194,7 +3506,13 @@
       "staircase",
       "stairs",
       "twisted ladder",
-      "helices"
+      "helices",
+      "twist",
+      "twisted",
+      "corkscrew",
+      "spiral shape",
+      "winding staircase",
+      "curly"
      ]
     },
     {
@@ -3250,7 +3568,7 @@
     },
     {
      "answer": "Chicken foot",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "chicken",
       "chicken feet",
@@ -3394,7 +3712,9 @@
      "aliases": [
       "fragments",
       "Okazaki fragment",
-      "pieces"
+      "pieces",
+      "Okazaki",
+      "Okazaki fragments"
      ]
     },
     {
@@ -3643,19 +3963,8 @@
      ]
     },
     {
-     "answer": "Shoelace tip",
-     "tier": "low",
-     "aliases": [
-      "aglet",
-      "shoelace",
-      "shoelaces",
-      "shoe lace",
-      "aglets"
-     ]
-    },
-    {
      "answer": "Bouquet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bouquets",
       "telomere bouquet",
@@ -3665,7 +3974,7 @@
     },
     {
      "answer": "Tool belt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "toolbelt",
       "polymerase tool belt"
@@ -3673,7 +3982,7 @@
     },
     {
      "answer": "Swivel",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "swivels",
       "swivel chair"
@@ -3681,7 +3990,7 @@
     },
     {
      "answer": "Lariat",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lasso",
       "lariats"
@@ -3689,36 +3998,384 @@
     },
     {
      "answer": "Collar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "collars"
      ]
     },
     {
      "answer": "Chainmail",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chain mail",
       "kinetoplast"
+     ]
+    },
+    {
+     "answer": "Wing",
+     "tier": "low",
+     "aliases": [
+      "wings",
+      "winged helix",
+      "winged-helix"
+     ]
+    },
+    {
+     "answer": "Barrel",
+     "tier": "low",
+     "aliases": [
+      "barrels",
+      "beta barrel",
+      "beta-barrel",
+      "TIM barrel",
+      "pail",
+      "bucket"
+     ]
+    },
+    {
+     "answer": "Beads on a string",
+     "tier": "low",
+     "aliases": [
+      "beads",
+      "bead",
+      "pearls",
+      "necklace",
+      "string of beads",
+      "pearl necklace"
+     ]
+    },
+    {
+     "answer": "Rope",
+     "tier": "low",
+     "aliases": [
+      "string",
+      "ropes",
+      "twine",
+      "cord",
+      "twisted rope",
+      "yarn",
+      "thread"
+     ]
+    },
+    {
+     "answer": "Pretzel",
+     "tier": "low",
+     "aliases": [
+      "pretzels",
+      "pretzel knot"
+     ]
+    },
+    {
+     "answer": "Spool",
+     "tier": "low",
+     "aliases": [
+      "spools",
+      "thread spool",
+      "reel",
+      "yo-yo"
+     ]
+    },
+    {
+     "answer": "Hedgehog",
+     "tier": "high",
+     "aliases": [
+      "hedgehogs",
+      "sonic hedgehog"
+     ]
+    },
+    {
+     "answer": "Snail",
+     "tier": "mid",
+     "aliases": [
+      "snails"
+     ]
+    },
+    {
+     "answer": "Spike",
+     "tier": "mid",
+     "aliases": [
+      "spikes",
+      "spike protein"
+     ]
+    },
+    {
+     "answer": "Notch",
+     "tier": "mid",
+     "aliases": [
+      "notches"
+     ]
+    },
+    {
+     "answer": "Scaffold",
+     "tier": "mid",
+     "aliases": [
+      "scaffolds",
+      "scaffolding"
+     ]
+    },
+    {
+     "answer": "Box",
+     "tier": "mid",
+     "aliases": [
+      "boxes",
+      "TATA box"
+     ]
+    },
+    {
+     "answer": "Groove",
+     "tier": "mid",
+     "aliases": [
+      "grooves",
+      "major groove",
+      "minor groove",
+      "record groove"
+     ]
+    },
+    {
+     "answer": "Slug",
+     "tier": "low",
+     "aliases": [
+      "slugs"
+     ]
+    },
+    {
+     "answer": "Fox",
+     "tier": "low",
+     "aliases": [
+      "foxes",
+      "FOXP2"
+     ]
+    },
+    {
+     "answer": "Ape",
+     "tier": "low",
+     "aliases": [
+      "apes",
+      "APE1"
+     ]
+    },
+    {
+     "answer": "Armadillo",
+     "tier": "low",
+     "aliases": [
+      "armadillos"
+     ]
+    },
+    {
+     "answer": "Rhino",
+     "tier": "low",
+     "aliases": [
+      "rhinos",
+      "rhinoceros"
+     ]
+    },
+    {
+     "answer": "Wasp",
+     "tier": "low",
+     "aliases": [
+      "wasps"
+     ]
+    },
+    {
+     "answer": "Ant",
+     "tier": "low",
+     "aliases": [
+      "ants"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "low",
+     "aliases": [
+      "cats"
+     ]
+    },
+    {
+     "answer": "Rock",
+     "tier": "low",
+     "aliases": [
+      "rocks"
+     ]
+    },
+    {
+     "answer": "Lamp",
+     "tier": "low",
+     "aliases": [
+      "lamps"
+     ]
+    },
+    {
+     "answer": "Toll booth",
+     "tier": "low",
+     "aliases": [
+      "toll",
+      "tolls"
+     ]
+    },
+    {
+     "answer": "Island",
+     "tier": "low",
+     "aliases": [
+      "islands",
+      "CpG island"
+     ]
+    },
+    {
+     "answer": "Tile",
+     "tier": "low",
+     "aliases": [
+      "tiles",
+      "DNA tile"
+     ]
+    },
+    {
+     "answer": "Brick",
+     "tier": "low",
+     "aliases": [
+      "bricks",
+      "DNA brick"
+     ]
+    },
+    {
+     "answer": "Origami",
+     "tier": "low",
+     "aliases": [
+      "DNA origami",
+      "folded paper"
+     ]
+    },
+    {
+     "answer": "Smiley face",
+     "tier": "low",
+     "aliases": [
+      "smiley",
+      "smiley faces"
+     ]
+    },
+    {
+     "answer": "Satellite",
+     "tier": "low",
+     "aliases": [
+      "satellites",
+      "satellite DNA"
+     ]
+    },
+    {
+     "answer": "Sheet",
+     "tier": "low",
+     "aliases": [
+      "sheets",
+      "bed sheet",
+      "bedsheet",
+      "beta sheet"
+     ]
+    },
+    {
+     "answer": "Propeller",
+     "tier": "low",
+     "aliases": [
+      "propellers",
+      "beta propeller"
+     ]
+    },
+    {
+     "answer": "Pump",
+     "tier": "low",
+     "aliases": [
+      "pumps"
+     ]
+    },
+    {
+     "answer": "Basket",
+     "tier": "low",
+     "aliases": [
+      "baskets",
+      "nuclear basket"
+     ]
+    },
+    {
+     "answer": "Anchor",
+     "tier": "low",
+     "aliases": [
+      "anchors"
+     ]
+    },
+    {
+     "answer": "Jelly roll",
+     "tier": "low",
+     "aliases": [
+      "jelly rolls"
+     ]
+    },
+    {
+     "answer": "Sandwich",
+     "tier": "low",
+     "aliases": [
+      "sandwiches"
+     ]
+    },
+    {
+     "answer": "Walker",
+     "tier": "low",
+     "aliases": [
+      "walkers",
+      "DNA walker"
+     ]
+    },
+    {
+     "answer": "Tweezers",
+     "tier": "low",
+     "aliases": [
+      "tweezer",
+      "DNA tweezers"
+     ]
+    },
+    {
+     "answer": "Barcode",
+     "tier": "low",
+     "aliases": [
+      "barcodes",
+      "DNA barcode"
+     ]
+    },
+    {
+     "answer": "Kit",
+     "tier": "low",
+     "aliases": [
+      "kits"
+     ]
+    },
+    {
+     "answer": "Bag",
+     "tier": "low",
+     "aliases": [
+      "bags"
+     ]
+    },
+    {
+     "answer": "Pin",
+     "tier": "low",
+     "aliases": [
+      "pins"
      ]
     }
    ],
    "reject": [
     "telescope",
-    "scaffold",
     "bookmark",
     "hammer"
    ]
   },
   {
    "id": "dna-replication-repair-07",
-   "text": "Name something that helps protect your DNA from sunlight, radiation, harmful chemicals or oxidation",
+   "text": "Name something that helps protect your DNA from damage",
    "difficulty": "easy",
    "family": "dna-protection",
-   "note": "Tardigrades have a DNA shield protein called Dsup; human cells given it became about 40% more tolerant of X-rays.",
+   "note": "Tardigrades have a DNA shield protein called Dsup; human cells given it took about 40% less DNA damage from X-rays.",
    "sources": [
     "General knowledge: UV and radiation safety, lab safety training, and cellular antioxidant defenses",
-    "Wikipedia, Dsup, https://en.wikipedia.org/wiki/Dsup"
+    "Wikipedia, Dsup, https://en.wikipedia.org/wiki/Dsup",
+    "Solar UV protection provided by beards and moustaches, https://pubmed.ncbi.nlm.nih.gov/22090417/"
    ],
    "answers": [
     {
@@ -3735,7 +4392,11 @@
       "sunscreen lotion",
       "SPF 50",
       "SPF 30",
-      "zinc sunscreen"
+      "zinc sunscreen",
+      "wearing sunscreen",
+      "putting on sunscreen",
+      "applying sunscreen",
+      "sunscreen and sunblock"
      ]
     },
     {
@@ -3753,7 +4414,7 @@
     },
     {
      "answer": "Antioxidants",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "antioxidant",
       "anti-oxidants",
@@ -3933,7 +4594,13 @@
       "PPE",
       "personal protective equipment",
       "white coat",
-      "apron"
+      "apron",
+      "protective gear",
+      "safety gear",
+      "protective equipment",
+      "protective clothing",
+      "lab safety gear",
+      "safety equipment"
      ]
     },
     {
@@ -3968,7 +4635,9 @@
       "heterochromatin",
       "nucleosome",
       "chromatin compaction",
-      "DNA packaging"
+      "DNA packaging",
+      "chromosomes",
+      "chromatin structure"
      ]
     },
     {
@@ -3994,7 +4663,13 @@
       "MGMT",
       "PARP1",
       "photolyase",
-      "OGG1"
+      "OGG1",
+      "proofreading",
+      "repair proteins",
+      "repair machinery",
+      "repair pathways",
+      "repair systems",
+      "polymerase proofreading"
      ]
     },
     {
@@ -4016,7 +4691,14 @@
       "spinach",
       "carrots",
       "orange",
-      "oranges"
+      "oranges",
+      "balanced diet",
+      "eating healthy",
+      "healthy eating",
+      "good diet",
+      "nutrition",
+      "eating well",
+      "fruit and veg"
      ]
     },
     {
@@ -4034,7 +4716,6 @@
      "tier": "mid",
      "aliases": [
       "hair on your head",
-      "beard",
       "fur"
      ]
     },
@@ -4107,7 +4788,9 @@
       "N95",
       "gas mask",
       "face mask",
-      "masks"
+      "masks",
+      "wearing a mask",
+      "wearing mask"
      ]
     },
     {
@@ -4117,8 +4800,7 @@
       "carotenoids",
       "carotene",
       "beta carotene",
-      "carotenoid",
-      "lutein"
+      "carotenoid"
      ]
     },
     {
@@ -4400,7 +5082,7 @@
     },
     {
      "answer": "MTH1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NUDT1",
       "MutT homolog 1"
@@ -4408,7 +5090,7 @@
     },
     {
      "answer": "Amifostine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "WR-2721",
       "Ethyol",
@@ -4417,7 +5099,7 @@
     },
     {
      "answer": "Aldehyde dehydrogenase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ALDH2",
       "ALDH",
@@ -4428,22 +5110,21 @@
     },
     {
      "answer": "Ferritin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "iron chelator",
       "iron chelation",
       "transferrin",
-      "deferoxamine",
-      "metallothionein"
+      "deferoxamine"
      ]
     },
     {
      "answer": "Melatonin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nicotinamide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "niacinamide",
       "vitamin B3",
@@ -4452,7 +5133,7 @@
     },
     {
      "answer": "Polyamines",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spermine",
       "spermidine"
@@ -4460,11 +5141,11 @@
     },
     {
      "answer": "Mesna",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DMSO",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dimethyl sulfoxide",
       "hydroxyl radical scavenger"
@@ -4472,17 +5153,128 @@
     },
     {
      "answer": "Ergothioneine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mushrooms"
      ]
     },
     {
      "answer": "Dsup",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tardigrade protein",
-      "damage suppressor protein"
+      "damage suppressor protein",
+      "tardigrade",
+      "tardigrades",
+      "water bear",
+      "water bears",
+      "Dsup protein"
+     ]
+    },
+    {
+     "answer": "Telomeres",
+     "tier": "mid",
+     "aliases": [
+      "telomere",
+      "chromosome caps",
+      "chromosome ends",
+      "telomere caps",
+      "shelterin"
+     ]
+    },
+    {
+     "answer": "Sleep",
+     "tier": "low",
+     "aliases": [
+      "good sleep",
+      "getting enough sleep",
+      "sleeping",
+      "rest"
+     ]
+    },
+    {
+     "answer": "Exercise",
+     "tier": "low",
+     "aliases": [
+      "working out",
+      "physical activity",
+      "regular exercise"
+     ]
+    },
+    {
+     "answer": "Coffee",
+     "tier": "low",
+     "aliases": [
+      "caffeine",
+      "green coffee",
+      "tea and coffee"
+     ]
+    },
+    {
+     "answer": "Cell cycle checkpoints",
+     "tier": "mid",
+     "aliases": [
+      "checkpoints",
+      "checkpoint",
+      "cell cycle checkpoint",
+      "G1/S checkpoint",
+      "DNA damage checkpoint",
+      "DNA damage response",
+      "ATM",
+      "ATR",
+      "Chk1",
+      "Chk2"
+     ]
+    },
+    {
+     "answer": "Folate",
+     "tier": "low",
+     "aliases": [
+      "folic acid",
+      "vitamin B9",
+      "B vitamins"
+     ]
+    },
+    {
+     "answer": "Vitamin D",
+     "tier": "low",
+     "aliases": [
+      "sunshine vitamin",
+      "cholecalciferol"
+     ]
+    },
+    {
+     "answer": "Immune system",
+     "tier": "low",
+     "aliases": [
+      "immunity",
+      "immune cells"
+     ]
+    },
+    {
+     "answer": "Beard",
+     "tier": "off",
+     "aliases": [
+      "beards",
+      "facial hair",
+      "moustache",
+      "mustache"
+     ]
+    },
+    {
+     "answer": "Metallothionein",
+     "tier": "low"
+    },
+    {
+     "answer": "Lutein",
+     "tier": "low"
+    },
+    {
+     "answer": "Vitamin B12",
+     "tier": "low",
+     "aliases": [
+      "B12",
+      "cobalamin"
      ]
     }
    ],
@@ -6193,7 +6985,7 @@
   },
   {
    "id": "dna-replication-repair-13",
-   "text": "Name an inherited disease or syndrome caused by a fault in DNA repair, damage signaling, replication or telomeres",
+   "text": "Name an inherited disease caused by faulty DNA repair",
    "difficulty": "medium",
    "family": "hereditary-cancer",
    "note": "Many of these syndromes look like one of two extremes, early aging or early cancer, and several bring both.",
@@ -6208,7 +7000,10 @@
      "aliases": [
       "XP",
       "xeroderma",
-      "xeroderma pigmentosa"
+      "xeroderma pigmentosa",
+      "XP disease",
+      "sun sensitivity disease",
+      "moon children"
      ]
     },
     {
@@ -6218,7 +7013,10 @@
       "FA",
       "Fanconi's anemia",
       "Fanconi anaemia",
-      "Fanconi"
+      "Fanconi",
+      "Fanconi anaemia disorder",
+      "FANCA",
+      "FANCD2"
      ]
     },
     {
@@ -6232,7 +7030,14 @@
       "BRCA1",
       "BRCA2",
       "hereditary breast and ovarian cancer syndrome",
-      "familial breast cancer"
+      "familial breast cancer",
+      "breast cancer",
+      "ovarian cancer",
+      "inherited breast cancer",
+      "BRCA mutation",
+      "BRCA1 and BRCA2",
+      "BRCA breast cancer",
+      "breast and ovarian cancer"
      ]
     },
     {
@@ -6242,7 +7047,15 @@
       "HNPCC",
       "hereditary nonpolyposis colorectal cancer",
       "Lynch",
-      "hereditary colon cancer"
+      "hereditary colon cancer",
+      "colon cancer",
+      "colorectal cancer",
+      "inherited colon cancer",
+      "familial colon cancer",
+      "hereditary colorectal cancer",
+      "MSH2",
+      "MLH1",
+      "mismatch repair deficiency"
      ]
     },
     {
@@ -6262,7 +7075,9 @@
      "aliases": [
       "Werner's syndrome",
       "adult progeria",
-      "Werner"
+      "Werner",
+      "progeroid syndrome",
+      "progeroid disorder"
      ]
     },
     {
@@ -6279,7 +7094,10 @@
      "aliases": [
       "Cockayne's syndrome",
       "Cockayne",
-      "CS"
+      "CS",
+      "premature aging",
+      "CSA",
+      "CSB"
      ]
     },
     {
@@ -6354,7 +7172,6 @@
      "aliases": [
       "Seckel",
       "ATR-Seckel syndrome",
-      "bird-headed dwarfism",
       "primordial dwarfism",
       "microcephalic primordial dwarfism"
      ]
@@ -6430,14 +7247,6 @@
      ]
     },
     {
-     "answer": "Meier-Gorlin syndrome",
-     "tier": "low",
-     "aliases": [
-      "Meier-Gorlin",
-      "ear-patella-short stature syndrome"
-     ]
-    },
-    {
      "answer": "Alpers syndrome",
      "tier": "low",
      "aliases": [
@@ -6448,15 +7257,6 @@
       "POLG deficiency",
       "polymerase gamma deficiency",
       "polymerase gamma disease"
-     ]
-    },
-    {
-     "answer": "Progressive external ophthalmoplegia",
-     "tier": "low",
-     "aliases": [
-      "PEO",
-      "CPEO",
-      "chronic progressive external ophthalmoplegia"
      ]
     },
     {
@@ -6506,15 +7306,6 @@
      ]
     },
     {
-     "answer": "Mitochondrial DNA depletion syndrome",
-     "tier": "low",
-     "aliases": [
-      "mtDNA depletion syndrome",
-      "MDDS",
-      "mitochondrial DNA depletion"
-     ]
-    },
-    {
      "answer": "Polymerase proofreading-associated polyposis",
      "tier": "low",
      "aliases": [
@@ -6534,14 +7325,14 @@
     },
     {
      "answer": "Revesz syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Revesz"
      ]
     },
     {
      "answer": "Coats plus syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Coats plus",
       "CRMCC"
@@ -6557,7 +7348,7 @@
     },
     {
      "answer": "Warsaw breakage syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Warsaw",
       "WABS"
@@ -6565,21 +7356,21 @@
     },
     {
      "answer": "RAPADILINO syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RAPADILINO"
      ]
     },
     {
      "answer": "Baller-Gerold syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Baller-Gerold"
      ]
     },
     {
      "answer": "Ruijs-Aalfs syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RJALS",
       "SPRTN syndrome"
@@ -6587,7 +7378,7 @@
     },
     {
      "answer": "NTHL1 tumor syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NTHL1-associated polyposis",
       "NTHL1 polyposis",
@@ -6596,26 +7387,11 @@
     },
     {
      "answer": "MCSZ",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "microcephaly, seizures and developmental delay",
       "PNKP deficiency",
       "microcephaly with early-onset seizures"
-     ]
-    },
-    {
-     "answer": "IMAGe syndrome",
-     "tier": "off",
-     "aliases": [
-      "IMAGe",
-      "IMAGE-I syndrome"
-     ]
-    },
-    {
-     "answer": "MNGIE",
-     "tier": "off",
-     "aliases": [
-      "mitochondrial neurogastrointestinal encephalopathy"
      ]
     }
    ],
@@ -6630,7 +7406,7 @@
   },
   {
    "id": "dna-replication-repair-14",
-   "text": "Name a chemical, ray, enzyme or biological tool that scientists use on purpose to make mutations in DNA",
+   "text": "Name something scientists use to make mutations on purpose",
    "difficulty": "medium",
    "family": "lab-mutagens",
    "note": "Hermann Muller reported in 1927 that X-rays cause mutations; that work won him the 1946 Nobel Prize.",
@@ -6713,7 +7489,11 @@
       "GeneMorph",
       "Taq",
       "Taq polymerase",
-      "DNA polymerase"
+      "DNA polymerase",
+      "random mutagenesis",
+      "Mutazyme II",
+      "manganese PCR",
+      "mutagenic Taq"
      ]
     },
     {
@@ -6848,7 +7628,22 @@
       "NNK codons",
       "primer",
       "Kunkel mutagenesis",
-      "degenerate codons"
+      "degenerate codons",
+      "saturation mutagenesis",
+      "NNK",
+      "NNS",
+      "oligonucleotide",
+      "oligos",
+      "oligo",
+      "mutagenesis kit",
+      "QuikChange kit",
+      "Kunkel",
+      "Q5 site-directed mutagenesis",
+      "site-specific mutagenesis",
+      "Gibson assembly",
+      "Gibson",
+      "overlap extension PCR",
+      "primer-directed mutagenesis"
      ]
     },
     {
@@ -6882,7 +7677,9 @@
      "aliases": [
       "ZFN",
       "ZFNs",
-      "zinc-finger nucleases"
+      "zinc-finger nucleases",
+      "zinc finger",
+      "zinc fingers"
      ]
     },
     {
@@ -7229,7 +8026,7 @@
     },
     {
      "answer": "Heavy-ion beam",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ion beam",
       "carbon ions",
@@ -7238,12 +8035,13 @@
       "ion beams",
       "heavy ion irradiation",
       "cyclotron",
-      "proton beam"
+      "proton beam",
+      "particle accelerator"
      ]
     },
     {
      "answer": "Electron beam",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "e-beam",
       "electron beam irradiation",
@@ -7259,12 +8057,15 @@
       "cosmic radiation",
       "satellite",
       "space breeding",
-      "outer space"
+      "outer space",
+      "microgravity",
+      "astronaut",
+      "astronauts"
      ]
     },
     {
      "answer": "OrthoRep",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "error-prone orthogonal polymerase",
       "orthogonal replication",
@@ -7274,11 +8075,11 @@
     },
     {
      "answer": "Formic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DNA shuffling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gene shuffling",
       "StEP",
@@ -7287,7 +8088,7 @@
     },
     {
      "answer": "Cre or Flp recombinase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cre recombinase",
       "Cre",
@@ -7299,7 +8100,7 @@
     },
     {
      "answer": "Triethylenemelamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TEM",
       "triethylmelamine"
@@ -7307,7 +8108,7 @@
     },
     {
      "answer": "Meganuclease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "I-SceI",
       "homing endonuclease"
@@ -7315,7 +8116,7 @@
     },
     {
      "answer": "ARTP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "plasma",
       "atmospheric and room temperature plasma",
@@ -7324,15 +8125,66 @@
     },
     {
      "answer": "Hydrazine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Caffeine",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Chemical mutagen",
+     "tier": "mid",
+     "aliases": [
+      "mutagen",
+      "mutagens",
+      "chemical mutagens",
+      "mutagenic chemical",
+      "carcinogen",
+      "carcinogens",
+      "mutagenic chemicals",
+      "DNA damaging agent"
+     ]
+    },
+    {
+     "answer": "Deep mutational scanning",
+     "tier": "low",
+     "aliases": [
+      "mutational scanning",
+      "deep mutational scan",
+      "DMS scanning",
+      "variant library",
+      "mutant library",
+      "library of mutants"
+     ]
+    },
+    {
+     "answer": "Directed evolution",
+     "tier": "low",
+     "aliases": [
+      "evolution experiment",
+      "laboratory evolution",
+      "in vitro evolution",
+      "phage-assisted continuous evolution",
+      "PACE"
+     ]
+    },
+    {
+     "answer": "Sunlight",
+     "tier": "mid",
+     "aliases": [
+      "sun",
+      "UVB",
+      "UVA",
+      "UV-B",
+      "tanning bed"
+     ]
+    },
+    {
+     "answer": "Colchicine",
+     "tier": "low"
     }
    ],
    "reject": [
-    "colchicine",
     "agarose",
     "ethanol",
     "ampicillin",
@@ -8557,7 +9409,7 @@
   },
   {
    "id": "dna-replication-repair-16",
-   "text": "Name a lab test or method used to measure DNA damage, DNA repair, newly made DNA or telomere length",
+   "text": "Name a test for DNA damage or newly made DNA",
    "difficulty": "medium",
    "family": "damage-assays",
    "note": "In the comet assay, broken DNA streams out of a single cell's nucleus in a gel and looks like a comet's tail.",
@@ -8575,7 +9427,9 @@
       "SCGE",
       "alkaline comet assay",
       "single cell gel electrophoresis",
-      "neutral comet assay"
+      "neutral comet assay",
+      "CometChip",
+      "comet chip"
      ]
     },
     {
@@ -8672,7 +9526,12 @@
       "ddPCR",
       "digital PCR",
       "LA-QPCR",
-      "monochrome multiplex qPCR"
+      "monochrome multiplex qPCR",
+      "long-range PCR",
+      "long range PCR",
+      "LR-PCR",
+      "PCR stop assay",
+      "polymerase stop"
      ]
     },
     {
@@ -8681,7 +9540,11 @@
      "aliases": [
       "western",
       "immunoblot",
-      "western blotting"
+      "western blotting",
+      "phospho-Chk1",
+      "p53 western",
+      "Chk2 western",
+      "phospho-ATM western"
      ]
     },
     {
@@ -8770,7 +9633,14 @@
       "cell cycle analysis",
       "flow",
       "propidium iodide staining",
-      "cell-cycle profiling"
+      "cell-cycle profiling",
+      "cell cycle FACS",
+      "propidium iodide",
+      "PI staining",
+      "FACS cell cycle",
+      "Hoechst staining",
+      "DAPI staining",
+      "sub-G1"
      ]
     },
     {
@@ -8884,7 +9754,12 @@
       "anti-CPD antibody",
       "8-OHdG assay",
       "immunoslot blot",
-      "CPD antibody"
+      "CPD antibody",
+      "8-oxo-dG",
+      "8-oxoG assay",
+      "8-OHdG",
+      "oxidative damage assay",
+      "8-oxoguanine ELISA"
      ]
     },
     {
@@ -8951,13 +9826,13 @@
      "answer": "Density gradient centrifugation",
      "tier": "mid",
      "aliases": [
-      "Meselson-Stahl",
       "cesium chloride gradient",
       "CsCl gradient",
       "density gradient",
       "equilibrium density gradient",
       "CsCl density gradient",
-      "Meselson-Stahl experiment"
+      "centrifugation",
+      "ultracentrifugation"
      ]
     },
     {
@@ -8991,7 +9866,11 @@
       "immunostaining",
       "immunofluorescence microscopy",
       "IF",
-      "immunocytochemistry"
+      "immunocytochemistry",
+      "fluorescence microscopy",
+      "microscopy",
+      "fluorescent microscopy",
+      "confocal microscopy"
      ]
     },
     {
@@ -9003,7 +9882,16 @@
       "DNA damage foci",
       "foci counting",
       "RAD51 foci assay",
-      "repair foci"
+      "repair foci",
+      "53BP1",
+      "RAD51",
+      "Rad51 staining",
+      "RPA foci",
+      "RAD52 foci",
+      "MDC1 foci",
+      "phospho-ATM foci",
+      "pATM",
+      "Chk2 phosphorylation"
      ]
     },
     {
@@ -9224,7 +10112,7 @@
     },
     {
      "answer": "Xenopus egg extract",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Xenopus egg extracts",
       "egg extract",
@@ -9234,7 +10122,7 @@
     },
     {
      "answer": "RADAR assay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RADAR",
       "ICE assay",
@@ -9243,7 +10131,7 @@
     },
     {
      "answer": "Transgenic rodent mutation assay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Big Blue",
       "Big Blue mouse",
@@ -9257,19 +10145,40 @@
     },
     {
      "answer": "Ligation-mediated PCR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LM-PCR"
      ]
     },
     {
      "answer": "SOS chromotest",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SOS assay",
       "umu test",
       "umu assay",
       "SOS response assay"
+     ]
+    },
+    {
+     "answer": "Annexin V staining",
+     "tier": "low",
+     "aliases": [
+      "Annexin V",
+      "apoptosis assay",
+      "apoptosis staining",
+      "caspase assay"
+     ]
+    },
+    {
+     "answer": "Meselson-Stahl experiment",
+     "tier": "off",
+     "aliases": [
+      "Meselson-Stahl",
+      "Meselson and Stahl",
+      "Meselson Stahl",
+      "Meselson",
+      "Stahl"
      ]
     }
    ],
@@ -9943,12 +10852,13 @@
   },
   {
    "id": "dna-replication-repair-18",
-   "text": "Name a term used to describe how a DNA molecule is coiled, twisted, knotted, looped or linked to another",
+   "text": "Name a word for how DNA is coiled, twisted or tangled",
    "difficulty": "medium",
    "family": "dna-topology",
-   "note": "Linking number is twist plus writhe, and in a closed DNA circle only cutting a strand can change that total.",
+   "note": "In 1975 Francis Crick and Aaron Klug proposed that DNA folds at sharp corners; their Nature paper was titled 'Kinky helix'.",
    "sources": [
-    "General knowledge: DNA topology (linking number, twist, writhe, supercoils, catenanes) is taught in biochemistry courses"
+    "General knowledge: DNA topology (linking number, twist, writhe, supercoils, catenanes) is taught in biochemistry courses",
+    "Crick and Klug, Kinky helix, Nature 1975, https://wellcomecollection.org/works/rnejggcd"
    ],
    "answers": [
     {
@@ -9963,7 +10873,9 @@
       "superhelix",
       "superhelical",
       "DNA supercoiling",
-      "supertwist"
+      "supertwist",
+      "phone cord",
+      "telephone cord"
      ]
     },
     {
@@ -10217,7 +11129,9 @@
       "supercoiling density",
       "specific linking difference",
       "σ",
-      "superhelix density"
+      "superhelix density",
+      "supercoil density",
+      "supercoiling density sigma"
      ]
     },
     {
@@ -10268,14 +11182,11 @@
     },
     {
      "answer": "Kink",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "kinked",
-      "bend",
-      "bent",
-      "bending",
-      "curvature",
-      "curved"
+      "kinks",
+      "kinky"
      ]
     },
     {
@@ -10299,7 +11210,13 @@
       "tangled",
       "tangle",
       "intertwined",
-      "entanglement"
+      "entanglement",
+      "spaghetti",
+      "tangled up",
+      "rope",
+      "knotted up",
+      "ball of yarn",
+      "hairball"
      ]
     },
     {
@@ -10317,7 +11234,14 @@
       "wrap",
       "nucleosome",
       "wrapping",
-      "nucleosome wrapping"
+      "nucleosome wrapping",
+      "chromatin",
+      "beads on a string",
+      "chromatin fiber",
+      "30 nm fiber",
+      "spool",
+      "nucleosomal",
+      "nucleosomes"
      ]
     },
     {
@@ -10328,7 +11252,12 @@
       "compacted",
       "packed",
       "condensation",
-      "compaction"
+      "compaction",
+      "tight",
+      "tightly packed",
+      "packaged",
+      "tightly coiled",
+      "tightly packed DNA"
      ]
     },
     {
@@ -10466,7 +11395,7 @@
     },
     {
      "answer": "Hopf link",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "singly linked catenane",
       "two-ring catenane"
@@ -10474,7 +11403,7 @@
     },
     {
      "answer": "Trefoil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "trefoil knot",
       "three-noded knot"
@@ -10482,7 +11411,7 @@
     },
     {
      "answer": "Kinetoplast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kDNA",
       "chain mail",
@@ -10492,7 +11421,7 @@
     },
     {
      "answer": "White's formula",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Calugareanu-White-Fuller theorem",
       "White's equation",
@@ -10503,7 +11432,7 @@
     },
     {
      "answer": "Twin domain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "twin-supercoiled domain",
       "twin domain model"
@@ -10511,7 +11440,7 @@
     },
     {
      "answer": "Figure eight",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "figure-eight",
       "figure-8",
@@ -10520,7 +11449,7 @@
     },
     {
      "answer": "Paranemic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "paranemic crossover",
       "paranemic coil"
@@ -10528,9 +11457,50 @@
     },
     {
      "answer": "Borromean rings",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Borromean"
+     ]
+    },
+    {
+     "answer": "G-quadruplex",
+     "tier": "low",
+     "aliases": [
+      "G4",
+      "G quadruplex",
+      "quadruplex",
+      "G-quad",
+      "four-stranded",
+      "tetraplex"
+     ]
+    },
+    {
+     "answer": "Topological constraint",
+     "tier": "low",
+     "aliases": [
+      "topology",
+      "topological problem",
+      "topologically constrained"
+     ]
+    },
+    {
+     "answer": "Heterochromatin",
+     "tier": "low",
+     "aliases": [
+      "condensed chromatin",
+      "closed chromatin"
+     ]
+    },
+    {
+     "answer": "Bend",
+     "tier": "mid",
+     "aliases": [
+      "bent",
+      "bending",
+      "curvature",
+      "curved",
+      "bends",
+      "curve"
      ]
     }
    ],
@@ -11219,7 +12189,7 @@
   },
   {
    "id": "dna-replication-repair-20",
-   "text": "Name something made or happening inside a normal cell that can damage or mutate the cell's own DNA",
+   "text": "Name something made inside your own cells that can damage DNA",
    "difficulty": "medium",
    "family": "internal-damage-sources",
    "note": "Just sitting in water, the DNA of one human cell loses thousands of its A and G bases every day.",
@@ -11240,7 +12210,11 @@
       "free radical",
       "oxygen free radicals",
       "radicals",
-      "reactive oxygen"
+      "reactive oxygen",
+      "oxidants",
+      "oxidizing agents",
+      "oxidising agents",
+      "reactive oxygen metabolites"
      ]
     },
     {
@@ -11305,7 +12279,13 @@
       "metabolic byproducts",
       "OXPHOS",
       "mitochondrion",
-      "aerobic metabolism"
+      "aerobic metabolism",
+      "metabolism byproducts",
+      "metabolism by-products",
+      "byproducts of metabolism",
+      "metabolic waste",
+      "metabolic by-products",
+      "normal metabolism"
      ]
     },
     {
@@ -11320,7 +12300,7 @@
     },
     {
      "answer": "Water",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "hydrolysis",
       "H2O",
@@ -11388,7 +12368,10 @@
       "VDJ recombination",
       "RAG1/RAG2",
       "RAGs",
-      "RAG proteins"
+      "RAG proteins",
+      "V(D)J recombinase",
+      "VDJ recombinase",
+      "V(D)J"
      ]
     },
     {
@@ -11561,7 +12544,14 @@
       "endonuclease G",
       "DNase II",
       "apoptosis",
-      "caspase activated DNase"
+      "caspase activated DNase",
+      "APE1",
+      "AP endonuclease",
+      "AP endonuclease 1",
+      "FEN1",
+      "Mre11",
+      "repair nucleases",
+      "endogenous nucleases"
      ]
     },
     {
@@ -11574,7 +12564,11 @@
       "SAMe",
       "methyl donor",
       "nonenzymatic methylation",
-      "alkylation"
+      "alkylation",
+      "methylating agent",
+      "methylating agents",
+      "endogenous methylating agents",
+      "methyl groups"
      ]
     },
     {
@@ -11665,7 +12659,12 @@
       "macrophages",
       "neutrophils",
       "inflammatory cytokines",
-      "neutrophil"
+      "neutrophil",
+      "cytokines",
+      "inflammatory response",
+      "TNF",
+      "interleukins",
+      "immune response"
      ]
     },
     {
@@ -11731,7 +12730,11 @@
       "MGO",
       "MGO glycation",
       "glycation",
-      "advanced glycation end products"
+      "advanced glycation end products",
+      "advanced glycation",
+      "glycation end products",
+      "AGEs",
+      "AGE"
      ]
     },
     {
@@ -11908,7 +12911,7 @@
     },
     {
      "answer": "LSD1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "histone demethylase",
       "KDM1A",
@@ -11920,7 +12923,7 @@
     },
     {
      "answer": "TET enzymes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TET",
       "TET2",
@@ -11930,7 +12933,7 @@
     },
     {
      "answer": "Heme",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "haem",
       "free heme",
@@ -11939,7 +12942,7 @@
     },
     {
      "answer": "Bile acids",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bile",
       "bile acid",
@@ -11948,7 +12951,7 @@
     },
     {
      "answer": "DNA methyltransferase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DNMT",
       "DNMT1",
@@ -11960,11 +12963,20 @@
     },
     {
      "answer": "TREX1",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PRDM9",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Enzymes",
+     "tier": "low",
+     "aliases": [
+      "DNA-modifying enzymes",
+      "cellular enzymes",
+      "repair enzymes"
+     ]
     }
    ],
    "reject": [

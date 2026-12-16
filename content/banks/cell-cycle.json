@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "cell-cycle-01",
-   "text": "Name a phase or stage of the cell cycle, mitosis or meiosis",
+   "text": "Name a phase of the cell cycle, mitosis or meiosis",
    "difficulty": "easy",
    "family": "cell-cycle-phases",
    "note": "Walther Flemming took the word mitosis from the Greek for thread in 1882, after watching chromosomes in salamander cells.",
@@ -69,7 +69,7 @@
     },
     {
      "answer": "Anaphase",
-     "tier": "high"
+     "tier": "well"
     },
     {
      "answer": "Prophase",
@@ -91,19 +91,24 @@
      "tier": "high",
      "aliases": [
       "cell division",
-      "cytoplasmic division"
+      "cytoplasmic division",
+      "cytokinesis phase"
      ]
     },
     {
      "answer": "G0",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "G0 phase",
       "quiescence",
       "G zero",
       "resting phase",
       "gap 0",
-      "quiescent"
+      "quiescent",
+      "resting",
+      "go",
+      "G zero phase",
+      "resting state"
      ]
     },
     {
@@ -245,22 +250,22 @@
     },
     {
      "answer": "Diakinesis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Interkinesis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "interphase II"
      ]
     },
     {
      "answer": "Preprophase",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dictyate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dictyotene",
       "dictyate arrest"
@@ -268,13 +273,13 @@
     },
     {
      "answer": "Antephase",
-     "tier": "off"
+     "tier": "low"
     }
    ]
   },
   {
    "id": "cell-cycle-02",
-   "text": "Name a structure or part you might label in a drawing of a dividing cell, animal or plant",
+   "text": "Name a part you would label in a drawing of a dividing cell",
    "difficulty": "easy",
    "family": "mitotic-anatomy",
    "note": "In anaphase a human cell pulls apart 46 pairs of sister chromatids, usually within minutes.",
@@ -289,7 +294,9 @@
       "chromosome",
       "condensed chromosomes",
       "duplicated chromosome",
-      "mitotic chromosome"
+      "mitotic chromosome",
+      "DNA strands",
+      "chromosome pair"
      ]
     },
     {
@@ -302,7 +309,9 @@
       "spindle fibres",
       "spindle fiber",
       "meiotic spindle",
-      "mitotic spindles"
+      "mitotic spindles",
+      "spindle microtubules",
+      "mitotic apparatus"
      ]
     },
     {
@@ -311,7 +320,10 @@
      "aliases": [
       "centrosomes",
       "MTOC",
-      "microtubule organizing center"
+      "microtubule organizing center",
+      "spindle pole body",
+      "microtubule organizing centre",
+      "centrosomal"
      ]
     },
     {
@@ -343,7 +355,9 @@
      "aliases": [
       "chromatids",
       "chromatid",
-      "sister chromatid"
+      "sister chromatid",
+      "daughter chromosomes",
+      "chromatin strands"
      ]
     },
     {
@@ -354,7 +368,9 @@
       "equatorial plate",
       "spindle equator",
       "cell equator",
-      "metaphase plane"
+      "metaphase plane",
+      "equator line",
+      "center of the cell"
      ]
     },
     {
@@ -370,7 +386,10 @@
      "tier": "high",
      "aliases": [
       "furrow",
-      "furrows"
+      "furrows",
+      "cleavage",
+      "cleavage line",
+      "division furrow"
      ]
     },
     {
@@ -386,8 +405,7 @@
      "aliases": [
       "nuclei",
       "daughter nuclei",
-      "daughter nucleus",
-      "nucleoplasm"
+      "daughter nucleus"
      ]
     },
     {
@@ -403,7 +421,8 @@
      "tier": "high",
      "aliases": [
       "cell membrane",
-      "membrane"
+      "membrane",
+      "cell boundary"
      ]
     },
     {
@@ -418,7 +437,7 @@
     },
     {
      "answer": "Aster",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "asters",
       "astral microtubules",
@@ -462,7 +481,10 @@
      "answer": "Daughter cells",
      "tier": "mid",
      "aliases": [
-      "daughter cell"
+      "daughter cell",
+      "new cells",
+      "two cells",
+      "daughter"
      ]
     },
     {
@@ -631,22 +653,22 @@
     },
     {
      "answer": "Preprophase band",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Synaptonemal complex",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Polar body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polar bodies"
      ]
     },
     {
      "answer": "Intercellular bridge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cytokinetic bridge",
       "intracellular bridge"
@@ -654,7 +676,7 @@
     },
     {
      "answer": "Nuclear pore",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nuclear pores",
       "nuclear pore complex"
@@ -662,7 +684,7 @@
     },
     {
      "answer": "Nuclear lamina",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lamina",
       "lamins",
@@ -673,8 +695,8 @@
   },
   {
    "id": "cell-cycle-03",
-   "text": "Name a human cyclin, by letter or by letter and number",
-   "difficulty": "easy",
+   "text": "Name a human cyclin",
+   "difficulty": "medium",
    "family": "cyclins-cdks",
    "note": "Tim Hunt has said he coined the name cyclin partly as a joke, because he liked cycling so much.",
    "sources": [
@@ -791,7 +813,7 @@
     },
     {
      "answer": "Cyclin T1",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "T1",
       "CCNT1",
@@ -908,7 +930,7 @@
     },
     {
      "answer": "Cyclin O",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "O",
       "CCNO"
@@ -916,7 +938,7 @@
     },
     {
      "answer": "Cyclin P",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "P",
       "CCNP",
@@ -925,7 +947,7 @@
     },
     {
      "answer": "Cyclin Q",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Q",
       "CCNQ",
@@ -937,7 +959,7 @@
     },
     {
      "answer": "Cyclin J-like",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CCNJL",
       "JL",
@@ -946,18 +968,29 @@
     },
     {
      "answer": "Cyclin Y-like 1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CCNYL1",
       "YL1",
       "cyclin YL1"
      ]
     }
+   ],
+   "reject": [
+    "CDK",
+    "CDK1",
+    "CDK2",
+    "CDK4",
+    "CDK6",
+    "cyclin dependent kinase",
+    "cyclin-dependent kinase",
+    "cdc2",
+    "cdc25"
    ]
   },
   {
    "id": "cell-cycle-04",
-   "text": "Name a human cell type that rarely or never divides once it is mature",
+   "text": "Name a cell type in the body that rarely or never divides",
    "difficulty": "easy",
    "family": "nondividing-cells",
    "note": "Carbon-14 from Cold War bomb tests let scientists estimate that a 25-year-old renews about 1% of their heart muscle cells a year.",
@@ -984,7 +1017,16 @@
       "nerve",
       "Purkinje cells",
       "neural cells",
-      "retinal ganglion cells"
+      "retinal ganglion cells",
+      "Purkinje",
+      "pyramidal cell",
+      "brain",
+      "cortical neuron",
+      "hippocampal neuron",
+      "dopaminergic neuron",
+      "spinal neuron",
+      "granule neuron",
+      "nervous system"
      ]
     },
     {
@@ -999,10 +1041,9 @@
      ]
     },
     {
-     "answer": "Heart muscle cell",
+     "answer": "Cardiomyocyte",
      "tier": "well",
      "aliases": [
-      "cardiomyocyte",
       "cardiomyocytes",
       "cardiac muscle",
       "heart cell",
@@ -1013,7 +1054,8 @@
       "cardiac cell",
       "Heart muscle cells",
       "cardiac muscle cells",
-      "cardiac cells"
+      "cardiac cells",
+      "Heart muscle cell"
      ]
     },
     {
@@ -1055,10 +1097,9 @@
      ]
     },
     {
-     "answer": "Rod or cone photoreceptor",
+     "answer": "Photoreceptor",
      "tier": "mid",
      "aliases": [
-      "photoreceptor",
       "rod cell",
       "cone cell",
       "rods",
@@ -1073,7 +1114,11 @@
       "cone cells",
       "photoreceptor cells",
       "retinal cells",
-      "retina cells"
+      "retina cells",
+      "retina",
+      "retinal neuron",
+      "retinal neurons",
+      "Rod or cone photoreceptor"
      ]
     },
     {
@@ -1128,10 +1173,10 @@
      ]
     },
     {
-     "answer": "Hair cell",
-     "tier": "mid",
+     "answer": "Inner ear hair cell",
+     "tier": "off",
      "aliases": [
-      "inner ear hair cell",
+      "Hair cell",
       "cochlear hair cell",
       "auditory hair cell",
       "hair cells",
@@ -1174,7 +1219,7 @@
     },
     {
      "answer": "Lens fiber cell",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "lens cell",
       "lens fiber",
@@ -1375,7 +1420,9 @@
       "naive B cells",
       "resting T cells",
       "quiescent T cells",
-      "memory cells"
+      "memory cells",
+      "T cell memory",
+      "memory immune cell"
      ]
     },
     {
@@ -1432,19 +1479,20 @@
      ]
     },
     {
-     "answer": "Retinal pigment epithelial cell",
-     "tier": "off",
+     "answer": "Retinal pigment cell",
+     "tier": "low",
      "aliases": [
       "RPE cell",
       "RPE",
       "retinal pigment epithelium",
       "Retinal pigment epithelial cells",
-      "RPE cells"
+      "RPE cells",
+      "Retinal pigment epithelial cell"
      ]
     },
     {
      "answer": "Corneal endothelial cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "corneal endothelium",
       "Corneal endothelial cells"
@@ -1452,46 +1500,53 @@
     },
     {
      "answer": "Merkel cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Merkel cells"
      ]
     },
     {
      "answer": "Odontoblast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "odontoblasts"
      ]
     },
     {
      "answer": "Ameloblast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ameloblasts"
      ]
     },
     {
      "answer": "Syncytiotrophoblast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "syncytiotrophoblasts"
      ]
     },
     {
      "answer": "Enteroendocrine cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "enteroendocrine cells",
       "neuroendocrine cell",
       "neuroendocrine cells"
+     ]
+    },
+    {
+     "answer": "Senescent cell",
+     "tier": "low",
+     "aliases": [
+      "senescent cells"
      ]
     }
    ]
   },
   {
    "id": "cell-cycle-05",
-   "text": "Name a cell type or tissue in the adult human body that keeps dividing often",
+   "text": "Name a cell type or tissue in the body that keeps dividing",
    "difficulty": "easy",
    "family": "dividing-tissues",
    "note": "The lining of the small intestine is among the fastest-renewing tissues in the body, replacing itself about every 3 to 5 days.",
@@ -1525,7 +1580,7 @@
     },
     {
      "answer": "Gut lining",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "intestine",
       "intestinal epithelium",
@@ -1551,12 +1606,17 @@
       "mucosal cells",
       "bowel",
       "LGR5 stem cells",
-      "gut epithelial cells"
+      "gut epithelial cells",
+      "mucous membrane",
+      "mucous membranes",
+      "digestive system",
+      "digestive tract",
+      "epithelial lining"
      ]
     },
     {
      "answer": "Bone marrow",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "hematopoietic stem cell",
       "blood stem cell",
@@ -1574,7 +1634,14 @@
       "blood-making cells",
       "HSCs",
       "blood stem cells",
-      "haematopoietic stem cells"
+      "haematopoietic stem cells",
+      "blood",
+      "blood cells",
+      "blood cell",
+      "blood production",
+      "blood-forming tissue",
+      "hematopoiesis",
+      "haematopoiesis"
      ]
     },
     {
@@ -1583,7 +1650,6 @@
      "aliases": [
       "hair",
       "hair matrix",
-      "hair cells",
       "hair follicles",
       "hair root",
       "hair follicle stem cell",
@@ -1594,7 +1660,7 @@
     },
     {
      "answer": "Cancer cells",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "tumor",
       "cancer",
@@ -1605,19 +1671,41 @@
       "tumors",
       "lymphoma",
       "carcinoma",
-      "leukemia"
+      "leukemia",
+      "HeLa",
+      "HeLa cells",
+      "immortalized cell",
+      "immortalized cells",
+      "cell line",
+      "cell lines",
+      "cancer cell line",
+      "cancer cell lines",
+      "HEK293",
+      "HEK cells",
+      "transformed cells"
      ]
     },
     {
      "answer": "Stem cells",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "stem cell",
       "adult stem cells",
       "adult stem cell",
       "progenitor cells",
       "transit-amplifying cells",
-      "progenitor cell"
+      "progenitor cell",
+      "embryonic stem cell",
+      "embryonic stem cells",
+      "ES cells",
+      "ESC",
+      "iPSC",
+      "iPSCs",
+      "induced pluripotent stem cells",
+      "pluripotent stem cells",
+      "neural stem cells",
+      "mesenchymal stem cells",
+      "stem"
      ]
     },
     {
@@ -1790,7 +1878,7 @@
     },
     {
      "answer": "Taste buds",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "taste bud",
       "taste cells",
@@ -1818,7 +1906,7 @@
     },
     {
      "answer": "Olfactory epithelium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "olfactory stem cell",
       "nose lining",
@@ -1829,7 +1917,7 @@
     },
     {
      "answer": "Sebaceous gland",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "oil gland",
       "sebocytes",
@@ -1839,7 +1927,7 @@
     },
     {
      "answer": "Ovarian follicle cells",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "granulosa cell",
       "granulosa cells",
@@ -1850,17 +1938,108 @@
     },
     {
      "answer": "Vaginal lining",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vagina",
       "vaginal epithelium"
+     ]
+    },
+    {
+     "answer": "Embryonic cells",
+     "tier": "mid",
+     "aliases": [
+      "embryo",
+      "embryos",
+      "zygote",
+      "early embryo",
+      "fertilized egg",
+      "blastomeres",
+      "blastocyst",
+      "embryonic cell"
+     ]
+    },
+    {
+     "answer": "Liver",
+     "tier": "mid",
+     "aliases": [
+      "hepatocyte",
+      "hepatocytes",
+      "liver cells",
+      "liver cell",
+      "liver regeneration",
+      "regenerating liver"
+     ]
+    },
+    {
+     "answer": "Fibroblasts",
+     "tier": "mid",
+     "aliases": [
+      "fibroblast",
+      "connective tissue",
+      "wound healing",
+      "fibroblast cells"
+     ]
+    },
+    {
+     "answer": "Endothelial cells",
+     "tier": "low",
+     "aliases": [
+      "endothelial cell",
+      "blood vessel lining",
+      "blood vessels",
+      "endothelium",
+      "angiogenesis"
+     ]
+    },
+    {
+     "answer": "Bone",
+     "tier": "low",
+     "aliases": [
+      "bone cells",
+      "osteoblast",
+      "osteoblasts",
+      "bone remodeling",
+      "periosteum",
+      "growth plate",
+      "growth plates"
+     ]
+    },
+    {
+     "answer": "Muscle satellite cells",
+     "tier": "low",
+     "aliases": [
+      "satellite cells",
+      "satellite cell",
+      "muscle stem cell",
+      "muscle stem cells"
+     ]
+    },
+    {
+     "answer": "Lung lining",
+     "tier": "low",
+     "aliases": [
+      "lung epithelium",
+      "airway epithelium",
+      "alveolar type II cell",
+      "lung",
+      "respiratory epithelium",
+      "trachea lining"
+     ]
+    },
+    {
+     "answer": "Kidney tubule",
+     "tier": "low",
+     "aliases": [
+      "kidney",
+      "renal tubules",
+      "renal tubule"
      ]
     }
    ]
   },
   {
    "id": "cell-cycle-06",
-   "text": "Name a human condition or karyotype with an extra or missing whole chromosome (trisomy numbers count)",
+   "text": "Name a condition caused by an extra or missing chromosome",
    "difficulty": "easy",
    "family": "aneuploid-conditions",
    "note": "Turner syndrome is the only loss of a whole chromosome from every cell that people commonly live with.",
@@ -1878,7 +2057,10 @@
       "Downs",
       "47,XX,+21",
       "Down",
-      "47,XY,+21"
+      "47,XY,+21",
+      "trisomy 21 syndrome",
+      "Down syndrome trisomy",
+      "extra 21"
      ]
     },
     {
@@ -1887,7 +2069,8 @@
      "aliases": [
       "trisomy 18",
       "Edward syndrome",
-      "Edwards"
+      "Edwards",
+      "trisomy 18 syndrome"
      ]
     },
     {
@@ -1896,7 +2079,10 @@
      "aliases": [
       "trisomy 13",
       "Patau",
-      "Patau's syndrome"
+      "Patau's syndrome",
+      "Patau's",
+      "trisomy 13 syndrome",
+      "Bartholin-Patau"
      ]
     },
     {
@@ -1910,7 +2096,10 @@
       "Turner's syndrome",
       "X0",
       "45,XO",
-      "45X0"
+      "45X0",
+      "Turner's",
+      "monosomy X syndrome",
+      "ullrich-turner"
      ]
     },
     {
@@ -1921,7 +2110,8 @@
       "47,XXY",
       "Klinefelter",
       "Klinefelter's syndrome",
-      "Klinefelters"
+      "Klinefelters",
+      "XXY syndrome"
      ]
     },
     {
@@ -1931,12 +2121,14 @@
       "trisomy X",
       "XXX",
       "47,XXX",
-      "triple X"
+      "triple X",
+      "trisomy X syndrome",
+      "XXX syndrome"
      ]
     },
     {
      "answer": "XYY syndrome",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "XYY",
       "47,XYY",
@@ -1951,7 +2143,9 @@
       "pregnancy loss",
       "spontaneous abortion",
       "miscarriages",
-      "early pregnancy loss"
+      "early pregnancy loss",
+      "spontaneous miscarriage",
+      "stillbirth"
      ]
     },
     {
@@ -1981,7 +2175,14 @@
      "answer": "Aneuploidy",
      "tier": "mid",
      "aliases": [
-      "aneuploid"
+      "aneuploid",
+      "aneuploid cells",
+      "chromosome number abnormality",
+      "abnormal karyotype",
+      "chromosomal abnormality",
+      "chromosome abnormality",
+      "chromosomal disorder",
+      "chromosomal disorders"
      ]
     },
     {
@@ -2050,7 +2251,8 @@
       "69,XYY",
       "triploid syndrome",
       "partial mole",
-      "partial hydatidiform mole"
+      "partial hydatidiform mole",
+      "molar pregnancy"
      ]
     },
     {
@@ -2082,7 +2284,7 @@
     },
     {
      "answer": "Mosaic variegated aneuploidy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MVA",
       "mosaic variegated aneuploidy syndrome",
@@ -2091,7 +2293,7 @@
     },
     {
      "answer": "XYYY syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "XYYY",
       "48,XYYY"
@@ -2099,7 +2301,7 @@
     },
     {
      "answer": "XXXYY syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "XXXYY",
       "49,XXXYY"
@@ -2107,7 +2309,7 @@
     },
     {
      "answer": "45,X/46,XY mosaicism",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mixed gonadal dysgenesis",
       "X0/XY mosaicism"
@@ -2115,11 +2317,28 @@
     },
     {
      "answer": "Tetraploidy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetraploid",
       "92,XXXX",
       "92,XXYY"
+     ]
+    },
+    {
+     "answer": "Polyploidy",
+     "tier": "low",
+     "aliases": [
+      "polyploid",
+      "whole genome duplication",
+      "extra chromosome sets"
+     ]
+    },
+    {
+     "answer": "Infertility",
+     "tier": "low",
+     "aliases": [
+      "sterility",
+      "low fertility"
      ]
     }
    ],
@@ -2128,12 +2347,22 @@
     "DiGeorge syndrome",
     "Angelman syndrome",
     "fragile X syndrome",
-    "Williams syndrome"
+    "Williams syndrome",
+    "Wolf-Hirschhorn syndrome",
+    "Wolf-Hirschhorn",
+    "Jacobsen syndrome",
+    "Prader-Willi syndrome",
+    "Smith-Magenis syndrome",
+    "22q11 deletion syndrome",
+    "Cri du chat syndrome",
+    "Huntington disease",
+    "cystic fibrosis",
+    "sickle cell"
    ]
   },
   {
    "id": "cell-cycle-07",
-   "text": "Name a way that a cell divides, or that a single-celled organism multiplies",
+   "text": "Name a way that a cell or microbe divides or multiplies",
    "difficulty": "easy",
    "family": "division-modes",
    "note": "Fast-growing E. coli can divide every 20 minutes, quicker than it can copy its chromosome, by starting the next round of copying early.",
@@ -2147,7 +2376,14 @@
      "tier": "well",
      "aliases": [
       "mitotic division",
-      "mitotic cell division"
+      "mitotic cell division",
+      "cell division",
+      "division",
+      "cell cycle",
+      "dividing",
+      "mitotic cycle",
+      "cell proliferation",
+      "proliferation"
      ]
     },
     {
@@ -2167,7 +2403,13 @@
       "splitting",
       "bacterial division",
       "prokaryotic fission",
-      "transverse binary fission"
+      "transverse binary fission",
+      "binary",
+      "cell fission",
+      "binary division",
+      "bacterial fission",
+      "fissioning",
+      "prokaryotic division"
      ]
     },
     {
@@ -2176,7 +2418,10 @@
      "aliases": [
       "bud",
       "yeast budding",
-      "budding division"
+      "budding division",
+      "budding yeast",
+      "budding off",
+      "bud formation"
      ]
     },
     {
@@ -2184,7 +2429,10 @@
      "tier": "high",
      "aliases": [
       "cleavage furrow",
-      "cytoplasmic division"
+      "cytoplasmic division",
+      "cytokinesis furrowing",
+      "cell cleavage",
+      "cytoplasmic cleavage"
      ]
     },
     {
@@ -2204,14 +2452,18 @@
      "tier": "mid"
     },
     {
-     "answer": "Sporulation",
-     "tier": "mid",
+     "answer": "Spore formation",
+     "tier": "off",
      "aliases": [
-      "spore formation",
+      "Sporulation",
       "spores",
       "sporogenesis",
       "spore",
-      "ascospore formation"
+      "ascospore formation",
+      "making spores",
+      "forming spores",
+      "sporulate",
+      "releasing spores"
      ]
     },
     {
@@ -2228,7 +2480,12 @@
       "cloning",
       "asexual",
       "clonal expansion",
-      "clonal division"
+      "clonal division",
+      "vegetative reproduction",
+      "vegetative propagation",
+      "asexual division",
+      "clonal reproduction",
+      "clonal propagation"
      ]
     },
     {
@@ -2345,26 +2602,49 @@
     },
     {
      "answer": "Endodyogeny",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sporogony",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Endopolygeny",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cellularization",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cellularisation"
      ]
     },
     {
      "answer": "Plasmotomy",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Viral replication",
+     "tier": "low",
+     "aliases": [
+      "virus replication",
+      "lytic cycle",
+      "lysogenic cycle",
+      "viral multiplication",
+      "replication cycle",
+      "viral life cycle",
+      "lytic replication",
+      "lysis",
+      "replication"
+     ]
+    },
+    {
+     "answer": "Conidiation",
+     "tier": "low",
+     "aliases": [
+      "conidia",
+      "conidia formation"
+     ]
     }
    ],
    "reject": [
@@ -2380,7 +2660,7 @@
   },
   {
    "id": "cell-cycle-08",
-   "text": "Name a stress, shortage or signal that can make a human cell stop or pause its cell cycle",
+   "text": "Name something that can make a cell stop dividing",
    "difficulty": "easy",
    "family": "arrest-triggers",
    "note": "Normal cells in a dish usually stop dividing once they touch their neighbors; cancer cells tend to keep going and pile up.",
@@ -2403,7 +2683,10 @@
       "genotoxic stress",
       "DNA break",
       "DNA lesions",
-      "DNA mutation"
+      "DNA mutation",
+      "DNA damage response",
+      "DDR",
+      "DNA double-strand break"
      ]
     },
     {
@@ -2427,12 +2710,16 @@
       "no serum",
       "phosphate starvation",
       "nitrogen starvation",
-      "fasting"
+      "fasting",
+      "serum withdrawal",
+      "serum starve",
+      "starved",
+      "growth medium removal"
      ]
     },
     {
      "answer": "Contact inhibition",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "crowding",
       "cell crowding",
@@ -2445,7 +2732,11 @@
       "cell contact",
       "lack of space",
       "density",
-      "space"
+      "space",
+      "contact",
+      "touching",
+      "contact-dependent inhibition",
+      "cell contact inhibition"
      ]
     },
     {
@@ -2462,7 +2753,13 @@
       "irradiation",
       "sunlight",
       "UV damage",
-      "gamma radiation"
+      "gamma radiation",
+      "radioactivity",
+      "radiation exposure",
+      "X-ray",
+      "gamma ray",
+      "UVB",
+      "UVC"
      ]
     },
     {
@@ -2515,7 +2812,11 @@
       "p53 signaling",
       "RB",
       "Rb activation",
-      "retinoblastoma protein"
+      "retinoblastoma protein",
+      "tumor suppressor",
+      "tumour suppressor",
+      "tumor suppressors",
+      "RB1"
      ]
     },
     {
@@ -2547,7 +2848,16 @@
       "mitotic inhibitor",
       "microtubule inhibitor",
       "vincristine",
-      "antimitotic drug"
+      "antimitotic drug",
+      "spindle poison",
+      "spindle drug",
+      "antimitotic",
+      "mitotic poison",
+      "vinblastine",
+      "podophyllotoxin",
+      "combretastatin",
+      "tubulin inhibitor",
+      "microtubule drug"
      ]
     },
     {
@@ -2562,7 +2872,13 @@
       "DNA-damaging drugs",
       "drugs",
       "drug treatment",
-      "chemotherapeutics"
+      "chemotherapeutics",
+      "anticancer drug",
+      "anticancer drugs",
+      "cancer drugs",
+      "cytotoxic drugs",
+      "mitomycin C",
+      "mitomycin"
      ]
     },
     {
@@ -2592,7 +2908,14 @@
       "thymidine block",
       "dNTP shortage",
       "low nucleotides",
-      "aphidicolin"
+      "aphidicolin",
+      "thymidine",
+      "double thymidine block",
+      "mimosine",
+      "5-FU",
+      "methotrexate",
+      "gemcitabine",
+      "antimetabolite"
      ]
     },
     {
@@ -2604,7 +2927,20 @@
       "p27",
       "p16",
       "CDK inhibition",
-      "cell cycle inhibitor"
+      "cell cycle inhibitor",
+      "RO-3306",
+      "CKI",
+      "CDKi",
+      "CDK inhibitors",
+      "roscovitine",
+      "ribociclib",
+      "abemaciclib",
+      "cyclin-dependent kinase inhibitor",
+      "Kip1",
+      "Cip1",
+      "p15",
+      "p18",
+      "p57"
      ]
     },
     {
@@ -2638,7 +2974,10 @@
       "terminal differentiation",
       "differentiation signals",
       "differentiation signal",
-      "cell differentiation"
+      "cell differentiation",
+      "cell fate commitment",
+      "maturation",
+      "specialization"
      ]
     },
     {
@@ -2679,8 +3018,7 @@
       "lack of ATP",
       "lack of glucose",
       "metabolic stress",
-      "low sugar",
-      "ATP"
+      "low sugar"
      ]
     },
     {
@@ -2693,7 +3031,10 @@
       "hyperthermia",
       "temperature",
       "thermal stress",
-      "fever"
+      "fever",
+      "temperature shift",
+      "temperature stress",
+      "heat treatment"
      ]
     },
     {
@@ -2732,9 +3073,10 @@
      ]
     },
     {
-     "answer": "Interferon",
+     "answer": "Interferon or another cytokine",
      "tier": "low",
      "aliases": [
+      "Interferon",
       "interferon gamma",
       "IFN",
       "interferons",
@@ -2812,7 +3154,8 @@
       "oncogenic RAS",
       "oncogene-induced senescence",
       "oncogenic stress",
-      "RAS activation"
+      "RAS activation",
+      "Ras mutation"
      ]
     },
     {
@@ -2841,7 +3184,7 @@
     },
     {
      "answer": "Failed cytokinesis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetraploidy",
       "extra centrosomes",
@@ -2853,7 +3196,7 @@
     },
     {
      "answer": "Iron shortage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "iron chelation",
       "deferoxamine",
@@ -2864,7 +3207,7 @@
     },
     {
      "answer": "Glucocorticoids",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dexamethasone",
       "cortisol",
@@ -2875,18 +3218,16 @@
     },
     {
      "answer": "Retinoic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vitamin A",
-      "vitamin D",
-      "calcitriol",
       "ATRA",
       "retinoids"
      ]
     },
     {
      "answer": "cAMP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cyclic AMP",
       "forskolin",
@@ -2895,7 +3236,7 @@
     },
     {
      "answer": "Proteasome block",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "proteasome inhibitor",
       "bortezomib",
@@ -2905,7 +3246,7 @@
     },
     {
      "answer": "Mechanical confinement",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "stiffness",
       "compression",
@@ -2913,6 +3254,116 @@
       "mechanical stress",
       "pressure",
       "soft substrate"
+     ]
+    },
+    {
+     "answer": "Checkpoint activation",
+     "tier": "mid",
+     "aliases": [
+      "checkpoint",
+      "cell cycle checkpoint",
+      "cell cycle arrest",
+      "checkpoint kinase",
+      "ATM",
+      "ATR",
+      "Chk1",
+      "Chk2",
+      "CHEK1",
+      "CHEK2",
+      "G1/S checkpoint",
+      "G2/M checkpoint",
+      "DNA damage checkpoint",
+      "arrest",
+      "cell arrest",
+      "growth arrest"
+     ]
+    },
+    {
+     "answer": "Apoptosis",
+     "tier": "low",
+     "aliases": [
+      "programmed cell death",
+      "cell death",
+      "necrosis",
+      "death",
+      "dying",
+      "cell suicide",
+      "caspases",
+      "caspase",
+      "cell killing"
+     ]
+    },
+    {
+     "answer": "Cell stress",
+     "tier": "mid",
+     "aliases": [
+      "stress",
+      "cellular stress",
+      "stress response",
+      "stressors"
+     ]
+    },
+    {
+     "answer": "Quiescence",
+     "tier": "mid",
+     "aliases": [
+      "G0",
+      "G0 phase",
+      "going into G0",
+      "resting state",
+      "resting",
+      "quiescent state",
+      "dormancy"
+     ]
+    },
+    {
+     "answer": "Statins",
+     "tier": "low",
+     "aliases": [
+      "lovastatin",
+      "mevastatin",
+      "simvastatin",
+      "statin",
+      "mevalonate block",
+      "cholesterol block"
+     ]
+    },
+    {
+     "answer": "Antibiotics",
+     "tier": "low",
+     "aliases": [
+      "antibiotic",
+      "penicillin",
+      "bacteriostatic",
+      "bacteriostatic drug",
+      "bacteriostatic agent",
+      "tetracycline",
+      "ampicillin",
+      "kanamycin"
+     ]
+    },
+    {
+     "answer": "Vitamin D",
+     "tier": "low",
+     "aliases": [
+      "calcitriol"
+     ]
+    },
+    {
+     "answer": "Freezing",
+     "tier": "off",
+     "aliases": [
+      "frozen",
+      "freezer",
+      "liquid nitrogen",
+      "cryopreservation",
+      "freeze",
+      "freezing cells",
+      "freezing the cells",
+      "minus 80",
+      "-80 freezer",
+      "dry ice",
+      "ice"
      ]
     }
    ]
@@ -3646,7 +4097,7 @@
   },
   {
    "id": "cell-cycle-11",
-   "text": "Name a mitogen: a growth factor, hormone, lectin or other substance that drives resting cells to divide",
+   "text": "Name something that makes resting cells start dividing",
    "difficulty": "medium",
    "family": "mitogens",
    "note": "In 1960 Peter Nowell found that a red kidney bean extract, phytohemagglutinin, makes resting blood lymphocytes start dividing.",
@@ -3665,7 +4116,7 @@
     },
     {
      "answer": "PDGF",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "platelet-derived growth factor",
       "PDGF-BB",
@@ -3679,7 +4130,7 @@
     },
     {
      "answer": "FGF",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "fibroblast growth factor",
       "bFGF",
@@ -3690,7 +4141,11 @@
     },
     {
      "answer": "Insulin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "insulin signaling",
+      "insulin treatment"
+     ]
     },
     {
      "answer": "IGF-1",
@@ -3712,12 +4167,25 @@
     },
     {
      "answer": "Serum",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "fetal bovine serum",
       "FBS",
       "fetal calf serum",
-      "blood serum"
+      "blood serum",
+      "calf serum",
+      "bovine serum",
+      "horse serum",
+      "serum add-back",
+      "serum stimulation",
+      "adding serum",
+      "FCS",
+      "newborn calf serum",
+      "NCS",
+      "fetal calf",
+      "serum refeeding",
+      "serum re-addition",
+      "serum addition"
      ]
     },
     {
@@ -3731,20 +4199,25 @@
     },
     {
      "answer": "Phytohemagglutinin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "PHA",
       "phytohaemagglutinin",
       "kidney bean lectin",
       "lectin",
-      "lectins"
+      "lectins",
+      "PHA lectin",
+      "kidney bean extract",
+      "red kidney bean",
+      "bean lectin"
      ]
     },
     {
      "answer": "Concanavalin A",
      "tier": "mid",
      "aliases": [
-      "ConA"
+      "ConA",
+      "concanavalin"
      ]
     },
     {
@@ -3763,7 +4236,10 @@
       "oestrogen",
       "E2",
       "17-beta-estradiol",
-      "oestradiol"
+      "oestradiol",
+      "estrogens",
+      "oestrogens",
+      "estrogen hormone"
      ]
     },
     {
@@ -3800,7 +4276,9 @@
       "GH",
       "somatotropin",
       "human growth hormone",
-      "hGH"
+      "hGH",
+      "GH hormone",
+      "somatropin"
      ]
     },
     {
@@ -3819,7 +4297,18 @@
       "anti-CD3/CD28",
       "OKT3",
       "CD3/CD28 beads",
-      "CD3 CD28"
+      "CD3 CD28",
+      "antibody",
+      "antibodies",
+      "anti-CD28",
+      "CD28",
+      "CD28 antibody",
+      "CD3",
+      "T cell receptor stimulation",
+      "TCR stimulation",
+      "TCR signaling",
+      "TCR",
+      "T cell receptor"
      ]
     },
     {
@@ -4128,8 +4617,7 @@
      "answer": "Anti-IgM",
      "tier": "low",
      "aliases": [
-      "anti-IgM antibody",
-      "antigen"
+      "anti-IgM antibody"
      ]
     },
     {
@@ -4179,21 +4667,21 @@
     },
     {
      "answer": "Midkine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MDK"
      ]
     },
     {
      "answer": "Pleiotrophin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PTN"
      ]
     },
     {
      "answer": "Bombesin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gastrin-releasing peptide",
       "GRP"
@@ -4201,7 +4689,7 @@
     },
     {
      "answer": "Prokineticin-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PROK1",
       "EG-VEGF"
@@ -4209,68 +4697,284 @@
     },
     {
      "answer": "Oncostatin M",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OSM"
      ]
     },
     {
-     "answer": "Superantigen (such as enterotoxin B)",
-     "tier": "off",
+     "answer": "Staph enterotoxin B",
+     "tier": "low",
      "aliases": [
       "Staphylococcal enterotoxin B",
       "SEB",
       "superantigen",
       "toxic shock syndrome toxin",
       "TSST-1",
-      "staph enterotoxin B",
-      "enterotoxin B"
-     ]
-    },
-    {
-     "answer": "Wheat germ agglutinin",
-     "tier": "off",
-     "aliases": [
-      "WGA"
+      "enterotoxin B",
+      "Superantigen (such as enterotoxin B)",
+      "superantigens"
      ]
     },
     {
      "answer": "Pasteurella multocida toxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PMT"
      ]
     },
     {
      "answer": "Serotonin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "5-HT"
      ]
     },
     {
-     "answer": "Gastrokine-1",
+     "answer": "Growth factor",
+     "tier": "well",
+     "aliases": [
+      "growth factors",
+      "mitogen",
+      "mitogens",
+      "GF",
+      "growth signal",
+      "growth signals",
+      "mitogenic signal",
+      "mitogenic signals",
+      "proliferation signal",
+      "proliferative signal",
+      "growth stimulus",
+      "growth hormone factor"
+     ]
+    },
+    {
+     "answer": "Cytokines",
+     "tier": "mid",
+     "aliases": [
+      "cytokine",
+      "interleukin signaling",
+      "immune signal",
+      "immune signals"
+     ]
+    },
+    {
+     "answer": "Hormones",
+     "tier": "mid",
+     "aliases": [
+      "hormone",
+      "peptide hormone",
+      "peptide hormones",
+      "steroid hormone",
+      "steroid hormones"
+     ]
+    },
+    {
+     "answer": "Injury",
+     "tier": "mid",
+     "aliases": [
+      "wounding",
+      "wound",
+      "wounds",
+      "tissue damage",
+      "tissue injury",
+      "wound healing",
+      "damage",
+      "scratch",
+      "scratch wound",
+      "scratch assay"
+     ]
+    },
+    {
+     "answer": "Nutrients",
+     "tier": "mid",
+     "aliases": [
+      "nutrient",
+      "feeding",
+      "fresh medium",
+      "fresh media",
+      "food",
+      "nutrient addition",
+      "refeeding",
+      "glucose",
+      "amino acids",
+      "amino acid",
+      "phosphate",
+      "nutrient availability",
+      "sugar",
+      "refeed"
+     ]
+    },
+    {
+     "answer": "Oncogene",
+     "tier": "mid",
+     "aliases": [
+      "oncogenes",
+      "Myc",
+      "c-Myc",
+      "Ras",
+      "KRAS",
+      "HRAS",
+      "oncogene activation",
+      "oncogenic signaling",
+      "oncoprotein",
+      "oncoproteins",
+      "Src",
+      "v-Src"
+     ]
+    },
+    {
+     "answer": "Cyclin D",
+     "tier": "mid",
+     "aliases": [
+      "cyclin D1",
+      "CCND1",
+      "CDK4",
+      "CDK6",
+      "CDK4/6",
+      "cyclin D-CDK4",
+      "cyclins",
+      "cyclin",
+      "cyclin D3",
+      "cyclin D2",
+      "CDK activation",
+      "cyclin E",
+      "CDK2",
+      "cyclin E1"
+     ]
+    },
+    {
+     "answer": "E2F",
+     "tier": "low",
+     "aliases": [
+      "E2F1",
+      "E2F transcription factor",
+      "Rb phosphorylation",
+      "Rb inactivation",
+      "Rb loss",
+      "pRb phosphorylation"
+     ]
+    },
+    {
+     "answer": "Partial hepatectomy",
+     "tier": "low",
+     "aliases": [
+      "hepatectomy",
+      "liver resection",
+      "liver regeneration",
+      "liver injury",
+      "liver damage"
+     ]
+    },
+    {
+     "answer": "Virus infection",
+     "tier": "low",
+     "aliases": [
+      "infection",
+      "virus",
+      "viruses",
+      "viral infection",
+      "HPV E7",
+      "HPV",
+      "SV40 large T",
+      "SV40",
+      "large T antigen",
+      "viral oncoprotein",
+      "adenovirus E1A",
+      "E1A",
+      "E7",
+      "EBV",
+      "HPV E6"
+     ]
+    },
+    {
+     "answer": "Vitamins",
+     "tier": "low",
+     "aliases": [
+      "vitamin",
+      "folate",
+      "folic acid",
+      "vitamin B12",
+      "B12"
+     ]
+    },
+    {
+     "answer": "Splitting cells",
+     "tier": "low",
+     "aliases": [
+      "passaging",
+      "passage",
+      "trypsinization",
+      "trypsin",
+      "replating",
+      "sub-culturing",
+      "subculture",
+      "splitting",
+      "low density plating",
+      "plating at low density",
+      "reseeding"
+     ]
+    },
+    {
+     "answer": "Mechanical stretch",
+     "tier": "low",
+     "aliases": [
+      "stretching",
+      "stretch",
+      "mechanical force",
+      "mechanical stimulation"
+     ]
+    },
+    {
+     "answer": "Antigen",
+     "tier": "mid",
+     "aliases": [
+      "antigens",
+      "antigen exposure",
+      "antigen stimulation",
+      "peptide antigen",
+      "foreign antigen",
+      "pathogen"
+     ]
+    },
+    {
+     "answer": "Sperm",
      "tier": "off",
      "aliases": [
-      "GKN1"
+      "fertilization",
+      "fertilisation",
+      "sperm cell",
+      "sperm entry",
+      "fertilizing an egg",
+      "egg fertilization",
+      "getting fertilized",
+      "sperm meets egg",
+      "fertilized"
      ]
     }
    ]
   },
   {
    "id": "cell-cycle-12",
-   "text": "Name a drug, condition or trick used to stop or synchronize cultured cells at one point in the cell cycle",
+   "text": "Name something used to stop cells at one point in the cell cycle",
    "difficulty": "medium",
    "family": "cell-synchronization",
    "note": "A good shake works because cells round up and loosen their grip in mitosis, so the dividing ones come off the dish first.",
    "sources": [
     "Wikipedia, Cell synchronization, https://en.wikipedia.org/wiki/Cell_synchronization",
-    "General knowledge: cell synchronization protocols for mammalian cells, yeast and oocytes, taught in cell biology methods"
+    "General knowledge: cell synchronization protocols for mammalian cells, yeast and oocytes, taught in cell biology methods",
+    "Nitrous oxide: effects on the mitotic apparatus and chromosome movement in HeLa cells, 1973, https://pmc.ncbi.nlm.nih.gov/articles/PMC2109015"
    ],
    "answers": [
     {
      "answer": "Nocodazole",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "Noc",
+      "nocodazol",
+      "oncodazole",
+      "R17934"
+     ]
     },
     {
      "answer": "Thymidine block",
@@ -4282,7 +4986,10 @@
       "single thymidine block",
       "thymidine arrest",
       "double thymidine",
-      "thymidine-nocodazole block"
+      "thymidine-nocodazole block",
+      "TdR",
+      "thymidine double block",
+      "2xT"
      ]
     },
     {
@@ -4297,37 +5004,53 @@
       "nutrient starvation",
       "nutrient deprivation",
       "growth factor withdrawal",
-      "fasting"
+      "fasting",
+      "low serum culture",
+      "starve cells",
+      "starving cells",
+      "growth factor starvation"
      ]
     },
     {
      "answer": "Hydroxyurea",
      "tier": "high",
      "aliases": [
-      "HU"
+      "HU",
+      "hydroxycarbamide",
+      "HU treatment",
+      "hydroxycarbamid"
      ]
     },
     {
      "answer": "Colchicine",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "colchicin",
+      "colchicum"
+     ]
     },
     {
      "answer": "Paclitaxel",
      "tier": "high",
      "aliases": [
-      "Taxol"
+      "Taxol",
+      "taxane drug"
      ]
     },
     {
-     "answer": "CDK4/6 inhibitor (such as palbociclib)",
+     "answer": "CDK4/6 inhibitor",
      "tier": "high",
      "aliases": [
       "Palbociclib",
-      "CDK4/6 inhibitor",
       "ribociclib",
       "abemaciclib",
       "Ibrance",
-      "CDK4/6 inhibition"
+      "CDK4/6 inhibition",
+      "CDK4 inhibitor",
+      "CDK6 inhibitor",
+      "CDKi",
+      "kinase inhibitor",
+      "CDK inhibitor"
      ]
     },
     {
@@ -4339,7 +5062,10 @@
       "growing to confluence",
       "confluency",
       "cell density",
-      "contact inhibited"
+      "contact inhibited",
+      "confluent cells",
+      "contact inhibit",
+      "density arrest"
      ]
     },
     {
@@ -4368,7 +5094,10 @@
       "shake-off",
       "mitotic selection",
       "shaking",
-      "tapping the flask"
+      "tapping the flask",
+      "shake",
+      "mitotic selection by shaking",
+      "mechanical shake-off"
      ]
     },
     {
@@ -4393,21 +5122,19 @@
      ]
     },
     {
-     "answer": "Vinca alkaloid (such as vincristine)",
+     "answer": "Vinca alkaloid",
      "tier": "mid",
      "aliases": [
       "Vincristine",
       "vinblastine",
-      "vinca alkaloid",
       "vinorelbine"
      ]
     },
     {
-     "answer": "Proteasome inhibitor (such as MG132)",
+     "answer": "Proteasome inhibitor",
      "tier": "mid",
      "aliases": [
       "MG132",
-      "proteasome inhibitor",
       "bortezomib",
       "proteasome inhibition"
      ]
@@ -4425,7 +5152,17 @@
       "cdc28 mutant",
       "cdc15",
       "cdc20 depletion",
-      "temperature"
+      "temperature",
+      "temperature sensitive",
+      "ts",
+      "cdc25",
+      "cdc mutant yeast",
+      "heat sensitive mutant",
+      "conditional mutant",
+      "conditional mutants",
+      "cdc13",
+      "cdc2",
+      "cdc28"
      ]
     },
     {
@@ -4461,22 +5198,20 @@
      ]
     },
     {
-     "answer": "Statin (such as lovastatin)",
+     "answer": "Statin",
      "tier": "low",
      "aliases": [
       "Lovastatin",
-      "statin",
       "mevastatin",
       "simvastatin"
      ]
     },
     {
-     "answer": "Broad CDK inhibitor (such as roscovitine)",
+     "answer": "Roscovitine or a related CDK inhibitor",
      "tier": "low",
      "aliases": [
       "Roscovitine",
       "seliciclib",
-      "CDK inhibitor",
       "flavopiridol",
       "olomoucine",
       "purvalanol",
@@ -4496,17 +5231,14 @@
      "aliases": [
       "FdU",
       "FUdR",
-      "5-fluorodeoxyuridine",
-      "5-FU",
-      "fluorouracil"
+      "5-fluorodeoxyuridine"
      ]
     },
     {
-     "answer": "PLK1 inhibitor (such as BI 2536)",
+     "answer": "PLK1 inhibitor",
      "tier": "low",
      "aliases": [
       "BI 2536",
-      "PLK1 inhibitor",
       "volasertib"
      ]
     },
@@ -4541,9 +5273,10 @@
      ]
     },
     {
-     "answer": "p21 overexpression",
+     "answer": "p53 or p21 activation",
      "tier": "low",
      "aliases": [
+      "p21 overexpression",
       "p21",
       "p53",
       "nutlin",
@@ -4553,29 +5286,33 @@
      ]
     },
     {
-     "answer": "DNA damage (such as radiation)",
+     "answer": "DNA damage",
      "tier": "low",
      "aliases": [
       "Doxorubicin",
       "etoposide",
-      "DNA damage",
       "irradiation",
       "radiation",
       "X-rays",
       "cisplatin",
       "camptothecin",
       "UV",
-      "DNA damaging agent"
+      "DNA damaging agent",
+      "etoposide treatment",
+      "gamma irradiation",
+      "genotoxic stress",
+      "genotoxic drugs",
+      "DNA damaging drug"
      ]
     },
     {
-     "answer": "Auxin degron",
+     "answer": "Degron",
      "tier": "low",
      "aliases": [
+      "Auxin degron",
       "AID",
       "auxin",
       "auxin-inducible degron",
-      "degron",
       "PROTAC",
       "dTAG"
      ]
@@ -4589,9 +5326,10 @@
      ]
     },
     {
-     "answer": "Nitrous oxide",
-     "tier": "low",
+     "answer": "Laughing gas",
+     "tier": "off",
      "aliases": [
+      "Nitrous oxide",
       "N2O",
       "high-pressure nitrous oxide"
      ]
@@ -4609,24 +5347,29 @@
      "tier": "low"
     },
     {
-     "answer": "Aurora kinase inhibitor (such as alisertib)",
+     "answer": "Aurora kinase inhibitor",
      "tier": "low",
      "aliases": [
       "Alisertib",
-      "aurora kinase inhibitor",
       "aurora inhibitor",
       "ZM447439",
       "barasertib"
      ]
     },
     {
-     "answer": "Cytokinesis blocker (such as cytochalasin)",
+     "answer": "Actin or myosin inhibitor",
      "tier": "low",
      "aliases": [
+      "Cytochalasin",
       "Cytochalasin B",
       "cytochalasin D",
-      "cytochalasin",
-      "blebbistatin"
+      "blebbistatin",
+      "latrunculin",
+      "latrunculin A",
+      "actin inhibitor",
+      "actin poison",
+      "cytokinesis inhibitor",
+      "cytokinesis block"
      ]
     },
     {
@@ -4634,83 +5377,138 @@
      "tier": "low"
     },
     {
-     "answer": "APC/C inhibitor (such as proTAME)",
-     "tier": "off",
+     "answer": "proTAME",
+     "tier": "low",
      "aliases": [
-      "proTAME",
       "APC/C inhibitor",
       "apcin"
      ]
     },
     {
      "answer": "Baby machine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "membrane elution"
      ]
     },
     {
-     "answer": "Okadaic acid",
-     "tier": "off"
-    },
-    {
      "answer": "DMSO",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dimethyl sulfoxide"
      ]
     },
     {
      "answer": "Butyrolactone I",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butyrolactone"
      ]
     },
     {
-     "answer": "HDAC inhibitor (such as trichostatin A)",
-     "tier": "off",
+     "answer": "HDAC inhibitor",
+     "tier": "low",
      "aliases": [
       "Trichostatin A",
-      "HDAC inhibitor",
       "TSA",
       "butyrate",
       "sodium butyrate"
      ]
     },
     {
-     "answer": "Iron chelator (such as deferoxamine)",
-     "tier": "off",
+     "answer": "Iron chelator",
+     "tier": "low",
      "aliases": [
       "Deferoxamine",
       "ciclopirox",
-      "iron chelator",
       "desferrioxamine",
       "iron chelation"
      ]
     },
     {
-     "answer": "Progesterone",
-     "tier": "off",
+     "answer": "Microtubule poison",
+     "tier": "high",
      "aliases": [
-      "oocyte maturation"
+      "antimitotic",
+      "antimitotics",
+      "tubulin inhibitor",
+      "tubulin inhibitors",
+      "spindle poison",
+      "spindle poisons",
+      "microtubule inhibitor",
+      "microtubule inhibitors",
+      "microtubule drug",
+      "microtubule drugs",
+      "mitotic inhibitor",
+      "tubulin drug",
+      "podophyllotoxin",
+      "combretastatin",
+      "antimicrotubule drug",
+      "mitotic poison",
+      "spindle drug",
+      "microtubule depolymerizer",
+      "microtubule stabilizer",
+      "taxane",
+      "taxanes"
+     ]
+    },
+    {
+     "answer": "Rapamycin",
+     "tier": "low",
+     "aliases": [
+      "sirolimus",
+      "mTOR inhibitor",
+      "mTOR inhibition",
+      "Torin",
+      "Torin1"
+     ]
+    },
+    {
+     "answer": "G0 arrest",
+     "tier": "low",
+     "aliases": [
+      "G0",
+      "go",
+      "quiescence induction",
+      "quiescence",
+      "contact arrest",
+      "dormancy"
+     ]
+    },
+    {
+     "answer": "Hypoxia",
+     "tier": "low",
+     "aliases": [
+      "low oxygen",
+      "anoxia",
+      "oxygen deprivation",
+      "hypoxic conditions"
+     ]
+    },
+    {
+     "answer": "Fluorouracil",
+     "tier": "low",
+     "aliases": [
+      "5-FU",
+      "5-fluorouracil"
      ]
     }
    ]
   },
   {
    "id": "cell-cycle-13",
-   "text": "Name a dye, label, marker protein or method used to see which cells are dividing or what cell-cycle phase they are in",
+   "text": "Name a dye, marker or method that shows which cells are dividing",
    "difficulty": "medium",
    "family": "proliferation-markers",
    "note": "Ki-67 takes its name from Kiel, the German city where the antibody was made, and the number of the well that held the clone.",
    "sources": [
-    "General knowledge: DNA content flow cytometry, S-phase labeling, mitotic markers and dye dilution, taught in cell biology methods and pathology"
+    "General knowledge: DNA content flow cytometry, S-phase labeling, mitotic markers and dye dilution, taught in cell biology methods and pathology",
+    "Wikipedia, Bomb pulse, https://en.wikipedia.org/wiki/Bomb_pulse"
    ],
    "answers": [
     {
      "answer": "Propidium iodide",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "PI",
       "PI staining",
@@ -4720,10 +5518,11 @@
     },
     {
      "answer": "DAPI",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "DAPI staining",
-      "4',6-diamidino-2-phenylindole"
+      "4',6-diamidino-2-phenylindole",
+      "DAPI stain"
      ]
     },
     {
@@ -4737,7 +5536,7 @@
     },
     {
      "answer": "BrdU",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "bromodeoxyuridine",
       "5-bromo-2'-deoxyuridine",
@@ -4748,12 +5547,18 @@
     },
     {
      "answer": "EdU",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "5-ethynyl-2'-deoxyuridine",
       "EdU click",
       "ethynyl deoxyuridine",
-      "Click-iT EdU"
+      "Click-iT EdU",
+      "Click-iT",
+      "Click-iT assay",
+      "EdU assay",
+      "EdU staining",
+      "EdU labeling",
+      "EdU labelling"
      ]
     },
     {
@@ -4761,7 +5566,10 @@
      "tier": "high",
      "aliases": [
       "Hoechst 33342",
-      "Hoechst 33258"
+      "Hoechst 33258",
+      "Hoechst stain",
+      "Hoechst staining",
+      "Hoechst 33342 staining"
      ]
     },
     {
@@ -4771,7 +5579,17 @@
       "FACS",
       "DNA content",
       "flow",
-      "DNA content analysis"
+      "DNA content analysis",
+      "cell cycle analysis",
+      "cell cycle profiling",
+      "cell cycle profile",
+      "FACS analysis",
+      "FACS profile",
+      "DNA staining flow",
+      "cytometry",
+      "flow cytometer",
+      "PI FACS",
+      "PI flow cytometry"
      ]
     },
     {
@@ -4786,7 +5604,11 @@
       "H3 serine 10",
       "H3S10",
       "phosphorylated histone H3",
-      "H3pS10"
+      "H3pS10",
+      "histone H3 Ser10",
+      "phospho-H3 staining",
+      "mitotic marker",
+      "pH3 staining"
      ]
     },
     {
@@ -4815,7 +5637,13 @@
       "carboxyfluorescein succinimidyl ester",
       "CFSE dilution",
       "CellTrace CFSE",
-      "PKH26"
+      "PKH26",
+      "CTV",
+      "CFSE staining",
+      "CFSE proliferation assay",
+      "dye dilution assay",
+      "proliferation dye",
+      "cell tracking dye"
      ]
     },
     {
@@ -4859,7 +5687,12 @@
       "radioactive thymidine",
       "thymidine incorporation",
       "thymidine",
-      "H3-thymidine"
+      "H3-thymidine",
+      "tritium thymidine",
+      "radiolabeled thymidine",
+      "thymidine labeling",
+      "autoradiography",
+      "radioactive thymidine incorporation"
      ]
     },
     {
@@ -4890,7 +5723,11 @@
       "time-lapse microscopy",
       "time lapse",
       "live cell imaging",
-      "live-cell microscopy"
+      "live-cell microscopy",
+      "Incucyte",
+      "live cell",
+      "video microscopy",
+      "time-lapse imaging"
      ]
     },
     {
@@ -4902,7 +5739,12 @@
       "immunofluorescence",
       "microscope",
       "confocal microscopy",
-      "confocal"
+      "confocal",
+      "IF",
+      "immunostaining",
+      "imaging",
+      "fluorescent microscopy",
+      "epifluorescence"
      ]
     },
     {
@@ -4925,15 +5767,22 @@
       "counting cells",
       "doubling time",
       "population doubling",
-      "colony formation assay"
+      "colony formation assay",
+      "clonogenic",
+      "clonogenic assay",
+      "colony formation",
+      "colony assay",
+      "cell number",
+      "proliferation assay",
+      "proliferation curve",
+      "growth assay",
+      "trypsinize and count",
+      "counting"
      ]
     },
     {
      "answer": "DRAQ5",
-     "tier": "low",
-     "aliases": [
-      "DRAQ7"
-     ]
+     "tier": "low"
     },
     {
      "answer": "7-AAD",
@@ -4969,7 +5818,12 @@
       "DyeCycle",
       "DyeCycle Violet",
       "Vybrant DyeCycle Violet",
-      "DyeCycle Green"
+      "DyeCycle Green",
+      "Vybrant",
+      "Vybrant dye",
+      "DyeCycle Ruby",
+      "Vybrant DyeCycle Ruby",
+      "Vybrant DyeCycle Orange"
      ]
     },
     {
@@ -5106,7 +5960,13 @@
      "aliases": [
       "hematoxylin and eosin",
       "hematoxylin",
-      "H&E staining"
+      "H&E staining",
+      "histology",
+      "H and E",
+      "hematoxylin eosin",
+      "haematoxylin and eosin",
+      "histological staining",
+      "eosin"
      ]
     },
     {
@@ -5143,15 +6003,18 @@
      "tier": "low",
      "aliases": [
       "immunoblot",
-      "western",
-      "qPCR"
+      "western"
      ]
     },
     {
      "answer": "Immunohistochemistry",
      "tier": "low",
      "aliases": [
-      "IHC"
+      "IHC",
+      "IHC staining",
+      "immunocytochemistry",
+      "ICC",
+      "immunostaining of tissue"
      ]
     },
     {
@@ -5160,7 +6023,13 @@
      "aliases": [
       "karyotype",
       "metaphase spread",
-      "chromosome spread"
+      "chromosome spread",
+      "chromosome counting",
+      "chromosome squash",
+      "squash",
+      "metaphase chromosome spread",
+      "chromosome analysis",
+      "G-banding"
      ]
     },
     {
@@ -5215,38 +6084,38 @@
     },
     {
      "answer": "Pyronin Y",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pyronin"
      ]
     },
     {
      "answer": "Mithramycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Survivin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BIRC5"
      ]
     },
     {
      "answer": "CENP-F",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mitosin"
      ]
     },
     {
      "answer": "F-ara-EdU",
-     "tier": "off"
+     "tier": "low"
     },
     {
-     "answer": "Deuterated water",
-     "tier": "off",
+     "answer": "Heavy water",
+     "tier": "low",
      "aliases": [
-      "heavy water",
+      "Deuterated water",
       "deuterium labeling",
       "D2O",
       "deuterated glucose"
@@ -5254,19 +6123,97 @@
     },
     {
      "answer": "Feulgen stain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Feulgen",
       "Feulgen staining",
       "Schiff reagent"
      ]
+    },
+    {
+     "answer": "Condensed chromosomes",
+     "tier": "low",
+     "aliases": [
+      "chromosome condensation",
+      "chromatin condensation",
+      "visible chromosomes",
+      "chromosomes under microscope",
+      "mitotic chromosomes",
+      "nuclear envelope breakdown",
+      "NEBD"
+     ]
+    },
+    {
+     "answer": "Cell rounding",
+     "tier": "low",
+     "aliases": [
+      "rounded cells",
+      "round cells",
+      "mitotic rounding",
+      "cells round up"
+     ]
+    },
+    {
+     "answer": "qPCR",
+     "tier": "low",
+     "aliases": [
+      "RT-qPCR"
+     ]
+    },
+    {
+     "answer": "MTT assay",
+     "tier": "low",
+     "aliases": [
+      "MTT",
+      "MTS",
+      "WST-1",
+      "CCK-8",
+      "XTT",
+      "alamarBlue",
+      "resazurin",
+      "MTS assay",
+      "WST"
+     ]
+    },
+    {
+     "answer": "Actin staining",
+     "tier": "low",
+     "aliases": [
+      "phalloidin",
+      "actin",
+      "phalloidin staining"
+     ]
+    },
+    {
+     "answer": "Carbon-14",
+     "tier": "off",
+     "aliases": [
+      "carbon dating",
+      "radiocarbon",
+      "radiocarbon dating",
+      "C-14",
+      "14C",
+      "bomb pulse",
+      "bomb-pulse dating",
+      "carbon 14 dating",
+      "nuclear bomb carbon",
+      "14C-thymidine",
+      "carbon-14 thymidine"
+     ]
     }
    ],
    "reject": [
-    "MTT",
     "annexin V",
     "trypan blue",
-    "TUNEL"
+    "TUNEL",
+    "Annexin V",
+    "Annexin",
+    "caspase-3",
+    "cleaved caspase-3",
+    "LDH assay",
+    "neutral red",
+    "MitoTracker",
+    "LysoTracker"
    ]
   },
   {
@@ -5545,8 +6492,8 @@
   },
   {
    "id": "cell-cycle-15",
-   "text": "Name something that can go wrong with chromosomes, spindle or cytokinesis in cell division, or the result of it",
-   "difficulty": "medium",
+   "text": "Name something that can go wrong when a cell divides",
+   "difficulty": "easy",
    "family": "division-errors",
    "note": "Theodor Boveri argued over a century ago, from sea urchin eggs given too many sperm, that wrong chromosome sets could start cancers.",
    "sources": [
@@ -5569,7 +6516,14 @@
       "chromosome gain",
       "chromosome loss",
       "uneven chromosome number",
-      "aneuploid cells"
+      "aneuploid cells",
+      "wrong number of chromosomes",
+      "extra or missing chromosomes",
+      "chromosome number errors",
+      "chromosomal abnormalities",
+      "chromosomal abnormality",
+      "chromosome abnormality",
+      "chromosome abnormalities"
      ]
     },
     {
@@ -5593,7 +6547,18 @@
       "uncontrolled division",
       "tumors",
       "tumours",
-      "malignancy"
+      "malignancy",
+      "uncontrolled growth",
+      "uncontrolled proliferation",
+      "uncontrolled cell growth",
+      "neoplasia",
+      "neoplasm",
+      "tumorigenic transformation",
+      "unchecked division",
+      "unchecked growth",
+      "unregulated growth",
+      "overproliferation",
+      "hyperproliferation"
      ]
     },
     {
@@ -5732,7 +6697,15 @@
       "segregation defect",
       "chromosome segregation defects",
       "uneven division",
-      "unequal division"
+      "unequal division",
+      "unequal chromosome segregation",
+      "uneven chromosome segregation",
+      "uneven segregation",
+      "unequal chromosome distribution",
+      "uneven chromosome distribution",
+      "unequal distribution of chromosomes",
+      "wrong chromosome number in daughter cells",
+      "segregation errors"
      ]
     },
     {
@@ -5761,7 +6734,12 @@
       "apoptosis",
       "mitotic death",
       "cell dies",
-      "death in mitosis"
+      "death in mitosis",
+      "necrosis",
+      "mitotic catastrophe death",
+      "dying",
+      "cells die",
+      "cell dying"
      ]
     },
     {
@@ -5774,7 +6752,14 @@
       "prolonged mitosis",
       "mitotic delay",
       "cell cycle arrest",
-      "arrest"
+      "arrest",
+      "cell arrest",
+      "stalled division",
+      "stalled mitosis",
+      "arrested cell",
+      "failure to divide",
+      "cells stop dividing",
+      "cell cycle stops"
      ]
     },
     {
@@ -5809,7 +6794,15 @@
       "merotelic",
       "misattachment",
       "syntelic",
-      "incorrect attachment"
+      "incorrect attachment",
+      "kinetochore error",
+      "kinetochore errors",
+      "wrong attachment",
+      "kinetochore defect",
+      "kinetochore defects",
+      "kinetochore attachment error",
+      "attachment errors",
+      "kinetochore-microtubule error"
      ]
     },
     {
@@ -5824,7 +6817,12 @@
       "chromosome fragmentation",
       "acentric fragment",
       "chromosome break",
-      "fragmentation"
+      "fragmentation",
+      "unrepaired DNA",
+      "unrepaired DNA damage",
+      "unrepaired breaks",
+      "DNA damage not repaired",
+      "chromosomal damage"
      ]
     },
     {
@@ -5892,11 +6890,15 @@
      ]
     },
     {
-     "answer": "Chromothripsis",
-     "tier": "low",
+     "answer": "Shattered chromosome",
+     "tier": "off",
      "aliases": [
+      "Chromothripsis",
       "chromosome shattering",
-      "shattered chromosome"
+      "shattered chromosomes",
+      "shattering",
+      "chromosome shatters",
+      "chromosomes shatter"
      ]
     },
     {
@@ -5947,7 +6949,6 @@
       "undercondensed chromosomes",
       "failed chromosome condensation",
       "condensation defect",
-      "premature chromosome condensation",
       "hypocondensation"
      ]
     },
@@ -5980,10 +6981,24 @@
     },
     {
      "answer": "Mutations",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "mutation",
-      "DNA mutation"
+      "DNA mutation",
+      "replication error",
+      "replication errors",
+      "DNA replication error",
+      "DNA replication errors",
+      "copy error",
+      "copying errors",
+      "point mutation",
+      "point mutations",
+      "genetic mutation",
+      "genetic mutations",
+      "mistakes in DNA copying",
+      "DNA errors",
+      "mutated DNA",
+      "DNA copy errors"
      ]
     },
     {
@@ -5991,19 +7006,23 @@
      "tier": "low",
      "aliases": [
       "chromosome fusion",
-      "end-to-end fusion"
+      "end-to-end fusion",
+      "fusion",
+      "chromosome fusions",
+      "end-to-end chromosome fusion",
+      "telomere fusions"
      ]
     },
     {
      "answer": "Nullisomy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nullisomic"
      ]
     },
     {
      "answer": "cGAS-STING activation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cGAS activation",
       "inflammation",
@@ -6012,11 +7031,11 @@
     },
     {
      "answer": "Kataegis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Double minutes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "extrachromosomal DNA",
       "ecDNA",
@@ -6024,19 +7043,53 @@
      ]
     },
     {
-     "answer": "Cell-in-cell structure",
-     "tier": "off",
+     "answer": "Entosis",
+     "tier": "low",
      "aliases": [
-      "entosis"
+      "Cell-in-cell structure"
      ]
     },
     {
      "answer": "Breakage-fusion-bridge cycle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "breakage-fusion-bridge",
       "BFB cycle"
      ]
+    },
+    {
+     "answer": "Replication stress",
+     "tier": "mid",
+     "aliases": [
+      "stalled replication",
+      "replication problems",
+      "replication fork collapse",
+      "replication fork stalling",
+      "incomplete replication",
+      "under-replicated DNA",
+      "fork collapse",
+      "replication stalling"
+     ]
+    },
+    {
+     "answer": "Checkpoint failure",
+     "tier": "mid",
+     "aliases": [
+      "checkpoint defect",
+      "checkpoint override",
+      "spindle checkpoint failure",
+      "SAC failure",
+      "spindle assembly checkpoint failure",
+      "checkpoint bypass",
+      "checkpoint loss",
+      "failed checkpoint",
+      "checkpoints fail",
+      "checkpoint skip"
+     ]
+    },
+    {
+     "answer": "Premature chromosome condensation",
+     "tier": "low"
     }
    ]
   },
@@ -7561,13 +8614,14 @@
   },
   {
    "id": "cell-cycle-19",
-   "text": "Name a trigger, marker or hallmark of cellular senescence, the lasting exit from the cell cycle",
+   "text": "Name a trigger or sign of cell aging (senescence)",
    "difficulty": "medium",
    "family": "senescence",
    "note": "In 1961 Leonard Hayflick and Paul Moorhead reported that normal human cells in culture stop after roughly 50 doublings.",
    "sources": [
     "Wikipedia, Cellular senescence, https://en.wikipedia.org/wiki/Cellular_senescence",
-    "General knowledge: senescence markers and senolytic targets, taught in aging and cancer biology"
+    "General knowledge: senescence markers and senolytic targets, taught in aging and cancer biology",
+    "Cigarette Smoke Induces Cellular Senescence, 2006, https://pmc.ncbi.nlm.nih.gov/articles/PMC2643295"
    ],
    "answers": [
     {
@@ -7581,7 +8635,14 @@
       "telomere erosion",
       "telomere dysfunction",
       "telomere",
-      "telomere length"
+      "telomere length",
+      "telomeres shorten",
+      "telomere shorten",
+      "short telomere",
+      "telomere crisis",
+      "telomere uncapping",
+      "critically short telomeres",
+      "telomere exhaustion"
      ]
     },
     {
@@ -7593,7 +8654,18 @@
       "double-strand breaks",
       "DDR",
       "mutations",
-      "unrepaired DNA damage"
+      "unrepaired DNA damage",
+      "DNA double strand breaks",
+      "DNA double strand break",
+      "persistent DNA damage",
+      "chronic DNA damage",
+      "unrepaired damage",
+      "genomic damage",
+      "DNA lesions",
+      "genotoxic stress",
+      "DNA strand breaks",
+      "DSBs",
+      "DSB"
      ]
     },
     {
@@ -7608,7 +8680,11 @@
       "SABG",
       "X-gal staining",
       "galactosidase",
-      "GLB1"
+      "GLB1",
+      "beta gal staining",
+      "blue staining",
+      "X-gal",
+      "lysosomal beta-galactosidase"
      ]
     },
     {
@@ -7652,7 +8728,15 @@
      "aliases": [
       "ROS",
       "reactive oxygen species",
-      "hydrogen peroxide"
+      "hydrogen peroxide",
+      "H2O2",
+      "H2O2 exposure",
+      "peroxide",
+      "free radicals",
+      "superoxide",
+      "oxidative damage",
+      "oxidants",
+      "oxidative"
      ]
     },
     {
@@ -7661,7 +8745,11 @@
      "aliases": [
       "old age",
       "ageing",
-      "age"
+      "age",
+      "ageing process",
+      "cellular aging",
+      "organismal aging",
+      "getting old"
      ]
     },
     {
@@ -7677,7 +8765,22 @@
       "no proliferation",
       "proliferation arrest",
       "loss of proliferation",
-      "G0"
+      "G0",
+      "loss of division",
+      "stopped dividing",
+      "stop dividing",
+      "cells stop dividing",
+      "division stops",
+      "stopped division",
+      "no longer dividing",
+      "cell stops dividing",
+      "irreversible arrest",
+      "permanent arrest",
+      "G1/S arrest",
+      "irreversible cell cycle arrest",
+      "halt in division",
+      "lack of division",
+      "permanent cell cycle arrest"
      ]
     },
     {
@@ -7688,7 +8791,12 @@
       "cytokines",
       "inflammaging",
       "pro-inflammatory cytokines",
-      "chemokines"
+      "chemokines",
+      "inflammatory signaling",
+      "inflammatory secretion",
+      "secretome",
+      "secreted factors",
+      "secretory phenotype inflammation"
      ]
     },
     {
@@ -7731,7 +8839,20 @@
       "replicative senescence",
       "repeated division",
       "passaging",
-      "too many doublings"
+      "too many doublings",
+      "Hayflick",
+      "Hayflick phenomenon",
+      "serial passaging",
+      "high passage",
+      "passage number",
+      "many passages",
+      "old passage",
+      "late passage",
+      "high passage number",
+      "too many passages",
+      "replicative limit",
+      "exhausted replication",
+      "cell passages"
      ]
     },
     {
@@ -7747,7 +8868,21 @@
       "hypertrophy",
       "enlarged and flattened",
       "enlarged cell",
-      "cell size"
+      "cell size",
+      "flat cell",
+      "large cell",
+      "flat",
+      "flat and large",
+      "big cells",
+      "big flat cells",
+      "large flat cells",
+      "large and flat",
+      "flattened",
+      "enlarged flat",
+      "cell flattening",
+      "spread out",
+      "spread-out cells",
+      "big cell"
      ]
     },
     {
@@ -7759,7 +8894,14 @@
       "irradiation",
       "X-rays",
       "UV radiation",
-      "UV light"
+      "UV light",
+      "sunlight",
+      "sun exposure",
+      "gamma irradiation",
+      "ionising radiation",
+      "radiotherapy",
+      "X-ray",
+      "radiation therapy"
      ]
     },
     {
@@ -7841,7 +8983,12 @@
      "aliases": [
       "damaged mitochondria",
       "mitochondria",
-      "mitochondrial damage"
+      "mitochondrial damage",
+      "ROS from mitochondria",
+      "mitochondrial ROS",
+      "mitochondrial stress",
+      "mitochondria damage",
+      "mitochondrial decline"
      ]
     },
     {
@@ -7854,7 +9001,12 @@
       "chromatin changes",
       "chromatin remodeling",
       "H3K9me3",
-      "epigenetic changes"
+      "epigenetic changes",
+      "senescence foci",
+      "SAHF foci",
+      "DNA foci",
+      "nuclear foci",
+      "chromatin foci"
      ]
     },
     {
@@ -7906,7 +9058,13 @@
       "STING",
       "cytoplasmic chromatin",
       "cytosolic DNA",
-      "cytoplasmic DNA"
+      "cytoplasmic DNA",
+      "cytoplasmic chromatin fragments",
+      "CCF",
+      "CCFs",
+      "cytosolic chromatin fragments",
+      "cytoplasmic DNA fragments",
+      "micronuclei"
      ]
     },
     {
@@ -7928,7 +9086,9 @@
       "lysosomal activity",
       "increased lysosomal content",
       "lysosomal mass",
-      "lysosome"
+      "lysosome",
+      "increased lysosomes",
+      "lysosomal accumulation"
      ]
     },
     {
@@ -8050,7 +9210,15 @@
      "tier": "low",
      "aliases": [
       "unfolded protein response",
-      "UPR"
+      "UPR",
+      "proteotoxic stress",
+      "protein misfolding",
+      "proteostasis collapse",
+      "proteostasis decline",
+      "misfolded protein accumulation",
+      "unfolded protein accumulation",
+      "protein aggregates",
+      "protein aggregation"
      ]
     },
     {
@@ -8137,7 +9305,7 @@
     },
     {
      "answer": "uPAR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PLAUR",
       "urokinase receptor"
@@ -8145,18 +9313,18 @@
     },
     {
      "answer": "GDF15",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DPP4",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD26"
      ]
     },
     {
      "answer": "IGF-binding proteins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IGFBP7",
       "IGFBP3",
@@ -8167,7 +9335,7 @@
     },
     {
      "answer": "DEC1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BHLHE40",
       "STRA13"
@@ -8175,7 +9343,7 @@
     },
     {
      "answer": "NKG2D ligands",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MICA",
       "MICB",
@@ -8184,11 +9352,11 @@
     },
     {
      "answer": "DNA-SCARS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cell fusion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cell-cell fusion",
       "syncytin"
@@ -8196,16 +9364,59 @@
     },
     {
      "answer": "GPNMB",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PML bodies",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PML",
       "PML nuclear bodies"
      ]
+    },
+    {
+     "answer": "Replication stress",
+     "tier": "mid",
+     "aliases": [
+      "stalled replication forks",
+      "replication problems",
+      "replication fork stalling",
+      "stalled forks",
+      "replicative stress",
+      "DNA replication stress"
+     ]
+    },
+    {
+     "answer": "Smoking",
+     "tier": "off",
+     "aliases": [
+      "cigarette smoke",
+      "cigarettes",
+      "smoke",
+      "tobacco",
+      "tobacco smoke",
+      "cigarette",
+      "cigarette smoking"
+     ]
+    },
+    {
+     "answer": "Stress",
+     "tier": "mid",
+     "aliases": [
+      "cellular stress",
+      "cell stress",
+      "stressors"
+     ]
     }
+   ],
+   "reject": [
+    "contact inhibition",
+    "quiescence",
+    "apoptosis",
+    "necrosis",
+    "differentiation",
+    "mitosis",
+    "cell death"
    ]
   },
   {
@@ -8690,8 +9901,8 @@
   },
   {
    "id": "cell-cycle-21",
-   "text": "Name an organism or cell line that is a classic model for studying the cell cycle or cell division",
-   "difficulty": "medium",
+   "text": "Name an organism used to study how cells divide",
+   "difficulty": "easy",
    "family": "cell-cycle-models",
    "note": "The 2001 Nobel Prize for the cell cycle rewarded work that began in budding yeast, fission yeast and sea urchin eggs.",
    "sources": [
@@ -8709,7 +9920,14 @@
       "baker's yeast",
       "yeast",
       "brewer's yeast",
-      "Saccharomyces"
+      "Saccharomyces",
+      "yeast cells",
+      "yeasts",
+      "S. cerevisiae yeast",
+      "budding yeast cells",
+      "Saccharomyces cerevisiae cells",
+      "baker yeast",
+      "bread yeast"
      ]
     },
     {
@@ -8717,7 +9935,12 @@
      "tier": "well",
      "aliases": [
       "HeLa",
-      "HeLa cell"
+      "HeLa cell",
+      "HeLa S3",
+      "HeLa cell line",
+      "Henrietta Lacks cells",
+      "HeLa line",
+      "Helas"
      ]
     },
     {
@@ -8726,7 +9949,12 @@
      "aliases": [
       "Schizosaccharomyces pombe",
       "S. pombe",
-      "pombe"
+      "pombe",
+      "Schizosaccharomyces",
+      "Schizo pombe",
+      "fission yeasts",
+      "yeast pombe",
+      "fission yeast cells"
      ]
     },
     {
@@ -8740,7 +9968,14 @@
       "sea urchin embryo",
       "Strongylocentrotus",
       "Lytechinus",
-      "Arbacia punctulata"
+      "Arbacia punctulata",
+      "urchin",
+      "urchins",
+      "sea urchin embryos",
+      "sea urchin zygotes",
+      "urchin egg",
+      "urchin eggs",
+      "urchin embryo"
      ]
     },
     {
@@ -8754,7 +9989,16 @@
       "frog egg extract",
       "Xenopus egg extract",
       "frogs",
-      "Xenopus oocyte"
+      "Xenopus oocyte",
+      "frog egg",
+      "frog egg extracts",
+      "Xenopus egg",
+      "Xenopus eggs",
+      "Xenopus extract",
+      "frog embryos",
+      "frog embryo",
+      "toad",
+      "tadpole"
      ]
     },
     {
@@ -8767,7 +10011,13 @@
       "fly",
       "flies",
       "fruit flies",
-      "Drosophila embryo"
+      "Drosophila embryo",
+      "insect",
+      "insects",
+      "Drosophila neuroblast",
+      "Drosophila neuroblasts",
+      "fruit fly embryo",
+      "fruit fly embryos"
      ]
     },
     {
@@ -8778,7 +10028,14 @@
       "nematode",
       "worm",
       "roundworm",
-      "worms"
+      "worms",
+      "nematodes",
+      "Caenorhabditis",
+      "roundworms",
+      "C. elegans embryo",
+      "worm embryo",
+      "worm embryos",
+      "C elegans embryos"
      ]
     },
     {
@@ -8789,7 +10046,18 @@
       "mouse oocyte",
       "Mus musculus",
       "mouse embryo",
-      "mouse oocytes"
+      "mouse oocytes",
+      "Mus",
+      "house mouse",
+      "mouse cells",
+      "mouse cell lines",
+      "mice embryos",
+      "murine cells",
+      "murine",
+      "mouse ES cells",
+      "mESC",
+      "mESCs",
+      "mouse embryonic stem cells"
      ]
     },
     {
@@ -8802,18 +10070,40 @@
       "human fibroblasts",
       "Homo sapiens",
       "human embryonic stem cells",
-      "hESC"
+      "hESC",
+      "mammalian cells",
+      "mammalian cell",
+      "cell culture",
+      "cell lines",
+      "cell line",
+      "tissue culture cells",
+      "cultured cells",
+      "mammalian cell lines",
+      "cultured human cells",
+      "mammalian cell culture",
+      "human cell lines",
+      "primary cells",
+      "human cell culture",
+      "human tissue culture"
      ]
     },
     {
      "answer": "Onion",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "onion root tip",
       "Allium cepa",
       "onion root",
       "onion cells",
-      "Allium"
+      "Allium",
+      "onion root tips",
+      "onion tip",
+      "onion skin cells",
+      "onions",
+      "onion root tip cells",
+      "Allium root tips",
+      "root tips",
+      "root tip"
      ]
     },
     {
@@ -8821,7 +10111,13 @@
      "tier": "mid",
      "aliases": [
       "Escherichia coli",
-      "bacteria"
+      "bacteria",
+      "Escherichia",
+      "coli",
+      "bacterium",
+      "bacteria cells",
+      "bacterial cells",
+      "K-12"
      ]
     },
     {
@@ -8885,7 +10181,12 @@
      "answer": "Zebrafish",
      "tier": "mid",
      "aliases": [
-      "Danio rerio"
+      "Danio rerio",
+      "Danio",
+      "fish",
+      "zebrafish embryo",
+      "zebrafish embryos",
+      "D. rerio"
      ]
     },
     {
@@ -8893,7 +10194,15 @@
      "tier": "mid",
      "aliases": [
       "Arabidopsis thaliana",
-      "thale cress"
+      "thale cress",
+      "plant",
+      "plants",
+      "plant cells",
+      "Arabidopsis root",
+      "mouse-ear cress",
+      "plant root",
+      "plant roots",
+      "Arabidopsis thaliana root tip"
      ]
     },
     {
@@ -8906,7 +10215,8 @@
       "Taricha",
       "salamander larva",
       "newts",
-      "newt lung cell"
+      "newt lung cell",
+      "axolotl"
      ]
     },
     {
@@ -8923,7 +10233,14 @@
      "aliases": [
       "sea star",
       "starfish oocytes",
-      "starfish oocyte"
+      "starfish oocyte",
+      "Patiria",
+      "Patiria miniata",
+      "Asterina",
+      "sea star oocytes",
+      "sea stars",
+      "starfish embryos",
+      "starfish embryo"
      ]
     },
     {
@@ -8931,7 +10248,11 @@
      "tier": "low",
      "aliases": [
       "Aspergillus",
-      "A. nidulans"
+      "A. nidulans",
+      "fungi",
+      "fungus",
+      "mold",
+      "mould"
      ]
     },
     {
@@ -8980,7 +10301,8 @@
       "Physarum polycephalum",
       "slime mold",
       "slime mould",
-      "Dictyostelium"
+      "plasmodial slime mold",
+      "myxomycete"
      ]
     },
     {
@@ -8992,7 +10314,11 @@
       "PtK",
       "potoroo",
       "PtK1 cells",
-      "PtK2 cells"
+      "PtK2 cells",
+      "PtK cells",
+      "rat kangaroo",
+      "marsupial",
+      "marsupial cells"
      ]
     },
     {
@@ -9038,7 +10364,10 @@
       "Chlamydomonas reinhardtii",
       "green alga",
       "algae",
-      "green algae"
+      "green algae",
+      "Chlamy",
+      "Chlamy reinhardtii",
+      "algae cells"
      ]
     },
     {
@@ -9133,11 +10462,7 @@
      "answer": "Rabbit",
      "tier": "low",
      "aliases": [
-      "rabbit oocyte",
-      "pig",
-      "cow",
-      "pig oocyte",
-      "bovine oocyte"
+      "rabbit oocyte"
      ]
     },
     {
@@ -9181,7 +10506,7 @@
     },
     {
      "answer": "Sand dollar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sand dollar eggs",
       "sand dollar egg"
@@ -9189,7 +10514,7 @@
     },
     {
      "answer": "Trypanosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trypanosoma brucei",
       "trypanosomes",
@@ -9198,7 +10523,7 @@
     },
     {
      "answer": "Cyanidioschyzon merolae",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "red alga",
       "Cyanidioschyzon"
@@ -9206,7 +10531,7 @@
     },
     {
      "answer": "Tradescantia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spiderwort",
       "Tradescantia stamen hair"
@@ -9214,21 +10539,21 @@
     },
     {
      "answer": "Diatom",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "diatoms"
      ]
     },
     {
      "answer": "Jellyfish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Clytia"
      ]
     },
     {
      "answer": "Sea squirt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ascidian",
       "Ciona"
@@ -9236,10 +10561,153 @@
     },
     {
      "answer": "Toxoplasma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Plasmodium",
       "Toxoplasma gondii"
+     ]
+    },
+    {
+     "answer": "Rat",
+     "tier": "low",
+     "aliases": [
+      "rats",
+      "Rattus",
+      "rat cells",
+      "rat embryo",
+      "rat fibroblasts"
+     ]
+    },
+    {
+     "answer": "Dictyostelium",
+     "tier": "low",
+     "aliases": [
+      "Dicty",
+      "social amoeba",
+      "Dictyostelium discoideum"
+     ]
+    },
+    {
+     "answer": "Pig",
+     "tier": "low",
+     "aliases": [
+      "pig oocyte",
+      "pigs",
+      "pig cells"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "low",
+     "aliases": [
+      "bovine oocyte",
+      "cows",
+      "cattle",
+      "bovine cells"
+     ]
+    },
+    {
+     "answer": "Plasmodium",
+     "tier": "low",
+     "aliases": [
+      "malaria parasite",
+      "Plasmodium falciparum"
+     ]
+    },
+    {
+     "answer": "Monkey cells",
+     "tier": "low",
+     "aliases": [
+      "monkey",
+      "COS-7",
+      "COS-7 cells",
+      "Vero cells",
+      "Vero",
+      "monkeys",
+      "rhesus monkey"
+     ]
+    },
+    {
+     "answer": "Dog kidney cells",
+     "tier": "low",
+     "aliases": [
+      "MDCK",
+      "MDCK cells",
+      "dog",
+      "dogs"
+     ]
+    },
+    {
+     "answer": "Hydra",
+     "tier": "low"
+    },
+    {
+     "answer": "Planarian",
+     "tier": "low",
+     "aliases": [
+      "flatworm",
+      "planaria",
+      "planarians",
+      "flatworms"
+     ]
+    },
+    {
+     "answer": "Moss",
+     "tier": "low",
+     "aliases": [
+      "Physcomitrella",
+      "Physcomitrium patens",
+      "Physcomitrella patens"
+     ]
+    },
+    {
+     "answer": "Staphylococcus aureus",
+     "tier": "low",
+     "aliases": [
+      "Staph",
+      "S. aureus",
+      "Staph aureus"
+     ]
+    },
+    {
+     "answer": "Streptococcus pneumoniae",
+     "tier": "low",
+     "aliases": [
+      "Streptococcus",
+      "Strep",
+      "S. pneumoniae",
+      "pneumococcus"
+     ]
+    },
+    {
+     "answer": "Mycobacteria",
+     "tier": "low",
+     "aliases": [
+      "Mycobacterium",
+      "Mycobacterium tuberculosis",
+      "Mycobacterium smegmatis"
+     ]
+    },
+    {
+     "answer": "Vibrio cholerae",
+     "tier": "low",
+     "aliases": [
+      "Vibrio"
+     ]
+    },
+    {
+     "answer": "Volvox",
+     "tier": "low"
+    },
+    {
+     "answer": "Paramecium",
+     "tier": "low"
+    },
+    {
+     "answer": "Insect Sf9 cells",
+     "tier": "low",
+     "aliases": [
+      "Sf9",
+      "Sf9 cells"
      ]
     }
    ]

@@ -3,8 +3,8 @@
  "prompts": [
   {
    "id": "cell-signaling-01",
-   "text": "Name an intracellular second messenger that is not a nucleotide (ions, gases and lipids count)",
-   "difficulty": "easy",
+   "text": "Name a second messenger",
+   "difficulty": "medium",
    "family": "second-messengers",
    "note": "A resting cell keeps free calcium near 100 nanomolar, about 10,000 times lower than outside, so even a small leak is a loud signal.",
    "sources": [
@@ -94,11 +94,12 @@
     },
     {
      "answer": "Hydrogen sulfide",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "H2S",
       "hydrogen sulphide",
-      "HS-"
+      "HS-",
+      "rotten egg gas"
      ]
     },
     {
@@ -171,18 +172,18 @@
     },
     {
      "answer": "Ceramide-1-phosphate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C1P"
      ]
     },
     {
      "answer": "Sphingosine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Inositol pyrophosphates (IP7, IP8)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IP7",
       "inositol pyrophosphate",
@@ -194,26 +195,86 @@
     },
     {
      "answer": "PI5P",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phosphatidylinositol 5-phosphate"
      ]
     },
     {
      "answer": "Magnesium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mg2+",
       "Mg",
       "magnesium ion"
      ]
+    },
+    {
+     "answer": "cAMP",
+     "tier": "well",
+     "aliases": [
+      "cyclic AMP",
+      "cyclic adenosine monophosphate",
+      "3',5'-cyclic AMP",
+      "cyclic adenosine 3',5'-monophosphate",
+      "adenosine 3',5'-cyclic monophosphate"
+     ]
+    },
+    {
+     "answer": "cGMP",
+     "tier": "high",
+     "aliases": [
+      "cyclic GMP",
+      "cyclic guanosine monophosphate",
+      "3',5'-cyclic GMP"
+     ]
+    },
+    {
+     "answer": "Cyclic di-GMP",
+     "tier": "low",
+     "aliases": [
+      "c-di-GMP"
+     ]
+    },
+    {
+     "answer": "cGAMP",
+     "tier": "low",
+     "aliases": [
+      "2'3'-cGAMP",
+      "cyclic GMP-AMP"
+     ]
+    },
+    {
+     "answer": "Cyclic ADP-ribose",
+     "tier": "low",
+     "aliases": [
+      "cADPR"
+     ]
+    },
+    {
+     "answer": "NAADP",
+     "tier": "low",
+     "aliases": [
+      "nicotinic acid adenine dinucleotide phosphate"
+     ]
+    },
+    {
+     "answer": "ppGpp",
+     "tier": "low",
+     "aliases": [
+      "guanosine tetraphosphate",
+      "alarmone"
+     ]
+    },
+    {
+     "answer": "Cyclic di-AMP",
+     "tier": "low",
+     "aliases": [
+      "c-di-AMP"
+     ]
     }
    ],
    "reject": [
-    "cAMP",
-    "cGMP",
-    "cyclic AMP",
-    "cyclic GMP",
     "glycerol",
     "potassium",
     "calmodulin"
@@ -221,7 +282,7 @@
   },
   {
    "id": "cell-signaling-02",
-   "text": "Name a human growth factor that has the words \"growth factor\" in its full name",
+   "text": "Name a growth factor",
    "difficulty": "easy",
    "family": "growth-factors",
    "note": "Nerve growth factor was first purified from snake venom and mouse salivary glands, two surprisingly rich sources.",
@@ -252,7 +313,7 @@
     },
     {
      "answer": "Nerve growth factor",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "NGF",
       "beta-NGF",
@@ -391,8 +452,7 @@
      "tier": "mid",
      "aliases": [
       "HB-EGF",
-      "heparin-binding epidermal growth factor",
-      "heparin-binding growth factor"
+      "heparin-binding epidermal growth factor"
      ]
     },
     {
@@ -588,21 +648,21 @@
     },
     {
      "answer": "Hepatoma-derived growth factor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HDGF"
      ]
     },
     {
      "answer": "Myeloid-derived growth factor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MYDGF"
      ]
     },
     {
      "answer": "Stem cell growth factor (CLEC11A)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "stem cell growth factor",
       "SCGF",
@@ -611,7 +671,7 @@
     },
     {
      "answer": "Endocrine-gland-derived VEGF (prokineticin-1)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EG-VEGF",
       "prokineticin-1",
@@ -621,7 +681,7 @@
     },
     {
      "answer": "T-cell growth factor (IL-2)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "T-cell growth factor",
       "TCGF",
@@ -631,7 +691,7 @@
     },
     {
      "answer": "Mast cell growth factor (SCF)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mast cell growth factor",
       "stem cell factor",
@@ -642,7 +702,7 @@
     },
     {
      "answer": "Opioid growth factor (Met-enkephalin)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "opioid growth factor",
       "OGF",
@@ -651,37 +711,220 @@
     },
     {
      "answer": "Glial growth factor (neuregulin-1)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "glial growth factor",
       "GGF",
       "neuregulin-1",
-      "NRG1"
+      "NRG1",
+      "NRG",
+      "neuregulin",
+      "neuregulins",
+      "heregulin"
      ]
     },
     {
      "answer": "Platelet-derived endothelial cell growth factor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PD-ECGF",
       "TYMP",
       "thymidine phosphorylase"
      ]
+    },
+    {
+     "answer": "Insulin",
+     "tier": "mid",
+     "aliases": [
+      "insulin hormone"
+     ]
+    },
+    {
+     "answer": "Brain-derived neurotrophic factor",
+     "tier": "mid",
+     "aliases": [
+      "BDNF"
+     ]
+    },
+    {
+     "answer": "Bone morphogenetic protein",
+     "tier": "mid",
+     "aliases": [
+      "BMP",
+      "BMPs",
+      "BMP2",
+      "BMP4",
+      "BMP7",
+      "bone morphogenic protein"
+     ]
+    },
+    {
+     "answer": "Glial cell line-derived neurotrophic factor",
+     "tier": "low",
+     "aliases": [
+      "GDNF"
+     ]
+    },
+    {
+     "answer": "Granulocyte colony-stimulating factor",
+     "tier": "low",
+     "aliases": [
+      "G-CSF",
+      "filgrastim",
+      "Neupogen"
+     ]
+    },
+    {
+     "answer": "Granulocyte-macrophage colony-stimulating factor",
+     "tier": "low",
+     "aliases": [
+      "GM-CSF",
+      "sargramostim"
+     ]
+    },
+    {
+     "answer": "Colony-stimulating factor",
+     "tier": "low",
+     "aliases": [
+      "CSF",
+      "M-CSF",
+      "macrophage colony-stimulating factor",
+      "CSF1",
+      "colony stimulating factors"
+     ]
+    },
+    {
+     "answer": "Thrombopoietin",
+     "tier": "low",
+     "aliases": [
+      "TPO"
+     ]
+    },
+    {
+     "answer": "Growth differentiation factor",
+     "tier": "low",
+     "aliases": [
+      "GDF",
+      "GDF11",
+      "GDF8",
+      "myostatin",
+      "GDF15"
+     ]
+    },
+    {
+     "answer": "Erythropoietin",
+     "tier": "off",
+     "aliases": [
+      "EPO",
+      "epoetin",
+      "Epogen",
+      "Procrit"
+     ]
+    },
+    {
+     "answer": "Wnt",
+     "tier": "low",
+     "aliases": [
+      "Wnts",
+      "Wnt3a"
+     ]
+    },
+    {
+     "answer": "Interleukin",
+     "tier": "low",
+     "aliases": [
+      "interleukins",
+      "IL-3",
+      "IL-6",
+      "interleukin-3",
+      "interleukin-6",
+      "interleukin 6"
+     ]
+    },
+    {
+     "answer": "Neurotrophin",
+     "tier": "low",
+     "aliases": [
+      "neurotrophins",
+      "neurotrophin-3",
+      "NT-3",
+      "NT3",
+      "neurotrophin-4",
+      "NT-4"
+     ]
+    },
+    {
+     "answer": "Leukemia inhibitory factor",
+     "tier": "low",
+     "aliases": [
+      "LIF"
+     ]
+    },
+    {
+     "answer": "Ciliary neurotrophic factor",
+     "tier": "low",
+     "aliases": [
+      "CNTF"
+     ]
+    },
+    {
+     "answer": "Angiopoietin",
+     "tier": "low",
+     "aliases": [
+      "angiopoietin-1",
+      "ANGPT1",
+      "Ang1"
+     ]
+    },
+    {
+     "answer": "Amphiregulin",
+     "tier": "low",
+     "aliases": [
+      "AREG"
+     ]
+    },
+    {
+     "answer": "Betacellulin",
+     "tier": "low",
+     "aliases": [
+      "BTC"
+     ]
+    },
+    {
+     "answer": "Epiregulin",
+     "tier": "low",
+     "aliases": [
+      "EREG"
+     ]
+    },
+    {
+     "answer": "Activin",
+     "tier": "low",
+     "aliases": [
+      "activin A"
+     ]
+    },
+    {
+     "answer": "Midkine",
+     "tier": "low"
+    },
+    {
+     "answer": "Pleiotrophin",
+     "tier": "low"
     }
    ],
    "reject": [
     "FGF15",
     "growth hormone",
-    "GDF",
-    "growth differentiation factor",
-    "BDNF",
-    "EGFR"
+    "EGFR",
+    "TNF",
+    "tumor necrosis factor"
    ]
   },
   {
    "id": "cell-signaling-03",
-   "text": "Name a human signaling pathway that had its own map in the KEGG database by the end of 2025",
-   "difficulty": "easy",
+   "text": "Name a cell signaling pathway",
+   "difficulty": "medium",
    "family": "signaling-pathways",
    "note": "KEGG stands for Kyoto Encyclopedia of Genes and Genomes; its hand-drawn pathway maps grew out of a project begun in Japan in 1995.",
    "sources": [
@@ -702,7 +945,18 @@
       "mitogen-activated protein kinase",
       "JNK",
       "p38",
-      "MAPK signaling"
+      "MAPK signaling",
+      "Ras-Raf-MEK-ERK",
+      "Ras/MAPK",
+      "ERK pathway",
+      "MAP kinase pathway",
+      "MEK/ERK",
+      "ERK/MAPK",
+      "JNK pathway",
+      "c-Jun N-terminal kinase",
+      "SAPK",
+      "p38 MAPK",
+      "p38 pathway"
      ]
     },
     {
@@ -772,12 +1026,19 @@
       "TGF",
       "SMAD",
       "BMP",
-      "TGF-beta/SMAD"
+      "TGF-beta/SMAD",
+      "bone morphogenetic protein"
      ]
     },
     {
      "answer": "Insulin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "insulin signaling",
+      "insulin signalling",
+      "insulin pathway",
+      "insulin receptor"
+     ]
     },
     {
      "answer": "Ras",
@@ -785,7 +1046,7 @@
     },
     {
      "answer": "Hippo",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "YAP",
       "YAP/TAZ",
@@ -830,7 +1091,10 @@
      "tier": "mid",
      "aliases": [
       "Ca2+",
-      "calcium signalling"
+      "calcium signalling",
+      "calcium signaling",
+      "calcium pathway",
+      "Ca2+ signaling"
      ]
     },
     {
@@ -923,7 +1187,12 @@
       "inositol",
       "IP3/DAG",
       "phosphatidylinositol signaling system",
-      "PIP2"
+      "PIP2",
+      "PLC",
+      "phospholipase C",
+      "PLC-gamma",
+      "PKC",
+      "protein kinase C"
      ]
     },
     {
@@ -1054,15 +1323,15 @@
     },
     {
      "answer": "Apelin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Relaxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "C-type lectin receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CLR",
       "dectin",
@@ -1071,7 +1340,7 @@
     },
     {
      "answer": "AGE-RAGE",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RAGE",
       "AGE"
@@ -1079,7 +1348,7 @@
     },
     {
      "answer": "Retrograde endocannabinoid signaling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "endocannabinoid",
       "cannabinoid",
@@ -1088,7 +1357,7 @@
     },
     {
      "answer": "IgSF CAM",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cell adhesion molecule",
       "immunoglobulin superfamily CAM"
@@ -1096,31 +1365,216 @@
     },
     {
      "answer": "Neuroactive ligand signaling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neuroactive ligand"
      ]
     },
     {
      "answer": "Helicobacter pylori epithelial signaling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "helicobacter pylori",
       "H. pylori"
      ]
+    },
+    {
+     "answer": "GPCR signaling",
+     "tier": "mid",
+     "aliases": [
+      "GPCR",
+      "G protein-coupled receptor",
+      "G protein signaling",
+      "G-protein coupled receptor signaling",
+      "GPCR pathway"
+     ]
+    },
+    {
+     "answer": "Receptor tyrosine kinase signaling",
+     "tier": "mid",
+     "aliases": [
+      "RTK",
+      "RTK signaling",
+      "receptor tyrosine kinase"
+     ]
+    },
+    {
+     "answer": "Apoptosis",
+     "tier": "mid",
+     "aliases": [
+      "apoptotic pathway",
+      "caspase cascade",
+      "cell death pathway",
+      "apoptosis signaling"
+     ]
+    },
+    {
+     "answer": "cGAS-STING",
+     "tier": "low",
+     "aliases": [
+      "STING",
+      "cGAS"
+     ]
+    },
+    {
+     "answer": "NFAT",
+     "tier": "low",
+     "aliases": [
+      "calcineurin-NFAT"
+     ]
+    },
+    {
+     "answer": "Unfolded protein response",
+     "tier": "low",
+     "aliases": [
+      "UPR",
+      "ER stress response"
+     ]
+    },
+    {
+     "answer": "Integrated stress response",
+     "tier": "low",
+     "aliases": [
+      "ISR"
+     ]
+    },
+    {
+     "answer": "Interferon",
+     "tier": "low",
+     "aliases": [
+      "interferon signaling",
+      "type I interferon"
+     ]
+    },
+    {
+     "answer": "Phototransduction",
+     "tier": "low",
+     "aliases": [
+      "vision signaling",
+      "phototransduction cascade"
+     ]
+    },
+    {
+     "answer": "Rho",
+     "tier": "low",
+     "aliases": [
+      "Rho pathway",
+      "RhoA",
+      "Rho GTPase signaling"
+     ]
+    },
+    {
+     "answer": "Death receptor",
+     "tier": "low",
+     "aliases": [
+      "Fas",
+      "Fas pathway",
+      "extrinsic apoptosis"
+     ]
+    },
+    {
+     "answer": "Quorum sensing",
+     "tier": "low",
+     "aliases": [
+      "bacterial quorum sensing"
+     ]
+    },
+    {
+     "answer": "FGF",
+     "tier": "low",
+     "aliases": [
+      "FGFR",
+      "fibroblast growth factor"
+     ]
+    },
+    {
+     "answer": "PDGF",
+     "tier": "low",
+     "aliases": [
+      "PDGFR"
+     ]
+    },
+    {
+     "answer": "IGF-1",
+     "tier": "low",
+     "aliases": [
+      "IGF",
+      "IGF1R",
+      "insulin-like growth factor"
+     ]
+    },
+    {
+     "answer": "DNA damage response",
+     "tier": "low",
+     "aliases": [
+      "ATM",
+      "ATR",
+      "DDR",
+      "DNA damage",
+      "ATM/ATR"
+     ]
+    },
+    {
+     "answer": "Dopamine",
+     "tier": "low",
+     "aliases": [
+      "dopaminergic"
+     ]
+    },
+    {
+     "answer": "Nodal",
+     "tier": "low",
+     "aliases": [
+      "activin"
+     ]
+    },
+    {
+     "answer": "Ephrin",
+     "tier": "low",
+     "aliases": [
+      "Eph",
+      "Eph/ephrin"
+     ]
+    },
+    {
+     "answer": "Two-component system",
+     "tier": "low",
+     "aliases": [
+      "two-component",
+      "bacterial two-component"
+     ]
+    },
+    {
+     "answer": "Glucocorticoid",
+     "tier": "low",
+     "aliases": [
+      "cortisol",
+      "glucocorticoid receptor"
+     ]
+    },
+    {
+     "answer": "Serotonin",
+     "tier": "low",
+     "aliases": [
+      "serotonergic"
+     ]
+    },
+    {
+     "answer": "Auxin",
+     "tier": "low",
+     "aliases": [
+      "plant hormone"
+     ]
     }
    ],
    "reject": [
-    "ISR",
-    "integrated stress response",
-    "cadherin",
-    "GPCR"
+    "cadherin"
    ]
   },
   {
    "id": "cell-signaling-04",
-   "text": "Name a way that a cell can switch off, or turn down, a signal it has received",
-   "difficulty": "easy",
+   "text": "Name a way that a cell turns down a signal",
+   "difficulty": "medium",
    "family": "signal-termination",
    "note": "Cholera toxin works by jamming an off switch: it modifies a G protein so that it can no longer cut its GTP, and cAMP keeps rising.",
    "sources": [
@@ -1147,7 +1601,9 @@
       "internalize the receptor",
       "receptor-mediated endocytosis",
       "receptor downregulation",
-      "downregulation"
+      "downregulation",
+      "downregulate receptors",
+      "fewer receptors"
      ]
     },
     {
@@ -1191,7 +1647,7 @@
     },
     {
      "answer": "Negative feedback",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "feedback inhibition",
       "feedback",
@@ -1204,7 +1660,8 @@
      "aliases": [
       "receptor desensitization",
       "adaptation",
-      "tachyphylaxis"
+      "tachyphylaxis",
+      "tolerance"
      ]
     },
     {
@@ -1237,7 +1694,10 @@
       "degrade the ligand",
       "acetylcholinesterase",
       "enzyme breaks down ligand",
-      "degrade neurotransmitter"
+      "degrade neurotransmitter",
+      "ligand removal",
+      "ligand clearance",
+      "ligand destruction"
      ]
     },
     {
@@ -1253,7 +1713,7 @@
     },
     {
      "answer": "Reuptake",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "transporter reuptake",
       "neurotransmitter reuptake",
@@ -1273,7 +1733,8 @@
       "calcium ATPase",
       "calcium efflux",
       "sequester calcium",
-      "PMCA"
+      "PMCA",
+      "calcium buffering"
      ]
     },
     {
@@ -1298,12 +1759,14 @@
       "pseudosubstrate",
       "competitive inhibition",
       "allosteric inhibition",
-      "block the receptor"
+      "block the receptor",
+      "kinase inhibitor",
+      "kinase inhibitors"
      ]
     },
     {
      "answer": "Decoy receptor",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "decoy",
       "decoy receptors",
@@ -1393,7 +1856,7 @@
     },
     {
      "answer": "Methylation of receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "receptor methylation",
       "methylation",
@@ -1402,7 +1865,7 @@
     },
     {
      "answer": "Alternative splicing",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "splicing",
       "dominant negative isoform",
@@ -1411,7 +1874,7 @@
     },
     {
      "answer": "Dimer dissociation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "monomerization",
       "complex disassembly"
@@ -1419,19 +1882,36 @@
     },
     {
      "answer": "Antagonist ligand",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "antagonist",
       "inverse agonist",
       "endogenous antagonist",
       "competing ligand"
      ]
+    },
+    {
+     "answer": "Proteolytic cleavage",
+     "tier": "low",
+     "aliases": [
+      "cleavage",
+      "protease",
+      "protease cleavage"
+     ]
+    },
+    {
+     "answer": "Ligand dilution",
+     "tier": "low",
+     "aliases": [
+      "dilution",
+      "diffusion away"
+     ]
     }
    ]
   },
   {
    "id": "cell-signaling-05",
-   "text": "Name a word in the full name behind MAPK, mTOR, PI3K, STAT, EGFR or NF-kB (little words like \"of\" count)",
+   "text": "Name a word in the full name behind MAPK, mTOR, PI3K, STAT, EGFR or NF-kB",
    "difficulty": "easy",
    "family": "acronym-words",
    "note": "NF-kB got its name from B cells, where it was found stuck to an enhancer of the gene for the antibody kappa light chain.",
@@ -1443,7 +1923,8 @@
      "answer": "Kinase",
      "tier": "well",
      "aliases": [
-      "kinases"
+      "kinases",
+      "3-kinase"
      ]
     },
     {
@@ -1455,7 +1936,10 @@
     },
     {
      "answer": "Receptor",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "receptors"
+     ]
     },
     {
      "answer": "Growth",
@@ -1467,7 +1951,11 @@
     },
     {
      "answer": "Mitogen",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "mitogen-activated",
+      "mitogens"
+     ]
     },
     {
      "answer": "Activated",
@@ -1482,25 +1970,29 @@
     },
     {
      "answer": "Nuclear",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "nuclear factor"
+     ]
     },
     {
      "answer": "Epidermal",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "epidermal growth factor"
+     ]
     },
     {
      "answer": "Rapamycin",
-     "tier": "mid",
-     "aliases": [
-      "sirolimus"
-     ]
+     "tier": "off"
     },
     {
      "answer": "Signal",
      "tier": "mid",
      "aliases": [
       "signaling",
-      "signals"
+      "signals",
+      "signal transducer"
      ]
     },
     {
@@ -1514,7 +2006,9 @@
      "answer": "Mammalian",
      "tier": "mid",
      "aliases": [
-      "mammal"
+      "mammal",
+      "mammalian target",
+      "mechanistic target"
      ]
     },
     {
@@ -1537,7 +2031,10 @@
     },
     {
      "answer": "Kappa",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "kappa B"
+     ]
     },
     {
      "answer": "Of",
@@ -1564,22 +2061,25 @@
     },
     {
      "answer": "Enhancer",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Light",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "light chain"
+     ]
     },
     {
      "answer": "Chain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chains"
      ]
     },
     {
      "answer": "B cells",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "B",
       "cells",
@@ -1589,10 +2089,14 @@
     },
     {
      "answer": "Three",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "3"
      ]
+    },
+    {
+     "answer": "Phosphatidyl",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1606,7 +2110,7 @@
   },
   {
    "id": "cell-signaling-06",
-   "text": "Name an effect that a rush of adrenaline has on the human body",
+   "text": "Name something a rush of adrenaline does to your body",
    "difficulty": "easy",
    "family": "adrenaline-effects",
    "note": "The same hormone can squeeze some blood vessels and relax others, because tissues carry different mixes of alpha and beta receptors.",
@@ -1635,12 +2139,14 @@
       "increase heart rate",
       "heart rate increases",
       "heart rate goes up",
-      "elevated heart rate"
+      "elevated heart rate",
+      "heart racing",
+      "heartbeat faster"
      ]
     },
     {
      "answer": "Dilated pupils",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "pupil dilation",
       "pupils dilate",
@@ -1683,7 +2189,9 @@
       "airways open",
       "bronchi dilate",
       "bronchial dilation",
-      "relaxes airways"
+      "relaxes airways",
+      "dilates airways",
+      "dilated airways"
      ]
     },
     {
@@ -1734,7 +2242,11 @@
       "faster reflexes",
       "faster reaction time",
       "reaction time",
-      "insomnia"
+      "insomnia",
+      "sharper senses",
+      "better vision",
+      "sharper vision",
+      "hypervigilance"
      ]
     },
     {
@@ -1783,7 +2295,11 @@
       "increased strength",
       "hysterical strength",
       "more energy",
-      "stronger muscles"
+      "stronger muscles",
+      "run faster",
+      "running faster",
+      "speed",
+      "superhuman strength"
      ]
     },
     {
@@ -1818,9 +2334,7 @@
       "nervousness",
       "panic",
       "jittery",
-      "excitement",
-      "restlessness",
-      "euphoria"
+      "restlessness"
      ]
     },
     {
@@ -1842,7 +2356,11 @@
       "cardiac output",
       "increased cardiac output",
       "inotropy",
-      "heart contraction"
+      "heart contraction",
+      "stronger heartbeat",
+      "heart pounding",
+      "heart pounds",
+      "heart palpitations"
      ]
     },
     {
@@ -1857,11 +2375,13 @@
     },
     {
      "answer": "Goosebumps",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "piloerection",
       "hair stands on end",
-      "hair standing up"
+      "hair standing up",
+      "goose bumps",
+      "goose pimples"
      ]
     },
     {
@@ -1949,14 +2469,14 @@
     },
     {
      "answer": "Glucagon release",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "glucagon"
      ]
     },
     {
      "answer": "Faster blood clotting",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clotting",
       "platelet activation",
@@ -1967,7 +2487,7 @@
     },
     {
      "answer": "Stronger memories",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "memory",
       "memory formation",
@@ -1977,7 +2497,7 @@
     },
     {
      "answer": "Lower blood potassium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "potassium",
       "hypokalemia"
@@ -1985,7 +2505,7 @@
     },
     {
      "answer": "Calmed mast cells",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mast cell stabilization",
       "less histamine",
@@ -1995,7 +2515,7 @@
     },
     {
      "answer": "Lactate release",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lactate",
       "lactic acid"
@@ -2003,7 +2523,7 @@
     },
     {
      "answer": "More white blood cells",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "leukocytosis",
       "white blood cells"
@@ -2011,7 +2531,7 @@
     },
     {
      "answer": "Uterine relaxation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "uterus relaxation",
       "relaxes the uterus"
@@ -2019,9 +2539,79 @@
     },
     {
      "answer": "Renin release",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "renin"
+     ]
+    },
+    {
+     "answer": "Fight-or-flight response",
+     "tier": "mid",
+     "aliases": [
+      "fight or flight",
+      "flight or fight",
+      "stress response",
+      "fight flight freeze"
+     ]
+    },
+    {
+     "answer": "Butterflies in the stomach",
+     "tier": "low",
+     "aliases": [
+      "butterflies",
+      "stomach butterflies",
+      "nervous stomach"
+     ]
+    },
+    {
+     "answer": "Excitement",
+     "tier": "low",
+     "aliases": [
+      "thrill",
+      "rush",
+      "euphoria",
+      "a high",
+      "exhilaration",
+      "feeling alive"
+     ]
+    },
+    {
+     "answer": "Time seems to slow down",
+     "tier": "low",
+     "aliases": [
+      "time slows down",
+      "slow motion",
+      "time dilation"
+     ]
+    },
+    {
+     "answer": "Flushed skin",
+     "tier": "low",
+     "aliases": [
+      "flushing",
+      "red face",
+      "blushing",
+      "flushed face",
+      "flushed"
+     ]
+    },
+    {
+     "answer": "Chest pain",
+     "tier": "low",
+     "aliases": [
+      "tight chest",
+      "chest tightness"
+     ]
+    },
+    {
+     "answer": "Crash afterward",
+     "tier": "low",
+     "aliases": [
+      "crash",
+      "fatigue",
+      "exhaustion",
+      "tiredness",
+      "adrenaline crash"
      ]
     }
    ],
@@ -2037,8 +2627,8 @@
   },
   {
    "id": "cell-signaling-07",
-   "text": "Name a human small GTPase (any member of the RAS superfamily counts)",
-   "difficulty": "easy",
+   "text": "Name a small GTPase",
+   "difficulty": "medium",
    "family": "small-gtpases",
    "note": "RAS is short for rat sarcoma, after tumor viruses passed through rats; RHO just means \"Ras homolog\".",
    "sources": [
@@ -2055,7 +2645,8 @@
       "GTPase HRas",
       "Transforming protein p21",
       "c-H-ras",
-      "p21ras"
+      "p21ras",
+      "Ras GTPase"
      ]
     },
     {
@@ -2098,7 +2689,9 @@
       "ARHA",
       "RHO12",
       "Transforming protein RhoA",
-      "Rho cDNA clone 12"
+      "Rho cDNA clone 12",
+      "Rho GTPase",
+      "Rho GTPases"
      ]
     },
     {
@@ -2211,7 +2804,7 @@
     },
     {
      "answer": "RHEB",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "GTP-binding protein Rheb",
       "Ras homolog enriched in brain"
@@ -3400,14 +3993,14 @@
     },
     {
      "answer": "RAB44",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ras-related protein Rab-44"
      ]
     },
     {
      "answer": "RASEF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rab45",
       "Ras and EF-hand domain-containing protein",
@@ -3416,7 +4009,7 @@
     },
     {
      "answer": "RHEBL1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rheb2",
       "GTPase RhebL1",
@@ -3427,11 +4020,11 @@
     },
     {
      "answer": "RERG",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "RASD2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rhes",
       "TEM2",
@@ -3442,7 +4035,7 @@
     },
     {
      "answer": "CPLANE2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RSG1",
       "REM2- and Rab-like small GTPase 1"
@@ -3450,7 +4043,7 @@
     },
     {
      "answer": "IFT27",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RABL4",
       "RAYL",
@@ -3460,7 +4053,7 @@
     },
     {
      "answer": "RHOF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rif",
       "ARHF",
@@ -3471,7 +4064,7 @@
     },
     {
      "answer": "NKIRAS2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kappaB-Ras2",
       "KBRAS2",
@@ -3481,7 +4074,7 @@
     },
     {
      "answer": "RASD1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dexras1",
       "AGS1",
@@ -3490,7 +4083,7 @@
     },
     {
      "answer": "DIRAS3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ARHI",
       "NOEY2",
@@ -3500,7 +4093,7 @@
     },
     {
      "answer": "ERAS",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HRAS2",
       "HRASP",
@@ -3510,7 +4103,7 @@
     },
     {
      "answer": "IFT22",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RABL5",
       "Rab-like protein 5"
@@ -3518,7 +4111,7 @@
     },
     {
      "answer": "NKIRAS1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kappaB-Ras1",
       "KBRAS1",
@@ -3528,7 +4121,7 @@
     },
     {
      "answer": "ARL15",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ARFRP2",
       "ADP-ribosylation factor-like protein 15",
@@ -3547,8 +4140,8 @@
   },
   {
    "id": "cell-signaling-08",
-   "text": "Name a human protein in the signal chain from EGFR to ERK (adaptors, scaffolds and brakes count)",
-   "difficulty": "easy",
+   "text": "Name a protein in the pathway from EGFR to ERK",
+   "difficulty": "medium",
    "family": "ras-erk-pathway",
    "note": "ERK can phosphorylate hundreds of different proteins, yet MEK1 and MEK2 have almost no known targets besides ERK itself.",
    "sources": [
@@ -3615,7 +4208,7 @@
     },
     {
      "answer": "SOS",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "SOS1",
       "son of sevenless",
@@ -3894,11 +4487,11 @@
     },
     {
      "answer": "MRAS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PP1C (PPP1CB)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PP1",
       "PPP1CB",
@@ -3908,11 +4501,11 @@
     },
     {
      "answer": "LZTR1",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MP1 (LAMTOR3)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MP1",
       "LAMTOR3",
@@ -3921,7 +4514,7 @@
     },
     {
      "answer": "MIG6 (ERRFI1)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MIG6",
       "ERRFI1",
@@ -3930,7 +4523,7 @@
     },
     {
      "answer": "CNK1 (CNKSR1)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CNK1",
       "CNKSR1",
@@ -3939,26 +4532,26 @@
     },
     {
      "answer": "LRIG1",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "RASAL2",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PEA15",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Erbin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ERBB2IP"
      ]
     },
     {
      "answer": "BRAP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IMP"
      ]
@@ -3974,7 +4567,7 @@
   },
   {
    "id": "cell-signaling-09",
-   "text": "Name a signaling protein or pathway whose name was first given to a fruit fly gene",
+   "text": "Name a signaling protein whose name came from a fruit fly gene",
    "difficulty": "medium",
    "family": "fly-names",
    "note": "Son of sevenless acts after sevenless, a gene whose mutant flies are missing photoreceptor cell number 7 in every facet of the eye.",
@@ -4334,7 +4927,7 @@
     },
     {
      "answer": "Van Gogh",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "VANGL2",
       "Vang",
@@ -4641,21 +5234,18 @@
     },
     {
      "answer": "Trunk",
-     "tier": "low",
-     "aliases": [
-      "Trk"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Glass bottom boat",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gbb"
      ]
     },
     {
      "answer": "Pygopus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PYGO2",
       "Pygo"
@@ -4663,77 +5253,77 @@
     },
     {
      "answer": "Legless",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lgs"
      ]
     },
     {
      "answer": "Pangolin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pan"
      ]
     },
     {
      "answer": "Breathless",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Btl"
      ]
     },
     {
      "answer": "Branchless",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bnl"
      ]
     },
     {
      "answer": "Heartless",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Htl"
      ]
     },
     {
      "answer": "Gurken",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Grk"
      ]
     },
     {
      "answer": "Medea",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Med"
      ]
     },
     {
      "answer": "Punt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Put"
      ]
     },
     {
      "answer": "Screw",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Scw"
      ]
     },
     {
      "answer": "Short gastrulation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sog"
      ]
     },
     {
      "answer": "Twisted gastrulation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TWSG1",
       "Tsg"
@@ -4741,32 +5331,32 @@
     },
     {
      "answer": "Crossveinless",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Schnurri",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Shn"
      ]
     },
     {
      "answer": "Brinker",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Brk"
      ]
     },
     {
      "answer": "Domeless",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dome"
      ]
     },
     {
      "answer": "Unpaired",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Upd",
       "outstretched"
@@ -4774,14 +5364,14 @@
     },
     {
      "answer": "Rolled",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rl"
      ]
     },
     {
      "answer": "Pole hole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Phl",
       "Draf"
@@ -4789,14 +5379,14 @@
     },
     {
      "answer": "Pointed",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pnt"
      ]
     },
     {
      "answer": "Anterior open",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Yan",
       "Aop"
@@ -4804,58 +5394,117 @@
     },
     {
      "answer": "Downstream of receptor kinase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Drk"
      ]
     },
     {
      "answer": "Daughter of sevenless",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dos"
      ]
     },
     {
      "answer": "Derailed",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Drl"
      ]
     },
     {
      "answer": "Frazzled",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Fra"
      ]
     },
     {
      "answer": "Commissureless",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Comm"
      ]
     },
     {
      "answer": "Eiger",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Egr"
      ]
     },
     {
      "answer": "Wengen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Wgn"
      ]
     },
     {
      "answer": "Grindelwald",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Grnd"
+     ]
+    },
+    {
+     "answer": "TRP channel",
+     "tier": "low",
+     "aliases": [
+      "TRP",
+      "transient receptor potential",
+      "TRPV1"
+     ]
+    },
+    {
+     "answer": "Snail",
+     "tier": "low",
+     "aliases": [
+      "SNAI1"
+     ]
+    },
+    {
+     "answer": "Twist",
+     "tier": "low",
+     "aliases": [
+      "TWIST1"
+     ]
+    },
+    {
+     "answer": "Reaper",
+     "tier": "low"
+    },
+    {
+     "answer": "Ether-a-go-go",
+     "tier": "low",
+     "aliases": [
+      "hERG",
+      "EAG",
+      "human ether-a-go-go"
+     ]
+    },
+    {
+     "answer": "Nemo",
+     "tier": "low",
+     "aliases": [
+      "Nemo-like kinase",
+      "NLK"
+     ]
+    },
+    {
+     "answer": "Disabled",
+     "tier": "low",
+     "aliases": [
+      "DAB1",
+      "Dab"
+     ]
+    },
+    {
+     "answer": "Dreadlocks",
+     "tier": "low",
+     "aliases": [
+      "Dock"
      ]
     }
    ],
@@ -4870,7 +5519,7 @@
   },
   {
    "id": "cell-signaling-10",
-   "text": "Name a protein whose nickname is the letter p plus a number, usually its apparent mass in kilodaltons",
+   "text": "Name a protein called p plus a number, like p53",
    "difficulty": "medium",
    "family": "p-number-proteins",
    "note": "p53 is an overestimate: the human protein weighs only about 44 kilodaltons but runs slowly on SDS gels because of its many prolines.",
@@ -5167,7 +5816,7 @@
     },
     {
      "answer": "p40",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p40phox",
       "IL-12 p40",
@@ -5176,7 +5825,7 @@
     },
     {
      "answer": "p47",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p47phox",
       "NCF1"
@@ -5184,14 +5833,14 @@
     },
     {
      "answer": "p54",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p54 JNK"
      ]
     },
     {
      "answer": "p46",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p46Shc",
       "p46 JNK"
@@ -5230,7 +5879,7 @@
     },
     {
      "answer": "p55",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p55 gamma",
       "p55 TNF receptor"
@@ -5238,27 +5887,27 @@
     },
     {
      "answer": "p58",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p48",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p32",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p17",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p20",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p22",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p22phox",
       "CYBA"
@@ -5266,7 +5915,7 @@
     },
     {
      "answer": "p10",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p11 (S100A10)",
@@ -5278,65 +5927,65 @@
     },
     {
      "answer": "p12",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p13",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p33",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p34",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p34Cdc2"
      ]
     },
     {
      "answer": "p36",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p39",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "CDK5R2"
      ]
     },
     {
      "answer": "p41",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p43",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p45",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p49",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p51",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p61",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p64",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p67",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p67phox",
       "NCF2"
@@ -5344,11 +5993,11 @@
     },
     {
      "answer": "p68",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "p72",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "p72Syk"
      ]
@@ -5622,7 +6271,7 @@
     },
     {
      "answer": "p84 (PI3K-gamma subunit)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p84",
       "PIK3R6",
@@ -5631,7 +6280,7 @@
     },
     {
      "answer": "p101 (PI3K-gamma subunit)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p101",
       "PIK3R5"
@@ -5639,7 +6288,7 @@
     },
     {
      "answer": "p115 (RhoGEF)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p115",
       "ARHGEF1"
@@ -5647,7 +6296,7 @@
     },
     {
      "answer": "p150 (Glued)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p150",
       "dynactin p150",
@@ -5656,7 +6305,7 @@
     },
     {
      "answer": "p190 (RhoGAP)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p190",
       "ARHGAP35",
@@ -5665,7 +6314,7 @@
     },
     {
      "answer": "p400 (EP400)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p400",
       "EP400"
@@ -5673,7 +6322,7 @@
     },
     {
      "answer": "p600 (UBR4)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p600",
       "UBR4"
@@ -5681,16 +6330,32 @@
     },
     {
      "answer": "p619 (HERC1)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "p619",
       "HERC1",
       "p532"
      ]
+    },
+    {
+     "answer": "P450 (cytochrome P450)",
+     "tier": "off",
+     "aliases": [
+      "p450",
+      "cytochrome P450",
+      "CYP450",
+      "CYP"
+     ]
+    },
+    {
+     "answer": "p8",
+     "tier": "low",
+     "aliases": [
+      "NUPR1"
+     ]
     }
    ],
    "reject": [
-    "p450",
     "P2X",
     "cyclin D1"
    ]
@@ -7408,8 +8073,8 @@
   },
   {
    "id": "cell-signaling-16",
-   "text": "Name a plant hormone: a class, or a specific natural compound that plants use as a growth or defense signal",
-   "difficulty": "medium",
+   "text": "Name a plant hormone",
+   "difficulty": "easy",
    "family": "plant-hormones",
    "note": "Gibberellins were found through \"foolish seedling\" disease, in which a rice fungus makes the hormone and the plants grow until they topple.",
    "sources": [
@@ -7440,7 +8105,10 @@
       "GA",
       "gibberellic acid",
       "GA3",
-      "gibberellin A1"
+      "gibberellin A1",
+      "giberellin",
+      "giberelin",
+      "giberellins"
      ]
     },
     {
@@ -7478,7 +8146,7 @@
     },
     {
      "answer": "Salicylic acid",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "SA",
       "salicylate"
@@ -7598,7 +8266,7 @@
     },
     {
      "answer": "Peptide hormones (such as CLE peptides)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "peptide hormone",
       "CLE25",
@@ -7606,55 +8274,70 @@
       "CLAVATA3",
       "CLV3",
       "CLE peptide",
-      "peptide"
+      "peptide",
+      "peptide hormones",
+      "CLE peptides"
      ]
     },
     {
      "answer": "Phytosulfokine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PSK"
      ]
     },
     {
      "answer": "RALF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rapid alkalinization factor"
      ]
     },
     {
      "answer": "Triacontanol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phenylacetic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PAA"
      ]
     },
     {
      "answer": "Melatonin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phytomelatonin"
      ]
     },
     {
      "answer": "Hydrogen peroxide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2O2"
+     ]
+    },
+    {
+     "answer": "Kinetin",
+     "tier": "low",
+     "aliases": [
+      "6-furfurylaminopurine"
+     ]
+    },
+    {
+     "answer": "Karrikin",
+     "tier": "low",
+     "aliases": [
+      "karrikins",
+      "smoke-derived butenolide"
      ]
     }
    ],
    "reject": [
     "adenine",
-    "giberellin A",
     "aspirin",
     "2,4-D",
-    "kinetin",
     "cytokine",
     "cytokines",
     "methylene",
@@ -8408,7 +9091,7 @@
   },
   {
    "id": "cell-signaling-19",
-   "text": "Name a transcription factor or coactivator that moves into the nucleus when the right signal arrives",
+   "text": "Name a transcription factor that moves into the nucleus when a signal arrives",
    "difficulty": "medium",
    "family": "latent-transcription-factors",
    "note": "NFAT is held in the cytoplasm by phosphates; cyclosporin and FK506 calm T cells by blocking the phosphatase that strips them off.",
@@ -8527,10 +9210,11 @@
     },
     {
      "answer": "Androgen receptor",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "AR",
-      "NR3C4"
+      "NR3C4",
+      "testosterone receptor"
      ]
     },
     {
@@ -8716,7 +9400,7 @@
     },
     {
      "answer": "ChREBP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MLXIPL",
       "carbohydrate response element-binding protein"
@@ -8724,7 +9408,7 @@
     },
     {
      "answer": "CREB3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Luman",
       "CREB3L1",
@@ -8735,7 +9419,7 @@
     },
     {
      "answer": "CAR (constitutive androstane receptor)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "constitutive androstane receptor",
       "NR1I3",
@@ -8744,14 +9428,14 @@
     },
     {
      "answer": "Tubby",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TUB"
      ]
     },
     {
      "answer": "NRF1 (NFE2L1)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NFE2L1",
       "NRF1",
@@ -8760,25 +9444,52 @@
     },
     {
      "answer": "NPR1 (plant immune coactivator)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NPR1"
      ]
     },
     {
      "answer": "BZR1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BES1"
      ]
     },
     {
      "answer": "Pho4",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Crz1",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Estrogen receptor",
+     "tier": "mid",
+     "aliases": [
+      "ER",
+      "ER alpha",
+      "ERa",
+      "estrogen receptor alpha",
+      "ESR1",
+      "estrogen receptor beta"
+     ]
+    },
+    {
+     "answer": "Progesterone receptor",
+     "tier": "low",
+     "aliases": [
+      "PR",
+      "PGR"
+     ]
+    },
+    {
+     "answer": "p53",
+     "tier": "low",
+     "aliases": [
+      "TP53"
+     ]
     }
    ],
    "reject": [
@@ -8787,9 +9498,7 @@
     "MYC",
     "FOS",
     "JUN",
-    "p53",
-    "CTCF",
-    "estrogen receptor"
+    "CTCF"
    ]
   },
   {

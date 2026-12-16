@@ -3,14 +3,15 @@
  "prompts": [
   {
    "id": "natural-products-01",
-   "text": "Name an alkaloid that is found in nature",
+   "text": "Name an alkaloid",
    "difficulty": "easy",
    "family": "alkaloids",
-   "note": "Morphine, reported by Friedrich Serturner in the early 1800s, is generally called the first alkaloid ever isolated.",
+   "note": "Piperine, the bite in black pepper, was isolated in 1819 by Hans Christian Ørsted, better known for discovering electromagnetism.",
    "sources": [
     "Category:Alkaloids (and first-level subcategories), https://en.wikipedia.org/wiki/Category:Alkaloids",
     "Alkaloid, https://en.wikipedia.org/wiki/Alkaloid",
-    "General knowledge: alkaloid chapters of natural products chemistry and pharmacognosy courses"
+    "General knowledge: alkaloid chapters of natural products chemistry and pharmacognosy courses",
+    "Piperine, https://en.wikipedia.org/wiki/Piperine"
    ],
    "answers": [
     {
@@ -155,8 +156,11 @@
      "tier": "mid"
     },
     {
-     "answer": "Piperine",
-     "tier": "mid"
+     "answer": "Piperine (in black pepper)",
+     "tier": "off",
+     "aliases": [
+      "Piperine"
+     ]
     },
     {
      "answer": "Capsaicin",
@@ -202,19 +206,19 @@
     },
     {
      "answer": "Harmaline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Harmalol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Emetine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Noscapine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "narcotine"
      ]
@@ -225,7 +229,7 @@
     },
     {
      "answer": "Cathinone",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Mitragynine",
@@ -233,34 +237,34 @@
     },
     {
      "answer": "Arecoline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cytisine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Lobeline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Sanguinarine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Huperzine A",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "huperzine"
      ]
     },
     {
      "answer": "Ajmaline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Ajmalicine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "raubasine"
      ]
@@ -271,11 +275,11 @@
     },
     {
      "answer": "Cinchonine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cinchonidine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Batrachotoxin",
@@ -287,7 +291,7 @@
     },
     {
      "answer": "Bufotenin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "bufotenine",
       "5-HO-DMT"
@@ -325,30 +329,30 @@
     },
     {
      "answer": "Swainsonine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Castanospermine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Tomatine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "alpha-tomatine"
      ]
     },
     {
      "answer": "Vindoline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Catharanthine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Ergometrine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ergonovine",
       "ergobasine"
@@ -356,50 +360,50 @@
     },
     {
      "answer": "Gramine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Hordenine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Trigonelline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Anabasine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cathine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "norpseudoephedrine"
      ]
     },
     {
      "answer": "Tropine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Sparteine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Lupinine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Vincamine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cephalotaxine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Homoharringtonine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "omacetaxine",
       "omacetaxine mepesuccinate",
@@ -408,87 +412,87 @@
     },
     {
      "answer": "Harringtonine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Ellipticine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Lycorine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Senecionine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Monocrotaline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Retrorsine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Palmatine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Jatrorrhizine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Coptisine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Bicuculline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Hydrastine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Tetrandrine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Chelerythrine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Evodiamine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Rutaecarpine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Tryptanthrin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "7-Hydroxymitragynine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Arecaidine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Guvacine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Serpentine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Trabectedin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ecteinascidin 743",
       "ET-743",
@@ -497,7 +501,7 @@
     },
     {
      "answer": "Manzamine A",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "manzamine",
       "manzamines"
@@ -505,14 +509,14 @@
     },
     {
      "answer": "Histrionicotoxin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "HTX"
      ]
     },
     {
      "answer": "Pumiliotoxin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "pumiliotoxin C",
       "pumiliotoxins",
@@ -2056,99 +2060,125 @@
     },
     {
      "answer": "Lappaconitine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tabernamontanine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ervatamine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Gelsenicine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ajmalidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Humantenine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pseudoconhydrine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Adenocarpine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ammodendrine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Epilupinine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Carnegine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Gigantine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Peyophorine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lemaireocereine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Samandaridine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Citrinadin A",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "citrinadin"
      ]
     },
     {
      "answer": "Peduncularine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Aristoteline",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Elaeocarpine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Isoharringtonine",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Heroin",
+     "tier": "mid",
+     "aliases": [
+      "diacetylmorphine",
+      "diamorphine"
+     ]
+    },
+    {
+     "answer": "LSD",
+     "tier": "mid",
+     "aliases": [
+      "lysergic acid diethylamide"
+     ]
+    },
+    {
+     "answer": "Oxycodone",
+     "tier": "low",
+     "aliases": [
+      "oxycontin"
+     ]
+    },
+    {
+     "answer": "Taxol",
+     "tier": "low",
+     "aliases": [
+      "paclitaxel"
+     ]
     }
    ],
    "reject": [
-    "heroin",
-    "LSD",
-    "oxycodone",
     "naloxone",
     "digoxin"
    ]
   },
   {
    "id": "natural-products-02",
-   "text": "Name a plant that gave medicine a drug, or a natural compound that a drug was modeled on",
+   "text": "Name a plant that gave us a medicine",
    "difficulty": "easy",
    "family": "medicinal-plants",
    "note": "Metformin traces back to goat's rue, a plant that makes the blood-sugar-lowering guanidine galegine.",
@@ -2346,7 +2376,7 @@
     },
     {
      "answer": "Chili pepper",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "chili",
       "chilli",
@@ -3018,7 +3048,7 @@
     },
     {
      "answer": "Valerian",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "valeriana officinalis",
       "valeriana"
@@ -3026,14 +3056,14 @@
     },
     {
      "answer": "Barley",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hordeum vulgare"
      ]
     },
     {
      "answer": "Wormseed",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "artemisia cina",
       "levant wormseed",
@@ -3043,7 +3073,7 @@
     },
     {
      "answer": "Chaulmoogra",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chaulmoogra tree",
       "hydnocarpus",
@@ -3052,7 +3082,7 @@
     },
     {
      "answer": "Ouabaio tree",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "acokanthera",
       "ouabain tree",
@@ -3062,7 +3092,7 @@
     },
     {
      "answer": "Blushwood tree",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "blushwood",
       "fontainea picrosperma",
@@ -3071,14 +3101,14 @@
     },
     {
      "answer": "Pomegranate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "punica granatum"
      ]
     },
     {
      "answer": "Agave",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sisal",
       "agave sisalana"
@@ -3086,7 +3116,7 @@
     },
     {
      "answer": "Yellow oleander",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thevetia peruviana",
       "cascabela thevetia",
@@ -3095,7 +3125,7 @@
     },
     {
      "answer": "Oleander",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nerium oleander",
       "nerium"
@@ -3103,23 +3133,243 @@
     },
     {
      "answer": "Babchi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "psoralea corylifolia",
       "psoralea"
+     ]
+    },
+    {
+     "answer": "Ginger",
+     "tier": "high",
+     "aliases": [
+      "ginger root"
+     ]
+    },
+    {
+     "answer": "Garlic",
+     "tier": "mid"
+    },
+    {
+     "answer": "Turmeric",
+     "tier": "mid",
+     "aliases": [
+      "curcuma"
+     ]
+    },
+    {
+     "answer": "Echinacea",
+     "tier": "mid",
+     "aliases": [
+      "coneflower",
+      "purple coneflower"
+     ]
+    },
+    {
+     "answer": "Chamomile",
+     "tier": "mid",
+     "aliases": [
+      "camomile"
+     ]
+    },
+    {
+     "answer": "Ginseng",
+     "tier": "mid",
+     "aliases": [
+      "panax"
+     ]
+    },
+    {
+     "answer": "Lavender",
+     "tier": "low"
+    },
+    {
+     "answer": "Neem",
+     "tier": "low",
+     "aliases": [
+      "Azadirachta indica"
+     ]
+    },
+    {
+     "answer": "Tea tree",
+     "tier": "low",
+     "aliases": [
+      "melaleuca",
+      "tea tree oil"
+     ]
+    },
+    {
+     "answer": "Mistletoe",
+     "tier": "low"
+    },
+    {
+     "answer": "Elderberry",
+     "tier": "low",
+     "aliases": [
+      "elder"
+     ]
+    },
+    {
+     "answer": "Saw palmetto",
+     "tier": "low"
+    },
+    {
+     "answer": "Arnica",
+     "tier": "low"
+    },
+    {
+     "answer": "Kava",
+     "tier": "low"
+    },
+    {
+     "answer": "Cranberry",
+     "tier": "low"
+    },
+    {
+     "answer": "Calendula",
+     "tier": "low",
+     "aliases": [
+      "marigold"
+     ]
+    },
+    {
+     "answer": "Marshmallow plant",
+     "tier": "low",
+     "aliases": [
+      "marshmallow",
+      "marsh mallow",
+      "althaea officinalis"
+     ]
+    },
+    {
+     "answer": "Dandelion",
+     "tier": "low",
+     "aliases": [
+      "taraxacum"
+     ]
+    },
+    {
+     "answer": "Black cohosh",
+     "tier": "low"
+    },
+    {
+     "answer": "Feverfew",
+     "tier": "low"
+    },
+    {
+     "answer": "Evening primrose",
+     "tier": "low"
+    },
+    {
+     "answer": "Wild cherry",
+     "tier": "low",
+     "aliases": [
+      "cherry",
+      "cherry bark",
+      "wild cherry bark"
+     ]
+    },
+    {
+     "answer": "Hops",
+     "tier": "low",
+     "aliases": [
+      "hop"
+     ]
+    },
+    {
+     "answer": "Passionflower",
+     "tier": "low"
+    },
+    {
+     "answer": "Hawthorn",
+     "tier": "low"
+    },
+    {
+     "answer": "Stinging nettle",
+     "tier": "low",
+     "aliases": [
+      "nettle"
+     ]
+    },
+    {
+     "answer": "Lemon balm",
+     "tier": "low"
+    },
+    {
+     "answer": "Cinnamon",
+     "tier": "low",
+     "aliases": [
+      "cinnamon tree"
+     ]
+    },
+    {
+     "answer": "Sage",
+     "tier": "low"
+    },
+    {
+     "answer": "Rosemary",
+     "tier": "low"
+    },
+    {
+     "answer": "Oregano",
+     "tier": "low"
+    },
+    {
+     "answer": "Holy basil",
+     "tier": "low",
+     "aliases": [
+      "basil",
+      "tulsi"
+     ]
+    },
+    {
+     "answer": "Ashwagandha",
+     "tier": "low"
+    },
+    {
+     "answer": "Sassafras",
+     "tier": "low"
+    },
+    {
+     "answer": "Olive",
+     "tier": "low",
+     "aliases": [
+      "olive tree"
+     ]
+    },
+    {
+     "answer": "Flax",
+     "tier": "low",
+     "aliases": [
+      "flaxseed"
+     ]
+    },
+    {
+     "answer": "Grape",
+     "tier": "low",
+     "aliases": [
+      "grapevine"
+     ]
+    },
+    {
+     "answer": "Elm",
+     "tier": "low",
+     "aliases": [
+      "slippery elm"
      ]
     }
    ]
   },
   {
    "id": "natural-products-03",
-   "text": "Name a natural product whose name comes from the plant, animal or microbe it was found in",
-   "difficulty": "easy",
+   "text": "Name a molecule named after the plant, animal or microbe it came from",
+   "difficulty": "medium",
    "family": "natural-product-names",
-   "note": "Camptothecin, colchicine and quercetin all carry plant genus names: Camptotheca, Colchicum and Quercus, the oak.",
+   "note": "Formic acid takes its name from formica, Latin for ant: in 1671 the naturalist John Ray made it by distilling a great many dead ants.",
    "sources": [
     "General knowledge: compound and genus names as given in natural products and pharmacognosy courses",
-    "Alkaloid (naming section), https://en.wikipedia.org/wiki/Alkaloid"
+    "Alkaloid (naming section), https://en.wikipedia.org/wiki/Alkaloid",
+    "Formic acid, https://en.wikipedia.org/wiki/Formic_acid"
    ],
    "answers": [
     {
@@ -3287,7 +3537,7 @@
     },
     {
      "answer": "Theanine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "L-theanine"
      ]
@@ -3302,7 +3552,7 @@
     },
     {
      "answer": "Catechin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Amanitin",
@@ -3318,7 +3568,7 @@
     },
     {
      "answer": "Aristolochic acid",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Melittin",
@@ -3326,7 +3576,7 @@
     },
     {
      "answer": "Bungarotoxin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "alpha-bungarotoxin"
      ]
@@ -3349,27 +3599,27 @@
     },
     {
      "answer": "Thapsigargin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Phorbol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Diosgenin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Sanguinarine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Fumaric acid",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Salinosporamide A",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "salinosporamide"
      ]
@@ -3388,11 +3638,11 @@
     },
     {
      "answer": "Harmine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Harmaline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Yohimbine",
@@ -3404,15 +3654,15 @@
     },
     {
      "answer": "Reserpine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Podophyllotoxin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Genistein",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Eugenol",
@@ -3420,11 +3670,11 @@
     },
     {
      "answer": "Myristicin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Myristic acid",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Geraniol",
@@ -3436,7 +3686,7 @@
     },
     {
      "answer": "Cinnamic acid",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Citral",
@@ -3460,7 +3710,7 @@
     },
     {
      "answer": "Carvone",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Gingerol",
@@ -3501,26 +3751,26 @@
     },
     {
      "answer": "Hyoscyamine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Physostigmine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Pilocarpine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Galantamine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "galanthamine"
      ]
     },
     {
      "answer": "Cinchonine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Ergotamine",
@@ -3543,7 +3793,7 @@
     },
     {
      "answer": "Griseofulvin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Streptomycin",
@@ -3551,15 +3801,18 @@
     },
     {
      "answer": "Saxitoxin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Tetrodotoxin",
-     "tier": "mid"
+     "tier": "low",
+     "aliases": [
+      "TTX"
+     ]
     },
     {
      "answer": "Batrachotoxin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Conotoxin",
@@ -3574,19 +3827,19 @@
     },
     {
      "answer": "Formic acid",
-     "tier": "mid"
+     "tier": "off"
     },
     {
      "answer": "Muscone",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cantharidin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Gibberellin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "gibberellic acid",
       "gibberellins"
@@ -3598,7 +3851,7 @@
     },
     {
      "answer": "Shikimic acid",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cannabinol",
@@ -3609,18 +3862,18 @@
     },
     {
      "answer": "Cannabigerol",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "CBG"
      ]
     },
     {
      "answer": "Allicin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Forskolin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Psilocin",
@@ -3628,11 +3881,11 @@
     },
     {
      "answer": "Muscimol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Anethole",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Camphor",
@@ -3644,15 +3897,15 @@
     },
     {
      "answer": "Aloin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Aloe-emodin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Glycyrrhizin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "glycyrrhizic acid"
      ]
@@ -3663,15 +3916,15 @@
     },
     {
      "answer": "Bufotoxin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Vanillic acid",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Ginkgolide",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ginkgolides",
       "ginkgolide B"
@@ -3679,64 +3932,64 @@
     },
     {
      "answer": "Ginsenoside",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ginsenosides"
      ]
     },
     {
      "answer": "Bryostatin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Halichondrin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "halichondrin B"
      ]
     },
     {
      "answer": "Okadaic acid",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Palytoxin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Latrunculin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Dolastatin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "dolastatin 10"
      ]
     },
     {
      "answer": "Discodermolide",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Fumagillin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Gliotoxin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Prodigiosin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Violacein",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Pyocyanin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "pyocyanine"
      ]
@@ -4760,146 +5013,304 @@
     },
     {
      "answer": "Nupharidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Deoxynupharidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Peganine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cephalotaxine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ryanodine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Coptisine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Jatrorrhizine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cryptolepine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dendrobine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Securinine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tylophorine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Stachydrine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hordenine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ricinoleic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ricinine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Arachidic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Erucic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lauric acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Palmitic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Linoleic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Paxilline",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Roquefortine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Brefeldin A",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "brefeldin"
      ]
     },
     {
      "answer": "Sporidesmin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Agelasine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Axinellamine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Plakortin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Theonellamide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lyngbyatoxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nodularin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Microcystin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Anabaenopeptin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Xenorhabdin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Spongothymidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Spongouridine",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Aspirin",
+     "tier": "low",
+     "aliases": [
+      "acetylsalicylic acid"
+     ]
+    },
+    {
+     "answer": "Aspergillic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Bromelain",
+     "tier": "low"
+    },
+    {
+     "answer": "Salmine",
+     "tier": "low",
+     "aliases": [
+      "salmon protamine"
+     ]
+    },
+    {
+     "answer": "Streptavidin",
+     "tier": "low"
+    },
+    {
+     "answer": "Taq polymerase",
+     "tier": "low",
+     "aliases": [
+      "taq"
+     ]
+    },
+    {
+     "answer": "EcoRI",
+     "tier": "low",
+     "aliases": [
+      "Eco RI"
+     ]
+    },
+    {
+     "answer": "HindIII",
+     "tier": "low"
+    },
+    {
+     "answer": "BamHI",
+     "tier": "low"
+    },
+    {
+     "answer": "Concanavalin A",
+     "tier": "low",
+     "aliases": [
+      "con A",
+      "concanavalin"
+     ]
+    },
+    {
+     "answer": "Carrageenan",
+     "tier": "low"
+    },
+    {
+     "answer": "Subtilisin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cobratoxin",
+     "tier": "low",
+     "aliases": [
+      "cobrotoxin"
+     ]
+    },
+    {
+     "answer": "Tetanus toxin",
+     "tier": "low",
+     "aliases": [
+      "tetanospasmin"
+     ]
+    },
+    {
+     "answer": "Pertussis toxin",
+     "tier": "low"
+    },
+    {
+     "answer": "Diphtheria toxin",
+     "tier": "low"
+    },
+    {
+     "answer": "Rhamnose",
+     "tier": "low"
+    },
+    {
+     "answer": "Fucose",
+     "tier": "low"
+    },
+    {
+     "answer": "Inulin",
+     "tier": "low"
+    },
+    {
+     "answer": "Sorbitol",
+     "tier": "low"
+    },
+    {
+     "answer": "Sorbic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Sorbose",
+     "tier": "low"
+    },
+    {
+     "answer": "Aconitic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Angelic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Crotonic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Cumene",
+     "tier": "low"
+    },
+    {
+     "answer": "Cymene",
+     "tier": "low"
+    },
+    {
+     "answer": "Anisole",
+     "tier": "low"
+    },
+    {
+     "answer": "Anisaldehyde",
+     "tier": "low"
+    },
+    {
+     "answer": "Anisic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Aniline",
+     "tier": "low"
+    },
+    {
+     "answer": "Styrene",
+     "tier": "low"
+    },
+    {
+     "answer": "Zein",
+     "tier": "low"
+    },
+    {
+     "answer": "Coniferyl alcohol",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -4915,8 +5326,8 @@
   },
   {
    "id": "natural-products-04",
-   "text": "Name a chemical class or family of natural products (a group of compounds, not a single one)",
-   "difficulty": "easy",
+   "text": "Name a class of natural products",
+   "difficulty": "medium",
    "family": "natural-product-classes",
    "note": "Terpenoids are usually described as the largest class of natural products, with tens of thousands of known structures.",
    "sources": [
@@ -5027,7 +5438,7 @@
     },
     {
      "answer": "Cannabinoids",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "phytocannabinoids",
       "Cannabinoid",
@@ -5043,14 +5454,14 @@
     },
     {
      "answer": "Saponins",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "Saponin"
      ]
     },
     {
      "answer": "RiPPs",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "ribosomal peptides",
       "ribosomally synthesized and post-translationally modified peptides",
@@ -5061,21 +5472,21 @@
     },
     {
      "answer": "Lipopeptides",
-     "tier": "high",
+     "tier": "low",
      "aliases": [
       "Lipopeptide"
      ]
     },
     {
      "answer": "Beta-lactams",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "Beta-lactam"
      ]
     },
     {
      "answer": "Aminoglycosides",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "Aminoglycoside"
      ]
@@ -5117,14 +5528,14 @@
     },
     {
      "answer": "Anthraquinones",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Anthraquinone"
      ]
     },
     {
      "answer": "Phenylpropanoids",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Phenylpropanoid"
      ]
@@ -5167,7 +5578,7 @@
     },
     {
      "answer": "Tetraterpenes",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "tetraterpenoids",
       "Tetraterpene",
@@ -5183,7 +5594,7 @@
     },
     {
      "answer": "Anthracyclines",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Anthracycline"
      ]
@@ -5238,14 +5649,14 @@
     },
     {
      "answer": "Xanthones",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Xanthone"
      ]
     },
     {
      "answer": "Glucosinolates",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "mustard oil glycosides",
       "Glucosinolate",
@@ -5254,7 +5665,7 @@
     },
     {
      "answer": "Cyanogenic glycosides",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "cyanogenic glucosides",
       "cyanogens",
@@ -5274,21 +5685,21 @@
     },
     {
      "answer": "Iridoids",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Iridoid"
      ]
     },
     {
      "answer": "Ansamycins",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Ansamycin"
      ]
     },
     {
      "answer": "Polyenes",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "polyene macrolides",
       "polyene antifungals",
@@ -5299,7 +5710,7 @@
     },
     {
      "answer": "Lantibiotics",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "lanthipeptides",
       "lantipeptides",
@@ -5310,7 +5721,7 @@
     },
     {
      "answer": "Depsipeptides",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "cyclodepsipeptides",
       "Depsipeptide",
@@ -5319,7 +5730,7 @@
     },
     {
      "answer": "Indole alkaloids",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "indoles",
       "Indole alkaloid",
@@ -5328,7 +5739,7 @@
     },
     {
      "answer": "Tropane alkaloids",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "tropanes",
       "Tropane alkaloid",
@@ -5337,7 +5748,7 @@
     },
     {
      "answer": "Ergot alkaloids",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ergolines",
       "Ergot alkaloid",
@@ -5375,7 +5786,7 @@
     },
     {
      "answer": "Carbapenems",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Carbapenem"
      ]
@@ -5403,7 +5814,7 @@
     },
     {
      "answer": "Chalcones",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Chalcone"
      ]
@@ -5426,7 +5837,7 @@
     },
     {
      "answer": "Eicosanoids",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Eicosanoid"
      ]
@@ -5440,7 +5851,7 @@
     },
     {
      "answer": "Polyethers",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "polyether ionophores",
       "ladder polyethers",
@@ -5475,7 +5886,7 @@
      "answer": "Waxes",
      "tier": "mid",
      "aliases": [
-      "Waxe"
+      "wax"
      ]
     },
     {
@@ -6306,28 +6717,28 @@
     },
     {
      "answer": "Ladderanes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ladderane"
      ]
     },
     {
      "answer": "Cembranoids",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cembranoid"
      ]
     },
     {
      "answer": "Neolignans",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Neolignan"
      ]
     },
     {
      "answer": "Resorcylic acid lactones",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RALs",
       "Resorcylic acid lactone"
@@ -6335,14 +6746,14 @@
     },
     {
      "answer": "Aureolic acids",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Aureolic acid"
      ]
     },
     {
      "answer": "Sesquarterpenes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sesquarterpenoids",
       "Sesquarterpene",
@@ -6351,136 +6762,172 @@
     },
     {
      "answer": "Pyrroloindolines",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pyrroloindoline"
      ]
     },
     {
      "answer": "Thiolactomycins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thiolactomycin"
      ]
     },
     {
      "answer": "Bottromycins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bottromycin"
      ]
     },
     {
      "answer": "Linaridins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Linaridin"
      ]
     },
     {
      "answer": "Glycocins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Glycocin"
      ]
     },
     {
      "answer": "Proteusins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Proteusin"
      ]
     },
     {
      "answer": "Microviridins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Microviridin"
      ]
     },
     {
      "answer": "Aryl polyenes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Aryl polyene"
      ]
     },
     {
      "answer": "Phytosiderophores",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Phytosiderophore"
      ]
     },
     {
      "answer": "Oxylipins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Oxylipin"
      ]
     },
     {
      "answer": "Lankacidins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lankacidin"
      ]
     },
     {
      "answer": "Nonadrides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Nonadride"
      ]
     },
     {
      "answer": "Sorbicillinoids",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sorbicillinoid"
      ]
     },
     {
      "answer": "Cytochalasans",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cytochalasan"
      ]
     },
     {
      "answer": "Bufotoxins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bufotoxin"
      ]
     },
     {
      "answer": "Aporphines",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Aporphine"
      ]
     },
     {
      "answer": "Pactamycins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pactamycin"
      ]
     },
     {
      "answer": "Azinomycins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Azinomycin"
+     ]
+    },
+    {
+     "answer": "Antibiotics",
+     "tier": "mid",
+     "aliases": [
+      "antibiotic"
+     ]
+    },
+    {
+     "answer": "Pigments",
+     "tier": "low",
+     "aliases": [
+      "pigment"
+     ]
+    },
+    {
+     "answer": "Toxins",
+     "tier": "mid",
+     "aliases": [
+      "toxin"
+     ]
+    },
+    {
+     "answer": "Vitamins",
+     "tier": "mid",
+     "aliases": [
+      "vitamin"
+     ]
+    },
+    {
+     "answer": "Hormones",
+     "tier": "mid",
+     "aliases": [
+      "hormone",
+      "plant hormones"
      ]
     }
    ]
   },
   {
    "id": "natural-products-05",
-   "text": "Name a technique used to pull a natural product out of its source, purify it or work out its structure",
-   "difficulty": "easy",
+   "text": "Name a technique used to extract, purify or identify a natural product",
+   "difficulty": "medium",
    "family": "isolation-structure",
    "note": "Microcrystal electron diffraction can now solve structures of natural products from crystals far too small for X-ray work.",
    "sources": [
@@ -6512,7 +6959,6 @@
       "tandem mass spectrometry",
       "ESI-MS",
       "electrospray",
-      "LC-HRMS",
       "HRMS",
       "high-resolution mass spectrometry"
      ]
@@ -6526,7 +6972,8 @@
       "prep HPLC",
       "reverse-phase HPLC",
       "liquid chromatography",
-      "UPLC"
+      "UPLC",
+      "preparative HPLC"
      ]
     },
     {
@@ -6585,7 +7032,9 @@
      "tier": "high",
      "aliases": [
       "liquid chromatography-mass spectrometry",
-      "LC-MS/MS"
+      "LC-MS/MS",
+      "LC-HRMS",
+      "HPLC-MS"
      ]
     },
     {
@@ -6649,10 +7098,7 @@
     },
     {
      "answer": "HSQC",
-     "tier": "mid",
-     "aliases": [
-      "HMQC"
-     ]
+     "tier": "mid"
     },
     {
      "answer": "HMBC",
@@ -6663,7 +7109,6 @@
      "tier": "mid",
      "aliases": [
       "NOE",
-      "ROESY",
       "nuclear Overhauser effect"
      ]
     },
@@ -6683,7 +7128,9 @@
       "sephadex LH-20",
       "LH-20",
       "gel permeation chromatography",
-      "GPC"
+      "GPC",
+      "size exclusion",
+      "gel filtration chromatography"
      ]
     },
     {
@@ -6732,17 +7179,16 @@
     },
     {
      "answer": "Derivatization",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "chemical derivatization"
      ]
     },
     {
      "answer": "Maceration",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
-      "soaking",
-      "steeping"
+      "soaking"
      ]
     },
     {
@@ -6776,7 +7222,7 @@
     },
     {
      "answer": "Degradation",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "chemical degradation",
       "ozonolysis",
@@ -6793,7 +7239,7 @@
     },
     {
      "answer": "Mosher ester analysis",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "mosher's ester",
       "mosher method",
@@ -6811,7 +7257,7 @@
     },
     {
      "answer": "Molecular networking",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "GNPS",
       "MS/MS networking"
@@ -6850,7 +7296,8 @@
      "aliases": [
       "rotovap",
       "evaporation",
-      "concentration"
+      "concentration",
+      "rotavap"
      ]
     },
     {
@@ -6859,7 +7306,7 @@
     },
     {
      "answer": "Dereplication",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Precipitation",
@@ -6878,14 +7325,14 @@
     },
     {
      "answer": "Decantation",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "decanting"
      ]
     },
     {
      "answer": "MPLC",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "medium-pressure liquid chromatography"
      ]
@@ -6899,15 +7346,15 @@
     },
     {
      "answer": "HILIC",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Sublimation",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "TOCSY",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Marfey's analysis",
@@ -6973,7 +7420,6 @@
      "answer": "Decoction",
      "tier": "low",
      "aliases": [
-      "infusion",
       "boiling"
      ]
     },
@@ -7139,18 +7585,18 @@
     },
     {
      "answer": "ADEQUATE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Crystalline sponge method",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "crystalline sponge"
      ]
     },
     {
      "answer": "J-based configuration analysis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "murata method",
       "J-based analysis"
@@ -7158,14 +7604,14 @@
     },
     {
      "answer": "Exciton chirality method",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "exciton chirality"
      ]
     },
     {
      "answer": "LC-SPE-NMR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LC-NMR",
       "hyphenated NMR"
@@ -7173,7 +7619,7 @@
     },
     {
      "answer": "Pressurized liquid extraction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "accelerated solvent extraction",
       "ASE"
@@ -7181,7 +7627,7 @@
     },
     {
      "answer": "Kupchan partition",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kupchan partitioning",
       "kupchan scheme"
@@ -7189,24 +7635,62 @@
     },
     {
      "answer": "Dialysis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Droplet countercurrent chromatography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DCCC"
      ]
     },
     {
      "answer": "Pure shift NMR",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Metabolomics",
+     "tier": "mid"
+    },
+    {
+     "answer": "Spectroscopy",
+     "tier": "mid"
+    },
+    {
+     "answer": "HMQC",
+     "tier": "low"
+    },
+    {
+     "answer": "ROESY",
+     "tier": "low"
+    },
+    {
+     "answer": "Steeping it like tea",
+     "tier": "off",
+     "aliases": [
+      "steeping",
+      "steep",
+      "making tea",
+      "brewing tea",
+      "brewing",
+      "infusion",
+      "tea",
+      "tea bag",
+      "hot water extraction"
+     ]
+    },
+    {
+     "answer": "Fluorescence spectroscopy",
+     "tier": "low",
+     "aliases": [
+      "fluorescence"
+     ]
     }
    ]
   },
   {
    "id": "natural-products-06",
-   "text": "Name a job that a natural product can do for the organism that makes it",
+   "text": "Name something a natural product does for the plant or microbe that makes it",
    "difficulty": "easy",
    "family": "ecological-roles",
    "note": "The bacterial pigment violacein is switched on by quorum sensing, one natural product turning on another.",
@@ -7225,7 +7709,8 @@
       "immunity",
       "chemical protection",
       "self-defense",
-      "chemical defense"
+      "chemical defense",
+      "survival"
      ]
     },
     {
@@ -7244,7 +7729,8 @@
       "fighting infection",
       "kill competitors",
       "killing competitors",
-      "chemical warfare"
+      "chemical warfare",
+      "kills bacteria"
      ]
     },
     {
@@ -7277,7 +7763,9 @@
       "bitter taste",
       "tasting bad",
       "feeding deterrent",
-      "bitterness"
+      "bitterness",
+      "warding off animals",
+      "pest deterrent"
      ]
     },
     {
@@ -7293,7 +7781,9 @@
       "attract bees",
       "scent",
       "fragrance",
-      "smell"
+      "smell",
+      "attractant",
+      "aroma"
      ]
     },
     {
@@ -7352,7 +7842,8 @@
       "killing fungi",
       "fungicide",
       "kill fungi",
-      "antifungal defense"
+      "antifungal defense",
+      "kills fungi"
      ]
     },
     {
@@ -7404,7 +7895,9 @@
       "stop other plants growing",
       "herbicide",
       "inhibit other plants",
-      "allelochemical"
+      "allelochemical",
+      "competition",
+      "kill competition"
      ]
     },
     {
@@ -7439,7 +7932,8 @@
       "food storage",
       "storage",
       "carbon storage",
-      "energy"
+      "energy",
+      "store energy"
      ]
     },
     {
@@ -7573,22 +8067,6 @@
      ]
     },
     {
-     "answer": "Trail marking",
-     "tier": "low",
-     "aliases": [
-      "trail pheromone",
-      "marking a trail"
-     ]
-    },
-    {
-     "answer": "Territory marking",
-     "tier": "low",
-     "aliases": [
-      "marking territory",
-      "scent marking"
-     ]
-    },
-    {
      "answer": "Attracting enemies of herbivores",
      "tier": "low",
      "aliases": [
@@ -7659,7 +8137,8 @@
       "germination inhibitor",
       "dormancy",
       "seed dormancy",
-      "germination"
+      "germination",
+      "germination inhibition"
      ]
     },
     {
@@ -7678,7 +8157,9 @@
      "aliases": [
       "glowing",
       "light production",
-      "luminescence"
+      "luminescence",
+      "glow",
+      "glow in the dark"
      ]
     },
     {
@@ -7760,15 +8241,6 @@
      ]
     },
     {
-     "answer": "Social insect caste control",
-     "tier": "low",
-     "aliases": [
-      "queen pheromone",
-      "caste control",
-      "queen control"
-     ]
-    },
-    {
      "answer": "Antifreeze",
      "tier": "off",
      "aliases": [
@@ -7780,7 +8252,7 @@
     },
     {
      "answer": "Ionophore",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ion transport",
       "ion shuttling"
@@ -7788,7 +8260,7 @@
     },
     {
      "answer": "Programmed cell death",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "self-killing",
       "autotoxicity",
@@ -7796,15 +8268,8 @@
      ]
     },
     {
-     "answer": "Buoyancy",
-     "tier": "off",
-     "aliases": [
-      "flotation"
-     ]
-    },
-    {
      "answer": "Copper scavenging",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chalkophore",
       "copper uptake",
@@ -7813,7 +8278,7 @@
     },
     {
      "answer": "Suppressing antibiotic resistance",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "beta-lactamase inhibition",
       "resistance suppression"
@@ -7821,36 +8286,31 @@
     },
     {
      "answer": "Zinc scavenging",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "zincophore",
       "zinc uptake"
      ]
     },
     {
-     "answer": "Nest building",
-     "tier": "off",
+     "answer": "Flavor",
+     "tier": "low",
      "aliases": [
-      "nest protection",
-      "propolis"
+      "taste"
      ]
     },
     {
-     "answer": "Egg protection",
-     "tier": "off",
-     "aliases": [
-      "protect eggs",
-      "protecting eggs"
-     ]
+     "answer": "Self-protection",
+     "tier": "mid"
     }
    ]
   },
   {
    "id": "natural-products-07",
-   "text": "Name a drug, natural product or protein whose name ends in \"-statin\"",
-   "difficulty": "easy",
+   "text": "Name a drug or protein whose name ends in \"-statin\"",
+   "difficulty": "medium",
    "family": "statin-names",
-   "note": "Compactin, also called mevastatin and the first statin found, came from a Penicillium mold in Akira Endo's 1970s screen.",
+   "note": "Nystatin is named after New York State, whose health department employed its discoverers, Elizabeth Hazen and Rachel Brown.",
    "sources": [
     "General knowledge: statin drug names, peptide hormone and protease inhibitor names taught in pharmacology and biochemistry",
     "Total synthesis index (bryostatin, dolastatin, spongistatin and others), https://www.organic-chemistry.org/totalsynthesis/",
@@ -7859,19 +8319,32 @@
    "answers": [
     {
      "answer": "Atorvastatin",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "Lipitor"
+     ]
     },
     {
      "answer": "Simvastatin",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "Zocor"
+     ]
     },
     {
      "answer": "Rosuvastatin",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "Crestor"
+     ]
     },
     {
      "answer": "Lovastatin",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "Mevacor",
+      "mevinolin"
+     ]
     },
     {
      "answer": "Pravastatin",
@@ -7879,7 +8352,10 @@
     },
     {
      "answer": "Nystatin",
-     "tier": "high"
+     "tier": "off",
+     "aliases": [
+      "Mycostatin"
+     ]
     },
     {
      "answer": "Fluvastatin",
@@ -7895,7 +8371,7 @@
     },
     {
      "answer": "Myostatin",
-     "tier": "high"
+     "tier": "mid"
     },
     {
      "answer": "Cerivastatin",
@@ -7903,7 +8379,10 @@
     },
     {
      "answer": "Mevastatin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "compactin"
+     ]
     },
     {
      "answer": "Bryostatin",
@@ -7940,7 +8419,7 @@
     },
     {
      "answer": "Cilastatin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cystatin",
@@ -7958,7 +8437,7 @@
     },
     {
      "answer": "Bestatin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Endostatin",
@@ -7970,7 +8449,7 @@
     },
     {
      "answer": "Combretastatin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "combretastatin A-4"
      ]
@@ -7981,7 +8460,7 @@
     },
     {
      "answer": "Lipstatin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Amastatin",
@@ -8111,86 +8590,96 @@
      "tier": "low"
     },
     {
-     "answer": "Mycostatin",
+     "answer": "Dalvastatin",
      "tier": "low"
     },
     {
-     "answer": "Dalvastatin",
-     "tier": "off"
-    },
-    {
      "answer": "Glenvastatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Crilvastatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bervastatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tenivastatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nocistatin",
-     "tier": "off"
-    },
-    {
-     "answer": "Nexturastatin",
-     "tier": "off",
-     "aliases": [
-      "nexturastatin A"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Phakellistatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hymenistatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Axinastatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Stylostatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cribrostatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Irciniastatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cytostatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ovostatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Melanostatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Narcistatin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Statin",
+     "tier": "low",
+     "aliases": [
+      "statins"
+     ]
+    },
+    {
+     "answer": "Neostatin",
+     "tier": "low"
     }
+   ],
+   "reject": [
+    "stathmin",
+    "thermostat",
+    "hemostat",
+    "bacitracin",
+    "staurosporine",
+    "gemcitabine",
+    "fulvestrant",
+    "orlistat"
    ]
   },
   {
    "id": "natural-products-08",
-   "text": "Name a polyphenol, or a family of them, made by plants (a molecule with two or more phenol OH groups)",
-   "difficulty": "easy",
+   "text": "Name a polyphenol or other antioxidant from plants",
+   "difficulty": "medium",
    "family": "plant-polyphenols",
    "note": "Resveratrol, quercetin and curcumin are notorious for lighting up biochemical screens as false positives.",
    "sources": [
@@ -8286,7 +8775,7 @@
     },
     {
      "answer": "Cannabidiol",
-     "tier": "high",
+     "tier": "low",
      "aliases": [
       "CBD"
      ]
@@ -8317,15 +8806,15 @@
     },
     {
      "answer": "Hesperidin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Hesperetin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Naringin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Daidzein",
@@ -8345,15 +8834,15 @@
     },
     {
      "answer": "Delphinidin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Malvidin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Pelargonidin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Rosmarinic acid",
@@ -8368,25 +8857,25 @@
     },
     {
      "answer": "Epicatechin gallate",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ECG"
      ]
     },
     {
      "answer": "Epigallocatechin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "EGC"
      ]
     },
     {
      "answer": "Gallocatechin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Silibinin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "silybin",
       "silymarin"
@@ -8394,15 +8883,15 @@
     },
     {
      "answer": "Baicalein",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Hydroxytyrosol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Oleuropein",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Urushiol",
@@ -8410,7 +8899,7 @@
     },
     {
      "answer": "Gossypol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Catechol",
@@ -8442,7 +8931,7 @@
     },
     {
      "answer": "Flavanols",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "flavanol",
       "flavan-3-ols"
@@ -8467,26 +8956,26 @@
     },
     {
      "answer": "Xanthohumol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Phloretin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Phlorizin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "phloridzin"
      ]
     },
     {
      "answer": "Chrysin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cannabigerol",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "CBG"
      ]
@@ -8964,125 +9453,346 @@
     },
     {
      "answer": "Lariciresinol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bergenin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Procyanidin C1",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Prodelphinidin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "prodelphinidins"
      ]
     },
     {
      "answer": "Chebulagic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pentagalloylglucose",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PGG"
      ]
     },
     {
      "answer": "Salvianolic acid A",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ampelopsin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dihydromyricetin"
      ]
     },
     {
      "answer": "Hispidulin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Kuromanin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chrysanthemin"
      ]
     },
     {
      "answer": "Myrtillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Oenin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Callistephin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sappanone A",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fustin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Gossypetin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quercetagetin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Norathyriol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Viniferin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "epsilon-viniferin"
      ]
     },
     {
      "answer": "Hopeaphenol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tellimagrandin II",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tellimagrandin"
      ]
     },
     {
      "answer": "Casuarictin",
+     "tier": "low"
+    },
+    {
+     "answer": "Vitamin C",
+     "tier": "high",
+     "aliases": [
+      "ascorbic acid",
+      "ascorbate"
+     ]
+    },
+    {
+     "answer": "Vitamin E",
+     "tier": "mid",
+     "aliases": [
+      "tocopherol",
+      "tocopherols",
+      "alpha-tocopherol"
+     ]
+    },
+    {
+     "answer": "Lycopene",
      "tier": "off"
+    },
+    {
+     "answer": "Beta-carotene",
+     "tier": "mid",
+     "aliases": [
+      "carotene",
+      "b-carotene"
+     ]
+    },
+    {
+     "answer": "Lutein",
+     "tier": "low"
+    },
+    {
+     "answer": "Zeaxanthin",
+     "tier": "low"
+    },
+    {
+     "answer": "Ferulic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Polyphenols",
+     "tier": "mid",
+     "aliases": [
+      "polyphenol",
+      "phenolics"
+     ]
+    },
+    {
+     "answer": "Pterostilbene",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulforaphane",
+     "tier": "low"
+    },
+    {
+     "answer": "Astaxanthin",
+     "tier": "low"
+    },
+    {
+     "answer": "Eugenol",
+     "tier": "low"
+    },
+    {
+     "answer": "Vanillin",
+     "tier": "low"
+    },
+    {
+     "answer": "Nobiletin",
+     "tier": "low"
+    },
+    {
+     "answer": "Coumaric acid",
+     "tier": "low",
+     "aliases": [
+      "p-coumaric acid"
+     ]
+    },
+    {
+     "answer": "Coenzyme Q10",
+     "tier": "low",
+     "aliases": [
+      "CoQ10",
+      "ubiquinol"
+     ]
+    },
+    {
+     "answer": "Glutathione",
+     "tier": "low"
+    },
+    {
+     "answer": "Melatonin",
+     "tier": "low"
+    },
+    {
+     "answer": "Green tea extract",
+     "tier": "mid",
+     "aliases": [
+      "green tea",
+      "tea polyphenols",
+      "tea"
+     ]
+    },
+    {
+     "answer": "Dark chocolate",
+     "tier": "low",
+     "aliases": [
+      "cocoa flavanols",
+      "cacao"
+     ]
+    },
+    {
+     "answer": "Blueberries",
+     "tier": "low",
+     "aliases": [
+      "blueberry"
+     ]
+    },
+    {
+     "answer": "Olive oil",
+     "tier": "low"
+    },
+    {
+     "answer": "Red wine",
+     "tier": "low",
+     "aliases": [
+      "wine"
+     ]
+    },
+    {
+     "answer": "Carotenoids",
+     "tier": "mid",
+     "aliases": [
+      "carotenoid"
+     ]
+    },
+    {
+     "answer": "THC",
+     "tier": "low",
+     "aliases": [
+      "tetrahydrocannabinol"
+     ]
+    },
+    {
+     "answer": "Capsaicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Thymol",
+     "tier": "low"
+    },
+    {
+     "answer": "Carvacrol",
+     "tier": "low"
+    },
+    {
+     "answer": "Gingerol",
+     "tier": "low",
+     "aliases": [
+      "6-gingerol"
+     ]
+    },
+    {
+     "answer": "Sesamol",
+     "tier": "low"
+    },
+    {
+     "answer": "Allicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Phytic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Betanin",
+     "tier": "low",
+     "aliases": [
+      "betalain",
+      "betalains"
+     ]
+    },
+    {
+     "answer": "Crocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cryptoxanthin",
+     "tier": "low",
+     "aliases": [
+      "beta-cryptoxanthin"
+     ]
+    },
+    {
+     "answer": "Alpha-carotene",
+     "tier": "low"
+    },
+    {
+     "answer": "Sinapic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "Coffee",
+     "tier": "low"
+    },
+    {
+     "answer": "Grapes",
+     "tier": "low",
+     "aliases": [
+      "grape",
+      "grape skin"
+     ]
+    },
+    {
+     "answer": "Acai",
+     "tier": "low",
+     "aliases": [
+      "acai berry"
+     ]
+    },
+    {
+     "answer": "Pomegranate",
+     "tier": "low"
+    },
+    {
+     "answer": "Turmeric",
+     "tier": "low"
     }
    ],
-   "reject": [
-    "ferulic acid",
-    "vanillin",
-    "eugenol",
-    "capsaicin",
-    "pterostilbene",
-    "nobiletin",
-    "tetrahydrocannabinol",
-    "coumaric acid"
-   ]
+   "reject": []
   },
   {
    "id": "natural-products-09",
-   "text": "Name a chemist who has led the total synthesis of a natural product",
+   "text": "Name a chemist famous for total synthesis",
    "difficulty": "medium",
    "family": "total-synthesis",
    "note": "Robert Robinson made tropinone in one pot in 1917, from succindialdehyde, methylamine and acetonedicarboxylic acid.",
@@ -9113,7 +9823,8 @@
      "answer": "Phil Baran",
      "tier": "well",
      "aliases": [
-      "Baran"
+      "Baran",
+      "Philip Baran"
      ]
     },
     {
@@ -9260,7 +9971,7 @@
     },
     {
      "answer": "Alois Furstner",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Furstner"
      ]
@@ -9289,7 +10000,7 @@
     },
     {
      "answer": "Tohru Fukuyama",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Fukuyama"
      ]
@@ -9317,14 +10028,14 @@
     },
     {
      "answer": "Matthew Shair",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Shair"
      ]
     },
     {
      "answer": "Ian Paterson",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Paterson"
      ]
@@ -9338,14 +10049,14 @@
     },
     {
      "answer": "Teruaki Mukaiyama",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Mukaiyama"
      ]
     },
     {
      "answer": "Masakatsu Shibasaki",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Shibasaki"
      ]
@@ -9359,7 +10070,7 @@
     },
     {
      "answer": "William Doering",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Doering",
       "von Doering"
@@ -9374,21 +10085,21 @@
     },
     {
      "answer": "Clayton Heathcock",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Heathcock"
      ]
     },
     {
      "answer": "Leo Paquette",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Paquette"
      ]
     },
     {
      "answer": "William S. Johnson",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Johnson",
       "W. S. Johnson"
@@ -9411,84 +10122,85 @@
     },
     {
      "answer": "Ang Li",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Li"
      ]
     },
     {
      "answer": "Dawei Ma",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Ma"
      ]
     },
     {
      "answer": "Zhen Yang",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Yang"
      ]
     },
     {
      "answer": "Thomas Maimone",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
-      "Maimone"
+      "Maimone",
+      "tom maimone"
      ]
     },
     {
      "answer": "John Wood",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Wood"
      ]
     },
     {
      "answer": "Huw Davies",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Davies"
      ]
     },
     {
      "answer": "David Gin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Gin"
      ]
     },
     {
      "answer": "Masayuki Inoue",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Inoue"
      ]
     },
     {
      "answer": "Isao Kuwajima",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Kuwajima"
      ]
     },
     {
      "answer": "Eric Jacobsen",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Jacobsen"
      ]
     },
     {
      "answer": "Karl Scheidt",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Scheidt"
      ]
     },
     {
      "answer": "Frank McDonald",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "McDonald"
      ]
@@ -9596,9 +10308,7 @@
      "answer": "David Williams",
      "tier": "low",
      "aliases": [
-      "Williams",
-      "David R. Williams",
-      "Robert Williams"
+      "David R. Williams"
      ]
     },
     {
@@ -10425,14 +11135,6 @@
      ]
     },
     {
-     "answer": "Burke",
-     "tier": "low",
-     "aliases": [
-      "Steven Burke",
-      "Martin Burke"
-     ]
-    },
-    {
      "answer": "Marcus Semmelhack",
      "tier": "low",
      "aliases": [
@@ -10483,22 +11185,10 @@
      ]
     },
     {
-     "answer": "Andersen",
-     "tier": "low"
-    },
-    {
-     "answer": "Anderson",
-     "tier": "low"
-    },
-    {
-     "answer": "Ardisson",
-     "tier": "low"
-    },
-    {
-     "answer": "Carlos Barbas",
+     "answer": "Edward Anderson",
      "tier": "low",
      "aliases": [
-      "Barbas"
+      "Anderson"
      ]
     },
     {
@@ -10509,26 +11199,11 @@
      ]
     },
     {
-     "answer": "Robert Bergman",
-     "tier": "low",
-     "aliases": [
-      "Bergman"
-     ]
-    },
-    {
-     "answer": "Betzer",
-     "tier": "low"
-    },
-    {
      "answer": "Josep Bonjoch",
      "tier": "low",
      "aliases": [
       "Bonjoch"
      ]
-    },
-    {
-     "answer": "Borger",
-     "tier": "low"
     },
     {
      "answer": "Ben Bradshaw",
@@ -10538,8 +11213,11 @@
      ]
     },
     {
-     "answer": "Canesi",
-     "tier": "low"
+     "answer": "Sylvain Canesi",
+     "tier": "low",
+     "aliases": [
+      "Canesi"
+     ]
     },
     {
      "answer": "Steven Castle",
@@ -10549,24 +11227,25 @@
      ]
     },
     {
-     "answer": "Chackalamannil",
-     "tier": "low"
+     "answer": "Samuel Chackalamannil",
+     "tier": "low",
+     "aliases": [
+      "Chackalamannil"
+     ]
     },
     {
-     "answer": "Chen",
-     "tier": "low"
+     "answer": "Chuo Chen",
+     "tier": "low",
+     "aliases": [
+      "Chen"
+     ]
     },
     {
-     "answer": "Chida",
-     "tier": "low"
-    },
-    {
-     "answer": "Clark",
-     "tier": "low"
-    },
-    {
-     "answer": "Craig",
-     "tier": "low"
+     "answer": "Noritaka Chida",
+     "tier": "low",
+     "aliases": [
+      "Chida"
+     ]
     },
     {
      "answer": "Gregory Dake",
@@ -10576,8 +11255,11 @@
      ]
     },
     {
-     "answer": "Dong",
-     "tier": "low"
+     "answer": "Guangbin Dong",
+     "tier": "low",
+     "aliases": [
+      "Dong"
+     ]
     },
     {
      "answer": "Jonathan Ellman",
@@ -10587,16 +11269,11 @@
      ]
     },
     {
-     "answer": "Fan",
-     "tier": "low"
-    },
-    {
-     "answer": "Fecik",
-     "tier": "low"
-    },
-    {
-     "answer": "Fuji",
-     "tier": "low"
+     "answer": "Chun-An Fan",
+     "tier": "low",
+     "aliases": [
+      "Fan"
+     ]
     },
     {
      "answer": "Raymond Funk",
@@ -10613,32 +11290,18 @@
      ]
     },
     {
-     "answer": "Gao",
-     "tier": "low"
+     "answer": "Shunichi Hashimoto",
+     "tier": "low",
+     "aliases": [
+      "Hashimoto"
+     ]
     },
     {
-     "answer": "Gong",
-     "tier": "low"
-    },
-    {
-     "answer": "Grainger",
-     "tier": "low"
-    },
-    {
-     "answer": "Halcomb",
-     "tier": "low"
-    },
-    {
-     "answer": "Hao",
-     "tier": "low"
-    },
-    {
-     "answer": "Hashimoto",
-     "tier": "low"
-    },
-    {
-     "answer": "Hatakeyama",
-     "tier": "low"
+     "answer": "Susumi Hatakeyama",
+     "tier": "low",
+     "aliases": [
+      "Hatakeyama"
+     ]
     },
     {
      "answer": "Yujiro Hayashi",
@@ -10646,10 +11309,6 @@
      "aliases": [
       "Hayashi"
      ]
-    },
-    {
-     "answer": "He",
-     "tier": "low"
     },
     {
      "answer": "Henk Hiemstra",
@@ -10666,32 +11325,18 @@
      ]
     },
     {
-     "answer": "Hou",
-     "tier": "low"
+     "answer": "Pei-Qiang Huang",
+     "tier": "low",
+     "aliases": [
+      "Huang"
+     ]
     },
     {
-     "answer": "Hsieh",
-     "tier": "low"
-    },
-    {
-     "answer": "Hu",
-     "tier": "low"
-    },
-    {
-     "answer": "Huang",
-     "tier": "low"
-    },
-    {
-     "answer": "Iguchi",
-     "tier": "low"
-    },
-    {
-     "answer": "Ito",
-     "tier": "low"
-    },
-    {
-     "answer": "Kan",
-     "tier": "low"
+     "answer": "Toshiyuki Kan",
+     "tier": "low",
+     "aliases": [
+      "Kan"
+     ]
     },
     {
      "answer": "Motomu Kanai",
@@ -10708,14 +11353,6 @@
      ]
     },
     {
-     "answer": "Kim",
-     "tier": "low"
-    },
-    {
-     "answer": "Kobayashi",
-     "tier": "low"
-    },
-    {
      "answer": "Ulrich Koert",
      "tier": "low",
      "aliases": [
@@ -10723,47 +11360,11 @@
      ]
     },
     {
-     "answer": "Kuwahara",
-     "tier": "low"
-    },
-    {
-     "answer": "James La Clair",
+     "answer": "Shigefumi Kuwahara",
      "tier": "low",
      "aliases": [
-      "La Clair"
+      "Kuwahara"
      ]
-    },
-    {
-     "answer": "Lan",
-     "tier": "low"
-    },
-    {
-     "answer": "Le",
-     "tier": "low"
-    },
-    {
-     "answer": "Lee",
-     "tier": "low"
-    },
-    {
-     "answer": "Liang",
-     "tier": "low"
-    },
-    {
-     "answer": "Liu",
-     "tier": "low"
-    },
-    {
-     "answer": "Lou",
-     "tier": "low"
-    },
-    {
-     "answer": "Macherla",
-     "tier": "low"
-    },
-    {
-     "answer": "Mackman",
-     "tier": "low"
     },
     {
      "answer": "Martin Maier",
@@ -10773,23 +11374,18 @@
      ]
     },
     {
-     "answer": "Marsden",
-     "tier": "low"
-    },
-    {
-     "answer": "Menche",
-     "tier": "low"
-    },
-    {
-     "answer": "Miyashita",
+     "answer": "Dirk Menche",
      "tier": "low",
      "aliases": [
-      "Mayashita"
+      "Menche"
      ]
     },
     {
-     "answer": "Morimoto",
-     "tier": "low"
+     "answer": "Masaaki Miyashita",
+     "tier": "low",
+     "aliases": [
+      "Miyashita"
+     ]
     },
     {
      "answer": "James Morken",
@@ -10799,10 +11395,6 @@
      ]
     },
     {
-     "answer": "Nakamura",
-     "tier": "low"
-    },
-    {
      "answer": "Koichi Narasaka",
      "tier": "low",
      "aliases": [
@@ -10810,24 +11402,11 @@
      ]
     },
     {
-     "answer": "Ohno",
-     "tier": "low"
-    },
-    {
-     "answer": "Ohtawa",
-     "tier": "low"
-    },
-    {
-     "answer": "Pagenkopf",
-     "tier": "low"
-    },
-    {
-     "answer": "Pan",
-     "tier": "low"
-    },
-    {
-     "answer": "Peng",
-     "tier": "low"
+     "answer": "Masaji Ohno",
+     "tier": "low",
+     "aliases": [
+      "Ohno"
+     ]
     },
     {
      "answer": "David Procter",
@@ -10837,40 +11416,11 @@
      ]
     },
     {
-     "answer": "Qi",
-     "tier": "low"
-    },
-    {
-     "answer": "Raghavan",
-     "tier": "low"
-    },
-    {
-     "answer": "Ramachandran",
-     "tier": "low"
-    },
-    {
-     "answer": "Ramharter",
-     "tier": "low"
-    },
-    {
-     "answer": "Roulland",
-     "tier": "low"
-    },
-    {
-     "answer": "Sato",
-     "tier": "low"
-    },
-    {
-     "answer": "She",
-     "tier": "low"
-    },
-    {
-     "answer": "Shen",
-     "tier": "low"
-    },
-    {
-     "answer": "Shindo",
-     "tier": "low"
+     "answer": "Mitsuru Shindo",
+     "tier": "low",
+     "aliases": [
+      "Shindo"
+     ]
     },
     {
      "answer": "Nigel Simpkins",
@@ -10887,16 +11437,11 @@
      ]
     },
     {
-     "answer": "Song",
-     "tier": "low"
-    },
-    {
-     "answer": "Tadano",
-     "tier": "low"
-    },
-    {
-     "answer": "Takao",
-     "tier": "low"
+     "answer": "Kin-ichi Tadano",
+     "tier": "low",
+     "aliases": [
+      "Tadano"
+     ]
     },
     {
      "answer": "Hiromitsu Takayama",
@@ -10920,39 +11465,11 @@
      ]
     },
     {
-     "answer": "Tsukano",
-     "tier": "low"
-    },
-    {
-     "answer": "Wang",
-     "tier": "low"
-    },
-    {
-     "answer": "Watanabe",
-     "tier": "low"
-    },
-    {
      "answer": "Henry Wong",
      "tier": "low",
      "aliases": [
       "Wong"
      ]
-    },
-    {
-     "answer": "Xie",
-     "tier": "low"
-    },
-    {
-     "answer": "Xu",
-     "tier": "low"
-    },
-    {
-     "answer": "Yamamoto",
-     "tier": "low"
-    },
-    {
-     "answer": "Yamashita",
-     "tier": "low"
     },
     {
      "answer": "Satoshi Yokoshima",
@@ -10962,51 +11479,31 @@
      ]
     },
     {
-     "answer": "Yoshimitsu",
-     "tier": "low"
+     "answer": "Biao Yu",
+     "tier": "low",
+     "aliases": [
+      "Yu"
+     ]
     },
     {
-     "answer": "Yoshimura",
-     "tier": "low"
-    },
-    {
-     "answer": "Yu",
-     "tier": "low"
-    },
-    {
-     "answer": "Zhai",
-     "tier": "low"
-    },
-    {
-     "answer": "Zhang",
-     "tier": "low"
-    },
-    {
-     "answer": "Zhao",
-     "tier": "low"
-    },
-    {
-     "answer": "Zhou",
-     "tier": "low"
-    },
-    {
-     "answer": "Zutter",
-     "tier": "low"
-    },
-    {
-     "answer": "van Maarseveen",
-     "tier": "low"
+     "answer": "Hongbin Zhai",
+     "tier": "low",
+     "aliases": [
+      "Zhai"
+     ]
     },
     {
      "answer": "Friedrich Wohler",
      "tier": "off",
      "aliases": [
-      "Wohler"
+      "Wohler",
+      "Woehler",
+      "Friedrich Woehler"
      ]
     },
     {
      "answer": "Adolf von Baeyer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Baeyer",
       "von Baeyer"
@@ -11014,99 +11511,191 @@
     },
     {
      "answer": "Albert Ladenburg",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ladenburg"
      ]
     },
     {
      "answer": "Richard Willstatter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Willstatter"
      ]
     },
     {
      "answer": "Walter Haworth",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Haworth"
      ]
     },
     {
      "answer": "Sukh Dev",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dev"
      ]
     },
     {
      "answer": "Goverdhan Mehta",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mehta"
      ]
     },
     {
      "answer": "Kathlyn Parker",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Parker"
      ]
     },
     {
      "answer": "Karel Wiesner",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Wiesner"
      ]
     },
     {
      "answer": "Zdenek Valenta",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Valenta"
      ]
     },
     {
      "answer": "Shosuke Yamamura",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Yamamura"
      ]
+    },
+    {
+     "answer": "Tomas Hudlicky",
+     "tier": "low",
+     "aliases": [
+      "hudlicky"
+     ]
+    },
+    {
+     "answer": "Robert Williams",
+     "tier": "low",
+     "aliases": [
+      "Williams",
+      "Robert M. Williams"
+     ]
+    },
+    {
+     "answer": "Martin Burke",
+     "tier": "low",
+     "aliases": [
+      "Burke"
+     ]
+    },
+    {
+     "answer": "Steven Burke",
+     "tier": "low"
+    },
+    {
+     "answer": "Percy Julian",
+     "tier": "mid",
+     "aliases": [
+      "Julian"
+     ]
+    },
+    {
+     "answer": "Tadeus Reichstein",
+     "tier": "low",
+     "aliases": [
+      "Reichstein"
+     ]
+    },
+    {
+     "answer": "Paul Karrer",
+     "tier": "low",
+     "aliases": [
+      "Karrer"
+     ]
+    },
+    {
+     "answer": "Leopold Ruzicka",
+     "tier": "low",
+     "aliases": [
+      "Ruzicka"
+     ]
+    },
+    {
+     "answer": "Hermann Kolbe",
+     "tier": "low",
+     "aliases": [
+      "Kolbe"
+     ]
+    },
+    {
+     "answer": "Max Tishler",
+     "tier": "low",
+     "aliases": [
+      "Tishler"
+     ]
+    },
+    {
+     "answer": "Chuang-Chuang Li",
+     "tier": "low"
     }
+   ],
+   "reject": [
+    "Sharpless",
+    "Grubbs",
+    "Hoffmann"
    ]
   },
   {
    "id": "natural-products-10",
-   "text": "Name an alkaloid, major or minor, that is found in the opium poppy (Papaver somniferum)",
-   "difficulty": "medium",
+   "text": "Name a drug that comes from or is made from opium poppies",
+   "difficulty": "easy",
    "family": "alkaloids",
-   "note": "Poppy latex stores its alkaloids in cells called laticifers, whose vesicles are packed with morphine and its relatives.",
+   "note": "Naloxone, the antidote for an opioid overdose, is itself made from thebaine, an alkaloid in the opium poppy.",
    "sources": [
     "Category:Natural opium alkaloids, https://en.wikipedia.org/wiki/Category:Natural_opium_alkaloids",
     "Review of opium alkaloids and their biosynthesis, https://pmc.ncbi.nlm.nih.gov/articles/PMC10154933/",
-    "General knowledge: benzylisoquinoline alkaloid biosynthesis in poppy"
+    "General knowledge: benzylisoquinoline alkaloid biosynthesis in poppy",
+    "Thebaine, https://en.wikipedia.org/wiki/Thebaine"
    ],
    "answers": [
     {
      "answer": "Morphine",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "morphine sulfate",
+      "MS Contin",
+      "Roxanol"
+     ]
     },
     {
      "answer": "Codeine",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "codeine phosphate",
+      "Tylenol 3",
+      "Tylenol with codeine",
+      "lean",
+      "purple drank",
+      "codeine syrup",
+      "codeine cough syrup"
+     ]
     },
     {
      "answer": "Thebaine",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "paramorphine"
      ]
     },
     {
      "answer": "Papaverine",
-     "tier": "high"
+     "tier": "mid"
     },
     {
      "answer": "Noscapine",
@@ -11117,15 +11706,15 @@
     },
     {
      "answer": "Oripavine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Narceine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Reticuline",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "S-reticuline",
       "R-reticuline"
@@ -11133,10 +11722,6 @@
     },
     {
      "answer": "Sanguinarine",
-     "tier": "mid"
-    },
-    {
-     "answer": "Salutaridine",
      "tier": "low"
     },
     {
@@ -11160,18 +11745,6 @@
      "tier": "low"
     },
     {
-     "answer": "Codeinone",
-     "tier": "low"
-    },
-    {
-     "answer": "Scoulerine",
-     "tier": "low"
-    },
-    {
-     "answer": "Coclaurine",
-     "tier": "low"
-    },
-    {
      "answer": "Norcoclaurine",
      "tier": "low",
      "aliases": [
@@ -11179,38 +11752,11 @@
      ]
     },
     {
-     "answer": "Laudanine",
-     "tier": "low"
-    },
-    {
      "answer": "Magnoflorine",
      "tier": "low"
     },
     {
-     "answer": "Dihydrosanguinarine",
-     "tier": "low"
-    },
-    {
-     "answer": "Stylopine",
-     "tier": "low"
-    },
-    {
-     "answer": "Papaveraldine",
-     "tier": "low",
-     "aliases": [
-      "xanthaline"
-     ]
-    },
-    {
      "answer": "Tetrahydropapaverine",
-     "tier": "low"
-    },
-    {
-     "answer": "Isoboldine",
-     "tier": "low"
-    },
-    {
-     "answer": "Norreticuline",
      "tier": "low"
     },
     {
@@ -11218,61 +11764,200 @@
      "tier": "low"
     },
     {
-     "answer": "Rhoeadine",
-     "tier": "low"
-    },
-    {
-     "answer": "Salutaridinol",
-     "tier": "off"
-    },
-    {
      "answer": "Canadine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetrahydroberberine"
      ]
     },
     {
-     "answer": "Codamine",
-     "tier": "off"
-    },
-    {
      "answer": "Allocryptopine",
-     "tier": "off"
+     "tier": "low"
     },
     {
-     "answer": "N-Methylcoclaurine",
-     "tier": "off"
+     "answer": "Heroin",
+     "tier": "well",
+     "aliases": [
+      "diamorphine",
+      "diacetylmorphine"
+     ]
     },
     {
-     "answer": "Morphinone",
-     "tier": "off"
+     "answer": "Opium",
+     "tier": "high"
     },
     {
-     "answer": "Neopinone",
-     "tier": "off"
+     "answer": "Oxycodone",
+     "tier": "high",
+     "aliases": [
+      "oxycontin",
+      "percocet",
+      "roxicodone",
+      "oxy"
+     ]
+    },
+    {
+     "answer": "Hydrocodone",
+     "tier": "high",
+     "aliases": [
+      "vicodin",
+      "norco",
+      "lortab"
+     ]
+    },
+    {
+     "answer": "Hydromorphone",
+     "tier": "mid",
+     "aliases": [
+      "dilaudid"
+     ]
+    },
+    {
+     "answer": "Oxymorphone",
+     "tier": "mid",
+     "aliases": [
+      "opana"
+     ]
+    },
+    {
+     "answer": "Buprenorphine",
+     "tier": "mid",
+     "aliases": [
+      "suboxone",
+      "subutex"
+     ]
+    },
+    {
+     "answer": "Narcan (naloxone)",
+     "tier": "off",
+     "aliases": [
+      "Naloxone",
+      "narcan",
+      "naloxone nasal spray"
+     ]
+    },
+    {
+     "answer": "Naltrexone",
+     "tier": "mid",
+     "aliases": [
+      "vivitrol"
+     ]
+    },
+    {
+     "answer": "Dihydrocodeine",
+     "tier": "low"
+    },
+    {
+     "answer": "Apomorphine",
+     "tier": "low"
+    },
+    {
+     "answer": "Nalbuphine",
+     "tier": "low"
+    },
+    {
+     "answer": "Etorphine",
+     "tier": "low"
+    },
+    {
+     "answer": "Desomorphine",
+     "tier": "low",
+     "aliases": [
+      "krokodil"
+     ]
+    },
+    {
+     "answer": "Naloxegol",
+     "tier": "low"
+    },
+    {
+     "answer": "Paregoric",
+     "tier": "mid"
+    },
+    {
+     "answer": "Poppy tea",
+     "tier": "low"
+    },
+    {
+     "answer": "Laudanum",
+     "tier": "mid"
+    },
+    {
+     "answer": "Poppy seeds",
+     "tier": "low",
+     "aliases": [
+      "poppy seed",
+      "poppy seed bagel"
+     ]
+    },
+    {
+     "answer": "Methylnaltrexone",
+     "tier": "low",
+     "aliases": [
+      "relistor"
+     ]
+    },
+    {
+     "answer": "Nalmefene",
+     "tier": "low"
+    },
+    {
+     "answer": "Naldemedine",
+     "tier": "low",
+     "aliases": [
+      "symproic"
+     ]
+    },
+    {
+     "answer": "Samidorphan",
+     "tier": "low"
+    },
+    {
+     "answer": "Pholcodine",
+     "tier": "low"
+    },
+    {
+     "answer": "Ethylmorphine",
+     "tier": "low"
+    },
+    {
+     "answer": "Nicomorphine",
+     "tier": "low"
+    },
+    {
+     "answer": "Benzhydrocodone",
+     "tier": "low"
+    },
+    {
+     "answer": "Omnopon",
+     "tier": "low",
+     "aliases": [
+      "papaveretum",
+      "pantopon"
+     ]
     }
    ],
    "reject": [
-    "heroin",
-    "hydrocodone",
-    "oxycodone",
-    "hydromorphone",
-    "oxymorphone",
-    "apomorphine",
-    "naloxone",
-    "buprenorphine"
+    "fentanyl",
+    "methadone",
+    "tramadol",
+    "meperidine",
+    "tapentadol",
+    "dextromethorphan",
+    "levorphanol",
+    "loperamide"
    ]
   },
   {
    "id": "natural-products-11",
-   "text": "Name a monoterpene or monoterpenoid: a natural product built on a 10-carbon terpene skeleton",
+   "text": "Name a terpene you could smell",
    "difficulty": "medium",
    "family": "terpenes",
-   "note": "Cats respond to nepetalactone in catnip, an iridoid monoterpenoid made from geranyl diphosphate.",
+   "note": "Geosmin gives rain on dry soil its earthy smell. Humans can detect it at around five parts per trillion.",
    "sources": [
     "Category:Monoterpenes, https://en.wikipedia.org/wiki/Category:Monoterpenes",
-    "Terpene, https://en.wikipedia.org/wiki/Terpene"
+    "Terpene, https://en.wikipedia.org/wiki/Terpene",
+    "Geosmin, https://en.wikipedia.org/wiki/Geosmin"
    ],
    "answers": [
     {
@@ -11338,14 +12023,6 @@
     {
      "answer": "Citronellol",
      "tier": "high"
-    },
-    {
-     "answer": "Geranyl pyrophosphate",
-     "tier": "mid",
-     "aliases": [
-      "GPP",
-      "geranyl diphosphate"
-     ]
     },
     {
      "answer": "Terpineol",
@@ -11435,7 +12112,7 @@
     },
     {
      "answer": "Verbenone",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Geranial",
@@ -11443,27 +12120,23 @@
     },
     {
      "answer": "Neral",
-     "tier": "mid"
-    },
-    {
-     "answer": "Cantharidin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Fenchone",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Linalyl acetate",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Perillyl alcohol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Geranyl acetate",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Terpinen-4-ol",
@@ -11486,13 +12159,6 @@
     {
      "answer": "Lavandulyl acetate",
      "tier": "low"
-    },
-    {
-     "answer": "Iridoids",
-     "tier": "low",
-     "aliases": [
-      "iridoid"
-     ]
     },
     {
      "answer": "Carveol",
@@ -11585,10 +12251,6 @@
      "tier": "low"
     },
     {
-     "answer": "Chrysanthemic acid",
-     "tier": "low"
-    },
-    {
      "answer": "Ipsdienol",
      "tier": "low"
     },
@@ -11609,45 +12271,6 @@
      "tier": "low"
     },
     {
-     "answer": "Loganin",
-     "tier": "low"
-    },
-    {
-     "answer": "Secologanin",
-     "tier": "low"
-    },
-    {
-     "answer": "Loganic acid",
-     "tier": "low"
-    },
-    {
-     "answer": "Catalpol",
-     "tier": "low"
-    },
-    {
-     "answer": "Aucubin",
-     "tier": "low"
-    },
-    {
-     "answer": "Geniposide",
-     "tier": "low"
-    },
-    {
-     "answer": "Genipin",
-     "tier": "low"
-    },
-    {
-     "answer": "Gentiopicroside",
-     "tier": "low",
-     "aliases": [
-      "gentiopicrin"
-     ]
-    },
-    {
-     "answer": "Harpagoside",
-     "tier": "low"
-    },
-    {
      "answer": "Geranic acid",
      "tier": "low"
     },
@@ -11658,20 +12281,6 @@
     {
      "answer": "Bornyl acetate",
      "tier": "low"
-    },
-    {
-     "answer": "Bornyl diphosphate",
-     "tier": "low",
-     "aliases": [
-      "bornyl pyrophosphate"
-     ]
-    },
-    {
-     "answer": "Linalyl diphosphate",
-     "tier": "low",
-     "aliases": [
-      "linalyl pyrophosphate"
-     ]
     },
     {
      "answer": "Neryl acetate",
@@ -11701,18 +12310,6 @@
      "tier": "low"
     },
     {
-     "answer": "Halomon",
-     "tier": "low"
-    },
-    {
-     "answer": "Paeoniflorin",
-     "tier": "low"
-    },
-    {
-     "answer": "Picrocrocin",
-     "tier": "low"
-    },
-    {
      "answer": "Lineatin",
      "tier": "low"
     },
@@ -11722,30 +12319,6 @@
     },
     {
      "answer": "Perilla ketone",
-     "tier": "low"
-    },
-    {
-     "answer": "Geniposidic acid",
-     "tier": "low"
-    },
-    {
-     "answer": "Swertiamarin",
-     "tier": "low"
-    },
-    {
-     "answer": "Sweroside",
-     "tier": "low"
-    },
-    {
-     "answer": "Morroniside",
-     "tier": "low"
-    },
-    {
-     "answer": "Asperuloside",
-     "tier": "low"
-    },
-    {
-     "answer": "Loganetin",
      "tier": "low"
     },
     {
@@ -11765,78 +12338,213 @@
      "tier": "low"
     },
     {
-     "answer": "8-Hydroxygeraniol",
-     "tier": "off",
-     "aliases": [
-      "10-hydroxygeraniol"
-     ]
-    },
-    {
-     "answer": "Sobrerol",
-     "tier": "off"
-    },
-    {
-     "answer": "Boonein",
-     "tier": "off"
-    },
-    {
-     "answer": "Incarvillateine",
-     "tier": "off"
-    },
-    {
      "answer": "Actinidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dolichodial",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Carquejol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chrysanthenone",
-     "tier": "off"
-    },
-    {
-     "answer": "Pinanediol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cosmene",
-     "tier": "off"
-    },
-    {
-     "answer": "Amarogentin",
-     "tier": "off"
-    },
-    {
-     "answer": "Valtrate",
-     "tier": "off",
-     "aliases": [
-      "valepotriate"
-     ]
-    },
-    {
-     "answer": "Plumericin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Filifolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "p-Menthane-3,8-diol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PMD"
      ]
+    },
+    {
+     "answer": "Farnesol",
+     "tier": "low"
+    },
+    {
+     "answer": "Caryophyllene",
+     "tier": "mid",
+     "aliases": [
+      "beta-caryophyllene",
+      "trans-caryophyllene"
+     ]
+    },
+    {
+     "answer": "Humulene",
+     "tier": "low",
+     "aliases": [
+      "alpha-humulene"
+     ]
+    },
+    {
+     "answer": "Bisabolol",
+     "tier": "low",
+     "aliases": [
+      "alpha-bisabolol"
+     ]
+    },
+    {
+     "answer": "Cedrol",
+     "tier": "low"
+    },
+    {
+     "answer": "Patchouli alcohol",
+     "tier": "low",
+     "aliases": [
+      "patchoulol"
+     ]
+    },
+    {
+     "answer": "Nootkatone",
+     "tier": "mid"
+    },
+    {
+     "answer": "Isoprene",
+     "tier": "low"
+    },
+    {
+     "answer": "Beta-ionone",
+     "tier": "low",
+     "aliases": [
+      "ionone"
+     ]
+    },
+    {
+     "answer": "Sclareol",
+     "tier": "low"
+    },
+    {
+     "answer": "Valencene",
+     "tier": "low"
+    },
+    {
+     "answer": "Germacrene",
+     "tier": "low",
+     "aliases": [
+      "germacrene D"
+     ]
+    },
+    {
+     "answer": "Bergamotene",
+     "tier": "low"
+    },
+    {
+     "answer": "Farnesene",
+     "tier": "low"
+    },
+    {
+     "answer": "Cadinene",
+     "tier": "low"
+    },
+    {
+     "answer": "Cedrene",
+     "tier": "low"
+    },
+    {
+     "answer": "Damascone",
+     "tier": "low"
+    },
+    {
+     "answer": "Geosmin (smell of rain)",
+     "tier": "off",
+     "aliases": [
+      "Geosmin",
+      "smell of rain"
+     ]
+    },
+    {
+     "answer": "2-Methylisoborneol",
+     "tier": "low",
+     "aliases": [
+      "methylisoborneol",
+      "MIB"
+     ]
+    },
+    {
+     "answer": "Zingiberene",
+     "tier": "low"
+    },
+    {
+     "answer": "Santalol",
+     "tier": "low",
+     "aliases": [
+      "alpha-santalol"
+     ]
+    },
+    {
+     "answer": "Vetivone",
+     "tier": "low"
+    },
+    {
+     "answer": "Guaiol",
+     "tier": "low"
+    },
+    {
+     "answer": "Nerolidol",
+     "tier": "low"
+    },
+    {
+     "answer": "Bisabolene",
+     "tier": "low",
+     "aliases": [
+      "beta-bisabolene"
+     ]
+    },
+    {
+     "answer": "Longifolene",
+     "tier": "low"
+    },
+    {
+     "answer": "Irone",
+     "tier": "low",
+     "aliases": [
+      "alpha-irone"
+     ]
+    },
+    {
+     "answer": "Rotundone",
+     "tier": "low"
+    },
+    {
+     "answer": "Damascenone",
+     "tier": "low",
+     "aliases": [
+      "beta-damascenone"
+     ]
+    },
+    {
+     "answer": "Copaene",
+     "tier": "low"
+    },
+    {
+     "answer": "Ambroxan",
+     "tier": "low",
+     "aliases": [
+      "ambroxide"
+     ]
+    },
+    {
+     "answer": "Selinene",
+     "tier": "low"
+    },
+    {
+     "answer": "Elemene",
+     "tier": "low"
     }
    ],
    "reject": [
     "geranylgeraniol",
-    "farnesol",
     "squalene",
     "eugenol",
     "vanillin",
@@ -11845,13 +12553,14 @@
   },
   {
    "id": "natural-products-12",
-   "text": "Name a carotenoid, meaning a carotene or a xanthophyll (smaller cleavage products such as retinal do not count)",
+   "text": "Name a carotenoid",
    "difficulty": "medium",
    "family": "terpenes",
-   "note": "Pea aphids make their own carotenoids with genes their ancestors picked up from fungi.",
+   "note": "Wild salmon are pink because of the astaxanthin in the krill and shrimp they eat. Farmed salmon get it mixed into their feed.",
    "sources": [
     "Category:Carotenoids, https://en.wikipedia.org/wiki/Category:Carotenoids",
-    "General knowledge: carotenoid biosynthesis as taught in plant biochemistry"
+    "General knowledge: carotenoid biosynthesis as taught in plant biochemistry",
+    "General knowledge: astaxanthin as the pigment of salmon flesh, taught in nutrition and biochemistry"
    ],
    "answers": [
     {
@@ -11864,7 +12573,7 @@
     },
     {
      "answer": "Lycopene",
-     "tier": "high"
+     "tier": "well"
     },
     {
      "answer": "Lutein",
@@ -11875,8 +12584,11 @@
      "tier": "high"
     },
     {
-     "answer": "Astaxanthin",
-     "tier": "high"
+     "answer": "Astaxanthin (salmon pink)",
+     "tier": "off",
+     "aliases": [
+      "Astaxanthin"
+     ]
     },
     {
      "answer": "Alpha-carotene",
@@ -11911,15 +12623,15 @@
     },
     {
      "answer": "Neoxanthin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Antheraxanthin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Gamma-carotene",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Staphyloxanthin",
@@ -11927,7 +12639,7 @@
     },
     {
      "answer": "Peridinin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Phytofluene",
@@ -12030,64 +12742,97 @@
     },
     {
      "answer": "Siphonaxanthin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Alloxanthin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dinoxanthin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chlorobactene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rhodopin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Adonirubin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phoenicoxanthin"
      ]
     },
     {
      "answer": "Adonixanthin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mutatochrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Auroxanthin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Luteoxanthin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tunaxanthin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Citranaxanthin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Crocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Crocetin",
+     "tier": "low"
+    },
+    {
+     "answer": "Bixin",
+     "tier": "low",
+     "aliases": [
+      "annatto"
+     ]
+    },
+    {
+     "answer": "Norbixin",
+     "tier": "low"
+    },
+    {
+     "answer": "Xanthophyll",
+     "tier": "mid",
+     "aliases": [
+      "xanthophylls"
+     ]
+    },
+    {
+     "answer": "Lycophyll",
+     "tier": "low"
+    },
+    {
+     "answer": "Apocarotenal",
+     "tier": "low",
+     "aliases": [
+      "beta-apo-8-carotenal"
+     ]
     }
    ],
    "reject": [
     "retinal",
     "retinol",
     "retinoic acid",
-    "crocin",
-    "bixin",
-    "crocetin",
-    "norbixin",
     "rhodopsin",
     "anthocyanin",
     "lycopersene"
@@ -12457,13 +13202,15 @@
   },
   {
    "id": "natural-products-14",
-   "text": "Name a semisynthetic drug: one made by chemically modifying a natural product (used anywhere by the end of 2025)",
+   "text": "Name a medicine made by tweaking a natural product",
    "difficulty": "medium",
    "family": "semisynthetic-drugs",
-   "note": "Much of the world's paclitaxel has been made semisynthetically, starting from a baccatin found in yew needles.",
+   "note": "A wild Mexican yam let chemists mass-produce steroid hormones cheaply, which opened the way to the birth control pill.",
    "sources": [
     "Semisynthesis, https://en.wikipedia.org/wiki/Semisynthesis",
-    "General knowledge: semisynthetic antibiotics, opioids, taxanes, vinca alkaloids, rapalogs and steroids taught in medicinal chemistry"
+    "General knowledge: semisynthetic antibiotics, opioids, taxanes, vinca alkaloids, rapalogs and steroids taught in medicinal chemistry",
+    "Mexican barbasco trade, https://en.wikipedia.org/wiki/Mexican_barbasco_trade",
+    "Synthetic hormones and the Pill, PBS American Experience, https://www.pbs.org/wgbh/americanexperience/features/pill-development-synthetic-hormones"
    ],
    "answers": [
     {
@@ -12627,7 +13374,7 @@
     },
     {
      "answer": "Artemether",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "LSD",
@@ -12654,21 +13401,21 @@
     },
     {
      "answer": "Cabazitaxel",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "jevtana"
      ]
     },
     {
      "answer": "Vinorelbine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "navelbine"
      ]
     },
     {
      "answer": "Teniposide",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "VM-26"
      ]
@@ -12682,19 +13429,19 @@
     },
     {
      "answer": "Oxacillin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Nafcillin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Dicloxacillin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cloxacillin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Piperacillin",
@@ -12705,11 +13452,11 @@
     },
     {
      "answer": "Ticarcillin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Carbenicillin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Rifampin",
@@ -12720,11 +13467,11 @@
     },
     {
      "answer": "Rifabutin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Rifaximin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "xifaxan"
      ]
@@ -12759,7 +13506,7 @@
     },
     {
      "answer": "Dihydroergotamine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "DHE"
      ]
@@ -12770,11 +13517,11 @@
     },
     {
      "answer": "Cabergoline",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Methylergonovine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "methylergometrine",
       "methergine"
@@ -12782,28 +13529,28 @@
     },
     {
      "answer": "Caspofungin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "cancidas"
      ]
     },
     {
      "answer": "Micafungin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "mycamine"
      ]
     },
     {
      "answer": "Anidulafungin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "eraxis"
      ]
     },
     {
      "answer": "Amikacin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Prednisone",
@@ -12838,38 +13585,38 @@
     },
     {
      "answer": "Ceftazidime",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cefotaxime",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cefuroxime",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cefdinir",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cefixime",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Cefoxitin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Methylnaltrexone",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "relistor"
      ]
     },
     {
      "answer": "Mycophenolate mofetil",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "cellcept",
       "MMF"
@@ -12877,31 +13624,31 @@
     },
     {
      "answer": "Telavancin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Dalbavancin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Oritavancin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Apomorphine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Idarubicin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Epirubicin",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Dihydroartemisinin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "artenimol",
       "DHA"
@@ -12909,26 +13656,26 @@
     },
     {
      "answer": "Trabectedin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "yondelis"
      ]
     },
     {
      "answer": "Nalbuphine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Dihydrocodeine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Methylprednisolone",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Budesonide",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Testosterone",
@@ -12944,11 +13691,11 @@
     },
     {
      "answer": "Ethinylestradiol",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Norethindrone",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "norethisterone"
      ]
@@ -12962,35 +13709,35 @@
     },
     {
      "answer": "Voclosporin",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "lupkynis"
      ]
     },
     {
      "answer": "Pimecrolimus",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "elidel"
      ]
     },
     {
      "answer": "Tiotropium",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "spiriva"
      ]
     },
     {
      "answer": "Ipratropium",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "atrovent"
      ]
     },
     {
      "answer": "Hyoscine butylbromide",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "butylscopolamine",
       "buscopan",
@@ -12999,11 +13746,11 @@
     },
     {
      "answer": "Homatropine",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Methscopolamine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "methscopolamine bromide",
       "hyoscine methobromide"
@@ -13944,27 +14691,27 @@
     },
     {
      "answer": "Miglitol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Laninamivir",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Padeliporfin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Carbenoxolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thiocolchicoside",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Metildigoxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methyldigoxin",
       "medigoxin"
@@ -13972,60 +14719,333 @@
     },
     {
      "answer": "Troxerutin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pholcodine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Etorphine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Emamectin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Terguride",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hydroquinidine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dihydroquinidine"
      ]
     },
     {
      "answer": "Belotecan",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cefpimizole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dihydrotachysterol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tibolone",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Meropenem",
+     "tier": "mid"
+    },
+    {
+     "answer": "Imipenem",
+     "tier": "low"
+    },
+    {
+     "answer": "Ertapenem",
+     "tier": "low"
+    },
+    {
+     "answer": "Eribulin",
+     "tier": "low",
+     "aliases": [
+      "halaven"
+     ]
+    },
+    {
+     "answer": "Chloroquine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Hydroxychloroquine",
+     "tier": "mid",
+     "aliases": [
+      "plaquenil"
+     ]
+    },
+    {
+     "answer": "Cephalosporins",
+     "tier": "low",
+     "aliases": [
+      "cephalosporin"
+     ]
+    },
+    {
+     "answer": "Semisynthetic penicillins",
+     "tier": "low",
+     "aliases": [
+      "semisynthetic penicillin"
+     ]
+    },
+    {
+     "answer": "Birth control pill",
+     "tier": "off",
+     "aliases": [
+      "the pill",
+      "birth control",
+      "birth control pills",
+      "oral contraceptive",
+      "oral contraceptives",
+      "contraceptive pill"
+     ]
+    },
+    {
+     "answer": "Metformin",
+     "tier": "high",
+     "aliases": [
+      "glucophage"
+     ]
+    },
+    {
+     "answer": "Atorvastatin",
+     "tier": "mid",
+     "aliases": [
+      "lipitor"
+     ]
+    },
+    {
+     "answer": "Warfarin",
+     "tier": "mid",
+     "aliases": [
+      "coumadin"
+     ]
+    },
+    {
+     "answer": "Semaglutide",
+     "tier": "mid",
+     "aliases": [
+      "ozempic",
+      "wegovy",
+      "rybelsus"
+     ]
+    },
+    {
+     "answer": "Lidocaine",
+     "tier": "mid",
+     "aliases": [
+      "xylocaine"
+     ]
+    },
+    {
+     "answer": "Novocaine",
+     "tier": "mid",
+     "aliases": [
+      "procaine",
+      "novocain"
+     ]
+    },
+    {
+     "answer": "Rosuvastatin",
+     "tier": "low",
+     "aliases": [
+      "crestor"
+     ]
+    },
+    {
+     "answer": "Fluvastatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pitavastatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Tirzepatide",
+     "tier": "low",
+     "aliases": [
+      "mounjaro",
+      "zepbound"
+     ]
+    },
+    {
+     "answer": "Dapagliflozin",
+     "tier": "low",
+     "aliases": [
+      "farxiga"
+     ]
+    },
+    {
+     "answer": "Empagliflozin",
+     "tier": "low",
+     "aliases": [
+      "jardiance"
+     ]
+    },
+    {
+     "answer": "Canagliflozin",
+     "tier": "low",
+     "aliases": [
+      "invokana"
+     ]
+    },
+    {
+     "answer": "Varenicline",
+     "tier": "low",
+     "aliases": [
+      "chantix"
+     ]
+    },
+    {
+     "answer": "Captopril",
+     "tier": "low"
+    },
+    {
+     "answer": "Fingolimod",
+     "tier": "low",
+     "aliases": [
+      "gilenya"
+     ]
+    },
+    {
+     "answer": "Cromolyn",
+     "tier": "low",
+     "aliases": [
+      "cromolyn sodium",
+      "cromoglicate",
+      "cromoglycate"
+     ]
+    },
+    {
+     "answer": "Amiodarone",
+     "tier": "low"
+    },
+    {
+     "answer": "Carfilzomib",
+     "tier": "low",
+     "aliases": [
+      "kyprolis"
+     ]
+    },
+    {
+     "answer": "Brentuximab vedotin",
+     "tier": "low",
+     "aliases": [
+      "adcetris"
+     ]
+    },
+    {
+     "answer": "Neostigmine",
+     "tier": "low"
+    },
+    {
+     "answer": "Rivastigmine",
+     "tier": "low",
+     "aliases": [
+      "exelon"
+     ]
+    },
+    {
+     "answer": "Vorapaxar",
+     "tier": "low"
+    },
+    {
+     "answer": "Cytarabine",
+     "tier": "low",
+     "aliases": [
+      "ara-C"
+     ]
+    },
+    {
+     "answer": "Aztreonam",
+     "tier": "low"
+    },
+    {
+     "answer": "Nabilone",
+     "tier": "low",
+     "aliases": [
+      "cesamet"
+     ]
+    },
+    {
+     "answer": "Methotrexate",
+     "tier": "low"
+    },
+    {
+     "answer": "Mefloquine",
+     "tier": "low",
+     "aliases": [
+      "lariam"
+     ]
+    },
+    {
+     "answer": "Penicillin V",
+     "tier": "low",
+     "aliases": [
+      "phenoxymethylpenicillin"
+     ]
+    },
+    {
+     "answer": "Lixisenatide",
+     "tier": "low"
+    },
+    {
+     "answer": "Insulin glargine",
+     "tier": "low",
+     "aliases": [
+      "lantus"
+     ]
+    },
+    {
+     "answer": "Insulin lispro",
+     "tier": "low",
+     "aliases": [
+      "humalog"
+     ]
+    },
+    {
+     "answer": "Dextromethorphan",
+     "tier": "low",
+     "aliases": [
+      "robitussin",
+      "DXM"
+     ]
+    },
+    {
+     "answer": "Levorphanol",
+     "tier": "low"
+    },
+    {
+     "answer": "Butorphanol",
+     "tier": "low"
     }
    ],
    "reject": [
     "morphine",
-    "dextromethorphan",
-    "levorphanol",
-    "butorphanol",
-    "penicillin",
     "erythromycin",
     "lovastatin",
     "artemisinin",
     "fentanyl",
     "tramadol",
-    "methadone"
+    "methadone",
+    "penicillin",
+    "penicillin G"
    ]
   },
   {

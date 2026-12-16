@@ -3,13 +3,14 @@
  "prompts": [
   {
    "id": "cancer-therapeutics-01",
-   "text": "Name a hallmark or enabling trait of cancer from Hanahan's 2011 (with Weinberg) or 2022 review",
-   "difficulty": "easy",
+   "text": "Name a hallmark of cancer",
+   "difficulty": "medium",
    "family": "hallmarks",
-   "note": "The first list, published in January 2000, had six hallmarks; the 2011 and 2022 versions grew it to fourteen entries in all.",
+   "note": "The first list, published in January 2000, had just six hallmarks; updates in 2011, 2022 and 2026 reworked it and made it longer.",
    "sources": [
     "Hanahan, Hallmarks of Cancer: New Dimensions (2022), abstract, https://pubmed.ncbi.nlm.nih.gov/35022204/",
-    "Wikipedia, The Hallmarks of Cancer, https://en.wikipedia.org/wiki/The_Hallmarks_of_Cancer"
+    "Wikipedia, The Hallmarks of Cancer, https://en.wikipedia.org/wiki/The_Hallmarks_of_Cancer",
+    "Jackson Laboratory blog, Hallmarks of Cancer 2026, https://www.jax.org/news-and-insights/jax-blog/hallmarks-of-cancer-2026"
    ],
    "answers": [
     {
@@ -50,7 +51,8 @@
       "escape apoptosis",
       "blocking apoptosis",
       "avoid apoptosis",
-      "apoptosis resistant"
+      "apoptosis resistant",
+      "resisting programmed cell death"
      ]
     },
     {
@@ -155,7 +157,9 @@
       "unlimited division",
       "immortal cells",
       "infinite division",
-      "replicative potential"
+      "replicative potential",
+      "cell immortality",
+      "establishing replicative immortality"
      ]
     },
     {
@@ -174,7 +178,13 @@
       "loss of contact inhibition",
       "loss of growth inhibition",
       "evade growth suppressors",
-      "evade tumor suppressors"
+      "evade tumor suppressors",
+      "anti-growth signals",
+      "insensitivity to growth inhibitors",
+      "growth suppressors",
+      "tumor suppressor evasion",
+      "inactivating growth suppressors",
+      "inactivating tumor suppressors"
      ]
     },
     {
@@ -216,7 +226,8 @@
       "increased glycolysis",
       "altered cellular metabolism",
       "reprogramming metabolism",
-      "dysregulated energetics"
+      "dysregulated energetics",
+      "reprogrammed metabolism"
      ]
     },
     {
@@ -255,30 +266,31 @@
     },
     {
      "answer": "Senescent cells",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "senescence",
       "cellular senescence"
      ]
     },
     {
-     "answer": "Polymorphic microbiomes",
+     "answer": "Microbiome",
      "tier": "off",
      "aliases": [
-      "microbiome",
       "microbiomes",
       "gut microbiome",
       "microbiota",
       "tumor microbiome",
-      "bacteria"
+      "bacteria",
+      "gut bacteria",
+      "Polymorphic microbiomes"
      ]
     }
    ]
   },
   {
    "id": "cancer-therapeutics-02",
-   "text": "Name a human tumor suppressor gene (anything OncoKB classes as one counts)",
-   "difficulty": "easy",
+   "text": "Name a tumor suppressor gene",
+   "difficulty": "medium",
    "family": "cancer-genes",
    "note": "Alfred Knudson worked out the two-hit idea in 1971 from retinoblastoma case statistics, years before anyone had cloned a tumor suppressor.",
    "sources": [
@@ -426,7 +438,6 @@
      "tier": "mid",
      "aliases": [
       "BAF250A",
-      "C10rf4",
       "BAF250",
       "B120",
       "C1orf4",
@@ -611,14 +622,16 @@
      ]
     },
     {
-     "answer": "NF2",
-     "tier": "mid",
+     "answer": "Merlin (NF2)",
+     "tier": "off",
      "aliases": [
       "merlin",
       "neurofibromin 2",
       "schwannomin",
       "BANF",
-      "merlin-1"
+      "NF2",
+      "merlin protein",
+      "NF2 merlin"
      ]
     },
     {
@@ -2348,7 +2361,8 @@
      "answer": "LATS1",
      "tier": "low",
      "aliases": [
-      "WARTS"
+      "WARTS",
+      "large tumor suppressor kinase 1"
      ]
     },
     {
@@ -3706,7 +3720,7 @@
     },
     {
      "answer": "ACP3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ACPP",
       "TM-PAP"
@@ -3714,14 +3728,14 @@
     },
     {
      "answer": "AFDN",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MLLT4"
      ]
     },
     {
      "answer": "APLNR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "APJR",
       "FLJ90771",
@@ -3730,7 +3744,7 @@
     },
     {
      "answer": "ATP6V1B2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HO57",
       "ATP6B2"
@@ -3738,14 +3752,14 @@
     },
     {
      "answer": "BRSK1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KIAA1811"
      ]
     },
     {
      "answer": "CHTF8",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CTF8",
       "FLJ20400"
@@ -3753,7 +3767,7 @@
     },
     {
      "answer": "CTDNEP1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DULLARD",
       "HSA011916",
@@ -3762,7 +3776,7 @@
     },
     {
      "answer": "CYLD",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cylindromatosis",
       "USPL2",
@@ -3772,7 +3786,7 @@
     },
     {
      "answer": "DIS3L2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FAM6A",
       "FLJ36974",
@@ -3781,7 +3795,7 @@
     },
     {
      "answer": "ECT2L",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C6orf91",
       "ARHGEF32",
@@ -3791,7 +3805,7 @@
     },
     {
      "answer": "FLCN",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "folliculin",
       "DENND8B",
@@ -3801,7 +3815,7 @@
     },
     {
      "answer": "H1-3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HIST1H1D",
       "H1s-2",
@@ -3810,18 +3824,18 @@
     },
     {
      "answer": "LZTR1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BTBD29"
      ]
     },
     {
      "answer": "MAL2",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MOB3B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C9orf35",
       "MOBKL2B",
@@ -3831,14 +3845,14 @@
     },
     {
      "answer": "PIGA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GPI3"
      ]
     },
     {
      "answer": "PRKN",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "parkin",
       "PARK2",
@@ -3847,11 +3861,11 @@
     },
     {
      "answer": "QKI",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SH2D1A",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IMD5",
       "DSHP"
@@ -3859,7 +3873,7 @@
     },
     {
      "answer": "SPRTN",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DVC1",
       "C1orf124",
@@ -3869,7 +3883,7 @@
     },
     {
      "answer": "TENT5C",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FAM46C",
       "FLJ20202"
@@ -3877,7 +3891,7 @@
     },
     {
      "answer": "TMEM127",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FLJ22257",
       "FLJ20507"
@@ -3885,7 +3899,7 @@
     },
     {
      "answer": "TUSC3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SLC58A2",
       "MGC13453",
@@ -3897,7 +3911,7 @@
     },
     {
      "answer": "ZNF750",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FLJ13841",
       "Zfp750"
@@ -3914,8 +3928,8 @@
   },
   {
    "id": "cancer-therapeutics-03",
-   "text": "Name a human oncogene (anything OncoKB classes as one counts)",
-   "difficulty": "easy",
+   "text": "Name an oncogene",
+   "difficulty": "medium",
    "family": "cancer-genes",
    "note": "The first oncogene, src, turned up in a chicken virus, and in 1976 Bishop and Varmus's lab showed that it had been copied from a normal cell gene.",
    "sources": [
@@ -8145,14 +8159,16 @@
      ]
     },
     {
-     "answer": "ZBTB7A",
-     "tier": "low",
+     "answer": "Pokemon (ZBTB7A)",
+     "tier": "off",
      "aliases": [
       "FBI-1",
       "ZBTB7",
       "pokemon",
       "ZNF857A",
-      "DKFZp547O146"
+      "DKFZp547O146",
+      "ZBTB7A",
+      "pokemon gene"
      ]
     },
     {
@@ -8173,7 +8189,7 @@
     },
     {
      "answer": "ADGRA2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DKFZp434C211",
       "KIAA1531",
@@ -8185,7 +8201,7 @@
     },
     {
      "answer": "AVIL",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FLJ12386",
       "ADVIL",
@@ -8194,11 +8210,11 @@
     },
     {
      "answer": "BAALC",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CALR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cC1qR",
       "FLJ26680"
@@ -8206,21 +8222,21 @@
     },
     {
      "answer": "CEP43",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FGFR1OP"
      ]
     },
     {
      "answer": "DEK",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "D6S231E"
      ]
     },
     {
      "answer": "EZHIP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CXorf67",
       "CATACOMB"
@@ -8228,11 +8244,11 @@
     },
     {
      "answer": "FGF19",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "GTF2I",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "WBSCR6",
       "DIWS",
@@ -8244,7 +8260,7 @@
     },
     {
      "answer": "H3C2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H3FL",
       "HIST1H3B"
@@ -8252,32 +8268,32 @@
     },
     {
      "answer": "KIAA1549",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "LASP1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MLN50"
      ]
     },
     {
      "answer": "MAS1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MAS"
      ]
     },
     {
      "answer": "MCF2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DBL"
      ]
     },
     {
      "answer": "MN1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MGCR",
       "MGCR1",
@@ -8286,14 +8302,14 @@
     },
     {
      "answer": "MOS",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "c-Mos"
      ]
     },
     {
      "answer": "MYCL",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "L-Myc",
       "bHLHe38",
@@ -8302,7 +8318,7 @@
     },
     {
      "answer": "NUP98",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NUP96",
       "Nup98-96",
@@ -8311,21 +8327,21 @@
     },
     {
      "answer": "PLAG1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ZNF912"
      ]
     },
     {
      "answer": "PRCC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RCCP1"
      ]
     },
     {
      "answer": "RIT1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RIBB",
       "MGC125864",
@@ -8335,7 +8351,7 @@
     },
     {
      "answer": "SF3B1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Prp10",
       "SF3b155",
@@ -8346,7 +8362,7 @@
     },
     {
      "answer": "SHOC2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SUR-8",
       "SOC-2",
@@ -8355,28 +8371,30 @@
     },
     {
      "answer": "SKI",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "c-Ski"
+      "c-Ski",
+      "v-ski",
+      "Sloan-Kettering Institute oncogene"
      ]
     },
     {
      "answer": "SS18",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SSXT"
      ]
     },
     {
      "answer": "STK19",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "D6S60"
      ]
     },
     {
      "answer": "TFE3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TFEA",
       "bHLHe33"
@@ -8384,7 +8402,7 @@
     },
     {
      "answer": "TLX1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TCL3",
       "HOX11"
@@ -8392,7 +8410,7 @@
     },
     {
      "answer": "UBTF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NOR-90",
       "UBF2",
@@ -8401,7 +8419,7 @@
     },
     {
      "answer": "XPO1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CRM1",
       "exportin 1"
@@ -8421,8 +8439,8 @@
   },
   {
    "id": "cancer-therapeutics-04",
-   "text": "Name a classic cytotoxic chemotherapy drug that the FDA had approved by the end of 2025 (not a targeted drug)",
-   "difficulty": "easy",
+   "text": "Name a chemotherapy drug",
+   "difficulty": "medium",
    "family": "chemo-drugs",
    "note": "Cytotoxic chemotherapy grew out of wartime research on mustard gas: nitrogen mustard was given to a lymphoma patient in 1942.",
    "sources": [
@@ -8948,21 +8966,21 @@
     },
     {
      "answer": "Lurbinectedin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Zepzelca"
      ]
     },
     {
      "answer": "Mitotane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lysodren"
      ]
     },
     {
      "answer": "Omacetaxine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "homoharringtonine",
       "Synribo",
@@ -8971,14 +8989,14 @@
     },
     {
      "answer": "Estramustine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Emcyt"
      ]
     },
     {
      "answer": "Plicamycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mithramycin",
       "Mithracin"
@@ -8986,43 +9004,92 @@
     },
     {
      "answer": "Uracil mustard",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "uramustine"
      ]
     },
     {
      "answer": "Pipobroman",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Vercyte"
      ]
     },
     {
      "answer": "Treosulfan",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Grafapex"
+     ]
+    },
+    {
+     "answer": "Arsenic trioxide",
+     "tier": "off",
+     "aliases": [
+      "arsenic",
+      "Trisenox",
+      "ATO"
+     ]
+    },
+    {
+     "answer": "Camptothecin",
+     "tier": "low",
+     "aliases": [
+      "CPT"
+     ]
+    },
+    {
+     "answer": "Nedaplatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Lobaplatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Vindesine",
+     "tier": "low"
+    },
+    {
+     "answer": "Nimustine",
+     "tier": "low",
+     "aliases": [
+      "ACNU"
+     ]
+    },
+    {
+     "answer": "Raltitrexed",
+     "tier": "low",
+     "aliases": [
+      "Tomudex"
+     ]
+    },
+    {
+     "answer": "Amrubicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pirarubicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Tegafur",
+     "tier": "low",
+     "aliases": [
+      "UFT",
+      "S-1"
      ]
     }
    ],
    "reject": [
-    "nedaplatin",
-    "lobaplatin",
-    "vindesine",
-    "nimustine",
-    "raltitrexed",
-    "amrubicin",
-    "pirarubicin",
-    "camptothecin",
     "colchicine",
-    "mustard gas",
-    "arsenic trioxide"
+    "mustard gas"
    ]
   },
   {
    "id": "cancer-therapeutics-05",
-   "text": "Name a cancer or tumor, benign ones included, whose name ends in \"-oma\"",
+   "text": "Name a cancer or tumor whose name ends in \"-oma\"",
    "difficulty": "easy",
    "family": "cancer-words",
    "note": "Not every -oma is a tumor: a hematoma is pooled blood and a granuloma is a cluster of immune cells.",
@@ -9156,7 +9223,7 @@
     },
     {
      "answer": "Teratoma",
-     "tier": "mid"
+     "tier": "off"
     },
     {
      "answer": "Papilloma",
@@ -9692,69 +9759,69 @@
     },
     {
      "answer": "Ameloblastoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chloroma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Arrhenoblastoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "androblastoma"
      ]
     },
     {
      "answer": "Hibernoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pituicytoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Odontoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Elastofibroma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nesidioblastoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tricholemmoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "trichilemmoma"
      ]
     },
     {
      "answer": "Poroma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Glomangioma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thecoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Aldosteronoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Epithelioma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lymphoepithelioma",
-     "tier": "off"
+     "tier": "low"
     }
    ],
    "reject": [
@@ -9804,7 +9871,11 @@
       "eyebrow loss",
       "eyelash loss",
       "hair thinning",
-      "thinning hair"
+      "thinning hair",
+      "going bald",
+      "losing your hair",
+      "lose hair",
+      "hair falling out"
      ]
     },
     {
@@ -9816,7 +9887,12 @@
       "throwing up",
       "emesis",
       "puking",
-      "CINV"
+      "CINV",
+      "sickness",
+      "feeling sick",
+      "queasiness",
+      "nauseous",
+      "upset stomach"
      ]
     },
     {
@@ -9826,7 +9902,10 @@
       "tiredness",
       "exhaustion",
       "tired",
-      "weakness"
+      "weakness",
+      "feeling tired",
+      "low energy",
+      "lethargy"
      ]
     },
     {
@@ -9852,7 +9931,9 @@
       "immunocompromised",
       "lymphopenia",
       "sepsis",
-      "low immunity"
+      "low immunity",
+      "neutropenic sepsis",
+      "susceptibility to infection"
      ]
     },
     {
@@ -9863,7 +9944,8 @@
       "cachexia",
       "nutrition problems",
       "muscle loss",
-      "weight changes"
+      "weight changes",
+      "losing weight"
      ]
     },
     {
@@ -9891,7 +9973,9 @@
      "answer": "Diarrhea",
      "tier": "high",
      "aliases": [
-      "diarrhoea"
+      "diarrhoea",
+      "loose stool",
+      "loose stools"
      ]
     },
     {
@@ -9970,7 +10054,10 @@
     },
     {
      "answer": "Constipation",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "constipated"
+     ]
     },
     {
      "answer": "Heart damage",
@@ -9980,7 +10067,9 @@
       "cardiomyopathy",
       "heart failure",
       "cardiac toxicity",
-      "arrhythmia"
+      "arrhythmia",
+      "heart problems",
+      "heart toxicity"
      ]
     },
     {
@@ -10004,7 +10093,11 @@
       "itching",
       "hyperpigmentation",
       "skin darkening",
-      "photosensitivity"
+      "photosensitivity",
+      "skin problems",
+      "sunburn",
+      "sun sensitivity",
+      "dry or itchy skin"
      ]
     },
     {
@@ -10055,7 +10148,8 @@
      "answer": "Dry mouth",
      "tier": "mid",
      "aliases": [
-      "xerostomia"
+      "xerostomia",
+      "mouth dryness"
      ]
     },
     {
@@ -10194,7 +10288,6 @@
       "urinary problems",
       "cystitis",
       "blood in urine",
-      "red urine",
       "bladder problems"
      ]
     },
@@ -10300,14 +10393,6 @@
      ]
     },
     {
-     "answer": "Death",
-     "tier": "low",
-     "aliases": [
-      "dying",
-      "mortality"
-     ]
-    },
-    {
      "answer": "Low blood pressure",
      "tier": "low",
      "aliases": [
@@ -10324,7 +10409,7 @@
     },
     {
      "answer": "Hand-foot syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "palmar-plantar erythrodysesthesia",
       "palmar-plantar erythema",
@@ -10333,7 +10418,7 @@
     },
     {
      "answer": "Tumor lysis syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TLS",
       "hyperuricemia"
@@ -10341,7 +10426,7 @@
     },
     {
      "answer": "Extravasation injury",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "extravasation",
       "tissue necrosis",
@@ -10352,7 +10437,7 @@
     },
     {
      "answer": "Cold sensitivity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cold dysesthesia",
       "Raynaud phenomenon",
@@ -10361,32 +10446,57 @@
     },
     {
      "answer": "Differentiation syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Loss of fingerprints",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fingerprint loss"
      ]
     },
     {
      "answer": "Hiccups",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Veno-occlusive disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sinusoidal obstruction syndrome",
       "VOD"
+     ]
+    },
+    {
+     "answer": "Curly hair",
+     "tier": "off",
+     "aliases": [
+      "chemo curls",
+      "curly hair regrowth",
+      "hair grows back curly",
+      "hair growing back curly",
+      "hair texture change",
+      "different hair texture",
+      "change in hair texture",
+      "curls"
+     ]
+    },
+    {
+     "answer": "Red urine",
+     "tier": "low",
+     "aliases": [
+      "red pee",
+      "pink urine",
+      "orange urine",
+      "urine color change",
+      "discolored urine"
      ]
     }
    ]
   },
   {
    "id": "cancer-therapeutics-07",
-   "text": "Name a kind of cancer treatment (a type of therapy, not one named drug)",
+   "text": "Name a kind of cancer treatment",
    "difficulty": "easy",
    "family": "cancer-care",
    "note": "The Edwin Smith papyrus of ancient Egypt describes tumors of the breast and says bluntly of the disease that there is no treatment.",
@@ -10401,7 +10511,10 @@
      "answer": "Chemotherapy",
      "tier": "well",
      "aliases": [
-      "chemo"
+      "chemo",
+      "cytotoxic therapy",
+      "chemo drugs",
+      "cytotoxic chemotherapy"
      ]
     },
     {
@@ -10413,11 +10526,14 @@
       "x-rays",
       "external beam radiation",
       "radiation treatment",
-      "gamma knife",
       "stereotactic radiosurgery",
       "SBRT",
       "radiosurgery",
-      "IMRT"
+      "IMRT",
+      "x-ray therapy",
+      "X-ray treatment",
+      "external beam",
+      "linear accelerator"
      ]
     },
     {
@@ -10434,14 +10550,22 @@
       "surgical removal",
       "Whipple procedure",
       "Mohs surgery",
-      "operation"
+      "operation",
+      "tumor resection",
+      "surgical removal of tumor",
+      "removing the tumor",
+      "cutting it out",
+      "prostatectomy",
+      "colectomy"
      ]
     },
     {
      "answer": "Immunotherapy",
      "tier": "high",
      "aliases": [
-      "immune therapy"
+      "immune therapy",
+      "immuno-oncology",
+      "immune treatment"
      ]
     },
     {
@@ -10474,7 +10598,11 @@
       "protein degraders",
       "degraders",
       "PROTACs",
-      "inhibitors"
+      "inhibitors",
+      "small molecule inhibitor",
+      "molecular targeted therapy",
+      "Gleevec",
+      "imatinib"
      ]
     },
     {
@@ -10488,7 +10616,11 @@
       "antiestrogen therapy",
       "ADT",
       "aromatase inhibitors",
-      "hormone treatment"
+      "hormone treatment",
+      "androgen deprivation",
+      "hormone blockade",
+      "anti-hormone therapy",
+      "tamoxifen"
      ]
     },
     {
@@ -10500,7 +10632,17 @@
       "checkpoint inhibitor therapy",
       "immune checkpoint blockade",
       "anti-PD-1",
-      "PD-1 inhibitors"
+      "PD-1 inhibitors",
+      "checkpoint inhibitor",
+      "PD-1 blockade",
+      "PD-1 inhibitor",
+      "anti-PD-L1",
+      "anti-CTLA-4",
+      "Keytruda",
+      "pembrolizumab",
+      "nivolumab",
+      "ipilimumab",
+      "CTLA-4 blockade"
      ]
     },
     {
@@ -10528,7 +10670,9 @@
       "neoantigen vaccine",
       "dendritic cell vaccine",
       "vaccine",
-      "cancer vaccines"
+      "cancer vaccines",
+      "Provenge",
+      "sipuleucel-T"
      ]
     },
     {
@@ -10631,7 +10775,10 @@
       "targeted alpha therapy",
       "radioligand",
       "radioligands",
-      "radiopharmaceutical"
+      "radiopharmaceutical",
+      "Lutathera",
+      "Pluvicto",
+      "lutetium"
      ]
     },
     {
@@ -10706,7 +10853,9 @@
       "IL-2 therapy",
       "interferon",
       "IL-2",
-      "cytokines"
+      "cytokines",
+      "interleukin",
+      "interferon alpha"
      ]
     },
     {
@@ -10798,17 +10947,19 @@
     },
     {
      "answer": "Tumor treating fields",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TTFields",
       "Optune",
       "tumour treating fields",
-      "electric fields"
+      "electric fields",
+      "tumor treatment fields",
+      "TTF"
      ]
     },
     {
      "answer": "HIPEC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hyperthermic intraperitoneal chemotherapy",
       "heated chemotherapy",
@@ -10817,7 +10968,7 @@
     },
     {
      "answer": "High-intensity focused ultrasound",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HIFU",
       "focused ultrasound",
@@ -10827,38 +10978,48 @@
     },
     {
      "answer": "Donor lymphocyte infusion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DLI"
      ]
     },
     {
      "answer": "Bacterial therapy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BCG",
       "Coley's toxins",
       "bacteriotherapy",
       "BCG therapy",
-      "BCG immunotherapy"
+      "BCG immunotherapy",
+      "Coley toxin"
      ]
     },
     {
      "answer": "Isolated limb perfusion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "limb perfusion"
      ]
     },
     {
      "answer": "Photothermal therapy",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Gamma Knife",
+     "tier": "off",
+     "aliases": [
+      "gamma knife surgery",
+      "gamma knife radiosurgery",
+      "gamma knife radiation"
+     ]
     }
    ]
   },
   {
    "id": "cancer-therapeutics-08",
-   "text": "Name an organ or tissue where cancer that began somewhere else is known to spread",
+   "text": "Name an organ or tissue that cancer often spreads to",
    "difficulty": "easy",
    "family": "metastasis",
    "note": "In 1889 the surgeon Stephen Paget compared spreading tumor cells to seeds that only take root in the right soil.",
@@ -10886,7 +11047,7 @@
     },
     {
      "answer": "Brain",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "cerebrum",
       "CNS",
@@ -10916,7 +11077,7 @@
     },
     {
      "answer": "Lymph nodes",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "lymph node",
       "sentinel lymph node",
@@ -10990,7 +11151,8 @@
      "tier": "mid",
      "aliases": [
       "lung lining",
-      "pleural cavity"
+      "pleural cavity",
+      "chest cavity"
      ]
     },
     {
@@ -11154,16 +11316,6 @@
      "tier": "low"
     },
     {
-     "answer": "Nasal cavity",
-     "tier": "low",
-     "aliases": [
-      "nose",
-      "sinuses",
-      "paranasal sinus",
-      "nasal"
-     ]
-    },
-    {
      "answer": "Mouth",
      "tier": "low",
      "aliases": [
@@ -11201,10 +11353,6 @@
      ]
     },
     {
-     "answer": "Urethra",
-     "tier": "low"
-    },
-    {
      "answer": "Cervix",
      "tier": "low"
     },
@@ -11220,50 +11368,25 @@
      "tier": "low"
     },
     {
-     "answer": "Placenta",
-     "tier": "off"
-    },
-    {
      "answer": "Pituitary gland",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pituitary"
      ]
     },
     {
-     "answer": "Navel",
+     "answer": "Belly button",
      "tier": "off",
      "aliases": [
       "umbilicus",
-      "belly button",
-      "Sister Mary Joseph nodule"
+      "Sister Mary Joseph nodule",
+      "umbilical",
+      "Navel"
      ]
-    },
-    {
-     "answer": "Tonsil",
-     "tier": "off",
-     "aliases": [
-      "tonsils"
-     ]
-    },
-    {
-     "answer": "Penis",
-     "tier": "off"
-    },
-    {
-     "answer": "Larynx",
-     "tier": "off",
-     "aliases": [
-      "voice box"
-     ]
-    },
-    {
-     "answer": "Parathyroid",
-     "tier": "off"
     },
     {
      "answer": "Peripheral nerves",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nerves",
       "nerve",
@@ -11271,14 +11394,38 @@
      ]
     },
     {
-     "answer": "Ear",
-     "tier": "off"
+     "answer": "Nasal cavity",
+     "tier": "low",
+     "aliases": [
+      "nose",
+      "sinuses",
+      "paranasal sinus",
+      "nasal"
+     ]
+    },
+    {
+     "answer": "Placenta",
+     "tier": "low"
+    },
+    {
+     "answer": "Tonsil",
+     "tier": "low",
+     "aliases": [
+      "tonsils"
+     ]
+    },
+    {
+     "answer": "Larynx",
+     "tier": "low",
+     "aliases": [
+      "voice box"
+     ]
     }
    ]
   },
   {
    "id": "cancer-therapeutics-09",
-   "text": "Name a virus, bacterium or parasite that IARC ranks as a known, probable or possible human carcinogen (by the end of 2025)",
+   "text": "Name a virus, bacterium or parasite that can cause cancer",
    "difficulty": "medium",
    "family": "oncogenic-infections",
    "note": "Peyton Rous showed in 1911 that a cell-free filtrate could pass on a chicken tumor, and waited until 1966 for his Nobel Prize.",
@@ -11299,7 +11446,9 @@
       "HPV18",
       "papillomavirus",
       "HPV33",
-      "HPV31"
+      "HPV31",
+      "genital warts virus",
+      "cervical cancer virus"
      ]
     },
     {
@@ -11307,7 +11456,10 @@
      "tier": "high",
      "aliases": [
       "H. pylori",
-      "Helicobacter"
+      "Helicobacter",
+      "stomach bacteria",
+      "ulcer bacteria",
+      "pylori"
      ]
     },
     {
@@ -11317,7 +11469,9 @@
       "EBV",
       "HHV-4",
       "human herpesvirus 4",
-      "Epstein Barr"
+      "Epstein Barr",
+      "mono virus",
+      "mononucleosis virus"
      ]
     },
     {
@@ -11331,7 +11485,7 @@
     },
     {
      "answer": "Hepatitis C virus",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "HCV",
       "hepatitis C",
@@ -11345,7 +11499,8 @@
       "HTLV-1",
       "HTLV",
       "human T-lymphotropic virus 1",
-      "human T-cell lymphotropic virus"
+      "human T-cell lymphotropic virus",
+      "human T-lymphotropic virus"
      ]
     },
     {
@@ -11361,7 +11516,7 @@
     },
     {
      "answer": "HIV",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "HIV-1",
       "human immunodeficiency virus",
@@ -11434,17 +11589,18 @@
     },
     {
      "answer": "Opisthorchis viverrini",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "liver fluke",
       "Southeast Asian liver fluke",
       "Opisthorchis",
-      "liver flukes"
+      "liver flukes",
+      "O. viverrini"
      ]
     },
     {
      "answer": "Clonorchis sinensis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Clonorchis",
       "Chinese liver fluke"
@@ -11452,7 +11608,7 @@
     },
     {
      "answer": "Hepatitis D virus",
-     "tier": "off",
+     "tier": "mid",
      "aliases": [
       "HDV",
       "hepatitis D",
@@ -11463,15 +11619,142 @@
     },
     {
      "answer": "Schistosoma japonicum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "S. japonicum"
+     ]
+    },
+    {
+     "answer": "Fusobacterium nucleatum",
+     "tier": "low",
+     "aliases": [
+      "Fusobacterium",
+      "F. nucleatum",
+      "Fusobacteria"
+     ]
+    },
+    {
+     "answer": "Salmonella Typhi",
+     "tier": "low",
+     "aliases": [
+      "Salmonella",
+      "typhoid bacteria",
+      "S. typhi"
+     ]
+    },
+    {
+     "answer": "Rous sarcoma virus",
+     "tier": "off",
+     "aliases": [
+      "Rous virus",
+      "Rous sarcoma",
+      "Rous",
+      "chicken sarcoma virus",
+      "chicken virus"
+     ]
+    },
+    {
+     "answer": "SV40",
+     "tier": "low",
+     "aliases": [
+      "simian virus 40",
+      "simian virus"
+     ]
+    },
+    {
+     "answer": "Polyomavirus",
+     "tier": "low",
+     "aliases": [
+      "polyomaviruses"
+     ]
+    },
+    {
+     "answer": "Colibactin-producing E. coli",
+     "tier": "low",
+     "aliases": [
+      "E. coli",
+      "Escherichia coli",
+      "pks E. coli",
+      "pks+ E. coli",
+      "colibactin"
+     ]
+    },
+    {
+     "answer": "Streptococcus gallolyticus",
+     "tier": "low",
+     "aliases": [
+      "Streptococcus bovis",
+      "S. bovis",
+      "Strep bovis",
+      "S. gallolyticus"
+     ]
+    },
+    {
+     "answer": "Mouse mammary tumor virus",
+     "tier": "low",
+     "aliases": [
+      "MMTV"
+     ]
+    },
+    {
+     "answer": "Murine leukemia virus",
+     "tier": "low",
+     "aliases": [
+      "MuLV",
+      "MLV",
+      "mouse leukemia virus",
+      "Moloney murine leukemia virus",
+      "Abelson murine leukemia virus"
+     ]
+    },
+    {
+     "answer": "Feline leukemia virus",
+     "tier": "low",
+     "aliases": [
+      "FeLV",
+      "cat leukemia virus"
+     ]
+    },
+    {
+     "answer": "Avian leukosis virus",
+     "tier": "low",
+     "aliases": [
+      "ALV"
+     ]
+    },
+    {
+     "answer": "Marek's disease virus",
+     "tier": "low",
+     "aliases": [
+      "Marek disease virus",
+      "Mareks"
+     ]
+    },
+    {
+     "answer": "Adenovirus",
+     "tier": "low",
+     "aliases": [
+      "adenoviruses"
+     ]
+    },
+    {
+     "answer": "Chlamydia",
+     "tier": "low",
+     "aliases": [
+      "Chlamydia trachomatis"
+     ]
+    },
+    {
+     "answer": "Bacteroides fragilis",
+     "tier": "low",
+     "aliases": [
+      "Bacteroides",
+      "B. fragilis"
      ]
     }
    ],
    "reject": [
     "HTLV-2",
-    "SV40",
     "hepatitis A",
     "hepatitis E",
     "Schistosoma mansoni"
@@ -11850,7 +12133,7 @@
   },
   {
    "id": "cancer-therapeutics-11",
-   "text": "Name a hormone-therapy drug FDA-approved to treat or prevent breast or prostate cancer (by the end of 2025)",
+   "text": "Name a hormone therapy drug for breast or prostate cancer",
    "difficulty": "medium",
    "family": "hormone-therapy",
    "note": "Charles Huggins won a 1966 Nobel Prize for showing that prostate cancers feed on male hormones and shrink without them.",
@@ -11862,7 +12145,8 @@
     "FDA Novel Drug Approvals 2025, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025",
     "FDA labels via openFDA (estradiol, conjugated estrogens, testosterone enanthate, methyltestosterone), https://open.fda.gov/apis/drug/label/",
     "Wikipedia, Esterified estrogens, https://en.wikipedia.org/wiki/Esterified_estrogens",
-    "General knowledge: Huggins and the 1966 Nobel Prize"
+    "General knowledge: Huggins and the 1966 Nobel Prize",
+    "Wikipedia, Vepdegestrant, https://en.wikipedia.org/wiki/Vepdegestrant"
    ],
    "answers": [
     {
@@ -11878,7 +12162,8 @@
      "answer": "Enzalutamide",
      "tier": "high",
      "aliases": [
-      "Xtandi"
+      "Xtandi",
+      "MDV3100"
      ]
     },
     {
@@ -11890,14 +12175,14 @@
     },
     {
      "answer": "Letrozole",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Femara"
      ]
     },
     {
      "answer": "Anastrozole",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Arimidex"
      ]
@@ -12054,15 +12339,6 @@
      ]
     },
     {
-     "answer": "Conjugated estrogens",
-     "tier": "low",
-     "aliases": [
-      "Premarin",
-      "conjugated estrogen",
-      "conjugated equine estrogens"
-     ]
-    },
-    {
      "answer": "Esterified estrogens",
      "tier": "low",
      "aliases": [
@@ -12081,14 +12357,14 @@
     },
     {
      "answer": "Abarelix",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Plenaxis"
      ]
     },
     {
      "answer": "Fluoxymesterone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Halotestin",
       "Androxy"
@@ -12096,7 +12372,7 @@
     },
     {
      "answer": "Testosterone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "testosterone enanthate",
       "Delatestryl"
@@ -12104,29 +12380,132 @@
     },
     {
      "answer": "Testolactone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Teslac"
      ]
     },
     {
      "answer": "Polyestradiol phosphate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Estradurin"
+     ]
+    },
+    {
+     "answer": "Ketoconazole",
+     "tier": "low",
+     "aliases": [
+      "Nizoral"
+     ]
+    },
+    {
+     "answer": "Cyproterone acetate",
+     "tier": "low",
+     "aliases": [
+      "cyproterone",
+      "Androcur"
+     ]
+    },
+    {
+     "answer": "Buserelin",
+     "tier": "low",
+     "aliases": [
+      "Suprefact"
+     ]
+    },
+    {
+     "answer": "Formestane",
+     "tier": "low",
+     "aliases": [
+      "Lentaron"
+     ]
+    },
+    {
+     "answer": "Fosfestrol",
+     "tier": "low"
+    },
+    {
+     "answer": "Camizestrant",
+     "tier": "low",
+     "aliases": [
+      "Etcamah"
+     ]
+    },
+    {
+     "answer": "Giredestrant",
+     "tier": "low",
+     "aliases": [
+      "Wilserdly"
+     ]
+    },
+    {
+     "answer": "Vepdegestrant",
+     "tier": "low",
+     "aliases": [
+      "ARV-471",
+      "Veppanu"
+     ]
+    },
+    {
+     "answer": "Aromatase inhibitor",
+     "tier": "mid",
+     "aliases": [
+      "aromatase inhibitors",
+      "AI",
+      "AIs"
+     ]
+    },
+    {
+     "answer": "Antiandrogen",
+     "tier": "mid",
+     "aliases": [
+      "antiandrogens",
+      "anti-androgens",
+      "androgen receptor blocker",
+      "androgen receptor antagonist"
+     ]
+    },
+    {
+     "answer": "GnRH agonist",
+     "tier": "low",
+     "aliases": [
+      "LHRH agonist",
+      "GnRH analog",
+      "GnRH analogue",
+      "LHRH analog"
+     ]
+    },
+    {
+     "answer": "SERM",
+     "tier": "low",
+     "aliases": [
+      "selective estrogen receptor modulator",
+      "selective estrogen receptor modulators",
+      "SERMs"
+     ]
+    },
+    {
+     "answer": "SERD",
+     "tier": "low",
+     "aliases": [
+      "selective estrogen receptor degrader",
+      "SERDs",
+      "estrogen receptor degrader"
+     ]
+    },
+    {
+     "answer": "Premarin",
+     "tier": "off",
+     "aliases": [
+      "conjugated estrogens",
+      "conjugated estrogen",
+      "conjugated equine estrogens"
      ]
     }
    ],
    "reject": [
-    "camizestrant",
-    "vepdegestrant",
-    "giredestrant",
-    "formestane",
-    "cyproterone",
-    "buserelin",
-    "ketoconazole",
-    "finasteride",
-    "fosfestrol"
+    "finasteride"
    ]
   },
   {
@@ -12546,7 +12925,7 @@
   },
   {
    "id": "cancer-therapeutics-13",
-   "text": "Name an inherited syndrome or genetic disorder that raises a person's risk of cancer",
+   "text": "Name an inherited condition that raises the risk of cancer",
    "difficulty": "medium",
    "family": "hereditary-cancer",
    "note": "Pathologist Aldred Warthin published the first known Lynch syndrome family in 1913, after a seamstress he knew told him how many of her relatives had died of cancer.",
@@ -12590,7 +12969,7 @@
     },
     {
      "answer": "Hereditary breast and ovarian cancer syndrome",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "HBOC",
       "BRCA mutation",
@@ -12599,7 +12978,13 @@
       "BRCA syndrome",
       "hereditary breast cancer",
       "BRCA",
-      "PALB2"
+      "PALB2",
+      "hereditary breast and ovarian cancer",
+      "BRCA1 mutation",
+      "BRCA2 mutation",
+      "BRCA mutations",
+      "BRCA1/2",
+      "BRCA gene"
      ]
     },
     {
@@ -12609,14 +12994,17 @@
       "FAP",
       "APC",
       "Gardner syndrome",
-      "adenomatous polyposis coli"
+      "adenomatous polyposis coli",
+      "APC mutation",
+      "familial polyposis"
      ]
     },
     {
      "answer": "Xeroderma pigmentosum",
      "tier": "high",
      "aliases": [
-      "XP"
+      "XP",
+      "moonlight children"
      ]
     },
     {
@@ -12625,7 +13013,8 @@
      "aliases": [
       "neurofibromatosis",
       "NF1",
-      "von Recklinghausen disease"
+      "von Recklinghausen disease",
+      "NF"
      ]
     },
     {
@@ -12633,7 +13022,8 @@
      "tier": "high",
      "aliases": [
       "hereditary retinoblastoma",
-      "familial retinoblastoma"
+      "familial retinoblastoma",
+      "RB1 mutation"
      ]
     },
     {
@@ -12642,7 +13032,9 @@
      "aliases": [
       "VHL",
       "von Hippel-Lindau syndrome",
-      "VHL disease"
+      "VHL disease",
+      "von Hippel-Lindau",
+      "VHL syndrome"
      ]
     },
     {
@@ -12690,7 +13082,8 @@
      "aliases": [
       "Cowden disease",
       "PTEN hamartoma tumor syndrome",
-      "Cowden"
+      "Cowden",
+      "PTEN hamartoma syndrome"
      ]
     },
     {
@@ -12952,7 +13345,8 @@
      "tier": "low",
      "aliases": [
       "Klinefelter",
-      "XXY"
+      "XXY",
+      "47,XXY"
      ]
     },
     {
@@ -12973,7 +13367,7 @@
     },
     {
      "answer": "Albinism",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "oculocutaneous albinism"
      ]
@@ -13065,50 +13459,50 @@
     },
     {
      "answer": "Rothmund-Thomson syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rothmund-Thomson"
      ]
     },
     {
      "answer": "Denys-Drash syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Denys-Drash"
      ]
     },
     {
      "answer": "Carney complex",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Carney syndrome"
      ]
     },
     {
      "answer": "Howel-Evans syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tylosis"
      ]
     },
     {
      "answer": "Rhabdoid tumor predisposition syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rhabdoid predisposition"
      ]
     },
     {
      "answer": "Brooke-Spiegler syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bannayan-Riley-Ruvalcaba syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Multiple osteochondromas",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hereditary multiple exostoses",
       "multiple osteochondromatosis"
@@ -13116,28 +13510,28 @@
     },
     {
      "answer": "Familial platelet disorder",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RUNX1 familial platelet disorder"
      ]
     },
     {
      "answer": "GATA2 deficiency",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MonoMAC"
      ]
     },
     {
      "answer": "X-linked lymphoproliferative disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Duncan disease"
      ]
     },
     {
      "answer": "Autoimmune lymphoproliferative syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ALPS",
       "Canale-Smith syndrome"
@@ -13145,11 +13539,11 @@
     },
     {
      "answer": "Carney-Stratakis syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Schwannomatosis",
-     "tier": "off"
+     "tier": "low"
     }
    ],
    "reject": [
@@ -13304,8 +13698,8 @@
   },
   {
    "id": "cancer-therapeutics-15",
-   "text": "Name a drug given to prevent or treat the side effects of chemotherapy",
-   "difficulty": "medium",
+   "text": "Name something given to ease the side effects of chemotherapy",
+   "difficulty": "easy",
    "family": "supportive-care",
    "note": "Mesna traps acrolein, the toxic breakdown product that would otherwise scar the bladder of patients on ifosfamide.",
    "sources": [
@@ -13323,10 +13717,7 @@
      "aliases": [
       "Zofran",
       "Zuplenz",
-      "antiemetics",
-      "antiemetic",
       "5-HT3 antagonist",
-      "anti-nausea",
       "setrons"
      ]
     },
@@ -13829,7 +14220,7 @@
     },
     {
      "answer": "Glucarpidase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Voraxaze",
       "carboxypeptidase G2"
@@ -13837,7 +14228,7 @@
     },
     {
      "answer": "Uridine triacetate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Vistogard",
       "uridine"
@@ -13845,14 +14236,14 @@
     },
     {
      "answer": "Trilaciclib",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cosela"
      ]
     },
     {
      "answer": "Oprelvekin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Neumega",
       "interleukin-11",
@@ -13861,29 +14252,275 @@
     },
     {
      "answer": "Efbemalenograstim alfa",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ryzneuta"
      ]
     },
     {
      "answer": "Defibrotide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Defitelio"
      ]
     },
     {
      "answer": "Methylene blue",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hyaluronidase",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Anti-nausea medication",
+     "tier": "well",
+     "aliases": [
+      "anti-nausea drugs",
+      "anti-nausea medicine",
+      "anti-sickness drugs",
+      "antiemetics",
+      "antiemetic",
+      "anti-nausea",
+      "antinausea pills",
+      "nausea medicine",
+      "nausea medication"
+     ]
+    },
+    {
+     "answer": "Blood transfusion",
+     "tier": "high",
+     "aliases": [
+      "transfusion",
+      "blood transfusions",
+      "red blood cell transfusion",
+      "packed red blood cells",
+      "platelet transfusion",
+      "platelets"
+     ]
+    },
+    {
+     "answer": "Painkillers",
+     "tier": "high",
+     "aliases": [
+      "pain medication",
+      "pain meds",
+      "pain relievers",
+      "analgesics",
+      "painkiller",
+      "pain medicine",
+      "pain relief"
+     ]
+    },
+    {
+     "answer": "Scalp cooling",
+     "tier": "mid",
+     "aliases": [
+      "cold cap",
+      "cold caps",
+      "penguin cap",
+      "scalp cooling cap",
+      "cooling cap",
+      "Paxman"
+     ]
+    },
+    {
+     "answer": "IV fluids",
+     "tier": "mid",
+     "aliases": [
+      "fluids",
+      "hydration",
+      "intravenous fluids",
+      "saline",
+      "IV hydration",
+      "water",
+      "drinking water"
+     ]
+    },
+    {
+     "answer": "Ginger",
+     "tier": "low",
+     "aliases": [
+      "ginger ale",
+      "ginger tea",
+      "ginger candy"
+     ]
+    },
+    {
+     "answer": "Acupuncture",
+     "tier": "low",
+     "aliases": [
+      "acupressure"
+     ]
+    },
+    {
+     "answer": "Probiotics",
+     "tier": "low",
+     "aliases": [
+      "probiotic",
+      "yogurt"
+     ]
+    },
+    {
+     "answer": "Exercise",
+     "tier": "low",
+     "aliases": [
+      "physical activity",
+      "walking"
+     ]
+    },
+    {
+     "answer": "Nutritional supplements",
+     "tier": "low",
+     "aliases": [
+      "nutrition supplements",
+      "Ensure",
+      "protein shakes",
+      "nutritional shakes",
+      "feeding tube",
+      "nutrition support"
+     ]
+    },
+    {
+     "answer": "Antidiarrheal medicine",
+     "tier": "low",
+     "aliases": [
+      "antidiarrheal",
+      "antidiarrheals",
+      "anti-diarrheal",
+      "anti-diarrhea medication"
+     ]
+    },
+    {
+     "answer": "Anti-anxiety medication",
+     "tier": "low",
+     "aliases": [
+      "anxiolytics",
+      "anti-anxiety",
+      "Xanax",
+      "alprazolam"
+     ]
+    },
+    {
+     "answer": "Zoledronic acid",
+     "tier": "low",
+     "aliases": [
+      "Zometa",
+      "Reclast"
+     ]
+    },
+    {
+     "answer": "Denosumab",
+     "tier": "low",
+     "aliases": [
+      "Xgeva",
+      "Prolia"
+     ]
+    },
+    {
+     "answer": "Bisphosphonates",
+     "tier": "low",
+     "aliases": [
+      "bisphosphonate",
+      "pamidronate",
+      "Aredia"
+     ]
+    },
+    {
+     "answer": "Fentanyl",
+     "tier": "low",
+     "aliases": [
+      "fentanyl patch"
+     ]
+    },
+    {
+     "answer": "Massage",
+     "tier": "low",
+     "aliases": [
+      "massage therapy",
+      "meditation",
+      "mindfulness",
+      "yoga",
+      "music therapy",
+      "counseling"
+     ]
+    },
+    {
+     "answer": "Rest",
+     "tier": "low",
+     "aliases": [
+      "sleep",
+      "sleeping pills"
+     ]
+    },
+    {
+     "answer": "Mouth rinse",
+     "tier": "low",
+     "aliases": [
+      "salt water rinse",
+      "baking soda rinse"
+     ]
+    },
+    {
+     "answer": "Folic acid",
+     "tier": "low",
+     "aliases": [
+      "folate",
+      "vitamin B9"
+     ]
+    },
+    {
+     "answer": "Vitamin B12",
+     "tier": "low",
+     "aliases": [
+      "B12",
+      "cobalamin"
+     ]
+    },
+    {
+     "answer": "Vitamins",
+     "tier": "low",
+     "aliases": [
+      "multivitamin",
+      "vitamin"
+     ]
+    },
+    {
+     "answer": "Ice chips",
+     "tier": "low",
+     "aliases": [
+      "ice",
+      "oral cryotherapy",
+      "cryotherapy",
+      "ice cubes",
+      "sucking on ice"
+     ]
+    },
+    {
+     "answer": "Popsicles",
+     "tier": "off",
+     "aliases": [
+      "popsicle",
+      "ice pops",
+      "ice pop",
+      "ice lolly",
+      "ice lollies",
+      "freeze pops"
+     ]
+    },
+    {
+     "answer": "Wig",
+     "tier": "mid",
+     "aliases": [
+      "wigs",
+      "hat",
+      "hats",
+      "headscarf",
+      "scarf"
+     ]
     }
    ],
    "reject": [
-    "folic acid",
     "edaravone",
     "biotin"
    ]
@@ -14160,7 +14797,8 @@
       "Hodgkins",
       "non-Hodgkin lymphoma",
       "non-Hodgkin's lymphoma",
-      "non Hodgkin"
+      "non Hodgkin",
+      "Hodgkin disease"
      ]
     },
     {
@@ -14168,7 +14806,8 @@
      "tier": "high",
      "aliases": [
       "Burkitt's lymphoma",
-      "Burkitt"
+      "Burkitt",
+      "Burkitt's"
      ]
     },
     {
@@ -14177,7 +14816,8 @@
      "aliases": [
       "Ewing's sarcoma",
       "Ewing",
-      "Ewing tumor"
+      "Ewing tumor",
+      "Ewing's"
      ]
     },
     {
@@ -14185,7 +14825,8 @@
      "tier": "high",
      "aliases": [
       "Kaposi's sarcoma",
-      "Kaposi"
+      "Kaposi",
+      "KS"
      ]
     },
     {
@@ -14193,7 +14834,8 @@
      "tier": "mid",
      "aliases": [
       "Wilms",
-      "Wilms tumour"
+      "Wilms tumour",
+      "nephroblastoma"
      ]
     },
     {
@@ -14234,14 +14876,18 @@
      "answer": "Sezary syndrome",
      "tier": "low",
      "aliases": [
-      "Sezary"
+      "Sezary",
+      "Sézary syndrome"
      ]
     },
     {
      "answer": "Schwannoma",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
-      "malignant schwannoma"
+      "malignant schwannoma",
+      "Schwann cell tumor",
+      "Schwann",
+      "schwannomas"
      ]
     },
     {
@@ -14445,73 +15091,89 @@
     },
     {
      "answer": "Grawitz tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Grawitz"
      ]
     },
     {
      "answer": "Askin tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Askin"
      ]
     },
     {
      "answer": "Erdheim-Chester disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Erdheim-Chester"
      ]
     },
     {
      "answer": "Buschke-Lowenstein tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Buschke-Lowenstein"
      ]
     },
     {
      "answer": "Ackerman tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ackerman"
      ]
     },
     {
      "answer": "Abrikossoff tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Abrikossoff"
      ]
     },
     {
      "answer": "Pindborg tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pindborg"
      ]
     },
     {
      "answer": "Rous sarcoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Rous"
+      "Rous",
+      "Rous sarcoma virus tumor"
      ]
     },
     {
      "answer": "Bednar tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bednar"
      ]
     },
     {
      "answer": "Schmincke tumor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Schmincke",
       "Schmincke-Regaud tumor"
+     ]
+    },
+    {
+     "answer": "Lhermitte-Duclos disease",
+     "tier": "low",
+     "aliases": [
+      "Lhermitte-Duclos"
+     ]
+    },
+    {
+     "answer": "Bartholin gland carcinoma",
+     "tier": "low",
+     "aliases": [
+      "Bartholin gland cancer",
+      "Bartholin"
      ]
     }
    ],
@@ -14889,7 +15551,7 @@
   },
   {
    "id": "cancer-therapeutics-19",
-   "text": "Name a way that tumor cells become resistant to a cancer drug",
+   "text": "Name a way that tumor cells become resistant to a drug",
    "difficulty": "medium",
    "family": "drug-resistance",
    "note": "P-glycoprotein, the pump behind much multidrug resistance, was found in 1976 in hamster cells that refused to take up colchicine.",
@@ -14972,7 +15634,11 @@
       "gene duplication",
       "target upregulation",
       "upregulate target",
-      "copy number amplification"
+      "copy number amplification",
+      "overexpression of target",
+      "overexpression of the target",
+      "target gene amplification",
+      "more target"
      ]
     },
     {
@@ -15008,7 +15674,10 @@
       "alternative pathway",
       "signaling rewiring",
       "bypass mutations",
-      "pathway rewiring"
+      "pathway rewiring",
+      "adaptive resistance",
+      "adaptive rewiring",
+      "adaptive signaling"
      ]
     },
     {
@@ -15026,7 +15695,11 @@
       "BRCA reversion mutation",
       "DNA damage tolerance",
       "reversion mutations",
-      "BRCA reversion mutations"
+      "BRCA reversion mutations",
+      "improved DNA repair",
+      "repair of DNA damage",
+      "DNA damage response",
+      "upregulated repair"
      ]
     },
     {
@@ -15045,7 +15718,12 @@
       "apoptosis",
       "loss of p53",
       "inhibiting apoptosis",
-      "preventing apoptosis"
+      "preventing apoptosis",
+      "upregulation of Bcl-2",
+      "overexpression of Bcl-2",
+      "blocking cell death",
+      "resisting cell death",
+      "avoiding cell death"
      ]
     },
     {
@@ -15063,7 +15741,11 @@
       "drug breakdown",
       "metabolism",
       "increased metabolism",
-      "drug clearance"
+      "drug clearance",
+      "metabolic inactivation",
+      "inactivating the drug",
+      "metabolism of the drug",
+      "drug detox"
      ]
     },
     {
@@ -15076,7 +15758,14 @@
       "less drug uptake",
       "decreased influx",
       "reduced permeability",
-      "transporter loss"
+      "transporter loss",
+      "less drug getting in",
+      "impaired uptake",
+      "poor drug uptake",
+      "reduced drug accumulation",
+      "drug accumulation",
+      "decreased drug accumulation",
+      "poor permeability"
      ]
     },
     {
@@ -15095,7 +15784,12 @@
       "epigenetics",
       "DNA methylation",
       "chromatin remodeling",
-      "histone modification"
+      "histone modification",
+      "epigenetic alterations",
+      "epigenetic",
+      "methylation",
+      "promoter methylation",
+      "histone acetylation"
      ]
     },
     {
@@ -15112,21 +15806,25 @@
       "preexisting mutation",
       "selection",
       "mutational heterogeneity",
-      "Darwinian selection"
+      "Darwinian selection",
+      "intratumoral heterogeneity",
+      "Darwinian evolution",
+      "pre-existing resistance",
+      "intrinsic resistance",
+      "genetic heterogeneity"
      ]
     },
     {
      "answer": "Dormancy",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "quiescence",
-      "persister cells",
-      "drug-tolerant persisters",
-      "slow cycling",
-      "cell cycle arrest",
-      "drug tolerance",
-      "senescence",
-      "persisters"
+      "sleeping cells",
+      "hibernation",
+      "dormant cells",
+      "going dormant",
+      "going to sleep",
+      "playing dead",
+      "tumor dormancy"
      ]
     },
     {
@@ -15149,7 +15847,10 @@
      "aliases": [
       "stem cells",
       "stemness",
-      "cancer stem cell"
+      "cancer stem cell",
+      "CSCs",
+      "tumor-initiating cells",
+      "side population"
      ]
     },
     {
@@ -15166,7 +15867,14 @@
       "downregulation",
       "downregulating the target",
       "receptor downregulation",
-      "target degradation"
+      "target degradation",
+      "loss of target",
+      "loss of receptor",
+      "losing the receptor",
+      "receptor loss",
+      "loss of expression",
+      "loss of the drug target",
+      "target deletion"
      ]
     },
     {
@@ -15185,7 +15893,11 @@
       "MHC loss",
       "loss of MHC",
       "B2M loss",
-      "loss of antigen presentation"
+      "loss of antigen presentation",
+      "immune escape",
+      "immune checkpoint upregulation",
+      "T cell exhaustion",
+      "immune suppression"
      ]
     },
     {
@@ -15200,7 +15912,11 @@
     },
     {
      "answer": "Autophagy",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "protective autophagy",
+      "autophagic survival"
+     ]
     },
     {
      "answer": "Alternative splicing",
@@ -15225,7 +15941,7 @@
     },
     {
      "answer": "Histological transformation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lineage plasticity",
       "small cell transformation",
@@ -15233,20 +15949,28 @@
       "transdifferentiation",
       "lineage switching",
       "phenotypic plasticity",
-      "phenotype switching"
+      "phenotype switching",
+      "histologic transformation",
+      "phenotypic switching",
+      "cell state switching",
+      "cell plasticity",
+      "plasticity"
      ]
     },
     {
      "answer": "Extrachromosomal DNA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ecDNA",
-      "double minutes"
+      "double minutes",
+      "extrachromosomal circular DNA",
+      "circular DNA",
+      "ecDNAs"
      ]
     },
     {
      "answer": "Polyploidy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aneuploidy",
       "chromosomal instability",
@@ -15255,7 +15979,7 @@
     },
     {
      "answer": "Exosomes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "extracellular vesicles",
       "exosome transfer"
@@ -15263,7 +15987,7 @@
     },
     {
      "answer": "Altered microtubule isotypes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tubulin isotypes",
       "beta-III tubulin",
@@ -15272,11 +15996,37 @@
     },
     {
      "answer": "E3 ligase loss",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cereblon loss",
       "loss of E3 ligase",
       "CRBN mutation"
+     ]
+    },
+    {
+     "answer": "Altered cell cycle checkpoints",
+     "tier": "low",
+     "aliases": [
+      "checkpoint adaptation",
+      "cell cycle changes",
+      "altered cell cycle",
+      "cell cycle checkpoint changes"
+     ]
+    },
+    {
+     "answer": "Persister cells",
+     "tier": "mid",
+     "aliases": [
+      "quiescence",
+      "drug-tolerant persisters",
+      "slow cycling",
+      "cell cycle arrest",
+      "drug tolerance",
+      "senescence",
+      "persisters",
+      "tolerance",
+      "cell cycle quiescence",
+      "G0 arrest"
      ]
     }
    ]
@@ -15681,7 +16431,7 @@
   },
   {
    "id": "cancer-therapeutics-21",
-   "text": "Name a tumor marker measured in blood, urine or tumor tissue to detect, classify or track cancer",
+   "text": "Name a tumor marker that doctors test for",
    "difficulty": "medium",
    "family": "tumor-markers",
    "note": "CEA was discovered in 1965 as a protein shared by colon tumors and fetal gut, hence its name, carcinoembryonic antigen.",
@@ -15694,7 +16444,10 @@
      "answer": "PSA",
      "tier": "well",
      "aliases": [
-      "prostate-specific antigen"
+      "prostate-specific antigen",
+      "PSA level",
+      "PSA test",
+      "prostate antigen"
      ]
     },
     {
@@ -15703,12 +16456,16 @@
      "aliases": [
       "ERBB2",
       "HER2/neu",
-      "neu"
+      "neu",
+      "HER2 status",
+      "ERBB2 amplification",
+      "Her2 positive",
+      "HER2 amplification"
      ]
     },
     {
      "answer": "CA-125",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "MUC16",
       "cancer antigen 125"
@@ -15727,7 +16484,9 @@
      "tier": "high",
      "aliases": [
       "CD274",
-      "programmed death ligand 1"
+      "programmed death ligand 1",
+      "PD-L1 expression",
+      "PD-L1 status"
      ]
     },
     {
@@ -15737,7 +16496,10 @@
       "ER",
       "ESR1",
       "estrogen receptor alpha",
-      "hormone receptor"
+      "estrogen receptor status",
+      "ER status",
+      "ER-positive",
+      "estrogen"
      ]
     },
     {
@@ -15787,7 +16549,9 @@
       "cfDNA",
       "liquid biopsy",
       "Guardant360",
-      "FoundationOne"
+      "FoundationOne",
+      "circulating DNA",
+      "liquid biopsies"
      ]
     },
     {
@@ -15795,24 +16559,29 @@
      "tier": "mid",
      "aliases": [
       "PR",
-      "PGR"
+      "PGR",
+      "progesterone receptor status",
+      "PR status",
+      "progesterone"
      ]
     },
     {
      "answer": "BCR-ABL",
      "tier": "mid",
      "aliases": [
-      "Philadelphia chromosome",
       "BCR-ABL1"
      ]
     },
     {
-     "answer": "Beta-hCG",
-     "tier": "mid",
+     "answer": "hCG",
+     "tier": "off",
      "aliases": [
-      "hCG",
       "human chorionic gonadotropin",
-      "bhCG"
+      "bhCG",
+      "Beta-hCG",
+      "pregnancy hormone",
+      "pregnancy test",
+      "chorionic gonadotropin"
      ]
     },
     {
@@ -15838,7 +16607,8 @@
       "MSI-H",
       "mismatch repair deficiency",
       "dMMR",
-      "MMR"
+      "MMR",
+      "MSI testing"
      ]
     },
     {
@@ -15846,14 +16616,18 @@
      "tier": "mid",
      "aliases": [
       "CA27.29",
-      "MUC1"
+      "MUC1",
+      "cancer antigen 15-3",
+      "breast cancer antigen"
      ]
     },
     {
      "answer": "Lactate dehydrogenase",
      "tier": "mid",
      "aliases": [
-      "LDH"
+      "LDH",
+      "LDH level",
+      "lactic dehydrogenase"
      ]
     },
     {
@@ -15861,7 +16635,9 @@
      "tier": "mid",
      "aliases": [
       "TP53",
-      "TP53 mutation"
+      "TP53 mutation",
+      "p53 status",
+      "p53 mutation"
      ]
     },
     {
@@ -15953,7 +16729,8 @@
      "answer": "Beta-2 microglobulin",
      "tier": "low",
      "aliases": [
-      "B2M"
+      "B2M",
+      "b2 microglobulin"
      ]
     },
     {
@@ -15969,7 +16746,10 @@
       "M spike",
       "free light chains",
       "myeloma protein",
-      "IgG"
+      "IgG",
+      "kappa lambda ratio",
+      "SPEP",
+      "serum protein electrophoresis"
      ]
     },
     {
@@ -16439,7 +17219,7 @@
     },
     {
      "answer": "Des-gamma-carboxy prothrombin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DCP",
       "PIVKA-II"
@@ -16447,7 +17227,7 @@
     },
     {
      "answer": "NMP22",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nuclear matrix protein 22",
       "nuclear matrix protein"
@@ -16455,14 +17235,14 @@
     },
     {
      "answer": "Bladder tumor antigen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BTA"
      ]
     },
     {
      "answer": "TdT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "terminal transferase",
       "terminal deoxynucleotidyl transferase"
@@ -16470,7 +17250,7 @@
     },
     {
      "answer": "uPA/PAI-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "uPA",
       "PAI-1",
@@ -16479,14 +17259,14 @@
     },
     {
      "answer": "OVA1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "5-protein signature"
      ]
     },
     {
      "answer": "SCC antigen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "squamous cell carcinoma antigen",
       "SCCA"
@@ -16494,33 +17274,33 @@
     },
     {
      "answer": "MYD88",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Myeloperoxidase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MPO"
      ]
     },
     {
      "answer": "Prolaris",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "46-gene signature"
      ]
     },
     {
      "answer": "CD25",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "IRF4",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Septin 9",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SEPT9",
       "methylated septin 9"
@@ -16528,9 +17308,32 @@
     },
     {
      "answer": "Fibrin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fibrinogen"
+     ]
+    },
+    {
+     "answer": "Philadelphia chromosome",
+     "tier": "mid",
+     "aliases": [
+      "Ph chromosome",
+      "Ph+",
+      "BCR-ABL1 translocation",
+      "t(9;22)",
+      "9;22 translocation",
+      "Philadelphia"
+     ]
+    },
+    {
+     "answer": "Hormone receptor status",
+     "tier": "mid",
+     "aliases": [
+      "hormone receptors",
+      "ER/PR status",
+      "HR status",
+      "receptor status",
+      "HR+"
      ]
     }
    ]

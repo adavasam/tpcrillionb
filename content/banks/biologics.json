@@ -3,15 +3,17 @@
  "prompts": [
   {
    "id": "biologics-01",
-   "text": "Name an FDA-approved human drug with \"mab\" in its generic name (approved by the end of 2025, withdrawn ones count)",
-   "difficulty": "easy",
+   "text": "Name a drug whose generic name ends in \"-mab\"",
+   "difficulty": "medium",
    "family": "approved-antibodies",
    "note": "In late 2021 the WHO retired -mab for new antibodies and split it into four endings: -tug, -bart, -mig and -ment.",
    "sources": [
     "Drugs@FDA approval records via openFDA, https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA*&limit=1000",
     "Wikipedia, List of therapeutic monoclonal antibodies (withdrawn and diagnostic antibodies), https://en.wikipedia.org/wiki/List_of_therapeutic_monoclonal_antibodies",
     "Wikipedia, Monoclonal antibody therapy (table of FDA-approved antibodies), https://en.wikipedia.org/wiki/Monoclonal_antibody_therapy",
-    "Wikipedia, Nomenclature of monoclonal antibodies, https://en.wikipedia.org/wiki/Nomenclature_of_monoclonal_antibodies"
+    "Wikipedia, Nomenclature of monoclonal antibodies, https://en.wikipedia.org/wiki/Nomenclature_of_monoclonal_antibodies",
+    "FDA, Novel Drug Approvals 2026, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+    "EMA, first monoclonal antibody in veterinary medicine (Cytopoint, lokivetmab), https://www.ema.europa.eu/en/news/first-monoclonal-antibody-veterinary-medicine-recommended-marketing-authorisation"
    ],
    "answers": [
     {
@@ -83,7 +85,7 @@
     },
     {
      "answer": "Rituximab",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Rituxan",
       "Rituxan Hycela",
@@ -130,7 +132,9 @@
       "bevacizumab-bvzr",
       "bevacizumab-maly",
       "bevacizumab-nwgd",
-      "bevacizumab-tnjn"
+      "bevacizumab-tnjn",
+      "Lytenava",
+      "bevacizumab-vikg"
      ]
     },
     {
@@ -1178,7 +1182,7 @@
     },
     {
      "answer": "Eptinezumab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Vyepti",
       "eptinezumab-jjmr"
@@ -1186,21 +1190,21 @@
     },
     {
      "answer": "Necitumumab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Portrazza"
      ]
     },
     {
      "answer": "Siltuximab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sylvant"
      ]
     },
     {
      "answer": "Satralizumab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Enspryng",
       "satralizumab-mwge"
@@ -1208,7 +1212,7 @@
     },
     {
      "answer": "Inebilizumab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Uplizna",
       "inebilizumab-cdon"
@@ -1216,7 +1220,7 @@
     },
     {
      "answer": "Linvoseltamab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lynozyfic",
       "linvoseltamab-gcpt"
@@ -1224,7 +1228,7 @@
     },
     {
      "answer": "Zenocutuzumab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bizengri",
       "zenocutuzumab-zbco"
@@ -1232,7 +1236,7 @@
     },
     {
      "answer": "Moxetumomab pasudotox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lumoxiti",
       "moxetumomab",
@@ -1241,14 +1245,14 @@
     },
     {
      "answer": "Obiltoxaximab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Anthim"
      ]
     },
     {
      "answer": "Ansuvimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ebanga",
       "mAb114",
@@ -1257,7 +1261,7 @@
     },
     {
      "answer": "Atoltivimab, maftivimab and odesivimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Inmazeb",
       "atoltivimab",
@@ -1268,7 +1272,7 @@
     },
     {
      "answer": "Spesolimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Spevigo",
       "spesolimab-sbzo"
@@ -1276,7 +1280,7 @@
     },
     {
      "answer": "Depemokimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Exdensur",
       "depemokimab-ulaa"
@@ -1284,7 +1288,7 @@
     },
     {
      "answer": "Pozelimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Veopoz",
       "pozelimab-bbfg"
@@ -1292,7 +1296,7 @@
     },
     {
      "answer": "Sutimlimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Enjaymo",
       "sutimlimab-jome"
@@ -1300,7 +1304,7 @@
     },
     {
      "answer": "Narsoplimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Yartemlea",
       "narsoplimab-wuug"
@@ -1308,7 +1312,7 @@
     },
     {
      "answer": "Garadacimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Andembry",
       "garadacimab-gxii"
@@ -1316,7 +1320,7 @@
     },
     {
      "answer": "Emapalumab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gamifant",
       "emapalumab-lzsg"
@@ -1324,7 +1328,7 @@
     },
     {
      "answer": "Rozanolixizumab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rystiggo",
       "rozanolixizumab-noli"
@@ -1332,7 +1336,7 @@
     },
     {
      "answer": "Nipocalimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Imaavy",
       "nipocalimab-aahu"
@@ -1340,7 +1344,7 @@
     },
     {
      "answer": "Sibeprenlimab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Voyxact",
       "sibeprenlimab-szsi"
@@ -1348,7 +1352,7 @@
     },
     {
      "answer": "Capromab pendetide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ProstaScint",
       "capromab"
@@ -1356,14 +1360,14 @@
     },
     {
      "answer": "Arcitumomab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CEA-Scan"
      ]
     },
     {
      "answer": "Nofetumomab merpentan",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Verluma",
       "nofetumomab"
@@ -1371,7 +1375,7 @@
     },
     {
      "answer": "Satumomab pendetide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OncoScint",
       "satumomab"
@@ -1379,7 +1383,7 @@
     },
     {
      "answer": "Imciromab pentetate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Myoscint",
       "imciromab"
@@ -1387,10 +1391,157 @@
     },
     {
      "answer": "Fanolesomab",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NeutroSpec"
      ]
+    },
+    {
+     "answer": "Muromonab-CD3",
+     "tier": "low",
+     "aliases": [
+      "muromonab",
+      "OKT3",
+      "orthoclone"
+     ]
+    },
+    {
+     "answer": "Sotrovimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Bamlanivimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Bebtelovimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Cadonilimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Ivonescimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Catumaxomab",
+     "tier": "low"
+    },
+    {
+     "answer": "Sintilimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Camrelizumab",
+     "tier": "low"
+    },
+    {
+     "answer": "Solanezumab",
+     "tier": "low"
+    },
+    {
+     "answer": "Gantenerumab",
+     "tier": "low"
+    },
+    {
+     "answer": "Odronextamab",
+     "tier": "low"
+    },
+    {
+     "answer": "Apitegromab",
+     "tier": "low",
+     "aliases": [
+      "Isembyld",
+      "apitegromab-mstn"
+     ]
+    },
+    {
+     "answer": "Gefurulimab",
+     "tier": "low",
+     "aliases": [
+      "Klygefa",
+      "gefurulimab-gaks"
+     ]
+    },
+    {
+     "answer": "Ozoralizumab",
+     "tier": "low"
+    },
+    {
+     "answer": "Vilobelimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Bedinvetmab",
+     "tier": "low",
+     "aliases": [
+      "Librela"
+     ]
+    },
+    {
+     "answer": "Frunevetmab",
+     "tier": "low",
+     "aliases": [
+      "Solensia"
+     ]
+    },
+    {
+     "answer": "Lokivetmab (Cytopoint, for itchy dogs)",
+     "tier": "off",
+     "aliases": [
+      "Lokivetmab",
+      "Cytopoint"
+     ]
+    },
+    {
+     "answer": "Tixagevimab",
+     "tier": "low",
+     "aliases": [
+      "Evusheld"
+     ]
+    },
+    {
+     "answer": "Garetosmab",
+     "tier": "low",
+     "aliases": [
+      "Pasatru",
+      "garetosmab-grts"
+     ]
+    },
+    {
+     "answer": "Pivekimab sunirine",
+     "tier": "low",
+     "aliases": [
+      "Decnupaz",
+      "pivekimab",
+      "pivekimab sunirine-pvzy"
+     ]
+    },
+    {
+     "answer": "Casirivimab",
+     "tier": "low",
+     "aliases": [
+      "REGEN-COV",
+      "Ronapreve"
+     ]
+    },
+    {
+     "answer": "Imdevimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Cilgavimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Etesevimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Ianalumab",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1399,27 +1550,7 @@
     "aflibercept",
     "Eylea",
     "tebentafusp",
-    "muromonab",
-    "bedinvetmab",
-    "frunevetmab",
-    "lokivetmab",
-    "sotrovimab",
-    "bamlanivimab",
-    "bebtelovimab",
-    "tixagevimab",
-    "cadonilimab",
-    "ivonescimab",
-    "catumaxomab",
-    "sintilimab",
-    "camrelizumab",
-    "solanezumab",
-    "gantenerumab",
-    "odronextamab",
-    "apitegromab",
-    "gefurulimab",
-    "veligrotug",
-    "ozoralizumab",
-    "vilobelimab"
+    "veligrotug"
    ]
   },
   {
@@ -1577,13 +1708,14 @@
   },
   {
    "id": "biologics-03",
-   "text": "Name a disease or condition, not a cancer, that an FDA-approved monoclonal antibody treats or prevents (by the end of 2025)",
-   "difficulty": "easy",
+   "text": "Name a disease, other than cancer, that is treated with an antibody drug",
+   "difficulty": "medium",
    "family": "antibody-indications",
    "note": "The first antibody drug, muromonab-CD3 (OKT3), was approved in 1986 to fight the rejection of transplanted organs.",
    "sources": [
     "openFDA drug labels for biologics, https://api.fda.gov/drug/label.json?search=openfda.application_number:BLA*&limit=1000",
-    "Wikipedia, Monoclonal antibody therapy (table of FDA-approved antibodies), https://en.wikipedia.org/wiki/Monoclonal_antibody_therapy"
+    "Wikipedia, Monoclonal antibody therapy (table of FDA-approved antibodies), https://en.wikipedia.org/wiki/Monoclonal_antibody_therapy",
+    "FDA, Novel Drug Approvals 2026, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
    ],
    "answers": [
     {
@@ -1847,7 +1979,8 @@
      "tier": "mid",
      "aliases": [
       "HS",
-      "acne inversa"
+      "acne inversa",
+      "hidradenitis"
      ]
     },
     {
@@ -2228,7 +2361,7 @@
     },
     {
      "answer": "Tumor-induced osteomalacia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TIO",
       "oncogenic osteomalacia",
@@ -2237,14 +2370,14 @@
     },
     {
      "answer": "Hypercalcemia of malignancy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hypercalcemia"
      ]
     },
     {
      "answer": "Cryopyrin-associated periodic syndromes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CAPS",
       "Muckle-Wells syndrome",
@@ -2256,14 +2389,14 @@
     },
     {
      "answer": "Familial Mediterranean fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FMF"
      ]
     },
     {
      "answer": "TRAPS",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TNF receptor-associated periodic syndrome",
       "tumor necrosis factor receptor associated periodic syndrome"
@@ -2271,7 +2404,7 @@
     },
     {
      "answer": "Hyper-IgD syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HIDS",
       "mevalonate kinase deficiency",
@@ -2281,7 +2414,7 @@
     },
     {
      "answer": "Systemic sclerosis lung disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SSc-ILD",
       "systemic sclerosis-associated interstitial lung disease",
@@ -2292,14 +2425,14 @@
     },
     {
      "answer": "Cold agglutinin disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cold agglutinin"
      ]
     },
     {
      "answer": "CHAPLE disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD55-deficient protein-losing enteropathy",
       "protein-losing enteropathy"
@@ -2307,7 +2440,7 @@
     },
     {
      "answer": "Transplant-associated thrombotic microangiopathy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TA-TMA",
       "thrombotic microangiopathy",
@@ -2316,34 +2449,186 @@
     },
     {
      "answer": "Enthesitis-related arthritis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ERA",
       "enthesitis"
      ]
+    },
+    {
+     "answer": "Immune thrombocytopenia",
+     "tier": "low",
+     "aliases": [
+      "ITP"
+     ]
+    },
+    {
+     "answer": "Chronic inflammatory demyelinating polyneuropathy",
+     "tier": "low",
+     "aliases": [
+      "CIDP"
+     ]
+    },
+    {
+     "answer": "Rabies",
+     "tier": "low"
+    },
+    {
+     "answer": "Tetanus",
+     "tier": "low"
+    },
+    {
+     "answer": "Snakebite",
+     "tier": "off",
+     "aliases": [
+      "Snake bite",
+      "snakebite",
+      "venom",
+      "antivenom",
+      "snake venom",
+      "snake bites",
+      "snakebites",
+      "rattlesnake bite",
+      "snake"
+     ]
+    },
+    {
+     "answer": "Digoxin overdose",
+     "tier": "low",
+     "aliases": [
+      "digoxin toxicity"
+     ]
+    },
+    {
+     "answer": "Autoimmune disease",
+     "tier": "mid",
+     "aliases": [
+      "autoimmune disease",
+      "autoimmune",
+      "autoimmunity",
+      "autoimmune diseases"
+     ]
+    },
+    {
+     "answer": "Viral infection",
+     "tier": "mid",
+     "aliases": [
+      "infection",
+      "infections",
+      "infectious disease"
+     ]
+    },
+    {
+     "answer": "Spinal muscular atrophy",
+     "tier": "low",
+     "aliases": [
+      "SMA"
+     ]
+    },
+    {
+     "answer": "Fibrodysplasia ossificans progressiva",
+     "tier": "low",
+     "aliases": [
+      "FOP",
+      "stone man syndrome",
+      "stone man disease"
+     ]
+    },
+    {
+     "answer": "Allergic fungal rhinosinusitis",
+     "tier": "low",
+     "aliases": [
+      "AFRS"
+     ]
+    },
+    {
+     "answer": "Botulism",
+     "tier": "low",
+     "aliases": [
+      "botulinum poisoning",
+      "infant botulism"
+     ]
+    },
+    {
+     "answer": "Diphtheria",
+     "tier": "low"
+    },
+    {
+     "answer": "Hepatitis B",
+     "tier": "low",
+     "aliases": [
+      "HBV",
+      "hepatitis",
+      "hep B"
+     ]
+    },
+    {
+     "answer": "Scorpion sting",
+     "tier": "low",
+     "aliases": [
+      "scorpion",
+      "scorpion stings"
+     ]
+    },
+    {
+     "answer": "Rh disease",
+     "tier": "low",
+     "aliases": [
+      "Rh incompatibility",
+      "hemolytic disease of the newborn",
+      "Rh disease of the newborn"
+     ]
+    },
+    {
+     "answer": "Retinopathy of prematurity",
+     "tier": "low",
+     "aliases": [
+      "ROP"
+     ]
+    },
+    {
+     "answer": "Dermatomyositis",
+     "tier": "low"
+    },
+    {
+     "answer": "Kawasaki disease",
+     "tier": "low",
+     "aliases": [
+      "Kawasaki"
+     ]
+    },
+    {
+     "answer": "Guillain-Barre syndrome",
+     "tier": "low",
+     "aliases": [
+      "Guillain-Barre",
+      "GBS"
+     ]
+    },
+    {
+     "answer": "Immunodeficiency",
+     "tier": "low",
+     "aliases": [
+      "primary immunodeficiency",
+      "SCID"
+     ]
     }
    ],
    "reject": [
-    "ITP",
-    "immune thrombocytopenia",
-    "CIDP",
     "type 2 diabetes",
     "obesity",
     "Parkinson's disease",
-    "retinopathy of prematurity",
     "alopecia areata",
     "vitiligo",
-    "malaria",
-    "rabies",
-    "tetanus"
+    "malaria"
    ]
   },
   {
    "id": "biologics-04",
-   "text": "Name a hormone made by the human body that is also sold as an FDA-approved drug (by the end of 2025)",
+   "text": "Name a hormone that is also given as a medicine",
    "difficulty": "easy",
    "family": "hormone-drugs",
-   "note": "Melatonin is missing from the list: in the US it is sold as a dietary supplement and has never been an FDA-approved drug.",
+   "note": "Melatonin is a hormone that people take as a sleep aid; in the US it is sold as a supplement, while in the EU a prolonged-release form is an approved drug.",
    "sources": [
     "Drugs@FDA approval records via openFDA, https://api.fda.gov/drug/drugsfda.json",
     "Drugs@FDA approval records via openFDA, https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA*&limit=1000"
@@ -2381,7 +2666,7 @@
     },
     {
      "answer": "Estradiol",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "estrogen",
       "oestrogen",
@@ -2416,7 +2701,8 @@
       "Synthroid",
       "tetraiodothyronine",
       "thyroid hormone",
-      "L-thyroxine"
+      "L-thyroxine",
+      "thyroid"
      ]
     },
     {
@@ -2463,14 +2749,16 @@
      ]
     },
     {
-     "answer": "Erythropoietin",
-     "tier": "mid",
+     "answer": "EPO (erythropoietin)",
+     "tier": "off",
      "aliases": [
+      "Erythropoietin",
       "EPO",
       "epoetin alfa",
       "epoetin",
       "Epogen",
-      "Procrit"
+      "Procrit",
+      "erythropoetin"
      ]
     },
     {
@@ -2518,7 +2806,9 @@
      "aliases": [
       "PTH",
       "Natpara",
-      "parathormone"
+      "parathormone",
+      "teriparatide",
+      "forteo"
      ]
     },
     {
@@ -2609,7 +2899,9 @@
      "tier": "low",
      "aliases": [
       "human calcitonin",
-      "Cibacalcin"
+      "Cibacalcin",
+      "salmon calcitonin",
+      "Miacalcin"
      ]
     },
     {
@@ -2659,7 +2951,7 @@
     },
     {
      "answer": "Thyrotropin-releasing hormone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TRH",
       "protirelin"
@@ -2667,7 +2959,7 @@
     },
     {
      "answer": "Estetrol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "E4",
       "oestetrol"
@@ -2675,56 +2967,187 @@
     },
     {
      "answer": "Deoxycorticosterone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "desoxycorticosterone",
       "DOC",
       "11-deoxycorticosterone",
       "DOCA"
      ]
+    },
+    {
+     "answer": "Melatonin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Estriol",
+     "tier": "low"
+    },
+    {
+     "answer": "Somatostatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cholecystokinin",
+     "tier": "low",
+     "aliases": [
+      "CCK",
+      "sincalide"
+     ]
+    },
+    {
+     "answer": "Octreotide",
+     "tier": "low"
+    },
+    {
+     "answer": "Desmopressin",
+     "tier": "mid",
+     "aliases": [
+      "DDAVP",
+      "minirin"
+     ]
+    },
+    {
+     "answer": "Amylin",
+     "tier": "low",
+     "aliases": [
+      "pramlintide",
+      "symlin"
+     ]
+    },
+    {
+     "answer": "GLP-1",
+     "tier": "high",
+     "aliases": [
+      "glucagon-like peptide-1",
+      "glucagon like peptide 1",
+      "semaglutide",
+      "liraglutide",
+      "exenatide",
+      "tirzepatide",
+      "ozempic",
+      "wegovy",
+      "GLP1"
+     ]
+    },
+    {
+     "answer": "Corticosteroids",
+     "tier": "mid",
+     "aliases": [
+      "corticosteroid",
+      "steroids",
+      "steroid",
+      "glucocorticoids",
+      "glucocorticoid"
+     ]
+    },
+    {
+     "answer": "Prednisone",
+     "tier": "low",
+     "aliases": [
+      "prednisolone"
+     ]
+    },
+    {
+     "answer": "Dexamethasone",
+     "tier": "low"
+    },
+    {
+     "answer": "Anabolic steroids",
+     "tier": "low",
+     "aliases": [
+      "anabolic steroid",
+      "oxandrolone",
+      "nandrolone"
+     ]
+    },
+    {
+     "answer": "Birth control hormones",
+     "tier": "low",
+     "aliases": [
+      "birth control",
+      "the pill",
+      "contraceptives",
+      "oral contraceptives",
+      "contraceptive pill",
+      "birth control pill",
+      "birth control pills"
+     ]
+    },
+    {
+     "answer": "Leuprolide",
+     "tier": "low",
+     "aliases": [
+      "Lupron",
+      "leuprorelin"
+     ]
+    },
+    {
+     "answer": "Progestins",
+     "tier": "low",
+     "aliases": [
+      "progestin",
+      "levonorgestrel",
+      "medroxyprogesterone",
+      "norethindrone",
+      "Plan B",
+      "Depo-Provera"
+     ]
     }
    ],
    "reject": [
-    "melatonin",
     "aldosterone",
-    "estriol",
-    "somatostatin",
     "ghrelin",
     "prolactin",
     "corticosterone",
-    "adiponectin",
-    "cholecystokinin"
+    "adiponectin"
    ]
   },
   {
    "id": "biologics-05",
-   "text": "Name a US brand name of a drug that activates the GLP-1 receptor (FDA-approved by the end of 2025, dual agonists and combos count)",
+   "text": "Name a brand name for a GLP-1 weight-loss or diabetes drug",
    "difficulty": "easy",
    "family": "incretin-drugs",
    "note": "The first one, approved in 2005, is a synthetic copy of exendin-4, a peptide found in the venom of the Gila monster.",
    "sources": [
     "Drugs@FDA approval records via openFDA, https://api.fda.gov/drug/drugsfda.json",
-    "Wikipedia, GLP-1 receptor agonist, https://en.wikipedia.org/wiki/GLP-1_receptor_agonist"
+    "Wikipedia, GLP-1 receptor agonist, https://en.wikipedia.org/wiki/GLP-1_receptor_agonist",
+    "FDA, Novel Drug Approvals 2026, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
    ],
    "answers": [
     {
      "answer": "Ozempic",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "ozempik",
+      "ozempic pen",
+      "Ozempic tablets",
+      "Ozempic pill"
+     ]
     },
     {
      "answer": "Wegovy",
      "tier": "well",
      "aliases": [
-      "Wegovy pill"
+      "Wegovy pill",
+      "wegovi",
+      "wegoovy"
      ]
     },
     {
      "answer": "Mounjaro",
-     "tier": "high"
+     "tier": "well",
+     "aliases": [
+      "mounjarro",
+      "mounjaro pen"
+     ]
     },
     {
      "answer": "Zepbound",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "zepbound vial"
+     ]
     },
     {
      "answer": "Rybelsus",
@@ -2744,7 +3167,7 @@
     },
     {
      "answer": "Byetta",
-     "tier": "low"
+     "tier": "off"
     },
     {
      "answer": "Bydureon",
@@ -2769,19 +3192,31 @@
     },
     {
      "answer": "Adlyxin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tanzeum",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Foundayo",
+     "tier": "mid"
+    },
+    {
+     "answer": "Lyxumia",
+     "tier": "low"
+    },
+    {
+     "answer": "Suliqua",
+     "tier": "low"
+    },
+    {
+     "answer": "Eperzan",
+     "tier": "low"
     }
    ],
    "reject": [
-    "Foundayo",
     "Symlin",
-    "Lyxumia",
-    "Suliqua",
-    "Eperzan",
     "Contrave",
     "Qsymia",
     "Farxiga",
@@ -2791,8 +3226,8 @@
   },
   {
    "id": "biologics-06",
-   "text": "Name a cancer or tumor type that an FDA-approved PD-1 or PD-L1 antibody was approved to treat by the end of 2025",
-   "difficulty": "easy",
+   "text": "Name a type of cancer that is treated with immunotherapy",
+   "difficulty": "medium",
    "family": "checkpoint-inhibitors",
    "note": "In 2017 pembrolizumab got the first approval for a tumor marker, mismatch repair deficiency, wherever in the body the tumor started.",
    "sources": [
@@ -2838,7 +3273,7 @@
     },
     {
      "answer": "Bladder cancer",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "urothelial carcinoma",
       "urothelial cancer",
@@ -3057,7 +3492,7 @@
     },
     {
      "answer": "Primary mediastinal large B-cell lymphoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PMBCL",
       "PMBL",
@@ -3065,28 +3500,103 @@
      ]
     },
     {
-     "answer": "Alveolar soft part sarcoma",
-     "tier": "off",
+     "answer": "Sarcoma",
+     "tier": "low",
      "aliases": [
+      "Alveolar soft part sarcoma",
       "ASPS",
       "sarcoma",
-      "soft tissue sarcoma"
+      "soft tissue sarcoma",
+      "synovial sarcoma"
+     ]
+    },
+    {
+     "answer": "Leukemia",
+     "tier": "high",
+     "aliases": [
+      "ALL",
+      "acute lymphoblastic leukemia",
+      "CLL",
+      "chronic lymphocytic leukemia",
+      "AML",
+      "acute myeloid leukemia",
+      "blood cancer",
+      "cancer of the blood",
+      "leukaemia",
+      "hairy cell leukemia",
+      "blood"
+     ]
+    },
+    {
+     "answer": "Non-Hodgkin lymphoma",
+     "tier": "mid",
+     "aliases": [
+      "NHL",
+      "DLBCL",
+      "diffuse large B-cell lymphoma",
+      "B-cell lymphoma",
+      "follicular lymphoma",
+      "mantle cell lymphoma"
+     ]
+    },
+    {
+     "answer": "Multiple myeloma",
+     "tier": "mid",
+     "aliases": [
+      "myeloma"
+     ]
+    },
+    {
+     "answer": "Prostate cancer",
+     "tier": "mid"
+    },
+    {
+     "answer": "Ovarian cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Pancreatic cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Neuroblastoma",
+     "tier": "low"
+    },
+    {
+     "answer": "Kaposi sarcoma",
+     "tier": "low",
+     "aliases": [
+      "Kaposi's sarcoma",
+      "Kaposi"
+     ]
+    },
+    {
+     "answer": "Cutaneous T-cell lymphoma",
+     "tier": "low",
+     "aliases": [
+      "CTCL",
+      "mycosis fungoides",
+      "T-cell lymphoma",
+      "Sezary syndrome"
+     ]
+    },
+    {
+     "answer": "Uveal melanoma",
+     "tier": "low",
+     "aliases": [
+      "eye cancer",
+      "ocular melanoma"
      ]
     }
    ],
    "reject": [
-    "ovarian cancer",
-    "prostate cancer",
-    "pancreatic cancer",
-    "glioblastoma",
-    "multiple myeloma",
-    "acute myeloid leukemia"
+    "glioblastoma"
    ]
   },
   {
    "id": "biologics-07",
-   "text": "Name an organism or cell line whose cells make an FDA-approved protein drug, not a vaccine (by the end of 2025)",
-   "difficulty": "easy",
+   "text": "Name an organism or cell line used to make protein drugs",
+   "difficulty": "medium",
    "family": "biologics-production",
    "note": "In 2009 the FDA approved its first drug from an engineered animal: human antithrombin purified from the milk of transgenic goats.",
    "sources": [
@@ -3112,7 +3622,11 @@
       "hamster",
       "CHO-K1",
       "mammalian cells",
-      "Chinese hamster ovary"
+      "Chinese hamster ovary",
+      "ExpiCHO",
+      "CHO-S",
+      "CHO DG44",
+      "DG44"
      ]
     },
     {
@@ -3121,7 +3635,8 @@
      "aliases": [
       "Escherichia coli",
       "bacteria",
-      "BL21"
+      "BL21",
+      "bacterium"
      ]
     },
     {
@@ -3156,7 +3671,9 @@
       "human embryonic kidney cells",
       "293 cells",
       "293T",
-      "HEK293T"
+      "HEK293T",
+      "Expi293",
+      "HEK293F"
      ]
     },
     {
@@ -3190,7 +3707,8 @@
      "tier": "mid",
      "aliases": [
       "goats",
-      "transgenic goat"
+      "transgenic goat",
+      "goat milk"
      ]
     },
     {
@@ -3214,7 +3732,8 @@
       "hens",
       "chicken eggs",
       "eggs",
-      "transgenic chicken"
+      "transgenic chicken",
+      "egg"
      ]
     },
     {
@@ -3260,10 +3779,8 @@
     },
     {
      "answer": "Carrot",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "plant cells",
-      "plant",
       "carrots",
       "carrot cells",
       "Daucus carota"
@@ -3304,7 +3821,9 @@
       "tobacco cells",
       "Nicotiana tabacum",
       "BY-2 cells",
-      "Nicotiana"
+      "Nicotiana",
+      "Nicotiana benthamiana",
+      "N. benthamiana"
      ]
     },
     {
@@ -3335,7 +3854,7 @@
     },
     {
      "answer": "Pineapple",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pineapple stems",
       "Ananas comosus"
@@ -3343,7 +3862,7 @@
     },
     {
      "answer": "Pseudomonas fluorescens",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "P. fluorescens",
       "Pseudomonas"
@@ -3351,7 +3870,7 @@
     },
     {
      "answer": "HT-1080 cells",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HT1080",
       "human fibrosarcoma cells"
@@ -3359,7 +3878,7 @@
     },
     {
      "answer": "Clostridium histolyticum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C. histolyticum",
       "Hathewaya histolytica"
@@ -3367,7 +3886,7 @@
     },
     {
      "answer": "C127 cells",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C127",
       "mouse C127 cells"
@@ -3375,7 +3894,7 @@
     },
     {
      "answer": "Papaya",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "papaya tree",
       "Carica papaya",
@@ -3384,11 +3903,68 @@
     },
     {
      "answer": "Streptococcus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "streptococci",
       "strep",
       "group C Streptococcus"
+     ]
+    },
+    {
+     "answer": "Insect cells",
+     "tier": "mid",
+     "aliases": [
+      "sf9",
+      "sf21",
+      "baculovirus",
+      "insect",
+      "high five cells",
+      "S2 cells"
+     ]
+    },
+    {
+     "answer": "PER.C6 cells",
+     "tier": "low",
+     "aliases": [
+      "PER.C6",
+      "PERC6"
+     ]
+    },
+    {
+     "answer": "Plants",
+     "tier": "mid",
+     "aliases": [
+      "rice",
+      "duckweed",
+      "lemna",
+      "moss",
+      "algae",
+      "plant",
+      "plant cells"
+     ]
+    },
+    {
+     "answer": "Transgenic animals",
+     "tier": "low",
+     "aliases": [
+      "transgenic mice",
+      "transgenic animal"
+     ]
+    },
+    {
+     "answer": "Silkworm",
+     "tier": "low",
+     "aliases": [
+      "silkworms"
+     ]
+    },
+    {
+     "answer": "Ogataea polymorpha",
+     "tier": "low",
+     "aliases": [
+      "Hansenula polymorpha",
+      "Hansenula",
+      "Ogataea"
      ]
     }
    ],
@@ -3396,12 +3972,9 @@
     "llama",
     "camel",
     "shark",
-    "PER.C6",
     "HeLa",
     "zebrafish",
     "Drosophila",
-    "insect cells",
-    "Sf9",
     "Vero cells",
     "MDCK cells",
     "MRC-5"
@@ -3409,7 +3982,7 @@
   },
   {
    "id": "biologics-08",
-   "text": "Name a gland, organ or tissue in the human body that releases a hormone into the blood",
+   "text": "Name a gland or organ that releases a hormone",
    "difficulty": "easy",
    "family": "hormone-sources",
    "note": "The heart counts as an endocrine organ: when its walls stretch it releases natriuretic peptides that tell the kidneys to shed salt and water.",
@@ -3426,7 +3999,8 @@
       "anterior pituitary",
       "posterior pituitary",
       "hypophysis",
-      "master gland"
+      "master gland",
+      "pituitary anterior"
      ]
     },
     {
@@ -3456,7 +4030,8 @@
       "adrenals",
       "adrenal cortex",
       "adrenal medulla",
-      "suprarenal gland"
+      "suprarenal gland",
+      "suprarenal"
      ]
     },
     {
@@ -3542,15 +4117,18 @@
      ]
     },
     {
-     "answer": "Fat tissue",
-     "tier": "mid",
+     "answer": "Fat",
+     "tier": "off",
      "aliases": [
+      "Fat tissue",
       "fat",
       "adipose tissue",
       "adipose",
       "adipocytes",
       "white adipose tissue",
-      "body fat"
+      "body fat",
+      "fat cells",
+      "belly fat"
      ]
     },
     {
@@ -3620,7 +4198,7 @@
     },
     {
      "answer": "Uterus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "womb",
       "decidua",
@@ -3629,7 +4207,7 @@
     },
     {
      "answer": "Blood vessels",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "blood vessel",
       "endothelium",
@@ -3653,7 +4231,7 @@
   },
   {
    "id": "biologics-09",
-   "text": "Name the molecular target of an FDA-approved monoclonal antibody (by the end of 2025; diagnostics and ADCs count)",
+   "text": "Name a protein that an antibody drug binds",
    "difficulty": "medium",
    "family": "antibody-targets",
    "note": "TNF is a crowded target: five original US drugs block it, four of them antibodies or fragments and one a receptor fused to an Fc.",
@@ -3843,9 +4421,11 @@
     },
     {
      "answer": "IgE",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "immunoglobulin E"
+      "immunoglobulin E",
+      "other antibodies",
+      "an antibody"
      ]
     },
     {
@@ -3988,13 +4568,6 @@
      ]
     },
     {
-     "answer": "GD2",
-     "tier": "low",
-     "aliases": [
-      "disialoganglioside GD2"
-     ]
-    },
-    {
      "answer": "SLAMF7",
      "tier": "low",
      "aliases": [
@@ -4073,7 +4646,8 @@
      "tier": "low",
      "aliases": [
       "IFN-gamma",
-      "IFNG"
+      "IFNG",
+      "interferon"
      ]
     },
     {
@@ -4300,13 +4874,6 @@
      ]
     },
     {
-     "answer": "Dabigatran",
-     "tier": "low",
-     "aliases": [
-      "Pradaxa"
-     ]
-    },
-    {
      "answer": "PSMA",
      "tier": "low",
      "aliases": [
@@ -4317,7 +4884,7 @@
     },
     {
      "answer": "CD11a",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LFA-1",
       "ITGAL"
@@ -4325,7 +4892,7 @@
     },
     {
      "answer": "Factor XIIa",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "factor XII",
       "FXII",
@@ -4335,18 +4902,18 @@
     },
     {
      "answer": "Complement C1s",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C1s"
      ]
     },
     {
      "answer": "MASP-2",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CSF-1 receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CSF1R",
       "M-CSF receptor",
@@ -4354,12 +4921,8 @@
      ]
     },
     {
-     "answer": "CD15",
-     "tier": "off"
-    },
-    {
      "answer": "CEA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CEACAM5",
       "carcinoembryonic antigen"
@@ -4367,39 +4930,259 @@
     },
     {
      "answer": "TAG-72",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cardiac myosin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "myosin"
      ]
     },
     {
      "answer": "EpCAM",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD326",
       "epithelial cell adhesion molecule"
      ]
+    },
+    {
+     "answer": "CD47",
+     "tier": "low"
+    },
+    {
+     "answer": "TIGIT",
+     "tier": "low"
+    },
+    {
+     "answer": "TIM-3",
+     "tier": "low",
+     "aliases": [
+      "TIM3"
+     ]
+    },
+    {
+     "answer": "Tau",
+     "tier": "low"
+    },
+    {
+     "answer": "NGF",
+     "tier": "low",
+     "aliases": [
+      "nerve growth factor"
+     ]
+    },
+    {
+     "answer": "CD70",
+     "tier": "low"
+    },
+    {
+     "answer": "Myostatin",
+     "tier": "low",
+     "aliases": [
+      "GDF8",
+      "GDF-8"
+     ]
+    },
+    {
+     "answer": "CD40",
+     "tier": "low"
+    },
+    {
+     "answer": "CD28",
+     "tier": "low"
+    },
+    {
+     "answer": "IL-8",
+     "tier": "low",
+     "aliases": [
+      "CXCL8"
+     ]
+    },
+    {
+     "answer": "CD27",
+     "tier": "low"
+    },
+    {
+     "answer": "SARS-CoV-2 spike protein",
+     "tier": "mid",
+     "aliases": [
+      "spike protein",
+      "spike",
+      "COVID spike"
+     ]
+    },
+    {
+     "answer": "HIV envelope protein",
+     "tier": "low",
+     "aliases": [
+      "gp120",
+      "gp160",
+      "HIV Env",
+      "HIV gp120"
+     ]
+    },
+    {
+     "answer": "IL-33",
+     "tier": "low"
+    },
+    {
+     "answer": "OX40",
+     "tier": "low"
+    },
+    {
+     "answer": "OX40 ligand",
+     "tier": "low",
+     "aliases": [
+      "OX40L"
+     ]
+    },
+    {
+     "answer": "CD123",
+     "tier": "low"
+    },
+    {
+     "answer": "CD138",
+     "tier": "low"
+    },
+    {
+     "answer": "Mesothelin",
+     "tier": "low"
+    },
+    {
+     "answer": "FGFR2",
+     "tier": "low"
+    },
+    {
+     "answer": "Alpha-synuclein",
+     "tier": "low"
+    },
+    {
+     "answer": "Activin receptor type II",
+     "tier": "low",
+     "aliases": [
+      "ActRII"
+     ]
+    },
+    {
+     "answer": "TGF-beta",
+     "tier": "low",
+     "aliases": [
+      "TGFb"
+     ]
+    },
+    {
+     "answer": "CD40 ligand",
+     "tier": "low",
+     "aliases": [
+      "CD40L"
+     ]
+    },
+    {
+     "answer": "CCR5",
+     "tier": "low"
+    },
+    {
+     "answer": "IL-4",
+     "tier": "low",
+     "aliases": [
+      "interleukin-4"
+     ]
+    },
+    {
+     "answer": "IL-31",
+     "tier": "low",
+     "aliases": [
+      "interleukin-31"
+     ]
+    },
+    {
+     "answer": "4-1BB",
+     "tier": "low",
+     "aliases": [
+      "CD137",
+      "41BB"
+     ]
+    },
+    {
+     "answer": "GM-CSF",
+     "tier": "low",
+     "aliases": [
+      "CSF2"
+     ]
+    },
+    {
+     "answer": "c-Kit",
+     "tier": "low",
+     "aliases": [
+      "KIT",
+      "CD117"
+     ]
+    },
+    {
+     "answer": "ROR1",
+     "tier": "low"
+    },
+    {
+     "answer": "B7-H3",
+     "tier": "low",
+     "aliases": [
+      "CD276"
+     ]
+    },
+    {
+     "answer": "Complement C5a",
+     "tier": "low",
+     "aliases": [
+      "C5a"
+     ]
+    },
+    {
+     "answer": "Glypican-3",
+     "tier": "low",
+     "aliases": [
+      "GPC3"
+     ]
+    },
+    {
+     "answer": "Transferrin receptor",
+     "tier": "low",
+     "aliases": [
+      "TfR1",
+      "TfR",
+      "CD71"
+     ]
+    },
+    {
+     "answer": "NKG2A",
+     "tier": "low"
+    },
+    {
+     "answer": "KIR",
+     "tier": "low"
+    },
+    {
+     "answer": "CD73",
+     "tier": "low"
+    },
+    {
+     "answer": "ICOS",
+     "tier": "low"
+    },
+    {
+     "answer": "GITR",
+     "tier": "low"
+    },
+    {
+     "answer": "TL1A",
+     "tier": "low"
     }
    ],
    "reject": [
-    "CD47",
-    "TIGIT",
-    "TIM-3",
-    "tau",
-    "NGF",
     "IL-18",
-    "CD70",
-    "myostatin",
     "IL-15",
     "IL-21",
-    "IL-8",
-    "CD27",
-    "CD28",
-    "CD40",
     "CD34",
     "CD8"
    ]
@@ -4921,14 +5704,15 @@
   },
   {
    "id": "biologics-12",
-   "text": "Name a type of insulin used as a medicine somewhere by the end of 2025: an analog, a formulation or an animal source",
+   "text": "Name a type of insulin that people with diabetes use",
    "difficulty": "medium",
    "family": "insulins",
    "note": "Lispro simply swaps two neighboring residues near the end of the B chain, which keeps the molecules from pairing up and speeds absorption.",
    "sources": [
     "Drugs@FDA approval records via openFDA, https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA*&limit=1000",
     "Wikipedia, Insulin (medication), https://en.wikipedia.org/wiki/Insulin_(medication)",
-    "General knowledge: ultralente, semilente, protamine zinc and globin insulins, taught in pharmacology"
+    "General knowledge: ultralente, semilente, protamine zinc and globin insulins, taught in pharmacology",
+    "FDA, Novel Drug Approvals 2026, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
    ],
    "answers": [
     {
@@ -4942,7 +5726,12 @@
       "Basaglar",
       "Toujeo",
       "Semglee",
-      "Rezvoglar"
+      "Rezvoglar",
+      "long-acting",
+      "long acting",
+      "basal",
+      "slow-acting insulin",
+      "slow acting"
      ]
     },
     {
@@ -4954,7 +5743,13 @@
       "fast-acting insulin",
       "Humalog",
       "Admelog",
-      "Lyumjev"
+      "Lyumjev",
+      "rapid-acting",
+      "rapid acting",
+      "bolus",
+      "bolus insulin",
+      "fast acting",
+      "quick-acting insulin"
      ]
     },
     {
@@ -4972,7 +5767,11 @@
       "Novolin",
       "short-acting insulin",
       "Myxredlin",
-      "Actrapid"
+      "Actrapid",
+      "insuman",
+      "R insulin",
+      "short-acting",
+      "short acting"
      ]
     },
     {
@@ -4998,7 +5797,9 @@
       "Novolin N",
       "isophane",
       "intermediate-acting insulin",
-      "Insulatard"
+      "Insulatard",
+      "intermediate-acting",
+      "intermediate acting"
      ]
     },
     {
@@ -5027,13 +5828,17 @@
     },
     {
      "answer": "Inhaled insulin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "inhaled",
       "Afrezza",
       "Exubera",
       "insulin powder",
-      "Technosphere insulin"
+      "Technosphere insulin",
+      "insulin inhaler",
+      "inhaler",
+      "inhalable insulin",
+      "inhalable"
      ]
     },
     {
@@ -5043,7 +5848,9 @@
       "porcine insulin",
       "pig insulin",
       "Iletin II",
-      "Vetsulin"
+      "Vetsulin",
+      "pig",
+      "pork"
      ]
     },
     {
@@ -5052,7 +5859,9 @@
      "aliases": [
       "bovine insulin",
       "cow insulin",
-      "cattle insulin"
+      "cattle insulin",
+      "cow",
+      "beef"
      ]
     },
     {
@@ -5069,7 +5878,9 @@
       "Humalog Mix",
       "NovoLog Mix",
       "Ryzodeg",
-      "Mixtard"
+      "Mixtard",
+      "premixed",
+      "novomix"
      ]
     },
     {
@@ -5079,7 +5890,9 @@
       "icodec",
       "Awiqli",
       "weekly insulin",
-      "once-weekly insulin"
+      "once-weekly insulin",
+      "weekly",
+      "once weekly"
      ]
     },
     {
@@ -5135,7 +5948,7 @@
     },
     {
      "answer": "Semilente insulin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "semilente",
       "prompt insulin zinc suspension"
@@ -5143,14 +5956,42 @@
     },
     {
      "answer": "Globin zinc insulin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "globin insulin"
+     ]
+    },
+    {
+     "answer": "Insulin analog",
+     "tier": "mid",
+     "aliases": [
+      "analog",
+      "insulin analogue",
+      "analogue"
+     ]
+    },
+    {
+     "answer": "Animal insulin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Insulin efsitora",
+     "tier": "low",
+     "aliases": [
+      "Onswik",
+      "insulin efsitora alfa",
+      "efsitora"
+     ]
+    },
+    {
+     "answer": "Biosimilar insulin",
+     "tier": "low",
+     "aliases": [
+      "biosimilar"
      ]
     }
    ],
    "reject": [
-    "insulin efsitora",
     "insulin peglispro",
     "insulin tregopil",
     "proinsulin"
@@ -5158,13 +5999,14 @@
   },
   {
    "id": "biologics-13",
-   "text": "Name an immune-related side effect listed on the FDA label of a PD-1, PD-L1 or CTLA-4 antibody",
+   "text": "Name a side effect of cancer immunotherapy",
    "difficulty": "medium",
    "family": "checkpoint-inhibitors",
    "note": "These reactions can hit any organ, and labels warn that they can even show up after treatment has stopped.",
    "sources": [
     "openFDA drug labels for biologics, https://api.fda.gov/drug/label.json?search=openfda.application_number:BLA*&limit=1000",
-    "openFDA drug labels, https://api.fda.gov/drug/label.json"
+    "openFDA drug labels, https://api.fda.gov/drug/label.json",
+    "Rivera et al., JAMA Dermatology 2017, hair repigmentation during anti-PD-1/PD-L1 therapy, https://jamanetwork.com/journals/jamadermatology/article-abstract/2642914"
    ],
    "answers": [
     {
@@ -5351,9 +6193,13 @@
     },
     {
      "answer": "Vitiligo",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "skin depigmentation"
+      "skin depigmentation",
+      "white patches on skin",
+      "white patches",
+      "loss of skin color",
+      "skin lightening"
      ]
     },
     {
@@ -5548,26 +6394,26 @@
     },
     {
      "answer": "Lichen planus",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Blepharitis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hearing loss",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hypoacusis"
      ]
     },
     {
      "answer": "Duodenitis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Vogt-Koyanagi-Harada syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "VKH",
       "Vogt-Koyanagi-Harada",
@@ -5576,7 +6422,7 @@
     },
     {
      "answer": "Kikuchi lymphadenitis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "histiocytic necrotizing lymphadenitis",
       "Kikuchi disease"
@@ -5584,29 +6430,220 @@
     },
     {
      "answer": "Systemic inflammatory response syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SIRS"
      ]
     },
     {
      "answer": "Stomatitis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mouth sores",
       "mouth inflammation"
      ]
+    },
+    {
+     "answer": "Fatigue",
+     "tier": "high",
+     "aliases": [
+      "tiredness",
+      "exhaustion"
+     ]
+    },
+    {
+     "answer": "Autoimmune reactions",
+     "tier": "high",
+     "aliases": [
+      "autoimmunity",
+      "autoimmune",
+      "immune-related adverse events",
+      "irAE",
+      "irAEs",
+      "inflammation",
+      "immune attack on healthy tissue",
+      "autoimmune disease"
+     ]
+    },
+    {
+     "answer": "Cytokine release syndrome",
+     "tier": "high",
+     "aliases": [
+      "CRS",
+      "cytokine storm"
+     ]
+    },
+    {
+     "answer": "Neurotoxicity",
+     "tier": "mid",
+     "aliases": [
+      "ICANS",
+      "neurologic toxicity",
+      "confusion",
+      "brain fog"
+     ]
+    },
+    {
+     "answer": "Nausea",
+     "tier": "mid",
+     "aliases": [
+      "vomiting"
+     ]
+    },
+    {
+     "answer": "Fever",
+     "tier": "mid",
+     "aliases": [
+      "chills",
+      "flu-like symptoms"
+     ]
+    },
+    {
+     "answer": "Infusion reaction",
+     "tier": "mid",
+     "aliases": [
+      "infusion reactions"
+     ]
+    },
+    {
+     "answer": "Headache",
+     "tier": "low"
+    },
+    {
+     "answer": "Loss of appetite",
+     "tier": "low",
+     "aliases": [
+      "decreased appetite"
+     ]
+    },
+    {
+     "answer": "Joint pain",
+     "tier": "mid",
+     "aliases": [
+      "arthralgia"
+     ]
+    },
+    {
+     "answer": "Muscle pain",
+     "tier": "low",
+     "aliases": [
+      "myalgia"
+     ]
+    },
+    {
+     "answer": "Cough",
+     "tier": "low"
+    },
+    {
+     "answer": "Shortness of breath",
+     "tier": "low",
+     "aliases": [
+      "dyspnea"
+     ]
+    },
+    {
+     "answer": "Infection",
+     "tier": "low",
+     "aliases": [
+      "infections"
+     ]
+    },
+    {
+     "answer": "Low blood pressure",
+     "tier": "low",
+     "aliases": [
+      "hypotension"
+     ]
+    },
+    {
+     "answer": "Low blood counts",
+     "tier": "low",
+     "aliases": [
+      "neutropenia",
+      "cytopenia",
+      "cytopenias"
+     ]
+    },
+    {
+     "answer": "Tumor lysis syndrome",
+     "tier": "low"
+    },
+    {
+     "answer": "Hyperprogression",
+     "tier": "low",
+     "aliases": [
+      "tumor flare",
+      "pseudoprogression"
+     ]
+    },
+    {
+     "answer": "Hyperglycemia",
+     "tier": "low",
+     "aliases": [
+      "high blood sugar"
+     ]
+    },
+    {
+     "answer": "Dry eye",
+     "tier": "low",
+     "aliases": [
+      "dry eyes"
+     ]
+    },
+    {
+     "answer": "Lupus",
+     "tier": "low"
+    },
+    {
+     "answer": "Hair loss",
+     "tier": "low",
+     "aliases": [
+      "alopecia"
+     ]
+    },
+    {
+     "answer": "Gray hair turning dark again",
+     "tier": "low",
+     "aliases": [
+      "hair repigmentation",
+      "darker hair",
+      "hair color change",
+      "hair darkening",
+      "gray hair"
+     ]
+    },
+    {
+     "answer": "Weight loss",
+     "tier": "low"
+    },
+    {
+     "answer": "Constipation",
+     "tier": "low"
+    },
+    {
+     "answer": "Seizures",
+     "tier": "low",
+     "aliases": [
+      "seizure"
+     ]
+    },
+    {
+     "answer": "Second cancer",
+     "tier": "low",
+     "aliases": [
+      "secondary cancer",
+      "T-cell lymphoma",
+      "secondary malignancy"
+     ]
     }
    ],
    "reject": [
-    "hepatomegaly",
-    "alopecia",
-    "lupus"
+    "hepatomegaly"
    ]
   },
   {
    "id": "biologics-14",
-   "text": "Name an immune checkpoint molecule: an inhibitory or costimulatory receptor on immune cells, or the ligand it binds",
+   "text": "Name an immune checkpoint protein, or a protein that binds one",
    "difficulty": "medium",
    "family": "checkpoint-inhibitors",
    "note": "CTLA-4 works by stealing: it binds CD80 and CD86 more tightly than the activating receptor CD28 does.",
@@ -5620,7 +6657,8 @@
      "tier": "well",
      "aliases": [
       "CD279",
-      "PDCD1"
+      "PDCD1",
+      "PD-1 receptor"
      ]
     },
     {
@@ -5635,7 +6673,8 @@
      "tier": "well",
      "aliases": [
       "CD274",
-      "B7-H1"
+      "B7-H1",
+      "PD1 ligand"
      ]
     },
     {
@@ -5663,9 +6702,10 @@
     },
     {
      "answer": "CD47",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
-      "don't eat me signal"
+      "don't eat me signal",
+      "don't eat me"
      ]
     },
     {
@@ -5764,7 +6804,8 @@
       "killer cell immunoglobulin-like receptor",
       "KIRs",
       "KIR2DL1",
-      "KIR2DL3"
+      "KIR2DL3",
+      "KIR2DL"
      ]
     },
     {
@@ -5957,7 +6998,8 @@
      "tier": "low",
      "aliases": [
       "MHC I",
-      "HLA class I"
+      "HLA class I",
+      "MHC"
      ]
     },
     {
@@ -6045,14 +7087,14 @@
     },
     {
      "answer": "HHLA2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "B7-H7"
      ]
     },
     {
      "answer": "DR3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TNFRSF25",
       "death receptor 3"
@@ -6060,18 +7102,18 @@
     },
     {
      "answer": "TL1A",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TNFSF15"
      ]
     },
     {
      "answer": "HMGB1",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PSGL-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SELPLG",
       "CD162"
@@ -6079,32 +7121,32 @@
     },
     {
      "answer": "VSIG-3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IGSF11"
      ]
     },
     {
      "answer": "LAIR-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD305"
      ]
     },
     {
      "answer": "Siglec-9",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD329"
      ]
     },
     {
      "answer": "Siglec-15",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CD122",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IL-2 receptor beta",
       "IL2RB"
@@ -6112,7 +7154,7 @@
     },
     {
      "answer": "GITR ligand",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GITRL",
       "TNFSF18"
@@ -6120,35 +7162,35 @@
     },
     {
      "answer": "CD200 receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD200R"
      ]
     },
     {
      "answer": "FGL1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fibrinogen-like protein 1"
      ]
     },
     {
      "answer": "BTN2A2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butyrophilin"
      ]
     },
     {
      "answer": "PVRIG",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD112R"
      ]
     },
     {
      "answer": "TMIGD2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD28H",
       "CD28 homolog"
@@ -6156,13 +7198,65 @@
     },
     {
      "answer": "Adenosine A2B receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "A2BR",
       "A2B receptor",
       "ADORA2B",
       "A2B"
      ]
+    },
+    {
+     "answer": "Nivolumab",
+     "tier": "high",
+     "aliases": [
+      "opdivo"
+     ]
+    },
+    {
+     "answer": "Pembrolizumab",
+     "tier": "high",
+     "aliases": [
+      "keytruda"
+     ]
+    },
+    {
+     "answer": "Ipilimumab",
+     "tier": "mid",
+     "aliases": [
+      "yervoy"
+     ]
+    },
+    {
+     "answer": "Atezolizumab",
+     "tier": "mid",
+     "aliases": [
+      "tecentriq"
+     ]
+    },
+    {
+     "answer": "Durvalumab",
+     "tier": "mid",
+     "aliases": [
+      "imfinzi"
+     ]
+    },
+    {
+     "answer": "IDO1",
+     "tier": "low",
+     "aliases": [
+      "IDO",
+      "IDO-1",
+      "indoleamine 2,3-dioxygenase"
+     ]
+    },
+    {
+     "answer": "CD73",
+     "tier": "low"
+    },
+    {
+     "answer": "CD39",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6279,7 +7373,7 @@
   },
   {
    "id": "biologics-16",
-   "text": "Name a Nobel laureate honored for work on antibodies, hormones, insulin or cancer immunotherapy",
+   "text": "Name a Nobel winner honored for work on antibodies, insulin, hormones or immunotherapy",
    "difficulty": "medium",
    "family": "antibody-hormone-nobels",
    "note": "Rosalyn Yalow won for radioimmunoassays sensitive enough to measure the tiny amounts of insulin in blood.",
@@ -6303,7 +7397,7 @@
     },
     {
      "answer": "James Allison",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Allison",
       "Jim Allison",
@@ -6383,7 +7477,7 @@
     },
     {
      "answer": "Rosalyn Yalow",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Yalow"
      ]
@@ -6467,16 +7561,94 @@
     },
     {
      "answer": "Bernardo Houssay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Houssay"
      ]
     },
     {
      "answer": "Charles Huggins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Huggins"
+     ]
+    },
+    {
+     "answer": "Karl Landsteiner",
+     "tier": "low",
+     "aliases": [
+      "Landsteiner"
+     ]
+    },
+    {
+     "answer": "Macfarlane Burnet",
+     "tier": "low",
+     "aliases": [
+      "Burnet",
+      "Frank Macfarlane Burnet"
+     ]
+    },
+    {
+     "answer": "Jules Bordet",
+     "tier": "low",
+     "aliases": [
+      "Bordet"
+     ]
+    },
+    {
+     "answer": "Martin Rodbell",
+     "tier": "low",
+     "aliases": [
+      "Rodbell"
+     ]
+    },
+    {
+     "answer": "Alfred Gilman",
+     "tier": "low",
+     "aliases": [
+      "Gilman"
+     ]
+    },
+    {
+     "answer": "Robert Lefkowitz",
+     "tier": "low",
+     "aliases": [
+      "Lefkowitz"
+     ]
+    },
+    {
+     "answer": "Brian Kobilka",
+     "tier": "low",
+     "aliases": [
+      "Kobilka"
+     ]
+    },
+    {
+     "answer": "Ralph Steinman",
+     "tier": "low",
+     "aliases": [
+      "Steinman"
+     ]
+    },
+    {
+     "answer": "Shimon Sakaguchi",
+     "tier": "low",
+     "aliases": [
+      "Sakaguchi"
+     ]
+    },
+    {
+     "answer": "Mary Brunkow",
+     "tier": "low",
+     "aliases": [
+      "Brunkow"
+     ]
+    },
+    {
+     "answer": "Fred Ramsdell",
+     "tier": "low",
+     "aliases": [
+      "Ramsdell"
      ]
     }
    ],

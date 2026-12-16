@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "cell-biology-01",
-   "text": "Name a structure or organelle that most human cells have but mature human red blood cells lack",
+   "text": "Name something that most cells have but mature red blood cells do not",
    "difficulty": "easy",
    "family": "organelles",
    "note": "A red blood cell ejects its nucleus and destroys its organelles as it matures, then lives about 120 days unable to make new protein.",
@@ -17,7 +17,8 @@
      "tier": "well",
      "aliases": [
       "nuclei",
-      "cell nucleus"
+      "cell nucleus",
+      "nuclear region"
      ]
     },
     {
@@ -86,7 +87,7 @@
     },
     {
      "answer": "Chromosome",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "DNA",
       "chromatin",
@@ -94,13 +95,14 @@
       "genomic DNA",
       "nuclear DNA",
       "genes",
-      "telomere",
       "centromere",
       "Chromosomes",
       "chromatins",
       "genomes",
-      "telomeres",
-      "centromeres"
+      "centromeres",
+      "genetic material",
+      "heredity material",
+      "nucleic acid"
      ]
     },
     {
@@ -226,12 +228,14 @@
      "answer": "Mitochondrial DNA",
      "tier": "low",
      "aliases": [
-      "mtDNA"
+      "mtDNA",
+      "mitochondrial genome",
+      "mito DNA"
      ]
     },
     {
      "answer": "Intermediate filament",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vimentin",
       "vimentin filament",
@@ -242,21 +246,21 @@
     },
     {
      "answer": "Lipid droplet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lipid droplets"
      ]
     },
     {
      "answer": "Spliceosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Spliceosomes"
      ]
     },
     {
      "answer": "Clathrin-coated pit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clathrin-coated vesicle",
       "clathrin",
@@ -267,13 +271,76 @@
     },
     {
      "answer": "Nuclear speckle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cajal body",
       "nuclear body",
       "Nuclear speckles",
       "Cajal bodies",
       "nuclear bodies"
+     ]
+    },
+    {
+     "answer": "Organelles",
+     "tier": "high",
+     "aliases": [
+      "membrane-bound organelles",
+      "cell organelles",
+      "organelle"
+     ]
+    },
+    {
+     "answer": "Telomeres",
+     "tier": "off",
+     "aliases": [
+      "telomere",
+      "telomeric DNA"
+     ]
+    },
+    {
+     "answer": "Ability to divide",
+     "tier": "mid",
+     "aliases": [
+      "cell division",
+      "mitosis",
+      "dividing",
+      "cell cycle",
+      "division"
+     ]
+    },
+    {
+     "answer": "Oxidative phosphorylation",
+     "tier": "low",
+     "aliases": [
+      "electron transport chain",
+      "oxphos",
+      "aerobic respiration",
+      "cellular respiration",
+      "ATP synthase"
+     ]
+    },
+    {
+     "answer": "Krebs cycle",
+     "tier": "low",
+     "aliases": [
+      "citric acid cycle",
+      "TCA cycle"
+     ]
+    },
+    {
+     "answer": "Protein synthesis",
+     "tier": "low",
+     "aliases": [
+      "translation",
+      "protein production"
+     ]
+    },
+    {
+     "answer": "Transcription",
+     "tier": "low",
+     "aliases": [
+      "gene expression",
+      "RNA polymerase"
      ]
     }
    ],
@@ -284,12 +351,14 @@
     "cytoplasm",
     "hemoglobin",
     "spectrin",
-    "actin"
+    "actin",
+    "cytoskeleton",
+    "vacuole"
    ]
   },
   {
    "id": "cell-biology-02",
-   "text": "Name something in biology whose name ends in '-some', from the Greek word for body",
+   "text": "Name a biology word that ends in \"-some\"",
    "difficulty": "easy",
    "family": "some-words",
    "note": "Heinrich Waldeyer coined 'chromosome', meaning 'colored body', in 1888 because the threads soaked up dye so well.",
@@ -512,7 +581,7 @@
     },
     {
      "answer": "Magnetosome",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Magnetosomes"
      ]
@@ -854,112 +923,112 @@
     },
     {
      "answer": "Eisosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Eisosomes"
      ]
     },
     {
      "answer": "Connexosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Connexosomes"
      ]
     },
     {
      "answer": "Rhabdosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rhabdosomes"
      ]
     },
     {
      "answer": "Prostasome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Prostasomes"
      ]
     },
     {
      "answer": "Clastosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Clastosomes"
      ]
     },
     {
      "answer": "Dictyosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dictyosomes"
      ]
     },
     {
      "answer": "Symbiosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Symbiosomes"
      ]
     },
     {
      "answer": "Cyclosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cyclosomes"
      ]
     },
     {
      "answer": "Intasome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Intasomes"
      ]
     },
     {
      "answer": "Relaxosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Relaxosomes"
      ]
     },
     {
      "answer": "Segrosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Segrosomes"
      ]
     },
     {
      "answer": "Orisome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Orisomes"
      ]
     },
     {
      "answer": "Stressosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Stressosomes"
      ]
     },
     {
      "answer": "Anammoxosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Anammoxosomes"
      ]
     },
     {
      "answer": "PIDDosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PIDDosomes"
      ]
     },
     {
      "answer": "Ejectosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "extrusome",
       "Ejectosomes",
@@ -968,42 +1037,42 @@
     },
     {
      "answer": "Oncosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Oncosomes"
      ]
     },
     {
      "answer": "Phragmosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Phragmosomes"
      ]
     },
     {
      "answer": "Epididymosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Epididymosomes"
      ]
     },
     {
      "answer": "Kinetosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Kinetosomes"
      ]
     },
     {
      "answer": "Repairosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Repairosomes"
      ]
     },
     {
      "answer": "Calciosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Calciosomes"
      ]
@@ -1189,6 +1258,10 @@
      "aliases": [
       "Cubosomes"
      ]
+    },
+    {
+     "answer": "Plastosome",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1199,12 +1272,14 @@
     "epitome",
     "transcriptome",
     "microbiome",
-    "retromer"
+    "retromer",
+    "centromere",
+    "chromatid"
    ]
   },
   {
    "id": "cell-biology-03",
-   "text": "Name a type of cell, from any living thing, whose name ends in '-cyte'",
+   "text": "Name a type of cell whose name ends in \"-cyte\"",
    "difficulty": "easy",
    "family": "cyte-words",
    "note": "'-cyte' comes from the Greek kytos, a hollow vessel; 'cell' comes from the Latin for a small room.",
@@ -1219,14 +1294,20 @@
      "aliases": [
       "leucocyte",
       "Leukocytes",
-      "leucocytes"
+      "leucocytes",
+      "white blood cell",
+      "white cell",
+      "WBC"
      ]
     },
     {
      "answer": "Erythrocyte",
      "tier": "well",
      "aliases": [
-      "Erythrocytes"
+      "Erythrocytes",
+      "red blood cell",
+      "RBC",
+      "red cell"
      ]
     },
     {
@@ -1774,9 +1855,12 @@
     },
     {
      "answer": "Electrocyte",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
-      "Electrocytes"
+      "Electrocytes",
+      "electroplaque",
+      "electric eel cell",
+      "electroplax"
      ]
     },
     {
@@ -1825,63 +1909,63 @@
     },
     {
      "answer": "Oenocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Oenocytes"
      ]
     },
     {
      "answer": "Oncocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Oncocytes"
      ]
     },
     {
      "answer": "Statocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Statocytes"
      ]
     },
     {
      "answer": "Meibocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Meibocytes"
      ]
     },
     {
      "answer": "Pinacocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pinacocytes"
      ]
     },
     {
      "answer": "Porocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Porocytes"
      ]
     },
     {
      "answer": "Lamellocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lamellocytes"
      ]
     },
     {
      "answer": "Teratocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Teratocytes"
      ]
     },
     {
      "answer": "Megasporocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "microsporocyte",
       "sporocyte",
@@ -1894,56 +1978,56 @@
     },
     {
      "answer": "Codocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Codocytes"
      ]
     },
     {
      "answer": "Degmacyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Degmacytes"
      ]
     },
     {
      "answer": "Knizocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Knizocytes"
      ]
     },
     {
      "answer": "Siderocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Siderocytes"
      ]
     },
     {
      "answer": "Labrocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Labrocytes"
      ]
     },
     {
      "answer": "Trophocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trophocytes"
      ]
     },
     {
      "answer": "Pilocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pilocytes"
      ]
     },
     {
      "answer": "Archaeocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "archeocyte",
       "Archaeocytes",
@@ -1952,35 +2036,35 @@
     },
     {
      "answer": "Athrocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Athrocytes"
      ]
     },
     {
      "answer": "Leptocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Leptocytes"
      ]
     },
     {
      "answer": "Discocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Discocytes"
      ]
     },
     {
      "answer": "Spongiocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Spongiocytes"
      ]
     },
     {
      "answer": "Heterocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Heterocytes"
      ]
@@ -2097,6 +2181,11 @@
       "Epitheliocytes"
      ]
     }
+   ],
+   "reject": [
+    "osteoclast",
+    "fibroblast",
+    "microglia"
    ]
   },
   {
@@ -2154,12 +2243,17 @@
       "Nonidet P-40",
       "deoxycholate",
       "octyl glucoside",
-      "DDM"
+      "DDM",
+      "lysis",
+      "cell lysis",
+      "lysis solution",
+      "lysis reagent",
+      "lysing buffer"
      ]
     },
     {
      "answer": "Freeze-thaw",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "freeze thawing",
       "freeze-thaw cycles",
@@ -2221,7 +2315,11 @@
       "vortexing with beads",
       "TissueLyser",
       "FastPrep",
-      "beads"
+      "beads",
+      "bullet blender",
+      "ball mill",
+      "bead disruption",
+      "grinding with beads"
      ]
     },
     {
@@ -2325,7 +2423,10 @@
       "chaotrope",
       "chaotropic salt",
       "urea",
-      "chaotropic agent"
+      "chaotropic agent",
+      "chaotropes",
+      "chaotropic",
+      "urea lysis"
      ]
     },
     {
@@ -2364,7 +2465,10 @@
       "Avestin",
       "cell disruptor",
       "high pressure",
-      "pressure"
+      "pressure",
+      "cell disruption",
+      "cell disrupter",
+      "disruptor"
      ]
     },
     {
@@ -2462,19 +2566,25 @@
       "phage lysin",
       "endolysin",
       "virus",
-      "lytic phage"
+      "lytic phage",
+      "viral lysis",
+      "phage infection",
+      "bacteriophage infection",
+      "phages",
+      "bacteriophages",
+      "infect them with a virus"
      ]
     },
     {
      "answer": "Microwave",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "microwaving"
      ]
     },
     {
      "answer": "Drying",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "freeze-drying",
       "lyophilization",
@@ -2484,7 +2594,7 @@
     },
     {
      "answer": "Pressure cycling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Barocycler",
       "pressure cycling technology"
@@ -2492,7 +2602,7 @@
     },
     {
      "answer": "Laser",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "laser lysis",
       "laser ablation"
@@ -2500,7 +2610,7 @@
     },
     {
      "answer": "Lysostaphin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mutanolysin",
       "achromopeptidase"
@@ -2508,7 +2618,7 @@
     },
     {
      "answer": "Antibody plus complement",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "complement"
      ]
@@ -2535,7 +2645,9 @@
      "tier": "low",
      "aliases": [
       "protease",
-      "proteases"
+      "proteases",
+      "proteinase",
+      "proteolytic enzyme"
      ]
     }
    ],
@@ -2547,7 +2659,7 @@
   },
   {
    "id": "cell-biology-05",
-   "text": "Name a structure that sticks out from the surface of a single cell, in any kind of living thing",
+   "text": "Name something that sticks out from the surface of a cell",
    "difficulty": "easy",
    "family": "cell-protrusions",
    "note": "Filopodia, microvilli and stereocilia are all held up by bundled actin, but cilia and eukaryotic flagella are built on microtubules.",
@@ -2571,8 +2683,6 @@
      "tier": "well",
      "aliases": [
       "flagella",
-      "sperm tail",
-      "sperm tails",
       "tail"
      ]
     },
@@ -2704,7 +2814,7 @@
     },
     {
      "answer": "Tunneling nanotube",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "nanotube",
       "TNT",
@@ -2712,7 +2822,8 @@
       "Tunneling nanotubes",
       "nanotubes",
       "TNTs",
-      "tunnelling nanotubes"
+      "tunnelling nanotubes",
+      "membrane nanotube"
      ]
     },
     {
@@ -2897,46 +3008,46 @@
     },
     {
      "answer": "Microridge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Microridges"
      ]
     },
     {
      "answer": "Haptonema",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Telopode",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Telopodes"
      ]
     },
     {
      "answer": "Reticulopodium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "reticulopodia"
      ]
     },
     {
      "answer": "Cnidocil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cnidocils"
      ]
     },
     {
      "answer": "Undulipodium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "undulipodia"
      ]
     },
     {
      "answer": "Retraction fiber",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "retraction fibre",
       "Retraction fibers",
@@ -2945,7 +3056,7 @@
     },
     {
      "answer": "Migrasome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Migrasomes"
      ]
@@ -2956,19 +3067,115 @@
      "aliases": [
       "microvillar collar"
      ]
+    },
+    {
+     "answer": "Receptor",
+     "tier": "high",
+     "aliases": [
+      "receptors",
+      "surface receptor",
+      "surface receptors",
+      "cell surface receptor",
+      "membrane receptor",
+      "cell surface receptors",
+      "surface protein",
+      "surface proteins",
+      "membrane protein",
+      "membrane proteins",
+      "transmembrane protein",
+      "transmembrane proteins"
+     ]
+    },
+    {
+     "answer": "Glycocalyx",
+     "tier": "mid",
+     "aliases": [
+      "sugar coat",
+      "sugar chains",
+      "glycoproteins",
+      "glycoprotein",
+      "glycans",
+      "carbohydrates",
+      "sugars",
+      "glycolipids",
+      "carbohydrate chains"
+     ]
+    },
+    {
+     "answer": "Antigen",
+     "tier": "mid",
+     "aliases": [
+      "antigens",
+      "surface antigen",
+      "surface antigens",
+      "cell surface marker",
+      "surface marker",
+      "markers",
+      "MHC",
+      "MHC molecule",
+      "HLA"
+     ]
+    },
+    {
+     "answer": "Integrin",
+     "tier": "low",
+     "aliases": [
+      "integrins"
+     ]
+    },
+    {
+     "answer": "Cadherin",
+     "tier": "low",
+     "aliases": [
+      "cadherins"
+     ]
+    },
+    {
+     "answer": "Ion channel",
+     "tier": "low",
+     "aliases": [
+      "channel",
+      "channels",
+      "ion channels"
+     ]
+    },
+    {
+     "answer": "Protrusion",
+     "tier": "low",
+     "aliases": [
+      "protrusions",
+      "projection",
+      "projections",
+      "extension",
+      "extensions",
+      "membrane protrusion",
+      "cell protrusion",
+      "cellular extension",
+      "spike",
+      "spikes",
+      "process",
+      "cell process"
+     ]
+    },
+    {
+     "answer": "Sperm tail",
+     "tier": "off",
+     "aliases": [
+      "sperm tails",
+      "tail of a sperm",
+      "sperm flagellum"
+     ]
     }
    ],
    "reject": [
     "villus",
     "villi",
-    "receptor",
-    "glycocalyx",
     "cell wall"
    ]
   },
   {
    "id": "cell-biology-06",
-   "text": "Name a structure found inside or around plant cells that animal cells do not have",
+   "text": "Name something that plant cells have but animal cells do not",
    "difficulty": "easy",
    "family": "plant-organelles",
    "note": "The crunch of fresh celery is turgor pressure: full vacuoles push the cell walls tight until your teeth burst them.",
@@ -3047,7 +3254,7 @@
     },
     {
      "answer": "Amyloplast",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "statolith",
       "Amyloplasts",
@@ -3221,10 +3428,8 @@
       "photosystem II",
       "photosystem I",
       "light-harvesting complex",
-      "chlorophyll",
       "Photosystems",
-      "light-harvesting complexes",
-      "chlorophylls"
+      "light-harvesting complexes"
      ]
     },
     {
@@ -3346,14 +3551,14 @@
     },
     {
      "answer": "Gerontoplast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gerontoplasts"
      ]
     },
     {
      "answer": "Proteinoplast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aleuroplast",
       "Proteinoplasts",
@@ -3362,14 +3567,14 @@
     },
     {
      "answer": "Tannosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tannosomes"
      ]
     },
     {
      "answer": "Callose plug",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "callose",
       "callose wall",
@@ -3380,14 +3585,14 @@
     },
     {
      "answer": "Prolamellar body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Prolamellar bodies"
      ]
     },
     {
      "answer": "P-protein body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "P-protein",
       "phloem protein body",
@@ -3400,7 +3605,7 @@
     },
     {
      "answer": "Phytolith",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "silica body",
       "Phytoliths",
@@ -3409,9 +3614,70 @@
     },
     {
      "answer": "Cystolith",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cystoliths"
+     ]
+    },
+    {
+     "answer": "Rubisco",
+     "tier": "off",
+     "aliases": [
+      "ribulose bisphosphate carboxylase",
+      "RuBisCO enzyme",
+      "RuBP carboxylase",
+      "carbon-fixing enzyme"
+     ]
+    },
+    {
+     "answer": "Hemicellulose",
+     "tier": "low"
+    },
+    {
+     "answer": "Cutin",
+     "tier": "low",
+     "aliases": [
+      "suberin",
+      "cuticular wax"
+     ]
+    },
+    {
+     "answer": "Plant hormones",
+     "tier": "low",
+     "aliases": [
+      "auxin",
+      "gibberellin",
+      "cytokinin",
+      "abscisic acid",
+      "plant hormone",
+      "phytohormones"
+     ]
+    },
+    {
+     "answer": "Chlorophyll",
+     "tier": "well",
+     "aliases": [
+      "chlorophylls",
+      "chlorophyl",
+      "chlorophyll a",
+      "chlorophyll b",
+      "green pigment"
+     ]
+    },
+    {
+     "answer": "Carotenoid",
+     "tier": "low",
+     "aliases": [
+      "carotenoids",
+      "carotene",
+      "beta-carotene"
+     ]
+    },
+    {
+     "answer": "Anthocyanin",
+     "tier": "low",
+     "aliases": [
+      "anthocyanins"
      ]
     }
    ],
@@ -3427,7 +3693,7 @@
   },
   {
    "id": "cell-biology-07",
-   "text": "Name a type of cell found in healthy human skin, including its hairs, glands, nerves and blood vessels",
+   "text": "Name a type of cell found in skin",
    "difficulty": "easy",
    "family": "skin-cells",
    "note": "The outermost skin cells are dead: flat bags of keratin that flake off after a trip of about a month from the bottom layer.",
@@ -3464,7 +3730,7 @@
     },
     {
      "answer": "Fibroblast",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "dermal fibroblast",
       "Fibroblasts",
@@ -3526,7 +3792,8 @@
       "basal keratinocyte",
       "Basal cells",
       "basal keratinocytes",
-      "basal"
+      "basal",
+      "stratum basale cell"
      ]
     },
     {
@@ -3541,13 +3808,16 @@
     },
     {
      "answer": "Corneocyte",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "horny cell",
       "dead skin cell",
       "Corneocytes",
       "horny cells",
-      "dead skin cells"
+      "dead skin cells",
+      "cornified cell",
+      "stratum corneum cell",
+      "dead cell"
      ]
     },
     {
@@ -3573,7 +3843,9 @@
      "aliases": [
       "dermal dendritic cell",
       "Dendritic cells",
-      "dermal dendritic cells"
+      "dermal dendritic cells",
+      "dendritic",
+      "DC"
      ]
     },
     {
@@ -3590,7 +3862,8 @@
       "lymphocytes",
       "tissue-resident memory T cells",
       "memory T cells",
-      "regulatory T cells"
+      "regulatory T cells",
+      "Treg"
      ]
     },
     {
@@ -3674,7 +3947,9 @@
       "sweat cells",
       "sweat gland",
       "glandular cell",
-      "gland cell"
+      "gland cell",
+      "eccrine cell",
+      "apocrine cell"
      ]
     },
     {
@@ -3692,12 +3967,9 @@
      "answer": "Smooth muscle cell",
      "tier": "mid",
      "aliases": [
-      "arrector pili muscle cell",
       "muscle cell",
       "myocyte",
-      "arrector pili",
       "Smooth muscle cells",
-      "arrector pili muscle cells",
       "muscle cells",
       "myocytes",
       "smooth muscle"
@@ -3777,7 +4049,9 @@
      "aliases": [
       "melanoblast",
       "Melanocyte stem cells",
-      "melanoblasts"
+      "melanoblasts",
+      "McSC",
+      "hair graying cell"
      ]
     },
     {
@@ -3874,14 +4148,14 @@
     },
     {
      "answer": "Telocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Telocytes"
      ]
     },
     {
      "answer": "Nail matrix cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nail cell",
       "onychocyte",
@@ -3892,7 +4166,7 @@
     },
     {
      "answer": "Meissner corpuscle cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lamellar cell",
       "lamellar Schwann cell",
@@ -3906,7 +4180,7 @@
     },
     {
      "answer": "Dermal sheath cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dermal cup cell",
       "Dermal sheath cells",
@@ -3915,7 +4189,7 @@
     },
     {
      "answer": "Gamma delta T cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MAIT cell",
       "Gamma delta T cells",
@@ -3924,11 +4198,30 @@
     },
     {
      "answer": "Mesenchymal stem cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mesenchymal stromal cell",
       "Mesenchymal stem cells",
       "mesenchymal stromal cells"
+     ]
+    },
+    {
+     "answer": "Melanophage",
+     "tier": "low"
+    },
+    {
+     "answer": "Goosebump muscle (arrector pili)",
+     "tier": "off",
+     "aliases": [
+      "goosebump muscle",
+      "goosebumps muscle",
+      "goosebump cell",
+      "goosebump muscle cell",
+      "arrector pili",
+      "arrector pili muscle",
+      "arrector pili muscle cell",
+      "arrector pili muscle cells",
+      "piloerector muscle"
      ]
     }
    ],
@@ -3943,14 +4236,15 @@
   },
   {
    "id": "cell-biology-08",
-   "text": "Name a human cell type called by just one or two letters (Greek ones count) plus the word 'cell'",
+   "text": "Name a letter that goes before \"cell\", as in T cell",
    "difficulty": "easy",
    "family": "letter-cells",
    "note": "B cells are named after the bursa of Fabricius, a bird organ, and T cells after the thymus.",
    "sources": [
     "Wikipedia, List of human cell types, https://en.wikipedia.org/wiki/List_of_human_cell_types",
     "Wikipedia, Intestinal epithelium, https://en.wikipedia.org/wiki/Intestinal_epithelium",
-    "General knowledge: islet, gut hormone, stem cell and heart pacemaker cell letters, taught in histology, endocrinology and immunology courses"
+    "General knowledge: islet, gut hormone, stem cell and heart pacemaker cell letters, taught in histology, endocrinology and immunology courses",
+    "Wikipedia, Induced pluripotent stem cell, https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell"
    ],
    "answers": [
     {
@@ -4019,7 +4313,10 @@
       "ES",
       "ES cells",
       "embryonic stem cell",
-      "hES cell"
+      "hES cell",
+      "embryonic stem",
+      "embryonic stem cells",
+      "ESC"
      ]
     },
     {
@@ -4059,7 +4356,7 @@
     },
     {
      "answer": "D cell",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "D",
       "D cells",
@@ -4206,7 +4503,7 @@
     },
     {
      "answer": "X cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "X",
       "X/A cell",
@@ -4216,7 +4513,7 @@
     },
     {
      "answer": "EG cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EG",
       "embryonic germ cell"
@@ -4224,7 +4521,7 @@
     },
     {
      "answer": "NE cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NE",
       "neuroendocrine cell"
@@ -4232,18 +4529,57 @@
     },
     {
      "answer": "Tc cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tc",
       "cytotoxic T cell"
+     ]
+    },
+    {
+     "answer": "iPS cell",
+     "tier": "low",
+     "aliases": [
+      "iPSC",
+      "iPS",
+      "induced pluripotent stem cell",
+      "iPS cells",
+      "iPSCs",
+      "induced pluripotent",
+      "induced pluripotent stem",
+      "induced pluripotent stem cells",
+      "hiPSC"
+     ]
+    },
+    {
+     "answer": "Y cell",
+     "tier": "low"
+    },
+    {
+     "answer": "W cell",
+     "tier": "low"
+    },
+    {
+     "answer": "Q cell",
+     "tier": "low"
+    },
+    {
+     "answer": "R cell",
+     "tier": "low"
+    },
+    {
+     "answer": "O cell",
+     "tier": "low",
+     "aliases": [
+      "O",
+      "O cells"
      ]
     }
    ]
   },
   {
    "id": "cell-biology-09",
-   "text": "Name a process or medical condition whose name ends in '-cytosis'",
-   "difficulty": "medium",
+   "text": "Name a word that ends in \"-cytosis\"",
+   "difficulty": "easy",
    "family": "cytosis-words",
    "note": "Trogocytosis comes from the Greek for 'to gnaw': one cell bites off a patch of its neighbor's membrane and wears it.",
    "sources": [
@@ -4259,7 +4595,10 @@
       "clathrin-mediated endocytosis",
       "caveolar endocytosis",
       "clathrin endocytosis",
-      "bulk endocytosis"
+      "bulk endocytosis",
+      "caveolae-mediated endocytosis",
+      "clathrin-independent endocytosis",
+      "endocytic uptake"
      ]
     },
     {
@@ -4268,11 +4607,18 @@
     },
     {
      "answer": "Phagocytosis",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "phagocytic",
+      "cell eating"
+     ]
     },
     {
      "answer": "Pinocytosis",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "cell drinking"
+     ]
     },
     {
      "answer": "Macropinocytosis",
@@ -4445,11 +4791,11 @@
     },
     {
      "answer": "Vomocytosis",
-     "tier": "low"
+     "tier": "off"
     },
     {
      "answer": "Melanocytosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dermal melanocytosis",
       "oculodermal melanocytosis"
@@ -4457,27 +4803,27 @@
     },
     {
      "answer": "Echinocytosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Myzocytosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Megakaryocytosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Keratocytosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Drepanocytosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dacrocytosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dacryocytosis"
      ]
@@ -4495,14 +4841,6 @@
      "tier": "low"
     },
     {
-     "answer": "Parakeratocytosis",
-     "tier": "low"
-    },
-    {
-     "answer": "Osmocytosis",
-     "tier": "low"
-    },
-    {
      "answer": "Athrocytosis",
      "tier": "low"
     }
@@ -4511,12 +4849,15 @@
     "apoptosis",
     "entosis",
     "mitosis",
-    "cytokinesis"
+    "cytokinesis",
+    "neutrophilia",
+    "eosinophilia",
+    "basophilia"
    ]
   },
   {
    "id": "cell-biology-10",
-   "text": "Name a cell, organelle or microscopic cell structure that is named after a scientist or doctor",
+   "text": "Name a cell or cell part that is named after a person",
    "difficulty": "medium",
    "family": "eponym-cells",
    "note": "Camillo Golgi and Santiago Ramón y Cajal shared the 1906 Nobel Prize while disagreeing completely about whether neurons are separate cells.",
@@ -4534,7 +4875,9 @@
       "Golgi body",
       "Golgi complex",
       "Golgi bodies",
-      "Golgi complexes"
+      "Golgi complexes",
+      "Golgi cisterna",
+      "Golgi stack"
      ]
     },
     {
@@ -4709,7 +5052,13 @@
       "Müller cell",
       "Müller",
       "Müller cells",
-      "Müllers"
+      "Müllers",
+      "Mueller cell",
+      "Muller cell",
+      "Muller glia",
+      "Mueller glia",
+      "Müller glial cell",
+      "Muller glial cell"
      ]
     },
     {
@@ -4792,7 +5141,7 @@
     },
     {
      "answer": "Heinz body",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Heinz",
       "Heinz bodies",
@@ -5098,7 +5447,7 @@
     },
     {
      "answer": "Woronin body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Woronin",
       "Woronin bodies",
@@ -5107,7 +5456,7 @@
     },
     {
      "answer": "Reinke crystal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Reinke",
       "crystals of Reinke",
@@ -5118,7 +5467,7 @@
     },
     {
      "answer": "Cabot ring",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cabot",
       "Cabot rings",
@@ -5127,7 +5476,7 @@
     },
     {
      "answer": "Aschoff cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Aschoff giant cell",
       "Aschoff",
@@ -5140,7 +5489,7 @@
     },
     {
      "answer": "Mott cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mott",
       "Mott cells",
@@ -5149,7 +5498,7 @@
     },
     {
      "answer": "Herring body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Herring",
       "Herring bodies",
@@ -5158,7 +5507,7 @@
     },
     {
      "answer": "Rouget cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rouget",
       "Rouget cells",
@@ -5167,7 +5516,7 @@
     },
     {
      "answer": "Donovan body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Donovan",
       "Donovan bodies",
@@ -5176,7 +5525,7 @@
     },
     {
      "answer": "Guarnieri body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Guarnieri",
       "Guarnieri bodies"
@@ -5184,7 +5533,7 @@
     },
     {
      "answer": "Cowdry body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cowdry",
       "Cowdry bodies",
@@ -5193,7 +5542,7 @@
     },
     {
      "answer": "Warthin-Finkeldey cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Warthin-Finkeldey",
       "Warthin-Finkeldey cells",
@@ -5202,7 +5551,7 @@
     },
     {
      "answer": "Bunina body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bunina",
       "Bunina bodies"
@@ -5210,7 +5559,7 @@
     },
     {
      "answer": "Michaelis-Gutmann body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Michaelis-Gutmann",
       "Michaelis-Gutmann bodies",
@@ -5219,7 +5568,7 @@
     },
     {
      "answer": "Downey cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Downey",
       "Downey cells",
@@ -5228,7 +5577,7 @@
     },
     {
      "answer": "Tzanck cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tzanck",
       "Tzanck cells",
@@ -5237,7 +5586,7 @@
     },
     {
      "answer": "Charcot-Böttcher crystal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Charcot-Böttcher",
       "Charcot-Bottcher crystalloid",
@@ -5289,12 +5638,31 @@
      "aliases": [
       "Bowman's gland cell"
      ]
+    },
+    {
+     "answer": "HeLa cell",
+     "tier": "well",
+     "aliases": [
+      "HeLa",
+      "HeLa cells",
+      "Henrietta Lacks",
+      "Henrietta Lacks cells",
+      "HeLa line"
+     ]
+    },
+    {
+     "answer": "Islet of Langerhans",
+     "tier": "low",
+     "aliases": [
+      "islets of Langerhans",
+      "Langerhans islets"
+     ]
     }
    ]
   },
   {
    "id": "cell-biology-11",
-   "text": "Name a biomolecular condensate: a granule, nuclear body or other droplet-like cell structure with no membrane",
+   "text": "Name a droplet-like structure in a cell with no membrane around it",
    "difficulty": "medium",
    "family": "condensates",
    "note": "In 2009, P granules in worm embryos were seen to fuse, drip and dissolve like liquid droplets, which launched the modern condensate field.",
@@ -5479,7 +5847,7 @@
     },
     {
      "answer": "Viral factory",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "viroplasm",
       "viral inclusion",
@@ -5536,7 +5904,9 @@
      "aliases": [
       "mitochondrial cloud",
       "Balbiani bodies",
-      "mitochondrial clouds"
+      "mitochondrial clouds",
+      "Balbiani",
+      "yolk nucleus"
      ]
     },
     {
@@ -5703,14 +6073,14 @@
     },
     {
      "answer": "Clastosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Clastosomes"
      ]
     },
     {
      "answer": "Sam68 nuclear body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sam68 body",
       "Sam68 nuclear bodies",
@@ -5719,35 +6089,35 @@
     },
     {
      "answer": "OPT domain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OPT domains"
      ]
     },
     {
      "answer": "TIS granule",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TIS granules"
      ]
     },
     {
      "answer": "Centriolar satellite",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Centriolar satellites"
      ]
     },
     {
      "answer": "Sponge body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sponge bodies"
      ]
     },
     {
      "answer": "G body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "glycolytic body",
       "G bodies",
@@ -5756,14 +6126,14 @@
     },
     {
      "answer": "U body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "U bodies"
      ]
     },
     {
      "answer": "PopZ microdomain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PopZ",
       "PopZ microdomains",
@@ -5772,7 +6142,7 @@
     },
     {
      "answer": "FLOE1 granule",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FLOE1",
       "FLOE1 granules"
@@ -5780,7 +6150,7 @@
     },
     {
      "answer": "Omega speckle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Omega speckles"
      ]
@@ -5813,6 +6183,46 @@
      "aliases": [
       "SIMR focus"
      ]
+    },
+    {
+     "answer": "Biomolecular condensate",
+     "tier": "high",
+     "aliases": [
+      "condensate",
+      "condensates",
+      "biomolecular condensates",
+      "phase-separated condensate",
+      "phase-separated droplet",
+      "liquid droplet",
+      "liquid droplets",
+      "membraneless organelle",
+      "membraneless organelles",
+      "droplet",
+      "droplets",
+      "coacervate",
+      "LLPS",
+      "liquid-liquid phase separation",
+      "phase separation",
+      "phase-separated compartment"
+     ]
+    },
+    {
+     "answer": "Nuclear body",
+     "tier": "mid",
+     "aliases": [
+      "nuclear bodies"
+     ]
+    },
+    {
+     "answer": "Lipid droplet",
+     "tier": "mid",
+     "aliases": [
+      "lipid droplets",
+      "fat droplet",
+      "fat droplets",
+      "oil body",
+      "LD"
+     ]
     }
    ],
    "reject": [
@@ -5824,7 +6234,7 @@
   },
   {
    "id": "cell-biology-12",
-   "text": "Name a junction or attachment structure that joins a cell to another cell or to the surrounding matrix",
+   "text": "Name a way that cells stick to each other or to the matrix around them",
    "difficulty": "medium",
    "family": "cell-junctions",
    "note": "Claudins, the proteins that seal tight junctions, get their name from the Latin 'claudere', to close.",
@@ -5847,7 +6257,7 @@
     },
     {
      "answer": "Gap junction",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "nexus",
       "communicating junction",
@@ -5891,7 +6301,8 @@
      "aliases": [
       "focal contact",
       "focal adhesions",
-      "focal contacts"
+      "focal contacts",
+      "cell-matrix adhesion"
      ]
     },
     {
@@ -5943,7 +6354,7 @@
     },
     {
      "answer": "Intercalated disc",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "intercalated disk",
       "Intercalated discs",
@@ -6070,13 +6481,6 @@
      ]
     },
     {
-     "answer": "Septal pore",
-     "tier": "low",
-     "aliases": [
-      "Septal pores"
-     ]
-    },
-    {
      "answer": "Middle lamella",
      "tier": "low",
      "aliases": [
@@ -6104,32 +6508,32 @@
     },
     {
      "answer": "Corneodesmosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Corneodesmosomes"
      ]
     },
     {
      "answer": "Area composita",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Reticular adhesion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Reticular adhesions"
      ]
     },
     {
      "answer": "Virological synapse",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Virological synapses"
      ]
     },
     {
      "answer": "Punctum adherens",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "puncta adherentia"
      ]
@@ -6140,14 +6544,226 @@
      "aliases": [
       "osteoclast sealing zone"
      ]
+    },
+    {
+     "answer": "Cadherin",
+     "tier": "well",
+     "aliases": [
+      "cadherins",
+      "classical cadherin",
+      "classical cadherins"
+     ]
+    },
+    {
+     "answer": "Integrin",
+     "tier": "well",
+     "aliases": [
+      "integrins"
+     ]
+    },
+    {
+     "answer": "Cell adhesion molecules",
+     "tier": "high",
+     "aliases": [
+      "CAMs",
+      "CAM",
+      "adhesion molecules",
+      "cell adhesion molecule",
+      "cell adhesion",
+      "adhesion",
+      "adhesion proteins",
+      "IgCAM",
+      "immunoglobulin superfamily CAMs"
+     ]
+    },
+    {
+     "answer": "Cell junction",
+     "tier": "high",
+     "aliases": [
+      "junctions",
+      "cell junctions",
+      "junction",
+      "cell-cell junction",
+      "cell-cell junctions"
+     ]
+    },
+    {
+     "answer": "Selectin",
+     "tier": "low",
+     "aliases": [
+      "selectins"
+     ]
+    },
+    {
+     "answer": "E-cadherin",
+     "tier": "low",
+     "aliases": [
+      "epithelial cadherin",
+      "CDH1"
+     ]
+    },
+    {
+     "answer": "N-cadherin",
+     "tier": "low",
+     "aliases": [
+      "neural cadherin",
+      "CDH2"
+     ]
+    },
+    {
+     "answer": "NCAM",
+     "tier": "low",
+     "aliases": [
+      "neural cell adhesion molecule"
+     ]
+    },
+    {
+     "answer": "ICAM",
+     "tier": "low",
+     "aliases": [
+      "ICAM-1",
+      "intercellular adhesion molecule"
+     ]
+    },
+    {
+     "answer": "VCAM",
+     "tier": "low",
+     "aliases": [
+      "VCAM-1",
+      "vascular cell adhesion molecule"
+     ]
+    },
+    {
+     "answer": "Claudin",
+     "tier": "low",
+     "aliases": [
+      "claudins"
+     ]
+    },
+    {
+     "answer": "Occludin",
+     "tier": "low"
+    },
+    {
+     "answer": "Connexin",
+     "tier": "low",
+     "aliases": [
+      "connexins",
+      "connexon",
+      "connexons"
+     ]
+    },
+    {
+     "answer": "Extracellular matrix",
+     "tier": "mid",
+     "aliases": [
+      "ECM",
+      "matrix",
+      "extracellular matrix proteins",
+      "basement membrane",
+      "basal lamina"
+     ]
+    },
+    {
+     "answer": "Fibronectin",
+     "tier": "low"
+    },
+    {
+     "answer": "Collagen",
+     "tier": "low"
+    },
+    {
+     "answer": "Laminin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pectin",
+     "tier": "low"
+    },
+    {
+     "answer": "Lectin",
+     "tier": "low",
+     "aliases": [
+      "lectins",
+      "glycan binding",
+      "carbohydrate binding"
+     ]
+    },
+    {
+     "answer": "Biofilm",
+     "tier": "off",
+     "aliases": [
+      "biofilms",
+      "biofilm formation",
+      "dental plaque",
+      "plaque",
+      "slime",
+      "extracellular polymeric substances",
+      "extracellular polymeric substance"
+     ]
+    },
+    {
+     "answer": "Pilus",
+     "tier": "low",
+     "aliases": [
+      "pili",
+      "fimbriae",
+      "fimbria",
+      "adhesin",
+      "adhesins"
+     ]
+    },
+    {
+     "answer": "Blood clotting",
+     "tier": "low",
+     "aliases": [
+      "blood clot",
+      "platelet aggregation",
+      "clotting",
+      "fibrin",
+      "platelets"
+     ]
+    },
+    {
+     "answer": "Desmoglein",
+     "tier": "low",
+     "aliases": [
+      "desmogleins",
+      "desmocollin",
+      "desmocollins"
+     ]
+    },
+    {
+     "answer": "Nectin",
+     "tier": "low",
+     "aliases": [
+      "nectins"
+     ]
+    },
+    {
+     "answer": "Hyaluronic acid",
+     "tier": "low",
+     "aliases": [
+      "hyaluronan",
+      "hyaluronate"
+     ]
+    },
+    {
+     "answer": "CD44",
+     "tier": "low"
+    },
+    {
+     "answer": "Proteoglycan",
+     "tier": "low",
+     "aliases": [
+      "proteoglycans",
+      "syndecan",
+      "heparan sulfate"
+     ]
     }
    ],
    "reject": [
-    "cadherin",
-    "integrin",
-    "connexin",
-    "connection",
-    "claudin"
+    "connection"
    ]
   },
   {
@@ -6929,7 +7545,7 @@
   },
   {
    "id": "cell-biology-14",
-   "text": "Name a cell, fused tissue or organism that packs more than one nucleus into a single cell",
+   "text": "Name a cell or organism with more than one nucleus per cell",
    "difficulty": "medium",
    "family": "giant-cells",
    "note": "Coconut water starts out as one giant cell: it is liquid endosperm, with many free nuclei floating in shared cytoplasm.",
@@ -6970,7 +7586,10 @@
      "answer": "Osteoclast",
      "tier": "high",
      "aliases": [
-      "Osteoclasts"
+      "Osteoclasts",
+      "bone cell",
+      "bone-resorbing cell",
+      "bone chewing cell"
      ]
     },
     {
@@ -7040,7 +7659,9 @@
       "mould",
       "coenocytic hypha",
       "molds",
-      "moulds"
+      "moulds",
+      "yeast hyphae",
+      "fungal hyphae"
      ]
     },
     {
@@ -7073,7 +7694,9 @@
       "Giant cells",
       "multinucleated giant cells",
       "macrophage giant cells",
-      "fused macrophages"
+      "fused macrophages",
+      "macrophage fusion",
+      "multinucleate giant cell"
      ]
     },
     {
@@ -7124,8 +7747,8 @@
      ]
     },
     {
-     "answer": "Virus-induced syncytium",
-     "tier": "mid",
+     "answer": "Syncytium",
+     "tier": "high",
      "aliases": [
       "virus-infected cell",
       "HIV syncytium",
@@ -7142,7 +7765,21 @@
       "RSV-infected cells",
       "HIV-infected T cells",
       "HIV infected cell",
-      "measles-infected cell"
+      "measles-infected cell",
+      "HIV syncytia",
+      "viral syncytia",
+      "syncytia from virus infection",
+      "virus-induced syncytium",
+      "syncytia",
+      "syncytial cell",
+      "multinucleate cell",
+      "multinucleated cell",
+      "multinucleate",
+      "multinucleated",
+      "polykaryon",
+      "coenocytic",
+      "multinucleate cells",
+      "viral syncytium"
      ]
     },
     {
@@ -7167,16 +7804,19 @@
      ]
     },
     {
-     "answer": "Endosperm",
-     "tier": "mid",
+     "answer": "Coconut water",
+     "tier": "off",
      "aliases": [
       "liquid endosperm",
-      "coconut water",
       "coconut",
       "Endosperms",
       "liquid endosperms",
       "coconut waters",
-      "coconuts"
+      "coconuts",
+      "coconut endosperm",
+      "Endosperm",
+      "coconut cell",
+      "liquid in a coconut"
      ]
     },
     {
@@ -7394,7 +8034,7 @@
     },
     {
      "answer": "Opalina",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "opalinid",
       "opalinids"
@@ -7402,7 +8042,7 @@
     },
     {
      "answer": "Ashbya",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ashbya gossypii",
       "Eremothecium"
@@ -7410,18 +8050,18 @@
     },
     {
      "answer": "Bryopsis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Laticifer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Laticifers"
      ]
     },
     {
      "answer": "Oomycete",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "water mold",
       "Phytophthora",
@@ -7432,7 +8072,7 @@
     },
     {
      "answer": "Arbuscular mycorrhizal fungus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Glomus",
       "Rhizophagus"
@@ -7440,11 +8080,11 @@
     },
     {
      "answer": "Cladophora",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Central cell of the embryo sac",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "embryo sac",
       "plant central cell",
@@ -7455,21 +8095,22 @@
     },
     {
      "answer": "Warthin-Finkeldey cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Warthin-Finkeldey cells"
+      "Warthin-Finkeldey cells",
+      "Warthin-Finkeldey"
      ]
     },
     {
      "answer": "Chlorarachniophyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Chlorarachniophytes"
      ]
     },
     {
      "answer": "Comb jelly nerve net",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ctenophore nerve net",
       "Comb jelly nerve nets",
@@ -7478,7 +8119,7 @@
     },
     {
      "answer": "Hydrodictyon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "water net",
       "Hydrodictyons",
@@ -7487,7 +8128,7 @@
     },
     {
      "answer": "Sphaeroforma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ichthyosporean",
       "ichthyosporeans"
@@ -7515,6 +8156,18 @@
      "aliases": [
       "microsporidian"
      ]
+    },
+    {
+     "answer": "Binucleate cell",
+     "tier": "mid",
+     "aliases": [
+      "binucleated cell",
+      "binucleate",
+      "binucleated",
+      "two nuclei",
+      "dikaryotic cell",
+      "dikaryotic"
+     ]
     }
    ],
    "reject": [
@@ -7529,8 +8182,8 @@
   },
   {
    "id": "cell-biology-15",
-   "text": "Name a single cell, or single-celled organism, that can be big enough to see without a microscope",
-   "difficulty": "medium",
+   "text": "Name a single cell you can see without a microscope",
+   "difficulty": "easy",
    "family": "giant-cells",
    "note": "The alga Acetabularia grows centimeters tall as one cell, and grafting experiments on it showed that the nucleus dictates the shape of the cap.",
    "sources": [
@@ -7571,7 +8224,9 @@
       "duck egg",
       "goose egg",
       "turkey egg",
-      "pigeon egg"
+      "pigeon egg",
+      "unfertilized egg",
+      "sea turtle egg"
      ]
     },
     {
@@ -7607,7 +8262,9 @@
       "Xenopus laevis oocytes",
       "frog oocytes",
       "amphibian eggs",
-      "Xenopus"
+      "Xenopus",
+      "salamander egg",
+      "toad egg"
      ]
     },
     {
@@ -7640,7 +8297,9 @@
       "Slime molds",
       "slime moulds",
       "dog vomit slime molds",
-      "plasmodial slime molds"
+      "plasmodial slime molds",
+      "plasmodium",
+      "plasmodial slime mould"
      ]
     },
     {
@@ -7661,7 +8320,6 @@
      "tier": "high",
      "aliases": [
       "zebrafish egg",
-      "caviar",
       "roe",
       "salmon egg",
       "fish roe",
@@ -7692,11 +8350,14 @@
     },
     {
      "answer": "Thiomargarita magnifica",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Thiomargarita",
       "giant bacterium",
-      "giant sulfur bacteria"
+      "giant sulfur bacteria",
+      "spaghetti bacterium",
+      "giant bacteria",
+      "largest bacterium"
      ]
     },
     {
@@ -7711,7 +8372,9 @@
      "tier": "mid",
      "aliases": [
       "Caulerpa taxifolia",
-      "sea grapes"
+      "sea grapes",
+      "sea grape",
+      "Caulerpa lentillifera"
      ]
     },
     {
@@ -7809,7 +8472,10 @@
       "sciatic neurons",
       "axon",
       "nerve",
-      "blue whale neuron"
+      "blue whale neuron",
+      "long neuron",
+      "giraffe nerve cell",
+      "long nerve cell"
      ]
     },
     {
@@ -7839,7 +8505,9 @@
       "cotton fibre",
       "Cotton fibers",
       "cottons",
-      "cotton fibres"
+      "cotton fibres",
+      "plant fiber",
+      "hemp fiber"
      ]
     },
     {
@@ -7974,11 +8642,11 @@
     },
     {
      "answer": "Halimeda",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Barnacle muscle fiber",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "giant barnacle muscle",
       "barnacle muscle",
@@ -7989,7 +8657,7 @@
     },
     {
      "answer": "Actinosphaerium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "heliozoan",
       "sun animalcule",
@@ -7999,7 +8667,7 @@
     },
     {
      "answer": "Laticifer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "latex cell",
       "Laticifers",
@@ -8008,7 +8676,7 @@
     },
     {
      "answer": "Ramie fiber",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "flax fiber",
       "bast fiber",
@@ -8021,18 +8689,18 @@
     },
     {
      "answer": "Blepharisma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pollen tube",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pollen tubes"
      ]
     },
     {
      "answer": "Giant squid neuron",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "colossal squid neuron",
       "Giant squid neurons",
@@ -8042,7 +8710,7 @@
     },
     {
      "answer": "Penicillus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "shaving brush alga"
      ]
@@ -8053,6 +8721,19 @@
      "aliases": [
       "Ethmodiscus",
       "giant diatom"
+     ]
+    },
+    {
+     "answer": "Caviar",
+     "tier": "off",
+     "aliases": [
+      "sturgeon egg",
+      "sturgeon eggs",
+      "beluga caviar",
+      "sturgeon roe",
+      "caviar egg",
+      "caviar eggs",
+      "sturgeon caviar"
      ]
     }
    ],
@@ -8066,8 +8747,8 @@
   },
   {
    "id": "cell-biology-16",
-   "text": "Name a part or structure of a human sperm cell",
-   "difficulty": "medium",
+   "text": "Name a part of a sperm cell",
+   "difficulty": "easy",
    "family": "sperm-parts",
    "note": "Sperm swap most of their histones for protamines, packing DNA far more tightly than an ordinary nucleus can.",
    "sources": [
@@ -8081,7 +8762,12 @@
      "aliases": [
       "flagellum",
       "flagella",
-      "Tails"
+      "Tails",
+      "cilium",
+      "motile cilium",
+      "sperm tail",
+      "tailpiece",
+      "flagellar tail"
      ]
     },
     {
@@ -8116,7 +8802,12 @@
     },
     {
      "answer": "Nucleus",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "haploid nucleus",
+      "sperm nucleus",
+      "nuclear region"
+     ]
     },
     {
      "answer": "Mitochondrion",
@@ -8147,7 +8838,12 @@
       "9+2 axoneme",
       "Axonemes",
       "axial filaments",
-      "9+2 axonemes"
+      "9+2 axonemes",
+      "9+2",
+      "9+2 arrangement",
+      "9+2 microtubules",
+      "9+2 array",
+      "axonemal doublets"
      ]
     },
     {
@@ -8176,14 +8872,17 @@
       "haploid genome",
       "protamine",
       "X chromosome",
-      "Y chromosome",
       "chromatins",
       "genomes",
       "haploid genomes",
       "protamines",
       "X chromosomes",
-      "Y chromosomes",
-      "histones"
+      "histones",
+      "genetic material",
+      "23 chromosomes",
+      "paternal DNA",
+      "haploid chromosomes",
+      "genes"
      ]
     },
     {
@@ -8223,7 +8922,9 @@
      "aliases": [
       "terminal piece",
       "End pieces",
-      "terminal pieces"
+      "terminal pieces",
+      "tip of tail",
+      "tail tip"
      ]
     },
     {
@@ -8245,7 +8946,8 @@
       "inner dynein arm",
       "dyneins",
       "outer dynein arms",
-      "inner dynein arms"
+      "inner dynein arms",
+      "motor proteins"
      ]
     },
     {
@@ -8340,11 +9042,11 @@
     },
     {
      "answer": "Perinuclear theca",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nexin link",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nexin",
       "nexin-dynein regulatory complex",
@@ -8355,7 +9057,7 @@
     },
     {
      "answer": "Nuclear vacuole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vacuole",
       "Nuclear vacuoles",
@@ -8364,7 +9066,7 @@
     },
     {
      "answer": "Segmented column",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "striated column",
       "Segmented columns",
@@ -8373,7 +9075,7 @@
     },
     {
      "answer": "Capitulum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "basal plate",
       "basal plates"
@@ -8381,7 +9083,7 @@
     },
     {
      "answer": "Implantation fossa",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CatSper",
@@ -8389,12 +9091,40 @@
      "aliases": [
       "CatSper channel",
       "ion channel",
-      "calcium channel"
+      "calcium channel",
+      "CatSper channels"
+     ]
+    },
+    {
+     "answer": "Acrosomal enzymes",
+     "tier": "low",
+     "aliases": [
+      "enzymes",
+      "digestive enzymes",
+      "hydrolytic enzymes",
+      "hyaluronidase",
+      "acrosin",
+      "proteases"
+     ]
+    },
+    {
+     "answer": "IZUMO1",
+     "tier": "low",
+     "aliases": [
+      "Izumo",
+      "Izumo protein"
+     ]
+    },
+    {
+     "answer": "Y chromosome",
+     "tier": "off",
+     "aliases": [
+      "Y chromosomes",
+      "Y"
      ]
     }
    ],
    "reject": [
-    "acrosin",
     "lysosome",
     "ribosome",
     "stereocilia",
@@ -8746,7 +9476,7 @@
   },
   {
    "id": "cell-biology-18",
-   "text": "Name a chemical, metal or material used to prepare biological samples for electron microscopy",
+   "text": "Name something used to prepare a sample for electron microscopy",
    "difficulty": "medium",
    "family": "em-prep",
    "note": "Heavy metals show up dark because their large nuclei scatter electrons, while the carbon and nitrogen in a cell barely do.",
@@ -8778,7 +9508,15 @@
       "gold-palladium",
       "sputtered gold",
       "gold beads",
-      "nanogold"
+      "nanogold",
+      "gold particles",
+      "gold coating",
+      "sputter coating",
+      "gold sputter",
+      "gold sputtering",
+      "sputter coater",
+      "sputtering",
+      "gold coater"
      ]
     },
     {
@@ -8822,7 +9560,9 @@
       "Reynolds lead citrate",
       "lead nitrate",
       "lead aspartate",
-      "lead acetate"
+      "lead acetate",
+      "Reynolds stain",
+      "Reynolds"
      ]
     },
     {
@@ -8866,7 +9606,15 @@
       "EM grid",
       "TEM grid",
       "copper grids",
-      "grids"
+      "grids",
+      "sample grid",
+      "carbon-coated grid",
+      "Cu grid",
+      "gold grid",
+      "specimen grid",
+      "carbon grid",
+      "mesh grid",
+      "Cu grids"
      ]
     },
     {
@@ -8911,7 +9659,10 @@
     },
     {
      "answer": "Tannic acid",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "tannic"
+     ]
     },
     {
      "answer": "Carbon dioxide",
@@ -9058,9 +9809,11 @@
     },
     {
      "answer": "Diamond",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
-      "diamond knife"
+      "diamond knife",
+      "diamond blade",
+      "diamond cutter"
      ]
     },
     {
@@ -9099,7 +9852,7 @@
     },
     {
      "answer": "Thiocarbohydrazide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TCH",
       "OTO staining"
@@ -9107,7 +9860,7 @@
     },
     {
      "answer": "Cerium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cerium chloride",
       "lanthanide",
@@ -9117,22 +9870,22 @@
     },
     {
      "answer": "Acrolein",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quantum dot",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "quantum dots"
      ]
     },
     {
      "answer": "Methylcellulose",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Horseradish peroxidase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HRP",
       "APEX",
@@ -9142,7 +9895,7 @@
     },
     {
      "answer": "Silver paint",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carbon tape",
       "conductive tape",
@@ -9152,7 +9905,7 @@
     },
     {
      "answer": "Toluidine blue",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Methanol",
@@ -9196,6 +9949,164 @@
      "tier": "low",
      "aliases": [
       "titanium grid"
+     ]
+    },
+    {
+     "answer": "Fixative",
+     "tier": "well",
+     "aliases": [
+      "fixatives",
+      "fixation",
+      "chemical fixation",
+      "fixing",
+      "aldehyde",
+      "aldehydes",
+      "aldehyde fixative",
+      "cross-linker",
+      "crosslinker",
+      "fixing agent",
+      "primary fixative",
+      "fixation solution"
+     ]
+    },
+    {
+     "answer": "Heavy metal stain",
+     "tier": "high",
+     "aliases": [
+      "heavy metals",
+      "heavy metal",
+      "stain",
+      "stains",
+      "staining",
+      "negative stain",
+      "contrast agent",
+      "contrast agents",
+      "contrast stain",
+      "metal stain",
+      "heavy metal staining",
+      "electron stain",
+      "electron dense stain"
+     ]
+    },
+    {
+     "answer": "Ultramicrotome",
+     "tier": "mid",
+     "aliases": [
+      "microtome",
+      "glass knife",
+      "sectioning",
+      "thin section",
+      "thin sections",
+      "slicing",
+      "ultrathin sections",
+      "ultrathin sectioning",
+      "microtome sections"
+     ]
+    },
+    {
+     "answer": "Dehydration series",
+     "tier": "mid",
+     "aliases": [
+      "ethanol series",
+      "dehydration",
+      "dehydrating agent",
+      "graded ethanol",
+      "alcohol series",
+      "graded alcohol series",
+      "dehydrating agents"
+     ]
+    },
+    {
+     "answer": "Plunge freezing",
+     "tier": "mid",
+     "aliases": [
+      "plunge freezer",
+      "vitrification",
+      "cryo-EM freezing",
+      "Vitrobot",
+      "vitrifying",
+      "cryofixation",
+      "cryo",
+      "cryopreservation"
+     ]
+    },
+    {
+     "answer": "High-pressure freezing",
+     "tier": "mid",
+     "aliases": [
+      "HPF",
+      "high pressure freezer",
+      "high-pressure freezer",
+      "freezing"
+     ]
+    },
+    {
+     "answer": "Freeze substitution",
+     "tier": "low",
+     "aliases": [
+      "cryosubstitution"
+     ]
+    },
+    {
+     "answer": "Immunogold labeling",
+     "tier": "mid",
+     "aliases": [
+      "gold-conjugated antibody",
+      "gold labeled antibody",
+      "gold-labeled antibody",
+      "protein A gold",
+      "secondary antibody gold",
+      "immunogold labelling"
+     ]
+    },
+    {
+     "answer": "Cryosectioning",
+     "tier": "low",
+     "aliases": [
+      "Tokuyasu",
+      "cryosection",
+      "cryosections",
+      "Tokuyasu method",
+      "cryo ultramicrotomy"
+     ]
+    },
+    {
+     "answer": "Glow discharge",
+     "tier": "low",
+     "aliases": [
+      "plasma cleaning",
+      "glow discharger",
+      "plasma cleaner"
+     ]
+    },
+    {
+     "answer": "Osmium ferricyanide",
+     "tier": "low",
+     "aliases": [
+      "OTO",
+      "reduced osmium tetroxide"
+     ]
+    },
+    {
+     "answer": "Buffer",
+     "tier": "low",
+     "aliases": [
+      "buffers",
+      "buffer solution",
+      "wash buffer"
+     ]
+    },
+    {
+     "answer": "Embedding",
+     "tier": "low",
+     "aliases": [
+      "resin embedding",
+      "polymerization",
+      "polymerisation",
+      "embedding medium",
+      "embedding resin",
+      "oven",
+      "UV polymerization"
      ]
     }
    ]
@@ -9915,8 +10826,8 @@
   },
   {
    "id": "cell-biology-20",
-   "text": "Name something that motor proteins haul along microtubules or actin filaments inside living cells",
-   "difficulty": "medium",
+   "text": "Name something that gets moved around inside a cell",
+   "difficulty": "easy",
    "family": "motor-cargo",
    "note": "Kinesin-1 takes about 100 steps of 8 nanometers before it lets go, burning one ATP per step.",
    "sources": [
@@ -9949,7 +10860,8 @@
      "answer": "Organelle",
      "tier": "well",
      "aliases": [
-      "Organelles"
+      "Organelles",
+      "cell organelles"
      ]
     },
     {
@@ -9970,7 +10882,9 @@
       "chromatids",
       "kinetochores",
       "centromere",
-      "centromeres"
+      "centromeres",
+      "sister chromatids",
+      "spindle chromosomes"
      ]
     },
     {
@@ -10087,7 +11001,10 @@
       "influenza virus",
       "rhabdovirus",
       "viral particle",
-      "poliovirus"
+      "poliovirus",
+      "viral particles",
+      "pathogen",
+      "pathogens"
      ]
     },
     {
@@ -10145,7 +11062,9 @@
       "granule",
       "granules",
       "zymogen granule",
-      "cytoplasmic granule"
+      "cytoplasmic granule",
+      "zymogen granules",
+      "zymogen"
      ]
     },
     {
@@ -10237,7 +11156,9 @@
       "intraflagellar transport trains",
       "IFT particles",
       "IFT complexes",
-      "intraflagellar transport particles"
+      "intraflagellar transport particles",
+      "IFT",
+      "intraflagellar transport"
      ]
     },
     {
@@ -10409,7 +11330,7 @@
     },
     {
      "answer": "Rhodopsin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "opsin",
       "Rhodopsins",
@@ -10418,7 +11339,7 @@
     },
     {
      "answer": "Prion protein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PrP",
       "Prion proteins",
@@ -10427,7 +11348,7 @@
     },
     {
      "answer": "Spindle pole protein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NuMA",
       "Spindle pole proteins",
@@ -10436,7 +11357,7 @@
     },
     {
      "answer": "APC protein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "APC",
       "adenomatous polyposis coli",
@@ -10446,15 +11367,19 @@
     },
     {
      "answer": "Bacterium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Chlamydia",
-      "bacteria"
+      "bacteria",
+      "Listeria",
+      "Shigella",
+      "Rickettsia",
+      "bacterial pathogen"
      ]
     },
     {
      "answer": "P granule",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "germ plasm",
       "P-body",
@@ -10465,10 +11390,14 @@
     },
     {
      "answer": "Syntaxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SNAP-25",
-      "Syntaxins"
+      "Syntaxins",
+      "SNARE",
+      "SNAREs",
+      "SNARE proteins",
+      "SNARE protein"
      ]
     },
     {
@@ -10487,6 +11416,135 @@
       "integrin",
       "integrins",
       "adhesion molecules"
+     ]
+    },
+    {
+     "answer": "Cargo",
+     "tier": "high",
+     "aliases": [
+      "cargoes",
+      "cargo protein",
+      "cargo proteins",
+      "cargo molecules",
+      "cargo molecule",
+      "payload",
+      "cellular cargo"
+     ]
+    },
+    {
+     "answer": "Ions",
+     "tier": "low",
+     "aliases": [
+      "ion",
+      "calcium",
+      "calcium ions",
+      "sodium",
+      "protons",
+      "potassium",
+      "chloride"
+     ]
+    },
+    {
+     "answer": "Small molecules",
+     "tier": "low",
+     "aliases": [
+      "small molecule",
+      "metabolites",
+      "metabolite",
+      "nutrients",
+      "nutrient",
+      "glucose",
+      "oxygen",
+      "vitamins",
+      "ATP",
+      "water",
+      "sugars",
+      "amino acids"
+     ]
+    },
+    {
+     "answer": "Membrane proteins",
+     "tier": "low",
+     "aliases": [
+      "transmembrane proteins"
+     ]
+    },
+    {
+     "answer": "Myosin",
+     "tier": "low",
+     "aliases": [
+      "myosin motor",
+      "myosins"
+     ]
+    },
+    {
+     "answer": "Actin",
+     "tier": "low",
+     "aliases": [
+      "actin filaments",
+      "actin filament",
+      "F-actin",
+      "G-actin",
+      "actin monomers"
+     ]
+    },
+    {
+     "answer": "Plasmid",
+     "tier": "low",
+     "aliases": [
+      "plasmids",
+      "ParM plasmid"
+     ]
+    },
+    {
+     "answer": "tRNA",
+     "tier": "low",
+     "aliases": [
+      "transfer RNA"
+     ]
+    },
+    {
+     "answer": "Nuclear import cargo",
+     "tier": "low",
+     "aliases": [
+      "importin",
+      "importins",
+      "importin cargo",
+      "nuclear cargo",
+      "nuclear proteins",
+      "exportin",
+      "exportin cargo"
+     ]
+    },
+    {
+     "answer": "Tau",
+     "tier": "low",
+     "aliases": [
+      "tau protein",
+      "MAPT"
+     ]
+    },
+    {
+     "answer": "Signaling molecule",
+     "tier": "low",
+     "aliases": [
+      "signals",
+      "signal",
+      "second messenger",
+      "second messengers",
+      "signalling molecule",
+      "cAMP",
+      "signaling proteins",
+      "kinases"
+     ]
+    },
+    {
+     "answer": "Chloroplast",
+     "tier": "off",
+     "aliases": [
+      "chloroplasts",
+      "plastid",
+      "plastids"
      ]
     }
    ]

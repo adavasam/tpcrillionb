@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "neuropharmacology-01",
-   "text": "Name a neurotransmitter or neuromodulator that is not a peptide or protein (gases, lipids and trace amines count)",
+   "text": "Name a neurotransmitter",
    "difficulty": "easy",
    "family": "neurotransmitters",
    "note": "Otto Loewi said the 1921 frog-heart experiment that proved nerves talk with chemicals came to him in a dream, twice.",
@@ -86,7 +86,7 @@
     },
     {
      "answer": "Nitric oxide",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "NO"
      ]
@@ -350,28 +350,27 @@
      "tier": "low"
     },
     {
-     "answer": "N-Acetylaspartate",
+     "answer": "NAAG",
      "tier": "low",
      "aliases": [
-      "NAA",
-      "N-acetylaspartic acid"
+      "N-acetylaspartylglutamate"
      ]
     },
     {
      "answer": "Agmatine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Synephrine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Oleamide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "3-Iodothyronamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "T1AM",
       "thyronamine",
@@ -380,32 +379,32 @@
     },
     {
      "answer": "Oleoylethanolamide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OEA"
      ]
     },
     {
      "answer": "Palmitoylethanolamide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Virodhamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "O-arachidonoyl ethanolamine"
      ]
     },
     {
      "answer": "N-Arachidonoyl dopamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NADA"
      ]
     },
     {
      "answer": "Homocysteic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "homocysteate",
       "L-homocysteate"
@@ -413,7 +412,7 @@
     },
     {
      "answer": "Protons",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "proton",
       "H+",
@@ -422,21 +421,96 @@
     },
     {
      "answer": "Hypotaurine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "meta-Tyramine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "m-tyramine"
      ]
     },
     {
      "answer": "2-Oleoylglycerol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "2-OG"
      ]
+    },
+    {
+     "answer": "Oxytocin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Substance P",
+     "tier": "mid"
+    },
+    {
+     "answer": "Endorphin",
+     "tier": "mid",
+     "aliases": [
+      "endorphins",
+      "beta-endorphin"
+     ]
+    },
+    {
+     "answer": "Neuropeptide Y",
+     "tier": "low",
+     "aliases": [
+      "NPY"
+     ]
+    },
+    {
+     "answer": "Orexin",
+     "tier": "low",
+     "aliases": [
+      "hypocretin"
+     ]
+    },
+    {
+     "answer": "Vasopressin",
+     "tier": "low",
+     "aliases": [
+      "ADH"
+     ]
+    },
+    {
+     "answer": "Enkephalin",
+     "tier": "low",
+     "aliases": [
+      "enkephalins"
+     ]
+    },
+    {
+     "answer": "Dynorphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Corticotropin-releasing hormone",
+     "tier": "low",
+     "aliases": [
+      "CRH",
+      "CRF"
+     ]
+    },
+    {
+     "answer": "Somatostatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Galanin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cholecystokinin",
+     "tier": "low",
+     "aliases": [
+      "CCK"
+     ]
+    },
+    {
+     "answer": "Neurotensin",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -445,12 +519,14 @@
     "histidine",
     "threonine",
     "dopa",
-    "caffeine"
+    "caffeine",
+    "cortisol",
+    "insulin"
    ]
   },
   {
    "id": "neuropharmacology-02",
-   "text": "Name a drug FDA-approved to treat depression (by the end of 2025; older drugs, add-ons and bipolar depression count)",
+   "text": "Name an antidepressant",
    "difficulty": "easy",
    "family": "antidepressants",
    "note": "Iproniazid, a forerunner of modern antidepressants, was made for tuberculosis: in 1952 doctors noticed that patients were oddly cheerful.",
@@ -601,7 +677,6 @@
      "tier": "mid",
      "aliases": [
       "Auvelity",
-      "dextromethorphan",
       "dextromethorphan and bupropion"
      ]
     },
@@ -661,8 +736,6 @@
      "tier": "low",
      "aliases": [
       "Symbyax",
-      "olanzapine",
-      "Zyprexa",
       "olanzapine and fluoxetine"
      ]
     },
@@ -735,82 +808,218 @@
     },
     {
      "answer": "Protriptyline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Vivactil"
      ]
     },
     {
      "answer": "Trimipramine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Surmontil"
      ]
     },
     {
      "answer": "Amoxapine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Asendin"
      ]
     },
     {
      "answer": "Maprotiline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ludiomil"
      ]
     },
     {
      "answer": "Nomifensine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Merital"
      ]
     },
     {
      "answer": "Nialamide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Niamid"
      ]
     },
     {
      "answer": "Perphenazine-amitriptyline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Triavil",
       "Etrafon",
-      "perphenazine",
       "perphenazine and amitriptyline"
      ]
     },
     {
      "answer": "Chlordiazepoxide-amitriptyline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Limbitrol",
-      "chlordiazepoxide",
       "chlordiazepoxide and amitriptyline"
      ]
+    },
+    {
+     "answer": "Fluvoxamine",
+     "tier": "mid",
+     "aliases": [
+      "Luvox"
+     ]
+    },
+    {
+     "answer": "Clomipramine",
+     "tier": "mid",
+     "aliases": [
+      "Anafranil"
+     ]
+    },
+    {
+     "answer": "Ketamine",
+     "tier": "high",
+     "aliases": [
+      "Ketalar",
+      "special K"
+     ]
+    },
+    {
+     "answer": "Tianeptine",
+     "tier": "low",
+     "aliases": [
+      "Stablon"
+     ]
+    },
+    {
+     "answer": "Agomelatine",
+     "tier": "low",
+     "aliases": [
+      "Valdoxan"
+     ]
+    },
+    {
+     "answer": "Reboxetine",
+     "tier": "low",
+     "aliases": [
+      "Edronax"
+     ]
+    },
+    {
+     "answer": "Moclobemide",
+     "tier": "low",
+     "aliases": [
+      "Aurorix"
+     ]
+    },
+    {
+     "answer": "St. John's wort",
+     "tier": "off",
+     "aliases": [
+      "St John wort",
+      "Saint Johns wort",
+      "hypericum",
+      "St Johns wort"
+     ]
+    },
+    {
+     "answer": "SSRI",
+     "tier": "mid",
+     "aliases": [
+      "SSRIs",
+      "selective serotonin reuptake inhibitor"
+     ]
+    },
+    {
+     "answer": "SNRI",
+     "tier": "low",
+     "aliases": [
+      "SNRIs"
+     ]
+    },
+    {
+     "answer": "Tricyclic antidepressant",
+     "tier": "low",
+     "aliases": [
+      "TCA",
+      "TCAs",
+      "tricyclics"
+     ]
+    },
+    {
+     "answer": "MAOI",
+     "tier": "low",
+     "aliases": [
+      "MAOIs",
+      "MAO inhibitor",
+      "monoamine oxidase inhibitor"
+     ]
+    },
+    {
+     "answer": "Psilocybin",
+     "tier": "low"
+    },
+    {
+     "answer": "Iproniazid",
+     "tier": "low",
+     "aliases": [
+      "marsilid"
+     ]
+    },
+    {
+     "answer": "Milnacipran",
+     "tier": "low",
+     "aliases": [
+      "savella"
+     ]
+    },
+    {
+     "answer": "Mianserin",
+     "tier": "low"
+    },
+    {
+     "answer": "Dosulepin",
+     "tier": "low",
+     "aliases": [
+      "dothiepin"
+     ]
+    },
+    {
+     "answer": "Lofepramine",
+     "tier": "low"
+    },
+    {
+     "answer": "SAMe",
+     "tier": "low",
+     "aliases": [
+      "S-adenosylmethionine"
+     ]
+    },
+    {
+     "answer": "Toludesvenlafaxine",
+     "tier": "low",
+     "aliases": [
+      "ansofaxine"
+     ]
+    },
+    {
+     "answer": "Pirlindole",
+     "tier": "low"
     }
    ],
    "reject": [
-    "fluvoxamine",
     "atomoxetine",
-    "ketamine",
     "buspirone",
-    "reboxetine",
-    "clomipramine",
     "risperidone",
-    "moclobemide",
-    "tianeptine",
-    "agomelatine"
+    "lithium"
    ]
   },
   {
    "id": "neuropharmacology-03",
-   "text": "Name an opioid that has been a medicine in any country or sold on the street (by the end of 2025; blockers do not count)",
+   "text": "Name an opioid",
    "difficulty": "easy",
    "family": "opioids",
    "note": "Heroin began as a Bayer trademark: from 1898 it was sold as a cough suppressant and a supposedly non-addictive stand-in for morphine.",
@@ -824,7 +1033,8 @@
      "tier": "well",
      "aliases": [
       "MS Contin",
-      "Roxanol"
+      "Roxanol",
+      "morphine sulfate"
      ]
     },
     {
@@ -860,7 +1070,12 @@
      "answer": "Codeine",
      "tier": "high",
      "aliases": [
-      "codiene"
+      "codiene",
+      "codeine syrup",
+      "lean",
+      "purple drank",
+      "Tylenol with codeine",
+      "Tylenol 3"
      ]
     },
     {
@@ -908,7 +1123,8 @@
       "Suboxone",
       "Subutex",
       "Butrans",
-      "Sublocade"
+      "Sublocade",
+      "Zubsolv"
      ]
     },
     {
@@ -942,10 +1158,10 @@
      ]
     },
     {
-     "answer": "Loperamide",
-     "tier": "mid",
+     "answer": "Imodium",
+     "tier": "off",
      "aliases": [
-      "Imodium"
+      "Loperamide"
      ]
     },
     {
@@ -1297,21 +1513,21 @@
     },
     {
      "answer": "Dezocine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dalgan"
      ]
     },
     {
      "answer": "Difenoxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Motofen"
      ]
     },
     {
      "answer": "Levacetylmethadol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LAAM",
       "levomethadyl",
@@ -1321,106 +1537,133 @@
     },
     {
      "answer": "Meptazinol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Meptid"
      ]
     },
     {
      "answer": "Ketobemidone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nicomorphine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Vilan"
      ]
     },
     {
      "answer": "Dipipanone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Diconal"
      ]
     },
     {
      "answer": "Etonitazene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Alphaprodine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Nisentil"
      ]
     },
     {
      "answer": "Anileridine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Leritine"
      ]
     },
     {
      "answer": "Protonitazene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phenazocine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thebacon",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Eluxadoline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Viberzi"
      ]
     },
     {
      "answer": "Nalfurafine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Remitch"
      ]
     },
     {
      "answer": "Difelikefalin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Korsuva"
      ]
     },
     {
      "answer": "Eptazocine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sedapain"
      ]
     },
     {
      "answer": "Propiram",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nicocodeine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Drotebanol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Viminol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phenampromide",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Endorphin",
+     "tier": "mid",
+     "aliases": [
+      "endorphins",
+      "beta-endorphin"
+     ]
+    },
+    {
+     "answer": "Enkephalin",
+     "tier": "low",
+     "aliases": [
+      "enkephalins"
+     ]
+    },
+    {
+     "answer": "Dynorphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Thebaine",
+     "tier": "low"
+    },
+    {
+     "answer": "Endomorphin",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1438,7 +1681,7 @@
   },
   {
    "id": "neuropharmacology-04",
-   "text": "Name a neurodegenerative disease (rare, inherited and infectious ones count)",
+   "text": "Name a disease in which brain or nerve cells die",
    "difficulty": "easy",
    "family": "neurodegenerative-diseases",
    "note": "Kuru comes from a word for trembling in the language of the Fore people of Papua New Guinea, who caught it through funeral cannibalism.",
@@ -1518,7 +1761,9 @@
       "vCJD",
       "Creutzfeldt-Jakob",
       "prion disease",
-      "prion diseases"
+      "prion diseases",
+      "prion",
+      "prions"
      ]
     },
     {
@@ -1527,7 +1772,8 @@
      "aliases": [
       "dementia with Lewy bodies",
       "DLB",
-      "LBD"
+      "LBD",
+      "Lewy body disease"
      ]
     },
     {
@@ -1608,7 +1854,7 @@
     },
     {
      "answer": "Mad cow disease",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "bovine spongiform encephalopathy",
       "BSE",
@@ -1619,7 +1865,9 @@
      "answer": "Chronic wasting disease",
      "tier": "mid",
      "aliases": [
-      "CWD"
+      "CWD",
+      "zombie deer disease",
+      "zombie deer"
      ]
     },
     {
@@ -1869,7 +2117,7 @@
     },
     {
      "answer": "Gerstmann-Straussler-Scheinker syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GSS",
       "Gerstmann-Straussler-Scheinker"
@@ -1877,14 +2125,14 @@
     },
     {
      "answer": "Dentatorubral-pallidoluysian atrophy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DRPLA"
      ]
     },
     {
      "answer": "Lytico-bodig",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Guam disease",
       "ALS-parkinsonism dementia complex",
@@ -1894,80 +2142,181 @@
     },
     {
      "answer": "Argyrophilic grain disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AGD"
      ]
     },
     {
      "answer": "Primary age-related tauopathy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PART"
      ]
     },
     {
      "answer": "CADASIL",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Neuroferritinopathy",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lafora disease",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cockayne syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Neuronal intranuclear inclusion disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NIID"
      ]
     },
     {
      "answer": "Familial British dementia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "British dementia"
      ]
     },
     {
      "answer": "Huntington's disease-like 2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HDL2"
      ]
     },
     {
      "answer": "Chorea-acanthocytosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neuroacanthocytosis"
      ]
     },
     {
      "answer": "FENIB",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "familial encephalopathy with neuroserpin inclusion bodies"
      ]
+    },
+    {
+     "answer": "Dementia",
+     "tier": "high",
+     "aliases": [
+      "senile dementia",
+      "senility"
+     ]
+    },
+    {
+     "answer": "Stroke",
+     "tier": "mid",
+     "aliases": [
+      "ischemic stroke"
+     ]
+    },
+    {
+     "answer": "Glaucoma",
+     "tier": "low"
+    },
+    {
+     "answer": "Macular degeneration",
+     "tier": "low",
+     "aliases": [
+      "AMD"
+     ]
+    },
+    {
+     "answer": "Retinitis pigmentosa",
+     "tier": "low"
+    },
+    {
+     "answer": "Traumatic brain injury",
+     "tier": "mid",
+     "aliases": [
+      "TBI",
+      "concussion"
+     ]
+    },
+    {
+     "answer": "Peripheral neuropathy",
+     "tier": "low",
+     "aliases": [
+      "neuropathy",
+      "diabetic neuropathy"
+     ]
+    },
+    {
+     "answer": "Polio",
+     "tier": "mid",
+     "aliases": [
+      "poliomyelitis"
+     ]
+    },
+    {
+     "answer": "Narcolepsy",
+     "tier": "low"
+    },
+    {
+     "answer": "Wernicke-Korsakoff syndrome",
+     "tier": "low",
+     "aliases": [
+      "Wernicke Korsakoff",
+      "Korsakoff"
+     ]
+    },
+    {
+     "answer": "HIV-associated dementia",
+     "tier": "low",
+     "aliases": [
+      "HIV dementia"
+     ]
+    },
+    {
+     "answer": "Encephalitis",
+     "tier": "low"
+    },
+    {
+     "answer": "Guillain-Barre syndrome",
+     "tier": "low",
+     "aliases": [
+      "Guillain-Barre"
+     ]
+    },
+    {
+     "answer": "Rabies",
+     "tier": "low"
+    },
+    {
+     "answer": "Cerebral palsy",
+     "tier": "low"
+    },
+    {
+     "answer": "Neurosyphilis",
+     "tier": "low",
+     "aliases": [
+      "syphilis"
+     ]
+    },
+    {
+     "answer": "Meningitis",
+     "tier": "low"
     }
    ],
    "reject": [
     "epilepsy",
     "schizophrenia",
-    "stroke",
     "migraine"
    ]
   },
   {
    "id": "neuropharmacology-05",
-   "text": "Name a plant, fungus or animal that makes a mind-altering substance people have used",
+   "text": "Name a plant, fungus or animal that makes a mind-altering drug",
    "difficulty": "easy",
    "family": "psychoactive-sources",
    "note": "Caffeine is a natural pesticide: it can paralyze and kill insects that try to eat the plants that make it.",
@@ -2068,7 +2417,7 @@
     },
     {
      "answer": "Yeast",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Saccharomyces cerevisiae",
       "brewer's yeast",
@@ -2172,7 +2521,8 @@
       "areca palm",
       "areca nut",
       "Areca catechu",
-      "areca"
+      "areca",
+      "betel"
      ]
     },
     {
@@ -2436,14 +2786,14 @@
     },
     {
      "answer": "Kanna",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sceletium tortuosum"
      ]
     },
     {
      "answer": "Virola",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Virola theiodora",
       "epena"
@@ -2451,7 +2801,7 @@
     },
     {
      "answer": "Salema porgy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sarpa salpa",
       "dreamfish",
@@ -2460,14 +2810,14 @@
     },
     {
      "answer": "Lanmaoa asiatica",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "jian shou qing"
      ]
     },
     {
      "answer": "Calamus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Acorus calamus",
       "sweet flag"
@@ -2475,7 +2825,7 @@
     },
     {
      "answer": "Dream herb",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Calea zacatechichi",
       "Calea ternifolia"
@@ -2483,7 +2833,7 @@
     },
     {
      "answer": "Lion's tail",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Leonotis leonurus",
       "wild dagga"
@@ -2491,14 +2841,14 @@
     },
     {
      "answer": "Scotch broom",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cytisus scoparius"
      ]
     },
     {
      "answer": "African dream root",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Silene capensis",
       "Silene undulata"
@@ -2506,35 +2856,35 @@
     },
     {
      "answer": "Voacanga",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Voacanga africana"
      ]
     },
     {
      "answer": "Mexican tarragon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tagetes lucida"
      ]
     },
     {
      "answer": "Sinicuichi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Heimia salicifolia"
      ]
     },
     {
      "answer": "Harvester ant",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pogonomyrmex"
      ]
     },
     {
      "answer": "Rhododendron",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mad honey",
       "Rhododendron ponticum"
@@ -2542,19 +2892,47 @@
     },
     {
      "answer": "Diplopterys cabrerana",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chaliponga"
      ]
+    },
+    {
+     "answer": "Cactus",
+     "tier": "low",
+     "aliases": [
+      "cacti"
+     ]
+    },
+    {
+     "answer": "Mescal bean",
+     "tier": "low",
+     "aliases": [
+      "Sophora secundiflora"
+     ]
+    },
+    {
+     "answer": "Hops",
+     "tier": "low"
+    },
+    {
+     "answer": "Damiana",
+     "tier": "low"
     }
    ],
    "reject": [
-    "coconut"
+    "coconut",
+    "poison dart frog",
+    "puffer fish",
+    "lemon balm",
+    "skullcap",
+    "fish",
+    "fungus"
    ]
   },
   {
    "id": "neuropharmacology-06",
-   "text": "Name a drug or compound known for hallucinations or a psychedelic or dissociative trip (by the end of 2025)",
+   "text": "Name a drug that can make you hallucinate",
    "difficulty": "easy",
    "family": "hallucinogens",
    "note": "Albert Hofmann took the first deliberate LSD trip on April 19, 1943, and rode home by bicycle: fans still mark the date as Bicycle Day.",
@@ -2602,7 +2980,10 @@
      "aliases": [
       "dimethyltryptamine",
       "N,N-dimethyltryptamine",
-      "ayahuasca"
+      "ayahuasca",
+      "ayahuasca tea",
+      "yage",
+      "hoasca"
      ]
     },
     {
@@ -2642,7 +3023,9 @@
       "cannabis",
       "marijuana",
       "tetrahydrocannabinol",
-      "delta-9-THC"
+      "delta-9-THC",
+      "weed",
+      "pot"
      ]
     },
     {
@@ -2683,7 +3066,9 @@
      "aliases": [
       "toad venom",
       "mebufotenin",
-      "5-methoxy-DMT"
+      "5-methoxy-DMT",
+      "bufo",
+      "toad"
      ]
     },
     {
@@ -2707,7 +3092,8 @@
      "tier": "mid",
      "aliases": [
       "fly agaric",
-      "Amanita muscaria"
+      "Amanita muscaria",
+      "amanita"
      ]
     },
     {
@@ -2771,7 +3157,8 @@
      "tier": "low",
      "aliases": [
       "NBOMe",
-      "N-bomb"
+      "N-bomb",
+      "25i"
      ]
     },
     {
@@ -2900,10 +3287,10 @@
      "tier": "low"
     },
     {
-     "answer": "Myristicin",
-     "tier": "low",
+     "answer": "Nutmeg",
+     "tier": "off",
      "aliases": [
-      "nutmeg"
+      "Myristicin"
      ]
     },
     {
@@ -3283,14 +3670,6 @@
      "tier": "low"
     },
     {
-     "answer": "Poppers",
-     "tier": "low",
-     "aliases": [
-      "alkyl nitrites",
-      "amyl nitrite"
-     ]
-    },
-    {
      "answer": "MXiPr",
      "tier": "low",
      "aliases": [
@@ -3314,42 +3693,42 @@
     },
     {
      "answer": "Noribogaine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ALD-52",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1A-LSD"
      ]
     },
     {
      "answer": "LSZ",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "AL-LAD",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ETH-LAD",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "2C-P",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "2C-B-FLY",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Xenon",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TMA (trimethoxyamphetamine)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TMA",
       "trimethoxyamphetamine"
@@ -3357,70 +3736,130 @@
     },
     {
      "answer": "Escaline",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Proscaline",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ditran",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "4-HO-MET",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "metocin"
      ]
     },
     {
      "answer": "5-MeO-MiPT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "moxy"
      ]
     },
     {
      "answer": "Tetrahydroharmine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "THH"
      ]
     },
     {
      "answer": "Pentazocine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Talwin"
      ]
     },
     {
      "answer": "Cyclazocine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Selfotel",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dexoxadrol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phenazocine",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Datura",
+     "tier": "low",
+     "aliases": [
+      "jimsonweed",
+      "thorn apple"
+     ]
+    },
+    {
+     "answer": "Angel's trumpet",
+     "tier": "low",
+     "aliases": [
+      "brugmansia"
+     ]
+    },
+    {
+     "answer": "Henbane",
+     "tier": "low"
+    },
+    {
+     "answer": "Mandrake",
+     "tier": "low"
+    },
+    {
+     "answer": "Ergot",
+     "tier": "low",
+     "aliases": [
+      "ergot fungus"
+     ]
+    },
+    {
+     "answer": "Methamphetamine",
+     "tier": "low",
+     "aliases": [
+      "meth",
+      "crystal meth"
+     ]
+    },
+    {
+     "answer": "Cocaine",
+     "tier": "low",
+     "aliases": [
+      "coke"
+     ]
+    },
+    {
+     "answer": "Alcohol",
+     "tier": "low",
+     "aliases": [
+      "ethanol"
+     ]
+    },
+    {
+     "answer": "Synthetic cannabinoids",
+     "tier": "low",
+     "aliases": [
+      "synthetic marijuana"
+     ]
     }
    ],
    "reject": [
     "heroin",
     "caffeine",
-    "nicotine"
+    "nicotine",
+    "absinthe"
    ]
   },
   {
    "id": "neuropharmacology-07",
-   "text": "Name a part or structure of a neuron or a synapse",
+   "text": "Name a part of a neuron or synapse",
    "difficulty": "easy",
    "family": "neuron-parts",
    "note": "The squid giant axon can reach 1.5 millimeters across, wide enough for Hodgkin and Huxley to slip electrodes right inside it.",
@@ -3475,7 +3914,8 @@
       "nerve terminal",
       "terminal",
       "nerve ending",
-      "axon terminals"
+      "axon terminals",
+      "presynaptic"
      ]
     },
     {
@@ -3500,7 +3940,7 @@
     },
     {
      "answer": "Node of Ranvier",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "nodes of Ranvier",
       "node"
@@ -3565,10 +4005,12 @@
      ]
     },
     {
-     "answer": "Mitochondrion",
-     "tier": "mid",
+     "answer": "Mitochondria",
+     "tier": "off",
      "aliases": [
-      "mitochondria"
+      "Mitochondrion",
+      "powerhouse of the cell",
+      "powerhouse"
      ]
     },
     {
@@ -3712,7 +4154,8 @@
      "tier": "low",
      "aliases": [
       "reuptake transporter",
-      "neurotransmitter transporter"
+      "neurotransmitter transporter",
+      "reuptake pump"
      ]
     },
     {
@@ -3767,22 +4210,22 @@
     },
     {
      "answer": "Apical dendrite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Basal dendrite",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "basilar dendrite"
      ]
     },
     {
      "answer": "Spine apparatus",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Synaptic ribbon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ribbon synapse",
       "ribbon"
@@ -3790,29 +4233,29 @@
     },
     {
      "answer": "Paranode",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "paranodal junction"
      ]
     },
     {
      "answer": "Juxtaparanode",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Periaxonal space",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Endbulb of Held",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "calyx of Held"
      ]
     },
     {
      "answer": "Readily releasable pool",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "reserve pool",
       "vesicle pool"
@@ -3820,24 +4263,65 @@
     },
     {
      "answer": "Nucleolus",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Motor end plate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "end plate"
      ]
     },
     {
      "answer": "Perineuronal net",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Varicosity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "varicosities"
+     ]
+    },
+    {
+     "answer": "Neurotransmitter",
+     "tier": "mid",
+     "aliases": [
+      "neurotransmitters"
+     ]
+    },
+    {
+     "answer": "Cytoskeleton",
+     "tier": "low"
+    },
+    {
+     "answer": "Telodendria",
+     "tier": "low"
+    },
+    {
+     "answer": "AMPA receptor",
+     "tier": "low",
+     "aliases": [
+      "AMPAR"
+     ]
+    },
+    {
+     "answer": "NMDA receptor",
+     "tier": "low",
+     "aliases": [
+      "NMDAR"
+     ]
+    },
+    {
+     "answer": "Synaptotagmin",
+     "tier": "low"
+    },
+    {
+     "answer": "Postsynaptic terminal",
+     "tier": "mid",
+     "aliases": [
+      "postsynaptic",
+      "post-synaptic terminal"
      ]
     }
    ],
@@ -3850,7 +4334,7 @@
   },
   {
    "id": "neuropharmacology-08",
-   "text": "Name something people take to help them sleep: a prescription drug, store-bought pill or herbal remedy, past or present",
+   "text": "Name something people take to help them sleep",
    "difficulty": "easy",
    "family": "sleep-aids",
    "note": "Orexin blockers such as suvorexant have a canine link: Dobermans with narcolepsy turned out to carry a broken orexin receptor gene.",
@@ -3863,7 +4347,10 @@
    "answers": [
     {
      "answer": "Melatonin",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "melatonin gummies"
+     ]
     },
     {
      "answer": "Zolpidem",
@@ -4201,7 +4688,7 @@
     },
     {
      "answer": "Warm milk",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "milk"
      ]
@@ -4455,68 +4942,68 @@
     },
     {
      "answer": "Estazolam",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ProSom"
      ]
     },
     {
      "answer": "Flurazepam",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dalmane"
      ]
     },
     {
      "answer": "Quazepam",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Doral"
      ]
     },
     {
      "answer": "Butabarbital",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Butisol"
      ]
     },
     {
      "answer": "Ethchlorvynol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Placidyl"
      ]
     },
     {
      "answer": "Glutethimide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Doriden"
      ]
     },
     {
      "answer": "Methyprylon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Noludar"
      ]
     },
     {
      "answer": "Paraldehyde",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Brotizolam",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lormetazepam",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Clomethiazole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chlormethiazole",
       "Heminevrin"
@@ -4524,29 +5011,29 @@
     },
     {
      "answer": "Inositol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Promethazine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Phenergan"
      ]
     },
     {
      "answer": "Skullcap",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Magnolia bark",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "honokiol"
      ]
     },
     {
      "answer": "Sulfonal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfonmethane",
       "Trional"
@@ -4554,7 +5041,7 @@
     },
     {
      "answer": "Jujube seed",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "jujube",
       "ziziphus"
@@ -4562,7 +5049,107 @@
     },
     {
      "answer": "California poppy",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Herbal tea",
+     "tier": "mid",
+     "aliases": [
+      "tea",
+      "sleepytime tea",
+      "sleepy time tea",
+      "bedtime tea"
+     ]
+    },
+    {
+     "answer": "Sleeping pills",
+     "tier": "mid",
+     "aliases": [
+      "sleeping pill",
+      "sleep aid",
+      "sleep aids",
+      "sleep meds",
+      "sleep medication",
+      "sleep medicine"
+     ]
+    },
+    {
+     "answer": "Benzodiazepines",
+     "tier": "low",
+     "aliases": [
+      "benzos",
+      "benzo"
+     ]
+    },
+    {
+     "answer": "Barbiturates",
+     "tier": "low",
+     "aliases": [
+      "barbs"
+     ]
+    },
+    {
+     "answer": "Antihistamine",
+     "tier": "mid",
+     "aliases": [
+      "antihistamines"
+     ]
+    },
+    {
+     "answer": "Edibles",
+     "tier": "low",
+     "aliases": [
+      "gummies",
+      "cannabis gummies"
+     ]
+    },
+    {
+     "answer": "Hot bath",
+     "tier": "low",
+     "aliases": [
+      "bath",
+      "warm bath"
+     ]
+    },
+    {
+     "answer": "Weighted blanket",
+     "tier": "low"
+    },
+    {
+     "answer": "White noise",
+     "tier": "low",
+     "aliases": [
+      "white noise machine"
+     ]
+    },
+    {
+     "answer": "Ear plugs",
+     "tier": "low",
+     "aliases": [
+      "earplugs"
+     ]
+    },
+    {
+     "answer": "Eye mask",
+     "tier": "low",
+     "aliases": [
+      "sleep mask"
+     ]
+    },
+    {
+     "answer": "Meditation",
+     "tier": "low"
+    },
+    {
+     "answer": "Reading",
+     "tier": "low",
+     "aliases": [
+      "book"
+     ]
+    },
+    {
+     "answer": "Exercise",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -4574,7 +5161,7 @@
   },
   {
    "id": "neuropharmacology-09",
-   "text": "Name a local anesthetic, old or new, injected or rubbed on, that has been used in people",
+   "text": "Name a local anesthetic",
    "difficulty": "medium",
    "family": "local-anesthetics",
    "note": "Cocaine became the first local anesthetic in 1884, when the eye surgeon Carl Koller, a colleague of Sigmund Freud in Vienna, tried it on eyes.",
@@ -4591,7 +5178,8 @@
      "aliases": [
       "Xylocaine",
       "lignocaine",
-      "Lidoderm"
+      "Lidoderm",
+      "lidocaine patch"
      ]
     },
     {
@@ -4614,7 +5202,8 @@
       "Anbesol",
       "ethyl aminobenzoate",
       "Americaine",
-      "Lanacane"
+      "Lanacane",
+      "benzocaine spray"
      ]
     },
     {
@@ -4625,7 +5214,8 @@
       "Exparel",
       "Sensorcaine",
       "Posimir",
-      "Xaracoll"
+      "Xaracoll",
+      "liposomal bupivacaine"
      ]
     },
     {
@@ -4688,7 +5278,8 @@
      "tier": "low",
      "aliases": [
       "cinchocaine",
-      "Nupercainal"
+      "Nupercainal",
+      "Nupercaine"
      ]
     },
     {
@@ -4714,12 +5305,13 @@
      ]
     },
     {
-     "answer": "Eugenol",
-     "tier": "low",
+     "answer": "Clove oil",
+     "tier": "off",
      "aliases": [
-      "clove oil",
+      "Eugenol",
       "oil of cloves",
-      "cloves"
+      "cloves",
+      "clove"
      ]
     },
     {
@@ -4733,7 +5325,10 @@
      "answer": "Ethyl chloride",
      "tier": "low",
      "aliases": [
-      "chloroethane"
+      "chloroethane",
+      "cold spray",
+      "vapocoolant",
+      "freeze spray"
      ]
     },
     {
@@ -4848,14 +5443,14 @@
     },
     {
      "answer": "Amylocaine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Stovaine"
      ]
     },
     {
      "answer": "Eucaine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alpha-eucaine",
       "beta-eucaine"
@@ -4863,38 +5458,64 @@
     },
     {
      "answer": "Piperocaine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Metycaine"
      ]
     },
     {
      "answer": "Propoxycaine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ravocaine"
      ]
     },
     {
      "answer": "Hexylcaine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cyclaine"
      ]
     },
     {
      "answer": "Trimecaine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Benzyl alcohol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Orthocaine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "orthoform"
+     ]
+    },
+    {
+     "answer": "EMLA",
+     "tier": "mid",
+     "aliases": [
+      "EMLA cream",
+      "numbing cream",
+      "lidocaine prilocaine"
+     ]
+    },
+    {
+     "answer": "Cetacaine",
+     "tier": "low"
+    },
+    {
+     "answer": "Diperodon",
+     "tier": "low"
+    },
+    {
+     "answer": "Spilanthol",
+     "tier": "low",
+     "aliases": [
+      "toothache plant",
+      "buzz buttons",
+      "buzz button"
      ]
     }
    ],
@@ -4911,15 +5532,16 @@
   },
   {
    "id": "neuropharmacology-10",
-   "text": "Name a general anesthetic or surgical sedative, inhaled or injected, that has been used in people",
+   "text": "Name a drug used to put people under for surgery",
    "difficulty": "medium",
    "family": "general-anesthetics",
-   "note": "The Meyer-Overton rule: the better an anesthetic dissolves in olive oil, the more potent it is. Meyer worked it out on tadpoles.",
+   "note": "The Meyer-Overton rule: the better an anesthetic dissolves in olive oil, the more potent it is. It was worked out on tadpoles.",
    "sources": [
     "Template:General anesthetics, Wikipedia, https://en.wikipedia.org/wiki/Template:General_anesthetics",
     "Fluroxene, Wikipedia, https://en.wikipedia.org/wiki/Fluroxene",
     "openFDA drug labels, indications mentioning general anesthesia, https://api.fda.gov/drug/label.json",
-    "Theories of general anaesthetic action, Wikipedia, https://en.wikipedia.org/wiki/Theories_of_general_anaesthetic_action"
+    "Theories of general anaesthetic action, Wikipedia, https://en.wikipedia.org/wiki/Theories_of_general_anaesthetic_action",
+    "Novel Drug Approvals 2026, FDA, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
    ],
    "answers": [
     {
@@ -5015,7 +5637,7 @@
     },
     {
      "answer": "Xenon",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Xe"
      ]
@@ -5159,7 +5781,8 @@
      "answer": "Ciprofol",
      "tier": "low",
      "aliases": [
-      "cipepofol"
+      "cipepofol",
+      "Cypsedo"
      ]
     },
     {
@@ -5209,10 +5832,6 @@
      ]
     },
     {
-     "answer": "Oxycodone",
-     "tier": "low"
-    },
-    {
      "answer": "Meperidine",
      "tier": "low",
      "aliases": [
@@ -5221,12 +5840,8 @@
      ]
     },
     {
-     "answer": "Hydromorphone",
-     "tier": "low"
-    },
-    {
      "answer": "Divinyl ether",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vinyl ether",
       "Vinethene"
@@ -5234,21 +5849,21 @@
     },
     {
      "answer": "Ethyl chloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chloroethane"
      ]
     },
     {
      "answer": "Fluroxene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Fluoromar"
      ]
     },
     {
      "answer": "Alfaxalone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Althesin",
       "alphaxalone"
@@ -5256,21 +5871,21 @@
     },
     {
      "answer": "Propanidid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Epontol"
      ]
     },
     {
      "answer": "Hydroxydione",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Viadril"
      ]
     },
     {
      "answer": "Hexobarbital",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Evipan",
       "hexobarbitone"
@@ -5278,16 +5893,23 @@
     },
     {
      "answer": "Tribromoethanol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Avertin"
      ]
     },
     {
      "answer": "Thiamylal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Surital"
+     ]
+    },
+    {
+     "answer": "Barbiturates",
+     "tier": "low",
+     "aliases": [
+      "barbiturate"
      ]
     }
    ],
@@ -5301,12 +5923,13 @@
     "ethane",
     "propane",
     "propanol",
-    "isoflurophate"
+    "isoflurophate",
+    "vecuronium"
    ]
   },
   {
    "id": "neuropharmacology-11",
-   "text": "Name a brain or nerve disease, cell, structure or clinical sign that is named after a person",
+   "text": "Name a brain disease, brain part or nerve cell named after a person",
    "difficulty": "medium",
    "family": "neuro-eponyms",
    "note": "Fritz Lewy described the inclusions now called Lewy bodies in 1912, in work done in the Munich lab of Alois Alzheimer.",
@@ -5345,10 +5968,12 @@
     },
     {
      "answer": "Lou Gehrig's disease",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "Lou Gehrig",
-      "Gehrig's disease"
+      "Gehrig's disease",
+      "Lou Gehrig's",
+      "Lou Gehrig disease"
      ]
     },
     {
@@ -5461,7 +6086,8 @@
      "tier": "mid",
      "aliases": [
       "Golgi neuron",
-      "Golgi type I neuron"
+      "Golgi type I neuron",
+      "Golgi"
      ]
     },
     {
@@ -5485,7 +6111,9 @@
      "aliases": [
       "Korsakoff's",
       "Wernicke-Korsakoff syndrome",
-      "Korsakoff's syndrome"
+      "Korsakoff's syndrome",
+      "Korsakoff",
+      "Wernicke Korsakoff"
      ]
     },
     {
@@ -5493,7 +6121,8 @@
      "tier": "mid",
      "aliases": [
       "CMT",
-      "Charcot-Marie-Tooth"
+      "Charcot-Marie-Tooth",
+      "Charcot"
      ]
     },
     {
@@ -5519,7 +6148,8 @@
      "answer": "Batten disease",
      "tier": "low",
      "aliases": [
-      "Batten's disease"
+      "Batten's disease",
+      "Batten"
      ]
     },
     {
@@ -5593,7 +6223,8 @@
      "answer": "Betz cell",
      "tier": "low",
      "aliases": [
-      "Betz cells"
+      "Betz cells",
+      "Betz"
      ]
     },
     {
@@ -5643,14 +6274,17 @@
      "answer": "Capgras delusion",
      "tier": "low",
      "aliases": [
-      "Capgras syndrome"
+      "Capgras syndrome",
+      "Capgras"
      ]
     },
     {
      "answer": "Cotard delusion",
      "tier": "low",
      "aliases": [
-      "Cotard's syndrome"
+      "Cotard's syndrome",
+      "Cotard",
+      "Cotard syndrome"
      ]
     },
     {
@@ -5833,7 +6467,8 @@
      "answer": "Cajal body",
      "tier": "low",
      "aliases": [
-      "Cajal bodies"
+      "Cajal bodies",
+      "Cajal"
      ]
     },
     {
@@ -5901,18 +6536,20 @@
     },
     {
      "answer": "Landau-Kleffner syndrome",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Landau-Kleffner"
+     ]
     },
     {
      "answer": "Kleine-Levin syndrome",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Kleine-Levin"
+     ]
     },
     {
      "answer": "Lissauer's tract",
-     "tier": "low"
-    },
-    {
-     "answer": "Kufor-Rakeb syndrome",
      "tier": "low"
     },
     {
@@ -5929,92 +6566,156 @@
     },
     {
      "answer": "Hirano body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hirano bodies"
      ]
     },
     {
      "answer": "Negri body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Negri bodies"
      ]
     },
     {
      "answer": "Rosenthal fiber",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rosenthal fibers"
      ]
     },
     {
      "answer": "Meissner's plexus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Meissner plexus"
      ]
     },
     {
      "answer": "Schmidt-Lanterman incisure",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Schmidt-Lanterman cleft"
      ]
     },
     {
      "answer": "Clarke's column",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Clarke's nucleus"
      ]
     },
     {
      "answer": "Rexed lamina",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rexed laminae"
      ]
     },
     {
      "answer": "Calyx of Held",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "endbulb of Held"
      ]
     },
     {
      "answer": "Hallervorden-Spatz disease",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pelizaeus-Merzbacher disease",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Steele-Richardson-Olszewski syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Charcot-Bouchard aneurysm",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lhermitte's sign",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Lhermitte sign"
+      "Lhermitte sign",
+      "Lhermitte"
      ]
     },
     {
      "answer": "Nasu-Hakola disease",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dandy-Walker syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dandy-Walker malformation"
+     ]
+    },
+    {
+     "answer": "Pons Varolii",
+     "tier": "low",
+     "aliases": [
+      "pons of Varolius",
+      "pons Varolio",
+      "Varolian pons"
+     ]
+    },
+    {
+     "answer": "Sydenham's chorea",
+     "tier": "low",
+     "aliases": [
+      "Sydenham chorea"
+     ]
+    },
+    {
+     "answer": "Sturge-Weber syndrome",
+     "tier": "low",
+     "aliases": [
+      "Sturge Weber"
+     ]
+    },
+    {
+     "answer": "Rasmussen encephalitis",
+     "tier": "low",
+     "aliases": [
+      "Rasmussen's encephalitis",
+      "Rasmussen"
+     ]
+    },
+    {
+     "answer": "Willis-Ekbom disease",
+     "tier": "low",
+     "aliases": [
+      "Ekbom syndrome",
+      "Ekbom"
+     ]
+    },
+    {
+     "answer": "Martinotti cell",
+     "tier": "low"
+    },
+    {
+     "answer": "Von Economo neuron",
+     "tier": "low",
+     "aliases": [
+      "von economo neurons",
+      "von economo",
+      "economo"
+     ]
+    },
+    {
+     "answer": "Golgi tendon organ",
+     "tier": "low"
+    },
+    {
+     "answer": "Krause end bulb",
+     "tier": "low",
+     "aliases": [
+      "krause corpuscle"
      ]
     }
    ],
@@ -6024,12 +6725,18 @@
     "Addison's disease",
     "Cushing's disease",
     "Golgi apparatus",
-    "migraine"
+    "migraine",
+    "Purkinje fibers",
+    "Islets of Langerhans",
+    "Down syndrome",
+    "Stockholm syndrome",
+    "Dunning-Kruger effect",
+    "Munchausen syndrome"
    ]
   },
   {
    "id": "neuropharmacology-12",
-   "text": "Name an antipsychotic drug used as a medicine in any country (by the end of 2025)",
+   "text": "Name an antipsychotic drug",
    "difficulty": "medium",
    "family": "antipsychotics",
    "note": "Chlorpromazine grew out of a French search for antihistamines that began in 1933, long before anyone imagined a pill for psychosis.",
@@ -6037,14 +6744,17 @@
     "List of antipsychotics, Wikipedia, https://en.wikipedia.org/wiki/List_of_antipsychotics",
     "Template:Antipsychotics, Wikipedia, https://en.wikipedia.org/wiki/Template:Antipsychotics",
     "openFDA drug labels for haloperidol, pimozide, aripiprazole, perphenazine and lumateperone, https://api.fda.gov/drug/label.json",
-    "Chlorpromazine, Wikipedia, https://en.wikipedia.org/wiki/Chlorpromazine"
+    "Chlorpromazine, Wikipedia, https://en.wikipedia.org/wiki/Chlorpromazine",
+    "Novel Drug Approvals 2026, FDA, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
    ],
    "answers": [
     {
      "answer": "Haloperidol",
      "tier": "well",
      "aliases": [
-      "Haldol"
+      "Haldol",
+      "haloperidol decanoate",
+      "Haldol decanoate"
      ]
     },
     {
@@ -6087,10 +6797,10 @@
      ]
     },
     {
-     "answer": "Chlorpromazine",
-     "tier": "high",
+     "answer": "Thorazine",
+     "tier": "off",
      "aliases": [
-      "Thorazine",
+      "Chlorpromazine",
       "Largactil"
      ]
     },
@@ -6109,10 +6819,10 @@
      ]
     },
     {
-     "answer": "Xanomeline-trospium",
-     "tier": "mid",
+     "answer": "Cobenfy",
+     "tier": "low",
      "aliases": [
-      "Cobenfy",
+      "Xanomeline-trospium",
       "KarXT",
       "xanomeline",
       "xanomeline and trospium"
@@ -6455,40 +7165,40 @@
     },
     {
      "answer": "Blonanserin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lonasen"
      ]
     },
     {
      "answer": "Perospirone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lullan"
      ]
     },
     {
      "answer": "Nemonapride",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fluspirilene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Trifluperidol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cyamemazine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tercian"
      ]
     },
     {
      "answer": "Pipotiazine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pipothiazine",
       "Piportil"
@@ -6496,14 +7206,14 @@
     },
     {
      "answer": "Remoxipride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Roxiam"
      ]
     },
     {
      "answer": "Clotiapine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clothiapine",
       "Entumine"
@@ -6511,36 +7221,47 @@
     },
     {
      "answer": "Sultopride",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Clopenthixol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thioproperazine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Majeptil"
      ]
     },
     {
      "answer": "Perazine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Taxilan"
      ]
     },
     {
      "answer": "Acetophenazine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tindal"
      ]
     },
     {
      "answer": "Mosapramine",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Olanzapine-samidorphan",
+     "tier": "low"
+    },
+    {
+     "answer": "Milsaperidone",
+     "tier": "low",
+     "aliases": [
+      "Bysanti"
+     ]
     }
    ],
    "reject": [
@@ -6807,16 +7528,17 @@
   },
   {
    "id": "neuropharmacology-14",
-   "text": "Name a protein or peptide that builds up in clumps or inclusions in a neurodegenerative disease",
+   "text": "Name a protein that clumps up in a brain disease",
    "difficulty": "medium",
    "family": "neurodegeneration-proteins",
-   "note": "Lewy bodies, best known from Parkinson's disease, were described in 1912; alpha-synuclein is now known to be their defining protein.",
+   "note": "Stanley Prusiner coined the word \"prion\" in 1982, from protein and infection, and wanted it said \"pree-on\".",
    "sources": [
     "Proteinopathy, Wikipedia, https://en.wikipedia.org/wiki/Proteinopathy",
     "Neurodegenerative disease, Wikipedia, https://en.wikipedia.org/wiki/Neurodegenerative_disease",
     "Lewy body, Wikipedia, https://en.wikipedia.org/wiki/Lewy_body",
     "Frederic Lewy, Wikipedia, https://en.wikipedia.org/wiki/Frederic_Lewy",
-    "General knowledge: molecular neuropathology of ALS, frontotemporal dementia, polyglutamine and prion diseases"
+    "General knowledge: molecular neuropathology of ALS, frontotemporal dementia, polyglutamine and prion diseases",
+    "Prion, https://en.wikipedia.org/wiki/Prion"
    ],
    "answers": [
     {
@@ -6829,7 +7551,10 @@
       "A-beta 42",
       "amyloid beta peptide",
       "amyloid-beta 42",
-      "Abeta40"
+      "Abeta40",
+      "amyloid plaques",
+      "plaques",
+      "amyloid fibrils"
      ]
     },
     {
@@ -6839,17 +7564,20 @@
       "MAPT",
       "tau protein",
       "phospho-tau",
-      "p-tau"
+      "p-tau",
+      "neurofibrillary tangles",
+      "tangles"
      ]
     },
     {
      "answer": "Alpha-synuclein",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "synuclein",
       "SNCA",
       "a-synuclein",
-      "aSyn"
+      "aSyn",
+      "lewy bodies"
      ]
     },
     {
@@ -6859,18 +7587,20 @@
       "HTT",
       "polyglutamine",
       "polyQ",
-      "mutant huntingtin"
+      "mutant huntingtin",
+      "huntington"
      ]
     },
     {
      "answer": "Prion protein",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "PrP",
       "PrPSc",
       "prion",
       "prions",
-      "PRNP"
+      "PRNP",
+      "PrPC"
      ]
     },
     {
@@ -6908,7 +7638,7 @@
     },
     {
      "answer": "Ataxin-3",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ATXN3"
      ]
@@ -6940,7 +7670,7 @@
     },
     {
      "answer": "TMEM106B",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Ataxin-2",
@@ -7022,7 +7752,8 @@
      "answer": "Ubiquilin-2",
      "tier": "low",
      "aliases": [
-      "UBQLN2"
+      "UBQLN2",
+      "ubiquilin"
      ]
     },
     {
@@ -7090,7 +7821,7 @@
     },
     {
      "answer": "EWSR1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EWS",
       "Ewing sarcoma protein"
@@ -7098,14 +7829,14 @@
     },
     {
      "answer": "Neuroserpin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SERPINI1"
      ]
     },
     {
      "answer": "ABri",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ABri peptide",
       "BRI2",
@@ -7114,7 +7845,7 @@
     },
     {
      "answer": "Alpha-internexin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "internexin",
       "INA"
@@ -7122,31 +7853,38 @@
     },
     {
      "answer": "Peripherin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PRPH"
      ]
     },
     {
      "answer": "Notch3",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ATP synthase subunit c",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "subunit c"
      ]
     },
     {
      "answer": "NOTCH2NLC polyglycine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "uN2CpolyG",
       "polyglycine",
       "polyG",
       "FMRpolyG",
       "NOTCH2NLC"
+     ]
+    },
+    {
+     "answer": "Transthyretin",
+     "tier": "low",
+     "aliases": [
+      "TTR"
      ]
     }
    ],
@@ -7157,7 +7895,12 @@
     "parkin",
     "albumin",
     "hemoglobin",
-    "collagen"
+    "collagen",
+    "LRRK2",
+    "PINK1",
+    "progranulin",
+    "APP",
+    "amyloid precursor protein"
    ]
   },
   {
@@ -7662,7 +8405,7 @@
   },
   {
    "id": "neuropharmacology-16",
-   "text": "Name a receptor, transporter, channel or enzyme that a psychoactive drug acts on to change mood, mind or sleep",
+   "text": "Name a receptor or transporter that a mind-altering drug acts on",
    "difficulty": "medium",
    "family": "psychoactive-targets",
    "note": "Caffeine does not supply energy: it blocks the adenosine receptors that would otherwise tell your brain it is tired.",
@@ -7690,7 +8433,8 @@
      "aliases": [
       "GABAA",
       "GABA receptor",
-      "GABA receptors"
+      "GABA receptors",
+      "benzodiazepine receptor"
      ]
     },
     {
@@ -7756,19 +8500,24 @@
      ]
     },
     {
-     "answer": "Adenosine A2A receptor",
-     "tier": "mid",
+     "answer": "Adenosine receptor",
+     "tier": "off",
      "aliases": [
-      "adenosine receptor",
+      "Adenosine A2A receptor",
       "A2A",
       "A2A receptor",
       "adenosine receptors",
-      "ADORA2A"
+      "ADORA2A",
+      "A1 receptor",
+      "adenosine A1 receptor",
+      "ADORA1",
+      "adenosine A1",
+      "caffeine receptor"
      ]
     },
     {
      "answer": "Nicotinic acetylcholine receptor",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "nAChR",
       "nicotinic receptor",
@@ -7785,17 +8534,6 @@
       "NET",
       "noradrenaline transporter",
       "SLC6A2"
-     ]
-    },
-    {
-     "answer": "Monoamine oxidase",
-     "tier": "mid",
-     "aliases": [
-      "MAO",
-      "MAO-A",
-      "MAO-B",
-      "monoamine oxidase A",
-      "monoamine oxidase B"
      ]
     },
     {
@@ -7912,7 +8650,8 @@
      "aliases": [
       "sigma receptor",
       "sigma-1",
-      "SIGMAR1"
+      "SIGMAR1",
+      "sigma"
      ]
     },
     {
@@ -7939,30 +8678,6 @@
      "aliases": [
       "5-HT2C",
       "serotonin 2C receptor"
-     ]
-    },
-    {
-     "answer": "Adenosine A1 receptor",
-     "tier": "low",
-     "aliases": [
-      "A1 receptor",
-      "ADORA1"
-     ]
-    },
-    {
-     "answer": "Acetylcholinesterase",
-     "tier": "low",
-     "aliases": [
-      "AChE",
-      "cholinesterase"
-     ]
-    },
-    {
-     "answer": "GSK-3",
-     "tier": "low",
-     "aliases": [
-      "glycogen synthase kinase 3",
-      "GSK3 beta"
      ]
     },
     {
@@ -8015,16 +8730,8 @@
      ]
     },
     {
-     "answer": "Inositol monophosphatase",
-     "tier": "off",
-     "aliases": [
-      "IMPase",
-      "IMPA1"
-     ]
-    },
-    {
      "answer": "K2P potassium channel",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TREK-1",
       "two-pore potassium channel",
@@ -8033,7 +8740,7 @@
     },
     {
      "answer": "Dopamine D4 receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "D4 receptor",
       "D4",
@@ -8042,44 +8749,85 @@
     },
     {
      "answer": "5-HT7 receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "5-HT7"
      ]
     },
     {
-     "answer": "Phosphodiesterase",
-     "tier": "off",
-     "aliases": [
-      "PDE",
-      "PDE4"
-     ]
-    },
-    {
      "answer": "Delta opioid receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DOR",
       "OPRD1"
      ]
     },
     {
-     "answer": "GABA transaminase",
-     "tier": "off",
+     "answer": "Glycine receptor",
+     "tier": "low",
      "aliases": [
-      "GABA-T"
+      "GlyR"
+     ]
+    },
+    {
+     "answer": "Kainate receptor",
+     "tier": "low"
+    },
+    {
+     "answer": "GHB receptor",
+     "tier": "low"
+    },
+    {
+     "answer": "Metabotropic glutamate receptor",
+     "tier": "low",
+     "aliases": [
+      "mGluR"
+     ]
+    },
+    {
+     "answer": "Potassium channel",
+     "tier": "low"
+    },
+    {
+     "answer": "Beta-adrenergic receptor",
+     "tier": "low",
+     "aliases": [
+      "beta receptor"
+     ]
+    },
+    {
+     "answer": "5-HT2B receptor",
+     "tier": "low",
+     "aliases": [
+      "5-HT2B"
+     ]
+    },
+    {
+     "answer": "5-HT1B receptor",
+     "tier": "low",
+     "aliases": [
+      "5-HT1B"
+     ]
+    },
+    {
+     "answer": "CB2 receptor",
+     "tier": "low",
+     "aliases": [
+      "CB2"
      ]
     }
    ],
    "reject": [
     "insulin receptor",
     "estrogen receptor",
-    "glucagon receptor"
+    "glucagon receptor",
+    "monoamine oxidase",
+    "acetylcholinesterase"
    ]
   },
   {
    "id": "neuropharmacology-17",
-   "text": "Name a psychoactive drug or cannabinoid that goes by exactly three letters or digits (by the end of 2025)",
+   "text": "Name a mind-altering drug known by three letters or digits",
    "difficulty": "medium",
    "family": "hallucinogens",
    "note": "The letters LSD come from the German name, Lysergsäurediethylamid, not from the English one.",
@@ -8167,10 +8915,13 @@
      ]
     },
     {
-     "answer": "N2O",
-     "tier": "mid",
+     "answer": "N2O (laughing gas)",
+     "tier": "off",
      "aliases": [
-      "nitrous oxide"
+      "N2O",
+      "nitrous oxide",
+      "NOS",
+      "laughing gas"
      ]
     },
     {
@@ -8387,34 +9138,6 @@
      ]
     },
     {
-     "answer": "CBL",
-     "tier": "low",
-     "aliases": [
-      "cannabicyclol"
-     ]
-    },
-    {
-     "answer": "CBV",
-     "tier": "low",
-     "aliases": [
-      "cannabivarin"
-     ]
-    },
-    {
-     "answer": "CBE",
-     "tier": "low",
-     "aliases": [
-      "cannabielsoin"
-     ]
-    },
-    {
-     "answer": "CBT",
-     "tier": "low",
-     "aliases": [
-      "cannabitriol"
-     ]
-    },
-    {
      "answer": "DON",
      "tier": "low"
     },
@@ -8466,84 +9189,99 @@
     },
     {
      "answer": "QNB",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "quinuclidinyl benzilate"
      ]
     },
     {
      "answer": "DXO",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dextrorphan"
      ]
     },
     {
      "answer": "LSZ",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TCP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tenocyclidine"
      ]
     },
     {
      "answer": "NEP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N-ethylpentedrone"
      ]
     },
     {
      "answer": "BDB",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "benzodioxolylbutanamine"
      ]
     },
     {
      "answer": "DMA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "2,5-dimethoxyamphetamine"
      ]
     },
     {
      "answer": "MEM",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "THH",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetrahydroharmine"
      ]
     },
     {
      "answer": "LSH",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "NMT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N-methyltryptamine"
      ]
     },
     {
      "answer": "2FA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "2-fluoroamphetamine"
      ]
     },
     {
      "answer": "MPT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methylpropyltryptamine"
+     ]
+    },
+    {
+     "answer": "XTC",
+     "tier": "low"
+    },
+    {
+     "answer": "MPA",
+     "tier": "low"
+    },
+    {
+     "answer": "MMC",
+     "tier": "low",
+     "aliases": [
+      "4-MMC"
      ]
     }
    ],
@@ -8552,18 +9290,25 @@
     "ATP",
     "PBS",
     "TCA",
-    "SSRI"
+    "SSRI",
+    "MDMA",
+    "MDPV",
+    "PMMA",
+    "mCPP",
+    "TFMPP"
    ]
   },
   {
    "id": "neuropharmacology-18",
-   "text": "Name a Nobel laureate (through 2025) honored for work on nerves, the brain, the senses, body clocks or prions",
+   "text": "Name a Nobel winner honored for work on the brain, nerves or senses",
    "difficulty": "medium",
    "family": "neuro-nobels",
-   "note": "Golgi and Cajal shared the 1906 prize while disagreeing about the very thing it honored: Cajal saw separate nerve cells, Golgi a continuous web.",
+   "note": "Barred from university work by Italy's 1938 racial laws, Rita Levi-Montalcini studied nerve growth in a lab in her bedroom.",
    "sources": [
     "Nobel Prize API, laureates and prize motivations, nobelprize.org, https://api.nobelprize.org/2.1/nobelPrizes",
-    "Camillo Golgi, Wikipedia, https://en.wikipedia.org/wiki/Camillo_Golgi"
+    "Camillo Golgi, Wikipedia, https://en.wikipedia.org/wiki/Camillo_Golgi",
+    "Rita Levi-Montalcini, https://en.wikipedia.org/wiki/Rita_Levi-Montalcini",
+    "Nobel Prize in Physiology or Medicine 2026, Karolinska Institutet, https://ki.se/index.php/en/node/230.md"
    ],
    "answers": [
     {
@@ -8625,10 +9370,11 @@
     },
     {
      "answer": "Rita Levi-Montalcini",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Levi-Montalcini",
-      "Montalcini"
+      "Montalcini",
+      "Rita"
      ]
     },
     {
@@ -8865,14 +9611,14 @@
     },
     {
      "answer": "Joseph Erlanger",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Erlanger"
      ]
     },
     {
      "answer": "Herbert Gasser",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gasser",
       "Herbert Spencer Gasser"
@@ -8880,7 +9626,7 @@
     },
     {
      "answer": "Walter Hess",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hess",
       "Walter Rudolf Hess"
@@ -8888,14 +9634,14 @@
     },
     {
      "answer": "Ragnar Granit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Granit"
      ]
     },
     {
      "answer": "Haldan Keffer Hartline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hartline",
       "Keffer Hartline"
@@ -8903,23 +9649,44 @@
     },
     {
      "answer": "Robert Bárány",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Barany"
      ]
     },
     {
      "answer": "Julius Wagner-Jauregg",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Wagner-Jauregg"
      ]
     },
     {
      "answer": "Allvar Gullstrand",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gullstrand"
+     ]
+    },
+    {
+     "answer": "Karl Deisseroth",
+     "tier": "high",
+     "aliases": [
+      "Deisseroth"
+     ]
+    },
+    {
+     "answer": "Peter Hegemann",
+     "tier": "low",
+     "aliases": [
+      "Hegemann"
+     ]
+    },
+    {
+     "answer": "Georg Nagel",
+     "tier": "low",
+     "aliases": [
+      "Nagel"
      ]
     }
    ],
@@ -8930,7 +9697,10 @@
     "Wernicke",
     "Alzheimer",
     "Penfield",
-    "Deisseroth"
+    "Tonegawa",
+    "Schekman",
+    "Rothman",
+    "Crick"
    ]
   },
   {
@@ -9088,7 +9858,7 @@
   },
   {
    "id": "neuropharmacology-20",
-   "text": "Name a human neuropeptide: a peptide that neurons use as a signal",
+   "text": "Name a peptide that acts in the brain",
    "difficulty": "medium",
    "family": "neuropeptides",
    "note": "The P in substance P stands for \"preparation\" or \"powder\": von Euler and Gaddum found it in tissue extracts in 1931.",
@@ -9174,8 +9944,12 @@
      ]
     },
     {
-     "answer": "Ghrelin",
-     "tier": "mid"
+     "answer": "Ghrelin (hunger hormone)",
+     "tier": "off",
+     "aliases": [
+      "Ghrelin",
+      "hunger hormone"
+     ]
     },
     {
      "answer": "Galanin",
@@ -9269,7 +10043,8 @@
      "tier": "low",
      "aliases": [
       "orphanin FQ",
-      "nociceptin/orphanin FQ"
+      "nociceptin/orphanin FQ",
+      "orphanin"
      ]
     },
     {
@@ -9501,41 +10276,41 @@
     },
     {
      "answer": "Prolactin-releasing peptide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PrRP"
      ]
     },
     {
      "answer": "Spexin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neuropeptide Q"
      ]
     },
     {
      "answer": "Phoenixin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Neuropeptide W",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Neuropeptide B",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Apelin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cortistatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "QRFP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "26RFa",
       "pyroglutamylated RFamide peptide"
@@ -9543,11 +10318,11 @@
     },
     {
      "answer": "Adrenomedullin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Alpha-neoendorphin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neoendorphin",
       "beta-neoendorphin"
@@ -9555,57 +10330,114 @@
     },
     {
      "answer": "Hemokinin-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hemokinin"
      ]
     },
     {
      "answer": "Nesfatin-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nesfatin"
      ]
     },
     {
      "answer": "Galanin-like peptide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GALP"
      ]
     },
     {
      "answer": "Endothelin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Leumorphin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Adrenorphin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "metorphamide"
      ]
     },
     {
      "answer": "Amidorphin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Neuropeptide K",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Neuropeptide GE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Intermedin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "adrenomedullin 2"
+     ]
+    },
+    {
+     "answer": "Leptin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Insulin",
+     "tier": "low"
+    },
+    {
+     "answer": "Glucagon",
+     "tier": "low"
+    },
+    {
+     "answer": "Bombesin",
+     "tier": "low"
+    },
+    {
+     "answer": "POMC",
+     "tier": "low",
+     "aliases": [
+      "proopiomelanocortin"
+     ]
+    },
+    {
+     "answer": "Prolactin",
+     "tier": "low"
+    },
+    {
+     "answer": "Amyloid beta peptide",
+     "tier": "low",
+     "aliases": [
+      "beta-amyloid",
+      "amyloid beta",
+      "Abeta",
+      "Aβ"
+     ]
+    },
+    {
+     "answer": "Dermorphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Kyotorphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Glutathione",
+     "tier": "low"
+    },
+    {
+     "answer": "Endogenous opioids",
+     "tier": "low",
+     "aliases": [
+      "opioid peptides",
+      "endogenous opioid peptides"
      ]
     }
    ],
@@ -9616,12 +10448,16 @@
     "aspartame",
     "morphine",
     "insulin receptor",
-    "secretase"
+    "secretase",
+    "BDNF",
+    "brain-derived neurotrophic factor",
+    "NGF",
+    "nerve growth factor"
    ]
   },
   {
    "id": "neuropharmacology-21",
-   "text": "Name a cannabinoid found in cannabis or in the human body, or used as a medicine in any country (by the end of 2025)",
+   "text": "Name a cannabinoid",
    "difficulty": "medium",
    "family": "cannabinoids",
    "note": "Anandamide, the body's own THC-like signal, is named after ananda, the Sanskrit word for bliss.",
@@ -9652,7 +10488,7 @@
     },
     {
      "answer": "Anandamide",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "AEA",
       "arachidonoylethanolamide",
@@ -9947,67 +10783,129 @@
     },
     {
      "answer": "CBV",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cannabivarin"
      ]
     },
     {
      "answer": "CBE",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cannabielsoin"
      ]
     },
     {
      "answer": "CBT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cannabitriol"
      ]
     },
     {
      "answer": "CBDP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cannabidiphorol"
      ]
     },
     {
      "answer": "Cannabicitran",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CBEA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cannabielsoic acid"
      ]
     },
     {
      "answer": "CBF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cannabifuran"
      ]
     },
     {
      "answer": "CBR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cannabiripsol"
      ]
     },
     {
      "answer": "THCC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetrahydrocannabiorcol"
      ]
     },
     {
      "answer": "Hemopressin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Endocannabinoids",
+     "tier": "low",
+     "aliases": [
+      "endocannabinoid"
+     ]
+    },
+    {
+     "answer": "Nabiximols",
+     "tier": "low",
+     "aliases": [
+      "Sativex"
+     ]
+    },
+    {
+     "answer": "JWH-018",
+     "tier": "low",
+     "aliases": [
+      "spice",
+      "K2"
+     ]
+    },
+    {
+     "answer": "Synthetic cannabinoids",
+     "tier": "low"
+    },
+    {
+     "answer": "CP 55,940",
+     "tier": "low"
+    },
+    {
+     "answer": "WIN 55,212-2",
+     "tier": "low"
+    },
+    {
+     "answer": "THC-O",
+     "tier": "low",
+     "aliases": [
+      "THC-O acetate",
+      "THC acetate"
+     ]
+    },
+    {
+     "answer": "HU-210",
+     "tier": "low"
+    },
+    {
+     "answer": "JWH-073",
+     "tier": "low"
+    },
+    {
+     "answer": "ADB-BUTINACA",
+     "tier": "low"
+    },
+    {
+     "answer": "5F-ADB",
+     "tier": "low"
+    },
+    {
+     "answer": "HU-308",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -10016,7 +10914,11 @@
     "linalool",
     "morphine",
     "arachidonic acid",
-    "pinene"
+    "pinene",
+    "rimonabant",
+    "cannabis",
+    "hemp",
+    "marijuana"
    ]
   },
   {

@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "gpcr-receptors-01",
-   "text": "Name a human hormone whose name ends in \"-in\"",
+   "text": "Name a hormone whose name ends in \"-in\"",
    "difficulty": "easy",
    "family": "human-hormones",
    "note": "In 1902 Bayliss and Starling found secretin, usually called the first hormone discovered; the word \"hormone\" followed in 1905.",
@@ -31,7 +31,8 @@
      "tier": "well",
      "aliases": [
       "OT",
-      "OXT"
+      "OXT",
+      "Pitocin"
      ]
     },
     {
@@ -146,7 +147,7 @@
     },
     {
      "answer": "Relaxin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "RLN",
       "relaxin-2",
@@ -405,15 +406,15 @@
     },
     {
      "answer": "Guanylin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Uroguanylin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Oxyntomodulin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OXM",
       "enteroglucagon"
@@ -421,7 +422,7 @@
     },
     {
      "answer": "Lipotropin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "beta-lipotropin",
       "gamma-lipotropin"
@@ -429,57 +430,175 @@
     },
     {
      "answer": "Cortistatin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CORT"
      ]
     },
     {
      "answer": "Nesfatin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nesfatin-1"
      ]
     },
     {
      "answer": "Neurotensin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NTS"
      ]
     },
     {
      "answer": "Glicentin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Urotensin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "urotensin II"
      ]
     },
     {
      "answer": "Vaspin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SERPINA12"
      ]
     },
     {
      "answer": "Somatomedin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "somatomedin C"
      ]
     },
     {
      "answer": "Prokineticin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "prokineticin 1",
       "prokineticin 2"
      ]
+    },
+    {
+     "answer": "Adrenalin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Noradrenalin",
+     "tier": "low"
+    },
+    {
+     "answer": "Thyroxin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Progestin",
+     "tier": "low",
+     "aliases": [
+      "progestins"
+     ]
+    },
+    {
+     "answer": "Dynorphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Thymosin",
+     "tier": "low"
+    },
+    {
+     "answer": "Thymopoietin",
+     "tier": "low"
+    },
+    {
+     "answer": "Bombesin",
+     "tier": "low"
+    },
+    {
+     "answer": "Incretin",
+     "tier": "low",
+     "aliases": [
+      "incretins"
+     ]
+    },
+    {
+     "answer": "Proinsulin",
+     "tier": "low"
+    },
+    {
+     "answer": "Prostaglandin",
+     "tier": "mid",
+     "aliases": [
+      "prostaglandins"
+     ]
+    },
+    {
+     "answer": "Obestatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Follistatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Myostatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Nociceptin",
+     "tier": "low"
+    },
+    {
+     "answer": "Auxin",
+     "tier": "mid",
+     "aliases": [
+      "auxins"
+     ]
+    },
+    {
+     "answer": "Cytokinin",
+     "tier": "low",
+     "aliases": [
+      "cytokinins"
+     ]
+    },
+    {
+     "answer": "Gibberellin",
+     "tier": "low",
+     "aliases": [
+      "gibberellins"
+     ]
+    },
+    {
+     "answer": "Systemin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cardiotrophin",
+     "tier": "low"
+    },
+    {
+     "answer": "Vasotocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Stanniocalcin",
+     "tier": "low"
+    },
+    {
+     "answer": "Betatrophin",
+     "tier": "low"
+    },
+    {
+     "answer": "Pancreastatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Osteoprotegerin",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -488,7 +607,10 @@
     "aldosterone",
     "melanin",
     "glucagon",
-    "secretion"
+    "secretion",
+    "thyroxine",
+    "adrenaline",
+    "noradrenaline"
    ]
   },
   {
@@ -779,8 +901,8 @@
   },
   {
    "id": "gpcr-receptors-03",
-   "text": "Name a family of human GPCRs, named for its ligand or gene (naming one member counts as its family)",
-   "difficulty": "easy",
+   "text": "Name a receptor that couples to a G protein (GPCR)",
+   "difficulty": "medium",
    "family": "gpcr-families",
    "note": "Humans have roughly 800 GPCR genes, and about half of them encode receptors for smell.",
    "sources": [
@@ -858,7 +980,8 @@
       "beta-2 receptors",
       "alpha-2A adrenergic receptors",
       "alpha-1A adrenergic receptors",
-      "noradrenaline receptors"
+      "noradrenaline receptors",
+      "alpha adrenergic"
      ]
     },
     {
@@ -907,7 +1030,7 @@
     },
     {
      "answer": "Dopamine receptors",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Dopamine",
       "Dopamine receptor",
@@ -938,7 +1061,7 @@
     },
     {
      "answer": "Serotonin receptors",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Serotonin",
       "Serotonin receptor",
@@ -1114,7 +1237,8 @@
       "RGR",
       "RRH",
       "light receptors",
-      "photoreceptors"
+      "photoreceptors",
+      "rhodopsin receptor"
      ]
     },
     {
@@ -1148,7 +1272,10 @@
       "CXCR5",
       "CXCR6",
       "XCR1",
-      "chemokines"
+      "chemokines",
+      "CCR",
+      "CXCR",
+      "ACKR"
      ]
     },
     {
@@ -1233,7 +1360,8 @@
       "GRM7",
       "GRM8",
       "glutamate receptors",
-      "mGlu receptors"
+      "mGlu receptors",
+      "mGlu"
      ]
     },
     {
@@ -1333,16 +1461,13 @@
      ]
     },
     {
-     "answer": "Frizzled receptors",
-     "tier": "mid",
+     "answer": "Frizzled",
+     "tier": "off",
      "aliases": [
-      "Frizzled",
+      "Frizzled receptors",
       "Frizzled receptor",
-      "Smoothened",
-      "SMO",
       "FZD",
       "Wnt receptor",
-      "Smoothened receptor",
       "FZD1",
       "FZD10",
       "FZD2",
@@ -1353,8 +1478,7 @@
       "FZD7",
       "FZD8",
       "FZD9",
-      "Wnt receptors",
-      "Smoothened receptors"
+      "Wnt receptors"
      ]
     },
     {
@@ -2223,7 +2347,7 @@
     },
     {
      "answer": "Galanin receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Galanin",
       "Galanin receptor",
@@ -2234,7 +2358,7 @@
     },
     {
      "answer": "Relaxin receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Relaxin",
       "Relaxin receptor",
@@ -2250,7 +2374,7 @@
     },
     {
      "answer": "Neurotensin receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Neurotensin",
       "Neurotensin receptor",
@@ -2261,7 +2385,7 @@
     },
     {
      "answer": "Kisspeptin receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Kisspeptin",
       "Kisspeptin receptors",
@@ -2271,7 +2395,7 @@
     },
     {
      "answer": "Bombesin receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bombesin",
       "Bombesin receptor",
@@ -2286,7 +2410,7 @@
     },
     {
      "answer": "Motilin receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Motilin",
       "Motilin receptors",
@@ -2297,7 +2421,7 @@
     },
     {
      "answer": "Urotensin receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Urotensin",
       "Urotensin receptors",
@@ -2310,7 +2434,7 @@
     },
     {
      "answer": "Melanin-concentrating hormone receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Melanin-concentrating hormone",
       "Melanin-concentrating hormone receptor",
@@ -2324,7 +2448,7 @@
     },
     {
      "answer": "Apelin receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Apelin",
       "Apelin receptors",
@@ -2338,7 +2462,7 @@
     },
     {
      "answer": "Hydroxycarboxylic acid receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hydroxycarboxylic acid",
       "Hydroxycarboxylic acid receptor",
@@ -2360,7 +2484,7 @@
     },
     {
      "answer": "Succinate receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Succinate",
       "Succinate receptors",
@@ -2370,7 +2494,7 @@
     },
     {
      "answer": "Oxoglutarate receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Oxoglutarate",
       "Oxoglutarate receptors",
@@ -2382,7 +2506,7 @@
     },
     {
      "answer": "G protein-coupled estrogen receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "G protein-coupled estrogen",
       "G protein-coupled estrogen receptors",
@@ -2395,7 +2519,7 @@
     },
     {
      "answer": "Platelet-activating factor receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Platelet-activating factor",
       "Platelet-activating factor receptors",
@@ -2407,7 +2531,7 @@
     },
     {
      "answer": "Thyrotropin-releasing hormone receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thyrotropin-releasing hormone",
       "Thyrotropin-releasing hormone receptors",
@@ -2420,7 +2544,7 @@
     },
     {
      "answer": "Neuromedin U receptors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Neuromedin U",
       "Neuromedin U receptor",
@@ -2429,6 +2553,15 @@
       "NMUR1",
       "NMUR2",
       "neuromedin receptors"
+     ]
+    },
+    {
+     "answer": "Smoothened",
+     "tier": "low",
+     "aliases": [
+      "SMO",
+      "Smoothened receptor",
+      "Smoothened receptors"
      ]
     }
    ],
@@ -2992,7 +3125,7 @@
   },
   {
    "id": "gpcr-receptors-05",
-   "text": "Name a disease or condition in which the body has too much or too little of a hormone, or does not respond to one",
+   "text": "Name a condition caused by too much or too little of a hormone",
    "difficulty": "easy",
    "family": "endocrine-disorders",
    "note": "Diabetes mellitus and diabetes insipidus are unrelated: one involves insulin, the other antidiuretic hormone; both cause heavy urination.",
@@ -3028,7 +3161,7 @@
     },
     {
      "answer": "Hypothyroidism",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "underactive thyroid",
       "low thyroid"
@@ -3047,7 +3180,7 @@
     },
     {
      "answer": "Hyperthyroidism",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "overactive thyroid",
       "thyrotoxicosis",
@@ -3105,16 +3238,17 @@
       "growth hormone deficiency",
       "pituitary dwarfism",
       "short stature",
-      "GH deficiency"
+      "GH deficiency",
+      "stunted growth"
      ]
     },
     {
      "answer": "Acromegaly",
-     "tier": "mid"
+     "tier": "high"
     },
     {
      "answer": "Polycystic ovary syndrome",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "PCOS",
       "polycystic ovarian syndrome",
@@ -3138,9 +3272,12 @@
     },
     {
      "answer": "Goiter",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "goitre"
+      "goitre",
+      "swollen neck",
+      "enlarged thyroid",
+      "goiters"
      ]
     },
     {
@@ -3183,7 +3320,8 @@
       "premature menopause",
       "primary ovarian insufficiency",
       "vaginal atrophy",
-      "vasomotor symptoms"
+      "vasomotor symptoms",
+      "low estrogen"
      ]
     },
     {
@@ -3251,14 +3389,8 @@
      "tier": "low",
      "aliases": [
       "Klinefelter's syndrome",
-      "XXY"
-     ]
-    },
-    {
-     "answer": "Turner syndrome",
-     "tier": "low",
-     "aliases": [
-      "Turner's syndrome"
+      "XXY",
+      "Klinefelter"
      ]
     },
     {
@@ -3288,7 +3420,8 @@
      "answer": "Sheehan's syndrome",
      "tier": "low",
      "aliases": [
-      "Sheehan syndrome"
+      "Sheehan syndrome",
+      "Sheehan"
      ]
     },
     {
@@ -3329,10 +3462,10 @@
      ]
     },
     {
-     "answer": "Cretinism",
+     "answer": "Congenital hypothyroidism",
      "tier": "low",
      "aliases": [
-      "congenital hypothyroidism",
+      "Cretinism",
       "congenital iodine deficiency syndrome"
      ]
     },
@@ -3440,16 +3573,17 @@
     },
     {
      "answer": "Laron syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "growth hormone insensitivity",
       "Laron dwarfism",
-      "growth hormone resistance"
+      "growth hormone resistance",
+      "Laron"
      ]
     },
     {
      "answer": "Zollinger-Ellison syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gastrinoma",
       "hypergastrinemia"
@@ -3457,7 +3591,7 @@
     },
     {
      "answer": "Carcinoid syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "serotonin excess",
       "carcinoid"
@@ -3465,7 +3599,7 @@
     },
     {
      "answer": "Hypoaldosteronism",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pseudohypoaldosteronism",
       "aldosterone deficiency",
@@ -3475,7 +3609,7 @@
     },
     {
      "answer": "Thyroid hormone resistance",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Refetoff syndrome",
       "resistance to thyroid hormone"
@@ -3483,7 +3617,7 @@
     },
     {
      "answer": "Hemochromatosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hepcidin deficiency",
       "haemochromatosis",
@@ -3493,7 +3627,7 @@
     },
     {
      "answer": "Multiple endocrine neoplasia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MEN1",
       "MEN",
@@ -3505,14 +3639,14 @@
     },
     {
      "answer": "Glucagonoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "necrolytic migratory erythema"
      ]
     },
     {
      "answer": "Verner-Morrison syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "VIPoma",
       "WDHA syndrome",
@@ -3521,7 +3655,7 @@
     },
     {
      "answer": "Donohue syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "leprechaunism",
       "Rabson-Mendenhall syndrome",
@@ -3530,7 +3664,7 @@
     },
     {
      "answer": "Estrogen resistance",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "estrogen insensitivity syndrome",
       "estrogen insensitivity",
@@ -3539,23 +3673,125 @@
     },
     {
      "answer": "Aromatase deficiency",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Thyroid disease",
+     "tier": "mid",
+     "aliases": [
+      "thyroid disorder",
+      "thyroid problems",
+      "thyroid"
+     ]
+    },
+    {
+     "answer": "Thyroiditis",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypoandrogenism",
+     "tier": "low"
+    },
+    {
+     "answer": "Hypoprolactinemia",
+     "tier": "low",
+     "aliases": [
+      "hypoprolactinaemia"
+     ]
+    },
+    {
+     "answer": "Hypoinsulinism",
+     "tier": "low"
+    },
+    {
+     "answer": "Acne",
+     "tier": "low"
+    },
+    {
+     "answer": "Hair loss",
+     "tier": "low",
+     "aliases": [
+      "baldness",
+      "male pattern baldness",
+      "balding"
+     ]
+    },
+    {
+     "answer": "Low sex drive",
+     "tier": "low",
+     "aliases": [
+      "low libido",
+      "erectile dysfunction"
+     ]
+    },
+    {
+     "answer": "High blood pressure",
+     "tier": "low",
+     "aliases": [
+      "hypertension"
+     ]
+    },
+    {
+     "answer": "Weight gain",
+     "tier": "low"
+    },
+    {
+     "answer": "PMS",
+     "tier": "low",
+     "aliases": [
+      "premenstrual syndrome",
+      "PMDD"
+     ]
+    },
+    {
+     "answer": "Endometriosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Uterine fibroids",
+     "tier": "low",
+     "aliases": [
+      "fibroids"
+     ]
+    },
+    {
+     "answer": "Postpartum depression",
+     "tier": "low",
+     "aliases": [
+      "depression"
+     ]
+    },
+    {
+     "answer": "Insomnia",
+     "tier": "low",
+     "aliases": [
+      "sleeplessness"
+     ]
+    },
+    {
+     "answer": "Osteopenia",
+     "tier": "low"
+    },
+    {
+     "answer": "Turner syndrome",
+     "tier": "low",
+     "aliases": [
+      "Turner's syndrome",
+      "Turner",
+      "Turners"
+     ]
     }
    ],
    "reject": [
-    "hypoandrogenism",
     "hypergonadism",
     "hypergonadotropic hypergonadism",
     "primary hypoparathyroidism",
     "secondary hypoparathyroidism",
-    "hypoinsulinism",
     "congenital hypoinsulinism",
     "adrenal hyperplasia congenita",
     "pseudohyperparathyroidism",
     "hypernatremia",
     "hypernatraemia",
-    "hypoprolactinemia",
-    "hypoprolactinaemia",
     "panhyperpituitarism",
     "x-linked hyperphosphatemia",
     "hypogastrinemia",
@@ -3565,8 +3801,8 @@
   },
   {
    "id": "gpcr-receptors-06",
-   "text": "Name a disease or symptom treated by a drug that acts on a GPCR (approved somewhere by the end of 2025)",
-   "difficulty": "easy",
+   "text": "Name a disease or symptom treated by a drug that acts on a GPCR",
+   "difficulty": "medium",
    "family": "gpcr-drugs",
    "note": "About a third of all approved drugs act on GPCRs, more than on any other family of membrane receptors.",
    "sources": [
@@ -3639,7 +3875,8 @@
       "runny nose",
       "sneezing",
       "allergic conjunctivitis",
-      "itchy eyes"
+      "itchy eyes",
+      "rhinitis"
      ]
     },
     {
@@ -3741,10 +3978,11 @@
      "tier": "mid",
      "aliases": [
       "generalized anxiety disorder",
-      "performance anxiety",
-      "stage fright",
       "GAD",
-      "generalised anxiety disorder"
+      "generalised anxiety disorder",
+      "panic attacks",
+      "panic attack",
+      "panic disorder"
      ]
     },
     {
@@ -3833,7 +4071,8 @@
       "tachycardia",
       "irregular heartbeat",
       "arrhythmias",
-      "supraventricular tachycardia"
+      "supraventricular tachycardia",
+      "palpitations"
      ]
     },
     {
@@ -4114,7 +4353,8 @@
      "aliases": [
       "tics",
       "Tourette's",
-      "Tourette's syndrome"
+      "Tourette's syndrome",
+      "Tourette"
      ]
     },
     {
@@ -4124,7 +4364,10 @@
       "agitation",
       "Alzheimer's agitation",
       "aggression",
-      "agitation in Alzheimer's disease"
+      "agitation in Alzheimer's disease",
+      "dementia",
+      "Alzheimer's",
+      "Alzheimer's disease"
      ]
     },
     {
@@ -4133,7 +4376,8 @@
      "aliases": [
       "restless leg syndrome",
       "RLS",
-      "Willis-Ekbom disease"
+      "Willis-Ekbom disease",
+      "restless legs"
      ]
     },
     {
@@ -4389,7 +4633,7 @@
     },
     {
      "answer": "Acute myeloid leukemia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AML",
       "leukemia",
@@ -4398,16 +4642,21 @@
     },
     {
      "answer": "Thin eyelashes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "eyelash hypotrichosis",
       "hypotrichosis",
-      "short eyelashes"
+      "short eyelashes",
+      "eyelashes",
+      "sparse eyelashes",
+      "eyelash growth",
+      "thin lashes",
+      "short lashes"
      ]
     },
     {
      "answer": "Hereditary angioedema",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HAE",
       "angioedema"
@@ -4415,7 +4664,7 @@
     },
     {
      "answer": "Low sex drive",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HSDD",
       "hypoactive sexual desire disorder",
@@ -4424,14 +4673,14 @@
     },
     {
      "answer": "Age-related farsightedness",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "presbyopia"
      ]
     },
     {
      "answer": "Rosacea",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "facial redness",
       "red eyes",
@@ -4440,7 +4689,7 @@
     },
     {
      "answer": "Cushing's disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cushing's syndrome",
       "Cushing's",
@@ -4451,7 +4700,7 @@
     },
     {
      "answer": "High prolactin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "prolactinoma",
       "hyperprolactinemia",
@@ -4460,14 +4709,14 @@
     },
     {
      "answer": "Short bowel syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "short gut syndrome"
      ]
     },
     {
      "answer": "Hypoparathyroidism",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "low parathyroid hormone",
       "hypocalcemia",
@@ -4476,7 +4725,7 @@
     },
     {
      "answer": "IgA nephropathy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IgAN",
       "Berger's disease",
@@ -4485,17 +4734,18 @@
     },
     {
      "answer": "T-cell lymphoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cutaneous T-cell lymphoma",
       "mycosis fungoides",
       "Sezary syndrome",
-      "adult T-cell leukemia"
+      "adult T-cell leukemia",
+      "lymphoma"
      ]
     },
     {
      "answer": "ANCA vasculitis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ANCA-associated vasculitis",
       "vasculitis",
@@ -4504,14 +4754,14 @@
     },
     {
      "answer": "Congenital adrenal hyperplasia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CAH"
      ]
     },
     {
      "answer": "Erythropoietic protoporphyria",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EPP",
       "porphyria"
@@ -4519,11 +4769,11 @@
     },
     {
      "answer": "WHIM syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Precocious puberty",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "early puberty",
       "central precocious puberty"
@@ -4531,11 +4781,11 @@
     },
     {
      "answer": "Hepatorenal syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bleeding varices",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "esophageal varices",
       "variceal bleeding"
@@ -4543,7 +4793,7 @@
     },
     {
      "answer": "Cancer cachexia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cachexia",
       "appetite loss",
@@ -4553,17 +4803,60 @@
     },
     {
      "answer": "Pheochromocytoma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phaeochromocytoma"
      ]
     },
     {
      "answer": "Hiccups",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hiccup",
       "intractable hiccups"
+     ]
+    },
+    {
+     "answer": "Sedation",
+     "tier": "low",
+     "aliases": [
+      "sedative"
+     ]
+    },
+    {
+     "answer": "Anesthesia",
+     "tier": "low",
+     "aliases": [
+      "anaesthesia"
+     ]
+    },
+    {
+     "answer": "Loss of appetite",
+     "tier": "low",
+     "aliases": [
+      "appetite",
+      "anorexia"
+     ]
+    },
+    {
+     "answer": "Stage fright",
+     "tier": "off",
+     "aliases": [
+      "performance anxiety",
+      "fear of public speaking",
+      "public speaking",
+      "public speaking anxiety",
+      "nerves",
+      "nervousness",
+      "jitters"
+     ]
+    },
+    {
+     "answer": "PTSD",
+     "tier": "low",
+     "aliases": [
+      "post-traumatic stress disorder",
+      "nightmares"
      ]
     }
    ],
@@ -4593,7 +4886,7 @@
   },
   {
    "id": "gpcr-receptors-07",
-   "text": "Name a sugar, sweetener or protein that can make things taste sweet by acting on the T1R2/T1R3 sweet receptor",
+   "text": "Name something that tastes sweet to people but is not sucrose",
    "difficulty": "easy",
    "family": "sweet-receptor",
    "note": "Cats cannot taste sugar: their gene for T1R2, half of the sweet receptor, is broken.",
@@ -4605,17 +4898,6 @@
     "Wikipedia, Brazzein, https://en.wikipedia.org/wiki/Brazzein"
    ],
    "answers": [
-    {
-     "answer": "Sucrose",
-     "tier": "well",
-     "aliases": [
-      "table sugar",
-      "sugar",
-      "cane sugar",
-      "white sugar",
-      "beet sugar"
-     ]
-    },
     {
      "answer": "Glucose",
      "tier": "well",
@@ -4632,12 +4914,14 @@
      "tier": "well",
      "aliases": [
       "NutraSweet",
-      "Equal"
+      "Equal",
+      "Diet Coke",
+      "diet soda"
      ]
     },
     {
      "answer": "Fructose",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "fruit sugar",
       "D-fructose",
@@ -4681,13 +4965,15 @@
     },
     {
      "answer": "Honey",
-     "tier": "mid"
+     "tier": "well"
     },
     {
      "answer": "Lactose",
      "tier": "mid",
      "aliases": [
-      "milk sugar"
+      "milk sugar",
+      "milk",
+      "breast milk"
      ]
     },
     {
@@ -4756,7 +5042,7 @@
     },
     {
      "answer": "Agave syrup",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "agave",
       "agave nectar"
@@ -4764,7 +5050,7 @@
     },
     {
      "answer": "Maple syrup",
-     "tier": "low"
+     "tier": "mid"
     },
     {
      "answer": "Molasses",
@@ -4897,25 +5183,25 @@
     },
     {
      "answer": "Monellin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Brazzein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "oubli"
      ]
     },
     {
      "answer": "Curculin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neoculin"
      ]
     },
     {
      "answer": "Miraculin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "miracle berry",
       "miracle fruit"
@@ -4923,14 +5209,14 @@
     },
     {
      "answer": "Alitame",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Aclame"
      ]
     },
     {
      "answer": "Neohesperidin dihydrochalcone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NHDC",
       "neohesperidin DC",
@@ -4939,11 +5225,11 @@
     },
     {
      "answer": "Dulcin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Heavy water",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "D2O",
       "deuterium oxide",
@@ -4952,11 +5238,142 @@
     },
     {
      "answer": "Pentadin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mabinlin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Fruit",
+     "tier": "high",
+     "aliases": [
+      "fruit juice",
+      "fruits",
+      "apple",
+      "banana",
+      "grapes",
+      "mango",
+      "strawberry",
+      "strawberries",
+      "watermelon",
+      "dates",
+      "orange",
+      "berries",
+      "pineapple",
+      "juice",
+      "date syrup"
+     ]
+    },
+    {
+     "answer": "Artificial sweetener",
+     "tier": "mid",
+     "aliases": [
+      "sweetener",
+      "sweeteners",
+      "sugar substitute",
+      "artificial sweeteners"
+     ]
+    },
+    {
+     "answer": "Lead acetate",
+     "tier": "off",
+     "aliases": [
+      "sugar of lead"
+     ]
+    },
+    {
+     "answer": "Ethylene glycol",
+     "tier": "low",
+     "aliases": [
+      "antifreeze"
+     ]
+    },
+    {
+     "answer": "Chloroform",
+     "tier": "low"
+    },
+    {
+     "answer": "Beryllium",
+     "tier": "low"
+    },
+    {
+     "answer": "Proline",
+     "tier": "low"
+    },
+    {
+     "answer": "Serine",
+     "tier": "low"
+    },
+    {
+     "answer": "Threonine",
+     "tier": "low"
+    },
+    {
+     "answer": "Ribose",
+     "tier": "low"
+    },
+    {
+     "answer": "Mannose",
+     "tier": "low"
+    },
+    {
+     "answer": "Sugar alcohol",
+     "tier": "low",
+     "aliases": [
+      "sugar alcohols",
+      "polyol"
+     ]
+    },
+    {
+     "answer": "Carrot",
+     "tier": "low",
+     "aliases": [
+      "carrots"
+     ]
+    },
+    {
+     "answer": "Sweet potato",
+     "tier": "low",
+     "aliases": [
+      "sweet potatoes"
+     ]
+    },
+    {
+     "answer": "Corn",
+     "tier": "low",
+     "aliases": [
+      "sweet corn"
+     ]
+    },
+    {
+     "answer": "Peas",
+     "tier": "low"
+    },
+    {
+     "answer": "Brown rice syrup",
+     "tier": "low",
+     "aliases": [
+      "rice syrup"
+     ]
+    },
+    {
+     "answer": "Soda",
+     "tier": "low",
+     "aliases": [
+      "Coke",
+      "pop",
+      "Coca-Cola",
+      "Pepsi"
+     ]
+    },
+    {
+     "answer": "Raffinose",
+     "tier": "low"
+    },
+    {
+     "answer": "Arabinose",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -4965,13 +5382,19 @@
     "L-tryptophan",
     "sucrase",
     "glucosamine",
-    "miracle"
+    "miracle",
+    "sucrose",
+    "table sugar",
+    "sugar",
+    "cane sugar",
+    "white sugar",
+    "beet sugar"
    ]
   },
   {
    "id": "gpcr-receptors-08",
-   "text": "Name a word that goes before \"agonist\" or \"antagonist\" to describe how a drug acts on a receptor",
-   "difficulty": "easy",
+   "text": "Name a word that goes before \"agonist\" or \"antagonist\"",
+   "difficulty": "medium",
    "family": "pharmacology-terms",
    "note": "Many \"antagonists\", including common antihistamines, are really inverse agonists: they push the receptor below its resting activity.",
    "sources": [
@@ -5090,7 +5513,7 @@
     },
     {
      "answer": "Super",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "superagonist"
      ]
@@ -5272,7 +5695,7 @@
     },
     {
      "answer": "Slowly dissociating",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pseudo-irreversible",
       "slow-dissociating",
@@ -5282,38 +5705,236 @@
     },
     {
      "answer": "Protean",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "protean agonist"
      ]
     },
     {
      "answer": "Pharmacokinetic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pharmacokinetic antagonist"
      ]
     },
     {
      "answer": "Tethered",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tethered agonist"
+     ]
+    },
+    {
+     "answer": "Opioid",
+     "tier": "high",
+     "aliases": [
+      "opiate",
+      "opioids"
+     ]
+    },
+    {
+     "answer": "Beta",
+     "tier": "high",
+     "aliases": [
+      "beta-adrenergic",
+      "beta adrenergic",
+      "beta-1",
+      "beta-2",
+      "beta1",
+      "beta2",
+      "β"
+     ]
+    },
+    {
+     "answer": "Dopamine",
+     "tier": "high",
+     "aliases": [
+      "dopaminergic",
+      "D2",
+      "D1"
+     ]
+    },
+    {
+     "answer": "Serotonin",
+     "tier": "high",
+     "aliases": [
+      "5-HT",
+      "5HT",
+      "serotonergic",
+      "5-HT1A",
+      "5-HT2A"
+     ]
+    },
+    {
+     "answer": "Histamine",
+     "tier": "mid",
+     "aliases": [
+      "H1",
+      "H2",
+      "histaminergic"
+     ]
+    },
+    {
+     "answer": "Muscarinic",
+     "tier": "mid",
+     "aliases": [
+      "cholinergic",
+      "acetylcholine"
+     ]
+    },
+    {
+     "answer": "Alpha",
+     "tier": "mid",
+     "aliases": [
+      "alpha-1",
+      "alpha-2",
+      "alpha adrenergic"
+     ]
+    },
+    {
+     "answer": "GLP-1",
+     "tier": "mid",
+     "aliases": [
+      "GLP1",
+      "glucagon-like peptide"
+     ]
+    },
+    {
+     "answer": "Cannabinoid",
+     "tier": "mid",
+     "aliases": [
+      "CB1",
+      "CB2"
+     ]
+    },
+    {
+     "answer": "Kappa",
+     "tier": "low"
+    },
+    {
+     "answer": "Mu",
+     "tier": "low"
+    },
+    {
+     "answer": "Delta",
+     "tier": "low"
+    },
+    {
+     "answer": "Angiotensin",
+     "tier": "low"
+    },
+    {
+     "answer": "Nicotinic",
+     "tier": "low"
+    },
+    {
+     "answer": "NMDA",
+     "tier": "low"
+    },
+    {
+     "answer": "AMPA",
+     "tier": "low"
+    },
+    {
+     "answer": "GABA",
+     "tier": "low"
+    },
+    {
+     "answer": "Glutamate",
+     "tier": "low"
+    },
+    {
+     "answer": "Adenosine",
+     "tier": "low"
+    },
+    {
+     "answer": "Estrogen",
+     "tier": "low"
+    },
+    {
+     "answer": "Androgen",
+     "tier": "low"
+    },
+    {
+     "answer": "Aldosterone",
+     "tier": "low"
+    },
+    {
+     "answer": "Orexin",
+     "tier": "low"
+    },
+    {
+     "answer": "Melatonin",
+     "tier": "low"
+    },
+    {
+     "answer": "Receptor",
+     "tier": "low"
+    },
+    {
+     "answer": "Pharmacological",
+     "tier": "low"
+    },
+    {
+     "answer": "Calcium",
+     "tier": "low"
+    },
+    {
+     "answer": "Vitamin K",
+     "tier": "low"
+    },
+    {
+     "answer": "Folate",
+     "tier": "low"
+    },
+    {
+     "answer": "Leukotriene",
+     "tier": "low"
+    },
+    {
+     "answer": "TRPV1",
+     "tier": "low"
+    },
+    {
+     "answer": "PPAR",
+     "tier": "low"
+    },
+    {
+     "answer": "CGRP",
+     "tier": "low"
+    },
+    {
+     "answer": "Neurokinin",
+     "tier": "low",
+     "aliases": [
+      "NK1"
+     ]
+    },
+    {
+     "answer": "Glucagon",
+     "tier": "low"
+    },
+    {
+     "answer": "Adrenergic",
+     "tier": "high",
+     "aliases": [
+      "sympathomimetic"
      ]
     }
    ]
   },
   {
    "id": "gpcr-receptors-09",
-   "text": "Name a hormone released by the human hypothalamus or pituitary gland",
+   "text": "Name a hormone from the pituitary gland or hypothalamus",
    "difficulty": "medium",
    "family": "human-hormones",
-   "note": "Racing Andrew Schally to isolate the brain's releasing hormones, Roger Guillemin's lab worked through over two million sheep.",
+   "note": "Racing Andrew Schally to isolate the brain's releasing hormones, Roger Guillemin's lab worked through well over a million sheep brains.",
    "sources": [
     "Wikipedia, List of human hormones, https://en.wikipedia.org/wiki/List_of_human_hormones",
     "Wikipedia, Pituitary gland, https://en.wikipedia.org/wiki/Pituitary_gland",
     "Wikipedia, Hypothalamus, https://en.wikipedia.org/wiki/Hypothalamus",
-    "Wikipedia, Roger Guillemin, https://en.wikipedia.org/wiki/Roger_Guillemin"
+    "Wikipedia, Roger Guillemin, https://en.wikipedia.org/wiki/Roger_Guillemin",
+    "Salk Institute on Roger Guillemin (1.5 million sheep brains), https://www.salk.edu/news-release/salk-institute-mourns-the-loss-of-nobel-laureate-roger-guillemin-distinguished-professor-emeritus/"
    ],
    "answers": [
     {
@@ -5341,7 +5962,7 @@
     },
     {
      "answer": "Follicle-stimulating hormone",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "FSH",
       "follitropin",
@@ -5350,7 +5971,7 @@
     },
     {
      "answer": "Luteinizing hormone",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "LH",
       "lutropin",
@@ -5360,12 +5981,14 @@
     },
     {
      "answer": "Vasopressin",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "ADH",
       "antidiuretic hormone",
       "AVP",
-      "arginine vasopressin"
+      "arginine vasopressin",
+      "pitressin",
+      "desmopressin"
      ]
     },
     {
@@ -5391,7 +6014,7 @@
     },
     {
      "answer": "Prolactin",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "PRL",
       "luteotropic hormone",
@@ -5441,7 +6064,7 @@
     },
     {
      "answer": "Dopamine",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "prolactin-inhibiting hormone",
       "PIH",
@@ -5524,7 +6147,7 @@
     },
     {
      "answer": "Beta-lipotropin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lipotropin",
       "LPH",
@@ -5534,16 +6157,17 @@
     },
     {
      "answer": "Prolactin-releasing peptide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "prolactin-releasing hormone",
       "PrRP",
-      "PRLH"
+      "PRLH",
+      "PRH"
      ]
     },
     {
      "answer": "Gonadotropin-inhibitory hormone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GnIH",
       "RFRP-3",
@@ -5552,11 +6176,38 @@
     },
     {
      "answer": "PACAP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pituitary adenylate cyclase-activating peptide",
       "pituitary adenylate cyclase-activating polypeptide"
      ]
+    },
+    {
+     "answer": "Gonadotropin",
+     "tier": "mid",
+     "aliases": [
+      "gonadotropins"
+     ]
+    },
+    {
+     "answer": "Dynorphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Enkephalin",
+     "tier": "low"
+    },
+    {
+     "answer": "Neurotensin",
+     "tier": "low"
+    },
+    {
+     "answer": "Galanin",
+     "tier": "low"
+    },
+    {
+     "answer": "Neurophysin",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5566,7 +6217,7 @@
   },
   {
    "id": "gpcr-receptors-10",
-   "text": "Name one of the 48 human nuclear receptors (gene symbol, abbreviation or full name)",
+   "text": "Name a nuclear receptor",
    "difficulty": "medium",
    "family": "nuclear-receptors",
    "note": "Two of the 48, DAX-1 and SHP, have no DNA-binding domain of their own.",
@@ -5588,7 +6239,9 @@
       "oestrogen receptor",
       "estrogen receptors",
       "oestrogen receptors",
-      "ERa"
+      "ERa",
+      "estrogen",
+      "tamoxifen target"
      ]
     },
     {
@@ -5601,7 +6254,9 @@
       "dihydrotestosterone receptor",
       "Androgen receptors",
       "testosterone receptors",
-      "dihydrotestosterone receptors"
+      "dihydrotestosterone receptors",
+      "androgen",
+      "AR-V7"
      ]
     },
     {
@@ -5612,7 +6267,8 @@
       "NR3C1",
       "cortisol receptor",
       "Glucocorticoid receptors",
-      "cortisol receptors"
+      "cortisol receptors",
+      "glucocorticoid"
      ]
     },
     {
@@ -5622,7 +6278,8 @@
       "PR",
       "PGR",
       "NR3C3",
-      "Progesterone receptors"
+      "Progesterone receptors",
+      "progesterone"
      ]
     },
     {
@@ -5672,7 +6329,8 @@
       "thyroid receptor beta",
       "thyroid hormone receptors",
       "thyroid receptors",
-      "TRb"
+      "TRb",
+      "thyroid hormone"
      ]
     },
     {
@@ -5684,7 +6342,9 @@
       "RARA",
       "retinoic acid receptor",
       "NR1B1",
-      "retinoic acid receptors"
+      "retinoic acid receptors",
+      "vitamin A receptor",
+      "retinoid receptor"
      ]
     },
     {
@@ -5750,7 +6410,8 @@
       "liver X receptor",
       "NR1H3",
       "LXRA",
-      "liver X receptors"
+      "liver X receptors",
+      "oxysterol receptor"
      ]
     },
     {
@@ -5767,7 +6428,7 @@
     },
     {
      "answer": "Constitutive androstane receptor",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "CAR",
       "NR1I3",
@@ -5805,7 +6466,7 @@
     },
     {
      "answer": "Nur77",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "NR4A1",
       "NGFI-B",
@@ -5992,7 +6653,7 @@
     },
     {
      "answer": "HNF4 gamma",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HNF4G",
       "hepatocyte nuclear factor 4 gamma",
@@ -6001,7 +6662,7 @@
     },
     {
      "answer": "COUP-TF I",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "COUP-TF1",
       "NR2F1",
@@ -6011,7 +6672,7 @@
     },
     {
      "answer": "COUP-TF II",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "COUP-TF2",
       "NR2F2",
@@ -6022,14 +6683,14 @@
     },
     {
      "answer": "EAR-2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NR2F6"
      ]
     },
     {
      "answer": "TLX",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NR2E1",
       "tailless",
@@ -6038,7 +6699,7 @@
     },
     {
      "answer": "PNR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NR2E3",
       "photoreceptor-specific nuclear receptor",
@@ -6049,7 +6710,7 @@
     },
     {
      "answer": "TR2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NR2C1",
       "testicular receptor 2"
@@ -6057,7 +6718,7 @@
     },
     {
      "answer": "TR4",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NR2C2",
       "testicular receptor 4"
@@ -6065,11 +6726,20 @@
     },
     {
      "answer": "GCNF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NR6A1",
       "germ cell nuclear factor",
       "RTR"
+     ]
+    },
+    {
+     "answer": "Steroid receptor",
+     "tier": "mid",
+     "aliases": [
+      "steroid hormone receptor",
+      "steroid hormone receptors",
+      "steroid receptors"
      ]
     }
    ],
@@ -6082,7 +6752,7 @@
   },
   {
    "id": "gpcr-receptors-11",
-   "text": "Name a corticosteroid that has been used as a medicine, in any country and by any route (by the end of 2025)",
+   "text": "Name a steroid medicine for inflammation",
    "difficulty": "medium",
    "family": "corticosteroid-drugs",
    "note": "Hench and Kendall's first arthritis trial of cortisone, in 1948, led to a Nobel Prize just two years later.",
@@ -6099,7 +6769,8 @@
      "tier": "well",
      "aliases": [
       "Deltasone",
-      "Rayos"
+      "Rayos",
+      "prednisone taper"
      ]
     },
     {
@@ -6110,7 +6781,8 @@
       "Cortef",
       "Solu-Cortef",
       "Cortizone-10",
-      "cortaid"
+      "cortaid",
+      "hydrocortisone cream"
      ]
     },
     {
@@ -6128,7 +6800,9 @@
      "answer": "Cortisone",
      "tier": "high",
      "aliases": [
-      "cortisone acetate"
+      "cortisone acetate",
+      "cortisone cream",
+      "cortisone shot"
      ]
     },
     {
@@ -6137,15 +6811,16 @@
      "aliases": [
       "Pred Forte",
       "Orapred",
-      "prednisolone acetate"
+      "prednisolone acetate",
+      "Millipred"
      ]
     },
     {
-     "answer": "Fluticasone",
-     "tier": "high",
+     "answer": "Flonase",
+     "tier": "off",
      "aliases": [
+      "Fluticasone",
       "fluticasone propionate",
-      "Flonase",
       "Flovent",
       "Advair",
       "fluticasone furoate",
@@ -6168,12 +6843,14 @@
     },
     {
      "answer": "Methylprednisolone",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "Medrol",
       "Solu-Medrol",
       "Depo-Medrol",
-      "methylpred"
+      "methylpred",
+      "Medrol dose pack",
+      "Medrol Dosepak"
      ]
     },
     {
@@ -6194,7 +6871,8 @@
       "Celestone",
       "betamethasone valerate",
       "betamethasone dipropionate",
-      "Luxiq"
+      "Luxiq",
+      "Lotrisone"
      ]
     },
     {
@@ -6229,7 +6907,7 @@
     },
     {
      "answer": "Fludrocortisone",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Florinef",
       "fludrocortisone acetate",
@@ -6426,22 +7104,6 @@
      ]
     },
     {
-     "answer": "Aldosterone",
-     "tier": "low"
-    },
-    {
-     "answer": "Desoxycorticosterone",
-     "tier": "low",
-     "aliases": [
-      "deoxycorticosterone",
-      "DOCA",
-      "desoxycortone",
-      "desoxycorticosterone acetate",
-      "desoxycorticosterone pivalate",
-      "Percorten"
-     ]
-    },
-    {
      "answer": "Halometasone",
      "tier": "low",
      "aliases": [
@@ -6465,82 +7127,102 @@
     },
     {
      "answer": "Medrysone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HMS"
      ]
     },
     {
      "answer": "Cortivazol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cloprednol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fluocortolone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ultralan"
      ]
     },
     {
      "answer": "Meprednisone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Prednylidene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fluprednidene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fluocortin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluocortin butyl"
      ]
     },
     {
      "answer": "Formocortal",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fluprednisolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Resocortol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "resocortol butyrate"
      ]
     },
     {
      "answer": "Fluperolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fluclorolone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluclorolone acetonide",
       "flucloronide"
+     ]
+    },
+    {
+     "answer": "Corticosteroid",
+     "tier": "mid",
+     "aliases": [
+      "corticosteroids",
+      "steroid",
+      "steroids",
+      "glucocorticoid",
+      "glucocorticoids",
+      "topical steroid",
+      "inhaled steroid",
+      "nasal steroid",
+      "oral steroid",
+      "steroid injection",
+      "epidural steroid"
      ]
     }
    ],
    "reject": [
     "prednisolate",
-    "testosterone"
+    "testosterone",
+    "aldosterone",
+    "estrogen",
+    "anabolic steroid"
    ]
   },
   {
    "id": "gpcr-receptors-12",
-   "text": "Name an anabolic steroid or SARM named in US controlled-substances law or on WADA's 2025 Prohibited List",
-   "difficulty": "medium",
+   "text": "Name a performance-enhancing drug",
+   "difficulty": "easy",
    "family": "anabolic-steroids",
    "note": "Tetrahydrogestrinone, \"the clear\" of the BALCO scandal, was identified in 2003 after a track coach sent in a used syringe.",
    "sources": [
@@ -6561,7 +7243,8 @@
       "testosterone enanthate",
       "Sustanon",
       "testosterone propionate",
-      "testosterone undecanoate"
+      "testosterone undecanoate",
+      "the cream"
      ]
     },
     {
@@ -6953,34 +7636,34 @@
     },
     {
      "answer": "Calusterone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Furazabol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Miotolan"
      ]
     },
     {
      "answer": "Formebolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Stenbolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Oxymesterone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Norclostebol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Norbolethone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "norboletone",
       "Genabol"
@@ -6988,45 +7671,449 @@
     },
     {
      "answer": "Methyldienolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dimethandrolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quinbolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Oxabolone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Prostanozol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Epistane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methylepitiostanol"
      ]
     },
     {
      "answer": "4-Hydroxytestosterone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Adrenosterone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "11-ketoandrostenedione"
+     ]
+    },
+    {
+     "answer": "Anabolic steroids",
+     "tier": "well",
+     "aliases": [
+      "steroids",
+      "steroid",
+      "roids",
+      "juice",
+      "anabolic steroid"
+     ]
+    },
+    {
+     "answer": "EPO",
+     "tier": "high",
+     "aliases": [
+      "erythropoietin",
+      "Epogen",
+      "Procrit",
+      "darbepoetin",
+      "Aranesp",
+      "Mircera",
+      "CERA"
+     ]
+    },
+    {
+     "answer": "Human growth hormone",
+     "tier": "high",
+     "aliases": [
+      "HGH",
+      "growth hormone",
+      "hGH",
+      "somatropin",
+      "GH"
+     ]
+    },
+    {
+     "answer": "Caffeine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Creatine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Insulin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Blood doping",
+     "tier": "mid",
+     "aliases": [
+      "blood transfusion",
+      "autologous transfusion"
+     ]
+    },
+    {
+     "answer": "Modafinil",
+     "tier": "low",
+     "aliases": [
+      "Provigil"
+     ]
+    },
+    {
+     "answer": "Beta blockers",
+     "tier": "low",
+     "aliases": [
+      "beta blocker",
+      "propranolol",
+      "metoprolol",
+      "atenolol"
+     ]
+    },
+    {
+     "answer": "Diuretics",
+     "tier": "low",
+     "aliases": [
+      "diuretic",
+      "furosemide",
+      "Lasix",
+      "hydrochlorothiazide"
+     ]
+    },
+    {
+     "answer": "Probenecid",
+     "tier": "low"
+    },
+    {
+     "answer": "Tamoxifen",
+     "tier": "mid",
+     "aliases": [
+      "Nolvadex"
+     ]
+    },
+    {
+     "answer": "Clomiphene",
+     "tier": "mid",
+     "aliases": [
+      "Clomid"
+     ]
+    },
+    {
+     "answer": "Human chorionic gonadotropin",
+     "tier": "mid",
+     "aliases": [
+      "hCG"
+     ]
+    },
+    {
+     "answer": "SARMs",
+     "tier": "mid",
+     "aliases": [
+      "SARM",
+      "selective androgen receptor modulators"
+     ]
+    },
+    {
+     "answer": "Cardarine",
+     "tier": "low",
+     "aliases": [
+      "GW501516"
+     ]
+    },
+    {
+     "answer": "IGF-1",
+     "tier": "low",
+     "aliases": [
+      "insulin-like growth factor",
+      "IGF",
+      "mecasermin"
+     ]
+    },
+    {
+     "answer": "BPC-157",
+     "tier": "low"
+    },
+    {
+     "answer": "Ephedrine",
+     "tier": "mid",
+     "aliases": [
+      "pseudoephedrine",
+      "ephedra"
+     ]
+    },
+    {
+     "answer": "Cocaine",
+     "tier": "low"
+    },
+    {
+     "answer": "Meldonium",
+     "tier": "mid",
+     "aliases": [
+      "Mildronate"
+     ]
+    },
+    {
+     "answer": "Liothyronine",
+     "tier": "low",
+     "aliases": [
+      "T3",
+      "Cytomel",
+      "triiodothyronine"
+     ]
+    },
+    {
+     "answer": "Anastrozole",
+     "tier": "low",
+     "aliases": [
+      "Arimidex",
+      "aromatase inhibitors",
+      "aromatase inhibitor"
+     ]
+    },
+    {
+     "answer": "Exemestane",
+     "tier": "low",
+     "aliases": [
+      "Aromasin"
+     ]
+    },
+    {
+     "answer": "Letrozole",
+     "tier": "low",
+     "aliases": [
+      "Femara"
+     ]
+    },
+    {
+     "answer": "Albuterol",
+     "tier": "low",
+     "aliases": [
+      "salbutamol"
+     ]
+    },
+    {
+     "answer": "Formoterol",
+     "tier": "low"
+    },
+    {
+     "answer": "Methylphenidate",
+     "tier": "mid",
+     "aliases": [
+      "Ritalin"
+     ]
+    },
+    {
+     "answer": "Amphetamine",
+     "tier": "high",
+     "aliases": [
+      "Adderall",
+      "stimulants",
+      "stimulant",
+      "speed"
+     ]
+    },
+    {
+     "answer": "Strychnine",
+     "tier": "off"
+    },
+    {
+     "answer": "Thymosin beta-4",
+     "tier": "low",
+     "aliases": [
+      "TB-500",
+      "thymosin beta 4"
+     ]
+    },
+    {
+     "answer": "Ipamorelin",
+     "tier": "low"
+    },
+    {
+     "answer": "CJC-1295",
+     "tier": "low"
+    },
+    {
+     "answer": "MK-677",
+     "tier": "low",
+     "aliases": [
+      "ibutamoren"
+     ]
+    },
+    {
+     "answer": "Sermorelin",
+     "tier": "low"
+    },
+    {
+     "answer": "Aminoglutethimide",
+     "tier": "low"
+    },
+    {
+     "answer": "Glucocorticoids",
+     "tier": "low",
+     "aliases": [
+      "dexamethasone",
+      "prednisone",
+      "cortisone",
+      "hydrocortisone",
+      "glucocorticoid",
+      "corticosteroids"
+     ]
+    },
+    {
+     "answer": "Gene doping",
+     "tier": "low"
+    },
+    {
+     "answer": "Pre-workout",
+     "tier": "low",
+     "aliases": [
+      "preworkout"
+     ]
+    },
+    {
+     "answer": "Myostatin inhibitor",
+     "tier": "low",
+     "aliases": [
+      "myostatin inhibitors"
+     ]
+    },
+    {
+     "answer": "Clenbuterol",
+     "tier": "mid"
+    },
+    {
+     "answer": "Trimetazidine",
+     "tier": "low",
+     "aliases": [
+      "TMZ"
+     ]
+    },
+    {
+     "answer": "Nicotine",
+     "tier": "low"
+    },
+    {
+     "answer": "Sildenafil",
+     "tier": "low",
+     "aliases": [
+      "Viagra"
+     ]
+    },
+    {
+     "answer": "Bromantane",
+     "tier": "low",
+     "aliases": [
+      "bromantan"
+     ]
+    },
+    {
+     "answer": "DMAA",
+     "tier": "low",
+     "aliases": [
+      "methylhexanamine"
+     ]
+    },
+    {
+     "answer": "Cannabis",
+     "tier": "low",
+     "aliases": [
+      "marijuana",
+      "weed",
+      "THC"
+     ]
+    },
+    {
+     "answer": "Tramadol",
+     "tier": "low"
+    },
+    {
+     "answer": "Methamphetamine",
+     "tier": "low",
+     "aliases": [
+      "meth",
+      "Pervitin"
+     ]
+    },
+    {
+     "answer": "Baking soda",
+     "tier": "low",
+     "aliases": [
+      "sodium bicarbonate"
+     ]
+    },
+    {
+     "answer": "Xenon",
+     "tier": "low",
+     "aliases": [
+      "xenon gas"
+     ]
+    },
+    {
+     "answer": "Roxadustat",
+     "tier": "low"
+    },
+    {
+     "answer": "Cobalt",
+     "tier": "low"
+    },
+    {
+     "answer": "Levothyroxine",
+     "tier": "low",
+     "aliases": [
+      "thyroid hormone",
+      "thyroxine"
+     ]
+    },
+    {
+     "answer": "Telmisartan",
+     "tier": "low"
+    },
+    {
+     "answer": "Alcohol",
+     "tier": "low"
+    },
+    {
+     "answer": "Painkiller",
+     "tier": "low",
+     "aliases": [
+      "painkillers",
+      "opioids",
+      "morphine",
+      "oxycodone",
+      "narcotics",
+      "opioid",
+      "fentanyl"
+     ]
+    },
+    {
+     "answer": "AICAR",
+     "tier": "low"
+    },
+    {
+     "answer": "L-carnitine",
+     "tier": "low",
+     "aliases": [
+      "carnitine"
+     ]
+    },
+    {
+     "answer": "Beta agonists",
+     "tier": "low",
+     "aliases": [
+      "beta agonist"
      ]
     }
    ],
    "reject": [
-    "clenbuterol",
     "estradiol",
     "progesterone",
     "androsterone"
@@ -7469,10 +8556,10 @@
   },
   {
    "id": "gpcr-receptors-14",
-   "text": "Name a synthetic, industrial or plant chemical, or a toxic metal, suspected of disrupting human or animal hormones",
-   "difficulty": "medium",
+   "text": "Name a chemical people worry is messing with our hormones",
+   "difficulty": "easy",
    "family": "estrogens-and-disruptors",
-   "note": "Female sea snails exposed to tributyltin ship paint grow a penis, a sign known as imposex.",
+   "note": "Tributyltin in ship paint made female sea snails grow male sex organs, a change biologists named imposex.",
    "sources": [
     "Wikipedia, Endocrine disruptor, https://en.wikipedia.org/wiki/Endocrine_disruptor",
     "Wikipedia, Xenoestrogen, https://en.wikipedia.org/wiki/Xenoestrogen",
@@ -7489,7 +8576,14 @@
      "tier": "well",
      "aliases": [
       "BPA",
-      "bisphenol"
+      "bisphenol",
+      "BPA-free",
+      "thermal paper",
+      "receipts",
+      "receipt paper",
+      "canned food",
+      "cans",
+      "polycarbonate"
      ]
     },
     {
@@ -7508,7 +8602,10 @@
       "dimethyl phthalate",
       "di(2-ethylhexyl) phthalate",
       "diisononyl phthalate",
-      "DINP"
+      "DINP",
+      "BBP",
+      "PVC",
+      "vinyl"
      ]
     },
     {
@@ -7530,7 +8627,9 @@
       "perfluoroalkyl substances",
       "GenX",
       "perfluorinated compounds",
-      "Teflon chemicals"
+      "Teflon chemicals",
+      "Teflon",
+      "non-stick"
      ]
     },
     {
@@ -7644,7 +8743,8 @@
       "ethinyloestradiol",
       "oral contraceptive",
       "birth control pills",
-      "estrogen"
+      "estrogen",
+      "estrogen in water"
      ]
     },
     {
@@ -7717,10 +8817,7 @@
      "answer": "Organotins",
      "tier": "low",
      "aliases": [
-      "tributyltin",
-      "TBT",
       "organotin",
-      "tributyltin oxide",
       "triphenyltin"
      ]
     },
@@ -7880,7 +8977,7 @@
     },
     {
      "answer": "4-MBC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "4-methylbenzylidene camphor",
       "enzacamene",
@@ -7889,41 +8986,41 @@
     },
     {
      "answer": "Zearalenone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ZEA"
      ]
     },
     {
      "answer": "Mancozeb",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Maneb",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Procymidone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Linuron",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Prochloraz",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DBNPA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "2,2-dibromo-2-cyanoacetamide"
      ]
     },
     {
      "answer": "Cyclosiloxanes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "D4",
       "octamethylcyclotetrasiloxane",
@@ -7934,18 +9031,18 @@
     },
     {
      "answer": "Propylthiouracil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PTU"
      ]
     },
     {
      "answer": "Thiocyanate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tris(chloropropyl) phosphate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TCPP",
       "organophosphate flame retardants"
@@ -7953,7 +9050,7 @@
     },
     {
      "answer": "Triphenyl phosphate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TPP",
       "TPHP"
@@ -7961,10 +9058,130 @@
     },
     {
      "answer": "DBCP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dibromochloropropane",
       "1,2-dibromo-3-chloropropane"
+     ]
+    },
+    {
+     "answer": "Plastic",
+     "tier": "well",
+     "aliases": [
+      "plastics",
+      "microplastics",
+      "microplastic",
+      "water bottles",
+      "Tupperware",
+      "plastic bottles",
+      "Nalgene"
+     ]
+    },
+    {
+     "answer": "rBST",
+     "tier": "mid",
+     "aliases": [
+      "bovine growth hormone",
+      "BGH",
+      "hormones in milk",
+      "growth hormones in meat",
+      "hormones in meat",
+      "hormones in chicken",
+      "recombinant bovine somatotropin"
+     ]
+    },
+    {
+     "answer": "Pesticides",
+     "tier": "mid",
+     "aliases": [
+      "pesticide",
+      "herbicides",
+      "herbicide",
+      "fungicides"
+     ]
+    },
+    {
+     "answer": "Fluoride",
+     "tier": "low"
+    },
+    {
+     "answer": "Fragrance",
+     "tier": "low",
+     "aliases": [
+      "perfume"
+     ]
+    },
+    {
+     "answer": "Avobenzone",
+     "tier": "low"
+    },
+    {
+     "answer": "Lavender oil",
+     "tier": "off",
+     "aliases": [
+      "lavender",
+      "lavender essential oil",
+      "essential oils",
+      "essential oil"
+     ]
+    },
+    {
+     "answer": "Tea tree oil",
+     "tier": "low"
+    },
+    {
+     "answer": "Aluminum",
+     "tier": "low",
+     "aliases": [
+      "antiperspirant",
+      "aluminium"
+     ]
+    },
+    {
+     "answer": "Organophosphates",
+     "tier": "low"
+    },
+    {
+     "answer": "2,4-D",
+     "tier": "low"
+    },
+    {
+     "answer": "Tributyltin",
+     "tier": "low",
+     "aliases": [
+      "TBT",
+      "tributyltin oxide"
+     ]
+    },
+    {
+     "answer": "Styrene",
+     "tier": "low",
+     "aliases": [
+      "styrofoam"
+     ]
+    },
+    {
+     "answer": "Xenoestrogens",
+     "tier": "low",
+     "aliases": [
+      "xenoestrogen",
+      "endocrine disruptors",
+      "endocrine disruptor"
+     ]
+    },
+    {
+     "answer": "Benzene",
+     "tier": "low"
+    },
+    {
+     "answer": "Formaldehyde",
+     "tier": "low"
+    },
+    {
+     "answer": "Neonicotinoids",
+     "tier": "low",
+     "aliases": [
+      "neonicotinoid"
      ]
     }
    ],
@@ -8523,7 +9740,7 @@
   },
   {
    "id": "gpcr-receptors-17",
-   "text": "Name a human hormone or hormone-like signal whose name contains, or comes from, the name of an organ, tissue or body part",
+   "text": "Name a hormone whose name comes from a body part or organ",
    "difficulty": "medium",
    "family": "human-hormones",
    "note": "Vasopressin (Latin vas) and angiotensin (Greek angeion) are both named for the blood vessels they squeeze.",
@@ -8562,7 +9779,7 @@
     },
     {
      "answer": "Thyroid-stimulating hormone",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "TSH",
       "thyrotropin",
@@ -8571,7 +9788,7 @@
     },
     {
      "answer": "Insulin",
-     "tier": "high"
+     "tier": "well"
     },
     {
      "answer": "Epinephrine",
@@ -8874,7 +10091,7 @@
     },
     {
      "answer": "Prostaglandin",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "prostaglandins",
       "PGE2",
@@ -8897,7 +10114,7 @@
     },
     {
      "answer": "Urocortin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "urocortin 1",
       "urocortin 2",
@@ -8906,33 +10123,33 @@
     },
     {
      "answer": "Cortistatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Enteroglucagon",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Urotensin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "urotensin II"
      ]
     },
     {
      "answer": "Neuromedin U",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Omentin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "omentin-1"
      ]
     },
     {
      "answer": "PACAP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pituitary adenylate cyclase-activating peptide",
       "pituitary adenylate cyclase-activating polypeptide"
@@ -8940,37 +10157,53 @@
     },
     {
      "answer": "Anti-Mullerian hormone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AMH",
       "Mullerian-inhibiting substance",
       "MIS",
       "anti-Muellerian hormone",
-      "Mullerian inhibiting factor"
+      "Mullerian inhibiting factor",
+      "anti-Mullerian"
      ]
     },
     {
      "answer": "Visfatin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Vaspin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cardiotrophin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cardiotrophin-1"
      ]
     },
     {
      "answer": "Parathyroid hormone-related protein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PTHrP",
       "parathyroid hormone-related peptide"
      ]
+    },
+    {
+     "answer": "Gonadotropin",
+     "tier": "mid",
+     "aliases": [
+      "gonadotropins"
+     ]
+    },
+    {
+     "answer": "Pituitrin",
+     "tier": "low"
+    },
+    {
+     "answer": "Enterostatin",
+     "tier": "low"
     }
    ],
    "reject": [

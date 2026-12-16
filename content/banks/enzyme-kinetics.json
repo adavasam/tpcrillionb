@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "enzyme-kinetics-01",
-   "text": "Name one of the 24 SI prefixes, the word parts that scale a unit up or down",
+   "text": "Name a metric prefix, such as kilo",
    "difficulty": "easy",
    "family": "si-prefixes",
    "note": "The four newest prefixes, ronna, quetta, ronto and quecto, were only added in 2022.",
@@ -33,7 +33,7 @@
     },
     {
      "answer": "Nano",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "n"
      ]
@@ -58,7 +58,10 @@
     },
     {
      "answer": "Pico",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "p"
+     ]
     },
     {
      "answer": "Femto",
@@ -101,7 +104,8 @@
      "tier": "low",
      "aliases": [
       "deka",
-      "da"
+      "da",
+      "deca-"
      ]
     },
     {
@@ -109,7 +113,8 @@
      "tier": "low",
      "aliases": [
       "h",
-      "hecta"
+      "hecta",
+      "hecto-"
      ]
     },
     {
@@ -118,7 +123,7 @@
     },
     {
      "answer": "Yotta",
-     "tier": "low"
+     "tier": "off"
     },
     {
      "answer": "Zetta",
@@ -126,29 +131,29 @@
     },
     {
      "answer": "Yocto",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ronna",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quetta",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ronto",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quecto",
-     "tier": "off"
+     "tier": "low"
     }
    ]
   },
   {
    "id": "enzyme-kinetics-02",
-   "text": "Name a unit of measurement that is named after a person",
+   "text": "Name a unit that is named after a person",
    "difficulty": "easy",
    "family": "named-units",
    "note": "Spelled-out units named after people normally start with a small letter, as in newton, but their symbols start with a capital.",
@@ -279,7 +284,10 @@
      "answer": "Angstrom",
      "tier": "mid",
      "aliases": [
-      "angstroms"
+      "angstroms",
+      "Å",
+      "Ångström",
+      "Angstroem"
      ]
     },
     {
@@ -491,12 +499,13 @@
     },
     {
      "answer": "Scoville heat unit",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "scoville",
       "scoville unit",
       "SHU",
-      "scoville units"
+      "scoville units",
+      "Scoville scale"
      ]
     },
     {
@@ -614,7 +623,7 @@
     },
     {
      "answer": "Kunitz unit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kunitz units",
       "kunitz"
@@ -622,7 +631,7 @@
     },
     {
      "answer": "Anson unit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anson units",
       "anson"
@@ -630,7 +639,7 @@
     },
     {
      "answer": "Weiss unit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "weiss units",
       "weiss"
@@ -638,14 +647,14 @@
     },
     {
      "answer": "Barrer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "barrers"
      ]
     },
     {
      "answer": "Darcy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "darcys",
       "darcies"
@@ -653,14 +662,14 @@
     },
     {
      "answer": "Kayser",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kaysers"
      ]
     },
     {
      "answer": "Rayl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rayleigh",
       "lord rayleigh",
@@ -669,11 +678,11 @@
     },
     {
      "answer": "Eotvos",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sabin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sabine",
       "sabins"
@@ -681,21 +690,21 @@
     },
     {
      "answer": "Mache",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mache unit"
      ]
     },
     {
      "answer": "Erlang",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "erlangs"
      ]
     },
     {
      "answer": "Bodansky unit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bodansky units",
       "bodansky"
@@ -703,21 +712,21 @@
     },
     {
      "answer": "Biot",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "biots"
      ]
     },
     {
      "answer": "Franklin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "franklins"
      ]
     },
     {
      "answer": "Planck unit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "planck length",
       "planck mass",
@@ -728,16 +737,62 @@
     },
     {
      "answer": "Amagat",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "amagats"
+     ]
+    },
+    {
+     "answer": "Smoot",
+     "tier": "low",
+     "aliases": [
+      "Smoots",
+      "Oliver Smoot"
+     ]
+    },
+    {
+     "answer": "Brix",
+     "tier": "low",
+     "aliases": [
+      "Degree Brix",
+      "Degrees Brix"
+     ]
+    },
+    {
+     "answer": "Sverdrup",
+     "tier": "low",
+     "aliases": [
+      "Sverdrups"
+     ]
+    },
+    {
+     "answer": "Shannon",
+     "tier": "low",
+     "aliases": [
+      "Shannons",
+      "Claude Shannon"
+     ]
+    },
+    {
+     "answer": "Hartley",
+     "tier": "low",
+     "aliases": [
+      "Hartleys"
+     ]
+    },
+    {
+     "answer": "Wood unit",
+     "tier": "low",
+     "aliases": [
+      "Wood units",
+      "Wood"
      ]
     }
    ]
   },
   {
    "id": "enzyme-kinetics-03",
-   "text": "Name a word or name that completes the scientific term '___ energy'",
+   "text": "Name a word that goes before \"energy\" in science",
    "difficulty": "easy",
    "family": "word-energy",
    "note": "The 'free' in free energy has nothing to do with price: it means free to do work.",
@@ -854,7 +909,10 @@
       "bond dissociation enthalpy energy",
       "Bond energies",
       "bond dissociation energies",
-      "bond dissociation enthalpy energies"
+      "bond dissociation enthalpy energies",
+      "bonding",
+      "bonding energy",
+      "bonding energies"
      ]
     },
     {
@@ -969,7 +1027,7 @@
     },
     {
      "answer": "Dark",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Dark energy",
       "Dark energies"
@@ -1037,7 +1095,7 @@
     },
     {
      "answer": "Zero-point",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "ZPE",
       "ground state zero point",
@@ -1572,7 +1630,7 @@
     },
     {
      "answer": "Correlation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "electron correlation",
       "Correlation energy",
@@ -1583,7 +1641,7 @@
     },
     {
      "answer": "Exchange",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Exchange energy",
       "Exchange energies"
@@ -1591,7 +1649,7 @@
     },
     {
      "answer": "Delocalization",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "delocalisation",
       "Delocalization energy",
@@ -1602,7 +1660,7 @@
     },
     {
      "answer": "Cohesive",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cohesion",
       "Cohesive energy",
@@ -1613,7 +1671,7 @@
     },
     {
      "answer": "Adhesion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "adhesive",
       "Adhesion energy",
@@ -1624,7 +1682,7 @@
     },
     {
      "answer": "Crystal field",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "crystal field stabilization",
       "ligand field",
@@ -1638,7 +1696,7 @@
     },
     {
      "answer": "Triplet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "triplet state",
       "Triplet energy",
@@ -1649,7 +1707,7 @@
     },
     {
      "answer": "Pairing",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spin pairing",
       "Pairing energy",
@@ -1660,7 +1718,7 @@
     },
     {
      "answer": "Interfacial",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Interfacial energy",
       "Interfacial energies"
@@ -1668,7 +1726,7 @@
     },
     {
      "answer": "Vacuum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Vacuum energy",
       "Vacuum energies"
@@ -1676,7 +1734,7 @@
     },
     {
      "answer": "Apparent activation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "apparent",
       "Apparent activation energy",
@@ -1687,7 +1745,7 @@
     },
     {
      "answer": "Threshold",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Threshold energy",
       "Threshold energies"
@@ -1695,7 +1753,7 @@
     },
     {
      "answer": "Deformation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "distortion",
       "Deformation energy",
@@ -1706,7 +1764,7 @@
     },
     {
      "answer": "Self",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Self energy",
       "Self energies"
@@ -1714,7 +1772,7 @@
     },
     {
      "answer": "Primary",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Primary energy",
       "Primary energies"
@@ -1722,7 +1780,7 @@
     },
     {
      "answer": "Adsorption",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Adsorption energy",
       "Adsorption energies"
@@ -1730,7 +1788,7 @@
     },
     {
      "answer": "Singlet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "singlet state",
       "Singlet energy",
@@ -1738,20 +1796,68 @@
       "Singlet energies",
       "singlet state energies"
      ]
+    },
+    {
+     "answer": "Electron",
+     "tier": "low"
+    },
+    {
+     "answer": "Phonon",
+     "tier": "low",
+     "aliases": [
+      "Phonon energy",
+      "Phonon energies"
+     ]
+    },
+    {
+     "answer": "Exciton",
+     "tier": "low",
+     "aliases": [
+      "Exciton energy",
+      "Exciton energies"
+     ]
+    },
+    {
+     "answer": "Quantum",
+     "tier": "low",
+     "aliases": [
+      "Quantum energy",
+      "Quantum energies"
+     ]
+    },
+    {
+     "answer": "Molecular",
+     "tier": "low",
+     "aliases": [
+      "Molecular energy",
+      "Molecular energies"
+     ]
+    },
+    {
+     "answer": "Static",
+     "tier": "low",
+     "aliases": [
+      "Static energy",
+      "Static energies"
+     ]
+    },
+    {
+     "answer": "Negative",
+     "tier": "low",
+     "aliases": [
+      "Negative energy",
+      "Negative energies"
+     ]
     }
    ],
    "reject": [
     "energy",
-    "phonon",
-    "electron",
-    "exciton",
-    "bonding",
     "confirmation"
    ]
   },
   {
    "id": "enzyme-kinetics-04",
-   "text": "Name a word or name that completes the scientific term '___ constant'",
+   "text": "Name a word that goes before \"constant\" in science",
    "difficulty": "easy",
    "family": "word-constant",
    "note": "Since 2019 the kilogram, kelvin, mole and ampere have been defined by fixing the exact values of constants of nature.",
@@ -1796,7 +1902,16 @@
       "second order constants",
       "zero order constants",
       "zero-order rate constants",
-      "pseudo-first-order rate constants"
+      "pseudo-first-order rate constants",
+      "reaction",
+      "kinetic",
+      "rate law",
+      "reaction constant",
+      "kinetic constant",
+      "rate law constant",
+      "reaction constants",
+      "kinetic constants",
+      "rate law constants"
      ]
     },
     {
@@ -1843,7 +1958,7 @@
     },
     {
      "answer": "Dissociation",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "Kd",
       "Dissociation constant",
@@ -1970,7 +2085,8 @@
       "Acid dissociation constants",
       "acid constants",
       "acidity constants",
-      "acid ionization constants"
+      "acid ionization constants",
+      "Ka"
      ]
     },
     {
@@ -2107,7 +2223,7 @@
     },
     {
      "answer": "Cosmological",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Cosmological constant",
       "Cosmological constants"
@@ -2171,7 +2287,8 @@
       "Base dissociation constants",
       "base constants",
       "basicity constants",
-      "base ionization constants"
+      "base ionization constants",
+      "Kb"
      ]
     },
     {
@@ -2673,7 +2790,7 @@
     },
     {
      "answer": "Hamaker",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hamaker constant",
       "Hamaker constants"
@@ -2681,7 +2798,7 @@
     },
     {
      "answer": "Loschmidt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Loschmidt's",
       "Loschmidt constant",
@@ -2692,7 +2809,7 @@
     },
     {
      "answer": "Josephson",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Josephson constant",
       "Josephson constants"
@@ -2700,7 +2817,7 @@
     },
     {
      "answer": "von Klitzing",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "klitzing",
       "von Klitzing constant",
@@ -2711,7 +2828,7 @@
     },
     {
      "answer": "Debye",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Debye constant",
       "Debye constants"
@@ -2719,7 +2836,7 @@
     },
     {
      "answer": "Antoine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Antoine constant",
       "Antoine constants"
@@ -2727,7 +2844,7 @@
     },
     {
      "answer": "Selectivity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ion exchange",
       "Selectivity constant",
@@ -2738,7 +2855,7 @@
     },
     {
      "answer": "Exchange",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "exchange rate",
       "Exchange constant",
@@ -2749,7 +2866,7 @@
     },
     {
      "answer": "Photolysis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Photolysis constant",
       "Photolysis constants"
@@ -2757,7 +2874,7 @@
     },
     {
      "answer": "Cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "conductivity cell",
       "conductance cell",
@@ -2771,7 +2888,7 @@
     },
     {
      "answer": "Nernst",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nernst's",
       "Nernst constant",
@@ -2782,7 +2899,7 @@
     },
     {
      "answer": "Verdet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Verdet constant",
       "Verdet constants"
@@ -2790,7 +2907,7 @@
     },
     {
      "answer": "Quadrupolar coupling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "quadrupole coupling",
       "Quadrupolar coupling constant",
@@ -2798,20 +2915,38 @@
       "Quadrupolar coupling constants",
       "quadrupole coupling constants"
      ]
+    },
+    {
+     "answer": "Proportionality",
+     "tier": "mid",
+     "aliases": [
+      "Proportional",
+      "Proportionality constant",
+      "Proportional constant",
+      "Proportionality constants",
+      "Proportional constants"
+     ]
+    },
+    {
+     "answer": "Adsorption",
+     "tier": "low",
+     "aliases": [
+      "Adsorption constant",
+      "Adsorption constants"
+     ]
     }
    ],
    "reject": [
     "constant",
     "bubbles",
     "avidity",
-    "distributive",
-    "adsorption"
+    "distributive"
    ]
   },
   {
    "id": "enzyme-kinetics-05",
-   "text": "Name a word for how an enzyme is being inhibited, as in '___ inhibition' or '___ inhibitor'",
-   "difficulty": "easy",
+   "text": "Name a word that goes before \"inhibition\" or \"inhibitor\"",
+   "difficulty": "medium",
    "family": "inhibition-types",
    "note": "The IUBMB recommends saying 'mixed' and avoiding 'non-competitive', because people use that term for two different things.",
    "sources": [
@@ -2825,7 +2960,8 @@
      "aliases": [
       "Competitive inhibition",
       "Competitive inhibitor",
-      "Competitive inhibitors"
+      "Competitive inhibitors",
+      "Reversible competitive"
      ]
     },
     {
@@ -2941,24 +3077,21 @@
      ]
     },
     {
-     "answer": "Suicide",
-     "tier": "mid",
+     "answer": "Mechanism-based",
+     "tier": "low",
      "aliases": [
-      "mechanism-based",
       "suicidal",
       "kcat",
       "Suicide inhibition",
-      "mechanism-based inhibition",
       "suicidal inhibition",
       "kcat inhibition",
       "Suicide inhibitor",
-      "mechanism-based inhibitor",
       "suicidal inhibitor",
       "kcat inhibitor",
       "Suicide inhibitors",
-      "mechanism-based inhibitors",
       "suicidal inhibitors",
-      "kcat inhibitors"
+      "kcat inhibitors",
+      "Suicide"
      ]
     },
     {
@@ -3053,7 +3186,8 @@
      "aliases": [
       "Partial inhibition",
       "Partial inhibitor",
-      "Partial inhibitors"
+      "Partial inhibitors",
+      "Partial competitive"
      ]
     },
     {
@@ -3361,7 +3495,7 @@
     },
     {
      "answer": "Linear",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Linear inhibition",
       "Linear inhibitor",
@@ -3370,7 +3504,7 @@
     },
     {
      "answer": "Nonlinear",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Nonlinear inhibition",
       "Nonlinear inhibitor",
@@ -3379,7 +3513,7 @@
     },
     {
      "answer": "Dead-end",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dead-end inhibition",
       "Dead-end inhibitor",
@@ -3388,7 +3522,7 @@
     },
     {
      "answer": "Bivalent",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bitopic",
       "multivalent",
@@ -3405,7 +3539,7 @@
     },
     {
      "answer": "Cumulative",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cumulative feedback",
       "Cumulative inhibition",
@@ -3418,7 +3552,7 @@
     },
     {
      "answer": "Interfacial",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Interfacial inhibition",
       "Interfacial inhibitor",
@@ -3427,7 +3561,7 @@
     },
     {
      "answer": "Heavy metal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "metal",
       "Heavy metal inhibition",
@@ -3440,7 +3574,7 @@
     },
     {
      "answer": "Exosite",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Exosite inhibition",
       "Exosite inhibitor",
@@ -3449,7 +3583,7 @@
     },
     {
      "answer": "Homotropic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Homotropic inhibition",
       "Homotropic inhibitor",
@@ -3458,7 +3592,7 @@
     },
     {
      "answer": "Catalytic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Catalytic inhibition",
       "Catalytic inhibitor",
@@ -3467,11 +3601,410 @@
     },
     {
      "answer": "Heterotropic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Heterotropic inhibition",
       "Heterotropic inhibitor",
       "Heterotropic inhibitors"
+     ]
+    },
+    {
+     "answer": "Kinase",
+     "tier": "high",
+     "aliases": [
+      "Kinase inhibitor",
+      "Tyrosine kinase",
+      "Kinases"
+     ]
+    },
+    {
+     "answer": "Protease",
+     "tier": "mid",
+     "aliases": [
+      "Protease inhibitor",
+      "Proteases",
+      "HIV protease"
+     ]
+    },
+    {
+     "answer": "Enzyme",
+     "tier": "mid",
+     "aliases": [
+      "Enzyme inhibitor"
+     ]
+    },
+    {
+     "answer": "Proteasome",
+     "tier": "low",
+     "aliases": [
+      "Proteasome inhibitor"
+     ]
+    },
+    {
+     "answer": "PARP",
+     "tier": "low",
+     "aliases": [
+      "PARP inhibitor"
+     ]
+    },
+    {
+     "answer": "ACE",
+     "tier": "low",
+     "aliases": [
+      "ACE inhibitor",
+      "Angiotensin-converting enzyme"
+     ]
+    },
+    {
+     "answer": "COX",
+     "tier": "low",
+     "aliases": [
+      "Cyclooxygenase",
+      "COX inhibitor",
+      "COX-2"
+     ]
+    },
+    {
+     "answer": "Contact",
+     "tier": "low",
+     "aliases": [
+      "Contact inhibition"
+     ]
+    },
+    {
+     "answer": "Lateral",
+     "tier": "low",
+     "aliases": [
+      "Lateral inhibition"
+     ]
+    },
+    {
+     "answer": "HDAC",
+     "tier": "low",
+     "aliases": [
+      "Histone deacetylase"
+     ]
+    },
+    {
+     "answer": "Reuptake",
+     "tier": "low",
+     "aliases": [
+      "Selective serotonin reuptake",
+      "SSRI",
+      "Serotonin reuptake"
+     ]
+    },
+    {
+     "answer": "Checkpoint",
+     "tier": "low",
+     "aliases": [
+      "Checkpoint inhibitor",
+      "PD-1",
+      "Immune checkpoint"
+     ]
+    },
+    {
+     "answer": "Topoisomerase",
+     "tier": "low",
+     "aliases": [
+      "Topoisomerase inhibitor",
+      "Topo"
+     ]
+    },
+    {
+     "answer": "Aromatase",
+     "tier": "low",
+     "aliases": [
+      "Aromatase inhibitor"
+     ]
+    },
+    {
+     "answer": "Proton pump",
+     "tier": "off",
+     "aliases": [
+      "PPI",
+      "Proton pump inhibitor"
+     ]
+    },
+    {
+     "answer": "Beta-lactamase",
+     "tier": "low",
+     "aliases": [
+      "Beta lactamase",
+      "Lactamase"
+     ]
+    },
+    {
+     "answer": "Monoamine oxidase",
+     "tier": "low",
+     "aliases": [
+      "MAO",
+      "MAOI"
+     ]
+    },
+    {
+     "answer": "RNase",
+     "tier": "low",
+     "aliases": [
+      "Ribonuclease",
+      "RNase inhibition",
+      "Ribonuclease inhibition",
+      "RNase inhibitor",
+      "Ribonuclease inhibitor",
+      "RNase inhibitors",
+      "Ribonuclease inhibitors"
+     ]
+    },
+    {
+     "answer": "Growth",
+     "tier": "low",
+     "aliases": [
+      "Growth inhibition",
+      "Growth inhibitor",
+      "Growth inhibitors"
+     ]
+    },
+    {
+     "answer": "Protein synthesis",
+     "tier": "low",
+     "aliases": [
+      "Translation",
+      "Protein synthesis inhibition",
+      "Translation inhibition",
+      "Protein synthesis inhibitor",
+      "Translation inhibitor",
+      "Protein synthesis inhibitors",
+      "Translation inhibitors"
+     ]
+    },
+    {
+     "answer": "Transcription",
+     "tier": "low",
+     "aliases": [
+      "Transcription inhibition",
+      "Transcription inhibitor",
+      "Transcription inhibitors"
+     ]
+    },
+    {
+     "answer": "Cell wall synthesis",
+     "tier": "low",
+     "aliases": [
+      "Cell wall",
+      "Cell wall synthesis inhibition",
+      "Cell wall inhibition",
+      "Cell wall synthesis inhibitor",
+      "Cell wall inhibitor",
+      "Cell wall synthesis inhibitors",
+      "Cell wall inhibitors"
+     ]
+    },
+    {
+     "answer": "Acetylcholinesterase",
+     "tier": "low",
+     "aliases": [
+      "Cholinesterase",
+      "AChE",
+      "Acetylcholinesterase inhibition",
+      "Cholinesterase inhibition",
+      "AChE inhibition",
+      "Acetylcholinesterase inhibitor",
+      "Cholinesterase inhibitor",
+      "AChE inhibitor",
+      "Acetylcholinesterase inhibitors",
+      "Cholinesterase inhibitors",
+      "AChE inhibitors"
+     ]
+    },
+    {
+     "answer": "Integrase",
+     "tier": "low",
+     "aliases": [
+      "Integrase inhibition",
+      "Integrase inhibitor",
+      "Integrase inhibitors"
+     ]
+    },
+    {
+     "answer": "Neuraminidase",
+     "tier": "low",
+     "aliases": [
+      "Neuraminidase inhibition",
+      "Neuraminidase inhibitor",
+      "Neuraminidase inhibitors"
+     ]
+    },
+    {
+     "answer": "Reverse transcriptase",
+     "tier": "low",
+     "aliases": [
+      "Reverse transcriptase inhibition",
+      "Reverse transcriptase inhibitor",
+      "Reverse transcriptase inhibitors"
+     ]
+    },
+    {
+     "answer": "Polymerase",
+     "tier": "low",
+     "aliases": [
+      "DNA polymerase",
+      "Polymerase inhibition",
+      "DNA polymerase inhibition",
+      "Polymerase inhibitor",
+      "DNA polymerase inhibitor",
+      "Polymerase inhibitors",
+      "DNA polymerase inhibitors"
+     ]
+    },
+    {
+     "answer": "CDK",
+     "tier": "low",
+     "aliases": [
+      "Cyclin-dependent kinase",
+      "CDK inhibition",
+      "Cyclin-dependent kinase inhibition",
+      "CDK inhibitor",
+      "Cyclin-dependent kinase inhibitor",
+      "CDK inhibitors",
+      "Cyclin-dependent kinase inhibitors"
+     ]
+    },
+    {
+     "answer": "EGFR",
+     "tier": "low",
+     "aliases": [
+      "EGFR inhibition",
+      "EGFR inhibitor",
+      "EGFR inhibitors"
+     ]
+    },
+    {
+     "answer": "KRAS",
+     "tier": "low",
+     "aliases": [
+      "KRAS inhibition",
+      "KRAS inhibitor",
+      "KRAS inhibitors"
+     ]
+    },
+    {
+     "answer": "mTOR",
+     "tier": "low",
+     "aliases": [
+      "mTOR inhibition",
+      "mTOR inhibitor",
+      "mTOR inhibitors"
+     ]
+    },
+    {
+     "answer": "Protein-protein interaction",
+     "tier": "low",
+     "aliases": [
+      "Protein-protein interaction inhibition",
+      "Protein-protein interaction inhibitor",
+      "Protein-protein interaction inhibitors"
+     ]
+    },
+    {
+     "answer": "SGLT2",
+     "tier": "low",
+     "aliases": [
+      "SGLT2 inhibition",
+      "SGLT2 inhibitor",
+      "SGLT2 inhibitors"
+     ]
+    },
+    {
+     "answer": "PDE5",
+     "tier": "low",
+     "aliases": [
+      "Phosphodiesterase",
+      "PDE",
+      "PDE5 inhibition",
+      "Phosphodiesterase inhibition",
+      "PDE inhibition",
+      "PDE5 inhibitor",
+      "Phosphodiesterase inhibitor",
+      "PDE inhibitor",
+      "PDE5 inhibitors",
+      "Phosphodiesterase inhibitors",
+      "PDE inhibitors"
+     ]
+    },
+    {
+     "answer": "HMG-CoA reductase",
+     "tier": "low",
+     "aliases": [
+      "HMG-CoA reductase inhibition",
+      "HMG-CoA reductase inhibitor",
+      "HMG-CoA reductase inhibitors"
+     ]
+    },
+    {
+     "answer": "Calcineurin",
+     "tier": "low",
+     "aliases": [
+      "Calcineurin inhibition",
+      "Calcineurin inhibitor",
+      "Calcineurin inhibitors"
+     ]
+    },
+    {
+     "answer": "Xanthine oxidase",
+     "tier": "low",
+     "aliases": [
+      "Xanthine oxidase inhibition",
+      "Xanthine oxidase inhibitor",
+      "Xanthine oxidase inhibitors"
+     ]
+    },
+    {
+     "answer": "Trypsin",
+     "tier": "low",
+     "aliases": [
+      "Trypsin inhibition",
+      "Trypsin inhibitor",
+      "Trypsin inhibitors"
+     ]
+    },
+    {
+     "answer": "DHFR",
+     "tier": "low",
+     "aliases": [
+      "Dihydrofolate reductase",
+      "DHFR inhibition",
+      "Dihydrofolate reductase inhibition",
+      "DHFR inhibitor",
+      "Dihydrofolate reductase inhibitor",
+      "DHFR inhibitors",
+      "Dihydrofolate reductase inhibitors"
+     ]
+    },
+    {
+     "answer": "Corrosion",
+     "tier": "low",
+     "aliases": [
+      "Corrosion inhibition",
+      "Corrosion inhibitor",
+      "Corrosion inhibitors"
+     ]
+    },
+    {
+     "answer": "Glycolysis",
+     "tier": "low",
+     "aliases": [
+      "Glycolysis inhibition",
+      "Glycolysis inhibitor",
+      "Glycolysis inhibitors"
+     ]
+    },
+    {
+     "answer": "Small molecule",
+     "tier": "low",
+     "aliases": [
+      "Small molecule inhibition",
+      "Small molecule inhibitor",
+      "Small molecule inhibitors"
      ]
     }
    ],
@@ -3486,8 +4019,8 @@
   },
   {
    "id": "enzyme-kinetics-06",
-   "text": "Name a constant or measured value that biochemists report for enzyme kinetics, inhibition or binding",
-   "difficulty": "easy",
+   "text": "Name a number that people report for how well an enzyme works or a drug binds",
+   "difficulty": "medium",
    "family": "kinetic-parameters",
    "note": "For a competitive inhibitor the IC50 shifts with the substrate concentration in your assay; the Ki does not.",
    "sources": [
@@ -3503,7 +4036,9 @@
       "michaelis menten constant",
       "KM app",
       "apparent Km",
-      "Km apparent"
+      "Km apparent",
+      "Km value",
+      "Michaelis-Menten constant"
      ]
     },
     {
@@ -3524,7 +4059,8 @@
       "dissociation constant",
       "equilibrium dissociation constant",
       "binding affinity",
-      "affinity"
+      "affinity",
+      "Kd value"
      ]
     },
     {
@@ -3532,7 +4068,8 @@
      "tier": "well",
      "aliases": [
       "half maximal inhibitory concentration",
-      "inhibitory concentration 50"
+      "inhibitory concentration 50",
+      "IC50 value"
      ]
     },
     {
@@ -3544,7 +4081,8 @@
       "catalytic rate constant",
       "turnover",
       "catalytic rate",
-      "turnover rate"
+      "turnover rate",
+      "kcat value"
      ]
     },
     {
@@ -3557,7 +4095,8 @@
       "Kic",
       "Kiu",
       "apparent Ki",
-      "Kiapp"
+      "Kiapp",
+      "Ki value"
      ]
     },
     {
@@ -3586,7 +4125,8 @@
       "nH",
       "hill slope",
       "hill number",
-      "n"
+      "n",
+      "Hill"
      ]
     },
     {
@@ -3596,7 +4136,8 @@
       "association constant",
       "binding constant",
       "equilibrium association constant",
-      "affinity constant"
+      "affinity constant",
+      "Ka value"
      ]
     },
     {
@@ -3665,7 +4206,8 @@
       "units",
       "U",
       "katal",
-      "kat"
+      "kat",
+      "Specific"
      ]
     },
     {
@@ -3715,7 +4257,7 @@
     },
     {
      "answer": "Residence time",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "drug-target residence time",
       "target residence time",
@@ -3841,7 +4383,8 @@
       "percent activity",
       "residual activity",
       "degree of inhibition",
-      "fractional inhibition"
+      "fractional inhibition",
+      "Inhibition"
      ]
     },
     {
@@ -3893,7 +4436,7 @@
     },
     {
      "answer": "Rate enhancement",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rate acceleration",
       "kcat/kuncat",
@@ -3902,18 +4445,18 @@
     },
     {
      "answer": "Catalytic proficiency",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "proficiency"
      ]
     },
     {
      "answer": "Partition ratio",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Heat capacity change",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ΔCp",
       "delta Cp"
@@ -3921,28 +4464,28 @@
     },
     {
      "answer": "Ligand efficiency",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LE"
      ]
     },
     {
      "answer": "Q10",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "temperature coefficient"
      ]
     },
     {
      "answer": "Commitment to catalysis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "commitment factor"
      ]
     },
     {
      "answer": "Selectivity index",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "selectivity ratio",
       "selectivity",
@@ -3951,7 +4494,7 @@
     },
     {
      "answer": "Burst amplitude",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "burst",
       "active site concentration",
@@ -3960,18 +4503,18 @@
     },
     {
      "answer": "AC50",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lag time",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lag"
      ]
     },
     {
      "answer": "Z factor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Z'",
       "z prime"
@@ -3979,22 +4522,43 @@
     },
     {
      "answer": "pA2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Kb",
       "antagonist dissociation constant",
       "pKb"
      ]
+    },
+    {
+     "answer": "IC90",
+     "tier": "low",
+     "aliases": [
+      "IC80",
+      "IC95"
+     ]
+    },
+    {
+     "answer": "GI50",
+     "tier": "low"
+    },
+    {
+     "answer": "ED50",
+     "tier": "low",
+     "aliases": [
+      "Effective dose",
+      "Median effective dose"
+     ]
     }
    ],
    "reject": [
     "p value",
-    "inefficiency"
+    "inefficiency",
+    "LD50"
    ]
   },
   {
    "id": "enzyme-kinetics-07",
-   "text": "Name something you could change in an enzyme assay to make the measured reaction run faster or slower",
+   "text": "Name something you could change to make an enzyme reaction go faster or slower",
    "difficulty": "easy",
    "family": "assay-conditions",
    "note": "Rule of thumb: warming by 10 °C about doubles the rate of many enzymes, until they start to unfold.",
@@ -4018,7 +4582,10 @@
       "put it on ice",
       "cool it",
       "cool it down",
-      "warm it up"
+      "warm it up",
+      "Cold",
+      "Freeze",
+      "Warming"
      ]
     },
     {
@@ -4032,7 +4599,9 @@
       "proton concentration",
       "pH level",
       "add acid",
-      "add base"
+      "add base",
+      "Lemon juice",
+      "Vinegar"
      ]
     },
     {
@@ -4047,7 +4616,9 @@
       "concentration of substrate",
       "add more substrate",
       "amount of the substrate",
-      "concentration of the substrate"
+      "concentration of the substrate",
+      "Add substrate",
+      "Substrate level"
      ]
     },
     {
@@ -4063,7 +4634,9 @@
       "add more enzyme",
       "concentration of the enzyme",
       "catalyst concentration",
-      "amount of catalyst"
+      "amount of catalyst",
+      "Add enzyme",
+      "Catalyst"
      ]
     },
     {
@@ -4109,7 +4682,8 @@
       "sodium",
       "potassium chloride",
       "NaCl concentration",
-      "salt type"
+      "salt type",
+      "Ions"
      ]
     },
     {
@@ -4376,7 +4950,7 @@
     },
     {
      "answer": "Pressure",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hydrostatic pressure",
       "high pressure"
@@ -4396,7 +4970,7 @@
     },
     {
      "answer": "Light",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "photoactivation",
       "illumination"
@@ -4404,7 +4978,7 @@
     },
     {
      "answer": "Immobilization",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "immobilize the enzyme",
       "immobilized enzyme",
@@ -4414,7 +4988,7 @@
     },
     {
      "answer": "Surface area",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "particle size",
       "substrate particle size"
@@ -4422,7 +4996,7 @@
     },
     {
      "answer": "Electric field",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "voltage",
       "applied voltage"
@@ -4430,7 +5004,7 @@
     },
     {
      "answer": "Enzyme purity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "purity",
       "contaminating protease"
@@ -4438,7 +5012,7 @@
     },
     {
      "answer": "Fusion tag",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "his tag",
       "affinity tag",
@@ -4447,9 +5021,17 @@
     },
     {
      "answer": "Ultrasound",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sonication"
+     ]
+    },
+    {
+     "answer": "Stabilizer",
+     "tier": "low",
+     "aliases": [
+      "Stabilizing agent",
+      "Chaperone"
      ]
     }
    ],
@@ -4462,8 +5044,8 @@
   },
   {
    "id": "enzyme-kinetics-08",
-   "text": "Name a quantity or constant in thermodynamics whose usual symbol is a single letter",
-   "difficulty": "easy",
+   "text": "Name something in thermodynamics that has a one-letter symbol",
+   "difficulty": "medium",
    "family": "thermo-quantities",
    "note": "Rudolf Clausius coined the word entropy in 1865, choosing it to sound like energy.",
    "sources": [
@@ -4587,7 +5169,8 @@
       "moles",
       "number of moles",
       "mole number",
-      "mol"
+      "mol",
+      "Mole"
      ]
     },
     {
@@ -4610,7 +5193,7 @@
     },
     {
      "answer": "Boltzmann constant",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "boltzmann's constant",
       "boltzmann",
@@ -4765,11 +5348,11 @@
     },
     {
      "answer": "Compressibility factor",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Coefficient of thermal expansion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thermal expansion coefficient",
       "alpha",
@@ -4780,7 +5363,7 @@
     },
     {
      "answer": "Osmotic pressure",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pi",
       "Π"
@@ -4788,7 +5371,7 @@
     },
     {
      "answer": "Extent of reaction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ξ",
       "xi",
@@ -4798,11 +5381,11 @@
     },
     {
      "answer": "Reaction quotient",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thermodynamic beta",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "β",
       "beta",
@@ -4812,11 +5395,11 @@
     },
     {
      "answer": "Degeneracy",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Heat capacity ratio",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "adiabatic index",
       "ratio of specific heats"
@@ -4824,7 +5407,7 @@
     },
     {
      "answer": "Efficiency",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "eta",
       "carnot efficiency",
@@ -4834,30 +5417,54 @@
     },
     {
      "answer": "Thermal conductivity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lambda"
      ]
     },
     {
      "answer": "Charge number",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "charge",
       "ion charge"
+     ]
+    },
+    {
+     "answer": "Molality",
+     "tier": "low"
+    },
+    {
+     "answer": "Kelvin",
+     "tier": "mid",
+     "aliases": [
+      "Kelvins"
+     ]
+    },
+    {
+     "answer": "Joule",
+     "tier": "mid",
+     "aliases": [
+      "Joules"
+     ]
+    },
+    {
+     "answer": "Watt",
+     "tier": "low",
+     "aliases": [
+      "Watts"
      ]
     }
    ],
    "reject": [
     "polarity",
-    "molality",
     "regeneracy",
     "electronegativity"
    ]
   },
   {
    "id": "enzyme-kinetics-09",
-   "text": "Name a trick or strategy that enzymes use to speed up a chemical reaction",
+   "text": "Name a trick that enzymes use to speed up a reaction",
    "difficulty": "medium",
    "family": "catalysis-strategies",
    "note": "In the 1940s Linus Pauling argued that enzymes grip the transition state more tightly than the substrate.",
@@ -4889,7 +5496,11 @@
       "bind the transition state",
       "binding the transition state",
       "reducing activation energy",
-      "stabilizes transition state"
+      "stabilizes transition state",
+      "Stabilizing transition state",
+      "Transition state",
+      "Lowering activation barrier",
+      "Lowering energy barrier"
      ]
     },
     {
@@ -4930,7 +5541,7 @@
     },
     {
      "answer": "Proximity and orientation",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "proximity",
       "orientation",
@@ -4965,7 +5576,10 @@
       "entropy of proximity",
       "template",
       "correct orientation",
-      "aligning substrates"
+      "aligning substrates",
+      "Bringing substrates close",
+      "Hold substrates in position",
+      "Holding substrates in position"
      ]
     },
     {
@@ -5012,7 +5626,8 @@
       "straining bonds",
       "conformational strain",
       "geometric strain",
-      "rack mechanism"
+      "rack mechanism",
+      "Strain substrate"
      ]
     },
     {
@@ -5175,7 +5790,7 @@
     },
     {
      "answer": "Quantum tunneling",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "tunneling",
       "proton tunneling",
@@ -5321,7 +5936,7 @@
     },
     {
      "answer": "Low-barrier hydrogen bond",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LBHB",
       "strong hydrogen bond",
@@ -5330,7 +5945,7 @@
     },
     {
      "answer": "Near-attack conformation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "near attack conformer",
       "NAC",
@@ -5339,7 +5954,7 @@
     },
     {
      "answer": "Electrostatic steering",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "electrostatic guidance",
       "substrate steering",
@@ -5349,7 +5964,7 @@
     },
     {
      "answer": "Substrate-assisted",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anchimeric assistance",
       "neighboring group participation",
@@ -5360,7 +5975,7 @@
     },
     {
      "answer": "Proton shuttle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "proton relay",
       "proton wire",
@@ -5371,7 +5986,7 @@
     },
     {
      "answer": "Radical",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "radicals",
       "free radical",
@@ -5381,16 +5996,27 @@
       "free radical catalysis",
       "radical chemistry catalysis"
      ]
+    },
+    {
+     "answer": "Active site environment",
+     "tier": "low",
+     "aliases": [
+      "Active site",
+      "Binding pocket",
+      "Pocket"
+     ]
     }
    ],
    "reject": [
-    "depolarization"
+    "depolarization",
+    "Lock and key",
+    "Specificity"
    ]
   },
   {
    "id": "enzyme-kinetics-10",
-   "text": "Name a law, equation, model or effect named after a person that is used in kinetics, thermodynamics or binding",
-   "difficulty": "medium",
+   "text": "Name a law or equation in chemistry that is named after a person",
+   "difficulty": "easy",
    "family": "kinetics-eponyms",
    "note": "In their famous 1913 paper, Michaelis and Menten studied invertase, the enzyme that splits table sugar.",
    "sources": [
@@ -5407,7 +6033,9 @@
       "michaelis menten",
       "michaelis-menten kinetics",
       "michaelis",
-      "menten"
+      "menten",
+      "Michaelis-Menten",
+      "MM equation"
      ]
     },
     {
@@ -5423,12 +6051,14 @@
      "tier": "well",
      "aliases": [
       "le chatelier",
-      "le chatelier principle"
+      "le chatelier principle",
+      "Le Châtelier's principle",
+      "Le Châtelier"
      ]
     },
     {
      "answer": "Gibbs free energy equation",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "gibbs",
       "gibbs equation",
@@ -5438,7 +6068,7 @@
     },
     {
      "answer": "Henderson-Hasselbalch equation",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "henderson-hasselbalch",
       "henderson",
@@ -5665,7 +6295,7 @@
     },
     {
      "answer": "Beer-Lambert law",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "beer-lambert",
       "beer's law",
@@ -6006,7 +6636,7 @@
     },
     {
      "answer": "Swain-Schaad relationship",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "swain-schaad",
       "swain-schaad exponent"
@@ -6014,14 +6644,14 @@
     },
     {
      "answer": "Swain-Lupton equation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "swain-lupton"
      ]
     },
     {
      "answer": "Kramers theory",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kramers",
       "kramers equation"
@@ -6029,21 +6659,21 @@
     },
     {
      "answer": "Gaddum equation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gaddum"
      ]
     },
     {
      "answer": "Klotz equation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "klotz"
      ]
     },
     {
      "answer": "Goldbeter-Koshland function",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "goldbeter-koshland",
       "goldbeter-koshland kinetics",
@@ -6053,7 +6683,7 @@
     },
     {
      "answer": "Ostwald's dilution law",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ostwald",
       "ostwald dilution law",
@@ -6062,14 +6692,14 @@
     },
     {
      "answer": "Taft equation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "taft"
      ]
     },
     {
      "answer": "Monod equation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "monod kinetics",
       "monod growth equation"
@@ -6077,7 +6707,7 @@
     },
     {
      "answer": "Chou-Talalay method",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chou-talalay",
       "combination index equation"
@@ -6085,7 +6715,7 @@
     },
     {
      "answer": "Onsager reciprocal relations",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "onsager",
       "onsager relations"
@@ -6093,7 +6723,7 @@
     },
     {
      "answer": "Guldberg-Waage law",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "guldberg and waage",
       "guldberg",
@@ -6103,7 +6733,7 @@
     },
     {
      "answer": "Wyman linkage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "wyman",
       "wyman linkage equation",
@@ -6112,7 +6742,7 @@
     },
     {
      "answer": "RRKM theory",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RRKM",
       "rice-ramsperger-kassel-marcus"
@@ -6120,21 +6750,21 @@
     },
     {
      "answer": "Lumry-Eyring model",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lumry-eyring"
      ]
     },
     {
      "answer": "Yukawa-Tsuno equation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yukawa-tsuno"
      ]
     },
     {
      "answer": "Pauling model",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pauling",
       "pauling equation"
@@ -6142,14 +6772,309 @@
     },
     {
      "answer": "Haldane effect",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Schrödinger equation",
+     "tier": "high",
+     "aliases": [
+      "Schrodinger equation",
+      "Schrodinger",
+      "Schrödinger",
+      "Schrodinger's equation"
+     ]
+    },
+    {
+     "answer": "Pauli exclusion principle",
+     "tier": "mid",
+     "aliases": [
+      "Pauli",
+      "Pauli principle",
+      "Exclusion principle"
+     ]
+    },
+    {
+     "answer": "Hund's rule",
+     "tier": "off",
+     "aliases": [
+      "Hund",
+      "Hunds rule",
+      "Hund rule",
+      "Hund's rules"
+     ]
+    },
+    {
+     "answer": "Heisenberg uncertainty principle",
+     "tier": "mid",
+     "aliases": [
+      "Heisenberg",
+      "Uncertainty principle"
+     ]
+    },
+    {
+     "answer": "Born-Oppenheimer approximation",
+     "tier": "low",
+     "aliases": [
+      "Born Oppenheimer",
+      "Born-Oppenheimer"
+     ]
+    },
+    {
+     "answer": "Bragg's law",
+     "tier": "low",
+     "aliases": [
+      "Bragg",
+      "Bragg equation"
+     ]
+    },
+    {
+     "answer": "Brønsted-Lowry theory",
+     "tier": "mid",
+     "aliases": [
+      "Bronsted-Lowry",
+      "Brønsted-Lowry acid",
+      "Bronsted Lowry",
+      "Lowry"
+     ]
+    },
+    {
+     "answer": "Faraday's laws of electrolysis",
+     "tier": "low",
+     "aliases": [
+      "Faraday",
+      "Faraday's law",
+      "Faraday law"
+     ]
+    },
+    {
+     "answer": "Ohm's law",
+     "tier": "low",
+     "aliases": [
+      "Ohm",
+      "Ohms law"
+     ]
+    },
+    {
+     "answer": "Tafel equation",
+     "tier": "low",
+     "aliases": [
+      "Tafel"
+     ]
+    },
+    {
+     "answer": "Butler-Volmer equation",
+     "tier": "low",
+     "aliases": [
+      "Butler-Volmer"
+     ]
+    },
+    {
+     "answer": "Hückel's rule",
+     "tier": "mid",
+     "aliases": [
+      "Huckel's rule",
+      "Huckel rule",
+      "Hückel rule",
+      "4n+2 rule"
+     ]
+    },
+    {
+     "answer": "Markovnikov's rule",
+     "tier": "mid",
+     "aliases": [
+      "Markovnikov",
+      "Markownikoff",
+      "Markovnikov rule"
+     ]
+    },
+    {
+     "answer": "Zaitsev's rule",
+     "tier": "low",
+     "aliases": [
+      "Zaitsev",
+      "Saytzeff",
+      "Zaitsev rule",
+      "Saytzeff rule"
+     ]
+    },
+    {
+     "answer": "Woodward-Hoffmann rules",
+     "tier": "low",
+     "aliases": [
+      "Woodward-Hoffmann",
+      "Woodward Hoffmann"
+     ]
+    },
+    {
+     "answer": "Lewis theory",
+     "tier": "low",
+     "aliases": [
+      "Lewis structure",
+      "Lewis acid-base theory",
+      "Lewis acid",
+      "Lewis base",
+      "Lewis"
+     ]
+    },
+    {
+     "answer": "Karplus equation",
+     "tier": "low",
+     "aliases": [
+      "Karplus"
+     ]
+    },
+    {
+     "answer": "Bredt's rule",
+     "tier": "low",
+     "aliases": [
+      "Bredt",
+      "Bredt rule"
+     ]
+    },
+    {
+     "answer": "Lipinski's rule of five",
+     "tier": "low",
+     "aliases": [
+      "Lipinski",
+      "Lipinski rule",
+      "Rule of five",
+      "Lipinski's rules"
+     ]
+    },
+    {
+     "answer": "Larmor equation",
+     "tier": "low",
+     "aliases": [
+      "Larmor"
+     ]
+    },
+    {
+     "answer": "De Broglie equation",
+     "tier": "low",
+     "aliases": [
+      "De Broglie",
+      "De Broglie relation",
+      "De Broglie wavelength"
+     ]
+    },
+    {
+     "answer": "Rydberg equation",
+     "tier": "low",
+     "aliases": [
+      "Rydberg",
+      "Rydberg formula"
+     ]
+    },
+    {
+     "answer": "Van Deemter equation",
+     "tier": "low",
+     "aliases": [
+      "Van Deemter"
+     ]
+    },
+    {
+     "answer": "Mendeleev's periodic law",
+     "tier": "low",
+     "aliases": [
+      "Mendeleev",
+      "Periodic law"
+     ]
+    },
+    {
+     "answer": "Proust's law",
+     "tier": "low",
+     "aliases": [
+      "Proust",
+      "Law of definite proportions"
+     ]
+    },
+    {
+     "answer": "Lavoisier's law",
+     "tier": "low",
+     "aliases": [
+      "Lavoisier",
+      "Conservation of mass",
+      "Law of conservation of mass"
+     ]
+    },
+    {
+     "answer": "Jahn-Teller theorem",
+     "tier": "low",
+     "aliases": [
+      "Jahn-Teller",
+      "Jahn-Teller effect"
+     ]
+    },
+    {
+     "answer": "Cahn-Ingold-Prelog rules",
+     "tier": "low",
+     "aliases": [
+      "Cahn-Ingold-Prelog",
+      "CIP rules",
+      "CIP"
+     ]
+    },
+    {
+     "answer": "Hofmann's rule",
+     "tier": "low",
+     "aliases": [
+      "Hofmann",
+      "Hofmann rule",
+      "Hoffman rule"
+     ]
+    },
+    {
+     "answer": "Förster equation",
+     "tier": "low",
+     "aliases": [
+      "Förster",
+      "Forster"
+     ]
+    },
+    {
+     "answer": "Cram's rule",
+     "tier": "low",
+     "aliases": [
+      "Cram",
+      "Cram rule"
+     ]
+    },
+    {
+     "answer": "Slater's rules",
+     "tier": "low",
+     "aliases": [
+      "Slater"
+     ]
+    },
+    {
+     "answer": "Fajans' rules",
+     "tier": "low",
+     "aliases": [
+      "Fajans",
+      "Fajans's rules"
+     ]
+    },
+    {
+     "answer": "Felkin-Anh model",
+     "tier": "low",
+     "aliases": [
+      "Felkin-Anh",
+      "Felkin"
+     ]
+    },
+    {
+     "answer": "Hooke's law",
+     "tier": "low",
+     "aliases": [
+      "Hooke"
+     ]
     }
    ]
   },
   {
    "id": "enzyme-kinetics-11",
-   "text": "Name a word that completes the scientific term '___ state', as used for matter, molecules or enzymes",
-   "difficulty": "medium",
+   "text": "Name a word that goes before \"state\" in science",
+   "difficulty": "easy",
    "family": "word-state",
    "note": "A transition state lasts about as long as a single bond vibration, under a trillionth of a second.",
    "sources": [
@@ -6198,7 +7123,7 @@
     },
     {
      "answer": "Liquid",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "Liquid state",
       "Liquid states",
@@ -6388,7 +7313,7 @@
     },
     {
      "answer": "Relaxed",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "R",
       "Relaxed state",
@@ -7165,7 +8090,7 @@
     },
     {
      "answer": "Rigor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rigor state",
       "Rigor states"
@@ -7173,7 +8098,7 @@
     },
     {
      "answer": "DFG-in",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DFG-in state",
       "DFG-in states"
@@ -7181,7 +8106,7 @@
     },
     {
      "answer": "Charge-transfer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TICT",
       "CT",
@@ -7195,7 +8120,7 @@
     },
     {
      "answer": "Eigen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "eigenstate",
       "energy eigen",
@@ -7208,7 +8133,7 @@
     },
     {
      "answer": "Superfluid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Superfluid state",
       "Superfluid states"
@@ -7216,7 +8141,7 @@
     },
     {
      "answer": "Entangled",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Entangled state",
       "Entangled states"
@@ -7224,7 +8149,7 @@
     },
     {
      "answer": "Dormant",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "quiescent",
       "latent",
@@ -7241,7 +8166,7 @@
     },
     {
      "answer": "Rydberg",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rydberg state",
       "Rydberg states"
@@ -7249,7 +8174,7 @@
     },
     {
      "answer": "Microscopic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "micro",
       "Microscopic state",
@@ -7260,7 +8185,7 @@
     },
     {
      "answer": "Virtual",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Virtual state",
       "Virtual states"
@@ -7268,7 +8193,7 @@
     },
     {
      "answer": "Prefusion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Prefusion state",
       "Prefusion states"
@@ -7276,7 +8201,7 @@
     },
     {
      "answer": "Desensitized",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "desensitised",
       "Desensitized state",
@@ -7287,7 +8212,7 @@
     },
     {
      "answer": "Liquid crystal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "liquid crystalline",
       "mesomorphic",
@@ -7301,7 +8226,7 @@
     },
     {
      "answer": "Pluripotent",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pluripotent state",
       "Pluripotent states"
@@ -7309,7 +8234,7 @@
     },
     {
      "answer": "DFG-out",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DFG-out state",
       "DFG-out states"
@@ -7317,7 +8242,7 @@
     },
     {
      "answer": "Postfusion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Postfusion state",
       "Postfusion states"
@@ -7325,10 +8250,72 @@
     },
     {
      "answer": "Mixed-valence",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mixed-valence state",
       "Mixed-valence states"
+     ]
+    },
+    {
+     "answer": "Quasi-steady",
+     "tier": "low",
+     "aliases": [
+      "Quasi steady",
+      "Quasi-stationary"
+     ]
+    },
+    {
+     "answer": "Reference",
+     "tier": "low",
+     "aliases": [
+      "Reference state"
+     ]
+    },
+    {
+     "answer": "Vacuum",
+     "tier": "low",
+     "aliases": [
+      "Vacuum state"
+     ]
+    },
+    {
+     "answer": "Mental",
+     "tier": "low",
+     "aliases": [
+      "Mental state",
+      "Mental states"
+     ]
+    },
+    {
+     "answer": "Frozen",
+     "tier": "low",
+     "aliases": [
+      "Frozen state",
+      "Frozen states"
+     ]
+    },
+    {
+     "answer": "Normal",
+     "tier": "low",
+     "aliases": [
+      "Normal state",
+      "Normal states"
+     ]
+    },
+    {
+     "answer": "Fluid",
+     "tier": "low",
+     "aliases": [
+      "Fluid state",
+      "Fluid states"
+     ]
+    },
+    {
+     "answer": "Neutral",
+     "tier": "low",
+     "aliases": [
+      "Neutral state",
+      "Neutral states"
      ]
     }
    ],
@@ -9677,8 +10664,8 @@
   },
   {
    "id": "enzyme-kinetics-14",
-   "text": "Name a unit of energy, heat or work",
-   "difficulty": "medium",
+   "text": "Name a unit of energy",
+   "difficulty": "easy",
    "family": "energy-units",
    "note": "The Calorie on a food label is really a kilocalorie, a thousand times the calorie of a chemistry class.",
    "sources": [
@@ -9721,7 +10708,8 @@
       "kilocalories",
       "food calorie",
       "large calorie",
-      "dietary calorie"
+      "dietary calorie",
+      "Big calorie"
      ]
     },
     {
@@ -9801,7 +10789,7 @@
     },
     {
      "answer": "Ton of TNT",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "tonne of TNT",
       "tons of TNT",
@@ -9824,7 +10812,8 @@
       "hartrees",
       "atomic unit of energy",
       "atomic unit",
-      "atomic units"
+      "atomic units",
+      "Ha"
      ]
     },
     {
@@ -9866,7 +10855,12 @@
      "aliases": [
       "L atm",
       "litre atmosphere",
-      "liter-atm"
+      "liter-atm",
+      "Liter atmosphere",
+      "Atm liter",
+      "Litre-atmosphere",
+      "Pascal liter",
+      "L·atm"
      ]
     },
     {
@@ -10011,7 +11005,7 @@
     },
     {
      "answer": "Horsepower-hour",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hp-hour",
       "hp h",
@@ -10020,7 +11014,7 @@
     },
     {
      "answer": "Dyne-centimeter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dyne cm",
       "dyn cm",
@@ -10029,14 +11023,14 @@
     },
     {
      "answer": "Foe",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bethe"
      ]
     },
     {
      "answer": "Gasoline gallon equivalent",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GGE",
       "gallon of gasoline equivalent",
@@ -10045,7 +11039,7 @@
     },
     {
      "answer": "Ton-hour",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ton-hour of refrigeration",
       "ton of refrigeration hour"
@@ -10053,18 +11047,24 @@
     },
     {
      "answer": "Coulomb-volt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "volt-coulomb"
      ]
     },
     {
      "answer": "Inch-pound",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "in-lb"
      ]
     }
+   ],
+   "reject": [
+    "Watt",
+    "Kilowatt",
+    "Horsepower",
+    "Hertz"
    ]
   },
   {
@@ -12859,7 +13859,7 @@
   },
   {
    "id": "enzyme-kinetics-20",
-   "text": "Name a signal, instrument or method you could use to follow the progress of an enzyme reaction",
+   "text": "Name a way to watch an enzyme reaction happen",
    "difficulty": "medium",
    "family": "assay-readouts",
    "note": "Classic dehydrogenase assays watch NADH, which absorbs light at 340 nm while NAD+ does not.",
@@ -12907,7 +13907,8 @@
       "photometer assay",
       "A280 assay",
       "cuvette assay",
-      "absorbance spectroscopy assay"
+      "absorbance spectroscopy assay",
+      "Spec"
      ]
     },
     {
@@ -12945,7 +13946,7 @@
     },
     {
      "answer": "Color change",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "colorimetry",
       "colorimetric",
@@ -12969,7 +13970,14 @@
       "dye assay",
       "staining assay",
       "colored product assay",
-      "precipitate assay"
+      "precipitate assay",
+      "Visual",
+      "Indicator",
+      "By eye",
+      "Eyes",
+      "Your eyes",
+      "Look at it",
+      "Naked eye"
      ]
     },
     {
@@ -13068,7 +14076,8 @@
       "NADPH assay",
       "340 nm assay",
       "NADH consumption assay",
-      "NADPH absorbance assay"
+      "NADPH absorbance assay",
+      "Absorbance at 340"
      ]
     },
     {
@@ -13194,7 +14203,6 @@
       "coupling enzyme",
       "enzyme-coupled",
       "coupled enzyme",
-      "Coupled enzyme assay assay",
       "coupled assay",
       "coupled reaction assay",
       "coupling enzyme assay",
@@ -13314,7 +14322,9 @@
       "Stopped-flow assay",
       "quench flow assay",
       "quenched flow assay",
-      "rapid quench assay"
+      "rapid quench assay",
+      "Stopped flow spectroscopy",
+      "Stopped flow"
      ]
     },
     {
@@ -13365,8 +14375,7 @@
      "aliases": [
       "SPA",
       "scintillation proximity assay",
-      "SPA assay",
-      "scintillation proximity assay assay"
+      "SPA assay"
      ]
     },
     {
@@ -13389,7 +14398,9 @@
       "turbidimetric assay",
       "halo assay",
       "DLS",
-      "DLS assay"
+      "DLS assay",
+      "Precipitation",
+      "Cloudiness"
      ]
     },
     {
@@ -13446,9 +14457,7 @@
      "aliases": [
       "amperometry",
       "electrode",
-      "glucose meter",
       "current",
-      "glucometer",
       "voltammetry",
       "electrochemical",
       "cyclic voltammetry",
@@ -13456,9 +14465,7 @@
       "Electrochemistry assay",
       "amperometry assay",
       "electrode assay",
-      "glucose meter assay",
       "current assay",
-      "glucometer assay",
       "voltammetry assay",
       "electrochemical assay",
       "cyclic voltammetry assay",
@@ -13493,37 +14500,31 @@
       "malachite green assay",
       "phosphate release assay",
       "inorganic phosphate assay",
-      "molybdate assay",
-      "phosphate assay assay"
+      "molybdate assay"
      ]
     },
     {
      "answer": "Gas evolution",
      "tier": "low",
      "aliases": [
-      "bubbles",
       "manometry",
-      "foam",
       "CO2 release",
       "warburg manometer",
-      "bubbling",
       "gas volume",
-      "foam height",
       "Gas evolution assay",
-      "bubbles assay",
       "manometry assay",
-      "foam assay",
       "CO2 release assay",
       "warburg manometer assay",
-      "bubbling assay",
       "gas volume assay",
-      "foam height assay",
       "gas production",
       "gas",
       "gas release",
       "gas production assay",
       "gas assay",
-      "gas release assay"
+      "gas release assay",
+      "Warburg",
+      "Warburg apparatus",
+      "Gas manometry"
      ]
     },
     {
@@ -13595,7 +14596,8 @@
       "single-molecule fluorescence assay",
       "single molecule assay",
       "TIRF assay",
-      "smFRET assay"
+      "smFRET assay",
+      "Microscope"
      ]
     },
     {
@@ -13641,7 +14643,8 @@
       "clock",
       "Stopwatch assay",
       "timer assay",
-      "clock assay"
+      "clock assay",
+      "Watching the clock"
      ]
     },
     {
@@ -13754,7 +14757,6 @@
       "dinitrosalicylic acid",
       "benedict's reagent",
       "benedict's test",
-      "Reducing sugar assay assay",
       "DNS assay",
       "dinitrosalicylic acid assay",
       "benedict's reagent assay",
@@ -13763,7 +14765,7 @@
     },
     {
      "answer": "Polarimetry",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "optical rotation",
       "polarimeter",
@@ -13774,7 +14776,7 @@
     },
     {
      "answer": "Zymography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "zymogram",
       "in-gel activity",
@@ -13787,7 +14789,7 @@
     },
     {
      "answer": "Conductivity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "conductance",
       "conductometry",
@@ -13800,14 +14802,14 @@
     },
     {
      "answer": "Optical tweezers",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Optical tweezers assay"
      ]
     },
     {
      "answer": "Hyperpolarized NMR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hyperpolarized 13C",
       "MRI",
@@ -13820,7 +14822,7 @@
     },
     {
      "answer": "BRET",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NanoBRET",
       "bioluminescence resonance energy transfer",
@@ -13831,7 +14833,7 @@
     },
     {
      "answer": "Iodine test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "starch-iodine",
       "iodine staining",
@@ -13844,7 +14846,7 @@
     },
     {
      "answer": "Refractive index",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "refractometer",
       "Refractive index assay",
@@ -13853,7 +14855,7 @@
     },
     {
      "answer": "Quartz crystal microbalance",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "QCM",
       "QCM-D",
@@ -13864,13 +14866,67 @@
     },
     {
      "answer": "Amino acid analysis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "edman degradation",
       "N-terminal sequencing",
       "Amino acid analysis assay",
       "edman degradation assay",
       "N-terminal sequencing assay"
+     ]
+    },
+    {
+     "answer": "Progress curve",
+     "tier": "low",
+     "aliases": [
+      "Time course",
+      "Continuous assay",
+      "Kinetic assay",
+      "Real-time assay"
+     ]
+    },
+    {
+     "answer": "Endpoint assay",
+     "tier": "low",
+     "aliases": [
+      "End point assay",
+      "Discontinuous assay",
+      "Quench assay"
+     ]
+    },
+    {
+     "answer": "Temperature jump",
+     "tier": "low",
+     "aliases": [
+      "T-jump",
+      "Relaxation kinetics",
+      "Relaxation"
+     ]
+    },
+    {
+     "answer": "Flash photolysis",
+     "tier": "low"
+    },
+    {
+     "answer": "Bubbles",
+     "tier": "off",
+     "aliases": [
+      "Bubbling",
+      "Foam",
+      "Foaming",
+      "Foam height",
+      "Fizzing",
+      "Fizz",
+      "Watching bubbles",
+      "Bubble"
+     ]
+    },
+    {
+     "answer": "Glucose meter",
+     "tier": "low",
+     "aliases": [
+      "Glucometer",
+      "Blood sugar meter"
      ]
     }
    ]

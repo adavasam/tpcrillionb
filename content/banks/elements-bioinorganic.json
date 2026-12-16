@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "elements-bioinorganic-01",
-   "text": "Name an element whose chemical symbol does not come from its English name",
+   "text": "Name an element whose symbol does not match its English name",
    "difficulty": "easy",
    "family": "element-symbols",
    "note": "Ten of these symbols trace back to Latin or Latinized names; the last one comes from German.",
@@ -15,42 +15,48 @@
      "answer": "Sodium",
      "tier": "well",
      "aliases": [
-      "Na"
+      "Na",
+      "Natrium"
      ]
     },
     {
      "answer": "Gold",
      "tier": "well",
      "aliases": [
-      "Au"
+      "Au",
+      "Aurum"
      ]
     },
     {
      "answer": "Iron",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "Fe"
+      "Fe",
+      "Ferrum"
      ]
     },
     {
      "answer": "Potassium",
      "tier": "high",
      "aliases": [
-      "K"
+      "K",
+      "Kalium"
      ]
     },
     {
      "answer": "Silver",
      "tier": "high",
      "aliases": [
-      "Ag"
+      "Ag",
+      "Argentum"
      ]
     },
     {
      "answer": "Lead",
      "tier": "mid",
      "aliases": [
-      "Pb"
+      "Pb",
+      "Plumbum"
      ]
     },
     {
@@ -58,26 +64,29 @@
      "tier": "mid",
      "aliases": [
       "Hg",
-      "Quicksilver"
+      "Quicksilver",
+      "Hydrargyrum"
      ]
     },
     {
      "answer": "Copper",
      "tier": "mid",
      "aliases": [
-      "Cu"
+      "Cu",
+      "Cuprum"
      ]
     },
     {
      "answer": "Tin",
      "tier": "low",
      "aliases": [
-      "Sn"
+      "Sn",
+      "Stannum"
      ]
     },
     {
      "answer": "Tungsten",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "W",
       "Wolfram"
@@ -85,16 +94,17 @@
     },
     {
      "answer": "Antimony",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Sb"
+      "Sb",
+      "Stibium"
      ]
     }
    ]
   },
   {
    "id": "elements-bioinorganic-02",
-   "text": "Name an element whose chemical symbol is a single letter",
+   "text": "Name an element whose symbol is a single letter",
    "difficulty": "easy",
    "family": "element-symbols",
    "note": "J and Q are the only two letters of the alphabet that appear in no official element symbol.",
@@ -113,21 +123,27 @@
      "answer": "Hydrogen",
      "tier": "well",
      "aliases": [
-      "H"
+      "H",
+      "Hydrogen gas",
+      "H2"
      ]
     },
     {
      "answer": "Oxygen",
      "tier": "well",
      "aliases": [
-      "O"
+      "O",
+      "Oxygen gas",
+      "O2"
      ]
     },
     {
      "answer": "Nitrogen",
      "tier": "high",
      "aliases": [
-      "N"
+      "N",
+      "Nitrogen gas",
+      "N2"
      ]
     },
     {
@@ -149,7 +165,8 @@
      "answer": "Fluorine",
      "tier": "mid",
      "aliases": [
-      "F"
+      "F",
+      "F2"
      ]
     },
     {
@@ -164,7 +181,8 @@
      "answer": "Iodine",
      "tier": "mid",
      "aliases": [
-      "I"
+      "I",
+      "I2"
      ]
     },
     {
@@ -176,7 +194,7 @@
     },
     {
      "answer": "Uranium",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "U"
      ]
@@ -190,7 +208,7 @@
     },
     {
      "answer": "Tungsten",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "W",
       "Wolfram"
@@ -198,7 +216,7 @@
     },
     {
      "answer": "Yttrium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Y"
      ]
@@ -207,7 +225,7 @@
   },
   {
    "id": "elements-bioinorganic-03",
-   "text": "Name an element that is a gas at 25 °C and 1 atm",
+   "text": "Name an element that is a gas at room temperature",
    "difficulty": "easy",
    "family": "element-states",
    "note": "Only two elements are known to be liquid at 25 °C: bromine and mercury. Gallium and cesium just miss, melting below 30 °C.",
@@ -220,7 +238,9 @@
      "tier": "well",
      "aliases": [
       "O",
-      "O2"
+      "O2",
+      "Oxygen gas",
+      "Dioxygen"
      ]
     },
     {
@@ -228,7 +248,9 @@
      "tier": "well",
      "aliases": [
       "N",
-      "N2"
+      "N2",
+      "Nitrogen gas",
+      "Dinitrogen"
      ]
     },
     {
@@ -236,7 +258,9 @@
      "tier": "well",
      "aliases": [
       "H",
-      "H2"
+      "H2",
+      "Hydrogen gas",
+      "Dihydrogen"
      ]
     },
     {
@@ -277,7 +301,7 @@
     },
     {
      "answer": "Krypton",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Kr"
      ]
@@ -292,19 +316,20 @@
     },
     {
      "answer": "Radon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rn"
      ]
     }
    ],
    "reject": [
-    "Ozone"
+    "Ozone",
+    "Bromide"
    ]
   },
   {
    "id": "elements-bioinorganic-04",
-   "text": "Name an element named after a real person, even if by way of a place, lab or mineral",
+   "text": "Name an element named after a person",
    "difficulty": "easy",
    "family": "element-namesakes",
    "note": "Only two people were alive when elements were officially named after them: Glenn Seaborg and Yuri Oganessian.",
@@ -316,91 +341,107 @@
      "answer": "Einsteinium",
      "tier": "well",
      "aliases": [
-      "Es"
+      "Es",
+      "Einstein"
      ]
     },
     {
      "answer": "Curium",
      "tier": "well",
      "aliases": [
-      "Cm"
+      "Cm",
+      "Curie"
      ]
     },
     {
      "answer": "Nobelium",
      "tier": "high",
      "aliases": [
-      "No"
+      "No",
+      "Nobel"
      ]
     },
     {
      "answer": "Mendelevium",
      "tier": "high",
      "aliases": [
-      "Md"
+      "Md",
+      "Mendeleev"
      ]
     },
     {
      "answer": "Fermium",
      "tier": "high",
      "aliases": [
-      "Fm"
+      "Fm",
+      "Fermi"
      ]
     },
     {
      "answer": "Rutherfordium",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
-      "Rf"
+      "Rf",
+      "Rutherford"
      ]
     },
     {
      "answer": "Bohrium",
      "tier": "mid",
      "aliases": [
-      "Bh"
+      "Bh",
+      "Niels Bohr",
+      "Bohr"
      ]
     },
     {
      "answer": "Seaborgium",
      "tier": "mid",
      "aliases": [
-      "Sg"
+      "Sg",
+      "Seaborg"
      ]
     },
     {
      "answer": "Lawrencium",
      "tier": "mid",
      "aliases": [
-      "Lr"
+      "Lr",
+      "Lawrence"
      ]
     },
     {
      "answer": "Oganesson",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "Og"
+      "Og",
+      "Oganessian"
      ]
     },
     {
      "answer": "Copernicium",
      "tier": "low",
      "aliases": [
-      "Cn"
+      "Cn",
+      "Copernicus"
      ]
     },
     {
      "answer": "Meitnerium",
      "tier": "low",
      "aliases": [
-      "Mt"
+      "Mt",
+      "Meitner"
      ]
     },
     {
      "answer": "Roentgenium",
      "tier": "low",
      "aliases": [
-      "Rg"
+      "Rg",
+      "Rontgenium",
+      "Roentgen",
+      "Rontgen"
      ]
     },
     {
@@ -412,47 +453,44 @@
     },
     {
      "answer": "Gadolinium",
-     "tier": "low",
+     "tier": "mid",
      "aliases": [
       "Gd"
      ]
     },
     {
-     "answer": "Americium",
-     "tier": "off",
-     "aliases": [
-      "Am"
-     ]
-    },
-    {
      "answer": "Livermorium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Lv"
+      "Lv",
+      "Livermore"
      ]
     },
     {
      "answer": "Flerovium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Fl"
+      "Fl",
+      "Flerov"
      ]
     },
     {
      "answer": "Samarium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sm"
      ]
     }
    ],
    "reject": [
-    "Cerium"
+    "Cerium",
+    "Americium",
+    "Ceresium"
    ]
   },
   {
    "id": "elements-bioinorganic-05",
-   "text": "Name a term for a family, block or other set of chemical elements",
+   "text": "Name a name for a group of elements, such as halogens",
    "difficulty": "easy",
    "family": "element-groups",
    "note": "Chalcogen is usually translated as 'ore former': oxygen and sulfur turn up in many metal ores.",
@@ -470,7 +508,10 @@
       "Rare gases",
       "Rare gas",
       "Group 18",
-      "Aerogens"
+      "Aerogens",
+      "Noble",
+      "Nobles",
+      "Group 8A"
      ]
     },
     {
@@ -479,7 +520,8 @@
      "aliases": [
       "Halogen",
       "Group 17",
-      "Group 7A"
+      "Group 7A",
+      "Halogen family"
      ]
     },
     {
@@ -488,17 +530,20 @@
      "aliases": [
       "Alkali metal",
       "Group 1",
-      "Alkalis"
+      "Alkalis",
+      "Alkali",
+      "Group 1A"
      ]
     },
     {
      "answer": "Transition metals",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Transition",
       "Transition metal",
       "Transition elements",
-      "Transition element"
+      "Transition element",
+      "Transition block"
      ]
     },
     {
@@ -508,7 +553,9 @@
       "Alkaline earth metal",
       "Alkaline earths",
       "Alkaline earth",
-      "Group 2"
+      "Group 2",
+      "Group 2A",
+      "Alkaline"
      ]
     },
     {
@@ -574,7 +621,8 @@
       "Chalcogen",
       "Group 16",
       "Oxygen group",
-      "Oxygen family"
+      "Oxygen family",
+      "Group 6A"
      ]
     },
     {
@@ -587,14 +635,16 @@
       "Group 15",
       "Nitrogen group",
       "Nitrogen family",
-      "Pentels"
+      "Pentels",
+      "Group 5A"
      ]
     },
     {
      "answer": "Heavy metals",
      "tier": "mid",
      "aliases": [
-      "Heavy metal"
+      "Heavy metal",
+      "Toxic metals"
      ]
     },
     {
@@ -651,7 +701,7 @@
     },
     {
      "answer": "Coinage metals",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Coinage metal",
       "Group 11",
@@ -757,7 +807,8 @@
       "Icosagens",
       "Group 13",
       "Earth metals",
-      "Boron family"
+      "Boron family",
+      "Group 3A"
      ]
     },
     {
@@ -767,7 +818,8 @@
       "Tetrels",
       "Crystallogens",
       "Group 14",
-      "Carbon family"
+      "Carbon family",
+      "Group 4A"
      ]
     },
     {
@@ -781,10 +833,7 @@
      "answer": "Essential elements",
      "tier": "low",
      "aliases": [
-      "Essential element",
-      "Bulk elements",
-      "Macronutrients",
-      "Macrominerals"
+      "Essential element"
      ]
     },
     {
@@ -797,21 +846,23 @@
      ]
     },
     {
-     "answer": "Period (a row of the table)",
+     "answer": "Period",
      "tier": "low",
      "aliases": [
       "Period",
       "Periods",
-      "Row"
+      "Row",
+      "Period (a row of the table)"
      ]
     },
     {
-     "answer": "Group (a column of the table)",
+     "answer": "Group",
      "tier": "low",
      "aliases": [
       "Group",
       "Groups",
-      "Column"
+      "Column",
+      "Group (a column of the table)"
      ]
     },
     {
@@ -838,48 +889,47 @@
     },
     {
      "answer": "Iron triad",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Ferrous metals",
       "Ferromagnetic metals",
       "Iron group"
      ]
     },
     {
      "answer": "Primordial elements",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Transactinides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Transactinide elements"
      ]
     },
     {
      "answer": "Minor actinides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Minor actinide"
      ]
     },
     {
      "answer": "Base metals",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Base metal"
      ]
     },
     {
      "answer": "Non-ferrous metals",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Nonferrous metal"
      ]
     },
     {
      "answer": "Native metals",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Native elements",
       "Native metal"
@@ -887,20 +937,43 @@
     },
     {
      "answer": "Valve metals",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Superactinides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Superactinide"
      ]
     },
     {
      "answer": "Heavy atoms",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Heavy atom"
+     ]
+    },
+    {
+     "answer": "Gases",
+     "tier": "mid",
+     "aliases": [
+      "Gas",
+      "Elemental gases"
+     ]
+    },
+    {
+     "answer": "Ferrous metals",
+     "tier": "low",
+     "aliases": [
+      "Ferrous metal"
+     ]
+    },
+    {
+     "answer": "Bulk elements",
+     "tier": "low",
+     "aliases": [
+      "Macronutrients",
+      "Macrominerals"
      ]
     }
    ],
@@ -912,7 +985,7 @@
   },
   {
    "id": "elements-bioinorganic-06",
-   "text": "Name a medical imaging technique, by full name or abbreviation",
+   "text": "Name a medical imaging technique",
    "difficulty": "easy",
    "family": "medical-imaging",
    "note": "Hounsfield and Cormack shared the 1979 Nobel Prize for CT; Lauterbur and Mansfield won the 2003 prize for MRI.",
@@ -929,7 +1002,10 @@
       "MR imaging",
       "Nuclear magnetic resonance imaging",
       "NMR imaging",
-      "MR"
+      "MR",
+      "MRI scan",
+      "Magnetic resonance",
+      "NMR imaging scan"
      ]
     },
     {
@@ -944,7 +1020,11 @@
       "Radiograph",
       "Dental X-ray",
       "Projectional radiography",
-      "Chest X-ray"
+      "Chest X-ray",
+      "Xray",
+      "X ray",
+      "X-ray scan",
+      "Radiology"
      ]
     },
     {
@@ -957,7 +1037,9 @@
       "Computerized tomography",
       "Computed axial tomography",
       "X-ray CT",
-      "CAT"
+      "CAT",
+      "CT scanner",
+      "CT imaging"
      ]
     },
     {
@@ -969,7 +1051,10 @@
       "Sonogram",
       "Medical ultrasound",
       "US imaging",
-      "Ultrasound imaging"
+      "Ultrasound imaging",
+      "Ultrasound scan",
+      "Ultrasonic imaging",
+      "Sonar"
      ]
     },
     {
@@ -978,7 +1063,8 @@
      "aliases": [
       "Positron emission tomography",
       "PET scan",
-      "FDG-PET"
+      "FDG-PET",
+      "PET imaging"
      ]
     },
     {
@@ -1007,7 +1093,7 @@
     },
     {
      "answer": "Mammography",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "Mammogram"
      ]
@@ -1032,9 +1118,8 @@
     },
     {
      "answer": "Endoscopy",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
-      "Colonoscopy",
       "Gastroscopy",
       "Bronchoscopy",
       "Laparoscopy",
@@ -1152,7 +1237,9 @@
       "Near-infrared fluorescence imaging",
       "NIR imaging",
       "ICG imaging",
-      "Fluorescence-guided surgery"
+      "Fluorescence-guided surgery",
+      "Optical imaging",
+      "Fluorescent imaging"
      ]
     },
     {
@@ -1290,14 +1377,14 @@
     },
     {
      "answer": "Magnetic particle imaging",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MPI"
      ]
     },
     {
      "answer": "Cone beam CT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CBCT",
       "Cone beam computed tomography"
@@ -1305,28 +1392,28 @@
     },
     {
      "answer": "MRCP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Magnetic resonance cholangiopancreatography"
      ]
     },
     {
      "answer": "Intravascular ultrasound",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IVUS"
      ]
     },
     {
      "answer": "Myelography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Myelogram"
      ]
     },
     {
      "answer": "Venography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Venogram",
       "Phlebography"
@@ -1334,14 +1421,14 @@
     },
     {
      "answer": "Hysterosalpingography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HSG"
      ]
     },
     {
      "answer": "Pyelography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Intravenous pyelogram",
       "IVP",
@@ -1351,10 +1438,35 @@
     },
     {
      "answer": "Dermoscopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dermatoscopy"
      ]
+    },
+    {
+     "answer": "Nuclear medicine imaging",
+     "tier": "mid",
+     "aliases": [
+      "Nuclear imaging",
+      "Nuclear scan",
+      "Radionuclide scan",
+      "Gamma imaging",
+      "Radioisotope imaging"
+     ]
+    },
+    {
+     "answer": "Pill camera",
+     "tier": "off",
+     "aliases": [
+      "Capsule endoscopy",
+      "PillCam",
+      "Camera pill",
+      "Swallowable camera"
+     ]
+    },
+    {
+     "answer": "Colonoscopy",
+     "tier": "mid"
     }
    ],
    "reject": [
@@ -1362,12 +1474,14 @@
     "Electroencephalography",
     "EEG",
     "ECG",
-    "Spirometry"
+    "Spirometry",
+    "NMR",
+    "Photography"
    ]
   },
   {
    "id": "elements-bioinorganic-07",
-   "text": "Name an animal whose blood, or the hemolymph that serves as blood, is normally not red",
+   "text": "Name an animal whose blood is not red",
    "difficulty": "easy",
    "family": "animal-blood",
    "note": "Antarctic icefish are the only known vertebrates that live as adults without hemoglobin, so their blood is nearly clear.",
@@ -1400,7 +1514,7 @@
     },
     {
      "answer": "Squid",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Squids",
       "Giant squid",
@@ -1425,7 +1539,8 @@
      "tier": "high",
      "aliases": [
       "Spiders",
-      "Black widow"
+      "Black widow",
+      "Tarantula spider"
      ]
     },
     {
@@ -1550,8 +1665,6 @@
      "aliases": [
       "Beetles",
       "Weevil",
-      "Ladybug",
-      "Ladybird",
       "Firefly"
      ]
     },
@@ -1563,13 +1676,14 @@
      ]
     },
     {
-     "answer": "Insects (any)",
+     "answer": "Insect",
      "tier": "mid",
      "aliases": [
       "Insect",
       "Insects",
       "Bug",
-      "Bugs"
+      "Bugs",
+      "Insects (any)"
      ]
     },
     {
@@ -1719,7 +1833,7 @@
      ]
     },
     {
-     "answer": "Mollusks (any)",
+     "answer": "Mollusk",
      "tier": "low",
      "aliases": [
       "Mollusk",
@@ -1727,11 +1841,14 @@
       "Mollusks",
       "Molluscs",
       "Cephalopod",
-      "Cephalopods"
+      "Cephalopods",
+      "Shellfish",
+      "Seafood",
+      "Mollusks (any)"
      ]
     },
     {
-     "answer": "Crustaceans (any)",
+     "answer": "Crustacean",
      "tier": "low",
      "aliases": [
       "Crustacean",
@@ -1739,7 +1856,8 @@
       "Arthropod",
       "Arthropods",
       "Arachnid",
-      "Arachnids"
+      "Arachnids",
+      "Crustaceans (any)"
      ]
     },
     {
@@ -1885,18 +2003,18 @@
     },
     {
      "answer": "Sea spider",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Argonaut",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Paper nautilus"
      ]
     },
     {
      "answer": "Peanut worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sipunculid",
       "Sipunculan",
@@ -1905,7 +2023,7 @@
     },
     {
      "answer": "Lancelet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Amphioxus",
       "Lancelets",
@@ -1914,14 +2032,14 @@
     },
     {
      "answer": "Chiton",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Chitons"
      ]
     },
     {
      "answer": "Velvet worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Onychophoran",
       "Peripatus"
@@ -1929,7 +2047,7 @@
     },
     {
      "answer": "Lamp shell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Brachiopod",
       "Lingula",
@@ -1938,14 +2056,14 @@
     },
     {
      "answer": "Barnacle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Barnacles"
      ]
     },
     {
      "answer": "Feather duster worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Fan worm",
       "Sabellid worm",
@@ -1954,7 +2072,7 @@
     },
     {
      "answer": "Priapulid worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Penis worm",
       "Priapulid"
@@ -1962,14 +2080,14 @@
     },
     {
      "answer": "Copepod",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Copepods"
      ]
     },
     {
      "answer": "Harvestman",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Daddy longlegs",
       "Opilionid"
@@ -1977,9 +2095,26 @@
     },
     {
      "answer": "Periwinkle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Periwinkles"
+     ]
+    },
+    {
+     "answer": "Ladybug",
+     "tier": "off",
+     "aliases": [
+      "Ladybird",
+      "Lady beetle",
+      "Ladybugs",
+      "Ladybirds"
+     ]
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "low",
+     "aliases": [
+      "Sea urchins"
      ]
     }
    ],
@@ -1987,12 +2122,15 @@
     "Earthworm",
     "Jellyfish",
     "Ramshorn snail",
-    "Bloodworm"
+    "Bloodworm",
+    "Sea cucumber",
+    "Leech",
+    "Worm"
    ]
   },
   {
    "id": "elements-bioinorganic-08",
-   "text": "Name an element that makes up at least 2 grams of a typical 70 kg adult",
+   "text": "Name one of the main elements in the human body",
    "difficulty": "easy",
    "family": "body-elements",
    "note": "About 99% of the atoms in your body are hydrogen, oxygen, carbon or nitrogen.",
@@ -2023,7 +2161,7 @@
     },
     {
      "answer": "Nitrogen",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "N"
      ]
@@ -2099,12 +2237,75 @@
      "aliases": [
       "F"
      ]
+    },
+    {
+     "answer": "Iodine",
+     "tier": "low",
+     "aliases": [
+      "I"
+     ]
+    },
+    {
+     "answer": "Selenium",
+     "tier": "low",
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "answer": "Copper",
+     "tier": "low",
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "answer": "Silicon",
+     "tier": "low",
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "answer": "Manganese",
+     "tier": "low",
+     "aliases": [
+      "Mn"
+     ]
+    },
+    {
+     "answer": "Cobalt",
+     "tier": "low",
+     "aliases": [
+      "Co"
+     ]
+    },
+    {
+     "answer": "Molybdenum",
+     "tier": "low",
+     "aliases": [
+      "Mo"
+     ]
+    },
+    {
+     "answer": "Chromium",
+     "tier": "low",
+     "aliases": [
+      "Cr"
+     ]
+    },
+    {
+     "answer": "Nickel",
+     "tier": "low",
+     "aliases": [
+      "Ni"
+     ]
     }
    ]
   },
   {
    "id": "elements-bioinorganic-09",
-   "text": "Name an element whose symbol is also the two-letter postal code of a US state",
+   "text": "Name an element whose symbol is also a US state's postal code",
    "difficulty": "medium",
    "family": "element-symbols",
    "note": "Nebraska's code was NB until 1969, when it changed to avoid confusion with New Brunswick, Canada.",
@@ -2171,7 +2372,7 @@
     },
     {
      "answer": "Indium",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "In"
      ]
@@ -2206,38 +2407,44 @@
     },
     {
      "answer": "Mendelevium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Md"
      ]
     },
     {
      "answer": "Meitnerium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mt"
      ]
     },
     {
      "answer": "Flerovium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Fl"
      ]
     },
     {
      "answer": "Nihonium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Nh"
      ]
     }
+   ],
+   "reject": [
+    "Carbon",
+    "Nitrogen",
+    "Oxygen",
+    "Hydrogen"
    ]
   },
   {
    "id": "elements-bioinorganic-10",
-   "text": "Name an element named after a place on Earth, from a village to a continent (indirect links count)",
-   "difficulty": "medium",
+   "text": "Name an element named after a place",
+   "difficulty": "easy",
    "family": "element-namesakes",
    "note": "Ytterby, one Swedish village with a feldspar quarry, gave its name to four elements.",
    "sources": [
@@ -2256,7 +2463,8 @@
      "answer": "Americium",
      "tier": "well",
      "aliases": [
-      "Am"
+      "Am",
+      "America"
      ]
     },
     {
@@ -2317,7 +2525,7 @@
     },
     {
      "answer": "Tennessine",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Ts"
      ]
@@ -2429,61 +2637,87 @@
     },
     {
      "answer": "Magnesium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mg"
      ]
     },
     {
      "answer": "Manganese",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mn"
      ]
     },
     {
      "answer": "Thulium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tm"
      ]
     },
     {
      "answer": "Hassium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hs"
      ]
     },
     {
-     "answer": "Indium",
-     "tier": "off",
+     "answer": "Uranium",
+     "tier": "mid",
      "aliases": [
-      "In"
+      "U"
      ]
     },
     {
-     "answer": "Beryllium",
-     "tier": "off",
+     "answer": "Neptunium",
+     "tier": "mid",
      "aliases": [
-      "Be"
+      "Np"
      ]
     },
     {
-     "answer": "Flerovium",
-     "tier": "off",
+     "answer": "Plutonium",
+     "tier": "mid",
      "aliases": [
-      "Fl"
+      "Pu"
+     ]
+    },
+    {
+     "answer": "Selenium",
+     "tier": "low",
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "answer": "Tellurium",
+     "tier": "low",
+     "aliases": [
+      "Te"
+     ]
+    },
+    {
+     "answer": "Helium",
+     "tier": "low",
+     "aliases": [
+      "He"
      ]
     }
+   ],
+   "reject": [
+    "Lanthanum",
+    "Cerium",
+    "Indium"
    ]
   },
   {
    "id": "elements-bioinorganic-11",
-   "text": "Name a scientist credited with discovering or first isolating a chemical element",
+   "text": "Name a scientist who discovered an element",
    "difficulty": "medium",
    "family": "element-discoverers",
-   "note": "Humphry Davy used electrolysis to isolate potassium and sodium within days of each other in 1807.",
+   "note": "Hennig Brand discovered phosphorus around 1669 by boiling down roughly 50 buckets of urine, hoping to find the philosopher's stone.",
    "sources": [
     "Wikipedia, Timeline of chemical element discoveries, https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
    ],
@@ -2507,7 +2741,9 @@
      "tier": "high",
      "aliases": [
       "Davy",
-      "Humphrey Davy"
+      "Humphrey Davy",
+      "Sir Humphry Davy",
+      "Sir Humphrey Davy"
      ]
     },
     {
@@ -2535,7 +2771,7 @@
     },
     {
      "answer": "William Ramsay",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "Ramsay",
       "Ramsey"
@@ -2552,7 +2788,8 @@
      "answer": "Carl Wilhelm Scheele",
      "tier": "mid",
      "aliases": [
-      "Scheele"
+      "Scheele",
+      "Karl Scheele"
      ]
     },
     {
@@ -2566,12 +2803,13 @@
      "answer": "Ernest Rutherford",
      "tier": "mid",
      "aliases": [
-      "Rutherford"
+      "Rutherford",
+      "Lord Rutherford"
      ]
     },
     {
      "answer": "Robert Bunsen",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Bunsen"
      ]
@@ -2593,9 +2831,10 @@
     },
     {
      "answer": "Hennig Brand",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
-      "Brand"
+      "Brand",
+      "Henning Brand"
      ]
     },
     {
@@ -2859,7 +3098,10 @@
     },
     {
      "answer": "Joseph Black",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Black"
+     ]
     },
     {
      "answer": "André-Louis Debierne",
@@ -3057,35 +3299,35 @@
     },
     {
      "answer": "Charles Coryell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Coryell"
      ]
     },
     {
      "answer": "Jacob Marinsky",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Marinsky"
      ]
     },
     {
      "answer": "Lawrence Glendenin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Glendenin"
      ]
     },
     {
      "answer": "Peter Jacob Hjelm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hjelm"
      ]
     },
     {
      "answer": "Juan José Elhuyar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Elhuyar",
       "Fausto Elhuyar",
@@ -3095,21 +3337,21 @@
     },
     {
      "answer": "Ferdinand Reich",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Reich"
      ]
     },
     {
      "answer": "Hieronymous Theodor Richter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Theodor Richter"
      ]
     },
     {
      "answer": "Carl Jacob Löwig",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lowig",
       "Loewig"
@@ -3117,46 +3359,46 @@
     },
     {
      "answer": "Adair Crawford",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Wilhelm Hisinger",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hisinger"
      ]
     },
     {
      "answer": "Masataka Ogawa",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ogawa"
      ]
     },
     {
      "answer": "Peter Armbruster",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Armbruster"
      ]
     },
     {
      "answer": "Gottfried Münzenberg",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Munzenberg"
      ]
     },
     {
      "answer": "Friedrich Giesel",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Giesel"
      ]
     },
     {
      "answer": "Franz-Joseph Müller von Reichenstein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Muller von Reichenstein",
       "von Reichenstein"
@@ -3164,49 +3406,90 @@
     },
     {
      "answer": "Claude-Auguste Lamy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lamy"
      ]
     },
     {
      "answer": "Eugène Péligot",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Peligot"
      ]
     },
     {
      "answer": "Antoine Bussy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bussy"
      ]
     },
     {
      "answer": "Kenneth MacKenzie",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MacKenzie"
      ]
     },
     {
      "answer": "Ralph James",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Joseph Kennedy",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Kennedy",
+      "Joseph W. Kennedy"
+     ]
+    },
+    {
+     "answer": "Frederick Soddy",
+     "tier": "low",
+     "aliases": [
+      "Soddy"
+     ]
+    },
+    {
+     "answer": "Andreas Marggraf",
+     "tier": "low",
+     "aliases": [
+      "Marggraf",
+      "Andreas Sigismund Marggraf"
+     ]
+    },
+    {
+     "answer": "Albertus Magnus",
+     "tier": "low",
+     "aliases": [
+      "Saint Albert the Great"
+     ]
+    },
+    {
+     "answer": "Gregory Choppin",
+     "tier": "low",
+     "aliases": [
+      "Choppin"
+     ]
     }
    ],
    "reject": [
     "Mendeleev",
-    "Moseley"
+    "Moseley",
+    "Dmitri Mendeleev",
+    "Dmitri Mendeleyev",
+    "Mendeleyev",
+    "Henry Moseley",
+    "Enrico Fermi",
+    "Albert Einstein",
+    "Einstein",
+    "Fermi"
    ]
   },
   {
    "id": "elements-bioinorganic-12",
-   "text": "Name a geometry (shape) that atoms can form around a metal ion",
+   "text": "Name a shape that atoms form around a metal ion",
    "difficulty": "medium",
    "family": "coordination-geometry",
    "note": "Alfred Werner worked out octahedral cobalt complexes in the 1890s and won the 1913 Nobel Prize in Chemistry.",
@@ -3221,22 +3504,29 @@
      "aliases": [
       "Octahedron",
       "Distorted octahedral",
-      "Tetragonal"
+      "Tetragonal",
+      "Octahedra",
+      "Octahedral geometry"
      ]
     },
     {
      "answer": "Tetrahedral",
      "tier": "well",
      "aliases": [
-      "Tetrahedron"
+      "Tetrahedron",
+      "Tetrahedra",
+      "Distorted tetrahedral",
+      "Tetrahedral geometry"
      ]
     },
     {
      "answer": "Square planar",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Square plane",
-      "Square"
+      "Square",
+      "Planar",
+      "Square planar geometry"
      ]
     },
     {
@@ -3244,7 +3534,9 @@
      "tier": "high",
      "aliases": [
       "Trigonal bipyramid",
-      "TBP"
+      "TBP",
+      "Bipyramidal",
+      "Bipyramid"
      ]
     },
     {
@@ -3257,7 +3549,9 @@
      "aliases": [
       "Square pyramid",
       "Square-based pyramid",
-      "Square-based pyramidal"
+      "Square-based pyramidal",
+      "Pyramid",
+      "Pyramidal square"
      ]
     },
     {
@@ -3273,14 +3567,17 @@
      "answer": "Trigonal prismatic",
      "tier": "mid",
      "aliases": [
-      "Trigonal prism"
+      "Trigonal prism",
+      "Prism",
+      "Prismatic"
      ]
     },
     {
      "answer": "Pentagonal bipyramidal",
      "tier": "mid",
      "aliases": [
-      "Pentagonal bipyramid"
+      "Pentagonal bipyramid",
+      "Pentagonal"
      ]
     },
     {
@@ -3295,7 +3592,8 @@
      "answer": "Trigonal pyramidal",
      "tier": "low",
      "aliases": [
-      "Trigonal pyramid"
+      "Trigonal pyramid",
+      "Pyramidal"
      ]
     },
     {
@@ -3358,11 +3656,14 @@
     },
     {
      "answer": "Hexagonal planar",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Hexagonal"
+     ]
     },
     {
      "answer": "Capped square antiprismatic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Capped square antiprism",
       "Monocapped square antiprism"
@@ -3370,14 +3671,14 @@
     },
     {
      "answer": "Tricapped trigonal prismatic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tricapped trigonal prism"
      ]
     },
     {
      "answer": "Capped octahedral",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Capped octahedron",
       "Monocapped octahedron",
@@ -3386,7 +3687,7 @@
     },
     {
      "answer": "Capped trigonal prismatic",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Capped trigonal prism",
       "Monocapped trigonal prismatic"
@@ -3394,23 +3695,40 @@
     },
     {
      "answer": "Cuboctahedral",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cuboctahedron"
      ]
     },
     {
      "answer": "Hexagonal bipyramidal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hexagonal bipyramid"
+     ]
+    },
+    {
+     "answer": "Piano stool",
+     "tier": "low",
+     "aliases": [
+      "Piano stool geometry",
+      "Three-legged piano stool"
+     ]
+    },
+    {
+     "answer": "Sandwich",
+     "tier": "off",
+     "aliases": [
+      "Sandwich complex",
+      "Metallocene",
+      "Metallocene sandwich"
      ]
     }
    ]
   },
   {
    "id": "elements-bioinorganic-13",
-   "text": "Name an isotope whose nuclear spin makes it visible to NMR (element and mass number)",
+   "text": "Name an isotope you can see by NMR",
    "difficulty": "medium",
    "family": "nmr-nuclei",
    "note": "Carbon-12 and oxygen-16, the most common isotopes of carbon and oxygen, have no nuclear spin, so NMR cannot see them.",
@@ -3428,7 +3746,11 @@
       "Proton",
       "Protium",
       "Hydrogen",
-      "H"
+      "H",
+      "1H NMR",
+      "Proton NMR",
+      "H NMR",
+      "HNMR"
      ]
     },
     {
@@ -3438,7 +3760,9 @@
       "13C",
       "C-13",
       "Carbon",
-      "C"
+      "C",
+      "13C NMR",
+      "Carbon NMR"
      ]
     },
     {
@@ -3448,7 +3772,9 @@
       "19F",
       "F-19",
       "Fluorine",
-      "F"
+      "F",
+      "19F NMR",
+      "Fluorine NMR"
      ]
     },
     {
@@ -3458,7 +3784,9 @@
       "31P",
       "P-31",
       "Phosphorus",
-      "P"
+      "P",
+      "31P NMR",
+      "Phosphorus NMR"
      ]
     },
     {
@@ -3466,7 +3794,11 @@
      "tier": "high",
      "aliases": [
       "15N",
-      "N-15"
+      "N-15",
+      "15N NMR",
+      "Nitrogen",
+      "N",
+      "Nitrogen NMR"
      ]
     },
     {
@@ -3495,7 +3827,9 @@
      "tier": "mid",
      "aliases": [
       "11B",
-      "B-11"
+      "B-11",
+      "Boron",
+      "B"
      ]
     },
     {
@@ -3513,7 +3847,9 @@
      "tier": "mid",
      "aliases": [
       "7Li",
-      "Li-7"
+      "Li-7",
+      "Lithium",
+      "Li"
      ]
     },
     {
@@ -3535,13 +3871,14 @@
      ]
     },
     {
-     "answer": "Hydrogen-3",
-     "tier": "mid",
+     "answer": "Tritium",
+     "tier": "off",
      "aliases": [
       "3H",
       "H-3",
       "Tritium",
-      "T"
+      "T",
+      "Hydrogen-3"
      ]
     },
     {
@@ -3556,10 +3893,12 @@
     },
     {
      "answer": "Xenon-129",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "129Xe",
-      "Xe-129"
+      "Xe-129",
+      "Xenon",
+      "Xe"
      ]
     },
     {
@@ -3567,7 +3906,9 @@
      "tier": "mid",
      "aliases": [
       "119Sn",
-      "Sn-119"
+      "Sn-119",
+      "Tin",
+      "Sn"
      ]
     },
     {
@@ -3585,7 +3926,9 @@
      "tier": "mid",
      "aliases": [
       "113Cd",
-      "Cd-113"
+      "Cd-113",
+      "Cadmium",
+      "Cd"
      ]
     },
     {
@@ -3620,7 +3963,9 @@
      "tier": "low",
      "aliases": [
       "3He",
-      "He-3"
+      "He-3",
+      "Helium",
+      "He"
      ]
     },
     {
@@ -3629,7 +3974,10 @@
      "aliases": [
       "33S",
       "S-33",
-      "Sulphur-33"
+      "Sulphur-33",
+      "Sulfur",
+      "Sulphur",
+      "S"
      ]
     },
     {
@@ -3637,7 +3985,9 @@
      "tier": "low",
      "aliases": [
       "35Cl",
-      "Cl-35"
+      "Cl-35",
+      "Chlorine",
+      "Cl"
      ]
     },
     {
@@ -3653,7 +4003,9 @@
      "tier": "low",
      "aliases": [
       "39K",
-      "K-39"
+      "K-39",
+      "Potassium",
+      "K"
      ]
     },
     {
@@ -3661,7 +4013,9 @@
      "tier": "low",
      "aliases": [
       "43Ca",
-      "Ca-43"
+      "Ca-43",
+      "Calcium",
+      "Ca"
      ]
     },
     {
@@ -3669,7 +4023,9 @@
      "tier": "low",
      "aliases": [
       "25Mg",
-      "Mg-25"
+      "Mg-25",
+      "Magnesium",
+      "Mg"
      ]
     },
     {
@@ -3677,7 +4033,9 @@
      "tier": "low",
      "aliases": [
       "57Fe",
-      "Fe-57"
+      "Fe-57",
+      "Iron",
+      "Fe"
      ]
     },
     {
@@ -3685,7 +4043,9 @@
      "tier": "low",
      "aliases": [
       "59Co",
-      "Co-59"
+      "Co-59",
+      "Cobalt",
+      "Co"
      ]
     },
     {
@@ -3693,7 +4053,9 @@
      "tier": "low",
      "aliases": [
       "63Cu",
-      "Cu-63"
+      "Cu-63",
+      "Copper",
+      "Cu"
      ]
     },
     {
@@ -3709,7 +4071,9 @@
      "tier": "low",
      "aliases": [
       "67Zn",
-      "Zn-67"
+      "Zn-67",
+      "Zinc",
+      "Zn"
      ]
     },
     {
@@ -3733,7 +4097,9 @@
      "tier": "low",
      "aliases": [
       "103Rh",
-      "Rh-103"
+      "Rh-103",
+      "Rhodium",
+      "Rh"
      ]
     },
     {
@@ -3741,7 +4107,9 @@
      "tier": "low",
      "aliases": [
       "109Ag",
-      "Ag-109"
+      "Ag-109",
+      "Silver",
+      "Ag"
      ]
     },
     {
@@ -3765,7 +4133,9 @@
      "tier": "low",
      "aliases": [
       "199Hg",
-      "Hg-199"
+      "Hg-199",
+      "Mercury",
+      "Hg"
      ]
     },
     {
@@ -3773,7 +4143,9 @@
      "tier": "low",
      "aliases": [
       "207Pb",
-      "Pb-207"
+      "Pb-207",
+      "Lead",
+      "Pb"
      ]
     },
     {
@@ -3790,7 +4162,9 @@
      "aliases": [
       "183W",
       "W-183",
-      "Wolfram-183"
+      "Wolfram-183",
+      "Tungsten",
+      "W"
      ]
     },
     {
@@ -3798,7 +4172,9 @@
      "tier": "low",
      "aliases": [
       "127I",
-      "I-127"
+      "I-127",
+      "Iodine",
+      "I"
      ]
     },
     {
@@ -3806,7 +4182,9 @@
      "tier": "low",
      "aliases": [
       "51V",
-      "V-51"
+      "V-51",
+      "Vanadium",
+      "V"
      ]
     },
     {
@@ -4076,7 +4454,7 @@
     },
     {
      "answer": "Ruthenium-99",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "99Ru",
       "Ru-99"
@@ -4092,7 +4470,7 @@
     },
     {
      "answer": "Palladium-105",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "105Pd",
       "Pd-105"
@@ -4100,7 +4478,7 @@
     },
     {
      "answer": "Indium-115",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "115In",
       "In-115"
@@ -4124,7 +4502,7 @@
     },
     {
      "answer": "Krypton-83",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "83Kr",
       "Kr-83"
@@ -4140,7 +4518,7 @@
     },
     {
      "answer": "Osmium-187",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "187Os",
       "Os-187"
@@ -4164,7 +4542,7 @@
     },
     {
      "answer": "Rhenium-187",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "187Re",
       "Re-187"
@@ -4172,7 +4550,7 @@
     },
     {
      "answer": "Tantalum-181",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "181Ta",
       "Ta-181"
@@ -4180,7 +4558,7 @@
     },
     {
      "answer": "Iridium-193",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "193Ir",
       "Ir-193"
@@ -4199,12 +4577,14 @@
      "tier": "low",
      "aliases": [
       "197Au",
-      "Au-197"
+      "Au-197",
+      "Gold",
+      "Au"
      ]
     },
     {
      "answer": "Hafnium-177",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "177Hf",
       "Hf-177"
@@ -4220,7 +4600,7 @@
     },
     {
      "answer": "Vanadium-50",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "50V",
       "V-50"
@@ -4236,15 +4616,17 @@
     },
     {
      "answer": "Uranium-235",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "235U",
-      "U-235"
+      "U-235",
+      "Uranium",
+      "U"
      ]
     },
     {
      "answer": "Potassium-40",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "40K",
       "K-40"
@@ -4260,7 +4642,7 @@
     },
     {
      "answer": "Lutetium-175",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "175Lu",
       "Lu-175"
@@ -4292,7 +4674,7 @@
     },
     {
      "answer": "Thulium-169",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "169Tm",
       "Tm-169"
@@ -4300,7 +4682,7 @@
     },
     {
      "answer": "Holmium-165",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "165Ho",
       "Ho-165"
@@ -4308,7 +4690,7 @@
     },
     {
      "answer": "Praseodymium-141",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "141Pr",
       "Pr-141"
@@ -4316,7 +4698,7 @@
     },
     {
      "answer": "Terbium-159",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "159Tb",
       "Tb-159"
@@ -4324,7 +4706,7 @@
     },
     {
      "answer": "Erbium-167",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "167Er",
       "Er-167"
@@ -4372,7 +4754,7 @@
     },
     {
      "answer": "Samarium-147",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "147Sm",
       "Sm-147"
@@ -4396,7 +4778,7 @@
     },
     {
      "answer": "Lanthanum-138",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "138La",
       "La-138"
@@ -4410,12 +4792,17 @@
     "16O",
     "Sulfur-32",
     "Carbon-14",
-    "14C"
+    "14C",
+    "C-12",
+    "O-16",
+    "C-14",
+    "Helium-4",
+    "4He"
    ]
   },
   {
    "id": "elements-bioinorganic-14",
-   "text": "Name a molecule or ion that chemists or doctors use as a chelator: it grips a metal with two or more atoms",
+   "text": "Name a molecule that grabs onto metals (a chelator)",
    "difficulty": "medium",
    "family": "chelators",
    "note": "Chelate comes from chele, the Greek word for a crab's claw.",
@@ -4435,7 +4822,10 @@
       "Edetic acid",
       "Calcium EDTA",
       "Disodium EDTA",
-      "Versene"
+      "Versene",
+      "EDTA disodium",
+      "Edetate disodium",
+      "ethylene diamine tetraacetic acid"
      ]
     },
     {
@@ -4458,7 +4848,8 @@
      "tier": "high",
      "aliases": [
       "Citric acid",
-      "Sodium citrate"
+      "Sodium citrate",
+      "Citric"
      ]
     },
     {
@@ -4535,7 +4926,7 @@
     },
     {
      "answer": "Dimercaprol",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "BAL",
       "British anti-Lewisite"
@@ -4550,13 +4941,11 @@
     },
     {
      "answer": "Porphyrin",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
-      "Heme",
       "Protoporphyrin",
       "Protoporphyrin IX",
-      "Porphyrins",
-      "Haem"
+      "Porphyrins"
      ]
     },
     {
@@ -4569,11 +4958,12 @@
     },
     {
      "answer": "Crown ether",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "18-crown-6",
       "Crown ethers",
-      "15-crown-5"
+      "15-crown-5",
+      "Crown"
      ]
     },
     {
@@ -4764,7 +5154,8 @@
      "tier": "low",
      "aliases": [
       "His-tag",
-      "Hexahistidine"
+      "Hexahistidine",
+      "His"
      ]
     },
     {
@@ -4788,7 +5179,10 @@
     },
     {
      "answer": "Cysteine",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Cys"
+     ]
     },
     {
      "answer": "Phthalocyanine",
@@ -4886,13 +5280,17 @@
      ]
     },
     {
-     "answer": "Siderophores (any)",
+     "answer": "Siderophore",
      "tier": "low",
      "aliases": [
       "Siderophore",
       "Siderophores",
       "Hydroxamate",
-      "Hydroxamic acid"
+      "Hydroxamic acid",
+      "Siderophores (any)",
+      "Pyoverdine",
+      "Pyochelin",
+      "Yersiniabactin"
      ]
     },
     {
@@ -4916,14 +5314,15 @@
      "tier": "low"
     },
     {
-     "answer": "Calcium indicator dyes (Fura-2, Fluo-4)",
+     "answer": "Fura-2",
      "tier": "low",
      "aliases": [
       "Fura-2",
       "Fluo-4",
       "Fluo-3",
       "Indo-1",
-      "Quin-2"
+      "Quin-2",
+      "Calcium indicator dyes (Fura-2, Fluo-4)"
      ]
     },
     {
@@ -4972,7 +5371,7 @@
      ]
     },
     {
-     "answer": "Bisphosphonates (such as etidronate)",
+     "answer": "Bisphosphonate",
      "tier": "low",
      "aliases": [
       "Bisphosphonate",
@@ -4980,7 +5379,8 @@
       "Bisphosphonates",
       "Etidronate",
       "Etidronic acid",
-      "HEDP"
+      "HEDP",
+      "Bisphosphonates (such as etidronate)"
      ]
     },
     {
@@ -5004,33 +5404,33 @@
     },
     {
      "answer": "HBED",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "HBED-CC",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Phytochelatin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Phytochelatins"
      ]
     },
     {
      "answer": "EDDS",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ethylenediamine-N,N'-disuccinic acid"
      ]
     },
     {
      "answer": "HEDTA",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DiAmSar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sarcophagine",
       "Sar"
@@ -5038,53 +5438,53 @@
     },
     {
      "answer": "NODAGA",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "HYNIC",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Macropa",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PCTA",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CB-TE2A",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "HOPO",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "3,4,3-LI(1,2-HOPO)"
      ]
     },
     {
      "answer": "Eriochrome Black T",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Murexide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CDTA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DCTA"
      ]
     },
     {
      "answer": "Pyrithione",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TMEDA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tetramethylethylenediamine",
       "TEMED"
@@ -5092,14 +5492,105 @@
     },
     {
      "answer": "Gluconate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gluconic acid"
      ]
     },
     {
      "answer": "Elesclomol",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Ammonia",
+     "tier": "low",
+     "aliases": [
+      "NH3"
+     ]
+    },
+    {
+     "answer": "Cyanide",
+     "tier": "low",
+     "aliases": [
+      "CN",
+      "Cyanide ion"
+     ]
+    },
+    {
+     "answer": "Carbon monoxide",
+     "tier": "low",
+     "aliases": [
+      "CO"
+     ]
+    },
+    {
+     "answer": "Imidazole",
+     "tier": "low"
+    },
+    {
+     "answer": "Transferrin",
+     "tier": "low"
+    },
+    {
+     "answer": "Lactoferrin",
+     "tier": "low"
+    },
+    {
+     "answer": "Metallothionein",
+     "tier": "low",
+     "aliases": [
+      "Metallothioneins",
+      "MT"
+     ]
+    },
+    {
+     "answer": "Ferrichrome",
+     "tier": "low"
+    },
+    {
+     "answer": "EDDA",
+     "tier": "low"
+    },
+    {
+     "answer": "Ferrozine",
+     "tier": "low"
+    },
+    {
+     "answer": "Heme",
+     "tier": "high",
+     "aliases": [
+      "Haem"
+     ]
+    },
+    {
+     "answer": "Chlorophyll",
+     "tier": "low"
+    },
+    {
+     "answer": "Corrin",
+     "tier": "low"
+    },
+    {
+     "answer": "Ferritin",
+     "tier": "low"
+    },
+    {
+     "answer": "Calmodulin",
+     "tier": "low"
+    },
+    {
+     "answer": "Salicylic acid",
+     "tier": "low",
+     "aliases": [
+      "Salicylate"
+     ]
+    },
+    {
+     "answer": "Hemoglobin",
+     "tier": "low",
+     "aliases": [
+      "Haemoglobin"
+     ]
     }
    ],
    "reject": [
@@ -5110,8 +5601,8 @@
   },
   {
    "id": "elements-bioinorganic-15",
-   "text": "Name a metal or metalloid in a drug (sold or trialed), antacid or supplement; imaging and radioactive agents don't count",
-   "difficulty": "medium",
+   "text": "Name a metal used in a medicine or supplement",
+   "difficulty": "easy",
    "family": "medicinal-metals",
    "note": "Vitamin B12 is the only vitamin with a metal in it: a cobalt ion held in a corrin ring.",
    "sources": [
@@ -5122,44 +5613,57 @@
    "answers": [
     {
      "answer": "Platinum",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
-      "Pt"
+      "Pt",
+      "Cisplatin",
+      "Carboplatin",
+      "Oxaliplatin"
      ]
     },
     {
      "answer": "Iron",
      "tier": "well",
      "aliases": [
-      "Fe"
+      "Fe",
+      "Iron supplement",
+      "Iron pills",
+      "Ferrous sulfate"
      ]
     },
     {
      "answer": "Lithium",
      "tier": "high",
      "aliases": [
-      "Li"
+      "Li",
+      "Lithium carbonate"
      ]
     },
     {
      "answer": "Magnesium",
      "tier": "high",
      "aliases": [
-      "Mg"
+      "Mg",
+      "Magnesium supplement",
+      "Milk of magnesia"
      ]
     },
     {
      "answer": "Calcium",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "Ca"
+      "Ca",
+      "Calcium supplement",
+      "Calcium carbonate"
      ]
     },
     {
      "answer": "Zinc",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "Zn"
+      "Zn",
+      "Zinc lozenge",
+      "Zinc supplement"
      ]
     },
     {
@@ -5174,21 +5678,27 @@
      "answer": "Gold",
      "tier": "mid",
      "aliases": [
-      "Au"
+      "Au",
+      "Gold salts",
+      "Auranofin"
      ]
     },
     {
      "answer": "Silver",
      "tier": "mid",
      "aliases": [
-      "Ag"
+      "Ag",
+      "Silver nitrate",
+      "Colloidal silver"
      ]
     },
     {
      "answer": "Bismuth",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "Bi"
+      "Bi",
+      "Pepto-Bismol",
+      "Pepto Bismol"
      ]
     },
     {
@@ -5334,73 +5844,153 @@
     },
     {
      "answer": "Palladium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pd"
      ]
     },
     {
      "answer": "Gadolinium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gd"
      ]
     },
     {
      "answer": "Lutetium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lu"
      ]
     },
     {
      "answer": "Cerium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ce"
      ]
     },
     {
      "answer": "Nickel",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ni"
      ]
     },
     {
      "answer": "Hafnium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hf"
      ]
     },
     {
      "answer": "Rubidium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rb"
      ]
     },
     {
      "answer": "Germanium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ge"
+     ]
+    },
+    {
+     "answer": "Barium",
+     "tier": "low",
+     "aliases": [
+      "Ba",
+      "Barium sulfate",
+      "Barium meal"
+     ]
+    },
+    {
+     "answer": "Technetium",
+     "tier": "low",
+     "aliases": [
+      "Tc",
+      "Tc-99m"
+     ]
+    },
+    {
+     "answer": "Radium",
+     "tier": "low",
+     "aliases": [
+      "Ra"
+     ]
+    },
+    {
+     "answer": "Selenium",
+     "tier": "mid",
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "answer": "Cesium",
+     "tier": "low",
+     "aliases": [
+      "Cs",
+      "Caesium"
+     ]
+    },
+    {
+     "answer": "Yttrium",
+     "tier": "low",
+     "aliases": [
+      "Y"
+     ]
+    },
+    {
+     "answer": "Samarium",
+     "tier": "low",
+     "aliases": [
+      "Sm"
+     ]
+    },
+    {
+     "answer": "Indium",
+     "tier": "low",
+     "aliases": [
+      "In"
+     ]
+    },
+    {
+     "answer": "Thallium",
+     "tier": "low",
+     "aliases": [
+      "Tl"
+     ]
+    },
+    {
+     "answer": "Iridium",
+     "tier": "low",
+     "aliases": [
+      "Ir"
+     ]
+    },
+    {
+     "answer": "Actinium",
+     "tier": "low",
+     "aliases": [
+      "Ac"
      ]
     }
    ],
    "reject": [
-    "Cesium",
     "Curium",
-    "Selenium"
+    "Lead"
    ]
   },
   {
    "id": "elements-bioinorganic-16",
-   "text": "Name an element used to color fireworks or identified by the color it gives a flame",
-   "difficulty": "medium",
+   "text": "Name an element that gives fireworks or a flame its color",
+   "difficulty": "easy",
    "family": "flame-colors",
-   "note": "Helium was first spotted as an unexplained yellow line in the spectrum of the Sun, decades before anyone bottled it.",
+   "note": "Sodium glows so intensely yellow that even a trace of it in a flame can drown out the colors of other elements.",
    "sources": [
     "Wikipedia, Flame test, https://en.wikipedia.org/wiki/Flame_test",
     "Wikipedia, Timeline of chemical element discoveries, https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
@@ -5422,14 +6012,14 @@
     },
     {
      "answer": "Potassium",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "K"
      ]
     },
     {
      "answer": "Lithium",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Li"
      ]
@@ -5471,7 +6061,7 @@
     },
     {
      "answer": "Iron",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "Fe"
      ]
@@ -5666,84 +6256,86 @@
     },
     {
      "answer": "Radium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ra"
      ]
     },
     {
      "answer": "Tellurium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Te"
      ]
     },
     {
      "answer": "Molybdenum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mo"
      ]
     },
     {
      "answer": "Germanium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ge"
      ]
     },
     {
      "answer": "Zirconium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Zr"
      ]
     },
     {
      "answer": "Yttrium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Y"
      ]
     },
     {
      "answer": "Niobium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Nb"
      ]
     },
     {
      "answer": "Tantalum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ta"
      ]
     },
     {
      "answer": "Scandium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sc"
      ]
     },
     {
      "answer": "Beryllium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Be"
      ]
     },
     {
      "answer": "Hafnium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hf"
      ]
     }
    ],
    "reject": [
-    "Curium"
+    "Curium",
+    "Chlorine",
+    "Carbon dioxide"
    ]
   },
   {
@@ -6102,8 +6694,8 @@
   },
   {
    "id": "elements-bioinorganic-19",
-   "text": "Name a product, old or new, made with a radioactive element on purpose (food and medicine don't count)",
-   "difficulty": "medium",
+   "text": "Name a product made with something radioactive, now or in the past",
+   "difficulty": "easy",
    "family": "radioactive-things",
    "note": "A home smoke detector holds less than a microgram of americium-241, an element made in nuclear reactors.",
    "sources": [
@@ -6118,12 +6710,14 @@
       "Smoke detectors",
       "Smoke alarm",
       "Ionization smoke detector",
-      "Fire alarm"
+      "Fire alarm",
+      "Americium smoke detector",
+      "Smoke alarm detector"
      ]
     },
     {
      "answer": "Watch or clock dial",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Radium watch",
       "Watch",
@@ -6139,7 +6733,12 @@
       "Clocks",
       "Alarm clock",
       "Radium dials",
-      "Watch hands"
+      "Watch hands",
+      "Luminous clock",
+      "Luminous clocks",
+      "Glowing watch",
+      "Glow watch",
+      "Glow in the dark clock"
      ]
     },
     {
@@ -6156,14 +6755,19 @@
     },
     {
      "answer": "Nuclear weapon",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Atomic bomb",
       "Nuclear bomb",
       "Bomb",
       "Nuke",
       "Hydrogen bomb",
-      "Warhead"
+      "Warhead",
+      "Nuclear weapons",
+      "Nuclear bombs",
+      "Atom bomb",
+      "H-bomb",
+      "Plutonium bomb"
      ]
     },
     {
@@ -6174,7 +6778,11 @@
       "Nuclear reactor",
       "Fuel rods",
       "Reactor fuel",
-      "Nuclear fuel rods"
+      "Nuclear fuel rods",
+      "Nuclear power",
+      "Nuclear power plant",
+      "Uranium fuel",
+      "Reactor"
      ]
     },
     {
@@ -6184,7 +6792,10 @@
       "Radium paint",
       "Luminous paint",
       "Paint",
-      "Glow in the dark paint"
+      "Glow in the dark paint",
+      "Undark",
+      "Undark paint",
+      "Luminous dial paint"
      ]
     },
     {
@@ -6202,7 +6813,10 @@
       "Plates",
       "Orange plates",
       "Plate",
-      "Glaze"
+      "Glaze",
+      "Uranium glaze",
+      "Orange glaze",
+      "Fiesta"
      ]
     },
     {
@@ -6223,7 +6837,9 @@
       "Camping lantern",
       "Gas mantle",
       "Lantern mantles",
-      "Lanterns"
+      "Lanterns",
+      "Thoria mantle",
+      "Thoria lantern mantle"
      ]
     },
     {
@@ -6245,7 +6861,10 @@
       "Depleted uranium ammunition",
       "Armor-piercing shells",
       "Tank armor",
-      "Penetrator rounds"
+      "Penetrator rounds",
+      "Depleted uranium",
+      "Depleted uranium weapons",
+      "Anti-tank rounds"
      ]
     },
     {
@@ -6258,7 +6877,8 @@
       "Spacecraft battery",
       "Voyager",
       "Spacecraft",
-      "Mars rover"
+      "Mars rover",
+      "Cassini"
      ]
     },
     {
@@ -6301,7 +6921,8 @@
       "Revigator",
       "Radium tonic",
       "Radium water jar",
-      "Radium crock"
+      "Radium crock",
+      "Radioactive water"
      ]
     },
     {
@@ -6317,12 +6938,14 @@
      ]
     },
     {
-     "answer": "Radioactive toothpaste",
-     "tier": "low",
+     "answer": "Toothpaste",
+     "tier": "off",
      "aliases": [
       "Doramad toothpaste",
       "Toothpaste",
-      "Doramad"
+      "Doramad",
+      "Radium toothpaste",
+      "Radioactive toothpaste"
      ]
     },
     {
@@ -6355,7 +6978,8 @@
       "Thoriated welding rod",
       "TIG electrode",
       "Welding rods",
-      "Tungsten electrode"
+      "Tungsten electrode",
+      "Thoriated tungsten"
      ]
     },
     {
@@ -6379,7 +7003,8 @@
       "Glazed tile",
       "Ceramic tile",
       "Tile",
-      "Floor tile"
+      "Floor tile",
+      "Uranium tile"
      ]
     },
     {
@@ -6437,7 +7062,7 @@
     },
     {
      "answer": "Spark plugs",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Spark plug",
       "Polonium spark plugs"
@@ -6445,7 +7070,7 @@
     },
     {
      "answer": "Radioactive golf ball",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Golf ball",
       "Radio golf ball"
@@ -6453,7 +7078,7 @@
     },
     {
      "answer": "Lightning rod",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lightning arrestor",
       "Lightning rods"
@@ -6461,7 +7086,7 @@
     },
     {
      "answer": "Fluorescent lamp starter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lamp starter",
       "Glow starter",
@@ -6472,14 +7097,14 @@
     },
     {
      "answer": "Tape dispenser",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tape dispenser with monazite sand"
      ]
     },
     {
      "answer": "Light switch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Radium light switch",
       "Light pull",
@@ -6488,7 +7113,7 @@
     },
     {
      "answer": "Aircraft counterweight",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Counterweight",
       "Depleted uranium counterweight",
@@ -6497,22 +7122,84 @@
     },
     {
      "answer": "Uranium pencil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pencil"
+     ]
+    },
+    {
+     "answer": "Radiopharmaceutical",
+     "tier": "mid",
+     "aliases": [
+      "Medical isotopes",
+      "Medical isotope",
+      "Radiotracer",
+      "Tracer",
+      "PET tracer",
+      "FDG",
+      "Fludeoxyglucose",
+      "Radioisotope",
+      "Radioactive tracer",
+      "Technetium",
+      "Radiotracers"
+     ]
+    },
+    {
+     "answer": "Cigarettes",
+     "tier": "low",
+     "aliases": [
+      "Cigarette",
+      "Tobacco",
+      "Tobacco products",
+      "Cigars"
+     ]
+    },
+    {
+     "answer": "Radium chocolate",
+     "tier": "low",
+     "aliases": [
+      "Chocolate",
+      "Radioactive chocolate"
+     ]
+    },
+    {
+     "answer": "Thorotrast",
+     "tier": "low",
+     "aliases": [
+      "X-ray contrast agent"
+     ]
+    },
+    {
+     "answer": "Nuclear submarine",
+     "tier": "low",
+     "aliases": [
+      "Submarine",
+      "Nuclear ship",
+      "Aircraft carrier"
+     ]
+    },
+    {
+     "answer": "Brachytherapy seeds",
+     "tier": "low",
+     "aliases": [
+      "Radioactive seeds",
+      "Radium needles"
      ]
     }
    ],
    "reject": [
     "Banana",
     "Microwave",
-    "X-ray machine"
+    "X-ray machine",
+    "CT scanner",
+    "Cat litter",
+    "Granite countertop"
    ]
   },
   {
    "id": "elements-bioinorganic-20",
-   "text": "Name an element that people had in more or less pure form before 1700",
-   "difficulty": "medium",
+   "text": "Name an element that people knew about before 1700",
+   "difficulty": "easy",
    "family": "ancient-elements",
    "note": "Phosphorus, boiled out of urine in 1669, is the first element whose discoverer and discovery date are on record.",
    "sources": [
@@ -6561,7 +7248,10 @@
       "C",
       "Charcoal",
       "Diamond",
-      "Graphite"
+      "Graphite",
+      "Coal",
+      "Soot",
+      "Carbon black"
      ]
     },
     {
@@ -6597,7 +7287,7 @@
     },
     {
      "answer": "Phosphorus",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "P",
       "Phosphorous"
@@ -6626,27 +7316,27 @@
     },
     {
      "answer": "Bismuth",
-     "tier": "off",
+     "tier": "mid",
      "aliases": [
       "Bi"
      ]
-    },
-    {
-     "answer": "Hydrogen",
-     "tier": "off",
-     "aliases": [
-      "H",
-      "H2"
-     ]
     }
+   ],
+   "reject": [
+    "Oxygen",
+    "Brass",
+    "Bronze",
+    "Cobalt",
+    "Nickel",
+    "Steel"
    ]
   },
   {
    "id": "elements-bioinorganic-21",
-   "text": "Name a radioactive isotope used in medicine, now or in the past, for tests, scans or treatment (element and mass number)",
+   "text": "Name a radioactive isotope used in medicine",
    "difficulty": "medium",
    "family": "medical-radioisotopes",
-   "note": "Technetium-99m is used in more than 80% of nuclear medicine scans, though its element barely exists in nature.",
+   "note": "Technetium-99m is used in about 80% of nuclear medicine procedures, though its element barely exists in nature.",
    "sources": [
     "World Nuclear Association, Radioisotopes in Medicine, https://world-nuclear.org/information-library/non-power-nuclear-applications/radioisotopes-research/radioisotopes-in-medicine",
     "General knowledge: PET, SPECT, brachytherapy and older tracer isotopes of nuclear medicine"
@@ -6673,7 +7363,10 @@
       "131I",
       "I-131",
       "Radioiodine",
-      "Radioactive iodine"
+      "Radioactive iodine",
+      "Iodine",
+      "Radioactive iodine therapy",
+      "I"
      ]
     },
     {
@@ -6683,7 +7376,14 @@
       "18F",
       "F-18",
       "Fluorine",
-      "F"
+      "F",
+      "FDG",
+      "Fludeoxyglucose",
+      "Fluorodeoxyglucose",
+      "FDG-PET",
+      "PET tracer",
+      "Fluorine 18 FDG",
+      "18F-FDG"
      ]
     },
     {
@@ -6693,7 +7393,11 @@
       "177Lu",
       "Lu-177",
       "Lutetium",
-      "Lu"
+      "Lu",
+      "Lutathera",
+      "Pluvicto",
+      "Lu-PSMA",
+      "Lutetium dotatate"
      ]
     },
     {
@@ -6701,7 +7405,9 @@
      "tier": "high",
      "aliases": [
       "11C",
-      "C-11"
+      "C-11",
+      "Carbon",
+      "C"
      ]
     },
     {
@@ -6709,7 +7415,9 @@
      "tier": "high",
      "aliases": [
       "68Ga",
-      "Ga-68"
+      "Ga-68",
+      "Gallium",
+      "Ga"
      ]
     },
     {
@@ -6717,7 +7425,9 @@
      "tier": "high",
      "aliases": [
       "60Co",
-      "Co-60"
+      "Co-60",
+      "Cobalt",
+      "Co"
      ]
     },
     {
@@ -6725,7 +7435,10 @@
      "tier": "high",
      "aliases": [
       "223Ra",
-      "Ra-223"
+      "Ra-223",
+      "Xofigo",
+      "Radium",
+      "Ra"
      ]
     },
     {
@@ -6733,7 +7446,8 @@
      "tier": "mid",
      "aliases": [
       "125I",
-      "I-125"
+      "I-125",
+      "Iodine seeds"
      ]
     },
     {
@@ -6757,7 +7471,12 @@
      "tier": "mid",
      "aliases": [
       "90Y",
-      "Y-90"
+      "Y-90",
+      "Yttrium",
+      "Y",
+      "Zevalin",
+      "TheraSphere",
+      "SIR-Spheres"
      ]
     },
     {
@@ -6765,7 +7484,9 @@
      "tier": "mid",
      "aliases": [
       "64Cu",
-      "Cu-64"
+      "Cu-64",
+      "Copper",
+      "Cu"
      ]
     },
     {
@@ -6813,7 +7534,9 @@
      "tier": "mid",
      "aliases": [
       "111In",
-      "In-111"
+      "In-111",
+      "Indium",
+      "In"
      ]
     },
     {
@@ -6831,7 +7554,8 @@
      "tier": "mid",
      "aliases": [
       "32P",
-      "P-32"
+      "P-32",
+      "Phosphorus"
      ]
     },
     {
@@ -6858,7 +7582,10 @@
      "aliases": [
       "137Cs",
       "Cs-137",
-      "Caesium-137"
+      "Caesium-137",
+      "Cesium",
+      "Caesium",
+      "Cs"
      ]
     },
     {
@@ -6876,7 +7603,9 @@
      "tier": "mid",
      "aliases": [
       "133Xe",
-      "Xe-133"
+      "Xe-133",
+      "Xenon",
+      "Xe"
      ]
     },
     {
@@ -6903,7 +7632,10 @@
      "tier": "low",
      "aliases": [
       "89Sr",
-      "Sr-89"
+      "Sr-89",
+      "Metastron",
+      "Strontium",
+      "Sr"
      ]
     },
     {
@@ -6911,7 +7643,10 @@
      "tier": "low",
      "aliases": [
       "153Sm",
-      "Sm-153"
+      "Sm-153",
+      "Quadramet",
+      "Samarium",
+      "Sm"
      ]
     },
     {
@@ -6919,7 +7654,9 @@
      "tier": "low",
      "aliases": [
       "211At",
-      "At-211"
+      "At-211",
+      "Astatine",
+      "At"
      ]
     },
     {
@@ -6927,7 +7664,9 @@
      "tier": "low",
      "aliases": [
       "213Bi",
-      "Bi-213"
+      "Bi-213",
+      "Bismuth",
+      "Bi"
      ]
     },
     {
@@ -6935,7 +7674,9 @@
      "tier": "low",
      "aliases": [
       "212Pb",
-      "Pb-212"
+      "Pb-212",
+      "Lead",
+      "Pb"
      ]
     },
     {
@@ -6951,7 +7692,9 @@
      "tier": "low",
      "aliases": [
       "188Re",
-      "Re-188"
+      "Re-188",
+      "Rhenium",
+      "Re"
      ]
     },
     {
@@ -6967,7 +7710,9 @@
      "tier": "low",
      "aliases": [
       "166Ho",
-      "Ho-166"
+      "Ho-166",
+      "Holmium",
+      "Ho"
      ]
     },
     {
@@ -6975,7 +7720,9 @@
      "tier": "low",
      "aliases": [
       "99Mo",
-      "Mo-99"
+      "Mo-99",
+      "Molybdenum",
+      "Mo"
      ]
     },
     {
@@ -7007,7 +7754,9 @@
      "tier": "low",
      "aliases": [
       "103Pd",
-      "Pd-103"
+      "Pd-103",
+      "Palladium",
+      "Pd"
      ]
     },
     {
@@ -7015,7 +7764,9 @@
      "tier": "low",
      "aliases": [
       "51Cr",
-      "Cr-51"
+      "Cr-51",
+      "Chromium",
+      "Cr"
      ]
     },
     {
@@ -7031,7 +7782,9 @@
      "tier": "low",
      "aliases": [
       "161Tb",
-      "Tb-161"
+      "Tb-161",
+      "Terbium",
+      "Tb"
      ]
     },
     {
@@ -7055,7 +7808,9 @@
      "tier": "low",
      "aliases": [
       "198Au",
-      "Au-198"
+      "Au-198",
+      "Gold",
+      "Au"
      ]
     },
     {
@@ -7063,7 +7818,9 @@
      "tier": "low",
      "aliases": [
       "59Fe",
-      "Fe-59"
+      "Fe-59",
+      "Iron",
+      "Fe"
      ]
     },
     {
@@ -7079,7 +7836,9 @@
      "tier": "low",
      "aliases": [
       "81mKr",
-      "Kr-81m"
+      "Kr-81m",
+      "Krypton",
+      "Kr"
      ]
     },
     {
@@ -7087,7 +7846,9 @@
      "tier": "low",
      "aliases": [
       "24Na",
-      "Na-24"
+      "Na-24",
+      "Sodium",
+      "Na"
      ]
     },
     {
@@ -7095,7 +7856,9 @@
      "tier": "low",
      "aliases": [
       "42K",
-      "K-42"
+      "K-42",
+      "Potassium",
+      "K"
      ]
     },
     {
@@ -7111,7 +7874,9 @@
      "tier": "low",
      "aliases": [
       "227Th",
-      "Th-227"
+      "Th-227",
+      "Thorium",
+      "Th"
      ]
     },
     {
@@ -7127,7 +7892,9 @@
      "tier": "low",
      "aliases": [
       "75Se",
-      "Se-75"
+      "Se-75",
+      "Selenium",
+      "Se"
      ]
     },
     {
@@ -7157,10 +7924,11 @@
     },
     {
      "answer": "Plutonium-238",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "238Pu",
-      "Pu-238"
+      "Pu-238",
+      "Plutonium"
      ]
     },
     {
@@ -7181,7 +7949,7 @@
     },
     {
      "answer": "Copper-60",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "60Cu",
       "Cu-60"
@@ -7189,15 +7957,16 @@
     },
     {
      "answer": "Calcium-47",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "47Ca",
-      "Ca-47"
+      "Ca-47",
+      "Calcium"
      ]
     },
     {
      "answer": "Cobalt-58",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "58Co",
       "Co-58"
@@ -7205,7 +7974,7 @@
     },
     {
      "answer": "Erbium-169",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "169Er",
       "Er-169"
@@ -7213,7 +7982,7 @@
     },
     {
      "answer": "Dysprosium-165",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "165Dy",
       "Dy-165"
@@ -7221,7 +7990,7 @@
     },
     {
      "answer": "Ytterbium-169",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "169Yb",
       "Yb-169"
@@ -7229,7 +7998,7 @@
     },
     {
      "answer": "Gadolinium-153",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "153Gd",
       "Gd-153"
@@ -7237,10 +8006,12 @@
     },
     {
      "answer": "Californium-252",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "252Cf",
-      "Cf-252"
+      "Cf-252",
+      "Californium",
+      "Cf"
      ]
     },
     {
@@ -7248,12 +8019,14 @@
      "tier": "low",
      "aliases": [
       "241Am",
-      "Am-241"
+      "Am-241",
+      "Americium",
+      "Am"
      ]
     },
     {
      "answer": "Tin-117m",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "117mSn",
       "Sn-117m"
@@ -7261,7 +8034,7 @@
     },
     {
      "answer": "Yttrium-86",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "86Y",
       "Y-86"
@@ -7269,7 +8042,7 @@
     },
     {
      "answer": "Bromine-76",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "76Br",
       "Br-76"
@@ -7277,7 +8050,7 @@
     },
     {
      "answer": "Xenon-127",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "127Xe",
       "Xe-127"
@@ -7285,7 +8058,7 @@
     },
     {
      "answer": "Calcium-45",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "45Ca",
       "Ca-45"
@@ -7296,12 +8069,14 @@
      "tier": "low",
      "aliases": [
       "222Rn",
-      "Rn-222"
+      "Rn-222",
+      "Radon",
+      "Rn"
      ]
     },
     {
      "answer": "Mercury-197",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "197Hg",
       "Hg-197"
@@ -7309,7 +8084,7 @@
     },
     {
      "answer": "Mercury-203",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "203Hg",
       "Hg-203"
@@ -7317,7 +8092,7 @@
     },
     {
      "answer": "Indium-113m",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "113mIn",
       "In-113m"
@@ -7325,7 +8100,7 @@
     },
     {
      "answer": "Cobalt-55",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "55Co",
       "Co-55"
@@ -7333,7 +8108,7 @@
     },
     {
      "answer": "Tantalum-182",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "182Ta",
       "Ta-182"
@@ -7341,7 +8116,7 @@
     },
     {
      "answer": "Phosphorus-33",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "33P",
       "P-33"
@@ -7361,7 +8136,11 @@
     "13C",
     "Deuterium",
     "Gadolinium",
-    "Barium"
+    "Barium",
+    "Carbon-12",
+    "Uranium",
+    "Hydrogen-1",
+    "Fluorine-19"
    ]
   },
   {

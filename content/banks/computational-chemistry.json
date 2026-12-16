@@ -95,8 +95,8 @@
   },
   {
    "id": "computational-chemistry-02",
-   "text": "Name a word that a letter stands for in any of these: SMILES, QSAR, ADMET, RMSD",
-   "difficulty": "easy",
+   "text": "Name a word in the full name behind SMILES, QSAR, ADMET or RMSD",
+   "difficulty": "medium",
    "family": "acronym-words",
    "note": "SMILES began in the 1980s with David Weininger at a US Environmental Protection Agency lab in Duluth, Minnesota.",
    "sources": [
@@ -111,7 +111,8 @@
      "tier": "well",
      "aliases": [
       "tox",
-      "toxicology"
+      "toxicology",
+      "toxic"
      ]
     },
     {
@@ -123,7 +124,7 @@
     },
     {
      "answer": "Molecular",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "molecule"
      ]
@@ -132,18 +133,23 @@
      "answer": "Absorption",
      "tier": "high",
      "aliases": [
-      "adsorption"
+      "absorb"
      ]
     },
     {
      "answer": "Distribution",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "distributed"
+     ]
     },
     {
      "answer": "Excretion",
      "tier": "high",
      "aliases": [
-      "elimination"
+      "elimination",
+      "excrete",
+      "excreted"
      ]
     },
     {
@@ -186,36 +192,50 @@
     },
     {
      "answer": "Mean",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "average"
+     ]
     },
     {
      "answer": "Square",
      "tier": "mid",
      "aliases": [
-      "squared"
+      "squared",
+      "squares",
+      "squaring"
      ]
     },
     {
      "answer": "Deviation",
      "tier": "mid",
      "aliases": [
-      "difference"
+      "difference",
+      "deviations",
+      "deviate"
      ]
     },
     {
      "answer": "System",
      "tier": "low",
      "aliases": [
-      "specification"
+      "specification",
+      "systems"
      ]
     },
     {
      "answer": "Line",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "lines"
+     ]
     },
     {
      "answer": "Input",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "inputs"
+     ]
     },
     {
      "answer": "Entry",
@@ -225,8 +245,8 @@
   },
   {
    "id": "computational-chemistry-03",
-   "text": "Name a program, app or web tool made for drawing 2D chemical structures (released by the end of 2025)",
-   "difficulty": "easy",
+   "text": "Name a program or app for drawing chemical structures",
+   "difficulty": "medium",
    "family": "structure-drawing",
    "note": "ChemDraw was conceived in 1985 by Sally Evans, David Evans and Stewart Rubenstein, and shown at a Gordon conference that July.",
    "sources": [
@@ -247,7 +267,10 @@
       "ChemOffice",
       "Perkin Elmer ChemDraw",
       "Revvity ChemDraw",
-      "chemdraw online"
+      "chemdraw online",
+      "Chemdraw",
+      "CambridgeSoft ChemDraw",
+      "ChemBioDraw"
      ]
     },
     {
@@ -423,11 +446,11 @@
     },
     {
      "answer": "SketchEl",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "GChemPaint",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GNOME Chemistry Utils",
       "GChemUtils"
@@ -435,11 +458,11 @@
     },
     {
      "answer": "PIKAChU",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Elemental",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Dotmatics Elemental",
       "Dotmatics"
@@ -447,15 +470,114 @@
     },
     {
      "answer": "Chemicalize",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ChemicPen",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Avogadro",
+     "tier": "mid",
+     "aliases": [
+      "Avogadro2",
+      "Avogadro 2"
+     ]
+    },
+    {
+     "answer": "Chem3D",
+     "tier": "low",
+     "aliases": [
+      "ChemDraw 3D",
+      "Chem 3D",
+      "ChemDraw3D"
+     ]
+    },
+    {
+     "answer": "RDKit",
+     "tier": "low",
+     "aliases": [
+      "rdkit",
+      "RDKit Draw"
+     ]
+    },
+    {
+     "answer": "PowerPoint",
+     "tier": "mid",
+     "aliases": [
+      "Microsoft PowerPoint",
+      "PPT",
+      "Powerpoint"
+     ]
+    },
+    {
+     "answer": "Illustrator",
+     "tier": "low",
+     "aliases": [
+      "Adobe Illustrator"
+     ]
+    },
+    {
+     "answer": "Maestro",
+     "tier": "low",
+     "aliases": [
+      "Schrodinger Maestro",
+      "Schrodinger",
+      "Schrödinger",
+      "2D Sketcher"
+     ]
+    },
+    {
+     "answer": "Chemix",
+     "tier": "low",
+     "aliases": [
+      "Chemix Lab Editor"
+     ]
+    },
+    {
+     "answer": "BioRender",
+     "tier": "low",
+     "aliases": [
+      "Biorender",
+      "Bio Render"
+     ]
+    },
+    {
+     "answer": "Keynote",
+     "tier": "low"
+    },
+    {
+     "answer": "Google Slides",
+     "tier": "low"
+    },
+    {
+     "answer": "Inkscape",
+     "tier": "low"
+    },
+    {
+     "answer": "Affinity Designer",
+     "tier": "low"
+    },
+    {
+     "answer": "Microsoft Word",
+     "tier": "low",
+     "aliases": [
+      "Word",
+      "MS Word"
+     ]
+    },
+    {
+     "answer": "Microsoft Paint",
+     "tier": "off",
+     "aliases": [
+      "Paint",
+      "MS Paint",
+      "Paint 3D",
+      "mspaint"
+     ]
     }
    ],
    "reject": [
-    "chem3D",
     "pymol"
    ]
   },
@@ -691,7 +813,7 @@
   },
   {
    "id": "computational-chemistry-05",
-   "text": "Name an online database where a chemist can look up small molecules (live by the end of 2025)",
+   "text": "Name a website where you can look up a molecule",
    "difficulty": "easy",
    "family": "chemical-databases",
    "note": "PubChem went live in 2004 as part of an NIH program and had passed 100 million unique structures by 2020.",
@@ -705,7 +827,13 @@
      "answer": "PubChem",
      "tier": "well",
      "aliases": [
-      "pub chem"
+      "pub chem",
+      "PubChem compound",
+      "pubchem website",
+      "NCBI PubChem",
+      "NIH PubChem",
+      "pubchem.ncbi.nlm.nih.gov",
+      "NCBI"
      ]
     },
     {
@@ -716,7 +844,10 @@
       "CAS SciFinder",
       "CAS",
       "scifindern",
-      "CAS registry"
+      "CAS registry",
+      "SciFinderN",
+      "CAS SciFinder-n",
+      "CAS SciFinder Discovery Platform"
      ]
     },
     {
@@ -751,7 +882,8 @@
       "wwPDB",
       "PDBj",
       "PDBeChem",
-      "Ligand Expo"
+      "Ligand Expo",
+      "Protein Data Bank in Europe"
      ]
     },
     {
@@ -935,7 +1067,8 @@
      "aliases": [
       "drugs at FDA",
       "FDA Orange Book",
-      "Orange Book"
+      "Orange Book",
+      "FDA"
      ]
     },
     {
@@ -995,12 +1128,14 @@
     },
     {
      "answer": "Sigma-Aldrich",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Sigma",
       "Millipore Sigma",
       "MilliporeSigma",
-      "Aldrich"
+      "Aldrich",
+      "Sigma catalog",
+      "Millipore"
      ]
     },
     {
@@ -1056,10 +1191,6 @@
     },
     {
      "answer": "STITCH",
-     "tier": "low"
-    },
-    {
-     "answer": "QM9",
      "tier": "low"
     },
     {
@@ -1147,7 +1278,7 @@
     },
     {
      "answer": "ECHA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "REACH",
       "ECHA CHEM"
@@ -1155,11 +1286,11 @@
     },
     {
      "answer": "KNApSAcK",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SuperNatural",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Super Natural II",
       "SuperNatural II",
@@ -1167,16 +1298,15 @@
      ]
     },
     {
-     "answer": "Supernatural Drug",
-     "tier": "off",
+     "answer": "SuperDRUG2",
+     "tier": "low",
      "aliases": [
-      "SuperDRUG2",
       "SuperDRUG"
      ]
     },
     {
      "answer": "Binding MOAD",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BindingMOAD",
       "MOAD"
@@ -1184,45 +1314,45 @@
     },
     {
      "answer": "NPASS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Open Reaction Database",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ORD"
      ]
     },
     {
      "answer": "ChemIDplus",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pharos",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CosIng",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Comparative Toxicogenomics Database",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CTD"
      ]
     },
     {
      "answer": "Phenol-Explorer",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TDR Targets",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Golm Metabolome Database",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GMD",
       "Golm"
@@ -1230,25 +1360,157 @@
     },
     {
      "answer": "GlyTouCan",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "IEDB",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Immune Epitope Database"
      ]
     },
     {
      "answer": "Rhea",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Wikipedia",
+     "tier": "well",
+     "aliases": [
+      "wiki",
+      "Wikipedia chembox",
+      "chembox"
+     ]
+    },
+    {
+     "answer": "Google",
+     "tier": "mid",
+     "aliases": [
+      "Google search",
+      "search engine"
+     ]
+    },
+    {
+     "answer": "UniProt",
+     "tier": "mid",
+     "aliases": [
+      "UniProtKB",
+      "Uniprot"
+     ]
+    },
+    {
+     "answer": "Wolfram Alpha",
+     "tier": "low",
+     "aliases": [
+      "WolframAlpha",
+      "Wolfram"
+     ]
+    },
+    {
+     "answer": "ChemExper",
+     "tier": "low",
+     "aliases": [
+      "Chemexper"
+     ]
+    },
+    {
+     "answer": "Molbase",
+     "tier": "low"
+    },
+    {
+     "answer": "Chemicalize",
+     "tier": "low",
+     "aliases": [
+      "ChemAxon Chemicalize"
+     ]
+    },
+    {
+     "answer": "Bing",
+     "tier": "low"
+    },
+    {
+     "answer": "Google Scholar",
+     "tier": "low"
+    },
+    {
+     "answer": "PubMed",
+     "tier": "low"
+    },
+    {
+     "answer": "WebMD",
+     "tier": "low"
+    },
+    {
+     "answer": "ChatGPT",
+     "tier": "low",
+     "aliases": [
+      "OpenAI",
+      "AI chatbot"
+     ]
+    },
+    {
+     "answer": "Fisher Scientific",
+     "tier": "low",
+     "aliases": [
+      "Thermo Fisher",
+      "Fisher",
+      "Thermo",
+      "Thermo Scientific",
+      "Alfa Aesar"
+     ]
+    },
+    {
+     "answer": "TCI Chemicals",
+     "tier": "low",
+     "aliases": [
+      "TCI",
+      "TCI America"
+     ]
+    },
+    {
+     "answer": "Cayman Chemical",
+     "tier": "low",
+     "aliases": [
+      "Cayman"
+     ]
+    },
+    {
+     "answer": "Tocris",
+     "tier": "low"
+    },
+    {
+     "answer": "Selleck Chemicals",
+     "tier": "low",
+     "aliases": [
+      "Selleck",
+      "Selleckchem"
+     ]
+    },
+    {
+     "answer": "Combi-Blocks",
+     "tier": "low"
+    },
+    {
+     "answer": "Ambeed",
+     "tier": "low"
+    },
+    {
+     "answer": "VWR",
+     "tier": "low",
+     "aliases": [
+      "Avantor"
+     ]
+    },
+    {
+     "answer": "MolView",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "computational-chemistry-06",
-   "text": "Name a file format or extension for molecular structures, drawings, simulations or docking (in use by the end of 2025)",
-   "difficulty": "easy",
+   "text": "Name a file format for molecules or protein structures",
+   "difficulty": "medium",
    "family": "structure-file-formats",
    "note": "Open Babel 3 lists support for 146 chemical file formats, and its manual calls chemists 'a very imaginative group' for it.",
    "sources": [
@@ -1264,7 +1526,9 @@
       "Protein Data Bank",
       "protein data bank format",
       "pdb file",
-      "ent"
+      "ent",
+      "PDB format",
+      ".pdb"
      ]
     },
     {
@@ -1293,7 +1557,10 @@
       "SD file",
       "structure data file",
       "structure-data file",
-      "sd"
+      "sd",
+      "sdf file",
+      "SD",
+      ".sdf"
      ]
     },
     {
@@ -1302,7 +1569,13 @@
      "aliases": [
       "molfile",
       "MDL molfile",
-      "mol file"
+      "mol file",
+      "MOL V2000",
+      "mol3000",
+      "MOL V3000",
+      "V2000",
+      "V3000",
+      "mol file format"
      ]
     },
     {
@@ -1311,7 +1584,10 @@
      "aliases": [
       "ChemDraw",
       "ChemDraw binary",
-      "cdxml"
+      "cdxml",
+      "ChemDraw cdx",
+      "cdx file",
+      "ChemDraw file"
      ]
     },
     {
@@ -1319,7 +1595,9 @@
      "tier": "high",
      "aliases": [
       "smi",
-      "smiles file"
+      "smiles file",
+      "SMILES string",
+      "smiles notation"
      ]
     },
     {
@@ -1404,7 +1682,9 @@
       "parm7",
       "parm",
       "AMBER topology",
-      "prmtop file"
+      "prmtop file",
+      "AMBER prmtop",
+      "prmtop"
      ]
     },
     {
@@ -1437,7 +1717,10 @@
      "aliases": [
       "Gaussian input",
       "com",
-      "gaussian input file"
+      "gaussian input file",
+      "com file",
+      ".com",
+      "Gaussian com"
      ]
     },
     {
@@ -1455,7 +1738,9 @@
      "aliases": [
       "Maestro",
       "maegz",
-      "maestro format"
+      "maestro format",
+      "Maestro file",
+      "mae file"
      ]
     },
     {
@@ -1625,7 +1910,13 @@
     },
     {
      "answer": "STL",
-     "tier": "low"
+     "tier": "off",
+     "aliases": [
+      "stl file",
+      ".stl",
+      "3D printing file",
+      "stereolithography"
+     ]
     },
     {
      "answer": "WRL",
@@ -1643,26 +1934,26 @@
     },
     {
      "answer": "TNG",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "OpenDX",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dx"
      ]
     },
     {
      "answer": "MDP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "BGF",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "H5MD",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "h5",
       "hdf5",
@@ -1671,18 +1962,18 @@
     },
     {
      "answer": "HIN",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HyperChem"
      ]
     },
     {
      "answer": "EDR",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CAR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Insight II",
       "arc"
@@ -1690,20 +1981,45 @@
     },
     {
      "answer": "ModelCIF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ma-cif"
      ]
     },
     {
      "answer": "FPS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DLG",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "docking log"
+     ]
+    },
+    {
+     "answer": "SMARTS",
+     "tier": "low",
+     "aliases": [
+      "smarts pattern"
+     ]
+    },
+    {
+     "answer": "CSV",
+     "tier": "low",
+     "aliases": [
+      "comma separated values",
+      "csv file"
+     ]
+    },
+    {
+     "answer": "Excel spreadsheet",
+     "tier": "low",
+     "aliases": [
+      "excel",
+      "xlsx",
+      "xls",
+      "excel file"
      ]
     }
    ],
@@ -1713,14 +2029,15 @@
   },
   {
    "id": "computational-chemistry-07",
-   "text": "Name a program or website for viewing 3D molecular structures (released by the end of 2025)",
-   "difficulty": "easy",
+   "text": "Name a program or website for viewing 3D molecules",
+   "difficulty": "medium",
    "family": "molecular-viewers",
-   "note": "PyMOL first came out in 2000, the work of Warren DeLano; Schrödinger, Inc. took it over in 2010.",
+   "note": "In 2015 a University of Hull team released MolCraft, a Minecraft world full of giant walk-through proteins from the Protein Data Bank.",
    "sources": [
     "Wikipedia, List of molecular graphics systems, https://en.wikipedia.org/wiki/List_of_molecular_graphics_systems",
     "Wikipedia, PyMOL, https://en.wikipedia.org/wiki/PyMOL",
-    "General knowledge: viewers used in structural biology"
+    "General knowledge: viewers used in structural biology",
+    "MolCraft, a Minecraft world of molecules, https://www.smithsonianmag.com/smart-news/minecraft-world-lets-you-explore-chemicals-close-and-personal-180957165/"
    ],
    "answers": [
     {
@@ -1737,12 +2054,13 @@
      "tier": "high",
      "aliases": [
       "UCSF ChimeraX",
-      "chimera x"
+      "chimera x",
+      "ChimeraX by UCSF"
      ]
     },
     {
      "answer": "Chimera",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "UCSF Chimera"
      ]
@@ -1760,10 +2078,12 @@
      "aliases": [
       "Molstar",
       "mol star",
-      "RCSB",
-      "RCSB PDB",
-      "PDB website",
-      "PDB"
+      "RCSB viewer",
+      "RCSB 3D viewer",
+      "Mol Star Viewer",
+      "Molstar viewer",
+      "Mol viewer",
+      "Mol* Viewer"
      ]
     },
     {
@@ -2048,11 +2368,12 @@
      "tier": "low"
     },
     {
-     "answer": "Molecular Nodes",
+     "answer": "Blender",
      "tier": "low",
      "aliases": [
-      "Blender",
-      "MolecularNodes"
+      "Molecular Nodes",
+      "MolecularNodes",
+      "Blender Molecular Nodes"
      ]
     },
     {
@@ -2102,7 +2423,7 @@
     },
     {
      "answer": "Kinemage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KiNG",
       "Mage"
@@ -2110,78 +2431,143 @@
     },
     {
      "answer": "Ribbons",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "RasTop",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Raster3D",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ascalaph Designer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Ascalaph"
      ]
     },
     {
      "answer": "Molekel",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Protein Explorer",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "WHAT IF",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sirius",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "BALLView",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BALL"
      ]
     },
     {
      "answer": "Frodo",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Jamol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ECCE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Amira",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Avizo"
      ]
     },
     {
      "answer": "Grasp",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GRASP2"
      ]
+    },
+    {
+     "answer": "Olex2",
+     "tier": "low",
+     "aliases": [
+      "Olex 2"
+     ]
+    },
+    {
+     "answer": "WebMO",
+     "tier": "low",
+     "aliases": [
+      "Web MO"
+     ]
+    },
+    {
+     "answer": "ChemTube3D",
+     "tier": "low",
+     "aliases": [
+      "ChemTube 3D",
+      "ChemTube"
+     ]
+    },
+    {
+     "answer": "PubChem 3D viewer",
+     "tier": "low",
+     "aliases": [
+      "PubChem",
+      "PubChem 3D conformer"
+     ]
+    },
+    {
+     "answer": "Unity",
+     "tier": "low",
+     "aliases": [
+      "Unity VR",
+      "Unity engine"
+     ]
+    },
+    {
+     "answer": "Protein Data Bank",
+     "tier": "high",
+     "aliases": [
+      "RCSB",
+      "RCSB PDB",
+      "PDB website",
+      "PDB",
+      "PDBe",
+      "PDBe-KB",
+      "RCSB website",
+      "wwPDB",
+      "PDB viewer"
+     ]
+    },
+    {
+     "answer": "Minecraft",
+     "tier": "off",
+     "aliases": [
+      "MolCraft",
+      "Minecraft MolCraft"
+     ]
+    },
+    {
+     "answer": "Sketchfab",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "computational-chemistry-08",
-   "text": "Name a built-in style for drawing a molecule in PyMOL or VMD, such as a menu choice under 'show'",
-   "difficulty": "easy",
+   "text": "Name a style for drawing a protein in PyMOL, such as cartoon",
+   "difficulty": "medium",
    "family": "molecule-drawing-styles",
    "note": "VMD's 'Licorice' and PyMOL's 'sticks' are the same idea: atoms and bonds drawn at one thickness.",
    "sources": [
@@ -2195,7 +2581,12 @@
      "aliases": [
       "cartoons",
       "NewCartoon",
-      "new cartoon"
+      "new cartoon",
+      "cartoon ribbon",
+      "new cartoon ribbon",
+      "ribbon cartoon",
+      "cartoon loop",
+      "cartoon tube"
      ]
     },
     {
@@ -2218,7 +2609,12 @@
       "QuickSurf",
       "MSMS",
       "quick surf",
-      "surfaces"
+      "surfaces",
+      "transparent surface",
+      "solvent surface",
+      "molecular surface view",
+      "solvent-accessible surface",
+      "SAS"
      ]
     },
     {
@@ -2249,14 +2645,22 @@
      "aliases": [
       "line",
       "wire",
-      "wireframe"
+      "wireframe",
+      "lines wire",
+      "wire frame"
      ]
     },
     {
      "answer": "Mesh",
      "tier": "high",
      "aliases": [
-      "meshes"
+      "meshes",
+      "electron density",
+      "isomesh",
+      "density mesh",
+      "map mesh",
+      "electron density map",
+      "isosurface mesh"
      ]
     },
     {
@@ -2275,7 +2679,10 @@
      "aliases": [
       "dot",
       "dotted",
-      "points"
+      "points",
+      "dot surface",
+      "dot_surface",
+      "dot spheres"
      ]
     },
     {
@@ -2294,10 +2701,12 @@
     },
     {
      "answer": "Putty",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "B-factor putty",
-      "cartoon putty"
+      "cartoon putty",
+      "sausage",
+      "silly putty"
      ]
     },
     {
@@ -2370,49 +2779,59 @@
     },
     {
      "answer": "Beads",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bead"
      ]
     },
     {
      "answer": "Twister",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PaperChain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "paper chain"
      ]
     },
     {
      "answer": "Polyhedra",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polyhedron"
      ]
     },
     {
      "answer": "Solvent",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Extent",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Field lines",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FieldLines"
+     ]
+    },
+    {
+     "answer": "Cavities",
+     "tier": "low",
+     "aliases": [
+      "cavities and pockets",
+      "pockets",
+      "cavity surface",
+      "cavity"
      ]
     }
    ]
   },
   {
    "id": "computational-chemistry-09",
-   "text": "Name a molecule whose SMILES needs only one to three letters and nothing else (hydrogens are implied)",
+   "text": "Name a molecule you can write in SMILES with three letters or fewer",
    "difficulty": "medium",
    "family": "short-smiles",
    "note": "Chloromethane in SMILES is CCl: three letters but only two atoms, because the hydrogens are left for the software to fill in.",
@@ -2430,7 +2849,7 @@
     },
     {
      "answer": "Ethane",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "CC",
       "C2H6"
@@ -2948,7 +3367,7 @@
     },
     {
      "answer": "Trioxidane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OOO",
       "hydrogen trioxide"
@@ -2956,14 +3375,14 @@
     },
     {
      "answer": "Triazane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NNN"
      ]
     },
     {
      "answer": "Trisulfane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SSS",
       "hydrogen trisulfide"
@@ -2971,7 +3390,7 @@
     },
     {
      "answer": "Oxygen difluoride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FOF",
       "OF2"
@@ -2979,21 +3398,21 @@
     },
     {
      "answer": "Dimethylphosphine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CPC"
      ]
     },
     {
      "answer": "Methanedithiol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SCS"
      ]
     },
     {
      "answer": "Methyldisulfane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CSS",
       "SSC",
@@ -3002,7 +3421,7 @@
     },
     {
      "answer": "Methanediamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NCN",
       "diaminomethane"
@@ -3010,7 +3429,7 @@
     },
     {
      "answer": "Bromamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NBr",
       "BrN"
@@ -3018,7 +3437,7 @@
     },
     {
      "answer": "Ethylphosphine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CCP",
       "PCC"
@@ -3026,7 +3445,7 @@
     },
     {
      "answer": "Fluoroiodomethane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FCI",
       "ICF"
@@ -3034,7 +3453,7 @@
     },
     {
      "answer": "Sulfur difluoride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FSF",
       "SF2"
@@ -3042,7 +3461,7 @@
     },
     {
      "answer": "Methylborane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CB",
       "BC"
@@ -3050,7 +3469,7 @@
     },
     {
      "answer": "Difluoramine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FNF",
       "difluoroamine"
@@ -3058,7 +3477,7 @@
     },
     {
      "answer": "Fluoroamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NF",
       "FN",
@@ -3068,33 +3487,277 @@
     },
     {
      "answer": "Iodine monofluoride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IF",
       "FI"
      ]
+    },
+    {
+     "answer": "Carbon dioxide",
+     "tier": "high",
+     "aliases": [
+      "CO2",
+      "carbonic anhydride",
+      "dry ice"
+     ]
+    },
+    {
+     "answer": "Ethylene",
+     "tier": "high",
+     "aliases": [
+      "ethene",
+      "C2H4"
+     ]
+    },
+    {
+     "answer": "Formaldehyde",
+     "tier": "high",
+     "aliases": [
+      "methanal",
+      "CH2O",
+      "formalin"
+     ]
+    },
+    {
+     "answer": "Acetylene",
+     "tier": "mid",
+     "aliases": [
+      "ethyne",
+      "C2H2"
+     ]
+    },
+    {
+     "answer": "Hydrogen",
+     "tier": "mid",
+     "aliases": [
+      "H2",
+      "[H][H]",
+      "dihydrogen",
+      "hydrogen gas"
+     ]
+    },
+    {
+     "answer": "Nitrogen",
+     "tier": "mid",
+     "aliases": [
+      "N2",
+      "dinitrogen",
+      "nitrogen gas"
+     ]
+    },
+    {
+     "answer": "Oxygen",
+     "tier": "mid",
+     "aliases": [
+      "O2",
+      "dioxygen",
+      "oxygen gas"
+     ]
+    },
+    {
+     "answer": "Hydrogen cyanide",
+     "tier": "mid",
+     "aliases": [
+      "HCN",
+      "prussic acid",
+      "hydrocyanic acid",
+      "cyanide"
+     ]
+    },
+    {
+     "answer": "Formic acid",
+     "tier": "mid",
+     "aliases": [
+      "HCOOH",
+      "methanoic acid"
+     ]
+    },
+    {
+     "answer": "Acetaldehyde",
+     "tier": "mid",
+     "aliases": [
+      "ethanal",
+      "CH3CHO"
+     ]
+    },
+    {
+     "answer": "Acetonitrile",
+     "tier": "mid",
+     "aliases": [
+      "MeCN",
+      "ACN",
+      "methyl cyanide"
+     ]
+    },
+    {
+     "answer": "Propene",
+     "tier": "mid",
+     "aliases": [
+      "propylene"
+     ]
+    },
+    {
+     "answer": "Cyclopropane",
+     "tier": "mid",
+     "aliases": [
+      "C1CC1",
+      "C3H6 ring"
+     ]
+    },
+    {
+     "answer": "Carbon monoxide",
+     "tier": "mid",
+     "aliases": [
+      "carbon monoxide gas"
+     ]
+    },
+    {
+     "answer": "Ethylene oxide",
+     "tier": "low",
+     "aliases": [
+      "oxirane",
+      "epoxyethane",
+      "C1CO1"
+     ]
+    },
+    {
+     "answer": "Propyne",
+     "tier": "low",
+     "aliases": [
+      "methylacetylene"
+     ]
+    },
+    {
+     "answer": "Formamide",
+     "tier": "low",
+     "aliases": [
+      "methanamide"
+     ]
+    },
+    {
+     "answer": "Carbon disulfide",
+     "tier": "low",
+     "aliases": [
+      "CS2"
+     ]
+    },
+    {
+     "answer": "Allene",
+     "tier": "low",
+     "aliases": [
+      "propadiene"
+     ]
+    },
+    {
+     "answer": "Ketene",
+     "tier": "low",
+     "aliases": [
+      "ethenone"
+     ]
+    },
+    {
+     "answer": "Laughing gas",
+     "tier": "off",
+     "aliases": [
+      "Nitrous oxide",
+      "N2O"
+     ]
+    },
+    {
+     "answer": "Sulfur dioxide",
+     "tier": "low",
+     "aliases": [
+      "SO2"
+     ]
+    },
+    {
+     "answer": "Cyanamide",
+     "tier": "low",
+     "aliases": [
+      "carbamonitrile"
+     ]
+    },
+    {
+     "answer": "Ozone",
+     "tier": "low",
+     "aliases": [
+      "O3",
+      "trioxygen"
+     ]
+    },
+    {
+     "answer": "Nitric oxide",
+     "tier": "low",
+     "aliases": [
+      "nitrogen monoxide"
+     ]
+    },
+    {
+     "answer": "Nitrogen dioxide",
+     "tier": "low",
+     "aliases": [
+      "NO2"
+     ]
+    },
+    {
+     "answer": "Heavy water",
+     "tier": "low",
+     "aliases": [
+      "D2O",
+      "deuterium oxide"
+     ]
+    },
+    {
+     "answer": "Carbonyl sulfide",
+     "tier": "low",
+     "aliases": [
+      "COS gas"
+     ]
+    },
+    {
+     "answer": "Diazomethane",
+     "tier": "low"
+    },
+    {
+     "answer": "Hydrazoic acid",
+     "tier": "low",
+     "aliases": [
+      "HN3",
+      "hydrogen azide"
+     ]
+    },
+    {
+     "answer": "Isocyanic acid",
+     "tier": "low",
+     "aliases": [
+      "HNCO"
+     ]
+    },
+    {
+     "answer": "Aziridine",
+     "tier": "low",
+     "aliases": [
+      "ethylenimine",
+      "C1CN1"
+     ]
+    },
+    {
+     "answer": "Cyclopropene",
+     "tier": "low"
     }
    ],
    "reject": [
-    "hydrogen",
-    "ethylene",
-    "ethene",
-    "formaldehyde",
-    "acetylene",
-    "carbon dioxide",
-    "carbon monoxide",
     "diborane",
     "butane",
     "propanol",
     "chlorine",
-    "bromine",
-    "methanal",
-    "propene"
+    "bromine"
    ]
   },
   {
    "id": "computational-chemistry-10",
-   "text": "Name a molecular property used in Lipinski's rule of five, the Veber rules, the Ghose filter or the QED score",
+   "text": "Name something you would check to see if a molecule is drug-like",
    "difficulty": "medium",
    "family": "drug-likeness",
    "note": "There are only four rules in the rule of five; the name comes from the cutoffs, which are all multiples of five.",
@@ -3113,7 +3776,10 @@
       "mass",
       "weight",
       "molar mass",
-      "size"
+      "size",
+      "500 Da",
+      "molecular size",
+      "under 500 daltons"
      ]
     },
     {
@@ -3203,7 +3869,7 @@
     },
     {
      "answer": "Structural alerts",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alerts",
       "toxicophores",
@@ -3213,7 +3879,7 @@
     },
     {
      "answer": "Molar refractivity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "refractivity",
       "molar refraction",
@@ -3222,24 +3888,183 @@
     },
     {
      "answer": "Number of atoms",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "atom count",
       "atoms",
       "total atoms",
       "total number of atoms"
      ]
+    },
+    {
+     "answer": "Lipinski's rule of five",
+     "tier": "well",
+     "aliases": [
+      "Lipinski",
+      "rule of five",
+      "rule of 5",
+      "Ro5",
+      "Lipinski rules",
+      "Lipinskis rule",
+      "Lipinski rule of 5",
+      "lipinski filter",
+      "Pfizer rule of five"
+     ]
+    },
+    {
+     "answer": "Solubility",
+     "tier": "high",
+     "aliases": [
+      "aqueous solubility",
+      "water solubility",
+      "logS",
+      "soluble"
+     ]
+    },
+    {
+     "answer": "Permeability",
+     "tier": "mid",
+     "aliases": [
+      "cell permeability",
+      "membrane permeability",
+      "Caco-2",
+      "PAMPA",
+      "Caco2"
+     ]
+    },
+    {
+     "answer": "pKa",
+     "tier": "mid",
+     "aliases": [
+      "ionization",
+      "ionisation",
+      "acidity",
+      "basicity",
+      "ionization state"
+     ]
+    },
+    {
+     "answer": "LogD",
+     "tier": "mid",
+     "aliases": [
+      "log D",
+      "distribution coefficient"
+     ]
+    },
+    {
+     "answer": "Toxicity",
+     "tier": "mid",
+     "aliases": [
+      "ADMET",
+      "tox",
+      "predicted toxicity",
+      "hERG",
+      "hERG inhibition"
+     ]
+    },
+    {
+     "answer": "Metabolic stability",
+     "tier": "mid",
+     "aliases": [
+      "metabolism",
+      "half-life",
+      "clearance",
+      "microsomal stability",
+      "CYP inhibition",
+      "CYP metabolism",
+      "liver microsomes"
+     ]
+    },
+    {
+     "answer": "Bioavailability",
+     "tier": "mid",
+     "aliases": [
+      "oral bioavailability",
+      "absorption",
+      "ADME",
+      "pharmacokinetics"
+     ]
+    },
+    {
+     "answer": "QED",
+     "tier": "low",
+     "aliases": [
+      "quantitative estimate of drug-likeness",
+      "drug-likeness score",
+      "Bickerton"
+     ]
+    },
+    {
+     "answer": "Veber rules",
+     "tier": "low",
+     "aliases": [
+      "Veber",
+      "Veber rule",
+      "Veber filter"
+     ]
+    },
+    {
+     "answer": "PAINS filters",
+     "tier": "off",
+     "aliases": [
+      "PAINS",
+      "pan-assay interference",
+      "PAINS filter",
+      "nuisance compounds"
+     ]
+    },
+    {
+     "answer": "Ligand efficiency",
+     "tier": "low",
+     "aliases": [
+      "LE",
+      "LLE",
+      "lipophilic ligand efficiency",
+      "LipE"
+     ]
+    },
+    {
+     "answer": "Synthetic accessibility",
+     "tier": "low",
+     "aliases": [
+      "SA score",
+      "synthesizability",
+      "SAscore",
+      "synthetic feasibility"
+     ]
+    },
+    {
+     "answer": "Fraction sp3",
+     "tier": "low",
+     "aliases": [
+      "Fsp3",
+      "fraction of sp3 carbons",
+      "sp3 fraction",
+      "sp3 content"
+     ]
+    },
+    {
+     "answer": "Net charge",
+     "tier": "low",
+     "aliases": [
+      "charge",
+      "formal charge",
+      "overall charge"
+     ]
+    },
+    {
+     "answer": "Number of rings",
+     "tier": "low",
+     "aliases": [
+      "ring count",
+      "ring number"
+     ]
     }
-   ],
-   "reject": [
-    "logD",
-    "pKa",
-    "solubility"
    ]
   },
   {
    "id": "computational-chemistry-11",
-   "text": "Name a term you might find in a force field's potential energy function",
+   "text": "Name a term in a force field's energy equation",
    "difficulty": "medium",
    "family": "force-field-terms",
    "note": "Many classic force fields treat bonds and angles as simple springs, so a bond can stretch forever but never break.",
@@ -3260,7 +4085,13 @@
       "bonded",
       "bond energy",
       "harmonic bond",
-      "stretch"
+      "stretch",
+      "Morse",
+      "Morse potential",
+      "harmonic potential",
+      "harmonic",
+      "harmonic spring",
+      "bond terms"
      ]
     },
     {
@@ -3274,7 +4105,12 @@
       "charge-charge",
       "coulomb's law",
       "coulomb potential",
-      "Coulomb energy"
+      "Coulomb energy",
+      "partial charge",
+      "partial charges",
+      "atomic charges",
+      "point charges",
+      "dipole"
      ]
     },
     {
@@ -3340,13 +4176,14 @@
     },
     {
      "answer": "Hydrogen bond",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "H-bond",
       "hydrogen bonding",
       "hydrogen bonds",
       "explicit hydrogen bond",
-      "10-12 potential"
+      "10-12 potential",
+      "H bond term"
      ]
     },
     {
@@ -3441,27 +4278,36 @@
     },
     {
      "answer": "Torsion-torsion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dihedral-dihedral"
      ]
     },
     {
      "answer": "Charge penetration",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Charge transfer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "charge equilibration"
+     ]
+    },
+    {
+     "answer": "Nonbonded interactions",
+     "tier": "mid",
+     "aliases": [
+      "non-bonded terms",
+      "nonbonded terms",
+      "nonbonded energy"
      ]
     }
    ]
   },
   {
    "id": "computational-chemistry-12",
-   "text": "Name a program or AI model that docks a small molecule or another protein to a protein (released by the end of 2025)",
+   "text": "Name a program for docking a molecule into a protein",
    "difficulty": "medium",
    "family": "docking-software",
    "note": "AutoDock's Lamarckian genetic algorithm borrows a discredited idea on purpose: poses pass on improvements they 'learned' during their lifetime.",
@@ -3765,7 +4611,8 @@
      "tier": "low",
      "aliases": [
       "Cresset Flare",
-      "Flare"
+      "Flare",
+      "Cresset"
      ]
     },
     {
@@ -3807,26 +4654,26 @@
     },
     {
      "answer": "SEED",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "EADock",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hex",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "GRAMM",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GRAMM-X"
      ]
     },
     {
      "answer": "ATTRACT",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SwarmDock",
@@ -3834,41 +4681,84 @@
     },
     {
      "answer": "pyDock",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "3D-Dock",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FTDock"
      ]
     },
     {
      "answer": "EUDOC",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SLIDE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ludi",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "iGEMDOCK",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GEMDOCK"
      ]
     },
     {
      "answer": "SurfaceDock",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Interformer",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "MolDock",
+     "tier": "low",
+     "aliases": [
+      "Molegro MolDock",
+      "MolDock SE"
+     ]
+    },
+    {
+     "answer": "Vinardo",
+     "tier": "low"
+    },
+    {
+     "answer": "idock",
+     "tier": "low",
+     "aliases": [
+      "iDock"
+     ]
+    },
+    {
+     "answer": "QuickVina 2",
+     "tier": "low",
+     "aliases": [
+      "QuickVina2",
+      "QVina"
+     ]
+    },
+    {
+     "answer": "Webina",
+     "tier": "low"
+    },
+    {
+     "answer": "DeepDock",
+     "tier": "low"
+    },
+    {
+     "answer": "AutoDock CrankPep",
+     "tier": "low",
+     "aliases": [
+      "ADCP",
+      "CrankPep"
+     ]
     }
    ],
    "reject": [
@@ -4262,7 +5152,7 @@
   },
   {
    "id": "computational-chemistry-14",
-   "text": "Name a program, AI model or web server that predicts a protein's 3D structure (released by the end of 2025)",
+   "text": "Name an AI model or program that predicts protein structures",
    "difficulty": "medium",
    "family": "ai-structure-prediction",
    "note": "CASP, the blind contest these models grew up on, has tested predictions on unpublished structures every two years since 1994.",
@@ -4287,7 +5177,14 @@
       "AlphaFold-Multimer",
       "AlphaFold 1",
       "DeepMind",
-      "alpha fold"
+      "alpha fold",
+      "AlphaFold DB",
+      "AlphaFold Database",
+      "AFDB",
+      "AlphaFold DeepMind",
+      "Alpha Fold",
+      "AlphaFold protein structure database",
+      "DeepMind AlphaFold"
      ]
     },
     {
@@ -4534,7 +5431,10 @@
     },
     {
      "answer": "Foldit",
-     "tier": "low"
+     "tier": "off",
+     "aliases": [
+      "fold it"
+     ]
     },
     {
      "answer": "Prime",
@@ -4572,35 +5472,35 @@
     },
     {
      "answer": "EMBER3D",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "EquiFold",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "EigenFold",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pearl",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "IntelliFold",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MiniFold",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SeedFold",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "xTrimoPGLMFold",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "xTrimoPGLM",
       "xTrimoABFold"
@@ -4608,30 +5508,29 @@
     },
     {
      "answer": "CONFOLD",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CPHmodels",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "3D-JIGSAW",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ESyPred3D",
-     "tier": "off"
+     "tier": "low"
     }
    ],
    "reject": [
-    "RFdiffusion",
-    "ProteinMPNN",
-    "rhofold"
+    "rhofold",
+    "AlphaProteo"
    ]
   },
   {
    "id": "computational-chemistry-15",
-   "text": "Name a person whose surname is in a computational chemistry term, such as a potential, equation or algorithm",
+   "text": "Name a person with a computational chemistry method or equation named after them",
    "difficulty": "medium",
    "family": "computational-eponyms",
    "note": "Monte Carlo methods are named after the casino, not a person; Los Alamos physicists picked it as a code name in the 1940s.",
@@ -4687,8 +5586,7 @@
      "tier": "high",
      "aliases": [
       "Max Born",
-      "Generalized Born",
-      "Born-Oppenheimer"
+      "Generalized Born"
      ]
     },
     {
@@ -4707,7 +5605,9 @@
      "answer": "Newton",
      "tier": "high",
      "aliases": [
-      "Isaac Newton"
+      "Isaac Newton",
+      "Newton's laws",
+      "Newtonian"
      ]
     },
     {
@@ -4715,7 +5615,9 @@
      "tier": "high",
      "aliases": [
       "Gaussian",
-      "Carl Friedrich Gauss"
+      "Carl Friedrich Gauss",
+      "Gaussian function",
+      "Gauss-Legendre"
      ]
     },
     {
@@ -4816,7 +5718,13 @@
     },
     {
      "answer": "Oppenheimer",
-     "tier": "mid"
+     "tier": "off",
+     "aliases": [
+      "Born-Oppenheimer",
+      "J. Robert Oppenheimer",
+      "Robert Oppenheimer",
+      "Born-Oppenheimer approximation"
+     ]
     },
     {
      "answer": "Pople",
@@ -5033,7 +5941,10 @@
      "answer": "Dice",
      "tier": "low",
      "aliases": [
-      "Sorensen-Dice"
+      "Sorensen-Dice",
+      "Lee Dice",
+      "Dice coefficient",
+      "Sorensen-Dice coefficient"
      ]
     },
     {
@@ -5659,110 +6570,239 @@
     },
     {
      "answer": "Axilrod",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Axilrod-Teller"
      ]
     },
     {
      "answer": "Thole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Keesom",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tkatchenko",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tkatchenko-Scheffler"
      ]
     },
     {
      "answer": "Scheffler",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Delaunay",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Kier",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Kier-Hall"
      ]
     },
     {
      "answer": "Hall",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Torrie",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Valleau",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Vosko",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Wilk",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nusair",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Heyd",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Scuseria",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rogers",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rogers-Tanimoto"
      ]
     },
     {
      "answer": "Kulczynski",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ahlrichs",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Foster",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Foster-Boys"
      ]
     },
     {
      "answer": "Boys",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Weeks",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chandler",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hosoya",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Taft",
+     "tier": "low",
+     "aliases": [
+      "Taft equation",
+      "Robert Taft"
+     ]
+    },
+    {
+     "answer": "Fukui",
+     "tier": "low",
+     "aliases": [
+      "Fukui function",
+      "Kenichi Fukui"
+     ]
+    },
+    {
+     "answer": "Pulay",
+     "tier": "low",
+     "aliases": [
+      "DIIS",
+      "Peter Pulay"
+     ]
+    },
+    {
+     "answer": "Onsager",
+     "tier": "low",
+     "aliases": [
+      "Lars Onsager",
+      "Onsager reaction field"
+     ]
+    },
+    {
+     "answer": "Brillouin",
+     "tier": "low",
+     "aliases": [
+      "Brillouin zone",
+      "Léon Brillouin"
+     ]
+    },
+    {
+     "answer": "Pariser",
+     "tier": "low",
+     "aliases": [
+      "Pariser-Parr-Pople",
+      "PPP method"
+     ]
+    },
+    {
+     "answer": "Zunger",
+     "tier": "low",
+     "aliases": [
+      "Perdew-Zunger"
+     ]
+    },
+    {
+     "answer": "Jorgensen",
+     "tier": "low",
+     "aliases": [
+      "William Jorgensen"
+     ]
+    },
+    {
+     "answer": "Allinger",
+     "tier": "low",
+     "aliases": [
+      "Norman Allinger"
+     ]
+    },
+    {
+     "answer": "Alder",
+     "tier": "low",
+     "aliases": [
+      "Berni Alder",
+      "Alder-Wainwright"
+     ]
+    },
+    {
+     "answer": "Wainwright",
+     "tier": "low",
+     "aliases": [
+      "Thomas Wainwright"
+     ]
+    },
+    {
+     "answer": "Lanczos",
+     "tier": "low",
+     "aliases": [
+      "Cornelius Lanczos",
+      "Lanczos algorithm"
+     ]
+    },
+    {
+     "answer": "Thomas",
+     "tier": "low",
+     "aliases": [
+      "Thomas-Fermi",
+      "Llewellyn Thomas"
+     ]
+    },
+    {
+     "answer": "Halgren",
+     "tier": "low",
+     "aliases": [
+      "Tom Halgren"
+     ]
+    },
+    {
+     "answer": "Kollman",
+     "tier": "low",
+     "aliases": [
+      "Peter Kollman"
+     ]
+    },
+    {
+     "answer": "Evans",
+     "tier": "low",
+     "aliases": [
+      "Bell-Evans-Polanyi",
+      "Evans-Polanyi"
+     ]
+    },
+    {
+     "answer": "Polanyi",
+     "tier": "low",
+     "aliases": [
+      "Michael Polanyi"
+     ]
     }
    ],
    "reject": [
@@ -6260,7 +7300,7 @@
   },
   {
    "id": "computational-chemistry-17",
-   "text": "Name a machine learning method or type of model used on molecules or proteins (by the end of 2025)",
+   "text": "Name a kind of machine learning model",
    "difficulty": "medium",
    "family": "machine-learning-methods",
    "note": "Geoffrey Hinton and George Dahl used deep neural networks to win a drug-activity contest that Merck hosted on Kaggle.",
@@ -6282,7 +7322,6 @@
       "NN",
       "deep neural network",
       "DNN",
-      "deep learning",
       "feedforward neural network"
      ]
     },
@@ -6301,7 +7340,9 @@
       "SVM",
       "support vector machines",
       "SVR",
-      "support vector regression"
+      "support vector regression",
+      "kernel methods",
+      "kernel SVM"
      ]
     },
     {
@@ -6334,7 +7375,10 @@
       "least squares",
       "multiple linear regression",
       "MLR",
-      "OLS"
+      "OLS",
+      "regression model",
+      "regression models",
+      "ordinary least squares"
      ]
     },
     {
@@ -6349,7 +7393,15 @@
       "GPT",
       "BERT",
       "ChatGPT",
-      "ESM"
+      "ESM",
+      "Claude",
+      "Gemini",
+      "Llama",
+      "LLaMA",
+      "Mistral",
+      "generative pretrained transformer",
+      "foundation model",
+      "chatbot"
      ]
     },
     {
@@ -6374,7 +7426,12 @@
       "MPNN",
       "message passing",
       "graph convolution",
-      "graph attention network"
+      "graph attention network",
+      "Chemprop",
+      "SchNet",
+      "DimeNet",
+      "D-MPNN",
+      "graph network"
      ]
     },
     {
@@ -6579,9 +7636,10 @@
     },
     {
      "answer": "Lasso",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
-      "lasso regression"
+      "lasso regression",
+      "L1 regression"
      ]
     },
     {
@@ -6607,11 +7665,22 @@
     },
     {
      "answer": "Supervised learning",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "supervised",
+      "supervised machine learning",
+      "classification",
+      "classifier",
+      "classifiers"
+     ]
     },
     {
      "answer": "Unsupervised learning",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "unsupervised",
+      "unsupervised machine learning"
+     ]
     },
     {
      "answer": "Contrastive learning",
@@ -6622,7 +7691,11 @@
     },
     {
      "answer": "Semi-supervised learning",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "semi supervised",
+      "semisupervised"
+     ]
     },
     {
      "answer": "Self-supervised learning",
@@ -6692,11 +7765,11 @@
     },
     {
      "answer": "Federated learning",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Boltzmann machine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "restricted Boltzmann machine",
       "deep belief network",
@@ -6705,7 +7778,7 @@
     },
     {
      "answer": "Time-lagged independent component analysis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tICA",
       "time-structure independent component analysis"
@@ -6713,14 +7786,14 @@
     },
     {
      "answer": "Monte Carlo tree search",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MCTS"
      ]
     },
     {
      "answer": "State space model",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mamba",
       "structured state space model"
@@ -6728,55 +7801,81 @@
     },
     {
      "answer": "Knowledge distillation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "distillation"
      ]
     },
     {
      "answer": "Mixture of experts",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MoE"
      ]
     },
     {
      "answer": "Independent component analysis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ICA"
      ]
     },
     {
      "answer": "Symbolic regression",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Siamese network",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "twin network"
      ]
     },
     {
      "answer": "Conditional random field",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CRF"
      ]
     },
     {
      "answer": "Energy-based model",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EBM"
+     ]
+    },
+    {
+     "answer": "Bayesian network",
+     "tier": "low",
+     "aliases": [
+      "Bayes net",
+      "Bayesian networks",
+      "belief network"
+     ]
+    },
+    {
+     "answer": "Autoregressive model",
+     "tier": "low",
+     "aliases": [
+      "autoregressive",
+      "AR model"
+     ]
+    },
+    {
+     "answer": "Deep learning",
+     "tier": "mid",
+     "aliases": [
+      "deep neural nets",
+      "deep nets",
+      "deep model"
      ]
     }
    ]
   },
   {
    "id": "computational-chemistry-18",
-   "text": "Name a program or server that aligns, compares or searches protein or DNA sequences (released by the end of 2025)",
+   "text": "Name a program for comparing or aligning DNA or protein sequences",
    "difficulty": "medium",
    "family": "sequence-alignment",
    "note": "FASTA is said 'fast A' and stands for FAST-All: it works with any alphabet, unlike the earlier FAST-P and FAST-N.",
@@ -6801,18 +7900,25 @@
       "nucleotide BLAST",
       "megablast",
       "Primer-BLAST",
-      "SmartBLAST"
+      "SmartBLAST",
+      "pBLAST",
+      "BLAST+",
+      "BLASTX",
+      "blast search",
+      "Basic Local Alignment Search Tool"
      ]
     },
     {
      "answer": "Clustal",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "Clustal Omega",
       "ClustalW",
       "ClustalX",
       "Clustal Omega server",
-      "Clustal W"
+      "Clustal W",
+      "Clustal Omega online",
+      "EBI Clustal"
      ]
     },
     {
@@ -6833,7 +7939,10 @@
     },
     {
      "answer": "MAFFT",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "MAFFT online"
+     ]
     },
     {
      "answer": "SnapGene",
@@ -6848,7 +7957,7 @@
     },
     {
      "answer": "T-Coffee",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "TCoffee",
       "Expresso",
@@ -7199,36 +8308,38 @@
      "tier": "low",
      "aliases": [
       "UniProt",
-      "UniProt BLAST"
+      "UniProt BLAST",
+      "UniProt alignment",
+      "Expasy"
      ]
     },
     {
      "answer": "PRALINE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MACSE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "FSA",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Parasail",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SWIPE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "FAMSA",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SOAP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SOAP2",
       "SOAPaligner"
@@ -7236,26 +8347,26 @@
     },
     {
      "answer": "PatternHunter",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Exonerate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "GGSEARCH",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GLSEARCH"
      ]
     },
     {
      "answer": "Sequerome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "LAGAN",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Multi-LAGAN",
       "Shuffle-LAGAN"
@@ -7263,30 +8374,57 @@
     },
     {
      "answer": "POA",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SAGA",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dotlet",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "WebPRANK",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PRANK"
      ]
     },
     {
      "answer": "CS-BLAST",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mulan",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Needleman-Wunsch",
+     "tier": "mid",
+     "aliases": [
+      "Needleman Wunsch",
+      "NW algorithm",
+      "global alignment",
+      "Needleman"
+     ]
+    },
+    {
+     "answer": "Smith-Waterman",
+     "tier": "mid",
+     "aliases": [
+      "Smith Waterman",
+      "SW algorithm",
+      "local alignment",
+      "Smith-Waterman algorithm"
+     ]
+    },
+    {
+     "answer": "Vector NTI",
+     "tier": "low",
+     "aliases": [
+      "VectorNTI"
+     ]
     }
    ],
    "reject": [
@@ -7685,7 +8823,7 @@
   },
   {
    "id": "computational-chemistry-20",
-   "text": "Name a modeling program, force field or AI model (released by 2025) whose name is also a dictionary word or a person's name",
+   "text": "Name a chemistry or biology program whose name is also a word or a person's name",
    "difficulty": "medium",
    "family": "software-wordplay",
    "note": "AMBER is a forced acronym: Assisted Model Building with Energy Refinement.",
@@ -8011,7 +9149,12 @@
     },
     {
      "answer": "Prism",
-     "tier": "low"
+     "tier": "high",
+     "aliases": [
+      "GraphPad Prism",
+      "GraphPad",
+      "graphpad"
+     ]
     },
     {
      "answer": "Quark",
@@ -8185,19 +9328,273 @@
     },
     {
      "answer": "Parsec",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fleur",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "O",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Orient",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Galaxy",
+     "tier": "mid",
+     "aliases": [
+      "Galaxy Project",
+      "usegalaxy"
+     ]
+    },
+    {
+     "answer": "Fiji",
+     "tier": "mid",
+     "aliases": [
+      "ImageJ Fiji",
+      "Fiji is just ImageJ"
+     ]
+    },
+    {
+     "answer": "Seurat",
+     "tier": "mid",
+     "aliases": [
+      "Seurat R package"
+     ]
+    },
+    {
+     "answer": "Salmon",
+     "tier": "mid"
+    },
+    {
+     "answer": "Kallisto",
+     "tier": "low"
+    },
+    {
+     "answer": "Bowtie",
+     "tier": "mid",
+     "aliases": [
+      "Bowtie2",
+      "Bowtie 2"
+     ]
+    },
+    {
+     "answer": "STAR",
+     "tier": "mid",
+     "aliases": [
+      "STAR aligner"
+     ]
+    },
+    {
+     "answer": "Trinity",
+     "tier": "low"
+    },
+    {
+     "answer": "Velvet",
+     "tier": "low"
+    },
+    {
+     "answer": "Python",
+     "tier": "mid",
+     "aliases": [
+      "Python 3"
+     ]
+    },
+    {
+     "answer": "BLAST",
+     "tier": "high",
+     "aliases": [
+      "NCBI BLAST",
+      "BLASTp",
+      "BLASTn"
+     ]
+    },
+    {
+     "answer": "MUSCLE",
+     "tier": "mid",
+     "aliases": [
+      "MUSCLE5"
+     ]
+    },
+    {
+     "answer": "Kraken",
+     "tier": "low",
+     "aliases": [
+      "Kraken2",
+      "Kraken 2"
+     ]
+    },
+    {
+     "answer": "TopHat",
+     "tier": "low",
+     "aliases": [
+      "Tophat",
+      "Tophat2"
+     ]
+    },
+    {
+     "answer": "Cufflinks",
+     "tier": "low"
+    },
+    {
+     "answer": "BEAST",
+     "tier": "low",
+     "aliases": [
+      "BEAST2",
+      "BEAST 2"
+     ]
+    },
+    {
+     "answer": "Origin",
+     "tier": "mid",
+     "aliases": [
+      "OriginPro",
+      "OriginLab"
+     ]
+    },
+    {
+     "answer": "Julia",
+     "tier": "low",
+     "aliases": [
+      "Julia language"
+     ]
+    },
+    {
+     "answer": "Jupyter",
+     "tier": "low",
+     "aliases": [
+      "Jupyter notebook",
+      "JupyterLab"
+     ]
+    },
+    {
+     "answer": "Monocle",
+     "tier": "low",
+     "aliases": [
+      "Monocle3",
+      "Monocle 3"
+     ]
+    },
+    {
+     "answer": "Mesquite",
+     "tier": "low"
+    },
+    {
+     "answer": "Buster",
+     "tier": "low",
+     "aliases": [
+      "BUSTER"
+     ]
+    },
+    {
+     "answer": "MEGA",
+     "tier": "low",
+     "aliases": [
+      "MEGA X",
+      "MEGA11"
+     ]
+    },
+    {
+     "answer": "MEME",
+     "tier": "off",
+     "aliases": [
+      "MEME Suite",
+      "memes"
+     ]
+    },
+    {
+     "answer": "ApE",
+     "tier": "low",
+     "aliases": [
+      "A plasmid Editor"
+     ]
+    },
+    {
+     "answer": "Homer",
+     "tier": "low"
+    },
+    {
+     "answer": "Picard",
+     "tier": "low",
+     "aliases": [
+      "Picard tools"
+     ]
+    },
+    {
+     "answer": "Scaffold",
+     "tier": "low"
+    },
+    {
+     "answer": "Skyline",
+     "tier": "low"
+    },
+    {
+     "answer": "Perseus",
+     "tier": "low"
+    },
+    {
+     "answer": "Mascot",
+     "tier": "low"
+    },
+    {
+     "answer": "Topaz",
+     "tier": "low"
+    },
+    {
+     "answer": "Warp",
+     "tier": "low"
+    },
+    {
+     "answer": "Harmony",
+     "tier": "low"
+    },
+    {
+     "answer": "Icy",
+     "tier": "low"
+    },
+    {
+     "answer": "Zen",
+     "tier": "low",
+     "aliases": [
+      "Zeiss ZEN"
+     ]
+    },
+    {
+     "answer": "Juicer",
+     "tier": "low"
+    },
+    {
+     "answer": "Prodigal",
+     "tier": "low"
+    },
+    {
+     "answer": "TopSpin",
+     "tier": "low",
+     "aliases": [
+      "Bruker TopSpin"
+     ]
+    },
+    {
+     "answer": "Sparky",
+     "tier": "low"
+    },
+    {
+     "answer": "Empower",
+     "tier": "low"
+    },
+    {
+     "answer": "Dynamo",
+     "tier": "low"
+    },
+    {
+     "answer": "SPAdes",
+     "tier": "low",
+     "aliases": [
+      "spade"
+     ]
     }
    ]
   },

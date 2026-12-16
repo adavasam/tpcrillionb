@@ -3,8 +3,8 @@
  "prompts": [
   {
    "id": "epigenetics-01",
-   "text": "Name a histone family, type or variant found in humans",
-   "difficulty": "easy",
+   "text": "Name a kind of histone",
+   "difficulty": "medium",
    "family": "histones",
    "note": "Macro-H2A carries a whole extra folded domain, which makes it about three times the size of an ordinary H2A.",
    "sources": [
@@ -16,28 +16,33 @@
      "answer": "Histone H3",
      "tier": "well",
      "aliases": [
-      "H3"
+      "H3",
+      "histone 3",
+      "H3 histone"
      ]
     },
     {
      "answer": "Histone H4",
      "tier": "well",
      "aliases": [
-      "H4"
+      "H4",
+      "histone 4"
      ]
     },
     {
      "answer": "Histone H2A",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "H2A"
+      "H2A",
+      "histone 2A"
      ]
     },
     {
      "answer": "Histone H2B",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "H2B"
+      "H2B",
+      "histone 2B"
      ]
     },
     {
@@ -86,7 +91,9 @@
       "CENPA",
       "centromere protein A",
       "centromeric H3",
-      "cenH3"
+      "cenH3",
+      "Cse4",
+      "centromeric histone"
      ]
     },
     {
@@ -242,7 +249,7 @@
     },
     {
      "answer": "H2A.B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2A.Bbd",
       "H2ABbd",
@@ -251,14 +258,14 @@
     },
     {
      "answer": "H3.Y",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H3Y"
      ]
     },
     {
      "answer": "H3.5",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H3.3C",
       "H3F3C"
@@ -266,7 +273,7 @@
     },
     {
      "answer": "HILS1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H1.9",
       "spermatid H1"
@@ -274,7 +281,7 @@
     },
     {
      "answer": "H2B.E",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2BE",
       "H2BC21",
@@ -283,16 +290,43 @@
     },
     {
      "answer": "H2A.P",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2AP",
       "HYPM"
      ]
+    },
+    {
+     "answer": "Histone H5",
+     "tier": "off",
+     "aliases": [
+      "H5"
+     ]
+    },
+    {
+     "answer": "Core histone",
+     "tier": "low",
+     "aliases": [
+      "core histones",
+      "canonical histone",
+      "replication-dependent histone"
+     ]
+    },
+    {
+     "answer": "Histone variant",
+     "tier": "mid",
+     "aliases": [
+      "variant histone",
+      "H2A variant",
+      "H3 variant",
+      "replacement histone",
+      "testis-specific histone",
+      "sperm histone",
+      "embryonic histone"
+     ]
     }
    ],
    "reject": [
-    "H5",
-    "histone H5",
     "protamine",
     "H2AK",
     "H2BK",
@@ -302,7 +336,7 @@
   },
   {
    "id": "epigenetics-02",
-   "text": "Name a chemical modification found on histones (the process or the group attached)",
+   "text": "Name a chemical modification found on histones",
    "difficulty": "easy",
    "family": "histone-mod-types",
    "note": "Histone acetylation and methylation were reported together in 1964, by a team at the Rockefeller Institute.",
@@ -321,7 +355,12 @@
       "acetyl group",
       "lysine acetylation",
       "acetyllysine",
-      "ac"
+      "ac",
+      "H3K27ac",
+      "H3K9ac",
+      "H3K14ac",
+      "acetyl marks",
+      "N-acetylation"
      ]
     },
     {
@@ -336,7 +375,14 @@
       "dimethylation",
       "monomethylation",
       "methyllysine",
-      "me3"
+      "me3",
+      "H3K4me3",
+      "H3K27me3",
+      "H3K9me3",
+      "H3K4me1",
+      "H3K36me3",
+      "H3K79me2",
+      "methyl marks"
      ]
     },
     {
@@ -356,7 +402,10 @@
       "ubiquitylation",
       "ubiquitin",
       "monoubiquitination",
-      "ub"
+      "ub",
+      "H2Bub",
+      "H2AK119ub",
+      "H2Aub"
      ]
     },
     {
@@ -391,7 +440,8 @@
       "poly(ADP-ribose)",
       "poly ADP ribosylation",
       "MARylation",
-      "mono ADP ribosylation"
+      "mono ADP ribosylation",
+      "ribosylation"
      ]
     },
     {
@@ -425,7 +475,7 @@
     },
     {
      "answer": "Serotonylation",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "serotonin"
      ]
@@ -575,14 +625,14 @@
     },
     {
      "answer": "Histaminylation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "histamine"
      ]
     },
     {
      "answer": "Methacrylation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methacrylylation",
       "methacryl"
@@ -590,35 +640,28 @@
     },
     {
      "answer": "Isonicotinylation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isonicotinyl"
      ]
     },
     {
      "answer": "UFMylation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "UFM1"
      ]
     },
     {
      "answer": "NEDDylation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NEDD8"
      ]
     },
     {
-     "answer": "ISGylation",
-     "tier": "off",
-     "aliases": [
-      "ISG15"
-     ]
-    },
-    {
      "answer": "Allysine formation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "allysine",
       "oxidative deamination"
@@ -626,10 +669,23 @@
     },
     {
      "answer": "Acetyl-methyllysine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Kacme",
       "acetylmethylation"
+     ]
+    },
+    {
+     "answer": "Acylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Post-translational modification",
+     "tier": "low",
+     "aliases": [
+      "PTM",
+      "PTMs",
+      "post translational modification"
      ]
     }
    ]
@@ -741,7 +797,7 @@
   },
   {
    "id": "epigenetics-04",
-   "text": "Name an organism, other than humans, studied in epigenetics or chromatin research",
+   "text": "Name a living thing that scientists study to understand epigenetics",
    "difficulty": "easy",
    "family": "epigenetics-organisms",
    "note": "Larvae fed royal jelly become queen bees, and knocking down the DNA methyltransferase Dnmt3 pushes larvae the same way.",
@@ -759,7 +815,10 @@
       "Mus musculus",
       "agouti mouse",
       "agouti mice",
-      "lab mouse"
+      "lab mouse",
+      "agouti",
+      "viable yellow agouti",
+      "Avy mouse"
      ]
     },
     {
@@ -774,7 +833,7 @@
     },
     {
      "answer": "Budding yeast",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "yeast",
       "Saccharomyces cerevisiae",
@@ -808,7 +867,8 @@
       "bee",
       "bees",
       "Apis mellifera",
-      "honey bee"
+      "honey bee",
+      "queen bee"
      ]
     },
     {
@@ -816,7 +876,8 @@
      "tier": "high",
      "aliases": [
       "rats",
-      "Rattus norvegicus"
+      "Rattus norvegicus",
+      "lab rat"
      ]
     },
     {
@@ -854,13 +915,17 @@
      ]
     },
     {
-     "answer": "Cat",
-     "tier": "mid",
+     "answer": "Calico cat",
+     "tier": "off",
      "aliases": [
+      "Cat",
       "calico cat",
       "tortoiseshell cat",
       "cats",
-      "Felis catus"
+      "Felis catus",
+      "calico",
+      "calico cats",
+      "tortoiseshell"
      ]
     },
     {
@@ -879,7 +944,8 @@
       "carpenter ant",
       "Camponotus floridanus",
       "Harpegnathos",
-      "jumping ant"
+      "jumping ant",
+      "leafcutter ant"
      ]
     },
     {
@@ -965,10 +1031,7 @@
      "answer": "Horse",
      "tier": "low",
      "aliases": [
-      "Equus caballus",
-      "mule",
-      "donkey",
-      "hinny"
+      "Equus caballus"
      ]
     },
     {
@@ -1036,7 +1099,8 @@
      "tier": "low",
      "aliases": [
       "flatworm",
-      "Schmidtea mediterranea"
+      "Schmidtea mediterranea",
+      "planaria"
      ]
     },
     {
@@ -1044,10 +1108,7 @@
      "tier": "low",
      "aliases": [
       "chimp",
-      "Pan troglodytes",
-      "ape",
-      "gorilla",
-      "bonobo"
+      "Pan troglodytes"
      ]
     },
     {
@@ -1055,8 +1116,6 @@
      "tier": "low",
      "aliases": [
       "marsupial",
-      "wallaby",
-      "kangaroo",
       "Monodelphis domestica"
      ]
     },
@@ -1114,13 +1173,7 @@
     },
     {
      "answer": "Salmon",
-     "tier": "low",
-     "aliases": [
-      "trout",
-      "sea bass",
-      "fish",
-      "medaka"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Killifish",
@@ -1172,7 +1225,7 @@
     },
     {
      "answer": "Toadflax",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Linaria vulgaris",
       "peloric toadflax"
@@ -1180,7 +1233,7 @@
     },
     {
      "answer": "Marbled crayfish",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "marmorkrebs",
       "crayfish"
@@ -1188,42 +1241,42 @@
     },
     {
      "answer": "Paramecium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Paramecium tetraurelia"
      ]
     },
     {
      "answer": "Oxytricha",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Oxytricha trifallax"
      ]
     },
     {
      "answer": "Dandelion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Taraxacum officinale"
      ]
     },
     {
      "answer": "Oil palm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Elaeis guineensis"
      ]
     },
     {
      "answer": "Axolotl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "salamander"
      ]
     },
     {
      "answer": "Ciona",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sea squirt",
       "tunicate"
@@ -1231,7 +1284,7 @@
     },
     {
      "answer": "Liverwort",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Marchantia",
       "Marchantia polymorpha"
@@ -1239,7 +1292,7 @@
     },
     {
      "answer": "Octopus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "squid",
       "cephalopod"
@@ -1247,31 +1300,188 @@
     },
     {
      "answer": "Snapdragon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Antirrhinum"
      ]
     },
     {
      "answer": "Platypus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "echidna"
      ]
     },
     {
      "answer": "Mealybug",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "scale insect",
       "Planococcus citri"
      ]
+    },
+    {
+     "answer": "Human",
+     "tier": "well",
+     "aliases": [
+      "humans",
+      "people",
+      "human cells"
+     ]
+    },
+    {
+     "answer": "Identical twins",
+     "tier": "mid",
+     "aliases": [
+      "twins",
+      "twin studies"
+     ]
+    },
+    {
+     "answer": "Embryonic stem cells",
+     "tier": "mid",
+     "aliases": [
+      "ESCs",
+      "mESCs",
+      "stem cells",
+      "mES cells"
+     ]
+    },
+    {
+     "answer": "HeLa cells",
+     "tier": "low",
+     "aliases": [
+      "HeLa"
+     ]
+    },
+    {
+     "answer": "Plants",
+     "tier": "low",
+     "aliases": [
+      "plant"
+     ]
+    },
+    {
+     "answer": "Birds",
+     "tier": "low",
+     "aliases": [
+      "bird",
+      "great tit",
+      "zebra finch",
+      "songbird"
+     ]
+    },
+    {
+     "answer": "Mosquito",
+     "tier": "low"
+    },
+    {
+     "answer": "Butterfly",
+     "tier": "low"
+    },
+    {
+     "answer": "Stickleback",
+     "tier": "low"
+    },
+    {
+     "answer": "Cichlid",
+     "tier": "low"
+    },
+    {
+     "answer": "Lizard",
+     "tier": "low",
+     "aliases": [
+      "anole"
+     ]
+    },
+    {
+     "answer": "Primates",
+     "tier": "low",
+     "aliases": [
+      "primate",
+      "ape",
+      "apes",
+      "great apes"
+     ]
+    },
+    {
+     "answer": "Guinea pig",
+     "tier": "low"
+    },
+    {
+     "answer": "Snail",
+     "tier": "low",
+     "aliases": [
+      "aplysia"
+     ]
+    },
+    {
+     "answer": "Coral",
+     "tier": "low"
+    },
+    {
+     "answer": "Hydra",
+     "tier": "low"
+    },
+    {
+     "answer": "Marmoset",
+     "tier": "low"
+    },
+    {
+     "answer": "Orchid",
+     "tier": "low"
+    },
+    {
+     "answer": "Mule",
+     "tier": "low",
+     "aliases": [
+      "hinny",
+      "donkey"
+     ]
+    },
+    {
+     "answer": "Trout",
+     "tier": "low"
+    },
+    {
+     "answer": "Sea bass",
+     "tier": "low"
+    },
+    {
+     "answer": "Medaka",
+     "tier": "low",
+     "aliases": [
+      "Japanese rice fish"
+     ]
+    },
+    {
+     "answer": "Fish",
+     "tier": "mid",
+     "aliases": [
+      "fishes"
+     ]
+    },
+    {
+     "answer": "Kangaroo",
+     "tier": "low",
+     "aliases": [
+      "wallaby",
+      "tammar wallaby"
+     ]
+    },
+    {
+     "answer": "Gorilla",
+     "tier": "low"
+    },
+    {
+     "answer": "Bonobo",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "epigenetics-05",
-   "text": "Name an exposure, habit or life experience that has been linked to DNA methylation changes in people",
+   "text": "Name a habit or experience that can change DNA methylation",
    "difficulty": "easy",
    "family": "methylation-exposures",
    "note": "Smoking lowers methylation at the AHRR gene so reliably that a blood test of that one site can separate smokers from never-smokers.",
@@ -1279,7 +1489,8 @@
     "DNA methylation signatures as biomarkers of prior environmental exposures (tables), https://pmc.ncbi.nlm.nih.gov/articles/PMC6481677/",
     "Epigenetic clocks in the pediatric population (exposure table), https://pmc.ncbi.nlm.nih.gov/articles/PMC8710336/",
     "PubMed search on AHRR cg05575921 and smoking, https://pubmed.ncbi.nlm.nih.gov/?term=AHRR+cg05575921+smoking",
-    "PubMed searches for each rarer exposure, e.g. https://pubmed.ncbi.nlm.nih.gov/?term=spaceflight+DNA+methylation"
+    "PubMed searches for each rarer exposure, e.g. https://pubmed.ncbi.nlm.nih.gov/?term=spaceflight+DNA+methylation",
+    "Johns Hopkins Medicine, NASA Twins Study DNA methylation results, https://www.hopkinsmedicine.org/news/newsroom/news-releases/astronaut-has-no-lingering-major-epigenetic-differences-from-earthbound-twin-brother"
    ],
    "answers": [
     {
@@ -1292,7 +1503,11 @@
       "nicotine",
       "smoking cigarettes",
       "tobacco smoke",
-      "smoking during pregnancy"
+      "smoking during pregnancy",
+      "smoking in pregnancy",
+      "secondhand smoke",
+      "passive smoking",
+      "maternal smoking"
      ]
     },
     {
@@ -1304,7 +1519,14 @@
       "high-fat diet",
       "eating",
       "maternal diet",
-      "overeating"
+      "overeating",
+      "western diet",
+      "mediterranean diet",
+      "sugar",
+      "fast food",
+      "red meat",
+      "vegetarian diet",
+      "junk food"
      ]
     },
     {
@@ -1313,7 +1535,9 @@
      "aliases": [
       "chronic stress",
       "psychological stress",
-      "anxiety"
+      "anxiety",
+      "maternal stress",
+      "prenatal stress"
      ]
     },
     {
@@ -1334,7 +1558,8 @@
       "Dutch Hunger Winter",
       "hunger",
       "malnutrition",
-      "prenatal famine"
+      "prenatal famine",
+      "famine exposure"
      ]
     },
     {
@@ -1344,7 +1569,11 @@
       "physical activity",
       "working out",
       "sport",
-      "training"
+      "training",
+      "swimming",
+      "marathon",
+      "weight training",
+      "running"
      ]
     },
     {
@@ -1359,7 +1588,9 @@
       "adverse childhood experiences",
       "early life stress",
       "neglect",
-      "PTSD"
+      "PTSD",
+      "abuse in childhood",
+      "child abuse"
      ]
     },
     {
@@ -1446,7 +1677,10 @@
      "aliases": [
       "being pregnant",
       "childbirth",
-      "parity"
+      "parity",
+      "prenatal exposure",
+      "nutrition in utero",
+      "in utero exposure"
      ]
     },
     {
@@ -1459,7 +1693,9 @@
       "COVID-19",
       "SARS-CoV-2",
       "Epstein-Barr virus",
-      "hepatitis"
+      "hepatitis",
+      "covid",
+      "pandemic"
      ]
     },
     {
@@ -1498,7 +1734,8 @@
      "aliases": [
       "calorie restriction",
       "caloric restriction",
-      "dieting"
+      "dieting",
+      "intermittent fasting"
      ]
     },
     {
@@ -1542,7 +1779,8 @@
      "aliases": [
       "night shifts",
       "night shift work",
-      "jet lag"
+      "jet lag",
+      "night shift"
      ]
     },
     {
@@ -1586,7 +1824,8 @@
       "heroin",
       "opioid use",
       "methadone",
-      "morphine"
+      "morphine",
+      "opium"
      ]
     },
     {
@@ -1687,17 +1926,28 @@
       "menopause",
       "gender-affirming hormones",
       "oral contraceptives",
-      "the pill"
+      "the pill",
+      "hormones"
      ]
     },
     {
-     "answer": "Air travel to space",
-     "tier": "low",
+     "answer": "Space travel",
+     "tier": "off",
      "aliases": [
+      "Air travel to space",
       "spaceflight",
       "space travel",
       "going to space",
-      "living on the space station"
+      "living on the space station",
+      "space",
+      "outer space",
+      "being an astronaut",
+      "astronaut",
+      "traveling to space",
+      "zero gravity",
+      "microgravity",
+      "weightlessness",
+      "space flight"
      ]
     },
     {
@@ -1717,13 +1967,15 @@
      ]
     },
     {
-     "answer": "Bereavement",
+     "answer": "Grief or loneliness",
      "tier": "low",
      "aliases": [
+      "Bereavement",
       "loneliness",
       "social isolation",
       "grief",
-      "divorce"
+      "divorce",
+      "bereavement"
      ]
     },
     {
@@ -1745,7 +1997,7 @@
     },
     {
      "answer": "Meditation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yoga",
       "mindfulness",
@@ -1754,7 +2006,7 @@
     },
     {
      "answer": "Season of conception",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "birth season",
       "season of birth",
@@ -1763,7 +2015,7 @@
     },
     {
      "answer": "IVF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "in vitro fertilization",
       "assisted reproduction",
@@ -1772,7 +2024,7 @@
     },
     {
      "answer": "Caesarean birth",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C-section",
       "cesarean section",
@@ -1781,7 +2033,7 @@
     },
     {
      "answer": "Green space",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "living near parks",
       "greenness",
@@ -1790,19 +2042,89 @@
     },
     {
      "answer": "Head injury",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "concussion",
       "traumatic brain injury",
       "contact sports"
+     ]
+    },
+    {
+     "answer": "Medication",
+     "tier": "mid",
+     "aliases": [
+      "drugs",
+      "medications",
+      "drug use",
+      "antidepressants",
+      "SSRIs",
+      "metformin",
+      "aspirin"
+     ]
+    },
+    {
+     "answer": "Maternal care",
+     "tier": "mid",
+     "aliases": [
+      "parenting",
+      "licking and grooming",
+      "mother care",
+      "maternal behavior",
+      "maternal behaviour"
+     ]
+    },
+    {
+     "answer": "Toxin exposure",
+     "tier": "mid",
+     "aliases": [
+      "toxins",
+      "chemicals",
+      "endocrine disruptors",
+      "microplastics",
+      "environmental toxins",
+      "pollutants",
+      "toxicants"
+     ]
+    },
+    {
+     "answer": "Methamphetamine",
+     "tier": "low",
+     "aliases": [
+      "meth"
+     ]
+    },
+    {
+     "answer": "Depression",
+     "tier": "low"
+    },
+    {
+     "answer": "Learning",
+     "tier": "low",
+     "aliases": [
+      "memory formation"
+     ]
+    },
+    {
+     "answer": "Enriched environment",
+     "tier": "low",
+     "aliases": [
+      "environmental enrichment"
+     ]
+    },
+    {
+     "answer": "Lifestyle",
+     "tier": "low",
+     "aliases": [
+      "environment",
+      "environmental exposure"
      ]
     }
    ]
   },
   {
    "id": "epigenetics-06",
-   "text": "Name a word that a letter stands for in any of these: HDAC, DNMT, PRMT, BET, ChIP, ATAC-seq, CpG",
-   "difficulty": "easy",
+   "text": "Name a word in the full name behind HDAC, DNMT, BET, ChIP, ATAC-seq or CpG",
+   "difficulty": "medium",
    "family": "epigenetics-acronyms",
    "note": "The p in CpG is the phosphate that joins the two bases along one strand; it is there to avoid confusion with a C:G base pair.",
    "sources": [
@@ -1820,7 +2142,9 @@
      "answer": "DNA",
      "tier": "well",
      "aliases": [
-      "deoxyribonucleic acid"
+      "deoxyribonucleic acid",
+      "deoxyribonucleic",
+      "acid"
      ]
     },
     {
@@ -1871,12 +2195,18 @@
      "answer": "Immunoprecipitation",
      "tier": "mid",
      "aliases": [
-      "chromatin immunoprecipitation"
+      "chromatin immunoprecipitation",
+      "precipitation",
+      "immuno"
      ]
     },
     {
      "answer": "Bromodomain",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "bromo",
+      "domain"
+     ]
     },
     {
      "answer": "Sequencing",
@@ -1913,26 +2243,53 @@
     },
     {
      "answer": "Extra-terminal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "extraterminal",
       "extra terminal domain",
-      "bromodomain and extra-terminal"
+      "bromodomain and extra-terminal",
+      "terminal",
+      "extra"
      ]
     },
     {
      "answer": "Deoxycytidine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cytidine"
+     ]
+    },
+    {
+     "answer": "And",
+     "tier": "off",
+     "aliases": [
+      "and"
+     ]
+    },
+    {
+     "answer": "Motif",
+     "tier": "low"
+    },
+    {
+     "answer": "For",
+     "tier": "low",
+     "aliases": [
+      "for"
+     ]
+    },
+    {
+     "answer": "Using",
+     "tier": "low",
+     "aliases": [
+      "using"
      ]
     }
    ]
   },
   {
    "id": "epigenetics-07",
-   "text": "Name a term for a structure, state or level of DNA packaging inside a eukaryotic nucleus",
-   "difficulty": "easy",
+   "text": "Name a word for how DNA is packed in the nucleus",
+   "difficulty": "medium",
    "family": "chromatin-architecture",
    "note": "About 2 meters of DNA fits into a human nucleus that is only several micrometers across.",
    "sources": [
@@ -1961,7 +2318,7 @@
     },
     {
      "answer": "Chromatin",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "chromatin fiber"
      ]
@@ -1986,11 +2343,15 @@
     },
     {
      "answer": "Beads on a string",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "11 nm fiber",
       "10 nm fiber",
-      "beads-on-a-string"
+      "beads-on-a-string",
+      "beads",
+      "string of beads",
+      "pearls on a string",
+      "beads on string"
      ]
     },
     {
@@ -2000,7 +2361,10 @@
       "30 nm fibre",
       "30 nanometer fiber",
       "solenoid",
-      "zigzag fiber"
+      "zigzag fiber",
+      "fiber",
+      "zigzag",
+      "solenoid structure"
      ]
     },
     {
@@ -2009,7 +2373,8 @@
      "aliases": [
       "TAD",
       "TADs",
-      "topological domain"
+      "topological domain",
+      "topologically associating domains"
      ]
     },
     {
@@ -2020,7 +2385,8 @@
       "DNA loop",
       "loops",
       "loop domain",
-      "cohesin loop"
+      "cohesin loop",
+      "chromatin loops"
      ]
     },
     {
@@ -2089,14 +2455,18 @@
       "A compartment",
       "B compartment",
       "chromatin compartment",
-      "nuclear compartment"
+      "nuclear compartment",
+      "compartments",
+      "A/B compartments"
      ]
     },
     {
      "answer": "Chromosome territory",
      "tier": "low",
      "aliases": [
-      "chromosome territories"
+      "chromosome territories",
+      "territory",
+      "territories"
      ]
     },
     {
@@ -2182,14 +2552,14 @@
     },
     {
      "answer": "Lampbrush chromosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lampbrush"
      ]
     },
     {
      "answer": "Polycomb body",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Polycomb bodies",
       "Pc body"
@@ -2197,7 +2567,7 @@
     },
     {
      "answer": "Senescence-associated heterochromatin foci",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SAHF",
       "senescence associated heterochromatin focus"
@@ -2205,7 +2575,7 @@
     },
     {
      "answer": "Nucleosome clutch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clutch",
       "clutches"
@@ -2213,14 +2583,14 @@
     },
     {
      "answer": "Insulated neighborhood",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "insulated neighbourhood"
      ]
     },
     {
      "answer": "Nucleolus-associated domain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NAD",
       "NADs"
@@ -2228,11 +2598,11 @@
     },
     {
      "answer": "Chromomere",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nuclear scaffold",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chromosome scaffold",
       "matrix attachment region",
@@ -2243,10 +2613,77 @@
     },
     {
      "answer": "Protamine toroid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "toroid",
       "protamine"
+     ]
+    },
+    {
+     "answer": "Histones",
+     "tier": "high",
+     "aliases": [
+      "histone"
+     ]
+    },
+    {
+     "answer": "Coiling",
+     "tier": "mid",
+     "aliases": [
+      "coil",
+      "coiled",
+      "coils"
+     ]
+    },
+    {
+     "answer": "Wrapping",
+     "tier": "mid",
+     "aliases": [
+      "wrapped",
+      "wound",
+      "winding",
+      "spool",
+      "spooling",
+      "wrapped around histones"
+     ]
+    },
+    {
+     "answer": "Folding",
+     "tier": "mid",
+     "aliases": [
+      "folded",
+      "folds"
+     ]
+    },
+    {
+     "answer": "Looping",
+     "tier": "mid",
+     "aliases": [
+      "DNA looping"
+     ]
+    },
+    {
+     "answer": "Compaction",
+     "tier": "mid",
+     "aliases": [
+      "compacted",
+      "condensation",
+      "condensed",
+      "packaging",
+      "packing",
+      "condensing"
+     ]
+    },
+    {
+     "answer": "Higher-order chromatin structure",
+     "tier": "low",
+     "aliases": [
+      "3D genome",
+      "three-dimensional genome",
+      "genome organization",
+      "nuclear architecture",
+      "chromatin structure",
+      "higher-order structure"
      ]
     }
    ],
@@ -3088,10 +3525,10 @@
   },
   {
    "id": "epigenetics-11",
-   "text": "Name a part, protein or structural feature of the nucleosome",
+   "text": "Name a part of the nucleosome",
    "difficulty": "medium",
    "family": "nucleosome",
-   "note": "LANA, a herpesvirus protein, was the first partner caught in a crystal structure gripping the negatively charged patch on the histone surface.",
+   "note": "A nucleosome wraps about 147 base pairs of DNA in roughly 1.65 turns around a core of eight histone proteins.",
    "sources": [
     "Nucleosome Structure and Function, https://pmc.ncbi.nlm.nih.gov/articles/PMC4378457/",
     "Wikipedia: Nucleosome, https://en.wikipedia.org/wiki/Nucleosome"
@@ -3106,7 +3543,9 @@
       "core histones",
       "histones",
       "histone",
-      "histone proteins"
+      "histone proteins",
+      "spool",
+      "protein core"
      ]
     },
     {
@@ -3116,7 +3555,11 @@
       "nucleosomal DNA",
       "147 bp of DNA",
       "147 base pairs",
-      "wrapped DNA"
+      "wrapped DNA",
+      "DNA wrapped",
+      "147 bp",
+      "146 bp",
+      "146 base pairs"
      ]
     },
     {
@@ -3149,7 +3592,10 @@
     },
     {
      "answer": "Linker DNA",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "linker"
+     ]
     },
     {
      "answer": "Histone tail",
@@ -3159,7 +3605,8 @@
       "N-terminal tail",
       "H3 tail",
       "histone tails",
-      "H4 tail"
+      "H4 tail",
+      "tail"
      ]
     },
     {
@@ -3190,7 +3637,7 @@
     },
     {
      "answer": "Acidic patch",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "H2A acidic patch",
       "H2A-H2B acidic patch"
@@ -3210,7 +3657,8 @@
      "tier": "mid",
      "aliases": [
       "nucleosome core particle",
-      "NCP"
+      "NCP",
+      "core"
      ]
     },
     {
@@ -3312,14 +3760,14 @@
     },
     {
      "answer": "H2A docking domain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "docking domain"
      ]
     },
     {
      "answer": "Alpha-N helix",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H3 alpha N helix",
       "alphaN"
@@ -3327,7 +3775,7 @@
     },
     {
      "answer": "Alpha-C helix",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2B alpha C helix",
       "alphaC"
@@ -3335,7 +3783,7 @@
     },
     {
      "answer": "L1 loop",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2A L1 loop",
       "L1L2 loop",
@@ -3345,7 +3793,7 @@
     },
     {
      "answer": "Alpha-2 helix",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alpha 1 helix",
       "alpha 3 helix",
@@ -3355,10 +3803,32 @@
     },
     {
      "answer": "C-terminal tail",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2A C-terminal tail",
       "H2A C-terminus"
+     ]
+    },
+    {
+     "answer": "Histone dimer",
+     "tier": "mid",
+     "aliases": [
+      "dimer",
+      "dimers"
+     ]
+    },
+    {
+     "answer": "Globular domain",
+     "tier": "low",
+     "aliases": [
+      "histone globular domain"
+     ]
+    },
+    {
+     "answer": "Lysine",
+     "tier": "low",
+     "aliases": [
+      "lysines"
      ]
     }
    ]
@@ -3962,7 +4432,7 @@
   },
   {
    "id": "epigenetics-13",
-   "text": "Name a lab method or assay used to map or measure chromatin, histone marks or DNA methylation",
+   "text": "Name a method for mapping chromatin or DNA methylation",
    "difficulty": "medium",
    "family": "epigenomics-methods",
    "note": "Bisulfite turns plain cytosine into uracil but spares 5-methylcytosine, so every C that survives sequencing was protected.",
@@ -3991,19 +4461,24 @@
     },
     {
      "answer": "Bisulfite sequencing",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "whole-genome bisulfite sequencing",
       "WGBS",
       "bisulfite",
       "bisulfite conversion",
       "BS-seq",
-      "bisulphite sequencing"
+      "bisulphite sequencing",
+      "bisulphite",
+      "Sanger bisulfite",
+      "methylC-seq",
+      "methyl-seq",
+      "bisulfite PCR"
      ]
     },
     {
      "answer": "Hi-C",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "HiC"
      ]
@@ -4013,7 +4488,8 @@
      "tier": "high",
      "aliases": [
       "cut and run",
-      "cutrun"
+      "cutrun",
+      "ChIC"
      ]
     },
     {
@@ -4025,20 +4501,13 @@
      ]
     },
     {
-     "answer": "Western blot",
-     "tier": "high",
-     "aliases": [
-      "western",
-      "immunoblot"
-     ]
-    },
-    {
      "answer": "MNase-seq",
      "tier": "high",
      "aliases": [
       "MNase",
       "micrococcal nuclease",
-      "MNase digestion"
+      "MNase digestion",
+      "nucleosome mapping"
      ]
     },
     {
@@ -4047,7 +4516,9 @@
      "aliases": [
       "DNase I hypersensitivity",
       "DNase footprinting",
-      "DNase hypersensitivity"
+      "DNase hypersensitivity",
+      "DNase",
+      "DHS"
      ]
     },
     {
@@ -4057,7 +4528,8 @@
       "LC-MS",
       "LC-MS/MS",
       "mass spec",
-      "proteomics"
+      "proteomics",
+      "HPLC"
      ]
     },
     {
@@ -4119,7 +4591,11 @@
       "EPIC array",
       "Infinium array",
       "850K array",
-      "BeadChip"
+      "BeadChip",
+      "Illumina methylation array",
+      "450k",
+      "850k",
+      "Illumina array"
      ]
     },
     {
@@ -4163,20 +4639,15 @@
      ]
     },
     {
-     "answer": "ELISA",
-     "tier": "mid",
-     "aliases": [
-      "histone ELISA",
-      "HTRF",
-      "AlphaLISA"
-     ]
-    },
-    {
      "answer": "Single-cell ATAC-seq",
      "tier": "mid",
      "aliases": [
       "scATAC-seq",
-      "scATAC"
+      "scATAC",
+      "single cell ATAC",
+      "snATAC",
+      "sci-ATAC",
+      "snATAC-seq"
      ]
     },
     {
@@ -4216,7 +4687,8 @@
      "answer": "oxBS-seq",
      "tier": "low",
      "aliases": [
-      "oxidative bisulfite sequencing"
+      "oxidative bisulfite sequencing",
+      "oxBS"
      ]
     },
     {
@@ -4267,7 +4739,10 @@
      "aliases": [
       "HpaII digest",
       "methylation-sensitive restriction enzymes",
-      "HpaII"
+      "HpaII",
+      "restriction digest",
+      "HELP assay",
+      "methylation-sensitive restriction enzyme"
      ]
     },
     {
@@ -4299,16 +4774,6 @@
      "aliases": [
       "cryo-EM",
       "cryo-ET"
-     ]
-    },
-    {
-     "answer": "Histone acetyltransferase assay",
-     "tier": "low",
-     "aliases": [
-      "HDAC assay",
-      "methyltransferase assay",
-      "HAT assay",
-      "enzyme assay"
      ]
     },
     {
@@ -4350,27 +4815,10 @@
      "tier": "low"
     },
     {
-     "answer": "Triton-acid-urea gel",
-     "tier": "low",
-     "aliases": [
-      "acid urea gel",
-      "AU gel",
-      "AUT gel",
-      "TAU gel"
-     ]
-    },
-    {
      "answer": "hMeDIP-seq",
      "tier": "low",
      "aliases": [
       "hMeDIP"
-     ]
-    },
-    {
-     "answer": "Dot blot",
-     "tier": "low",
-     "aliases": [
-      "5mC dot blot"
      ]
     },
     {
@@ -4381,64 +4829,97 @@
      ]
     },
     {
-     "answer": "FRAP",
+     "answer": "SAMOSA",
      "tier": "low"
     },
     {
-     "answer": "SAMOSA",
-     "tier": "off"
-    },
-    {
      "answer": "SMAC-seq",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "KAS-seq",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "CATCH-IT",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "RICC-seq",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ChromEMT",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MPE-seq",
-     "tier": "off"
-    },
-    {
-     "answer": "LUMA",
-     "tier": "off",
-     "aliases": [
-      "luminometric methylation assay"
-     ]
+     "tier": "low"
     },
     {
      "answer": "DiMeLo-seq",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "DiMeLo"
+     ]
     },
     {
      "answer": "hMe-Seal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "5hmC-Seal"
      ]
     },
     {
      "answer": "Mint-ChIP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ICeChIP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "internal standard calibrated ChIP"
+     ]
+    },
+    {
+     "answer": "Single-cell bisulfite sequencing",
+     "tier": "low",
+     "aliases": [
+      "scBS-seq",
+      "single-cell methylation"
+     ]
+    },
+    {
+     "answer": "Microscopy",
+     "tier": "low",
+     "aliases": [
+      "live imaging"
+     ]
+    },
+    {
+     "answer": "DNA footprinting",
+     "tier": "low",
+     "aliases": [
+      "footprinting"
+     ]
+    },
+    {
+     "answer": "Next-generation sequencing",
+     "tier": "low",
+     "aliases": [
+      "NGS",
+      "Illumina sequencing"
+     ]
+    },
+    {
+     "answer": "Long-read sequencing",
+     "tier": "low"
+    },
+    {
+     "answer": "PCR",
+     "tier": "low",
+     "aliases": [
+      "qPCR"
      ]
     }
    ]
@@ -4677,7 +5158,7 @@
   },
   {
    "id": "epigenetics-15",
-   "text": "Name a nutrient, metabolite or metal that the enzymes of epigenetics use, need or are blocked by",
+   "text": "Name a nutrient or metabolite that epigenetic enzymes need",
    "difficulty": "medium",
    "family": "epigenetic-metabolites",
    "note": "Tumors with mutant IDH pile up 2-hydroxyglutarate, a near-copy of alpha-ketoglutarate that jams many demethylases.",
@@ -4694,7 +5175,10 @@
       "SAM",
       "AdoMet",
       "SAMe",
-      "S-adenosyl methionine"
+      "S-adenosyl methionine",
+      "methyl donor",
+      "methyl donors",
+      "methyl groups"
      ]
     },
     {
@@ -4722,7 +5206,10 @@
       "vitamin B9",
       "methyl-THF",
       "5-methyltetrahydrofolate",
-      "THF"
+      "THF",
+      "methylfolate",
+      "5-MTHF",
+      "tetrahydrofolate"
      ]
     },
     {
@@ -4737,7 +5224,11 @@
       "aKG",
       "2-OG",
       "alpha ketoglutaric acid",
-      "2OG"
+      "2OG",
+      "a-ketoglutarate",
+      "alpha KG",
+      "ketoglutarate",
+      "2-ketoglutarate"
      ]
     },
     {
@@ -4761,7 +5252,7 @@
     },
     {
      "answer": "Vitamin C",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "ascorbate",
       "ascorbic acid"
@@ -4773,15 +5264,6 @@
      "aliases": [
       "B12",
       "cobalamin"
-     ]
-    },
-    {
-     "answer": "2-Hydroxyglutarate",
-     "tier": "mid",
-     "aliases": [
-      "2-HG",
-      "2HG",
-      "D-2-hydroxyglutarate"
      ]
     },
     {
@@ -4852,13 +5334,6 @@
      ]
     },
     {
-     "answer": "Succinate",
-     "tier": "mid",
-     "aliases": [
-      "succinic acid"
-     ]
-    },
-    {
      "answer": "Beta-hydroxybutyrate",
      "tier": "mid",
      "aliases": [
@@ -4866,13 +5341,6 @@
       "ketone bodies",
       "3-hydroxybutyrate",
       "beta-hydroxybutyric acid"
-     ]
-    },
-    {
-     "answer": "Fumarate",
-     "tier": "mid",
-     "aliases": [
-      "fumaric acid"
      ]
     },
     {
@@ -4983,18 +5451,6 @@
      "tier": "low"
     },
     {
-     "answer": "Methylthioadenosine",
-     "tier": "low",
-     "aliases": [
-      "MTA",
-      "5-methylthioadenosine"
-     ]
-    },
-    {
-     "answer": "Spermidine",
-     "tier": "low"
-    },
-    {
      "answer": "Magnesium",
      "tier": "low",
      "aliases": [
@@ -5048,62 +5504,69 @@
      ]
     },
     {
-     "answer": "Sulforaphane",
-     "tier": "low"
-    },
-    {
-     "answer": "Curcumin",
-     "tier": "low"
-    },
-    {
-     "answer": "EGCG",
-     "tier": "low",
-     "aliases": [
-      "epigallocatechin gallate"
-     ]
-    },
-    {
-     "answer": "Nickel",
-     "tier": "off",
-     "aliases": [
-      "Ni2+"
-     ]
-    },
-    {
      "answer": "Cobalt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Co2+"
      ]
     },
     {
      "answer": "Serotonin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dopamine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Histamine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Glutaryl-CoA",
-     "tier": "off"
-    },
-    {
-     "answer": "Arsenic",
-     "tier": "off",
-     "aliases": [
-      "arsenite"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Copper",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cu"
+     ]
+    },
+    {
+     "answer": "B vitamins",
+     "tier": "mid",
+     "aliases": [
+      "vitamin B",
+      "B vitamin",
+      "vitamins",
+      "vitamin"
+     ]
+    },
+    {
+     "answer": "Amino acids",
+     "tier": "low",
+     "aliases": [
+      "amino acid"
+     ]
+    },
+    {
+     "answer": "Metal ions",
+     "tier": "low",
+     "aliases": [
+      "metals",
+      "metal"
+     ]
+    },
+    {
+     "answer": "Pyruvate",
+     "tier": "low"
+    },
+    {
+     "answer": "Biotin",
+     "tier": "low",
+     "aliases": [
+      "vitamin B7"
      ]
     }
    ]

@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "antibiotics-01",
-   "text": "Name an antibiotic whose generic name ends in \"-cillin\"",
+   "text": "Name an antibiotic whose name ends in \"-cillin\"",
    "difficulty": "easy",
    "family": "penicillins",
    "note": "Methicillin has left the clinic, but its name lives on in MRSA; labs now test for that resistance with oxacillin or cefoxitin instead.",
@@ -29,7 +29,10 @@
       "procaine penicillin",
       "Bicillin",
       "benzathine benzylpenicillin",
-      "procaine benzylpenicillin"
+      "procaine benzylpenicillin",
+      "penicilin",
+      "penecillin",
+      "pen"
      ]
     },
     {
@@ -57,7 +60,7 @@
     },
     {
      "answer": "Methicillin",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "meticillin"
      ]
@@ -220,56 +223,56 @@
     },
     {
      "answer": "Adicillin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "penicillin N"
      ]
     },
     {
      "answer": "Almecillin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "penicillin O"
      ]
     },
     {
      "answer": "Quinacillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fibracillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ancillin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "diphenicillin"
      ]
     },
     {
      "answer": "Tifencillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Amantocillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sarmoxicillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Piroxicillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Oxetacillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Fumoxicillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Amdinocillin",
@@ -342,8 +345,11 @@
      "tier": "low"
     },
     {
-     "answer": "Levopropylcillin",
-     "tier": "low"
+     "answer": "Levopropicillin",
+     "tier": "low",
+     "aliases": [
+      "Levopropylcillin"
+     ]
     },
     {
      "answer": "Tobicillin",
@@ -367,7 +373,7 @@
   },
   {
    "id": "antibiotics-02",
-   "text": "Name a drug or natural product whose name ends in \"-mycin\" or \"-micin\"",
+   "text": "Name a drug whose name ends in \"-mycin\" or \"-micin\"",
    "difficulty": "easy",
    "family": "mycin-names",
    "note": "The spelling is a clue: \"-micin\" with an i usually marks a product of Micromonospora, such as gentamicin, not of Streptomyces.",
@@ -386,7 +392,8 @@
      "answer": "Erythromycin",
      "tier": "well",
      "aliases": [
-      "erythro"
+      "erythro",
+      "erythromicin"
      ]
     },
     {
@@ -402,12 +409,13 @@
      "aliases": [
       "vanc",
       "vanco",
-      "Vancocin"
+      "Vancocin",
+      "vancomicin"
      ]
     },
     {
      "answer": "Azithromycin",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "azithro",
       "Zithromax",
@@ -448,7 +456,8 @@
      "aliases": [
       "kan",
       "kanamycin A",
-      "kana"
+      "kana",
+      "kanamicin"
      ]
     },
     {
@@ -470,7 +479,8 @@
      "tier": "high",
      "aliases": [
       "tobra",
-      "Nebcin"
+      "Nebcin",
+      "tobramicin"
      ]
     },
     {
@@ -526,7 +536,7 @@
     },
     {
      "answer": "Adriamycin",
-     "tier": "mid"
+     "tier": "off"
     },
     {
      "answer": "Lincomycin",
@@ -1120,113 +1130,109 @@
     },
     {
      "answer": "Kibdelomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Zwittermicin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "zwittermicin A"
      ]
     },
     {
      "answer": "Pulvomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Friulimicin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Berninamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Istamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Primycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Destomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Siomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nanaomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Verdamicin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rokitamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Flurithromycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Carbomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Efrotomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Corbomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Manumycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "manumycin A"
      ]
     },
     {
      "answer": "Showdomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pyridomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Griselimycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pacidamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mureidomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lydicamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chuangxinmycin",
-     "tier": "off"
-    },
-    {
-     "answer": "Resistomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bambermycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "flavomycin",
       "moenomycin"
@@ -1234,7 +1240,7 @@
     },
     {
      "answer": "Altromycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Distamycin",
@@ -1474,7 +1480,10 @@
     },
     {
      "answer": "Heliomycin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Resistomycin"
+     ]
     },
     {
      "answer": "Hikizimycin",
@@ -1724,63 +1733,70 @@
     },
     {
      "answer": "Aizumycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dentigerumycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Essramycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Galtamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Jawsamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mimosamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Niphimycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ningnanmycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Integramycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Vancoresmycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Xiamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Zorbamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rustmicin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pyrromycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rutamycin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Enramycin",
+     "tier": "low",
+     "aliases": [
+      "enduracidin"
+     ]
     }
    ],
    "reject": [
@@ -1806,7 +1822,7 @@
   },
   {
    "id": "antibiotics-03",
-   "text": "Name a bacterial infection or disease that is treated with antibiotics",
+   "text": "Name an infection that you treat with antibiotics",
    "difficulty": "easy",
    "family": "infections",
    "note": "In March 1942 Anne Miller, dying of blood poisoning in New Haven, became the first US patient saved by penicillin and lived to be 90.",
@@ -2022,10 +2038,7 @@
      "tier": "mid",
      "aliases": [
       "skin infection",
-      "erysipelas",
-      "abscess",
-      "boils",
-      "boil"
+      "erysipelas"
      ]
     },
     {
@@ -2074,8 +2087,7 @@
      "aliases": [
       "legionella",
       "legionellosis",
-      "Legionnaires",
-      "Pontiac fever"
+      "Legionnaires"
      ]
     },
     {
@@ -2195,10 +2207,7 @@
       "gum disease",
       "periodontal disease",
       "gingivitis",
-      "tooth abscess",
-      "dental abscess",
-      "tooth infection",
-      "dental infection"
+      "gum infection"
      ]
     },
     {
@@ -2217,22 +2226,17 @@
     },
     {
      "answer": "Appendicitis",
-     "tier": "low",
-     "aliases": [
-      "peritonitis",
-      "intra-abdominal infection",
-      "abdominal infection",
-      "diverticulitis"
-     ]
+     "tier": "low"
     },
     {
-     "answer": "Cat scratch disease",
-     "tier": "low",
+     "answer": "Cat scratch fever",
+     "tier": "off",
      "aliases": [
+      "Cat scratch disease",
       "cat scratch fever",
       "bartonella",
       "bartonellosis",
-      "trench fever"
+      "cat scratch"
      ]
     },
     {
@@ -2360,9 +2364,7 @@
      "aliases": [
       "Pseudomonas aeruginosa",
       "cystic fibrosis lung infection",
-      "pseudomonas",
-      "hot tub folliculitis",
-      "folliculitis"
+      "pseudomonas"
      ]
     },
     {
@@ -2375,54 +2377,47 @@
     },
     {
      "answer": "Cholangitis",
-     "tier": "low",
-     "aliases": [
-      "cholecystitis",
-      "gallbladder infection"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Mycoplasma genitalium",
      "tier": "low",
      "aliases": [
-      "M. gen",
-      "urethritis",
-      "nongonococcal urethritis",
-      "cervicitis"
+      "M. gen"
      ]
     },
     {
      "answer": "Yaws",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Buruli ulcer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mycobacterium ulcerans"
      ]
     },
     {
      "answer": "Whipple's disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Whipple disease"
      ]
     },
     {
      "answer": "Melioidosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Burkholderia pseudomallei"
      ]
     },
     {
      "answer": "Glanders",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Psittacosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "parrot fever",
       "ornithosis"
@@ -2430,11 +2425,11 @@
     },
     {
      "answer": "Actinomycosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rat-bite fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sodoku",
       "Haverhill fever"
@@ -2442,39 +2437,36 @@
     },
     {
      "answer": "Lemierre's syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lemierre syndrome"
      ]
     },
     {
      "answer": "Donovanosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "granuloma inguinale"
      ]
     },
     {
      "answer": "Lymphogranuloma venereum",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LGV"
      ]
     },
     {
      "answer": "Ludwig's angina",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pinta",
-     "tier": "off",
-     "aliases": [
-      "bejel"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Carrion's disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Oroya fever",
       "verruga peruana"
@@ -2482,12 +2474,7 @@
     },
     {
      "answer": "Blepharitis",
-     "tier": "off",
-     "aliases": [
-      "stye",
-      "keratitis",
-      "endophthalmitis"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Bacterial gastroenteritis",
@@ -2552,7 +2539,7 @@
     },
     {
      "answer": "Yersiniosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yersinia",
       "Yersinia enterocolitica"
@@ -2560,12 +2547,128 @@
     },
     {
      "answer": "Chorioamnionitis",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Trench fever",
+     "tier": "low",
+     "aliases": [
+      "Bartonella quintana"
+     ]
+    },
+    {
+     "answer": "Bejel",
+     "tier": "low",
+     "aliases": [
+      "endemic syphilis"
+     ]
+    },
+    {
+     "answer": "Stye",
+     "tier": "low",
+     "aliases": [
+      "hordeolum",
+      "eyelid infection"
+     ]
+    },
+    {
+     "answer": "Keratitis",
+     "tier": "low",
+     "aliases": [
+      "corneal ulcer",
+      "corneal infection"
+     ]
+    },
+    {
+     "answer": "Endophthalmitis",
+     "tier": "low"
+    },
+    {
+     "answer": "Abscess",
+     "tier": "low",
+     "aliases": [
+      "boil",
+      "boils",
+      "skin abscess"
+     ]
+    },
+    {
+     "answer": "Peritonitis",
+     "tier": "low",
+     "aliases": [
+      "intra-abdominal infection",
+      "abdominal infection"
+     ]
+    },
+    {
+     "answer": "Diverticulitis",
+     "tier": "low"
+    },
+    {
+     "answer": "Cholecystitis",
+     "tier": "low",
+     "aliases": [
+      "gallbladder infection",
+      "infected gallbladder"
+     ]
+    },
+    {
+     "answer": "Tooth infection",
+     "tier": "low",
+     "aliases": [
+      "tooth abscess",
+      "dental abscess",
+      "dental infection",
+      "infected tooth",
+      "abscessed tooth"
+     ]
+    },
+    {
+     "answer": "Urethritis",
+     "tier": "low",
+     "aliases": [
+      "nongonococcal urethritis",
+      "cervicitis"
+     ]
+    },
+    {
+     "answer": "Folliculitis",
+     "tier": "low",
+     "aliases": [
+      "hot tub folliculitis"
+     ]
+    },
+    {
+     "answer": "Trichomoniasis",
+     "tier": "low",
+     "aliases": [
+      "trich",
+      "trichomonas"
+     ]
+    },
+    {
+     "answer": "Giardiasis",
+     "tier": "low",
+     "aliases": [
+      "giardia",
+      "beaver fever"
+     ]
+    },
+    {
+     "answer": "Toxoplasmosis",
+     "tier": "low",
+     "aliases": [
+      "toxoplasma",
+      "toxo"
+     ]
+    },
+    {
+     "answer": "Malaria",
+     "tier": "mid"
     }
    ],
    "reject": [
     "influenza",
-    "malaria",
     "flu",
     "cold",
     "common cold",
@@ -2580,16 +2683,15 @@
     "COVID-19",
     "hepatitis",
     "rabies",
-    "typhoon",
-    "trichomoniasis"
+    "typhoon"
    ]
   },
   {
    "id": "antibiotics-04",
-   "text": "Name a chemical class or family of antibacterial drugs, such as you would find as a heading in a textbook",
-   "difficulty": "easy",
+   "text": "Name a class of antibiotics",
+   "difficulty": "medium",
    "family": "antibiotic-classes",
-   "note": "Gepotidacin, approved in 2025, is the first triazaacenaphthylene antibiotic, a class name nobody should have to type against a clock.",
+   "note": "Gepotidacin, approved in 2025, is the first triazaacenaphthylene antibiotic, a brand-new class that hits bacterial topoisomerases in a different way from quinolones.",
    "sources": [
     "Wikipedia, List of antibiotics (classes, targets, side effects), https://en.wikipedia.org/wiki/List_of_antibiotics",
     "Wikipedia, Timeline of antibiotics, https://en.wikipedia.org/wiki/Timeline_of_antibiotics",
@@ -2702,7 +2804,8 @@
      "tier": "mid",
      "aliases": [
       "lipopeptide",
-      "cyclic lipopeptides"
+      "cyclic lipopeptides",
+      "cyclic lipopeptide"
      ]
     },
     {
@@ -2826,7 +2929,8 @@
       "peptide antibiotics",
       "peptides",
       "cyclic peptides",
-      "antimicrobial peptides"
+      "antimicrobial peptides",
+      "polypeptide"
      ]
     },
     {
@@ -2866,9 +2970,7 @@
      "answer": "Fluorocyclines",
      "tier": "low",
      "aliases": [
-      "fluorocycline",
-      "aminomethylcyclines",
-      "aminomethylcycline"
+      "fluorocycline"
      ]
     },
     {
@@ -2913,10 +3015,15 @@
     },
     {
      "answer": "Arsenicals",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "arsphenamines",
-      "arsenical"
+      "arsenical",
+      "arsphenamine",
+      "Salvarsan",
+      "arsenic",
+      "arsenic drugs",
+      "organoarsenicals"
      ]
     },
     {
@@ -2957,49 +3064,49 @@
     },
     {
      "answer": "Thioamides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thioamide"
      ]
     },
     {
      "answer": "Triazaacenaphthylenes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "triazaacenaphthylene"
      ]
     },
     {
      "answer": "Spiropyrimidinetriones",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spiropyrimidinetrione"
      ]
     },
     {
      "answer": "Carbacephems",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carbacephem"
      ]
     },
     {
      "answer": "Tuberactinomycins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tuberactinomycin"
      ]
     },
     {
      "answer": "Riminophenazines",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "riminophenazine"
      ]
     },
     {
      "answer": "Orthosomycins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "orthosomycin",
       "everninomicins"
@@ -3007,7 +3114,7 @@
     },
     {
      "answer": "Thiopeptides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thiopeptide",
       "thiazolyl peptides"
@@ -3015,14 +3122,14 @@
     },
     {
      "answer": "Oxacephems",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "oxacephem"
      ]
     },
     {
      "answer": "Lantibiotics",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lantibiotic",
       "lanthipeptides"
@@ -3030,7 +3137,7 @@
     },
     {
      "answer": "Phosphoglycolipids",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phosphoglycolipid",
       "glycophospholipids"
@@ -3041,6 +3148,109 @@
      "tier": "mid",
      "aliases": [
       "beta-lactamase inhibitor"
+     ]
+    },
+    {
+     "answer": "Aminomethylcyclines",
+     "tier": "low",
+     "aliases": [
+      "aminomethylcycline"
+     ]
+    },
+    {
+     "answer": "Enediynes",
+     "tier": "low",
+     "aliases": [
+      "enediyne"
+     ]
+    },
+    {
+     "answer": "Anthracyclines",
+     "tier": "low",
+     "aliases": [
+      "anthracycline"
+     ]
+    },
+    {
+     "answer": "Bacteriocins",
+     "tier": "low",
+     "aliases": [
+      "bacteriocin"
+     ]
+    },
+    {
+     "answer": "Cell wall synthesis inhibitors",
+     "tier": "mid",
+     "aliases": [
+      "cell wall inhibitors",
+      "cell wall synthesis inhibitor",
+      "cell wall inhibitor"
+     ]
+    },
+    {
+     "answer": "Protein synthesis inhibitors",
+     "tier": "mid",
+     "aliases": [
+      "ribosome inhibitors",
+      "ribosome inhibitor",
+      "protein synthesis inhibitor",
+      "translation inhibitors"
+     ]
+    },
+    {
+     "answer": "DNA gyrase inhibitors",
+     "tier": "low",
+     "aliases": [
+      "gyrase inhibitors",
+      "topoisomerase inhibitors",
+      "DNA synthesis inhibitors",
+      "DNA replication inhibitors"
+     ]
+    },
+    {
+     "answer": "Folate synthesis inhibitors",
+     "tier": "low",
+     "aliases": [
+      "antifolates",
+      "antifolate",
+      "folate inhibitors",
+      "folic acid synthesis inhibitors"
+     ]
+    },
+    {
+     "answer": "RNA polymerase inhibitors",
+     "tier": "low",
+     "aliases": [
+      "RNA synthesis inhibitors",
+      "transcription inhibitors"
+     ]
+    },
+    {
+     "answer": "Broad-spectrum",
+     "tier": "mid",
+     "aliases": [
+      "broad spectrum antibiotics"
+     ]
+    },
+    {
+     "answer": "Narrow-spectrum",
+     "tier": "low",
+     "aliases": [
+      "narrow spectrum antibiotics"
+     ]
+    },
+    {
+     "answer": "Bactericidal",
+     "tier": "low",
+     "aliases": [
+      "bactericidal antibiotics"
+     ]
+    },
+    {
+     "answer": "Bacteriostatic",
+     "tier": "low",
+     "aliases": [
+      "bacteriostatic antibiotics"
      ]
     }
    ],
@@ -3056,7 +3266,7 @@
   },
   {
    "id": "antibiotics-05",
-   "text": "Name a side effect or safety warning known for at least one antibiotic",
+   "text": "Name a side effect of taking antibiotics",
    "difficulty": "easy",
    "family": "antibiotic-side-effects",
    "note": "Vancomycin's flushing reaction comes from mast cells releasing histamine, not from a true allergy, so slowing the drip usually fixes it.",
@@ -3086,7 +3296,10 @@
       "hypersensitivity",
       "hives",
       "angioedema",
-      "urticaria"
+      "urticaria",
+      "swelling",
+      "swollen face",
+      "throat swelling"
      ]
     },
     {
@@ -3124,7 +3337,8 @@
       "deafness",
       "tinnitus",
       "ringing in the ears",
-      "ear damage"
+      "ear damage",
+      "hearing damage"
      ]
     },
     {
@@ -3161,7 +3375,9 @@
       "vaginal yeast infection",
       "fungal infection",
       "superinfection",
-      "oral thrush"
+      "oral thrush",
+      "yeast",
+      "vaginitis"
      ]
     },
     {
@@ -3221,7 +3437,12 @@
       "loss of gut flora",
       "gut flora disruption",
       "microbiome loss",
-      "gut dysbiosis"
+      "gut dysbiosis",
+      "gut microbiome disruption",
+      "gut flora loss",
+      "gut flora",
+      "gut bacteria loss",
+      "killing good bacteria"
      ]
     },
     {
@@ -3262,9 +3483,10 @@
      ]
     },
     {
-     "answer": "Orange urine",
-     "tier": "mid",
+     "answer": "Orange pee",
+     "tier": "off",
      "aliases": [
+      "Orange urine",
       "red urine",
       "orange tears",
       "discolored urine",
@@ -3272,7 +3494,11 @@
       "red-orange tears",
       "orange sweat",
       "stained contact lenses",
-      "red tears"
+      "red tears",
+      "orange pee and tears",
+      "orange tears and urine",
+      "pee turns orange",
+      "red pee"
      ]
     },
     {
@@ -3519,9 +3745,7 @@
      "aliases": [
       "hypoglycemia",
       "hypoglycaemia",
-      "dysglycemia",
-      "high blood sugar",
-      "hyperglycemia"
+      "dysglycemia"
      ]
     },
     {
@@ -3569,15 +3793,7 @@
     },
     {
      "answer": "Constipation",
-     "tier": "low",
-     "aliases": [
-      "bloating",
-      "gas",
-      "flatulence",
-      "cramps",
-      "stomach cramps",
-      "indigestion"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Fatigue",
@@ -3629,14 +3845,16 @@
     },
     {
      "answer": "Black hairy tongue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "hairy tongue"
+      "hairy tongue",
+      "black tongue",
+      "furry tongue"
      ]
     },
     {
      "answer": "Blue-gray skin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "skin hyperpigmentation",
       "blue skin",
@@ -3650,7 +3868,7 @@
     },
     {
      "answer": "Pseudotumor cerebri",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "intracranial hypertension",
       "idiopathic intracranial hypertension",
@@ -3659,7 +3877,7 @@
     },
     {
      "answer": "Jarisch-Herxheimer reaction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Herxheimer reaction",
       "Jarisch-Herxheimer"
@@ -3667,15 +3885,15 @@
     },
     {
      "answer": "Fanconi syndrome",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lactic acidosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Gallbladder sludge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "biliary sludge",
       "gallstones",
@@ -3684,7 +3902,7 @@
     },
     {
      "answer": "Esophagitis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pill esophagitis",
       "esophageal ulcer",
@@ -3693,31 +3911,76 @@
     },
     {
      "answer": "Methemoglobinemia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methaemoglobinaemia"
      ]
     },
     {
      "answer": "Pyloric stenosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "infantile hypertrophic pyloric stenosis"
      ]
     },
     {
      "answer": "Kernicterus",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pancreatitis",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Sore mouth",
+     "tier": "low",
+     "aliases": [
+      "mouth sores"
+     ]
+    },
+    {
+     "answer": "High blood sugar",
+     "tier": "low",
+     "aliases": [
+      "hyperglycemia",
+      "hyperglycaemia"
+     ]
+    },
+    {
+     "answer": "Bloating",
+     "tier": "mid",
+     "aliases": [
+      "gas",
+      "flatulence",
+      "cramps",
+      "stomach cramps",
+      "indigestion",
+      "farting"
+     ]
+    },
+    {
+     "answer": "Birth control failure",
+     "tier": "low",
+     "aliases": [
+      "birth control stops working",
+      "less effective birth control",
+      "makes birth control less effective",
+      "birth control interaction",
+      "contraceptive failure",
+      "unplanned pregnancy",
+      "birth control",
+      "pregnancy"
+     ]
+    },
+    {
+     "answer": "Dehydration",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "antibiotics-06",
-   "text": "Name a form an antibiotic or antifungal comes in, or a route by which it is given",
+   "text": "Name a way that people take antibiotics, such as a pill",
    "difficulty": "easy",
    "family": "dosage-forms",
    "note": "FDA-approved antimicrobials have come as a tampon, a periodontal fiber and a nasal ointment, so the body site rarely limits the formulator.",
@@ -3738,7 +4001,9 @@
       "by mouth",
       "PO",
       "oral tablet",
-      "caplet"
+      "caplet",
+      "swallow",
+      "swallowing"
      ]
     },
     {
@@ -3754,7 +4019,8 @@
       "IV infusion",
       "injection into a vein",
       "IV injection",
-      "parenteral"
+      "parenteral",
+      "intravenously"
      ]
     },
     {
@@ -3780,7 +4046,8 @@
      "aliases": [
       "topical ointment",
       "salve",
-      "antibiotic ointment"
+      "antibiotic ointment",
+      "ointments"
      ]
     },
     {
@@ -3792,7 +4059,6 @@
       "liquid",
       "syrup",
       "liquid suspension",
-      "pink liquid",
       "oral solution",
       "solution"
      ]
@@ -3809,7 +4075,9 @@
       "injection",
       "jab",
       "needle",
-      "injectable"
+      "injectable",
+      "syringe",
+      "injections"
      ]
     },
     {
@@ -3819,7 +4087,8 @@
       "eye drop",
       "ophthalmic solution",
       "ophthalmic",
-      "ophthalmic drops"
+      "ophthalmic drops",
+      "drops"
      ]
     },
     {
@@ -4087,7 +4356,9 @@
       "impregnated gauze",
       "antibiotic bandage",
       "gauze",
-      "collagen sponge"
+      "collagen sponge",
+      "band-aid",
+      "bandages"
      ]
     },
     {
@@ -4114,7 +4385,7 @@
     },
     {
      "answer": "Periodontal fiber",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "periodontal gel",
       "periodontal chip",
@@ -4127,11 +4398,11 @@
     },
     {
      "answer": "Tampon",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Subcutaneous injection",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "subcutaneous",
       "subQ",
@@ -4140,7 +4411,7 @@
     },
     {
      "answer": "Intraperitoneal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "intraperitoneal injection",
       "in dialysis fluid",
@@ -4148,32 +4419,44 @@
      ]
     },
     {
-     "answer": "Medicated feed",
-     "tier": "off",
-     "aliases": [
-      "animal feed",
-      "feed additive",
-      "in feed",
-      "in drinking water",
-      "feed"
-     ]
-    },
-    {
-     "answer": "Intramammary infusion",
-     "tier": "off",
-     "aliases": [
-      "intramammary",
-      "intramammary tube"
-     ]
-    },
-    {
      "answer": "Soap",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "antibacterial soap",
       "body wash",
       "face wash",
       "cleanser"
+     ]
+    },
+    {
+     "answer": "Pink bubblegum medicine",
+     "tier": "off",
+     "aliases": [
+      "pink liquid",
+      "pink stuff",
+      "the pink stuff",
+      "pink medicine",
+      "bubblegum medicine",
+      "bubble gum medicine",
+      "bubblegum liquid",
+      "bubblegum",
+      "bubble gum",
+      "pink syrup",
+      "pink goo",
+      "pink amoxicillin",
+      "bubblegum amoxicillin",
+      "bubblegum flavored liquid",
+      "pink bubblegum liquid",
+      "pink drink"
+     ]
+    },
+    {
+     "answer": "Feeding tube",
+     "tier": "low",
+     "aliases": [
+      "nasogastric tube",
+      "NG tube",
+      "G-tube"
      ]
     }
    ],
@@ -4183,8 +4466,8 @@
   },
   {
    "id": "antibiotics-07",
-   "text": "Name an antifungal drug that has been used in people",
-   "difficulty": "easy",
+   "text": "Name an antifungal drug",
+   "difficulty": "medium",
    "family": "antifungals",
    "note": "Nystatin came from soil on a friend's dairy farm; Elizabeth Hazen and Rachel Brown gave away the $13 million it earned to fund research.",
    "sources": [
@@ -4201,7 +4484,10 @@
      "answer": "Fluconazole",
      "tier": "well",
      "aliases": [
-      "Diflucan"
+      "Diflucan",
+      "fluconozole",
+      "flucanazole",
+      "diflucan"
      ]
     },
     {
@@ -4215,14 +4501,18 @@
       "AmB",
       "Abelcet",
       "liposomal amphotericin",
-      "amphoterrible"
+      "amphoterrible",
+      "amphoterecin",
+      "ampho"
      ]
     },
     {
      "answer": "Ketoconazole",
      "tier": "well",
      "aliases": [
-      "Nizoral"
+      "Nizoral",
+      "ketaconazole",
+      "nizoral"
      ]
     },
     {
@@ -4247,7 +4537,9 @@
      "tier": "high",
      "aliases": [
       "Mycostatin",
-      "nistatin"
+      "nistatin",
+      "nystatin cream",
+      "mycostatin"
      ]
     },
     {
@@ -4497,13 +4789,16 @@
      "tier": "low"
     },
     {
-     "answer": "Zinc pyrithione",
-     "tier": "low",
+     "answer": "Head & Shoulders",
+     "tier": "off",
      "aliases": [
-      "Head and Shoulders",
+      "Zinc pyrithione",
       "pyrithione zinc",
       "ZPT",
-      "Head & Shoulders"
+      "dandruff shampoo",
+      "anti-dandruff shampoo",
+      "head n shoulders",
+      "Head and Shoulders shampoo"
      ]
     },
     {
@@ -4579,7 +4874,7 @@
     },
     {
      "answer": "Candicidin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hachimycin",
@@ -4590,42 +4885,42 @@
     },
     {
      "answer": "Hamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mepartricin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pecilocin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "variotin"
      ]
     },
     {
      "answer": "Pyrrolnitrin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Liranaftate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tolciclate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lanoconazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Neticonazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Eberconazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Flutrimazole",
@@ -4633,32 +4928,81 @@
     },
     {
      "answer": "Omoconazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Croconazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chlormidazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pentamycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fungichromin"
      ]
     },
     {
      "answer": "Acrisorcin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Triacetin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "glyceryl triacetate"
+     ]
+    },
+    {
+     "answer": "Echinocandins",
+     "tier": "low",
+     "aliases": [
+      "echinocandin"
+     ]
+    },
+    {
+     "answer": "Azoles",
+     "tier": "low",
+     "aliases": [
+      "azole"
+     ]
+    },
+    {
+     "answer": "Rapamycin",
+     "tier": "low",
+     "aliases": [
+      "sirolimus"
+     ]
+    },
+    {
+     "answer": "Nikkomycin Z",
+     "tier": "low",
+     "aliases": [
+      "nikkomycin"
+     ]
+    },
+    {
+     "answer": "Cycloheximide",
+     "tier": "low",
+     "aliases": [
+      "CHX"
+     ]
+    },
+    {
+     "answer": "Polyenes",
+     "tier": "low",
+     "aliases": [
+      "polyene"
+     ]
+    },
+    {
+     "answer": "Allylamines",
+     "tier": "low",
+     "aliases": [
+      "allylamine"
      ]
     }
    ],
@@ -4678,8 +5022,8 @@
   },
   {
    "id": "antibiotics-08",
-   "text": "Name an antibiotic used in the lab to select cells or microbes that carry a resistance gene",
-   "difficulty": "easy",
+   "text": "Name an antibiotic used in the lab to select cells that took up a plasmid",
+   "difficulty": "medium",
    "family": "lab-selection",
    "note": "Those tiny satellite colonies around an ampicillin-resistant one appear because secreted beta-lactamase clears the drug nearby.",
    "sources": [
@@ -4695,7 +5039,10 @@
      "tier": "well",
      "aliases": [
       "amp",
-      "ampicilin"
+      "ampicilin",
+      "AmpR",
+      "ampicillin sodium",
+      "amp resistance"
      ]
     },
     {
@@ -4704,12 +5051,15 @@
      "aliases": [
       "kan",
       "kana",
-      "kanamycin A"
+      "kanamycin A",
+      "kanamycin sulfate",
+      "kanR",
+      "kan resistance"
      ]
     },
     {
      "answer": "Chloramphenicol",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "chlor",
       "cam",
@@ -4743,7 +5093,8 @@
      "tier": "high",
      "aliases": [
       "hygromycin B",
-      "hygro"
+      "hygro",
+      "hygromicin"
      ]
     },
     {
@@ -4759,7 +5110,8 @@
      "answer": "Streptomycin",
      "tier": "high",
      "aliases": [
-      "strep"
+      "strep",
+      "streptomycin sulfate"
      ]
     },
     {
@@ -4771,7 +5123,7 @@
     },
     {
      "answer": "Carbenicillin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "carb"
      ]
@@ -4888,11 +5240,11 @@
     },
     {
      "answer": "Thiamphenicol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Aureobasidin A",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aureobasidin",
       "AbA"
@@ -4900,26 +5252,26 @@
     },
     {
      "answer": "Fusidic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fusidate"
      ]
     },
     {
      "answer": "Viomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Triclosan",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Novobiocin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sulfadiazine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfonamide",
       "sulfa"
@@ -4927,7 +5279,7 @@
     },
     {
      "answer": "Lincomycin",
-     "tier": "off"
+     "tier": "low"
     }
    ],
    "reject": [
@@ -4937,7 +5289,7 @@
   },
   {
    "id": "antibiotics-09",
-   "text": "Name a trick or strategy that bacteria use to survive an antibiotic",
+   "text": "Name a trick that bacteria use to survive an antibiotic",
    "difficulty": "medium",
    "family": "resistance-strategies",
    "note": "MRSA never bothers to destroy methicillin; it builds a spare cell-wall enzyme, PBP2a, that the drug can hardly grip.",
@@ -4958,7 +5310,9 @@
       "pumping the drug out",
       "export",
       "multidrug transporters",
-      "pumps"
+      "pumps",
+      "pumping it out",
+      "pump"
      ]
     },
     {
@@ -4978,7 +5332,14 @@
       "inactivate the antibiotic",
       "cut the beta-lactam ring",
       "penicillinase",
-      "ESBL"
+      "ESBL",
+      "enzyme degradation",
+      "inactivating enzyme",
+      "degrading the drug",
+      "inactivation",
+      "chewing up the drug",
+      "enzymes",
+      "enzyme"
      ]
     },
     {
@@ -4994,12 +5355,21 @@
       "change the target",
       "point mutation",
       "target alteration",
-      "mutate the binding site"
+      "mutate the binding site",
+      "mutate",
+      "mutating",
+      "altering target",
+      "altering the target",
+      "changing the target",
+      "evolve",
+      "evolution",
+      "evolving",
+      "natural selection"
      ]
     },
     {
      "answer": "Biofilm",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "biofilms",
       "biofilm formation",
@@ -5024,7 +5394,18 @@
       "acquiring resistance genes",
       "mobile genetic elements",
       "integrons",
-      "lateral gene transfer"
+      "lateral gene transfer",
+      "passing plasmids",
+      "swap DNA",
+      "share DNA",
+      "swapping genes",
+      "resistance gene",
+      "resistance genes",
+      "resistant genes",
+      "sharing plasmids",
+      "plasmid transfer",
+      "gene sharing",
+      "sharing genes"
      ]
     },
     {
@@ -5042,7 +5423,10 @@
       "reduced uptake",
       "permeability barrier",
       "keep the drug out",
-      "outer membrane"
+      "outer membrane",
+      "lowering uptake",
+      "less uptake",
+      "closing porins"
      ]
     },
     {
@@ -5075,7 +5459,13 @@
       "stop growing",
       "metabolic dormancy",
       "tolerance",
-      "antibiotic tolerance"
+      "antibiotic tolerance",
+      "dormant",
+      "playing dead",
+      "play dead",
+      "going dormant",
+      "sleeping",
+      "hibernation"
      ]
     },
     {
@@ -5102,7 +5492,10 @@
       "overexpress the target",
       "overproduce the target",
       "target amplification",
-      "more target"
+      "more target",
+      "overexpress target",
+      "overexpressing the target",
+      "overproducing the target"
      ]
     },
     {
@@ -5170,7 +5563,10 @@
       "phosphoethanolamine",
       "membrane modification",
       "surface charge",
-      "outer membrane modification"
+      "outer membrane modification",
+      "membrane change",
+      "membrane changes",
+      "changing the membrane"
      ]
     },
     {
@@ -5183,7 +5579,8 @@
       "alternative metabolic pathway",
       "folate uptake",
       "thymine scavenging",
-      "using host nutrients"
+      "using host nutrients",
+      "bypass pathway"
      ]
     },
     {
@@ -5220,7 +5617,9 @@
       "hide in cells",
       "living in macrophages",
       "small colony variants",
-      "hide in macrophages"
+      "hide in macrophages",
+      "hiding",
+      "hide"
      ]
     },
     {
@@ -5259,7 +5658,7 @@
     },
     {
      "answer": "Outer membrane vesicles",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "membrane vesicles",
       "vesicles",
@@ -5275,12 +5674,23 @@
       "cell-wall-deficient",
       "wall-less cells",
       "lose the cell wall",
-      "L-form bacteria"
+      "L-form bacteria",
+      "losing cell wall",
+      "losing the cell wall",
+      "ditching the cell wall",
+      "no cell wall",
+      "get rid of the cell wall",
+      "getting rid of the cell wall",
+      "remove the cell wall",
+      "removing the cell wall",
+      "dropping the cell wall",
+      "taking off the cell wall",
+      "lose cell wall"
      ]
     },
     {
      "answer": "Community protection",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cross-protection",
       "cheating",
@@ -5295,10 +5705,18 @@
     },
     {
      "answer": "Swarming",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "swarm",
       "motility"
+     ]
+    },
+    {
+     "answer": "Capsule",
+     "tier": "low",
+     "aliases": [
+      "making a capsule",
+      "slime layer"
      ]
     }
    ],
@@ -6230,7 +6648,7 @@
   },
   {
    "id": "antibiotics-13",
-   "text": "Name a drug that has been used to treat tuberculosis",
+   "text": "Name a drug used to treat tuberculosis",
    "difficulty": "medium",
    "family": "tb-drugs",
    "note": "Pyrazinamide and isoniazid are both prodrugs: the tuberculosis bacterium's own enzymes turn them into poisons.",
@@ -6251,7 +6669,9 @@
       "INH",
       "isonicotinylhydrazide",
       "isonicotinic acid hydrazide",
-      "isoniazide"
+      "isoniazide",
+      "H",
+      "isonyazid"
      ]
     },
     {
@@ -6263,7 +6683,9 @@
       "RIF",
       "RMP",
       "Rifater",
-      "Rifamate"
+      "Rifamate",
+      "rifampicine",
+      "R"
      ]
     },
     {
@@ -6271,14 +6693,19 @@
      "tier": "high",
      "aliases": [
       "EMB",
-      "Myambutol"
+      "Myambutol",
+      "ethambutal",
+      "ethambutol hydrochloride",
+      "E"
      ]
     },
     {
      "answer": "Pyrazinamide",
      "tier": "high",
      "aliases": [
-      "PZA"
+      "PZA",
+      "pyrazinamid",
+      "Z"
      ]
     },
     {
@@ -6293,7 +6720,8 @@
      "tier": "high",
      "aliases": [
       "Sirturo",
-      "TMC207"
+      "TMC207",
+      "bedaquilin"
      ]
     },
     {
@@ -6393,7 +6821,8 @@
      "answer": "Clofazimine",
      "tier": "low",
      "aliases": [
-      "Lamprene"
+      "Lamprene",
+      "clofazamine"
      ]
     },
     {
@@ -6481,7 +6910,7 @@
     },
     {
      "answer": "Thioacetazone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thiacetazone",
       "amithiozone"
@@ -6489,18 +6918,18 @@
     },
     {
      "answer": "Terizidone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Enviomycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tuberactinomycin N"
      ]
     },
     {
      "answer": "Tiocarlide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isoxyl",
       "thiocarlide"
@@ -6508,36 +6937,40 @@
     },
     {
      "answer": "Morinamide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "morphazinamide"
      ]
     },
     {
      "answer": "Ftivazide",
-     "tier": "off"
+     "tier": "low"
     },
     {
-     "answer": "Sanocrysin",
+     "answer": "Gold salts",
      "tier": "off",
      "aliases": [
+      "Sanocrysin",
       "gold thiosulfate",
       "gold",
       "sodium aurothiosulfate",
-      "gold salts"
+      "gold salts",
+      "gold salt",
+      "gold compounds",
+      "gold therapy"
      ]
     },
     {
      "answer": "Streptoduocin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thioridazine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lomefloxacin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quabodepistat",
@@ -6560,12 +6993,43 @@
     },
     {
      "answer": "Rifalazil",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Fluoroquinolones",
+     "tier": "low",
+     "aliases": [
+      "fluoroquinolone",
+      "quinolone",
+      "quinolones"
+     ]
+    },
+    {
+     "answer": "Iproniazid",
+     "tier": "low",
+     "aliases": [
+      "Marsilid"
+     ]
+    },
+    {
+     "answer": "RIPE therapy",
+     "tier": "mid",
+     "aliases": [
+      "RIPE",
+      "HRZE",
+      "RHZE"
+     ]
+    },
+    {
+     "answer": "BPaL",
+     "tier": "low",
+     "aliases": [
+      "BPaLM"
+     ]
     }
    ],
    "reject": [
     "erythromycin",
-    "iproniazid",
     "tuberculin",
     "BCG",
     "streptozocin",
@@ -6576,7 +7040,7 @@
   },
   {
    "id": "antibiotics-14",
-   "text": "Name an antibacterial drug used against MRSA, the methicillin-resistant superbug",
+   "text": "Name an antibiotic that works against MRSA",
    "difficulty": "medium",
    "family": "mrsa-drugs",
    "note": "Daptomycin fights MRSA in blood but is useless for pneumonia, because the lung's own surfactant soaks it up.",
@@ -6592,7 +7056,9 @@
      "aliases": [
       "vanc",
       "vanco",
-      "Vancocin"
+      "Vancocin",
+      "vancomicin",
+      "vancomycin hydrochloride"
      ]
     },
     {
@@ -6636,7 +7102,8 @@
      "answer": "Doxycycline",
      "tier": "high",
      "aliases": [
-      "doxy"
+      "doxy",
+      "vibramycin"
      ]
     },
     {
@@ -6658,7 +7125,8 @@
      "answer": "Minocycline",
      "tier": "mid",
      "aliases": [
-      "Minocin"
+      "Minocin",
+      "mino"
      ]
     },
     {
@@ -6794,22 +7262,53 @@
     },
     {
      "answer": "Contezolid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Levonadifloxacin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alalevonadifloxacin"
      ]
     },
     {
      "answer": "Chloramphenicol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Novobiocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Iclaprim",
+     "tier": "low"
+    },
+    {
+     "answer": "Teixobactin",
      "tier": "off"
+    },
+    {
+     "answer": "Clovibactin",
+     "tier": "low"
+    },
+    {
+     "answer": "Malacidin",
+     "tier": "low",
+     "aliases": [
+      "malacidins"
+     ]
+    },
+    {
+     "answer": "Platensimycin",
+     "tier": "low"
+    },
+    {
+     "answer": "Lysostaphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cresomycin",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -7640,18 +8139,23 @@
   },
   {
    "id": "antibiotics-17",
-   "text": "Name the US brand name of an antibacterial drug (FDA-approved by the end of 2025, discontinued ones count)",
+   "text": "Name the brand name of an antibiotic",
    "difficulty": "medium",
    "family": "antibiotic-brands",
    "note": "Macrobid is taken twice a day, and the name says so: \"bid\" is prescription shorthand for the Latin bis in die, twice daily.",
    "sources": [
     "openFDA copy of Drugs@FDA (approved products, ingredients, dosage forms, dates), https://api.fda.gov/drug/drugsfda.json",
-    "General knowledge: \"b.i.d.\" as prescription shorthand, taught in pharmacy and medical courses"
+    "General knowledge: \"b.i.d.\" as prescription shorthand, taught in pharmacy and medical courses",
+    "FDA, Novel Drug Approvals 2026, https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
    ],
    "answers": [
     {
      "answer": "Augmentin",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "augmentin xr",
+      "augmentin es"
+     ]
     },
     {
      "answer": "Cipro",
@@ -7673,7 +8177,8 @@
      "aliases": [
       "Z-pak",
       "zpack",
-      "Zmax"
+      "Zmax",
+      "zithromycin"
      ]
     },
     {
@@ -7698,10 +8203,7 @@
     },
     {
      "answer": "Macrobid",
-     "tier": "high",
-     "aliases": [
-      "Macrodantin"
-     ]
+     "tier": "high"
     },
     {
      "answer": "Flagyl",
@@ -7709,7 +8211,10 @@
     },
     {
      "answer": "Zyvox",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "zyvoxid"
+     ]
     },
     {
      "answer": "Cubicin",
@@ -7768,7 +8273,7 @@
     },
     {
      "answer": "Dificid",
-     "tier": "mid"
+     "tier": "off"
     },
     {
      "answer": "Vibramycin",
@@ -8056,7 +8561,13 @@
     },
     {
      "answer": "Pen-Vee K",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "pen vk",
+      "penvk",
+      "pen-vk",
+      "penicillin vk"
+     ]
     },
     {
      "answer": "V-Cillin K",
@@ -8382,10 +8893,7 @@
     },
     {
      "answer": "Ciprodex",
-     "tier": "low",
-     "aliases": [
-      "Cipro HC"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Otovel",
@@ -8600,10 +9108,7 @@
     },
     {
      "answer": "Bleph-10",
-     "tier": "low",
-     "aliases": [
-      "Blephamide"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Gantrisin",
@@ -8623,115 +9128,141 @@
     },
     {
      "answer": "Capastat",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Viocin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Paser",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Albamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Furoxone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Furacin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Coactin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Kafocin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Spectrobid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mezlin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Moxam",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Mandol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cefadyl",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Precef",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Zefazone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Monocid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Netromycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Raxar",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cinobac",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rondomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TAO",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tyzavan",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Actisite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Iquix",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quixin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Moxatag",
+     "tier": "low"
+    },
+    {
+     "answer": "Ciprobay",
+     "tier": "low"
+    },
+    {
+     "answer": "Utebzi",
+     "tier": "low"
+    },
+    {
+     "answer": "Zaynich",
+     "tier": "low"
+    },
+    {
+     "answer": "Macrodantin",
+     "tier": "low"
+    },
+    {
+     "answer": "Cipro HC",
+     "tier": "low"
+    },
+    {
+     "answer": "Blephamide",
+     "tier": "low"
     }
    ],
    "reject": [
-    "Zaynich",
-    "Utebzi",
     "Diflucan",
     "Lamisil"
    ]
   },
   {
    "id": "antibiotics-18",
-   "text": "Name a test, tool or term used to measure how well an antibiotic works against a microbe",
+   "text": "Name a lab test or term for how well an antibiotic works",
    "difficulty": "medium",
    "family": "susceptibility-testing",
    "note": "The Kirby-Bauer test is named for William Kirby and Alfred Bauer, whose 1966 paper standardized the paper-disk method.",
@@ -8779,7 +9310,8 @@
       "clear zone",
       "halo assay",
       "zone diameter",
-      "zones of inhibition"
+      "zones of inhibition",
+      "zone size"
      ]
     },
     {
@@ -8862,7 +9394,7 @@
     },
     {
      "answer": "Checkerboard assay",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "checkerboard",
       "synergy assay",
@@ -9103,12 +9635,15 @@
       "susceptibility testing",
       "sensitivity testing",
       "antibiotic sensitivity test",
-      "culture and sensitivity"
+      "culture and sensitivity",
+      "antimicrobial susceptibility test",
+      "susceptibility test",
+      "sensitivity test"
      ]
     },
     {
      "answer": "Macromolecular synthesis assay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "macromolecular synthesis",
       "radiolabeled precursor incorporation"
@@ -9116,14 +9651,14 @@
     },
     {
      "answer": "Bacterial cytological profiling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cytological profiling"
      ]
     },
     {
      "answer": "ESBL double-disk test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "double-disk synergy test",
       "ESBL test",
@@ -9132,7 +9667,7 @@
     },
     {
      "answer": "Serum bactericidal titer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "serum bactericidal test",
       "Schlichter test"
@@ -9140,7 +9675,7 @@
     },
     {
      "answer": "Population analysis profile",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PAP-AUC",
       "population analysis"
@@ -9148,7 +9683,7 @@
     },
     {
      "answer": "Gutter method",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ditch plate",
       "ditch plate method"
@@ -9156,17 +9691,68 @@
     },
     {
      "answer": "Mother machine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "microfluidics",
       "microfluidic device"
      ]
+    },
+    {
+     "answer": "Bactericidal",
+     "tier": "high",
+     "aliases": [
+      "bacteriocidal",
+      "killing"
+     ]
+    },
+    {
+     "answer": "Bacteriostatic",
+     "tier": "high"
+    },
+    {
+     "answer": "Efficacy",
+     "tier": "high"
+    },
+    {
+     "answer": "Potency",
+     "tier": "high"
+    },
+    {
+     "answer": "Susceptibility",
+     "tier": "mid",
+     "aliases": [
+      "sensitivity"
+     ]
+    },
+    {
+     "answer": "Resistance",
+     "tier": "mid"
+    },
+    {
+     "answer": "Spectrum of activity",
+     "tier": "low",
+     "aliases": [
+      "spectrum",
+      "broad spectrum",
+      "narrow spectrum"
+     ]
+    },
+    {
+     "answer": "Synergy",
+     "tier": "low",
+     "aliases": [
+      "antagonism"
+     ]
+    },
+    {
+     "answer": "Therapeutic index",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "antibiotics-19",
-   "text": "Name a bacterium or fungus on CDC's 2019 resistance threats list or WHO's priority lists (bacteria 2024, fungi 2022)",
+   "text": "Name a microbe famous for being drug-resistant",
    "difficulty": "medium",
    "family": "priority-pathogens",
    "note": "Candida auris was first described in 2009, from a patient's ear canal in Japan; a decade later CDC ranked it an urgent threat.",
@@ -9186,12 +9772,13 @@
       "staph",
       "staph aureus",
       "methicillin-resistant Staphylococcus aureus",
-      "Staphylococcus"
+      "Staphylococcus",
+      "VRSA"
      ]
     },
     {
      "answer": "Candida auris",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "C. auris",
       "Candidozyma auris",
@@ -9200,7 +9787,7 @@
     },
     {
      "answer": "Clostridioides difficile",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "C. diff",
       "C. difficile",
@@ -9210,19 +9797,22 @@
     },
     {
      "answer": "Mycobacterium tuberculosis",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "TB",
       "tuberculosis",
       "M. tuberculosis",
       "Mtb",
       "drug-resistant TB",
-      "MDR-TB"
+      "MDR-TB",
+      "XDR TB",
+      "MDR TB",
+      "XDR-TB"
      ]
     },
     {
      "answer": "Pseudomonas aeruginosa",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "P. aeruginosa",
       "pseudomonas"
@@ -9259,20 +9849,24 @@
     },
     {
      "answer": "Escherichia coli",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "E. coli"
      ]
     },
     {
-     "answer": "Neisseria gonorrhoeae",
-     "tier": "high",
+     "answer": "Super gonorrhea (Neisseria gonorrhoeae)",
+     "tier": "off",
      "aliases": [
+      "Neisseria gonorrhoeae",
       "gonorrhea",
       "gonorrhoea",
       "N. gonorrhoeae",
       "gonococcus",
-      "Neisseria"
+      "Neisseria",
+      "super gonorrhea",
+      "super gonorrhoea",
+      "the clap"
      ]
     },
     {
@@ -9429,36 +10023,6 @@
      ]
     },
     {
-     "answer": "Histoplasma",
-     "tier": "low",
-     "aliases": [
-      "Histoplasma capsulatum",
-      "histoplasmosis"
-     ]
-    },
-    {
-     "answer": "Pneumocystis jirovecii",
-     "tier": "low",
-     "aliases": [
-      "pneumocystis",
-      "PCP",
-      "P. jirovecii",
-      "PJP",
-      "Pneumocystis carinii"
-     ]
-    },
-    {
-     "answer": "Coccidioides",
-     "tier": "low",
-     "aliases": [
-      "valley fever",
-      "Coccidioides immitis",
-      "Coccidioides posadasii",
-      "coccidioidomycosis",
-      "cocci"
-     ]
-    },
-    {
      "answer": "Fusarium",
      "tier": "low",
      "aliases": [
@@ -9527,14 +10091,14 @@
     },
     {
      "answer": "Cryptococcus gattii",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C. gattii"
      ]
     },
     {
      "answer": "Pichia kudriavzevii",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Candida krusei",
       "C. krusei",
@@ -9542,53 +10106,99 @@
      ]
     },
     {
-     "answer": "Talaromyces marneffei",
-     "tier": "off",
-     "aliases": [
-      "Penicillium marneffei",
-      "Talaromyces",
-      "T. marneffei"
-     ]
-    },
-    {
      "answer": "Scedosporium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Scedosporium apiospermum"
      ]
     },
     {
      "answer": "Lomentospora prolificans",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lomentospora",
       "Scedosporium prolificans"
      ]
     },
     {
-     "answer": "Paracoccidioides",
-     "tier": "off",
+     "answer": "Helicobacter pylori",
+     "tier": "low",
      "aliases": [
-      "Paracoccidioides brasiliensis",
-      "paracoccidioidomycosis"
+      "H. pylori",
+      "H pylori"
      ]
     },
     {
-     "answer": "Eumycetoma agents",
-     "tier": "off",
+     "answer": "Stenotrophomonas maltophilia",
+     "tier": "low",
      "aliases": [
-      "eumycetoma",
-      "Madurella",
-      "Madurella mycetomatis",
-      "mycetoma"
+      "Stenotrophomonas"
+     ]
+    },
+    {
+     "answer": "Burkholderia",
+     "tier": "low",
+     "aliases": [
+      "Burkholderia cepacia"
+     ]
+    },
+    {
+     "answer": "Mycobacterium abscessus",
+     "tier": "low",
+     "aliases": [
+      "M. abscessus"
+     ]
+    },
+    {
+     "answer": "Plasmodium falciparum",
+     "tier": "mid",
+     "aliases": [
+      "malaria",
+      "malaria parasite",
+      "plasmodium",
+      "P. falciparum"
+     ]
+    },
+    {
+     "answer": "HIV",
+     "tier": "low",
+     "aliases": [
+      "human immunodeficiency virus"
+     ]
+    },
+    {
+     "answer": "Influenza",
+     "tier": "low",
+     "aliases": [
+      "influenza A",
+      "flu",
+      "flu virus",
+      "influenza virus"
+     ]
+    },
+    {
+     "answer": "Trichophyton indotineae",
+     "tier": "low",
+     "aliases": [
+      "Trichophyton",
+      "ringworm",
+      "dermatophyte"
+     ]
+    },
+    {
+     "answer": "Staphylococcus epidermidis",
+     "tier": "low",
+     "aliases": [
+      "S. epidermidis",
+      "staph epidermidis",
+      "staph epi",
+      "MRSE"
      ]
     }
    ],
    "reject": [
-    "Helicobacter pylori",
     "Blastomyces",
     "Clostridium perfringens",
-    "Staphylococcus epidermidis",
     "Mycobacterium leprae",
     "Candida dubliniensis",
     "Yersinia pestis",
@@ -9598,7 +10208,7 @@
   },
   {
    "id": "antibiotics-20",
-   "text": "Name a scientist known for discovering, making or working out the structure or action of an antibiotic",
+   "text": "Name a scientist who helped discover or make antibiotics",
    "difficulty": "medium",
    "family": "antibiotic-scientists",
    "note": "Norman Heatley grew wartime penicillin in hospital bedpans, then had ceramic copies made so the Oxford team could scale up.",
@@ -9618,7 +10228,9 @@
      "answer": "Alexander Fleming",
      "tier": "well",
      "aliases": [
-      "Fleming"
+      "Fleming",
+      "flemming",
+      "fleeming"
      ]
     },
     {
@@ -9638,9 +10250,12 @@
     },
     {
      "answer": "Selman Waksman",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "Waksman"
+      "Waksman",
+      "wakesman",
+      "waxman",
+      "selman wakesman"
      ]
     },
     {
@@ -9736,7 +10351,7 @@
     },
     {
      "answer": "Sean Brady",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Brady"
      ]
@@ -9992,84 +10607,84 @@
     },
     {
      "answer": "Hubert Lechevalier",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lechevalier"
      ]
     },
     {
      "answer": "Piero Sensi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sensi"
      ]
     },
     {
      "answer": "Rollin Hotchkiss",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hotchkiss"
      ]
     },
     {
      "answer": "Alfred Bertheim",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Bertheim"
      ]
     },
     {
      "answer": "Josef Klarer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Klarer"
      ]
     },
     {
      "answer": "Fritz Mietzsch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mietzsch"
      ]
     },
     {
      "answer": "Paul Burkholder",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Burkholder"
      ]
     },
     {
      "answer": "George Rolinson",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rolinson"
      ]
     },
     {
      "answer": "Ralph Batchelor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Batchelor"
      ]
     },
     {
      "answer": "Balbina Johnson",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Johnson"
      ]
     },
     {
      "answer": "Marvin Weinstein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Weinstein"
      ]
     },
     {
      "answer": "Margaret Jennings",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Jennings",
       "Margaret Florey"
@@ -10077,42 +10692,85 @@
     },
     {
      "answer": "Karl Folkers",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Folkers"
      ]
     },
     {
      "answer": "Frank Meleney",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Meleney"
      ]
     },
     {
      "answer": "Wilfred van der Donk",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "van der Donk"
      ]
     },
     {
      "answer": "Steven Brickner",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Brickner"
      ]
     },
     {
      "answer": "Burton Christensen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Christensen"
+     ]
+    },
+    {
+     "answer": "Louis Pasteur",
+     "tier": "low",
+     "aliases": [
+      "Pasteur"
+     ]
+    },
+    {
+     "answer": "Andrew Moyer",
+     "tier": "low",
+     "aliases": [
+      "Moyer"
+     ]
+    },
+    {
+     "answer": "Mary Hunt",
+     "tier": "low",
+     "aliases": [
+      "Hunt",
+      "Moldy Mary"
+     ]
+    },
+    {
+     "answer": "Floyd Romesberg",
+     "tier": "low",
+     "aliases": [
+      "Romesberg"
+     ]
+    },
+    {
+     "answer": "Cesar de la Fuente",
+     "tier": "low",
+     "aliases": [
+      "de la Fuente"
+     ]
+    },
+    {
+     "answer": "Martin Burke",
+     "tier": "low",
+     "aliases": [
+      "Burke",
+      "Marty Burke"
      ]
     }
    ],
    "reject": [
-    "Louis Pasteur",
     "Robert Koch",
     "Joseph Lister",
     "Jonas Salk"
@@ -10120,7 +10778,7 @@
   },
   {
    "id": "antibiotics-21",
-   "text": "Name an antibiotic or antifungal made by Streptomyces soil bacteria (species later moved to other genera count)",
+   "text": "Name an antibiotic that comes from soil bacteria",
    "difficulty": "medium",
    "family": "streptomyces-products",
    "note": "Wet soil owes its earthy smell to geosmin, made by Streptomyces, the same bacteria that gave us streptomycin.",
@@ -10139,27 +10797,33 @@
      "answer": "Streptomycin",
      "tier": "well",
      "aliases": [
-      "strep"
+      "strep",
+      "streptomicin"
      ]
     },
     {
      "answer": "Tetracycline",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
-      "tet"
+      "tet",
+      "tetracyclin"
      ]
     },
     {
      "answer": "Vancomycin",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "vanc",
-      "vanco"
+      "vanco",
+      "vancomicin"
      ]
     },
     {
      "answer": "Erythromycin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "erythromicin"
+     ]
     },
     {
      "answer": "Neomycin",
@@ -10211,7 +10875,7 @@
     },
     {
      "answer": "Rapamycin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "sirolimus"
      ]
@@ -10556,26 +11220,26 @@
     },
     {
      "answer": "Candicidin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hachimycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "trichomycin"
      ]
     },
     {
      "answer": "Avoparcin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bambermycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "moenomycin",
       "flavomycin"
@@ -10583,86 +11247,190 @@
     },
     {
      "answer": "Narasin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Enramycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "enduracidin"
      ]
     },
     {
      "answer": "Enviomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Carbomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Kitasamycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "leucomycin"
      ]
     },
     {
      "answer": "Polyoxin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polyoxin D"
      ]
     },
     {
      "answer": "Avilamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Anisomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Albomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Actinorhodin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Boromycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Arylomycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pikromycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "picromycin"
      ]
     },
     {
      "answer": "Efrotomycin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Gentamicin",
+     "tier": "mid",
+     "aliases": [
+      "gentamycin"
+     ]
+    },
+    {
+     "answer": "Bacitracin",
+     "tier": "low"
+    },
+    {
+     "answer": "Teicoplanin",
+     "tier": "low"
+    },
+    {
+     "answer": "Fidaxomicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Rifampin",
+     "tier": "low",
+     "aliases": [
+      "rifampicin"
+     ]
+    },
+    {
+     "answer": "Teixobactin",
+     "tier": "low"
+    },
+    {
+     "answer": "Clovibactin",
+     "tier": "low"
+    },
+    {
+     "answer": "Malacidin",
+     "tier": "low"
+    },
+    {
+     "answer": "Polymyxin B",
+     "tier": "low",
+     "aliases": [
+      "polymyxin"
+     ]
+    },
+    {
+     "answer": "Colistin",
+     "tier": "low",
+     "aliases": [
+      "polymyxin E"
+     ]
+    },
+    {
+     "answer": "Gramicidin",
+     "tier": "low",
+     "aliases": [
+      "tyrothricin",
+      "gramicidin A",
+      "gramicidin D"
+     ]
+    },
+    {
+     "answer": "Calicheamicin",
+     "tier": "low",
+     "aliases": [
+      "calicheamycin"
+     ]
+    },
+    {
+     "answer": "Tacrolimus",
+     "tier": "low",
+     "aliases": [
+      "FK506"
+     ]
+    },
+    {
+     "answer": "Azithromycin",
+     "tier": "mid",
+     "aliases": [
+      "azithro",
+      "Zithromax",
+      "Z-pak"
+     ]
+    },
+    {
+     "answer": "Doxycycline",
+     "tier": "mid",
+     "aliases": [
+      "doxy"
+     ]
+    },
+    {
+     "answer": "Clindamycin",
+     "tier": "mid",
+     "aliases": [
+      "clinda"
+     ]
+    },
+    {
+     "answer": "Clarithromycin",
+     "tier": "low"
+    },
+    {
+     "answer": "Amikacin",
+     "tier": "low"
+    },
+    {
+     "answer": "Minocycline",
+     "tier": "low"
     }
    ],
    "reject": [
-    "gentamicin",
-    "bacitracin",
     "mupirocin",
     "penicillin",
     "streptolysin",
     "streptokinase",
     "griseofulvin",
-    "teicoplanin",
-    "fidaxomicin",
-    "nisin",
-    "amikacin",
-    "minocycline"
+    "nisin"
    ]
   },
   {

@@ -3,10 +3,10 @@
  "prompts": [
   {
    "id": "immunology-01",
-   "text": "Name a type of white blood cell or other immune cell found in the human body",
+   "text": "Name a type of immune cell",
    "difficulty": "easy",
    "family": "immune-cells",
-   "note": "Neutrophils are the most common white blood cell in human blood, yet most of them live for only days.",
+   "note": "Neutrophils are the most common white blood cell in human blood, yet most of them live for only hours to days.",
    "sources": [
     "Wikipedia, List of immune cells, https://en.wikipedia.org/wiki/List_of_immune_cells",
     "Wikipedia, White blood cell, https://en.wikipedia.org/wiki/White_blood_cell",
@@ -65,7 +65,8 @@
       "NK cells",
       "NK",
       "natural killer",
-      "natural killer cells"
+      "natural killer cells",
+      "killer cell"
      ]
     },
     {
@@ -74,7 +75,8 @@
      "aliases": [
       "dendritic cells",
       "DC",
-      "DCs"
+      "DCs",
+      "Dendritic"
      ]
     },
     {
@@ -82,7 +84,8 @@
      "tier": "high",
      "aliases": [
       "mast cells",
-      "mastocyte"
+      "mastocyte",
+      "Mast"
      ]
     },
     {
@@ -118,7 +121,7 @@
     },
     {
      "answer": "Helper T cell",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "T helper cell",
       "helper T cells",
@@ -134,7 +137,7 @@
     },
     {
      "answer": "Cytotoxic T cell",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "killer T cell",
       "CD8 T cell",
@@ -146,18 +149,20 @@
       "CD8 cell",
       "Tc cell",
       "CD8",
-      "killer T"
+      "killer T",
+      "Cytotoxic T"
      ]
     },
     {
      "answer": "Regulatory T cell",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "Treg",
       "Tregs",
       "regulatory T cells",
       "suppressor T cell",
-      "Treg cell"
+      "Treg cell",
+      "Regulatory T"
      ]
     },
     {
@@ -167,12 +172,13 @@
       "plasma cells",
       "plasmacyte",
       "antibody-secreting cell",
-      "long-lived plasma cell"
+      "long-lived plasma cell",
+      "Plasma"
      ]
     },
     {
      "answer": "Microglia",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "microglial cell",
       "microglial cells"
@@ -196,7 +202,8 @@
      "answer": "Memory B cell",
      "tier": "mid",
      "aliases": [
-      "memory B cells"
+      "memory B cells",
+      "Memory B"
      ]
     },
     {
@@ -206,7 +213,8 @@
       "memory T cells",
       "central memory T cell",
       "effector memory T cell",
-      "tissue-resident memory T cell"
+      "tissue-resident memory T cell",
+      "Memory T"
      ]
     },
     {
@@ -216,21 +224,24 @@
       "APC",
       "APCs",
       "antigen presenting cells",
-      "professional antigen-presenting cell"
+      "professional antigen-presenting cell",
+      "Antigen-presenting"
      ]
     },
     {
      "answer": "Kupffer cell",
      "tier": "mid",
      "aliases": [
-      "Kupffer cells"
+      "Kupffer cells",
+      "Kupffer"
      ]
     },
     {
      "answer": "Langerhans cell",
      "tier": "mid",
      "aliases": [
-      "Langerhans cells"
+      "Langerhans cells",
+      "Langerhans"
      ]
     },
     {
@@ -238,7 +249,8 @@
      "tier": "low",
      "aliases": [
       "memory cells",
-      "memory lymphocyte"
+      "memory lymphocyte",
+      "Memory"
      ]
     },
     {
@@ -247,7 +259,8 @@
      "aliases": [
       "effector T cells",
       "Teff",
-      "effector cell"
+      "effector cell",
+      "Effector T"
      ]
     },
     {
@@ -260,7 +273,8 @@
       "ILC1",
       "ILC2",
       "ILC3",
-      "group 2 innate lymphoid cell"
+      "group 2 innate lymphoid cell",
+      "Innate lymphoid"
      ]
     },
     {
@@ -268,7 +282,8 @@
      "tier": "low",
      "aliases": [
       "gamma delta T cells",
-      "gd T cell"
+      "gd T cell",
+      "Gamma delta T"
      ]
     },
     {
@@ -280,7 +295,8 @@
       "NKT cells",
       "iNKT",
       "iNKT cell",
-      "invariant NKT cell"
+      "invariant NKT cell",
+      "Natural killer T"
      ]
     },
     {
@@ -289,7 +305,8 @@
      "aliases": [
       "pDC",
       "pDCs",
-      "plasmacytoid dendritic cells"
+      "plasmacytoid dendritic cells",
+      "Plasmacytoid dendritic"
      ]
     },
     {
@@ -300,14 +317,16 @@
       "cDC1",
       "cDC2",
       "classical dendritic cell",
-      "myeloid dendritic cell"
+      "myeloid dendritic cell",
+      "Conventional dendritic"
      ]
     },
     {
      "answer": "Naive T cell",
      "tier": "low",
      "aliases": [
-      "naive T cells"
+      "naive T cells",
+      "Naive T"
      ]
     },
     {
@@ -315,7 +334,8 @@
      "tier": "low",
      "aliases": [
       "naive B cells",
-      "mature B cell"
+      "mature B cell",
+      "Naive B"
      ]
     },
     {
@@ -354,7 +374,8 @@
      "tier": "low",
      "aliases": [
       "GC B cell",
-      "germinal centre B cell"
+      "germinal centre B cell",
+      "Germinal center B"
      ]
     },
     {
@@ -364,7 +385,8 @@
       "Tfh",
       "Tfh cell",
       "T follicular helper cell",
-      "follicular T helper cell"
+      "follicular T helper cell",
+      "Follicular helper T"
      ]
     },
     {
@@ -397,7 +419,8 @@
      "aliases": [
       "FDC",
       "FDCs",
-      "follicular dendritic cells"
+      "follicular dendritic cells",
+      "Follicular dendritic"
      ]
     },
     {
@@ -407,7 +430,8 @@
       "Breg",
       "Bregs",
       "B10 cell",
-      "regulatory B cells"
+      "regulatory B cells",
+      "Regulatory B"
      ]
     },
     {
@@ -416,7 +440,8 @@
      "aliases": [
       "MDSC",
       "MDSCs",
-      "myeloid-derived suppressor cells"
+      "myeloid-derived suppressor cells",
+      "Myeloid-derived suppressor"
      ]
     },
     {
@@ -433,14 +458,16 @@
      "tier": "low",
      "aliases": [
       "pro-B cells",
-      "B cell progenitor"
+      "B cell progenitor",
+      "Pro-B"
      ]
     },
     {
      "answer": "Pre-B cell",
      "tier": "low",
      "aliases": [
-      "pre-B cells"
+      "pre-B cells",
+      "Pre-B"
      ]
     },
     {
@@ -448,7 +475,8 @@
      "tier": "low",
      "aliases": [
       "transitional B cell",
-      "immature B cells"
+      "immature B cells",
+      "Immature B"
      ]
     },
     {
@@ -469,22 +497,24 @@
       "giant cell",
       "Langhans giant cell",
       "Langhans cell",
-      "foreign body giant cell"
+      "foreign body giant cell",
+      "Multinucleated giant"
      ]
     },
     {
      "answer": "Mucosal-associated invariant T cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MAIT",
       "MAIT cell",
       "MAIT cells",
-      "mucosal associated invariant T cells"
+      "mucosal associated invariant T cells",
+      "Mucosal-associated invariant T"
      ]
     },
     {
      "answer": "Lymphoid tissue inducer cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LTi",
       "LTi cell",
@@ -493,29 +523,30 @@
     },
     {
      "answer": "Centroblast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "centroblasts"
      ]
     },
     {
      "answer": "Centrocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "centrocytes"
      ]
     },
     {
      "answer": "Marginal zone B cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MZ B cell",
-      "marginal zone B cells"
+      "marginal zone B cells",
+      "Marginal zone B"
      ]
     },
     {
      "answer": "B-1 cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "B-1 B cell",
       "B1a cell"
@@ -523,29 +554,31 @@
     },
     {
      "answer": "Follicular B cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "B-2 cell",
-      "follicular B cells"
+      "follicular B cells",
+      "Follicular B"
      ]
     },
     {
      "answer": "Tingible body macrophage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tingible-body macrophages"
      ]
     },
     {
      "answer": "Hofbauer cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Hofbauer cells"
+      "Hofbauer cells",
+      "Hofbauer"
      ]
     },
     {
      "answer": "Red pulp macrophage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "splenic macrophage",
       "red pulp macrophages"
@@ -553,21 +586,21 @@
     },
     {
      "answer": "Th9 cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Th9"
      ]
     },
     {
      "answer": "Th22 cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Th22"
      ]
     },
     {
      "answer": "Tr1 cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tr1",
       "type 1 regulatory T cell"
@@ -575,15 +608,16 @@
     },
     {
      "answer": "Epithelioid cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "epithelioid macrophage",
-      "epithelioid histiocyte"
+      "epithelioid histiocyte",
+      "Epithelioid"
      ]
     },
     {
      "answer": "Osteal macrophage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "osteomac",
       "osteomacs"
@@ -591,9 +625,21 @@
     },
     {
      "answer": "Perivascular macrophage",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "border-associated macrophage"
+     ]
+    },
+    {
+     "answer": "Leukocyte",
+     "tier": "mid",
+     "aliases": [
+      "leukocytes",
+      "white blood cell",
+      "white blood cells",
+      "WBC",
+      "WBCs",
+      "white cell"
      ]
     }
    ],
@@ -607,7 +653,7 @@
   },
   {
    "id": "immunology-02",
-   "text": "Name a disease that a vaccine given to people in some country can prevent (by the end of 2025)",
+   "text": "Name a disease that a vaccine can prevent",
    "difficulty": "easy",
    "family": "vaccine-diseases",
    "note": "Smallpox is still the only human disease ever wiped out, declared gone in 1980 after a worldwide vaccination campaign.",
@@ -826,9 +872,10 @@
     },
     {
      "answer": "Cervical cancer",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "cancer of the cervix"
+      "cancer of the cervix",
+      "cervical"
      ]
     },
     {
@@ -975,7 +1022,8 @@
      "aliases": [
       "adenovirus",
       "acute respiratory disease",
-      "febrile acute respiratory disease"
+      "febrile acute respiratory disease",
+      "Adenovirus respiratory"
      ]
     },
     {
@@ -996,7 +1044,7 @@
     },
     {
      "answer": "Argentine hemorrhagic fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Junin",
       "Junin virus",
@@ -1005,14 +1053,14 @@
     },
     {
      "answer": "Leptospirosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Weil's disease"
      ]
     },
     {
      "answer": "Tularemia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rabbit fever",
       "tularaemia"
@@ -1020,26 +1068,28 @@
     },
     {
      "answer": "Kyasanur Forest disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KFD",
-      "monkey fever"
+      "monkey fever",
+      "Kyasanur Forest"
      ]
     },
     {
      "answer": "Hemorrhagic fever with renal syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hantavirus",
       "HFRS",
       "Korean hemorrhagic fever",
       "hantavirus disease",
-      "haemorrhagic fever with renal syndrome"
+      "haemorrhagic fever with renal syndrome",
+      "Hemorrhagic fever with renal"
      ]
     },
     {
      "answer": "Brucellosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "undulant fever",
       "Malta fever"
@@ -1047,14 +1097,58 @@
     },
     {
      "answer": "Rocky Mountain spotted fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RMSF"
      ]
     },
     {
      "answer": "Post-herpetic neuralgia",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Cancer",
+     "tier": "low"
+    },
+    {
+     "answer": "Canine distemper",
+     "tier": "low",
+     "aliases": [
+      "distemper"
+     ]
+    },
+    {
+     "answer": "Parvo",
+     "tier": "low",
+     "aliases": [
+      "parvovirus",
+      "canine parvovirus"
+     ]
+    },
+    {
+     "answer": "Kennel cough",
+     "tier": "low",
+     "aliases": [
+      "Bordetella"
+     ]
+    },
+    {
+     "answer": "Feline leukemia",
+     "tier": "low",
+     "aliases": [
+      "FeLV"
+     ]
+    },
+    {
+     "answer": "Foot-and-mouth disease",
+     "tier": "low"
+    },
+    {
+     "answer": "Rinderpest",
+     "tier": "low",
+     "aliases": [
+      "cattle plague"
+     ]
     }
    ],
    "reject": [
@@ -1071,7 +1165,7 @@
   },
   {
    "id": "immunology-03",
-   "text": "Name an organ, tissue or structure of the human immune or lymphatic system",
+   "text": "Name a part of the body that belongs to the immune system",
    "difficulty": "easy",
    "family": "lymphoid-organs",
    "note": "The thymus does its hardest work in childhood; after puberty it shrinks and slowly turns to fat.",
@@ -1120,7 +1214,7 @@
     },
     {
      "answer": "Appendix",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "vermiform appendix"
      ]
@@ -1137,7 +1231,7 @@
     },
     {
      "answer": "Peyer's patches",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Peyer's patch"
      ]
@@ -1151,7 +1245,9 @@
       "lymphatics",
       "lymphatic capillary",
       "lymphatic capillaries",
-      "lymph vessels"
+      "lymph vessels",
+      "lymphatic system",
+      "lymph system"
      ]
     },
     {
@@ -1159,7 +1255,8 @@
      "tier": "mid",
      "aliases": [
       "epidermis",
-      "dermis"
+      "dermis",
+      "skin barrier"
      ]
     },
     {
@@ -1173,7 +1270,8 @@
       "intestines",
       "ileum",
       "large intestine",
-      "colon"
+      "colon",
+      "gut microbiome"
      ]
     },
     {
@@ -1212,10 +1310,7 @@
      "tier": "low",
      "aliases": [
       "MALT",
-      "mucosal lymphoid tissue",
-      "mucosa",
-      "mucous membrane",
-      "mucous membranes"
+      "mucosal lymphoid tissue"
      ]
     },
     {
@@ -1368,7 +1463,7 @@
     },
     {
      "answer": "Waldeyer's ring",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tonsillar ring",
       "Waldeyer's tonsillar ring"
@@ -1376,11 +1471,11 @@
     },
     {
      "answer": "Cisterna chyli",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hassall's corpuscle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Hassall's corpuscles",
       "thymic corpuscle",
@@ -1390,7 +1485,7 @@
     },
     {
      "answer": "Tubal tonsil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tubal tonsils",
       "Gerlach tonsil"
@@ -1398,7 +1493,7 @@
     },
     {
      "answer": "Milky spots",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "milk spots",
       "omentum",
@@ -1409,21 +1504,21 @@
     },
     {
      "answer": "Cryptopatch",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cryptopatches"
      ]
     },
     {
      "answer": "Skin-associated lymphoid tissue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SALT"
      ]
     },
     {
      "answer": "Periarteriolar lymphoid sheath",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PALS",
       "periarteriolar sheath"
@@ -1431,7 +1526,7 @@
     },
     {
      "answer": "Isolated lymphoid follicle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isolated lymphoid follicles",
       "ILF"
@@ -1439,9 +1534,66 @@
     },
     {
      "answer": "Subcapsular sinus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lymph node sinus"
+     ]
+    },
+    {
+     "answer": "Lungs",
+     "tier": "low",
+     "aliases": [
+      "lung"
+     ]
+    },
+    {
+     "answer": "Nose",
+     "tier": "low",
+     "aliases": [
+      "nasal passages"
+     ]
+    },
+    {
+     "answer": "Stomach",
+     "tier": "low",
+     "aliases": [
+      "stomach acid"
+     ]
+    },
+    {
+     "answer": "White blood cells",
+     "tier": "mid",
+     "aliases": [
+      "white blood cell",
+      "leukocytes",
+      "immune cells",
+      "WBC",
+      "WBCs"
+     ]
+    },
+    {
+     "answer": "Mucous membranes",
+     "tier": "low",
+     "aliases": [
+      "mucous membrane",
+      "mucosa",
+      "mucus",
+      "snot"
+     ]
+    },
+    {
+     "answer": "Tears",
+     "tier": "low",
+     "aliases": [
+      "eyes"
+     ]
+    },
+    {
+     "answer": "Mouth",
+     "tier": "low",
+     "aliases": [
+      "saliva",
+      "spit"
      ]
     }
    ],
@@ -1453,7 +1605,7 @@
   },
   {
    "id": "immunology-04",
-   "text": "Name something people can be allergic to: a food, plant, animal, drug or material",
+   "text": "Name something people are allergic to",
    "difficulty": "easy",
    "family": "allergens",
    "note": "People allergic to latex often react to banana, avocado, kiwi and chestnut too, because the plants share similar proteins.",
@@ -1478,7 +1630,9 @@
      "aliases": [
       "hay fever",
       "plant pollen",
-      "tree pollen"
+      "tree pollen",
+      "plants",
+      "trees"
      ]
     },
     {
@@ -1554,7 +1708,8 @@
      "tier": "high",
      "aliases": [
       "penicillins",
-      "beta-lactam"
+      "beta-lactam",
+      "penicillin allergy"
      ]
     },
     {
@@ -1747,7 +1902,8 @@
       "animal dander",
       "pet hair",
       "fur",
-      "animals"
+      "animals",
+      "animal hair"
      ]
     },
     {
@@ -2602,10 +2758,7 @@
     },
     {
      "answer": "Tea",
-     "tier": "low",
-     "aliases": [
-      "chamomile"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Turmeric",
@@ -2812,12 +2965,13 @@
       "galactose-alpha-1,3-galactose",
       "lamb",
       "mammalian meat",
-      "meat"
+      "meat",
+      "steak"
      ]
     },
     {
      "answer": "Semen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sperm",
       "seminal plasma"
@@ -2825,25 +2979,25 @@
     },
     {
      "answer": "Cochineal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carmine"
      ]
     },
     {
      "answer": "Polyethylene glycol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PEG"
      ]
     },
     {
      "answer": "Balsam of Peru",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Methylisothiazolinone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MI",
       "isothiazolinone"
@@ -2851,22 +3005,22 @@
     },
     {
      "answer": "Royal jelly",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Anisakis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fish parasite"
      ]
     },
     {
      "answer": "Papain",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Platinum salts",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "platinum",
       "cisplatin"
@@ -2874,21 +3028,21 @@
     },
     {
      "answer": "Psyllium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Metamucil"
      ]
     },
     {
      "answer": "Cotton",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cottonseed"
      ]
     },
     {
      "answer": "Edible insects",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "crickets",
       "mealworms"
@@ -2896,38 +3050,72 @@
     },
     {
      "answer": "Tattoo ink",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "red tattoo ink"
      ]
     },
     {
      "answer": "Cinnamon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cinnamaldehyde"
      ]
     },
     {
      "answer": "Mushroom",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mushrooms"
      ]
     },
     {
      "answer": "Fig",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "figs"
      ]
     },
     {
      "answer": "Parabens",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "paraben",
       "preservatives"
+     ]
+    },
+    {
+     "answer": "Insect sting",
+     "tier": "low",
+     "aliases": [
+      "insect stings",
+      "insect venom",
+      "venom",
+      "stings",
+      "sting",
+      "insects",
+      "bugs"
+     ]
+    },
+    {
+     "answer": "Chamomile",
+     "tier": "low"
+    },
+    {
+     "answer": "Exercise",
+     "tier": "low",
+     "aliases": [
+      "working out"
+     ]
+    },
+    {
+     "answer": "Medicine",
+     "tier": "low",
+     "aliases": [
+      "medication",
+      "medications",
+      "medicines",
+      "drugs"
      ]
     }
    ],
@@ -2937,7 +3125,7 @@
   },
   {
    "id": "immunology-05",
-   "text": "Name an autoimmune disease (any on Wikipedia's list of autoimmune diseases counts)",
+   "text": "Name an autoimmune disease",
    "difficulty": "easy",
    "family": "autoimmune-diseases",
    "note": "Paul Ehrlich doubted the body would ever attack itself, an idea he named 'horror autotoxicus'.",
@@ -2966,7 +3154,8 @@
       "diabetes mellitus type 1",
       "T1DM",
       "type one diabetes",
-      "insulin-dependent diabetes"
+      "insulin-dependent diabetes",
+      "diabetes type 1"
      ]
     },
     {
@@ -3043,7 +3232,8 @@
      "answer": "Inflammatory bowel disease",
      "tier": "high",
      "aliases": [
-      "IBD"
+      "IBD",
+      "Inflammatory bowel"
      ]
     },
     {
@@ -3064,7 +3254,7 @@
     },
     {
      "answer": "Vitiligo",
-     "tier": "mid"
+     "tier": "low"
     },
     {
      "answer": "Sjogren's syndrome",
@@ -3313,7 +3503,8 @@
      "aliases": [
       "APS",
       "antiphospholipid antibody syndrome",
-      "Hughes syndrome"
+      "Hughes syndrome",
+      "Antiphospholipid"
      ]
     },
     {
@@ -3414,18 +3605,12 @@
     },
     {
      "answer": "Stiff-person syndrome",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "stiff person",
-      "stiff man syndrome"
-     ]
-    },
-    {
-     "answer": "Hidradenitis suppurativa",
-     "tier": "low",
-     "aliases": [
-      "HS",
-      "acne inversa"
+      "stiff man syndrome",
+      "stiff persons syndrome",
+      "SPS"
      ]
     },
     {
@@ -3453,7 +3638,8 @@
      "tier": "low",
      "aliases": [
       "Graves' ophthalmopathy",
-      "Graves orbitopathy"
+      "Graves orbitopathy",
+      "Thyroid eye"
      ]
     },
     {
@@ -3461,13 +3647,6 @@
      "tier": "low",
      "aliases": [
       "type 1 narcolepsy"
-     ]
-    },
-    {
-     "answer": "Interstitial cystitis",
-     "tier": "low",
-     "aliases": [
-      "painful bladder syndrome"
      ]
     },
     {
@@ -3482,14 +3661,16 @@
      "answer": "Mixed connective tissue disease",
      "tier": "low",
      "aliases": [
-      "MCTD"
+      "MCTD",
+      "Mixed connective tissue"
      ]
     },
     {
      "answer": "Still's disease",
      "tier": "low",
      "aliases": [
-      "adult-onset Still's disease"
+      "adult-onset Still's disease",
+      "Still's"
      ]
     },
     {
@@ -3500,18 +3681,6 @@
      ]
     },
     {
-     "answer": "Endometriosis",
-     "tier": "low"
-    },
-    {
-     "answer": "Fibromyalgia",
-     "tier": "low"
-    },
-    {
-     "answer": "Interstitial nephritis",
-     "tier": "low"
-    },
-    {
      "answer": "Sydenham's chorea",
      "tier": "low",
      "aliases": [
@@ -3520,10 +3689,6 @@
     },
     {
      "answer": "Autoimmune encephalitis",
-     "tier": "low"
-    },
-    {
-     "answer": "Interstitial lung disease",
      "tier": "low"
     },
     {
@@ -3561,16 +3726,16 @@
      "answer": "Undifferentiated connective tissue disease",
      "tier": "low",
      "aliases": [
-      "UCTD"
+      "UCTD",
+      "Undifferentiated connective tissue"
      ]
     },
     {
      "answer": "IgG4-related disease",
-     "tier": "low"
-    },
-    {
-     "answer": "Erythema nodosum",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "IgG4-related"
+     ]
     },
     {
      "answer": "Autoimmune angioedema",
@@ -3604,29 +3769,10 @@
      ]
     },
     {
-     "answer": "Restless legs syndrome",
-     "tier": "low",
-     "aliases": [
-      "RLS"
-     ]
-    },
-    {
      "answer": "Rheumatoid lung disease",
-     "tier": "low"
-    },
-    {
-     "answer": "Idiopathic pulmonary fibrosis",
      "tier": "low",
      "aliases": [
-      "pulmonary fibrosis",
-      "IPF"
-     ]
-    },
-    {
-     "answer": "Paroxysmal nocturnal hemoglobinuria",
-     "tier": "low",
-     "aliases": [
-      "PNH"
+      "Rheumatoid lung"
      ]
     },
     {
@@ -3650,15 +3796,14 @@
     },
     {
      "answer": "Idiopathic inflammatory demyelinating disease",
-     "tier": "low"
-    },
-    {
-     "answer": "Ligneous conjunctivitis",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Idiopathic inflammatory demyelinating"
+     ]
     },
     {
      "answer": "Autoimmune polyendocrine syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "APECED",
       "APS-1",
@@ -3668,79 +3813,83 @@
       "APS-2",
       "APS-3",
       "autoimmune polyendocrine syndrome type 2",
-      "autoimmune polyendocrine syndrome type 3"
+      "autoimmune polyendocrine syndrome type 3",
+      "Autoimmune polyendocrine"
      ]
     },
     {
      "answer": "Morphea",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "localized scleroderma"
      ]
     },
     {
      "answer": "PANDAS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rasmussen's encephalitis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rasmussen encephalitis"
      ]
     },
     {
      "answer": "Susac's syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Susac syndrome"
+      "Susac syndrome",
+      "Susac's"
      ]
     },
     {
      "answer": "Cogan syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Cogan's syndrome"
+      "Cogan's syndrome",
+      "Cogan"
      ]
     },
     {
      "answer": "Relapsing polychondritis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polychondritis"
      ]
     },
     {
      "answer": "Linear IgA disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "linear IgA bullous dermatosis"
+      "linear IgA bullous dermatosis",
+      "Linear IgA"
      ]
     },
     {
      "answer": "Epidermolysis bullosa acquisita",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EBA"
      ]
     },
     {
      "answer": "Cicatricial pemphigoid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mucous membrane pemphigoid"
      ]
     },
     {
      "answer": "Inclusion body myositis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IBM"
      ]
     },
     {
      "answer": "Neuromyotonia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Isaacs syndrome",
       "Morvan syndrome"
@@ -3748,22 +3897,22 @@
     },
     {
      "answer": "Sympathetic ophthalmia",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tolosa-Hunt syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tolosa-Hunt"
      ]
     },
     {
      "answer": "Mooren's ulcer",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pulmonary alveolar proteinosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "autoimmune pulmonary alveolar proteinosis",
       "PAP"
@@ -3771,62 +3920,81 @@
     },
     {
      "answer": "IPEX syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IPEX"
      ]
     },
     {
      "answer": "Evans syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Evans"
+     ]
     },
     {
      "answer": "Autoimmune oophoritis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hashimoto's encephalopathy",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Autoimmune neutropenia",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Opsoclonus-myoclonus syndrome",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Opsoclonus-myoclonus"
+     ]
     },
     {
      "answer": "Ord's thyroiditis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Balo concentric sclerosis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Autoimmune lymphoproliferative syndrome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "ALPS"
+      "ALPS",
+      "Autoimmune lymphoproliferative"
+     ]
+    },
+    {
+     "answer": "Eczema",
+     "tier": "low",
+     "aliases": [
+      "atopic dermatitis",
+      "atopic eczema"
      ]
     }
    ],
    "reject": [
     "gout",
     "osteoarthritis",
-    "type 2 diabetes"
+    "type 2 diabetes",
+    "IBS",
+    "irritable bowel syndrome"
    ]
   },
   {
    "id": "immunology-06",
-   "text": "Name a symptom or sign of an allergic reaction, from a mild one to anaphylaxis",
+   "text": "Name a symptom of an allergic reaction",
    "difficulty": "easy",
    "family": "allergy-symptoms",
    "note": "Charles Richet and Paul Portier coined 'anaphylaxis' while studying sea creature toxins in dogs; Richet won the 1913 Nobel Prize.",
    "sources": [
     "Wikipedia, Anaphylaxis, https://en.wikipedia.org/wiki/Anaphylaxis",
-    "General knowledge: hay fever, food, skin and drug allergy symptoms, taught in immunology and medical courses"
+    "General knowledge: hay fever, food, skin and drug allergy symptoms, taught in immunology and medical courses",
+    "https://acaai.org/allergies/symptoms/anaphylaxis/",
+    "https://www.health.harvard.edu/diseases-and-conditions/Anaphylaxis-An-overwhelming-allergic-reaction"
    ],
    "answers": [
     {
@@ -3837,7 +4005,10 @@
       "welts",
       "wheal",
       "wheals",
-      "wheal and flare"
+      "wheal and flare",
+      "bumps",
+      "red bumps",
+      "hive"
      ]
     },
     {
@@ -3877,7 +4048,8 @@
       "sniffles",
       "nasal discharge",
       "running nose",
-      "snot"
+      "snot",
+      "mucus"
      ]
     },
     {
@@ -3903,7 +4075,8 @@
       "can't breathe",
       "respiratory distress",
       "breathing difficulty",
-      "suffocation"
+      "suffocation",
+      "choking"
      ]
     },
     {
@@ -4130,7 +4303,8 @@
      "tier": "low",
      "aliases": [
       "chest pain",
-      "tight chest"
+      "tight chest",
+      "tightness in chest"
      ]
     },
     {
@@ -4245,10 +4419,7 @@
     },
     {
      "answer": "Fever",
-     "tier": "low",
-     "aliases": [
-      "serum sickness"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Cardiac arrest",
@@ -4263,8 +4434,7 @@
      "tier": "low",
      "aliases": [
       "raised tryptase",
-      "elevated tryptase",
-      "histamine release"
+      "elevated tryptase"
      ]
     },
     {
@@ -4291,10 +4461,6 @@
      ]
     },
     {
-     "answer": "Death",
-     "tier": "low"
-    },
-    {
      "answer": "Respiratory arrest",
      "tier": "low"
     },
@@ -4304,12 +4470,16 @@
      "aliases": [
       "sense of doom",
       "sense of impending doom",
-      "impending doom"
+      "impending doom",
+      "doom",
+      "feeling of doom",
+      "dread",
+      "feeling of dread"
      ]
     },
     {
      "answer": "Allergic shiners",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dark circles",
       "dark circles under the eyes"
@@ -4317,7 +4487,7 @@
     },
     {
      "answer": "Eosinophilia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "high eosinophils",
       "raised eosinophils"
@@ -4325,7 +4495,7 @@
     },
     {
      "answer": "Uterine cramps",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pelvic pain",
       "contractions"
@@ -4333,28 +4503,41 @@
     },
     {
      "answer": "Incontinence",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "loss of bladder control"
      ]
     },
     {
      "answer": "Metallic taste",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Allergic salute",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nasal crease",
       "nose rubbing"
      ]
+    },
+    {
+     "answer": "Burning",
+     "tier": "low",
+     "aliases": [
+      "burning sensation",
+      "burning eyes",
+      "burning skin"
+     ]
+    },
+    {
+     "answer": "Chills",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "immunology-07",
-   "text": "Name something in or on the human body that blocks or kills germs without needing antibodies or T cells",
+   "text": "Name something in or on your body that keeps germs out",
    "difficulty": "easy",
    "family": "innate-barriers",
    "note": "Alexander Fleming found lysozyme in nasal mucus in the early 1920s, years before he noticed penicillin.",
@@ -4385,7 +4568,10 @@
       "phlegm",
       "mucin",
       "mucins",
-      "mucosal membrane"
+      "mucosal membrane",
+      "booger",
+      "boogers",
+      "lining of the nose"
      ]
     },
     {
@@ -4438,14 +4624,16 @@
       "NK cell",
       "NK cells",
       "natural killer cells",
-      "NK"
+      "NK",
+      "Natural killer"
      ]
     },
     {
      "answer": "Lysozyme",
      "tier": "high",
      "aliases": [
-      "lysozymes"
+      "lysozymes",
+      "tears lysozyme"
      ]
     },
     {
@@ -4453,7 +4641,11 @@
      "tier": "high",
      "aliases": [
       "white blood cell",
-      "leukocytes"
+      "leukocytes",
+      "immune cells",
+      "immune system",
+      "WBC",
+      "White blood"
      ]
     },
     {
@@ -4486,7 +4678,8 @@
       "gut flora",
       "commensals",
       "gut microbiome",
-      "probiotics"
+      "probiotics",
+      "flora"
      ]
     },
     {
@@ -4575,16 +4768,18 @@
     },
     {
      "answer": "Earwax",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "cerumen"
+      "cerumen",
+      "wax"
      ]
     },
     {
      "answer": "Dendritic cell",
      "tier": "mid",
      "aliases": [
-      "dendritic cells"
+      "dendritic cells",
+      "Dendritic"
      ]
     },
     {
@@ -4640,7 +4835,8 @@
       "epithelium",
       "epithelial barrier",
       "gut lining",
-      "intestinal epithelium"
+      "intestinal epithelium",
+      "Epithelial"
      ]
     },
     {
@@ -4665,7 +4861,9 @@
       "proteases",
       "pepsin",
       "trypsin",
-      "pancreatic enzymes"
+      "pancreatic enzymes",
+      "enzymes",
+      "stomach enzymes"
      ]
     },
     {
@@ -4702,7 +4900,8 @@
      "tier": "low",
      "aliases": [
       "mast cells",
-      "histamine"
+      "histamine",
+      "Mast"
      ]
     },
     {
@@ -4768,7 +4967,8 @@
      "aliases": [
       "CRP",
       "acute phase proteins",
-      "pentraxin"
+      "pentraxin",
+      "C-reactive"
      ]
     },
     {
@@ -4793,7 +4993,8 @@
      "aliases": [
       "ILC",
       "ILCs",
-      "innate lymphoid cells"
+      "innate lymphoid cells",
+      "Innate lymphoid"
      ]
     },
     {
@@ -4915,7 +5116,7 @@
     },
     {
      "answer": "Surfactant proteins",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "surfactant",
       "pulmonary surfactant",
@@ -4926,7 +5127,7 @@
     },
     {
      "answer": "Hypochlorous acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bleach",
       "hypochlorite"
@@ -4934,29 +5135,25 @@
     },
     {
      "answer": "Iron withholding",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nutritional immunity"
      ]
     },
     {
      "answer": "Dermcidin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Histatin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "histatins"
      ]
     },
     {
-     "answer": "Semen",
-     "tier": "off"
-    },
-    {
      "answer": "Lactoperoxidase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thiocyanate",
       "hypothiocyanite",
@@ -4965,7 +5162,7 @@
     },
     {
      "answer": "RNase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RNase 7",
       "ribonuclease",
@@ -4975,7 +5172,7 @@
     },
     {
      "answer": "Restriction factors",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "APOBEC3G",
       "APOBEC3",
@@ -4986,23 +5183,91 @@
     },
     {
      "answer": "Fingernails",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nails"
+     ]
+    },
+    {
+     "answer": "Antibodies",
+     "tier": "mid",
+     "aliases": [
+      "antibody",
+      "immunoglobulin",
+      "IgA",
+      "IgG",
+      "IgM"
+     ]
+    },
+    {
+     "answer": "T cell",
+     "tier": "mid",
+     "aliases": [
+      "T cells",
+      "T lymphocyte"
+     ]
+    },
+    {
+     "answer": "B cell",
+     "tier": "mid",
+     "aliases": [
+      "B cells",
+      "B lymphocyte"
+     ]
+    },
+    {
+     "answer": "pH",
+     "tier": "low",
+     "aliases": [
+      "acidity",
+      "acidic pH",
+      "skin pH",
+      "acidic skin"
+     ]
+    },
+    {
+     "answer": "Nose",
+     "tier": "low",
+     "aliases": [
+      "nostrils"
+     ]
+    },
+    {
+     "answer": "Tonsils",
+     "tier": "low",
+     "aliases": [
+      "tonsil",
+      "adenoids"
+     ]
+    },
+    {
+     "answer": "Lymph nodes",
+     "tier": "low",
+     "aliases": [
+      "lymph node"
+     ]
+    },
+    {
+     "answer": "Spleen",
+     "tier": "low"
+    },
+    {
+     "answer": "Face mask",
+     "tier": "low",
+     "aliases": [
+      "mask",
+      "masks",
+      "N95"
      ]
     }
    ],
    "reject": [
-    "antibody",
-    "antibodies",
-    "T cell",
-    "B cell",
     "vaccine"
    ]
   },
   {
    "id": "immunology-08",
-   "text": "Name an animal whose antibodies have been used in the lab or to make medicines",
+   "text": "Name an animal whose antibodies are used in the lab",
    "difficulty": "easy",
    "family": "antibody-animals",
    "note": "Llamas, camels and sharks all make some antibodies with no light chain, and the two groups evolved the trick separately.",
@@ -5025,7 +5290,8 @@
      "answer": "Rabbit",
      "tier": "well",
      "aliases": [
-      "rabbits"
+      "rabbits",
+      "bunny"
      ]
     },
     {
@@ -5039,7 +5305,8 @@
      "answer": "Llama",
      "tier": "high",
      "aliases": [
-      "llamas"
+      "llamas",
+      "lama"
      ]
     },
     {
@@ -5088,7 +5355,11 @@
       "hen",
       "chicken eggs",
       "IgY",
-      "hens"
+      "hens",
+      "egg",
+      "eggs",
+      "egg yolk",
+      "chick"
      ]
     },
     {
@@ -5110,7 +5381,7 @@
     },
     {
      "answer": "Shark",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "sharks",
       "nurse shark",
@@ -5132,7 +5403,9 @@
       "cows",
       "cattle",
       "bovine",
-      "bull"
+      "bull",
+      "ox",
+      "calf"
      ]
     },
     {
@@ -5165,7 +5438,9 @@
       "rhesus monkey",
       "nonhuman primate",
       "macaques",
-      "cynomolgus"
+      "cynomolgus",
+      "rhesus",
+      "primate"
      ]
     },
     {
@@ -5184,14 +5459,14 @@
     },
     {
      "answer": "Ostrich",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ostriches"
      ]
     },
     {
      "answer": "Chimpanzee",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chimp",
       "chimps",
@@ -5200,9 +5475,25 @@
     },
     {
      "answer": "Goose",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "geese"
+     ]
+    },
+    {
+     "answer": "Dog",
+     "tier": "low",
+     "aliases": [
+      "dogs",
+      "canine"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "low",
+     "aliases": [
+      "cats",
+      "feline"
      ]
     }
    ],
@@ -5214,7 +5505,7 @@
   },
   {
    "id": "immunology-09",
-   "text": "Name a human cytokine that is not called an interleukin or a chemokine",
+   "text": "Name a cytokine",
    "difficulty": "medium",
    "family": "cytokines",
    "note": "TNF was discovered twice: the 'cachectin' blamed for wasting away in chronic disease proved to be the same protein.",
@@ -5245,7 +5536,9 @@
       "IFNg",
       "type II interferon",
       "interferon",
-      "immune interferon"
+      "immune interferon",
+      "IFN",
+      "interferons"
      ]
     },
     {
@@ -5311,7 +5604,7 @@
     },
     {
      "answer": "Erythropoietin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "EPO"
      ]
@@ -5377,8 +5670,9 @@
       "IFN-lambda",
       "IFNL1",
       "type III interferon",
-      "IFNL3",
-      "interferon lambda 1"
+      "interferon lambda 1",
+      "IL-29",
+      "interleukin 29"
      ]
     },
     {
@@ -5635,7 +5929,7 @@
     },
     {
      "answer": "Cardiotrophin-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CT-1",
       "CTF1",
@@ -5644,7 +5938,7 @@
     },
     {
      "answer": "CLCF1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cardiotrophin-like cytokine",
       "CLC",
@@ -5654,7 +5948,7 @@
     },
     {
      "answer": "Interferon omega",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IFN-omega",
       "IFNW1"
@@ -5662,7 +5956,7 @@
     },
     {
      "answer": "Interferon kappa",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IFN-kappa",
       "IFNK"
@@ -5670,7 +5964,7 @@
     },
     {
      "answer": "Interferon epsilon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IFN-epsilon",
       "IFNE"
@@ -5678,7 +5972,7 @@
     },
     {
      "answer": "Ectodysplasin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EDA",
       "ectodysplasin A",
@@ -5687,7 +5981,7 @@
     },
     {
      "answer": "Placental lactogen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "human placental lactogen",
       "hPL",
@@ -5697,19 +5991,436 @@
     },
     {
      "answer": "Nodal",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "GDF11",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "growth differentiation factor 11"
      ]
+    },
+    {
+     "answer": "IL-6",
+     "tier": "well",
+     "aliases": [
+      "interleukin 6"
+     ]
+    },
+    {
+     "answer": "IL-2",
+     "tier": "well",
+     "aliases": [
+      "interleukin 2"
+     ]
+    },
+    {
+     "answer": "IL-1",
+     "tier": "high",
+     "aliases": [
+      "interleukin 1",
+      "IL-1 alpha",
+      "IL-1 beta",
+      "IL-1b",
+      "interleukin 1 beta",
+      "IL-1a"
+     ]
+    },
+    {
+     "answer": "IL-10",
+     "tier": "high",
+     "aliases": [
+      "interleukin 10"
+     ]
+    },
+    {
+     "answer": "IL-4",
+     "tier": "high",
+     "aliases": [
+      "interleukin 4"
+     ]
+    },
+    {
+     "answer": "IL-17",
+     "tier": "high",
+     "aliases": [
+      "interleukin 17",
+      "IL-17A",
+      "IL-17F"
+     ]
+    },
+    {
+     "answer": "IL-12",
+     "tier": "high",
+     "aliases": [
+      "interleukin 12"
+     ]
+    },
+    {
+     "answer": "IL-8",
+     "tier": "high",
+     "aliases": [
+      "interleukin 8",
+      "CXCL8"
+     ]
+    },
+    {
+     "answer": "IL-5",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 5"
+     ]
+    },
+    {
+     "answer": "IL-13",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 13"
+     ]
+    },
+    {
+     "answer": "IL-23",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 23"
+     ]
+    },
+    {
+     "answer": "IL-18",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 18"
+     ]
+    },
+    {
+     "answer": "IL-21",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 21"
+     ]
+    },
+    {
+     "answer": "IL-15",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 15"
+     ]
+    },
+    {
+     "answer": "IL-7",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 7"
+     ]
+    },
+    {
+     "answer": "IL-3",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 3"
+     ]
+    },
+    {
+     "answer": "IL-33",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 33"
+     ]
+    },
+    {
+     "answer": "IL-22",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 22"
+     ]
+    },
+    {
+     "answer": "IL-9",
+     "tier": "low",
+     "aliases": [
+      "interleukin 9"
+     ]
+    },
+    {
+     "answer": "IL-11",
+     "tier": "low",
+     "aliases": [
+      "interleukin 11"
+     ]
+    },
+    {
+     "answer": "Interleukin",
+     "tier": "high",
+     "aliases": [
+      "interleukins",
+      "IL",
+      "ILs"
+     ]
+    },
+    {
+     "answer": "Chemokine",
+     "tier": "mid",
+     "aliases": [
+      "chemokines"
+     ]
+    },
+    {
+     "answer": "Colony-stimulating factor",
+     "tier": "mid",
+     "aliases": [
+      "CSF",
+      "CSFs"
+     ]
+    },
+    {
+     "answer": "MCP-1",
+     "tier": "mid",
+     "aliases": [
+      "CCL2",
+      "monocyte chemoattractant protein 1"
+     ]
+    },
+    {
+     "answer": "RANTES",
+     "tier": "low",
+     "aliases": [
+      "CCL5"
+     ]
+    },
+    {
+     "answer": "SDF-1",
+     "tier": "low",
+     "aliases": [
+      "CXCL12"
+     ]
+    },
+    {
+     "answer": "IP-10",
+     "tier": "low",
+     "aliases": [
+      "CXCL10"
+     ]
+    },
+    {
+     "answer": "Eotaxin",
+     "tier": "low",
+     "aliases": [
+      "CCL11"
+     ]
+    },
+    {
+     "answer": "MIP-1 alpha",
+     "tier": "low",
+     "aliases": [
+      "CCL3",
+      "MIP-1a"
+     ]
+    },
+    {
+     "answer": "IL-27",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 27"
+     ]
+    },
+    {
+     "answer": "IL-25",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 25",
+      "IL-17E"
+     ]
+    },
+    {
+     "answer": "IL-36",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 36"
+     ]
+    },
+    {
+     "answer": "IL-31",
+     "tier": "mid",
+     "aliases": [
+      "interleukin 31"
+     ]
+    },
+    {
+     "answer": "IL-14",
+     "tier": "low",
+     "aliases": [
+      "interleukin 14"
+     ]
+    },
+    {
+     "answer": "IL-16",
+     "tier": "low",
+     "aliases": [
+      "interleukin 16"
+     ]
+    },
+    {
+     "answer": "IL-19",
+     "tier": "low",
+     "aliases": [
+      "interleukin 19"
+     ]
+    },
+    {
+     "answer": "IL-20",
+     "tier": "low",
+     "aliases": [
+      "interleukin 20"
+     ]
+    },
+    {
+     "answer": "IL-24",
+     "tier": "low",
+     "aliases": [
+      "interleukin 24"
+     ]
+    },
+    {
+     "answer": "IL-26",
+     "tier": "low",
+     "aliases": [
+      "interleukin 26"
+     ]
+    },
+    {
+     "answer": "IL-28",
+     "tier": "low",
+     "aliases": [
+      "interleukin 28",
+      "IL-28A",
+      "IL-28B",
+      "IFNL3",
+      "IFNL2"
+     ]
+    },
+    {
+     "answer": "IL-30",
+     "tier": "low",
+     "aliases": [
+      "interleukin 30"
+     ]
+    },
+    {
+     "answer": "IL-32",
+     "tier": "low",
+     "aliases": [
+      "interleukin 32"
+     ]
+    },
+    {
+     "answer": "IL-34",
+     "tier": "low",
+     "aliases": [
+      "interleukin 34"
+     ]
+    },
+    {
+     "answer": "IL-35",
+     "tier": "low",
+     "aliases": [
+      "interleukin 35"
+     ]
+    },
+    {
+     "answer": "IL-37",
+     "tier": "low",
+     "aliases": [
+      "interleukin 37"
+     ]
+    },
+    {
+     "answer": "IL-38",
+     "tier": "low",
+     "aliases": [
+      "interleukin 38"
+     ]
+    },
+    {
+     "answer": "IL-39",
+     "tier": "low",
+     "aliases": [
+      "interleukin 39"
+     ]
+    },
+    {
+     "answer": "IL-40",
+     "tier": "low",
+     "aliases": [
+      "interleukin 40"
+     ]
+    },
+    {
+     "answer": "IL-41",
+     "tier": "low",
+     "aliases": [
+      "interleukin 41"
+     ]
+    },
+    {
+     "answer": "MIP-1 beta",
+     "tier": "low",
+     "aliases": [
+      "CCL4",
+      "MIP-1b"
+     ]
+    },
+    {
+     "answer": "CXCL9",
+     "tier": "low",
+     "aliases": [
+      "MIG"
+     ]
+    },
+    {
+     "answer": "CXCL13",
+     "tier": "low"
+    },
+    {
+     "answer": "CXCL1",
+     "tier": "low"
+    },
+    {
+     "answer": "CCL19",
+     "tier": "low"
+    },
+    {
+     "answer": "CCL21",
+     "tier": "low"
+    },
+    {
+     "answer": "Fractalkine",
+     "tier": "low",
+     "aliases": [
+      "CX3CL1"
+     ]
+    },
+    {
+     "answer": "Adiponectin",
+     "tier": "low"
+    },
+    {
+     "answer": "Resistin",
+     "tier": "low"
+    },
+    {
+     "answer": "Lymphokine",
+     "tier": "low",
+     "aliases": [
+      "lymphokines"
+     ]
+    },
+    {
+     "answer": "Adipokine",
+     "tier": "low",
+     "aliases": [
+      "adipokines"
+     ]
     }
-   ],
-   "reject": [
-    "IL-6",
-    "CXCL8"
    ]
   },
   {
@@ -6179,7 +6890,7 @@
   },
   {
    "id": "immunology-11",
-   "text": "Name a protein found on the surface of human T cells, resting or activated (CD numbers count)",
+   "text": "Name a protein on the surface of T cells",
    "difficulty": "medium",
    "family": "t-cell-surface",
    "note": "CD numbers come from international antibody workshops; the first, in Paris in 1982, sorted lab antibodies into 'clusters'.",
@@ -6205,7 +6916,10 @@
     },
     {
      "answer": "CD4",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "CD4 co-receptor"
+     ]
     },
     {
      "answer": "CD8",
@@ -6365,7 +7079,7 @@
     },
     {
      "answer": "CCR5",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "CD195"
      ]
@@ -6591,7 +7305,9 @@
       "HLA-C",
       "HLA-A2",
       "beta-2 microglobulin",
-      "MHC I"
+      "MHC I",
+      "MHC",
+      "HLA"
      ]
     },
     {
@@ -6638,10 +7354,7 @@
      "answer": "CLA",
      "tier": "low",
      "aliases": [
-      "cutaneous lymphocyte-associated antigen",
-      "PSGL-1",
-      "CD162",
-      "SELPLG"
+      "cutaneous lymphocyte-associated antigen"
      ]
     },
     {
@@ -6671,8 +7384,6 @@
      "tier": "low",
      "aliases": [
       "IL-6R",
-      "gp130",
-      "CD130",
       "CD126"
      ]
     },
@@ -6868,7 +7579,6 @@
      "answer": "NKG2A",
      "tier": "low",
      "aliases": [
-      "CD94",
       "KLRC1"
      ]
     },
@@ -6954,86 +7664,87 @@
     },
     {
      "answer": "P2X7",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "P2RX7"
      ]
     },
     {
      "answer": "Adenosine A2A receptor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "A2AR",
-      "ADORA2A"
+      "ADORA2A",
+      "adenosine receptor"
      ]
     },
     {
      "answer": "TRAIL",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TNFSF10"
      ]
     },
     {
      "answer": "CD200",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OX-2"
      ]
     },
     {
      "answer": "CD82",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetraspanin"
      ]
     },
     {
      "answer": "CD46",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "GPR15",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "LAIR-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CD305"
      ]
     },
     {
      "answer": "CD31",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PECAM-1"
      ]
     },
     {
      "answer": "GARP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LRRC32"
      ]
     },
     {
      "answer": "ORAI1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CRAC channel"
      ]
     },
     {
      "answer": "Kv1.3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KCNA3"
      ]
     },
     {
      "answer": "KIR",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KIR3DL1",
       "killer-cell immunoglobulin-like receptor"
@@ -7041,7 +7752,74 @@
     },
     {
      "answer": "CD84",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Thy1",
+     "tier": "low",
+     "aliases": [
+      "CD90"
+     ]
+    },
+    {
+     "answer": "Notch",
+     "tier": "low",
+     "aliases": [
+      "Notch1"
+     ]
+    },
+    {
+     "answer": "CD94",
+     "tier": "low"
+    },
+    {
+     "answer": "PSGL-1",
+     "tier": "low",
+     "aliases": [
+      "CD162",
+      "SELPLG"
+     ]
+    },
+    {
+     "answer": "gp130",
+     "tier": "low",
+     "aliases": [
+      "CD130",
+      "IL6ST"
+     ]
+    },
+    {
+     "answer": "CD48",
+     "tier": "low"
+    },
+    {
+     "answer": "ICAM-3",
+     "tier": "low",
+     "aliases": [
+      "CD50"
+     ]
+    },
+    {
+     "answer": "LAMP-1",
+     "tier": "low",
+     "aliases": [
+      "CD107a"
+     ]
+    },
+    {
+     "answer": "TNF receptor 1",
+     "tier": "low",
+     "aliases": [
+      "TNFR1",
+      "CD120a"
+     ]
+    },
+    {
+     "answer": "Chimeric antigen receptor",
+     "tier": "low",
+     "aliases": [
+      "CAR"
+     ]
     }
    ],
    "reject": [
@@ -7532,13 +8310,14 @@
   },
   {
    "id": "immunology-13",
-   "text": "Name a type of vaccine, grouped by how it is made or what it contains",
-   "difficulty": "medium",
+   "text": "Name a type of vaccine",
+   "difficulty": "easy",
    "family": "vaccine-types",
    "note": "The word vaccine comes from 'vacca', Latin for cow, because Edward Jenner used cowpox to protect people from smallpox.",
    "sources": [
     "Wikipedia, Vaccine, https://en.wikipedia.org/wiki/Vaccine",
-    "General knowledge: vaccine platforms, taught in immunology and public health courses"
+    "General knowledge: vaccine platforms, taught in immunology and public health courses",
+    "https://news.cornell.edu/node/279456"
    ],
    "answers": [
     {
@@ -7617,7 +8396,7 @@
     },
     {
      "answer": "DNA vaccine",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "DNA",
       "plasmid",
@@ -7627,7 +8406,7 @@
     },
     {
      "answer": "Conjugate vaccine",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "conjugate",
       "glycoconjugate",
@@ -7637,7 +8416,7 @@
     },
     {
      "answer": "Toxoid vaccine",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "toxoid",
       "inactivated toxin",
@@ -7690,12 +8469,13 @@
     },
     {
      "answer": "Cancer vaccine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "neoantigen vaccine",
       "therapeutic vaccine",
       "tumor vaccine",
-      "personalized cancer vaccine"
+      "personalized cancer vaccine",
+      "Cancer"
      ]
     },
     {
@@ -7754,8 +8534,7 @@
      "answer": "Oral vaccine",
      "tier": "low",
      "aliases": [
-      "oral",
-      "edible vaccine"
+      "oral"
      ]
     },
     {
@@ -7775,7 +8554,8 @@
      "aliases": [
       "Jennerian vaccine",
       "heterotypic vaccine",
-      "cowpox"
+      "cowpox",
+      "heterologous"
      ]
     },
     {
@@ -7801,16 +8581,17 @@
       "modified vaccinia Ankara",
       "poxvirus vector",
       "vaccinia vector",
-      "vaccinia"
+      "vaccinia",
+      "Vaccinia-based"
      ]
     },
     {
      "answer": "Cell culture vaccine",
      "tier": "low",
      "aliases": [
-      "egg-based vaccine",
-      "egg-based",
-      "cell-based flu vaccine"
+      "cell-based flu vaccine",
+      "cell-based",
+      "Cell culture"
      ]
     },
     {
@@ -7840,7 +8621,8 @@
      "answer": "Tumor cell vaccine",
      "tier": "low",
      "aliases": [
-      "GVAX"
+      "GVAX",
+      "Tumor cell"
      ]
     },
     {
@@ -7854,12 +8636,13 @@
      "answer": "Gene-deleted vaccine",
      "tier": "low",
      "aliases": [
-      "deletion mutant vaccine"
+      "deletion mutant vaccine",
+      "Gene-deleted"
      ]
     },
     {
      "answer": "Circular RNA vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "circular RNA",
       "circRNA"
@@ -7867,7 +8650,7 @@
     },
     {
      "answer": "Virosome vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "virosome",
       "virosomal"
@@ -7875,7 +8658,7 @@
     },
     {
      "answer": "Anti-idiotype vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anti-idiotypic vaccine",
       "anti-idiotypic",
@@ -7885,67 +8668,350 @@
     },
     {
      "answer": "Autogenous vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "autologous vaccine",
-      "autovaccine"
+      "autovaccine",
+      "Autogenous"
      ]
     },
     {
      "answer": "Plant-made vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "plant-based vaccine",
       "plant-based",
-      "transgenic plant vaccine"
+      "transgenic plant vaccine",
+      "Plant-made"
      ]
     },
     {
      "answer": "Mosaic vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mosaic"
      ]
     },
     {
      "answer": "Codon-deoptimized vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "codon deoptimized"
      ]
     },
     {
      "answer": "Sporozoite vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "irradiated sporozoite",
-      "radiation-attenuated"
+      "radiation-attenuated",
+      "Sporozoite"
      ]
     },
     {
      "answer": "Transmission-blocking vaccine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "transmission-blocking"
      ]
     },
     {
      "answer": "Contraceptive vaccine",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Contraceptive"
+     ]
+    },
+    {
+     "answer": "Whole-virus vaccine",
+     "tier": "mid",
+     "aliases": [
+      "whole virus",
+      "whole-pathogen",
+      "whole organism"
+     ]
+    },
+    {
+     "answer": "Booster shot",
+     "tier": "low",
+     "aliases": [
+      "booster",
+      "booster dose",
+      "booster vaccine"
+     ]
+    },
+    {
+     "answer": "Inactivated polio vaccine",
+     "tier": "low",
+     "aliases": [
+      "Salk",
+      "Salk vaccine",
+      "IPV",
+      "Inactivated polio"
+     ]
+    },
+    {
+     "answer": "Oral polio vaccine",
+     "tier": "low",
+     "aliases": [
+      "Sabin",
+      "Sabin vaccine",
+      "OPV",
+      "Oral polio"
+     ]
+    },
+    {
+     "answer": "Prophylactic vaccine",
+     "tier": "low",
+     "aliases": [
+      "prophylactic",
+      "preventive vaccine"
+     ]
+    },
+    {
+     "answer": "BCG vaccine",
+     "tier": "low",
+     "aliases": [
+      "BCG",
+      "Bacillus Calmette-Guerin",
+      "TB vaccine",
+      "tuberculosis vaccine",
+      "tuberculosis"
+     ]
+    },
+    {
+     "answer": "Flu vaccine",
+     "tier": "mid",
+     "aliases": [
+      "flu shot",
+      "influenza vaccine",
+      "flu",
+      "influenza"
+     ]
+    },
+    {
+     "answer": "COVID vaccine",
+     "tier": "mid",
+     "aliases": [
+      "COVID-19 vaccine",
+      "COVID shot",
+      "COVID",
+      "COVID-19"
+     ]
+    },
+    {
+     "answer": "MMR vaccine",
+     "tier": "mid",
+     "aliases": [
+      "MMR",
+      "measles mumps rubella"
+     ]
+    },
+    {
+     "answer": "HPV vaccine",
+     "tier": "mid",
+     "aliases": [
+      "HPV",
+      "Gardasil"
+     ]
+    },
+    {
+     "answer": "Edible vaccine",
+     "tier": "off",
+     "aliases": [
+      "edible",
+      "edible plant vaccine",
+      "food vaccine",
+      "banana vaccine",
+      "potato vaccine"
+     ]
+    },
+    {
+     "answer": "Egg-based vaccine",
+     "tier": "low",
+     "aliases": [
+      "egg-based"
+     ]
+    },
+    {
+     "answer": "Universal vaccine",
+     "tier": "low",
+     "aliases": [
+      "universal",
+      "universal flu vaccine"
+     ]
+    },
+    {
+     "answer": "Microneedle patch vaccine",
+     "tier": "low",
+     "aliases": [
+      "patch",
+      "vaccine patch",
+      "microneedle",
+      "skin patch"
+     ]
+    },
+    {
+     "answer": "Intradermal vaccine",
+     "tier": "low",
+     "aliases": [
+      "intradermal"
+     ]
+    },
+    {
+     "answer": "Tdap vaccine",
+     "tier": "low",
+     "aliases": [
+      "Tdap",
+      "DTaP",
+      "DTaP vaccine",
+      "DTP"
+     ]
+    },
+    {
+     "answer": "Tetanus shot",
+     "tier": "low",
+     "aliases": [
+      "tetanus",
+      "tetanus vaccine"
+     ]
+    },
+    {
+     "answer": "Hepatitis B vaccine",
+     "tier": "low",
+     "aliases": [
+      "hepatitis B",
+      "hep B"
+     ]
+    },
+    {
+     "answer": "Hepatitis A vaccine",
+     "tier": "low",
+     "aliases": [
+      "hepatitis A",
+      "hep A"
+     ]
+    },
+    {
+     "answer": "Polio vaccine",
+     "tier": "low",
+     "aliases": [
+      "polio"
+     ]
+    },
+    {
+     "answer": "Chickenpox vaccine",
+     "tier": "low",
+     "aliases": [
+      "chickenpox",
+      "varicella vaccine",
+      "varicella"
+     ]
+    },
+    {
+     "answer": "Shingles vaccine",
+     "tier": "low",
+     "aliases": [
+      "shingles",
+      "Shingrix"
+     ]
+    },
+    {
+     "answer": "Rabies vaccine",
+     "tier": "low",
+     "aliases": [
+      "rabies"
+     ]
+    },
+    {
+     "answer": "Measles vaccine",
+     "tier": "low",
+     "aliases": [
+      "measles"
+     ]
+    },
+    {
+     "answer": "Smallpox vaccine",
+     "tier": "low",
+     "aliases": [
+      "smallpox"
+     ]
+    },
+    {
+     "answer": "Pneumococcal vaccine",
+     "tier": "low",
+     "aliases": [
+      "pneumococcal",
+      "pneumonia vaccine",
+      "pneumonia"
+     ]
+    },
+    {
+     "answer": "Meningitis vaccine",
+     "tier": "low",
+     "aliases": [
+      "meningitis",
+      "meningococcal vaccine",
+      "meningococcal"
+     ]
+    },
+    {
+     "answer": "Malaria vaccine",
+     "tier": "low",
+     "aliases": [
+      "malaria"
+     ]
+    },
+    {
+     "answer": "RSV vaccine",
+     "tier": "low",
+     "aliases": [
+      "RSV"
+     ]
+    },
+    {
+     "answer": "Typhoid vaccine",
+     "tier": "low",
+     "aliases": [
+      "typhoid"
+     ]
+    },
+    {
+     "answer": "Yellow fever vaccine",
+     "tier": "low",
+     "aliases": [
+      "yellow fever"
+     ]
+    },
+    {
+     "answer": "Rotavirus vaccine",
+     "tier": "low",
+     "aliases": [
+      "rotavirus"
+     ]
+    },
+    {
+     "answer": "Cholera vaccine",
+     "tier": "low",
+     "aliases": [
+      "cholera"
+     ]
     }
    ]
   },
   {
    "id": "immunology-14",
-   "text": "Name the US brand name of a vaccine that the FDA licensed at any time up to the end of 2025",
+   "text": "Name a brand name of a vaccine",
    "difficulty": "medium",
    "family": "vaccine-brands",
-   "note": "LYMErix, the only Lyme disease vaccine ever licensed for people in the US, was pulled by its maker in 2002.",
+   "note": "LYMErix, the first Lyme disease vaccine licensed for people in the US, was pulled by its maker in 2002.",
    "sources": [
     "FDA, Vaccines Licensed for Use in the United States, https://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states",
     "CDC vaccine trade name table, https://www2a.cdc.gov/vaccines/iis/iisstandards/downloads/TRADENAME.txt",
     "Wikipedia, Lyme disease, https://en.wikipedia.org/wiki/Lyme_disease",
-    "Wikipedia, Rotavirus vaccine, https://en.wikipedia.org/wiki/Rotavirus_vaccine"
+    "Wikipedia, Rotavirus vaccine, https://en.wikipedia.org/wiki/Rotavirus_vaccine",
+    "https://www.goodwinlaw.com/en/insights/blogs/2026/08/fda-approves-modernas-mflusiva-mrna1010-seasonal-influenza-vaccine",
+    "https://www.ema.europa.eu/en/medicines/human/EPAR/mcombriax"
    ],
    "answers": [
     {
@@ -7961,7 +9027,10 @@
      "aliases": [
       "Pfizer",
       "Pfizer COVID vaccine",
-      "Pfizer-BioNTech"
+      "Pfizer-BioNTech",
+      "Pfizer vaccine",
+      "BioNTech",
+      "BNT162b2"
      ]
     },
     {
@@ -7969,7 +9038,9 @@
      "tier": "well",
      "aliases": [
       "Moderna",
-      "Moderna COVID vaccine"
+      "Moderna COVID vaccine",
+      "Moderna vaccine",
+      "mRNA-1273"
      ]
     },
     {
@@ -8006,7 +9077,7 @@
     },
     {
      "answer": "Fluzone",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "Fluzone High-Dose",
       "Fluzone Quadrivalent"
@@ -8062,7 +9133,8 @@
      "answer": "Heplisav-B",
      "tier": "mid",
      "aliases": [
-      "Heplisav"
+      "Heplisav",
+      "Hepislav"
      ]
     },
     {
@@ -8231,7 +9303,10 @@
     },
     {
      "answer": "PedvaxHIB",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Pedvax"
+     ]
     },
     {
      "answer": "Hiberix",
@@ -8307,115 +9382,322 @@
     },
     {
      "answer": "Cyfendus",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "RotaShield",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MenHibrix",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Audenz",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Comvax",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Attenuvax",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Meruvax",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Meruvax II"
      ]
     },
     {
      "answer": "Mumpsvax",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Biavax",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Biavax II"
      ]
     },
     {
      "answer": "Dryvax",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Orimune",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "JE-Vax",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tripedia",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TriHIBit",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Agriflu",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "HibTITER",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ProHIBiT",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "OmniHIB",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Acel-Imune",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Certiva",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tetramune",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Poliovax",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Arepanrix",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Vaxzevria",
+     "tier": "mid",
+     "aliases": [
+      "Covishield",
+      "AstraZeneca",
+      "AstraZeneca vaccine",
+      "Oxford AstraZeneca",
+      "AZ vaccine",
+      "ChAdOx1"
+     ]
+    },
+    {
+     "answer": "Janssen COVID-19 Vaccine",
+     "tier": "high",
+     "aliases": [
+      "Johnson & Johnson",
+      "J&J",
+      "Janssen",
+      "J&J vaccine",
+      "Janssen COVID-19"
+     ]
+    },
+    {
+     "answer": "CoronaVac",
+     "tier": "low",
+     "aliases": [
+      "Sinovac"
+     ]
+    },
+    {
+     "answer": "Sputnik V",
+     "tier": "off",
+     "aliases": [
+      "Sputnik"
+     ]
+    },
+    {
+     "answer": "Covaxin",
+     "tier": "low",
+     "aliases": [
+      "BBV152",
+      "Bharat Biotech"
+     ]
+    },
+    {
+     "answer": "Sinopharm vaccine",
+     "tier": "low",
+     "aliases": [
+      "Sinopharm",
+      "BBIBP-CorV"
+     ]
+    },
+    {
+     "answer": "Nimenrix",
+     "tier": "low"
+    },
+    {
+     "answer": "Qdenga",
+     "tier": "low",
+     "aliases": [
+      "TAK-003"
+     ]
+    },
+    {
+     "answer": "Mosquirix",
+     "tier": "low",
+     "aliases": [
+      "RTS,S"
+     ]
+    },
+    {
+     "answer": "Cecolin",
+     "tier": "low"
+    },
+    {
+     "answer": "mFLUSIVA",
+     "tier": "low"
+    },
+    {
+     "answer": "mCOMBRIAX",
+     "tier": "low"
+    },
+    {
+     "answer": "R21/Matrix-M",
+     "tier": "low",
+     "aliases": [
+      "R21"
+     ]
+    },
+    {
+     "answer": "Pandemrix",
+     "tier": "low"
+    },
+    {
+     "answer": "Vaxigrip",
+     "tier": "low"
+    },
+    {
+     "answer": "Influvac",
+     "tier": "low"
+    },
+    {
+     "answer": "Efluelda",
+     "tier": "low"
+    },
+    {
+     "answer": "Supemtek",
+     "tier": "low"
+    },
+    {
+     "answer": "Dukoral",
+     "tier": "low"
+    },
+    {
+     "answer": "Shanchol",
+     "tier": "low"
+    },
+    {
+     "answer": "Euvichol",
+     "tier": "low"
+    },
+    {
+     "answer": "Synflorix",
+     "tier": "low"
+    },
+    {
+     "answer": "Hexaxim",
+     "tier": "low"
+    },
+    {
+     "answer": "Infanrix Hexa",
+     "tier": "low"
+    },
+    {
+     "answer": "Stamaril",
+     "tier": "low"
+    },
+    {
+     "answer": "Verorab",
+     "tier": "low"
+    },
+    {
+     "answer": "Rabipur",
+     "tier": "low"
+    },
+    {
+     "answer": "Imojev",
+     "tier": "low"
+    },
+    {
+     "answer": "FSME-Immun",
+     "tier": "low"
+    },
+    {
+     "answer": "Encepur",
+     "tier": "low"
+    },
+    {
+     "answer": "Bimervax",
+     "tier": "low"
+    },
+    {
+     "answer": "Convidecia",
+     "tier": "low",
+     "aliases": [
+      "CanSino"
+     ]
+    },
+    {
+     "answer": "Corbevax",
+     "tier": "low"
+    },
+    {
+     "answer": "Kostaive",
+     "tier": "low"
+    },
+    {
+     "answer": "Abdala",
+     "tier": "low"
+    },
+    {
+     "answer": "Soberana",
+     "tier": "low"
+    },
+    {
+     "answer": "Covovax",
+     "tier": "low"
+    },
+    {
+     "answer": "Zabdeno",
+     "tier": "low"
+    },
+    {
+     "answer": "Provenge",
+     "tier": "low"
+    },
+    {
+     "answer": "Tice BCG",
+     "tier": "low",
+     "aliases": [
+      "BCG"
+     ]
+    },
+    {
+     "answer": "NeisVac-C",
+     "tier": "low"
+    },
+    {
+     "answer": "Typbar",
+     "tier": "low"
     }
    ],
    "reject": [
-    "mFLUSIVA",
-    "Covishield",
-    "Vaxzevria",
-    "Cecolin",
-    "Mosquirix",
     "Beyfortus"
    ]
   },
   {
    "id": "immunology-15",
-   "text": "Name a type of human T cell: a subset, lineage or state that has its own name",
+   "text": "Name a type of T cell",
    "difficulty": "medium",
    "family": "t-cell-subsets",
    "note": "The Th1 and Th2 split was first described in 1986, by Tim Mosmann and Robert Coffman, in mouse T cell clones.",
@@ -8433,7 +9715,8 @@
       "Tregs",
       "suppressor T cell",
       "Treg cell",
-      "regulatory"
+      "regulatory",
+      "Regulatory T"
      ]
     },
     {
@@ -8462,7 +9745,8 @@
       "killer",
       "cytotoxic T lymphocyte",
       "killer T",
-      "Tc"
+      "Tc",
+      "Cytotoxic T"
      ]
     },
     {
@@ -8477,7 +9761,8 @@
      "answer": "Naive T cell",
      "tier": "high",
      "aliases": [
-      "naive"
+      "naive",
+      "Naive T"
      ]
     },
     {
@@ -8513,7 +9798,8 @@
       "Tfh",
       "Tfh cell",
       "T follicular helper",
-      "follicular T helper cell"
+      "follicular T helper cell",
+      "Follicular helper T"
      ]
     },
     {
@@ -8522,7 +9808,8 @@
      "aliases": [
       "gamma delta",
       "gdT",
-      "gd T cell"
+      "gd T cell",
+      "Gamma delta T"
      ]
     },
     {
@@ -8536,25 +9823,27 @@
     },
     {
      "answer": "Effector T cell",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "effector",
-      "Teff"
+      "Teff",
+      "Effector T"
      ]
     },
     {
      "answer": "Exhausted T cell",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "exhausted",
       "Tex",
       "exhausted CD8 T cell",
-      "T cell exhaustion"
+      "T cell exhaustion",
+      "Exhausted T"
      ]
     },
     {
      "answer": "CAR T cell",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "CAR-T",
       "chimeric antigen receptor T cell",
@@ -8566,7 +9855,8 @@
      "tier": "mid",
      "aliases": [
       "central memory",
-      "Tcm"
+      "Tcm",
+      "Central memory T"
      ]
     },
     {
@@ -8574,7 +9864,8 @@
      "tier": "mid",
      "aliases": [
       "effector memory",
-      "Tem"
+      "Tem",
+      "Effector memory T"
      ]
     },
     {
@@ -8584,7 +9875,8 @@
       "Trm",
       "tissue-resident memory",
       "tissue-resident T cell",
-      "resident memory"
+      "resident memory",
+      "Tissue-resident memory T"
      ]
     },
     {
@@ -8619,7 +9911,8 @@
       "Tscm",
       "stem cell memory",
       "T memory stem cell",
-      "stem-like memory T cell"
+      "stem-like memory T cell",
+      "Stem cell memory T"
      ]
     },
     {
@@ -8629,7 +9922,8 @@
       "alpha beta",
       "conventional T cell",
       "Tconv",
-      "ab T cell"
+      "ab T cell",
+      "Alpha beta T"
      ]
     },
     {
@@ -8646,7 +9940,8 @@
      "aliases": [
       "Tfr",
       "T follicular regulatory cell",
-      "Tfr cell"
+      "Tfr cell",
+      "Follicular regulatory T"
      ]
     },
     {
@@ -8656,7 +9951,8 @@
       "iNKT",
       "iNKT cell",
       "type I NKT cell",
-      "type I NKT"
+      "type I NKT",
+      "Invariant NKT"
      ]
     },
     {
@@ -8676,7 +9972,8 @@
       "double negative",
       "DN T cell",
       "double-negative thymocyte",
-      "DN thymocyte"
+      "DN thymocyte",
+      "Double-negative T"
      ]
     },
     {
@@ -8719,14 +10016,16 @@
      "tier": "low",
      "aliases": [
       "anergic",
-      "anergic T cells"
+      "anergic T cells",
+      "Anergic T"
      ]
     },
     {
      "answer": "Senescent T cell",
      "tier": "low",
      "aliases": [
-      "senescent"
+      "senescent",
+      "Senescent T"
      ]
     },
     {
@@ -8741,7 +10040,8 @@
      "answer": "Activated T cell",
      "tier": "low",
      "aliases": [
-      "activated"
+      "activated",
+      "Activated T"
      ]
     },
     {
@@ -8750,7 +10050,8 @@
      "aliases": [
       "Vgamma9Vdelta2",
       "Vg9Vd2",
-      "Vd2"
+      "Vd2",
+      "Vdelta2 T"
      ]
     },
     {
@@ -8764,14 +10065,16 @@
      "answer": "Alloreactive T cell",
      "tier": "low",
      "aliases": [
-      "alloreactive"
+      "alloreactive",
+      "Alloreactive T"
      ]
     },
     {
      "answer": "Vdelta1 T cell",
      "tier": "low",
      "aliases": [
-      "Vd1"
+      "Vd1",
+      "Vdelta1 T"
      ]
     },
     {
@@ -8786,30 +10089,35 @@
      "answer": "Memory precursor effector cell",
      "tier": "low",
      "aliases": [
-      "MPEC"
+      "MPEC",
+      "Memory precursor effector"
      ]
     },
     {
      "answer": "CD1-restricted T cell",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "CD1-restricted T"
+     ]
     },
     {
      "answer": "GEM T cell",
      "tier": "low",
      "aliases": [
-      "germline-encoded mycolyl-reactive T cell"
+      "germline-encoded mycolyl-reactive T cell",
+      "GEM T"
      ]
     },
     {
      "answer": "Th3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Th3 cell"
      ]
     },
     {
      "answer": "TEMRA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "terminally differentiated effector memory",
       "Temra cell"
@@ -8817,24 +10125,26 @@
     },
     {
      "answer": "Precursor exhausted T cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tpex",
       "progenitor exhausted T cell",
-      "stem-like exhausted T cell"
+      "stem-like exhausted T cell",
+      "Precursor exhausted T"
      ]
     },
     {
      "answer": "Peripheral helper T cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tph",
-      "T peripheral helper cell"
+      "T peripheral helper cell",
+      "Peripheral helper T"
      ]
     },
     {
      "answer": "Single-positive thymocyte",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "single positive",
       "SP thymocyte"
@@ -8842,54 +10152,92 @@
     },
     {
      "answer": "Recent thymic emigrant",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RTE"
      ]
     },
     {
      "answer": "Autoreactive T cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "self-reactive T cell"
+      "self-reactive T cell",
+      "Autoreactive T"
      ]
     },
     {
      "answer": "Tc17",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Virtual memory T cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tvm",
-      "virtual memory"
+      "virtual memory",
+      "Virtual memory T"
      ]
     },
     {
      "answer": "Type II NKT cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "type II NKT"
      ]
     },
     {
      "answer": "Short-lived effector cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "SLEC"
+      "SLEC",
+      "Short-lived effector"
      ]
     },
     {
      "answer": "Bystander T cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "bystander"
+      "bystander",
+      "Bystander T"
      ]
     },
     {
      "answer": "Tc9",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Virus-specific T cell",
+     "tier": "low",
+     "aliases": [
+      "viral-specific T cell",
+      "antiviral T cell",
+      "Virus-specific T"
+     ]
+    },
+    {
+     "answer": "Tumor-specific T cell",
+     "tier": "low",
+     "aliases": [
+      "tumor-reactive T cell",
+      "Tumor-specific T"
+     ]
+    },
+    {
+     "answer": "TCR-engineered T cell",
+     "tier": "low",
+     "aliases": [
+      "TCR-T",
+      "TCR-T cell",
+      "TCR-engineered T"
+     ]
+    },
+    {
+     "answer": "Unconventional T cell",
+     "tier": "low",
+     "aliases": [
+      "innate-like T cell",
+      "Unconventional T"
+     ]
     }
    ],
    "reject": [
@@ -8899,7 +10247,7 @@
   },
   {
    "id": "immunology-16",
-   "text": "Name a part of an antibody, or a class or subclass of human antibody",
+   "text": "Name a part or class of antibody",
    "difficulty": "medium",
    "family": "antibody-anatomy",
    "note": "The enzyme papain cuts IgG into two Fab arms and one Fc stem; Fc got its name because it crystallized easily.",
@@ -8913,7 +10261,8 @@
      "tier": "well",
      "aliases": [
       "immunoglobulin G",
-      "gamma globulin"
+      "gamma globulin",
+      "IgG antibody"
      ]
     },
     {
@@ -8924,7 +10273,8 @@
       "Fab fragment",
       "antigen-binding fragment",
       "arm",
-      "Fab arm"
+      "Fab arm",
+      "fragment antigen binding"
      ]
     },
     {
@@ -8936,25 +10286,29 @@
       "Fc domain",
       "stem",
       "Fc fragment",
-      "tail"
+      "tail",
+      "crystallizable fragment",
+      "tail region"
      ]
     },
     {
      "answer": "Heavy chain",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "heavy chains",
       "H chain",
-      "HC"
+      "HC",
+      "heavy"
      ]
     },
     {
      "answer": "Light chain",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "light chains",
       "L chain",
-      "LC"
+      "LC",
+      "light"
      ]
     },
     {
@@ -9021,7 +10375,9 @@
       "hypervariable region",
       "hypervariable loop",
       "CDR loop",
-      "CDRs"
+      "CDRs",
+      "hypervariable regions",
+      "hypervariable"
      ]
     },
     {
@@ -9030,7 +10386,9 @@
      "aliases": [
       "paratope",
       "binding site",
-      "antigen-combining site"
+      "antigen-combining site",
+      "antigen binding region",
+      "epitope binding site"
      ]
     },
     {
@@ -9293,21 +10651,21 @@
     },
     {
      "answer": "Idiotope",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "idiotype"
      ]
     },
     {
      "answer": "Allotype",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "allotope"
      ]
     },
     {
      "answer": "Fd",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Fd fragment",
       "Fd region"
@@ -9315,14 +10673,14 @@
     },
     {
      "answer": "Tailpiece",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "secretory tailpiece"
      ]
     },
     {
      "answer": "Elbow region",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "elbow",
       "elbow angle",
@@ -9331,7 +10689,7 @@
     },
     {
      "answer": "Transmembrane domain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "transmembrane region",
       "membrane exon"
@@ -9339,33 +10697,202 @@
     },
     {
      "answer": "Intrachain disulfide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "intrachain disulfide bond"
      ]
     },
     {
      "answer": "Vernier zone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "N-terminus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "amino terminus"
+     ]
+    },
+    {
+     "answer": "scFv",
+     "tier": "low",
+     "aliases": [
+      "single-chain variable fragment",
+      "single chain Fv"
+     ]
+    },
+    {
+     "answer": "Nanobody",
+     "tier": "off",
+     "aliases": [
+      "VHH",
+      "single-domain antibody",
+      "sdAb",
+      "nanobodies",
+      "llama antibody",
+      "camelid antibody"
+     ]
+    },
+    {
+     "answer": "Monoclonal antibody",
+     "tier": "mid",
+     "aliases": [
+      "monoclonal",
+      "mAb",
+      "monoclonal antibodies",
+      "mAbs"
+     ]
+    },
+    {
+     "answer": "Polyclonal antibody",
+     "tier": "mid",
+     "aliases": [
+      "polyclonal",
+      "polyclonal antibodies",
+      "pAb"
+     ]
+    },
+    {
+     "answer": "IgY",
+     "tier": "low",
+     "aliases": [
+      "chicken IgY"
+     ]
+    },
+    {
+     "answer": "IgW",
+     "tier": "low"
+    },
+    {
+     "answer": "IgNAR",
+     "tier": "low",
+     "aliases": [
+      "shark antibody",
+      "new antigen receptor"
+     ]
+    },
+    {
+     "answer": "Bispecific antibody",
+     "tier": "low",
+     "aliases": [
+      "bispecific",
+      "bsAb",
+      "BiTE"
+     ]
+    },
+    {
+     "answer": "Diabody",
+     "tier": "low"
+    },
+    {
+     "answer": "Minibody",
+     "tier": "low"
+    },
+    {
+     "answer": "Secondary antibody",
+     "tier": "mid",
+     "aliases": [
+      "secondary",
+      "secondary antibodies"
+     ]
+    },
+    {
+     "answer": "Primary antibody",
+     "tier": "mid",
+     "aliases": [
+      "primary",
+      "primary antibodies"
+     ]
+    },
+    {
+     "answer": "Heavy-chain-only antibody",
+     "tier": "low",
+     "aliases": [
+      "HCAb"
+     ]
+    },
+    {
+     "answer": "IgG2a",
+     "tier": "low"
+    },
+    {
+     "answer": "IgG2b",
+     "tier": "low"
+    },
+    {
+     "answer": "IgG2c",
+     "tier": "low"
+    },
+    {
+     "answer": "IgT",
+     "tier": "low",
+     "aliases": [
+      "IgZ"
+     ]
+    },
+    {
+     "answer": "IgX",
+     "tier": "low"
+    },
+    {
+     "answer": "Humanized antibody",
+     "tier": "low",
+     "aliases": [
+      "humanized"
+     ]
+    },
+    {
+     "answer": "Human antibody",
+     "tier": "low",
+     "aliases": [
+      "fully human antibody"
+     ]
+    },
+    {
+     "answer": "Chimeric antibody",
+     "tier": "low",
+     "aliases": [
+      "chimeric"
+     ]
+    },
+    {
+     "answer": "Neutralizing antibody",
+     "tier": "low",
+     "aliases": [
+      "neutralizing",
+      "nAb"
+     ]
+    },
+    {
+     "answer": "Autoantibody",
+     "tier": "low",
+     "aliases": [
+      "autoantibodies"
+     ]
+    },
+    {
+     "answer": "Antibody-drug conjugate",
+     "tier": "low",
+     "aliases": [
+      "ADC"
+     ]
+    },
+    {
+     "answer": "Antibody fragment",
+     "tier": "low",
+     "aliases": [
+      "fragment"
      ]
     }
    ],
    "reject": [
-    "IgY",
-    "IgW",
     "epitope",
     "IgB"
    ]
   },
   {
    "id": "immunology-17",
-   "text": "Name a lab method or medical test that relies on antibodies",
+   "text": "Name a lab technique or test that uses antibodies",
    "difficulty": "medium",
    "family": "antibody-methods",
    "note": "Rosalyn Yalow won a 1977 Nobel Prize for radioimmunoassay, first built with Solomon Berson to measure insulin in blood.",
@@ -9393,7 +10920,8 @@
       "enzyme-linked immunosorbent assay",
       "sandwich ELISA",
       "EIA",
-      "enzyme immunoassay"
+      "enzyme immunoassay",
+      "ELISA assay"
      ]
     },
     {
@@ -9414,7 +10942,8 @@
       "antibody staining",
       "ICC",
       "immunocytochemistry",
-      "fluorescence microscopy"
+      "immunolabeling",
+      "IF staining"
      ]
     },
     {
@@ -9430,7 +10959,9 @@
      "answer": "Immunohistochemistry",
      "tier": "high",
      "aliases": [
-      "IHC"
+      "IHC",
+      "IHC staining",
+      "tissue staining"
      ]
     },
     {
@@ -9445,10 +10976,11 @@
     },
     {
      "answer": "Pregnancy test",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "home pregnancy test",
-      "hCG test"
+      "hCG test",
+      "Pregnancy"
      ]
     },
     {
@@ -9463,7 +10995,9 @@
       "at-home COVID test",
       "COVID antigen test",
       "antigen test",
-      "rapid test"
+      "rapid test",
+      "dipstick",
+      "Rapid antigen"
      ]
     },
     {
@@ -9530,7 +11064,9 @@
       "magnetic-activated cell sorting",
       "magnetic bead separation",
       "Dynabeads",
-      "immunomagnetic separation"
+      "immunomagnetic separation",
+      "magnetic bead sorting",
+      "magnetic sorting"
      ]
     },
     {
@@ -9540,7 +11076,10 @@
       "immunoaffinity chromatography",
       "immunoaffinity purification",
       "affinity purification",
-      "antibody column"
+      "antibody column",
+      "protein A purification",
+      "Protein G purification",
+      "immunoaffinity"
      ]
     },
     {
@@ -9584,7 +11123,8 @@
      "tier": "mid",
      "aliases": [
       "PLA",
-      "Duolink"
+      "Duolink",
+      "Proximity ligation"
      ]
     },
     {
@@ -9660,7 +11200,8 @@
       "antiglobulin test",
       "direct antiglobulin test",
       "DAT",
-      "indirect Coombs test"
+      "indirect Coombs test",
+      "Coombs"
      ]
     },
     {
@@ -9691,7 +11232,8 @@
       "virus neutralization",
       "PRNT",
       "plaque reduction neutralization test",
-      "pseudovirus neutralization assay"
+      "pseudovirus neutralization assay",
+      "Neutralization"
      ]
     },
     {
@@ -9770,7 +11312,8 @@
      "answer": "ADCC assay",
      "tier": "low",
      "aliases": [
-      "antibody-dependent cellular cytotoxicity assay"
+      "antibody-dependent cellular cytotoxicity assay",
+      "ADCC"
      ]
     },
     {
@@ -9800,7 +11343,8 @@
      "answer": "Strep test",
      "tier": "low",
      "aliases": [
-      "rapid strep test"
+      "rapid strep test",
+      "Strep"
      ]
     },
     {
@@ -9811,7 +11355,8 @@
       "ImmunoCAP",
       "IgE test",
       "specific IgE test",
-      "radioallergosorbent test"
+      "radioallergosorbent test",
+      "Allergy blood"
      ]
     },
     {
@@ -9859,7 +11404,9 @@
      "answer": "IP-MS",
      "tier": "low",
      "aliases": [
-      "immunoprecipitation mass spectrometry"
+      "immunoprecipitation mass spectrometry",
+      "immunoprecipitation mass spec",
+      "IP mass spec"
      ]
     },
     {
@@ -9870,7 +11417,8 @@
      "answer": "Complement-dependent cytotoxicity assay",
      "tier": "low",
      "aliases": [
-      "CDC assay"
+      "CDC assay",
+      "Complement-dependent cytotoxicity"
      ]
     },
     {
@@ -9889,18 +11437,19 @@
     },
     {
      "answer": "VDRL test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RPR",
       "RPR test",
       "syphilis test",
       "treponemal test",
-      "FTA-ABS"
+      "FTA-ABS",
+      "VDRL"
      ]
     },
     {
      "answer": "Monospot test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "monospot",
       "heterophile test",
@@ -9909,11 +11458,14 @@
     },
     {
      "answer": "Widal test",
-     "tier": "off"
+     "tier": "low",
+     "aliases": [
+      "Widal"
+     ]
     },
     {
      "answer": "Complement fixation test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "complement fixation",
       "Wassermann test"
@@ -9921,18 +11473,18 @@
     },
     {
      "answer": "Quellung reaction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Quellung"
      ]
     },
     {
      "answer": "Nephelometry",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PhIP-Seq",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phage immunoprecipitation sequencing",
       "VirScan"
@@ -9940,32 +11492,86 @@
     },
     {
      "answer": "Immuno-PET",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "immunoscintigraphy"
      ]
     },
     {
      "answer": "Fluorescence polarization immunoassay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FPIA"
      ]
     },
     {
      "answer": "Far-western blot",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "far-western"
      ]
     },
     {
      "answer": "Hi-ChIP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ChIA-PET",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Immunoassay",
+     "tier": "mid",
+     "aliases": [
+      "immunoassays"
+     ]
+    },
+    {
+     "answer": "Immunodepletion",
+     "tier": "low",
+     "aliases": [
+      "immunoaffinity depletion",
+      "immunomagnetic depletion"
+     ]
+    },
+    {
+     "answer": "Fluorescence microscopy",
+     "tier": "mid",
+     "aliases": [
+      "fluorescent microscopy"
+     ]
+    },
+    {
+     "answer": "Confocal microscopy",
+     "tier": "low",
+     "aliases": [
+      "confocal"
+     ]
+    },
+    {
+     "answer": "Super-resolution microscopy",
+     "tier": "low",
+     "aliases": [
+      "super-resolution",
+      "STORM",
+      "STED"
+     ]
+    },
+    {
+     "answer": "Surface plasmon resonance",
+     "tier": "low",
+     "aliases": [
+      "SPR",
+      "Biacore"
+     ]
+    },
+    {
+     "answer": "Biolayer interferometry",
+     "tier": "low",
+     "aliases": [
+      "BLI",
+      "Octet"
+     ]
     }
    ],
    "reject": [
@@ -9977,7 +11583,7 @@
   },
   {
    "id": "immunology-18",
-   "text": "Name a substance that mast cells store or release, such as a granule chemical, enzyme, lipid or cytokine",
+   "text": "Name something that mast cells release",
    "difficulty": "medium",
    "family": "mast-cell-mediators",
    "note": "Paul Ehrlich named mast cells from German 'Mast', meaning fattening, because he thought they fed the tissue around them.",
@@ -10008,12 +11614,14 @@
       "LTD4",
       "LTE4",
       "cysteinyl leukotrienes",
-      "slow-reacting substance of anaphylaxis"
+      "slow-reacting substance of anaphylaxis",
+      "SRS-A",
+      "slow reacting substance"
      ]
     },
     {
      "answer": "Heparin",
-     "tier": "high"
+     "tier": "off"
     },
     {
      "answer": "Prostaglandin D2",
@@ -10081,7 +11689,10 @@
      "aliases": [
       "proteases",
       "serine protease",
-      "serine proteases"
+      "serine proteases",
+      "peptidases",
+      "peptidase",
+      "tryptases"
      ]
     },
     {
@@ -10240,7 +11851,8 @@
      "aliases": [
       "basic fibroblast growth factor",
       "bFGF",
-      "fibroblast growth factor"
+      "fibroblast growth factor",
+      "FGF"
      ]
     },
     {
@@ -10261,7 +11873,8 @@
      "answer": "CCL3",
      "tier": "low",
      "aliases": [
-      "MIP-1 alpha"
+      "MIP-1 alpha",
+      "MIP-1a"
      ]
     },
     {
@@ -10306,7 +11919,9 @@
      "aliases": [
       "ROS",
       "hydrogen peroxide",
-      "superoxide"
+      "superoxide",
+      "H2O2",
+      "free radicals"
      ]
     },
     {
@@ -10370,26 +11985,26 @@
     },
     {
      "answer": "Dopamine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Renin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Granzyme B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "granzyme"
      ]
     },
     {
      "answer": "Cathepsin D",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Matrix metalloproteinase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MMP9",
       "MMP",
@@ -10398,35 +12013,35 @@
     },
     {
      "answer": "Substance P",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "neuropeptide"
      ]
     },
     {
      "answer": "PDGF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "platelet-derived growth factor"
      ]
     },
     {
      "answer": "Arylsulfatase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "arylsulfatase A"
      ]
     },
     {
      "answer": "Beta-glucuronidase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "glucuronidase"
      ]
     },
     {
      "answer": "DNA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "extracellular traps",
       "mast cell extracellular traps"
@@ -10434,7 +12049,7 @@
     },
     {
      "answer": "Polyamines",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spermine",
       "spermidine"
@@ -10442,17 +12057,63 @@
     },
     {
      "answer": "Polyphosphate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TSLP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tissue plasminogen activator",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tPA"
+     ]
+    },
+    {
+     "answer": "Granule contents",
+     "tier": "mid",
+     "aliases": [
+      "granules",
+      "granule",
+      "secretory granules",
+      "preformed mediators"
+     ]
+    },
+    {
+     "answer": "Enzymes",
+     "tier": "mid",
+     "aliases": [
+      "enzyme",
+      "granule enzymes"
+     ]
+    },
+    {
+     "answer": "Inflammatory mediators",
+     "tier": "mid",
+     "aliases": [
+      "mediators",
+      "inflammatory mediator",
+      "chemical mediators",
+      "mast cell mediators"
+     ]
+    },
+    {
+     "answer": "Eicosanoids",
+     "tier": "low",
+     "aliases": [
+      "lipid mediators",
+      "lipid mediator",
+      "arachidonic acid metabolites"
+     ]
+    },
+    {
+     "answer": "Eosinophil chemotactic factor",
+     "tier": "low",
+     "aliases": [
+      "ECF-A",
+      "ECF",
+      "eosinophil chemotactic factor of anaphylaxis"
      ]
     }
    ],
@@ -10807,7 +12468,7 @@
   },
   {
    "id": "immunology-20",
-   "text": "Name a drug, not a protein, that calms the immune system in inflammatory disease or transplants (approved by the end of 2025)",
+   "text": "Name a drug that calms down the immune system",
    "difficulty": "medium",
    "family": "immunosuppressants",
    "note": "Cyclosporine was found in fungi from soil samples that Sandoz employees collected in Norway and Wisconsin.",
@@ -10815,7 +12476,8 @@
     "Wikipedia, Immunosuppressive drug, https://en.wikipedia.org/wiki/Immunosuppressive_drug",
     "Wikipedia, Ciclosporin, https://en.wikipedia.org/wiki/Ciclosporin",
     "Wikipedia, Peficitinib, https://en.wikipedia.org/wiki/Peficitinib",
-    "General knowledge: transplant, rheumatology, dermatology and multiple sclerosis drugs, taught in pharmacology courses"
+    "General knowledge: transplant, rheumatology, dermatology and multiple sclerosis drugs, taught in pharmacology courses",
+    "https://www.ajmc.com/view/fda-approves-icotrokinra-first-oral-il-23-inhibitor-for-plaque-psoriasis"
    ],
    "answers": [
     {
@@ -10849,7 +12511,9 @@
       "corticosteroid",
       "corticosteroids",
       "glucocorticoid",
-      "glucocorticoids"
+      "glucocorticoids",
+      "Deltasone",
+      "Rayos"
      ]
     },
     {
@@ -10889,7 +12553,11 @@
      "answer": "Hydrocortisone",
      "tier": "high",
      "aliases": [
-      "cortisol"
+      "cortisol",
+      "Cortef",
+      "steroid cream",
+      "topical steroid",
+      "hydrocortisone cream"
      ]
     },
     {
@@ -10912,7 +12580,10 @@
     },
     {
      "answer": "Prednisolone",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Orapred"
+     ]
     },
     {
      "answer": "Methylprednisolone",
@@ -10942,7 +12613,8 @@
      "tier": "mid",
      "aliases": [
       "Jakafi",
-      "Opzelura"
+      "Opzelura",
+      "Jakavi"
      ]
     },
     {
@@ -11007,7 +12679,10 @@
     },
     {
      "answer": "Betamethasone",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Celestone"
+     ]
     },
     {
      "answer": "Leflunomide",
@@ -11164,10 +12839,12 @@
      ]
     },
     {
-     "answer": "Fluticasone",
-     "tier": "low",
+     "answer": "Flonase",
+     "tier": "off",
      "aliases": [
-      "Flonase"
+      "Fluticasone",
+      "Flovent",
+      "fluticasone propionate"
      ]
     },
     {
@@ -11310,57 +12987,57 @@
     },
     {
      "answer": "Mizoribine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Gusperimus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "deoxyspergualin"
      ]
     },
     {
      "answer": "Peficitinib",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Smyraf"
      ]
     },
     {
      "answer": "Iguratimod",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Difamilast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Moizerto"
      ]
     },
     {
      "answer": "Remibrutinib",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Rhapsido"
      ]
     },
     {
      "answer": "Penicillamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "D-penicillamine"
      ]
     },
     {
      "answer": "Chlorambucil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Leukeran"
      ]
     },
     {
      "answer": "Methoxsalen",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "psoralen",
       "PUVA",
@@ -11369,32 +13046,526 @@
     },
     {
      "answer": "Fostamatinib",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tavalisse"
      ]
     },
     {
      "answer": "Beclomethasone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "QVAR"
      ]
     },
     {
      "answer": "Vamorolone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Agamree"
      ]
+    },
+    {
+     "answer": "Adalimumab",
+     "tier": "high",
+     "aliases": [
+      "Humira"
+     ]
+    },
+    {
+     "answer": "Infliximab",
+     "tier": "high",
+     "aliases": [
+      "Remicade",
+      "Inflectra"
+     ]
+    },
+    {
+     "answer": "Etanercept",
+     "tier": "high",
+     "aliases": [
+      "Enbrel"
+     ]
+    },
+    {
+     "answer": "Rituximab",
+     "tier": "mid",
+     "aliases": [
+      "Rituxan",
+      "MabThera"
+     ]
+    },
+    {
+     "answer": "Tocilizumab",
+     "tier": "mid",
+     "aliases": [
+      "Actemra"
+     ]
+    },
+    {
+     "answer": "Ustekinumab",
+     "tier": "mid",
+     "aliases": [
+      "Stelara"
+     ]
+    },
+    {
+     "answer": "Secukinumab",
+     "tier": "mid",
+     "aliases": [
+      "Cosentyx"
+     ]
+    },
+    {
+     "answer": "Abatacept",
+     "tier": "mid",
+     "aliases": [
+      "Orencia"
+     ]
+    },
+    {
+     "answer": "Anakinra",
+     "tier": "mid",
+     "aliases": [
+      "Kineret"
+     ]
+    },
+    {
+     "answer": "Natalizumab",
+     "tier": "mid",
+     "aliases": [
+      "Tysabri"
+     ]
+    },
+    {
+     "answer": "Ocrelizumab",
+     "tier": "mid",
+     "aliases": [
+      "Ocrevus"
+     ]
+    },
+    {
+     "answer": "Dupilumab",
+     "tier": "mid",
+     "aliases": [
+      "Dupixent"
+     ]
+    },
+    {
+     "answer": "Omalizumab",
+     "tier": "mid",
+     "aliases": [
+      "Xolair"
+     ]
+    },
+    {
+     "answer": "Vedolizumab",
+     "tier": "mid",
+     "aliases": [
+      "Entyvio"
+     ]
+    },
+    {
+     "answer": "Eculizumab",
+     "tier": "low",
+     "aliases": [
+      "Soliris"
+     ]
+    },
+    {
+     "answer": "Belimumab",
+     "tier": "low",
+     "aliases": [
+      "Benlysta"
+     ]
+    },
+    {
+     "answer": "Alemtuzumab",
+     "tier": "low",
+     "aliases": [
+      "Campath",
+      "Lemtrada"
+     ]
+    },
+    {
+     "answer": "Belatacept",
+     "tier": "low",
+     "aliases": [
+      "Nulojix"
+     ]
+    },
+    {
+     "answer": "Basiliximab",
+     "tier": "low",
+     "aliases": [
+      "Simulect"
+     ]
+    },
+    {
+     "answer": "Antithymocyte globulin",
+     "tier": "low",
+     "aliases": [
+      "ATG",
+      "thymoglobulin"
+     ]
+    },
+    {
+     "answer": "Intravenous immunoglobulin",
+     "tier": "low",
+     "aliases": [
+      "IVIG",
+      "IgIV"
+     ]
+    },
+    {
+     "answer": "Certolizumab",
+     "tier": "low",
+     "aliases": [
+      "Cimzia"
+     ]
+    },
+    {
+     "answer": "Golimumab",
+     "tier": "low",
+     "aliases": [
+      "Simponi"
+     ]
+    },
+    {
+     "answer": "Sarilumab",
+     "tier": "low",
+     "aliases": [
+      "Kevzara"
+     ]
+    },
+    {
+     "answer": "Risankizumab",
+     "tier": "low",
+     "aliases": [
+      "Skyrizi"
+     ]
+    },
+    {
+     "answer": "Guselkumab",
+     "tier": "low",
+     "aliases": [
+      "Tremfya"
+     ]
+    },
+    {
+     "answer": "Ixekizumab",
+     "tier": "low",
+     "aliases": [
+      "Taltz"
+     ]
+    },
+    {
+     "answer": "Anifrolumab",
+     "tier": "low",
+     "aliases": [
+      "Saphnelo"
+     ]
+    },
+    {
+     "answer": "Glatiramer acetate",
+     "tier": "low",
+     "aliases": [
+      "glatiramer",
+      "Copaxone"
+     ]
+    },
+    {
+     "answer": "Tildrakizumab",
+     "tier": "low",
+     "aliases": [
+      "Ilumya"
+     ]
+    },
+    {
+     "answer": "Brodalumab",
+     "tier": "low",
+     "aliases": [
+      "Siliq"
+     ]
+    },
+    {
+     "answer": "Bimekizumab",
+     "tier": "low",
+     "aliases": [
+      "Bimzelx"
+     ]
+    },
+    {
+     "answer": "Mirikizumab",
+     "tier": "low",
+     "aliases": [
+      "Omvoh"
+     ]
+    },
+    {
+     "answer": "Ofatumumab",
+     "tier": "low",
+     "aliases": [
+      "Kesimpta",
+      "Arzerra"
+     ]
+    },
+    {
+     "answer": "Daclizumab",
+     "tier": "low",
+     "aliases": [
+      "Zinbryta"
+     ]
+    },
+    {
+     "answer": "Canakinumab",
+     "tier": "low",
+     "aliases": [
+      "Ilaris"
+     ]
+    },
+    {
+     "answer": "Rilonacept",
+     "tier": "low",
+     "aliases": [
+      "Arcalyst"
+     ]
+    },
+    {
+     "answer": "Emapalumab",
+     "tier": "low",
+     "aliases": [
+      "Gamifant"
+     ]
+    },
+    {
+     "answer": "Teplizumab",
+     "tier": "low",
+     "aliases": [
+      "Tzield"
+     ]
+    },
+    {
+     "answer": "Diphenhydramine",
+     "tier": "mid",
+     "aliases": [
+      "Benadryl"
+     ]
+    },
+    {
+     "answer": "Cetirizine",
+     "tier": "low",
+     "aliases": [
+      "Zyrtec"
+     ]
+    },
+    {
+     "answer": "Loratadine",
+     "tier": "low",
+     "aliases": [
+      "Claritin"
+     ]
+    },
+    {
+     "answer": "Fexofenadine",
+     "tier": "low",
+     "aliases": [
+      "Allegra"
+     ]
+    },
+    {
+     "answer": "Antihistamine",
+     "tier": "mid",
+     "aliases": [
+      "antihistamines",
+      "allergy pill",
+      "allergy medicine",
+      "allergy meds"
+     ]
+    },
+    {
+     "answer": "Icotrokinra",
+     "tier": "low",
+     "aliases": [
+      "Icotyde"
+     ]
+    },
+    {
+     "answer": "Mepolizumab",
+     "tier": "low",
+     "aliases": [
+      "Nucala"
+     ]
+    },
+    {
+     "answer": "Benralizumab",
+     "tier": "low",
+     "aliases": [
+      "Fasenra"
+     ]
+    },
+    {
+     "answer": "Reslizumab",
+     "tier": "low",
+     "aliases": [
+      "Cinqair"
+     ]
+    },
+    {
+     "answer": "Tezepelumab",
+     "tier": "low",
+     "aliases": [
+      "Tezspire"
+     ]
+    },
+    {
+     "answer": "Tralokinumab",
+     "tier": "low",
+     "aliases": [
+      "Adbry"
+     ]
+    },
+    {
+     "answer": "Lebrikizumab",
+     "tier": "low",
+     "aliases": [
+      "Ebglyss"
+     ]
+    },
+    {
+     "answer": "Nemolizumab",
+     "tier": "low",
+     "aliases": [
+      "Nemluvio"
+     ]
+    },
+    {
+     "answer": "Spesolimab",
+     "tier": "low",
+     "aliases": [
+      "Spevigo"
+     ]
+    },
+    {
+     "answer": "Satralizumab",
+     "tier": "low",
+     "aliases": [
+      "Enspryng"
+     ]
+    },
+    {
+     "answer": "Inebilizumab",
+     "tier": "low",
+     "aliases": [
+      "Uplizna"
+     ]
+    },
+    {
+     "answer": "Obinutuzumab",
+     "tier": "low",
+     "aliases": [
+      "Gazyva"
+     ]
+    },
+    {
+     "answer": "Ublituximab",
+     "tier": "low",
+     "aliases": [
+      "Briumvi"
+     ]
+    },
+    {
+     "answer": "Efgartigimod",
+     "tier": "low",
+     "aliases": [
+      "Vyvgart"
+     ]
+    },
+    {
+     "answer": "Ravulizumab",
+     "tier": "low",
+     "aliases": [
+      "Ultomiris"
+     ]
+    },
+    {
+     "answer": "Efalizumab",
+     "tier": "low",
+     "aliases": [
+      "Raptiva"
+     ]
+    },
+    {
+     "answer": "Alefacept",
+     "tier": "low",
+     "aliases": [
+      "Amevive"
+     ]
+    },
+    {
+     "answer": "Muromonab-CD3",
+     "tier": "low",
+     "aliases": [
+      "OKT3",
+      "muromonab"
+     ]
+    },
+    {
+     "answer": "Siltuximab",
+     "tier": "low",
+     "aliases": [
+      "Sylvant"
+     ]
+    },
+    {
+     "answer": "Pegcetacoplan",
+     "tier": "low",
+     "aliases": [
+      "Empaveli"
+     ]
+    },
+    {
+     "answer": "Axatilimab",
+     "tier": "low",
+     "aliases": [
+      "Niktimvo"
+     ]
+    },
+    {
+     "answer": "Budesonide/formoterol",
+     "tier": "low",
+     "aliases": [
+      "Symbicort"
+     ]
+    },
+    {
+     "answer": "Ibuprofen",
+     "tier": "mid",
+     "aliases": [
+      "Advil",
+      "Motrin"
+     ]
+    },
+    {
+     "answer": "Aspirin",
+     "tier": "mid"
+    },
+    {
+     "answer": "NSAIDs",
+     "tier": "mid",
+     "aliases": [
+      "NSAID",
+      "anti-inflammatory",
+      "anti-inflammatories"
+     ]
+    },
+    {
+     "answer": "Naproxen",
+     "tier": "low",
+     "aliases": [
+      "Aleve"
+     ]
     }
-   ],
-   "reject": [
-    "adalimumab",
-    "etanercept",
-    "infliximab",
-    "rituximab",
-    "basiliximab"
    ]
   },
   {

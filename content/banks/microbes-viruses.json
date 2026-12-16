@@ -3,7 +3,7 @@
  "prompts": [
   {
    "id": "microbes-viruses-01",
-   "text": "Name a disease, virus or virus group whose name ends in \"pox\" (a word like \"virus\" may follow)",
+   "text": "Name a word that ends in \"pox\"",
    "difficulty": "easy",
    "family": "pox-names",
    "note": "Chickenpox is the impostor: its virus, varicella-zoster, is a herpesvirus and not a poxvirus at all.",
@@ -47,14 +47,12 @@
      "answer": "Fowlpox",
      "tier": "mid",
      "aliases": [
-      "chicken fowlpox",
-      "Fowlpox virus",
-      "chicken fowlpox virus"
+      "Fowlpox virus"
      ]
     },
     {
      "answer": "Horsepox",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "Horsepox virus"
      ]
@@ -173,19 +171,12 @@
      "aliases": [
       "French pox",
       "Spanish pox",
-      "the pox",
-      "Great pox virus",
-      "French pox virus",
-      "Spanish pox virus",
-      "the pox virus"
+      "the pox"
      ]
     },
     {
      "answer": "Rickettsialpox",
-     "tier": "low",
-     "aliases": [
-      "Rickettsialpox virus"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Orthopox",
@@ -234,7 +225,7 @@
     },
     {
      "answer": "Penguinpox",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "Penguinpox virus"
      ]
@@ -301,13 +292,6 @@
      ]
     },
     {
-     "answer": "Lumpyskinpox",
-     "tier": "low",
-     "aliases": [
-      "Lumpyskinpox virus"
-     ]
-    },
-    {
      "answer": "Leporipox",
      "tier": "low",
      "aliases": [
@@ -323,7 +307,7 @@
     },
     {
      "answer": "Taterapox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gerbilpox",
       "Taterapox virus",
@@ -332,21 +316,21 @@
     },
     {
      "answer": "Pseudocowpox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pseudocowpox virus"
      ]
     },
     {
      "answer": "Flamingopox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Flamingopox virus"
      ]
     },
     {
      "answer": "Kangaroopox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "western kangaroopox",
       "eastern kangaroopox",
@@ -357,21 +341,21 @@
     },
     {
      "answer": "Capripox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Capripox virus"
      ]
     },
     {
      "answer": "Yatapox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Yatapox virus"
      ]
     },
     {
      "answer": "Sea otterpox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "otterpox",
       "Sea otterpox virus",
@@ -380,14 +364,14 @@
     },
     {
      "answer": "Milkpox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Milkpox virus"
      ]
     },
     {
      "answer": "Salmon gillpox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "salmonpox",
       "salmon gill poxvirus",
@@ -396,23 +380,80 @@
     },
     {
      "answer": "Finchpox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Finchpox virus"
      ]
     },
     {
      "answer": "Starlingpox",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Starlingpox virus"
      ]
+    },
+    {
+     "answer": "Parrotpox",
+     "tier": "low",
+     "aliases": [
+      "psittacinepox",
+      "parrotpox virus",
+      "psittacinepox virus"
+     ]
+    },
+    {
+     "answer": "Falconpox",
+     "tier": "low",
+     "aliases": [
+      "falconpox virus"
+     ]
+    },
+    {
+     "answer": "Mynahpox",
+     "tier": "low",
+     "aliases": [
+      "mynahpox virus"
+     ]
+    },
+    {
+     "answer": "Juncopox",
+     "tier": "low",
+     "aliases": [
+      "juncopox virus"
+     ]
+    },
+    {
+     "answer": "Crowpox",
+     "tier": "low",
+     "aliases": [
+      "crowpox virus"
+     ]
+    },
+    {
+     "answer": "Catpox",
+     "tier": "low"
+    },
+    {
+     "answer": "Dolphinpox",
+     "tier": "low",
+     "aliases": [
+      "cetaceanpox",
+      "whalepox"
+     ]
+    },
+    {
+     "answer": "Ostrichpox",
+     "tier": "low"
+    },
+    {
+     "answer": "Whitepox",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "microbes-viruses-02",
-   "text": "Name a structure or part that a bacterial cell can have, on the outside or the inside",
+   "text": "Name a part of a bacterial cell",
    "difficulty": "easy",
    "family": "bacterial-cell",
    "note": "The mesosome, once drawn in every textbook bacterium, turned out to be an artifact of preparing cells for the electron microscope.",
@@ -423,7 +464,11 @@
    "answers": [
     {
      "answer": "Cell wall",
-     "tier": "well"
+     "tier": "well",
+     "aliases": [
+      "wall",
+      "bacterial wall"
+     ]
     },
     {
      "answer": "Flagellum",
@@ -470,7 +515,10 @@
       "type IV pilus",
       "conjugative pilus",
       "conjugation pilus",
-      "type 1 pilus"
+      "type 1 pilus",
+      "hair",
+      "hairs",
+      "pili hairs"
      ]
     },
     {
@@ -575,7 +623,9 @@
      "aliases": [
       "slime",
       "extracellular polysaccharide",
-      "EPS"
+      "EPS",
+      "biofilm matrix",
+      "extracellular polymeric substance"
      ]
     },
     {
@@ -598,7 +648,7 @@
     },
     {
      "answer": "Magnetosome",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "magnetosomes"
      ]
@@ -622,7 +672,8 @@
       "storage granule",
       "glycogen granule",
       "glycogen",
-      "sulfur granule"
+      "sulfur granule",
+      "storage granules"
      ]
     },
     {
@@ -781,14 +832,14 @@
     },
     {
      "answer": "Chromatophore",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chromatophores"
      ]
     },
     {
      "answer": "Polyhydroxybutyrate granule",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PHB granule",
       "PHB",
@@ -798,7 +849,7 @@
     },
     {
      "answer": "Volutin granule",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polyphosphate granule",
       "metachromatic granule",
@@ -808,7 +859,7 @@
     },
     {
      "answer": "Stalk",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "prostheca",
       "prosthecae"
@@ -816,20 +867,22 @@
     },
     {
      "answer": "Holdfast",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chemoreceptor array",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chemosensory array",
       "chemotaxis receptors",
-      "methyl-accepting chemotaxis protein"
+      "methyl-accepting chemotaxis protein",
+      "chemoreceptor",
+      "chemoreceptors"
      ]
     },
     {
      "answer": "Nanowire",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nanowires",
       "bacterial nanowires"
@@ -837,11 +890,11 @@
     },
     {
      "answer": "Exosporium",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Encapsulin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "encapsulin nanocompartment",
       "encapsulins"
@@ -849,18 +902,59 @@
     },
     {
      "answer": "Chlorosome",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chlorosomes"
      ]
     },
     {
      "answer": "Contractile injection system",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "type VI secretion system",
       "T6SS",
       "type 6 secretion system"
+     ]
+    },
+    {
+     "answer": "Outer membrane protein",
+     "tier": "low",
+     "aliases": [
+      "OMP",
+      "OMPs",
+      "outer membrane proteins"
+     ]
+    },
+    {
+     "answer": "Sheath",
+     "tier": "low",
+     "aliases": [
+      "sheaths"
+     ]
+    },
+    {
+     "answer": "Vacuole",
+     "tier": "low",
+     "aliases": [
+      "vacuoles"
+     ]
+    },
+    {
+     "answer": "ATP synthase",
+     "tier": "low"
+    },
+    {
+     "answer": "Adhesin",
+     "tier": "low",
+     "aliases": [
+      "adhesins"
+     ]
+    },
+    {
+     "answer": "RNA",
+     "tier": "low",
+     "aliases": [
+      "mRNA"
      ]
     }
    ],
@@ -874,7 +968,7 @@
   },
   {
    "id": "microbes-viruses-03",
-   "text": "Name a shape or cell arrangement used to describe bacteria under the microscope",
+   "text": "Name a shape that bacteria come in",
    "difficulty": "easy",
    "family": "bacterial-shape",
    "note": "Staphyle is Greek for a bunch of grapes, which is what Staphylococcus clusters look like.",
@@ -913,12 +1007,15 @@
       "pill-shaped",
       "straight rod",
       "capsule-shaped",
-      "sausage"
+      "sausage",
+      "stick",
+      "tube",
+      "tubular"
      ]
     },
     {
      "answer": "Spiral",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "helical",
       "helix",
@@ -927,7 +1024,9 @@
       "spiral-shaped",
       "twisted",
       "coil",
-      "coiled"
+      "coiled",
+      "S-shaped",
+      "wavy"
      ]
     },
     {
@@ -998,7 +1097,10 @@
       "coccobacilli",
       "short rod",
       "oval",
-      "ovoid"
+      "ovoid",
+      "football",
+      "egg-shaped",
+      "lemon-shaped"
      ]
     },
     {
@@ -1077,7 +1179,11 @@
      "aliases": [
       "spindle",
       "spindle-shaped",
-      "tapered"
+      "tapered",
+      "needle",
+      "needle-shaped",
+      "cigar",
+      "cigar-shaped"
      ]
     },
     {
@@ -1133,10 +1239,10 @@
      ]
     },
     {
-     "answer": "Chinese letters",
-     "tier": "off",
+     "answer": "V-shaped",
+     "tier": "low",
      "aliases": [
-      "V-shaped",
+      "Chinese letters",
       "V-forms",
       "cuneiform",
       "snapping"
@@ -1144,7 +1250,7 @@
     },
     {
      "answer": "Lancet-shaped",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lancet",
       "lanceolate",
@@ -1155,17 +1261,19 @@
     },
     {
      "answer": "Kidney bean",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kidney-shaped",
       "bean-shaped",
       "coffee bean",
-      "kidney bean-shaped"
+      "kidney bean-shaped",
+      "bean",
+      "kidney"
      ]
     },
     {
      "answer": "Boxcar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "boxcar-shaped",
       "brick-shaped"
@@ -1173,27 +1281,57 @@
     },
     {
      "answer": "Drumstick",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tennis racket",
       "drumstick-shaped",
-      "racket-shaped"
+      "racket-shaped",
+      "lollipop"
      ]
     },
     {
      "answer": "Ring-shaped",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ring",
       "donut",
       "toroidal"
      ]
+    },
+    {
+     "answer": "Square",
+     "tier": "low",
+     "aliases": [
+      "squares",
+      "cube",
+      "box",
+      "box-shaped"
+     ]
+    },
+    {
+     "answer": "Dumbbell",
+     "tier": "low",
+     "aliases": [
+      "dumbbell-shaped"
+     ]
+    },
+    {
+     "answer": "Pear-shaped",
+     "tier": "low",
+     "aliases": [
+      "pear",
+      "teardrop"
+     ]
+    },
+    {
+     "answer": "Budding",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "microbes-viruses-04",
-   "text": "Name an infectious disease that mosquitoes, ticks, fleas, lice, mites, flies or bugs spread to people",
+   "text": "Name a disease spread by mosquitoes, ticks or other bugs",
    "difficulty": "easy",
    "family": "vector-borne",
    "note": "WHO says vector-borne diseases account for more than 17% of all infectious diseases and over 700,000 deaths a year.",
@@ -1282,7 +1420,7 @@
     },
     {
      "answer": "African sleeping sickness",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "sleeping sickness",
       "African trypanosomiasis",
@@ -1521,7 +1659,8 @@
       "pappataci fever",
       "toscana virus",
       "three-day fever",
-      "pappataci"
+      "pappataci",
+      "Toscana"
      ]
     },
     {
@@ -1546,7 +1685,8 @@
      "aliases": [
       "bartonellosis",
       "oroya fever",
-      "verruga peruana"
+      "verruga peruana",
+      "Carrion's"
      ]
     },
     {
@@ -1577,7 +1717,10 @@
     },
     {
      "answer": "Murray Valley encephalitis",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Murray Valley"
+     ]
     },
     {
      "answer": "California encephalitis",
@@ -1594,22 +1737,24 @@
     },
     {
      "answer": "Kyasanur Forest disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KFD",
-      "monkey fever"
+      "monkey fever",
+      "Kyasanur",
+      "Kyasanur Forest"
      ]
     },
     {
      "answer": "Omsk hemorrhagic fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "omsk"
      ]
     },
     {
      "answer": "Mayaro fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mayaro",
       "mayaro virus"
@@ -1617,7 +1762,7 @@
     },
     {
      "answer": "Sindbis fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sindbis",
       "sindbis virus"
@@ -1625,7 +1770,7 @@
     },
     {
      "answer": "Barmah Forest fever",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "barmah forest virus",
       "barmah forest"
@@ -1633,30 +1778,32 @@
     },
     {
      "answer": "African tick bite fever",
-     "tier": "off"
+     "tier": "low"
     },
     {
-     "answer": "Dirofilariasis",
+     "answer": "Heartworm",
      "tier": "off",
      "aliases": [
-      "heartworm",
-      "dirofilaria"
+      "Dirofilariasis",
+      "dirofilaria",
+      "heartworm disease",
+      "dog heartworm"
      ]
     },
     {
      "answer": "Trachoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tungiasis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tunga penetrans"
      ]
     },
     {
      "answer": "Mansonellosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mansonelliasis",
       "mansonella"
@@ -1664,7 +1811,7 @@
     },
     {
      "answer": "Usutu virus infection",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "usutu virus",
       "usutu"
@@ -1672,23 +1819,96 @@
     },
     {
      "answer": "Thelaziasis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "eye worm infection",
       "thelazia"
+     ]
+    },
+    {
+     "answer": "Tick paralysis",
+     "tier": "low",
+     "aliases": [
+      "tick-borne paralysis"
+     ]
+    },
+    {
+     "answer": "African swine fever",
+     "tier": "low",
+     "aliases": [
+      "ASF"
+     ]
+    },
+    {
+     "answer": "Bluetongue",
+     "tier": "low",
+     "aliases": [
+      "bluetongue disease"
+     ]
+    },
+    {
+     "answer": "Semliki Forest virus disease",
+     "tier": "low",
+     "aliases": [
+      "Semliki",
+      "Semliki Forest",
+      "Semliki Forest virus"
+     ]
+    },
+    {
+     "answer": "Alpha-gal syndrome",
+     "tier": "low",
+     "aliases": [
+      "alpha gal",
+      "red meat allergy"
+     ]
+    },
+    {
+     "answer": "Cat scratch disease",
+     "tier": "low",
+     "aliases": [
+      "cat scratch fever",
+      "cat scratch",
+      "bartonella henselae"
+     ]
+    },
+    {
+     "answer": "STARI",
+     "tier": "low",
+     "aliases": [
+      "southern tick-associated rash illness"
+     ]
+    },
+    {
+     "answer": "Citrus greening",
+     "tier": "low",
+     "aliases": [
+      "huanglongbing"
+     ]
+    },
+    {
+     "answer": "Dutch elm disease",
+     "tier": "low"
+    },
+    {
+     "answer": "Avian malaria",
+     "tier": "low",
+     "aliases": [
+      "bird malaria"
      ]
     }
    ]
   },
   {
    "id": "microbes-viruses-05",
-   "text": "Name a part of the human body, inside or out, where microbes have been found living in healthy people",
+   "text": "Name a part of the body where bacteria normally live",
    "difficulty": "easy",
    "family": "human-microbiome",
-   "note": "A typical 70 kg person is estimated to carry about 39 trillion bacteria, together weighing only about 0.2 kg.",
+   "note": "A typical 70 kg person is estimated to carry about 38 trillion bacteria, together weighing only about 0.2 kg.",
    "sources": [
     "Wikipedia, Human microbiome, https://en.wikipedia.org/wiki/Human_microbiome",
-    "Wikipedia, List of human microbiota, https://en.wikipedia.org/wiki/List_of_human_microbiota"
+    "Wikipedia, List of human microbiota, https://en.wikipedia.org/wiki/List_of_human_microbiota",
+    "https://pubmed.ncbi.nlm.nih.gov/27541692/"
    ],
    "answers": [
     {
@@ -1702,14 +1922,18 @@
       "digestive tract",
       "bowel",
       "bowels",
-      "digestive system"
+      "digestive system",
+      "gut lumen",
+      "intestinal tract",
+      "lower GI"
      ]
     },
     {
      "answer": "Skin",
      "tier": "well",
      "aliases": [
-      "epidermis"
+      "epidermis",
+      "skin surface"
      ]
     },
     {
@@ -1801,19 +2025,23 @@
       "between the toes",
       "toe web",
       "heel",
-      "sole"
+      "sole",
+      "between toes",
+      "toenails"
      ]
     },
     {
      "answer": "Scalp",
      "tier": "mid",
      "aliases": [
-      "head"
+      "head",
+      "dandruff",
+      "scalp skin"
      ]
     },
     {
      "answer": "Belly button",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "navel",
       "umbilicus"
@@ -1826,7 +2054,8 @@
       "ear canal",
       "ears",
       "behind the ear",
-      "retroauricular crease"
+      "retroauricular crease",
+      "behind the ears"
      ]
     },
     {
@@ -1854,7 +2083,9 @@
      "tier": "mid",
      "aliases": [
       "inguinal crease",
-      "crotch"
+      "crotch",
+      "skin folds",
+      "inner thigh"
      ]
     },
     {
@@ -1896,7 +2127,9 @@
       "butt",
       "perianal skin",
       "buttocks",
-      "gluteal crease"
+      "gluteal crease",
+      "bottom",
+      "butt crack"
      ]
     },
     {
@@ -2050,7 +2283,7 @@
     },
     {
      "answer": "Back of the knee",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "popliteal fossa",
       "knee",
@@ -2059,7 +2292,7 @@
     },
     {
      "answer": "Sinuses",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sinus",
       "paranasal sinuses"
@@ -2067,7 +2300,7 @@
     },
     {
      "answer": "Hard palate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "palate",
       "roof of the mouth"
@@ -2075,36 +2308,65 @@
     },
     {
      "answer": "Ileum",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Duodenum",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Jejunum",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nipple",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nipples",
       "breast",
       "areola"
      ]
+    },
+    {
+     "answer": "Mucous membranes",
+     "tier": "low",
+     "aliases": [
+      "mucosa",
+      "mucous membrane",
+      "mucosal surfaces"
+     ]
+    },
+    {
+     "answer": "Sweat glands",
+     "tier": "low",
+     "aliases": [
+      "sweat gland",
+      "sweat"
+     ]
+    },
+    {
+     "answer": "Upper respiratory tract",
+     "tier": "mid",
+     "aliases": [
+      "upper airway"
+     ]
+    },
+    {
+     "answer": "Vulva",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "microbes-viruses-06",
-   "text": "Name a SARS-CoV-2 variant that the WHO gave a Greek-letter name",
+   "text": "Name a Greek letter used for a COVID variant",
    "difficulty": "easy",
    "family": "sars-cov-2-variants",
    "note": "WHO skipped two letters on its way to Omicron: Nu, which sounds like \"new\", and Xi, a common surname.",
    "sources": [
     "Wikipedia, Variants of SARS-CoV-2, https://en.wikipedia.org/wiki/Variants_of_SARS-CoV-2",
-    "General knowledge: WHO's stated reasons for skipping Nu and Xi, widely reported in November 2021"
+    "General knowledge: WHO's stated reasons for skipping Nu and Xi, widely reported in November 2021",
+    "https://wwwnc.cdc.gov/eid/article/28/3/21-1972_article"
    ],
    "answers": [
     {
@@ -2192,7 +2454,7 @@
     },
     {
      "answer": "Iota",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "B.1.526",
       "iota variant"
@@ -2200,7 +2462,7 @@
     },
     {
      "answer": "Zeta",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "P.2",
       "zeta variant"
@@ -2208,7 +2470,7 @@
     },
     {
      "answer": "Theta",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "P.3",
       "theta variant"
@@ -2218,12 +2480,21 @@
    "reject": [
     "omega",
     "upsilon",
-    "omikron virus"
+    "omikron virus",
+    "nu",
+    "xi",
+    "pi",
+    "rho",
+    "sigma",
+    "tau",
+    "phi",
+    "chi",
+    "psi"
    ]
   },
   {
    "id": "microbes-viruses-07",
-   "text": "Name an infection, or the germ behind it, that can pass from person to person through sex",
+   "text": "Name a sexually transmitted infection",
    "difficulty": "easy",
    "family": "sexually-transmitted",
    "note": "WHO counts more than 30 bacteria, viruses and parasites known to be transmitted through sexual contact.",
@@ -2309,10 +2580,10 @@
      ]
     },
     {
-     "answer": "Pubic lice",
-     "tier": "mid",
+     "answer": "Crabs",
+     "tier": "off",
      "aliases": [
-      "crabs",
+      "Pubic lice",
       "crab lice",
       "crab louse",
       "pthirus pubis"
@@ -2448,7 +2719,7 @@
     },
     {
      "answer": "Donovanosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "granuloma inguinale",
       "klebsiella granulomatis"
@@ -2456,14 +2727,14 @@
     },
     {
      "answer": "Giardiasis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "giardia"
      ]
     },
     {
      "answer": "Amoebiasis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "amebiasis",
       "entamoeba histolytica",
@@ -2472,17 +2743,18 @@
     },
     {
      "answer": "Meningococcal disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "meningococcus",
       "neisseria meningitidis",
       "meningococcal urethritis",
-      "meningitis"
+      "meningitis",
+      "Meningococcal"
      ]
     },
     {
      "answer": "Kaposi sarcoma herpesvirus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KSHV",
       "HHV-8",
@@ -2493,25 +2765,46 @@
     },
     {
      "answer": "Cryptosporidiosis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cryptosporidium"
      ]
     },
     {
      "answer": "Epstein-Barr virus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "EBV",
-      "mono"
+      "mono",
+      "Epstein-Barr"
+     ]
+    },
+    {
+     "answer": "Yeast infection",
+     "tier": "low",
+     "aliases": [
+      "candida",
+      "candidiasis",
+      "thrush",
+      "vaginal yeast infection",
+      "candidal balanitis",
+      "Yeast"
+     ]
+    },
+    {
+     "answer": "Nongonococcal urethritis",
+     "tier": "low",
+     "aliases": [
+      "NGU",
+      "urethritis"
      ]
     }
    ]
   },
   {
    "id": "microbes-viruses-08",
-   "text": "Name a word ending in \"-phile\" for a microbe, based on the conditions or food it likes",
-   "difficulty": "easy",
+   "text": "Name a word that ends in \"-phile\" for a microbe or chemical",
+   "difficulty": "medium",
    "family": "microbe-philes",
    "note": "The Taq polymerase in countless PCR tubes comes from Thermus aquaticus, a heat lover first found in Yellowstone hot springs.",
    "sources": [
@@ -2582,7 +2875,8 @@
       "alkalophile",
       "alkaliphiles",
       "alkalinophile",
-      "basophile"
+      "basophile",
+      "alkaliphilic"
      ]
     },
     {
@@ -2594,7 +2888,7 @@
     },
     {
      "answer": "Piezophile",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "piezophiles"
      ]
@@ -2691,7 +2985,7 @@
     },
     {
      "answer": "Sulfophile",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulphophile",
       "thiophile",
@@ -2701,54 +2995,175 @@
     },
     {
      "answer": "Hyperpiezophile",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hyperbarophile"
      ]
     },
     {
      "answer": "Saccharophile",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "saccharophiles"
      ]
     },
     {
      "answer": "Coprophile",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "coprophiles"
      ]
     },
     {
      "answer": "Halothermophile",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thermohalophile"
      ]
+    },
+    {
+     "answer": "Nucleophile",
+     "tier": "well",
+     "aliases": [
+      "nucleophiles"
+     ]
+    },
+    {
+     "answer": "Electrophile",
+     "tier": "well",
+     "aliases": [
+      "electrophiles"
+     ]
+    },
+    {
+     "answer": "Hydrophile",
+     "tier": "low",
+     "aliases": [
+      "hydrophiles"
+     ]
+    },
+    {
+     "answer": "Lipophile",
+     "tier": "low",
+     "aliases": [
+      "lipophiles"
+     ]
+    },
+    {
+     "answer": "Lithophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Siderophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Chalcophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Atmophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Dienophile",
+     "tier": "off",
+     "aliases": [
+      "dienophiles"
+     ]
+    },
+    {
+     "answer": "Amphiphile",
+     "tier": "high",
+     "aliases": [
+      "amphiphiles"
+     ]
+    },
+    {
+     "answer": "Dipolarophile",
+     "tier": "mid",
+     "aliases": [
+      "dipolarophiles"
+     ]
+    },
+    {
+     "answer": "Oxophile",
+     "tier": "low",
+     "aliases": [
+      "oxyphile"
+     ]
+    },
+    {
+     "answer": "Fluorophile",
+     "tier": "low",
+     "aliases": [
+      "fluorophiles"
+     ]
+    },
+    {
+     "answer": "Enophile",
+     "tier": "low",
+     "aliases": [
+      "enophiles"
+     ]
+    },
+    {
+     "answer": "Carbophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Ambiphile",
+     "tier": "low"
+    },
+    {
+     "answer": "Hyperacidophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Nitrophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Photophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Heliophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Hygrophile",
+     "tier": "low"
+    },
+    {
+     "answer": "Pyrophile",
+     "tier": "low"
     }
    ],
    "reject": [
-    "nucleophile",
-    "electrophile",
     "bibliophile",
     "neutrophil",
     "basophil",
     "eosinophil",
     "audiophile",
-    "halophyte"
+    "halophyte",
+    "oenophile",
+    "xenophile",
+    "cinephile"
    ]
   },
   {
    "id": "microbes-viruses-09",
-   "text": "Name a virus whose name comes from a real place, such as a river, town, forest or region (flu strains do not count)",
+   "text": "Name a virus named after a place",
    "difficulty": "medium",
    "family": "virus-place-names",
-   "note": "Sin Nombre virus is Spanish for \"nameless virus\": proposed names taken from places near its 1993 outbreak were rejected.",
+   "note": "Coxsackie is a small New York town on the Hudson River, home to the first people known to have caught the virus, in the late 1940s.",
    "sources": [
     "Wikipedia, Sin Nombre virus, https://en.wikipedia.org/wiki/Sin_Nombre_virus",
     "Wikipedia articles on the individual viruses, for example Zika virus, https://en.wikipedia.org/wiki/Zika_virus",
-    "Wikipedia, Nipah virus, https://en.wikipedia.org/wiki/Nipah_virus"
+    "Wikipedia, Nipah virus, https://en.wikipedia.org/wiki/Nipah_virus",
+    "https://wwwnc.cdc.gov/eid/article/18/11/ET-1811",
+    "https://wwwnc.cdc.gov/eid/article/25/6/18-1966"
    ],
    "answers": [
     {
@@ -2759,7 +3174,8 @@
       "ebolavirus",
       "ebola zaire",
       "EBOV",
-      "ebola zaire virus"
+      "ebola zaire virus",
+      "Zaire"
      ]
     },
     {
@@ -2818,7 +3234,7 @@
     },
     {
      "answer": "Norwalk",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "norovirus",
       "norwalk agent",
@@ -2828,7 +3244,7 @@
     },
     {
      "answer": "Coxsackie",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "coxsackievirus",
       "coxsackie A",
@@ -3148,7 +3564,8 @@
      "answer": "Sapporo virus",
      "tier": "low",
      "aliases": [
-      "sapovirus"
+      "sapovirus",
+      "Sapporo"
      ]
     },
     {
@@ -3184,84 +3601,85 @@
     },
     {
      "answer": "Schmallenberg",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Schmallenberg virus"
      ]
     },
     {
      "answer": "Everglades",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Everglades virus"
      ]
     },
     {
      "answer": "Lujo",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lujo virus"
      ]
     },
     {
      "answer": "Chapare",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Chapare virus"
      ]
     },
     {
      "answer": "Bunyamwera",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
-      "Bunyamwera virus"
+      "Bunyamwera virus",
+      "Bunyavirus"
      ]
     },
     {
      "answer": "Wesselsbron",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Wesselsbron virus"
      ]
     },
     {
      "answer": "Tioman",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tioman virus"
      ]
     },
     {
      "answer": "Melaka",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Melaka virus"
      ]
     },
     {
      "answer": "Menangle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Menangle virus"
      ]
     },
     {
      "answer": "Mokola",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Mokola virus"
      ]
     },
     {
      "answer": "Lagos bat",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lagos bat virus"
      ]
     },
     {
      "answer": "Dobrava-Belgrade",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dobrava",
       "belgrade",
@@ -3272,14 +3690,14 @@
     },
     {
      "answer": "Jamestown Canyon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Jamestown Canyon virus"
      ]
     },
     {
      "answer": "Bombali",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bombali ebolavirus",
       "Bombali virus"
@@ -3287,16 +3705,339 @@
     },
     {
      "answer": "Black Creek Canal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Black Creek Canal virus"
      ]
     },
     {
      "answer": "Thogoto",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thogoto virus"
+     ]
+    },
+    {
+     "answer": "Sendai virus",
+     "tier": "low",
+     "aliases": [
+      "Sendai"
+     ]
+    },
+    {
+     "answer": "Cache Valley virus",
+     "tier": "low",
+     "aliases": [
+      "Cache Valley"
+     ]
+    },
+    {
+     "answer": "Mengovirus",
+     "tier": "low",
+     "aliases": [
+      "Mengo"
+     ]
+    },
+    {
+     "answer": "Ilheus virus",
+     "tier": "low",
+     "aliases": [
+      "Ilheus"
+     ]
+    },
+    {
+     "answer": "Tacaribe virus",
+     "tier": "low",
+     "aliases": [
+      "Tacaribe"
+     ]
+    },
+    {
+     "answer": "Pichinde virus",
+     "tier": "low",
+     "aliases": [
+      "Pichinde"
+     ]
+    },
+    {
+     "answer": "Dugbe virus",
+     "tier": "low",
+     "aliases": [
+      "Dugbe"
+     ]
+    },
+    {
+     "answer": "Tahyna virus",
+     "tier": "low",
+     "aliases": [
+      "Tahyna"
+     ]
+    },
+    {
+     "answer": "Inkoo virus",
+     "tier": "low",
+     "aliases": [
+      "Inkoo"
+     ]
+    },
+    {
+     "answer": "Langat virus",
+     "tier": "low",
+     "aliases": [
+      "Langat"
+     ]
+    },
+    {
+     "answer": "Mucambo virus",
+     "tier": "low",
+     "aliases": [
+      "Mucambo"
+     ]
+    },
+    {
+     "answer": "Whitewater Arroyo virus",
+     "tier": "low",
+     "aliases": [
+      "Whitewater Arroyo"
+     ]
+    },
+    {
+     "answer": "Bear Canyon virus",
+     "tier": "low",
+     "aliases": [
+      "Bear Canyon"
+     ]
+    },
+    {
+     "answer": "Kemerovo virus",
+     "tier": "low",
+     "aliases": [
+      "Kemerovo"
+     ]
+    },
+    {
+     "answer": "Bwamba virus",
+     "tier": "low",
+     "aliases": [
+      "Bwamba"
+     ]
+    },
+    {
+     "answer": "Dhori virus",
+     "tier": "low",
+     "aliases": [
+      "Dhori"
+     ]
+    },
+    {
+     "answer": "Lloviu virus",
+     "tier": "low",
+     "aliases": [
+      "Lloviu"
+     ]
+    },
+    {
+     "answer": "Mojiang virus",
+     "tier": "low",
+     "aliases": [
+      "Mojiang"
+     ]
+    },
+    {
+     "answer": "Ndumu virus",
+     "tier": "low",
+     "aliases": [
+      "Ndumu"
+     ]
+    },
+    {
+     "answer": "Bangui virus",
+     "tier": "low",
+     "aliases": [
+      "Bangui"
+     ]
+    },
+    {
+     "answer": "Khujand virus",
+     "tier": "low",
+     "aliases": [
+      "Khujand"
+     ]
+    },
+    {
+     "answer": "Gouleako virus",
+     "tier": "low",
+     "aliases": [
+      "Gouleako"
+     ]
+    },
+    {
+     "answer": "Yaounde virus",
+     "tier": "low",
+     "aliases": [
+      "Yaounde"
+     ]
+    },
+    {
+     "answer": "Alkhurma virus",
+     "tier": "low",
+     "aliases": [
+      "Alkhurma",
+      "Alkhumra"
+     ]
+    },
+    {
+     "answer": "Spanish flu",
+     "tier": "high",
+     "aliases": [
+      "Spanish influenza",
+      "1918 flu",
+      "1918 influenza"
+     ]
+    },
+    {
+     "answer": "Hong Kong flu",
+     "tier": "mid",
+     "aliases": [
+      "Hong Kong influenza"
+     ]
+    },
+    {
+     "answer": "Asian flu",
+     "tier": "mid",
+     "aliases": [
+      "Asian influenza"
+     ]
+    },
+    {
+     "answer": "Russian flu",
+     "tier": "low",
+     "aliases": [
+      "Russian influenza"
+     ]
+    },
+    {
+     "answer": "New York virus",
+     "tier": "low",
+     "aliases": [
+      "New York hantavirus",
+      "NY-1"
+     ]
+    },
+    {
+     "answer": "Heartland virus",
+     "tier": "low",
+     "aliases": [
+      "Heartland"
+     ]
+    },
+    {
+     "answer": "Cedar virus",
+     "tier": "low",
+     "aliases": [
+      "Cedar"
+     ]
+    },
+    {
+     "answer": "Highlands J virus",
+     "tier": "low",
+     "aliases": [
+      "Highlands J"
+     ]
+    },
+    {
+     "answer": "Nairobi sheep disease",
+     "tier": "low",
+     "aliases": [
+      "Nairobi"
+     ]
+    },
+    {
+     "answer": "Hawaii virus",
+     "tier": "low",
+     "aliases": [
+      "Hawaii"
+     ]
+    },
+    {
+     "answer": "Snow Mountain virus",
+     "tier": "low",
+     "aliases": [
+      "Snow Mountain"
+     ]
+    },
+    {
+     "answer": "Rocio virus",
+     "tier": "low",
+     "aliases": [
+      "Rocio"
+     ]
+    },
+    {
+     "answer": "Banna virus",
+     "tier": "low",
+     "aliases": [
+      "Banna"
+     ]
+    },
+    {
+     "answer": "Laguna Negra virus",
+     "tier": "low",
+     "aliases": [
+      "Laguna Negra"
+     ]
+    },
+    {
+     "answer": "Influenza B/Victoria",
+     "tier": "low",
+     "aliases": [
+      "Victoria",
+      "B/Victoria",
+      "Victoria lineage"
+     ]
+    },
+    {
+     "answer": "Influenza B/Yamagata",
+     "tier": "low",
+     "aliases": [
+      "Yamagata",
+      "B/Yamagata",
+      "Yamagata lineage"
+     ]
+    },
+    {
+     "answer": "Tamiami virus",
+     "tier": "low",
+     "aliases": [
+      "Tamiami"
+     ]
+    },
+    {
+     "answer": "Issyk-Kul virus",
+     "tier": "low",
+     "aliases": [
+      "Issyk-Kul"
+     ]
+    },
+    {
+     "answer": "Uukuniemi virus",
+     "tier": "low",
+     "aliases": [
+      "Uukuniemi"
+     ]
+    },
+    {
+     "answer": "Ntaya virus",
+     "tier": "low",
+     "aliases": [
+      "Ntaya"
+     ]
+    },
+    {
+     "answer": "Bagaza virus",
+     "tier": "low",
+     "aliases": [
+      "Bagaza"
      ]
     }
    ],
@@ -3429,8 +4170,8 @@
   },
   {
    "id": "microbes-viruses-11",
-   "text": "Name an animal, not counting humans, reported with a natural SARS-CoV-2 infection (lab experiments do not count)",
-   "difficulty": "medium",
+   "text": "Name an animal that has caught COVID",
+   "difficulty": "easy",
    "family": "sars-cov-2-animals",
    "note": "In November 2020 Denmark ordered the cull of the country's estimated 17 million mink after a variant turned up on its farms.",
    "sources": [
@@ -3575,7 +4316,13 @@
       "monkeys",
       "squirrel monkey",
       "spider monkey",
-      "woolly monkey"
+      "woolly monkey",
+      "macaque",
+      "rhesus macaque",
+      "rhesus",
+      "cynomolgus",
+      "African green monkey",
+      "primate"
      ]
     },
     {
@@ -3713,7 +4460,7 @@
     },
     {
      "answer": "Binturong",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bearcat",
       "binturongs"
@@ -3721,7 +4468,7 @@
     },
     {
      "answer": "Coati",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "coatimundi",
       "south american coati",
@@ -3731,14 +4478,14 @@
     },
     {
      "answer": "Giant anteater",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anteater"
      ]
     },
     {
      "answer": "Manatee",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "west indian manatee",
       "manatees"
@@ -3746,7 +4493,7 @@
     },
     {
      "answer": "Groundhog",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "woodchuck",
       "groundhogs"
@@ -3754,14 +4501,33 @@
     },
     {
      "answer": "Mandrill",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mandrills"
+     ]
+    },
+    {
+     "answer": "Human",
+     "tier": "off",
+     "aliases": [
+      "humans",
+      "people",
+      "person",
+      "man",
+      "woman",
+      "Homo sapiens"
+     ]
+    },
+    {
+     "answer": "Raccoon dog",
+     "tier": "low",
+     "aliases": [
+      "raccoon dogs",
+      "tanuki"
      ]
     }
    ],
    "reject": [
-    "raccoon dog",
     "pangolin",
     "civet",
     "pig",
@@ -3770,14 +4536,15 @@
   },
   {
    "id": "microbes-viruses-12",
-   "text": "Name a drug FDA-approved by the end of 2025 to treat or prevent HIV (generic or brand name; discontinued ones count)",
+   "text": "Name a drug used to treat or prevent HIV",
    "difficulty": "medium",
    "family": "hiv-drugs",
    "note": "Zidovudine, the first HIV drug, was FDA-approved in March 1987; it had first been made in the 1960s as a possible cancer drug.",
    "sources": [
     "NIH HIVinfo, FDA-approved HIV medicines, https://hivinfo.nih.gov/understanding-hiv/fact-sheets/fda-approved-hiv-medicines",
     "openFDA Drugs@FDA records for discontinued HIV drugs, https://api.fda.gov/drug/drugsfda.json",
-    "General knowledge: the origin of AZT in 1960s cancer research, as taught in medicinal chemistry"
+    "General knowledge: the origin of AZT in 1960s cancer research, as taught in medicinal chemistry",
+    "https://www.merck.com/news/fda-approves-mercks-once-daily-idvynso-doravirine-islatravir/"
    ],
    "answers": [
     {
@@ -3804,7 +4571,7 @@
     },
     {
      "answer": "Tenofovir",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "tenofovir disoproxil",
       "tenofovir disoproxil fumarate",
@@ -3817,7 +4584,7 @@
     },
     {
      "answer": "Ritonavir",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "norvir",
       "RTV"
@@ -3989,7 +4756,10 @@
     },
     {
      "answer": "Triumeq",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Triumeq PD"
+     ]
     },
     {
      "answer": "Dovato",
@@ -4110,7 +4880,7 @@
     },
     {
      "answer": "Delavirdine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rescriptor",
       "DLV"
@@ -4118,7 +4888,7 @@
     },
     {
      "answer": "Zalcitabine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ddC",
       "hivid",
@@ -4127,7 +4897,7 @@
     },
     {
      "answer": "Amprenavir",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "agenerase",
       "APV"
@@ -4135,14 +4905,14 @@
     },
     {
      "answer": "Fosamprenavir",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lexiva"
      ]
     },
     {
      "answer": "Tipranavir",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aptivus",
       "TPV"
@@ -4150,34 +4920,99 @@
     },
     {
      "answer": "Delstrigo",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Evotaz",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Symfi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "symfi lo"
      ]
     },
     {
      "answer": "Cimduo",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Temixys",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dutrebis",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Protease inhibitor",
+     "tier": "low",
+     "aliases": [
+      "protease inhibitors",
+      "PI",
+      "PIs"
+     ]
+    },
+    {
+     "answer": "Integrase inhibitor",
+     "tier": "low",
+     "aliases": [
+      "INSTI",
+      "integrase inhibitors",
+      "integrase strand transfer inhibitor"
+     ]
+    },
+    {
+     "answer": "NRTI",
+     "tier": "low",
+     "aliases": [
+      "nucleoside reverse transcriptase inhibitor",
+      "nucleoside analog",
+      "nucleoside analogue"
+     ]
+    },
+    {
+     "answer": "NNRTI",
+     "tier": "low",
+     "aliases": [
+      "non-nucleoside reverse transcriptase inhibitor"
+     ]
+    },
+    {
+     "answer": "Antiretroviral therapy",
+     "tier": "low",
+     "aliases": [
+      "ART",
+      "HAART",
+      "cART",
+      "antiretroviral",
+      "antiretrovirals",
+      "antiretroviral drugs",
+      "HIV drugs"
+     ]
+    },
+    {
+     "answer": "PrEP",
+     "tier": "well",
+     "aliases": [
+      "HIV PrEP",
+      "pre-exposure prophylaxis"
+     ]
+    },
+    {
+     "answer": "Idvynso",
+     "tier": "low",
+     "aliases": [
+      "doravirine/islatravir"
+     ]
+    },
+    {
+     "answer": "Islatravir",
+     "tier": "low"
     }
    ],
    "reject": [
-    "islatravir",
     "vicriviroc",
     "acyclovir",
     "tecovirimat"
@@ -4185,21 +5020,23 @@
   },
   {
    "id": "microbes-viruses-13",
-   "text": "Name a small-molecule drug, FDA-approved or authorized by the end of 2025, that attacks a virus other than HIV",
+   "text": "Name an antiviral drug",
    "difficulty": "medium",
    "family": "antiviral-drugs",
    "note": "Acyclovir is largely inactive until a herpesvirus's own thymidine kinase adds the first phosphate, so it switches on mainly in infected cells.",
    "sources": [
     "openFDA Drugs@FDA records, https://api.fda.gov/drug/drugsfda.json",
     "Wikipedia, List of antiviral drugs, https://en.wikipedia.org/wiki/List_of_antiviral_drugs",
-    "General knowledge: acyclovir activation by viral thymidine kinase, as taught in medicinal chemistry"
+    "General knowledge: acyclovir activation by viral thymidine kinase, as taught in medicinal chemistry",
+    "https://www.merck.com/news/fda-approves-mercks-once-daily-idvynso-doravirine-islatravir/"
    ],
    "answers": [
     {
      "answer": "Oseltamivir",
      "tier": "well",
      "aliases": [
-      "tamiflu"
+      "tamiflu",
+      "oseltamivir phosphate"
      ]
     },
     {
@@ -4213,7 +5050,7 @@
     },
     {
      "answer": "Nirmatrelvir",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "paxlovid",
       "nirmatrelvir/ritonavir"
@@ -4290,7 +5127,7 @@
     },
     {
      "answer": "Amantadine",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "symmetrel"
      ]
@@ -4334,7 +5171,8 @@
      "tier": "mid",
      "aliases": [
       "3TC",
-      "epivir-HBV"
+      "epivir-HBV",
+      "Epivir"
      ]
     },
     {
@@ -4345,10 +5183,10 @@
      ]
     },
     {
-     "answer": "Docosanol",
-     "tier": "mid",
+     "answer": "Abreva",
+     "tier": "off",
      "aliases": [
-      "abreva"
+      "Docosanol"
      ]
     },
     {
@@ -4527,47 +5365,309 @@
     },
     {
      "answer": "Elbasvir",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Grazoprevir",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Voxilaprevir",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dasabuvir",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ombitasvir",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Paritaprevir",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Technivie",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Interferon",
+     "tier": "mid",
+     "aliases": [
+      "interferons",
+      "peginterferon",
+      "pegylated interferon",
+      "Pegasys",
+      "interferon alpha"
+     ]
+    },
+    {
+     "answer": "Brivudine",
+     "tier": "low",
+     "aliases": [
+      "Brivudin",
+      "Zostex"
+     ]
+    },
+    {
+     "answer": "Bulevirtide",
+     "tier": "low",
+     "aliases": [
+      "Hepcludex"
+     ]
+    },
+    {
+     "answer": "Favipiravir",
+     "tier": "low",
+     "aliases": [
+      "Avigan",
+      "T-705"
+     ]
+    },
+    {
+     "answer": "Umifenovir",
+     "tier": "low",
+     "aliases": [
+      "Arbidol"
+     ]
+    },
+    {
+     "answer": "Ensitrelvir",
+     "tier": "low",
+     "aliases": [
+      "Xocova"
+     ]
+    },
+    {
+     "answer": "Zidovudine",
+     "tier": "mid",
+     "aliases": [
+      "AZT",
+      "azidothymidine",
+      "Retrovir"
+     ]
+    },
+    {
+     "answer": "Truvada",
+     "tier": "mid"
+    },
+    {
+     "answer": "Biktarvy",
+     "tier": "mid"
+    },
+    {
+     "answer": "Emtricitabine",
+     "tier": "low",
+     "aliases": [
+      "Emtriva",
+      "FTC"
+     ]
+    },
+    {
+     "answer": "Ritonavir",
+     "tier": "mid",
+     "aliases": [
+      "Norvir"
+     ]
+    },
+    {
+     "answer": "Efavirenz",
+     "tier": "low",
+     "aliases": [
+      "Sustiva"
+     ]
+    },
+    {
+     "answer": "Dolutegravir",
+     "tier": "mid",
+     "aliases": [
+      "Tivicay"
+     ]
+    },
+    {
+     "answer": "Raltegravir",
+     "tier": "low",
+     "aliases": [
+      "Isentress"
+     ]
+    },
+    {
+     "answer": "Darunavir",
+     "tier": "low",
+     "aliases": [
+      "Prezista"
+     ]
+    },
+    {
+     "answer": "Atazanavir",
+     "tier": "low",
+     "aliases": [
+      "Reyataz"
+     ]
+    },
+    {
+     "answer": "Cabotegravir",
+     "tier": "low",
+     "aliases": [
+      "Apretude",
+      "Vocabria"
+     ]
+    },
+    {
+     "answer": "Lenacapavir",
+     "tier": "low",
+     "aliases": [
+      "Sunlenca",
+      "Yeztugo"
+     ]
+    },
+    {
+     "answer": "Nevirapine",
+     "tier": "low",
+     "aliases": [
+      "Viramune"
+     ]
+    },
+    {
+     "answer": "Abacavir",
+     "tier": "low",
+     "aliases": [
+      "Ziagen"
+     ]
+    },
+    {
+     "answer": "Rilpivirine",
+     "tier": "low",
+     "aliases": [
+      "Edurant"
+     ]
+    },
+    {
+     "answer": "Lopinavir",
+     "tier": "low",
+     "aliases": [
+      "Kaletra"
+     ]
+    },
+    {
+     "answer": "Bictegravir",
+     "tier": "low"
+    },
+    {
+     "answer": "Maraviroc",
+     "tier": "low",
+     "aliases": [
+      "Selzentry"
+     ]
+    },
+    {
+     "answer": "Enfuvirtide",
+     "tier": "low",
+     "aliases": [
+      "Fuzeon",
+      "T-20"
+     ]
+    },
+    {
+     "answer": "Doravirine",
+     "tier": "low",
+     "aliases": [
+      "Pifeltro"
+     ]
+    },
+    {
+     "answer": "Antiretroviral",
+     "tier": "low",
+     "aliases": [
+      "antiretrovirals",
+      "HIV drugs",
+      "HIV drug",
+      "HIV medication"
+     ]
+    },
+    {
+     "answer": "Palivizumab",
+     "tier": "low",
+     "aliases": [
+      "Synagis"
+     ]
+    },
+    {
+     "answer": "Nirsevimab",
+     "tier": "low",
+     "aliases": [
+      "Beyfortus"
+     ]
+    },
+    {
+     "answer": "Idvynso",
+     "tier": "low",
+     "aliases": [
+      "doravirine/islatravir"
+     ]
+    },
+    {
+     "answer": "Islatravir",
+     "tier": "low"
+    },
+    {
+     "answer": "Protease inhibitor",
+     "tier": "low",
+     "aliases": [
+      "protease inhibitors"
+     ]
+    },
+    {
+     "answer": "Nucleoside analog",
+     "tier": "low",
+     "aliases": [
+      "nucleoside analogue",
+      "nucleoside analogs"
+     ]
+    },
+    {
+     "answer": "Evusheld",
+     "tier": "low"
+    },
+    {
+     "answer": "Pemgarda",
+     "tier": "low",
+     "aliases": [
+      "pemivibart"
+     ]
+    },
+    {
+     "answer": "Sotrovimab",
+     "tier": "low",
+     "aliases": [
+      "Xevudy"
+     ]
+    },
+    {
+     "answer": "Bamlanivimab",
+     "tier": "low"
+    },
+    {
+     "answer": "Inmazeb",
+     "tier": "low"
+    },
+    {
+     "answer": "Ebanga",
+     "tier": "low",
+     "aliases": [
+      "ansuvimab"
+     ]
     }
    ],
    "reject": [
-    "ensitrelvir",
-    "bulevirtide",
-    "umifenovir",
-    "favipiravir",
-    "pleconaril",
-    "ritonavir",
-    "efavirenz"
+    "pleconaril"
    ]
   },
   {
    "id": "microbes-viruses-14",
-   "text": "Name a genus of bacteria, yeast or mold that helps make a food or drink (naming a species counts)",
-   "difficulty": "medium",
+   "text": "Name a microbe that helps make a food or drink",
+   "difficulty": "easy",
    "family": "food-microbes",
    "note": "The koji mold, which helps make sake, miso and soy sauce, has been called Japan's \"national fungus\".",
    "sources": [
@@ -4587,7 +5687,13 @@
       "brewer's yeast",
       "saccharomyces pastorianus",
       "saccharomyces boulardii",
-      "saccharomyces bayanus"
+      "saccharomyces bayanus",
+      "ale yeast",
+      "lager yeast",
+      "wine yeast",
+      "Saccharomyces carlsbergensis",
+      "beer yeast",
+      "brewing yeast"
      ]
     },
     {
@@ -4613,7 +5719,15 @@
       "lacticaseibacillus",
       "levilactobacillus",
       "limosilactobacillus",
-      "fructilactobacillus"
+      "fructilactobacillus",
+      "Lactobacillus kefiri",
+      "Lactobacillus johnsonii",
+      "Lactobacillus delbrueckii bulgaricus",
+      "lactobacillus sakei",
+      "L. sakei",
+      "L. reuteri",
+      "L. rhamnosus",
+      "L. brevis"
      ]
     },
     {
@@ -4625,17 +5739,14 @@
       "P. roqueforti",
       "P. camemberti",
       "penicillium nalgiovense",
-      "blue cheese mold"
+      "blue cheese mold",
+      "Penicillium glaucum"
      ]
     },
     {
      "answer": "Aspergillus",
      "tier": "high",
      "aliases": [
-      "aspergillus oryzae",
-      "koji",
-      "koji mold",
-      "A. oryzae",
       "aspergillus niger",
       "aspergillus sojae"
      ]
@@ -4645,7 +5756,8 @@
      "tier": "high",
      "aliases": [
       "streptococcus thermophilus",
-      "S. thermophilus"
+      "S. thermophilus",
+      "Streptococcus salivarius"
      ]
     },
     {
@@ -4661,7 +5773,10 @@
      "aliases": [
       "lactococcus lactis",
       "L. lactis",
-      "lactococcus cremoris"
+      "lactococcus cremoris",
+      "Streptococcus lactis",
+      "Lactococcus lactis cremoris",
+      "Streptococcus cremoris"
      ]
     },
     {
@@ -4688,7 +5803,8 @@
       "rhizopus oligosporus",
       "rhizopus oryzae",
       "tempeh mold",
-      "rhizopus microsporus"
+      "rhizopus microsporus",
+      "tempeh"
      ]
     },
     {
@@ -4708,15 +5824,17 @@
       "bifidus",
       "bifidobacterium longum",
       "bifidobacterium lactis",
-      "bifidobacterium animalis"
+      "bifidobacterium animalis",
+      "Bifidobacterium bifidum"
      ]
     },
     {
      "answer": "Propionibacterium",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "propionibacterium freudenreichii",
-      "acidipropionibacterium"
+      "acidipropionibacterium",
+      "Swiss cheese bacteria"
      ]
     },
     {
@@ -4789,7 +5907,8 @@
      "tier": "low",
      "aliases": [
       "monascus purpureus",
-      "red yeast rice mold"
+      "red yeast rice mold",
+      "red yeast rice"
      ]
     },
     {
@@ -4893,28 +6012,28 @@
     },
     {
      "answer": "Tetragenococcus",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetragenococcus halophilus"
      ]
     },
     {
      "answer": "Hafnia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hafnia alvei"
      ]
     },
     {
      "answer": "Torulaspora",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "torulaspora delbrueckii"
      ]
     },
     {
      "answer": "Kloeckera",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hanseniaspora",
       "hanseniaspora uvarum"
@@ -4922,40 +6041,145 @@
     },
     {
      "answer": "Yarrowia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yarrowia lipolytica"
      ]
     },
     {
      "answer": "Arthrobacter",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Carnobacterium",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Kazachstania",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sphingomonas",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sphingomonas elodea"
      ]
     },
     {
      "answer": "Actinomucor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "actinomucor elegans"
      ]
     },
     {
      "answer": "Brachybacterium",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "SCOBY",
+     "tier": "low",
+     "aliases": [
+      "kombucha SCOBY",
+      "kombucha mother",
+      "symbiotic culture of bacteria and yeast",
+      "mother"
+     ]
+    },
+    {
+     "answer": "Lactic acid bacteria",
+     "tier": "mid",
+     "aliases": [
+      "LAB",
+      "lactic bacteria",
+      "lactic acid bacterium"
+     ]
+    },
+    {
+     "answer": "Mold",
+     "tier": "low",
+     "aliases": [
+      "mould",
+      "molds",
+      "fungus",
+      "fungi"
+     ]
+    },
+    {
+     "answer": "Bacteria",
+     "tier": "low",
+     "aliases": [
+      "bacterium",
+      "good bacteria",
+      "probiotics",
+      "probiotic"
+     ]
+    },
+    {
+     "answer": "Kefir grains",
+     "tier": "low",
+     "aliases": [
+      "kefir",
+      "kefir culture"
+     ]
+    },
+    {
+     "answer": "Sourdough starter",
+     "tier": "low",
+     "aliases": [
+      "sourdough",
+      "sourdough culture"
+     ]
+    },
+    {
+     "answer": "Koji mold",
+     "tier": "off",
+     "aliases": [
+      "koji",
+      "Aspergillus oryzae",
+      "A. oryzae",
+      "koji fungus"
+     ]
+    },
+    {
+     "answer": "E. coli",
+     "tier": "low",
+     "aliases": [
+      "Escherichia coli",
+      "Escherichia"
+     ]
+    },
+    {
+     "answer": "Spirulina",
+     "tier": "low",
+     "aliases": [
+      "Arthrospira",
+      "blue-green algae",
+      "cyanobacteria"
+     ]
+    },
+    {
+     "answer": "Huitlacoche",
+     "tier": "low",
+     "aliases": [
+      "Ustilago",
+      "Ustilago maydis",
+      "corn smut"
+     ]
+    },
+    {
+     "answer": "Lachancea",
+     "tier": "low",
+     "aliases": [
+      "Lachancea thermotolerans"
+     ]
+    },
+    {
+     "answer": "Amylomyces",
+     "tier": "low",
+     "aliases": [
+      "Amylomyces rouxii"
+     ]
     }
    ]
   },
@@ -6322,7 +7546,7 @@
   },
   {
    "id": "microbes-viruses-16",
-   "text": "Name a protein encoded by the SARS-CoV-2 genome, by full name, abbreviation or enzyme activity",
+   "text": "Name a SARS-CoV-2 protein",
    "difficulty": "medium",
    "family": "sars-cov-2-proteins",
    "note": "The virus first makes its nonstructural proteins as giant polyproteins, which two of its own proteases then cut apart.",
@@ -6340,7 +7564,9 @@
       "S1",
       "S2",
       "S protein",
-      "RBD"
+      "glycoprotein",
+      "spike trimer",
+      "S glycoprotein"
      ]
     },
     {
@@ -6399,7 +7625,8 @@
       "RNA polymerase",
       "polymerase",
       "RNA-dependent RNA polymerase",
-      "replicase"
+      "replicase",
+      "viral polymerase"
      ]
     },
     {
@@ -6431,7 +7658,7 @@
     },
     {
      "answer": "nsp1",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "host translation inhibitor",
       "leader protein",
@@ -6440,7 +7667,7 @@
     },
     {
      "answer": "Exonuclease (nsp14)",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "nsp14",
       "ExoN",
@@ -6448,7 +7675,9 @@
       "proofreading exonuclease",
       "exonuclease",
       "N7-methyltransferase",
-      "guanine-N7 methyltransferase"
+      "guanine-N7 methyltransferase",
+      "proofreading enzyme",
+      "proofreader"
      ]
     },
     {
@@ -6556,39 +7785,71 @@
     },
     {
      "answer": "nsp11",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ORF7b",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "protein 7b"
      ]
     },
     {
      "answer": "ORF10",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ORF3b",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ORF3c",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ORF3h"
      ]
     },
     {
      "answer": "ORF3d",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ORF9c",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ORF14"
+     ]
+    },
+    {
+     "answer": "Receptor-binding domain",
+     "tier": "mid",
+     "aliases": [
+      "spike RBD",
+      "RBD"
+     ]
+    },
+    {
+     "answer": "N-terminal domain",
+     "tier": "low",
+     "aliases": [
+      "NTD",
+      "spike NTD"
+     ]
+    },
+    {
+     "answer": "Fusion peptide",
+     "tier": "low",
+     "aliases": [
+      "spike fusion peptide"
+     ]
+    },
+    {
+     "answer": "Heptad repeat",
+     "tier": "low",
+     "aliases": [
+      "HR1",
+      "HR2",
+      "heptad repeats"
      ]
     }
    ],
@@ -6598,7 +7859,8 @@
     "neuraminidase",
     "ACE2",
     "TMPRSS2",
-    "reverse transcriptase"
+    "reverse transcriptase",
+    "furin"
    ]
   },
   {
@@ -7546,7 +8808,7 @@
   },
   {
    "id": "microbes-viruses-18",
-   "text": "Name a parasitic worm or protozoan that infects people, by genus, species or common name",
+   "text": "Name a parasite that infects people",
    "difficulty": "medium",
    "family": "human-parasites",
    "note": "In 2023 doctors in Australia reported pulling a live 8 cm python roundworm out of a woman's brain, the first human case.",
@@ -7970,7 +9232,7 @@
     },
     {
      "answer": "Ophidascaris",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ophidascaris robertsi",
       "python roundworm"
@@ -7978,40 +9240,40 @@
     },
     {
      "answer": "Dientamoeba",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dientamoeba fragilis"
      ]
     },
     {
      "answer": "Sarcocystis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Spirometra",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sparganum"
      ]
     },
     {
      "answer": "Metagonimus",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Echinostoma",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thelazia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thelazia californiensis"
      ]
     },
     {
      "answer": "Lancet liver fluke",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dicrocoelium",
       "lancet fluke",
@@ -8020,7 +9282,7 @@
     },
     {
      "answer": "Giant kidney worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dioctophyme",
       "dioctophyme renale"
@@ -8028,7 +9290,7 @@
     },
     {
      "answer": "Thorny-headed worm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "moniliformis",
       "acanthocephalan"
@@ -8036,26 +9298,157 @@
     },
     {
      "answer": "Capillaria",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "capillaria philippinensis"
      ]
     },
     {
      "answer": "Bertiella",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Louse",
+     "tier": "mid",
+     "aliases": [
+      "lice",
+      "head lice",
+      "body lice",
+      "pubic lice",
+      "Pediculus"
+     ]
+    },
+    {
+     "answer": "Scabies mite",
+     "tier": "mid",
+     "aliases": [
+      "scabies",
+      "Sarcoptes",
+      "Sarcoptes scabiei",
+      "itch mite"
+     ]
+    },
+    {
+     "answer": "Demodex mite",
+     "tier": "off",
+     "aliases": [
+      "Demodex",
+      "face mites",
+      "eyelash mites",
+      "follicle mite",
+      "Demodex folliculorum",
+      "face mite",
+      "eyelash mite",
+      "skin mite",
+      "skin mites"
+     ]
+    },
+    {
+     "answer": "Tick",
+     "tier": "low",
+     "aliases": [
+      "ticks"
+     ]
+    },
+    {
+     "answer": "Flea",
+     "tier": "low",
+     "aliases": [
+      "fleas"
+     ]
+    },
+    {
+     "answer": "Bed bug",
+     "tier": "low",
+     "aliases": [
+      "bed bugs"
+     ]
+    },
+    {
+     "answer": "Mite",
+     "tier": "low",
+     "aliases": [
+      "mites",
+      "chigger",
+      "chiggers"
+     ]
+    },
+    {
+     "answer": "Flatworm",
+     "tier": "low",
+     "aliases": [
+      "flatworms",
+      "platyhelminth"
+     ]
+    },
+    {
+     "answer": "Helminth",
+     "tier": "low",
+     "aliases": [
+      "helminths",
+      "parasitic worm",
+      "parasitic worms"
+     ]
+    },
+    {
+     "answer": "Protozoan",
+     "tier": "low",
+     "aliases": [
+      "protozoa",
+      "protozoans",
+      "protist"
+     ]
+    },
+    {
+     "answer": "Worm",
+     "tier": "low",
+     "aliases": [
+      "worms"
+     ]
+    },
+    {
+     "answer": "Botfly",
+     "tier": "low",
+     "aliases": [
+      "human botfly",
+      "Dermatobia",
+      "maggots",
+      "maggot",
+      "myiasis"
+     ]
+    },
+    {
+     "answer": "Jigger flea",
+     "tier": "low",
+     "aliases": [
+      "Tunga",
+      "chigoe flea",
+      "jigger",
+      "chigoe",
+      "sand flea",
+      "Tunga penetrans"
+     ]
+    },
+    {
+     "answer": "Leech",
+     "tier": "low",
+     "aliases": [
+      "leeches"
+     ]
     }
    ]
   },
   {
    "id": "microbes-viruses-19",
-   "text": "Name an old, folk or everyday nickname for an infectious disease, rather than its medical name",
-   "difficulty": "medium",
+   "text": "Name an old-fashioned or everyday nickname for a disease",
+   "difficulty": "easy",
    "family": "disease-nicknames",
-   "note": "Tuberculosis was called consumption because it seemed to consume its patients, who slowly wasted away.",
+   "note": "Before it was a Marilyn Monroe movie, \"the seven-year itch\" was slang for scabies, a skin rash caused by burrowing mites.",
    "sources": [
     "Wikipedia, List of infectious diseases, https://en.wikipedia.org/wiki/List_of_infectious_diseases",
-    "General knowledge: historical and everyday disease names, as used in medical history and standard dictionaries"
+    "General knowledge: historical and everyday disease names, as used in medical history and standard dictionaries",
+    "https://en.wikipedia.org/wiki/Scabies",
+    "https://www.dictionary.com/browse/seven-year-itch"
    ],
    "answers": [
     {
@@ -8086,7 +9479,8 @@
      "answer": "Kissing disease",
      "tier": "high",
      "aliases": [
-      "mono"
+      "mono",
+      "Kissing"
      ]
     },
     {
@@ -8172,7 +9566,8 @@
       "great pox",
       "the pox",
       "spanish disease",
-      "the neapolitan disease"
+      "the neapolitan disease",
+      "French"
      ]
     },
     {
@@ -8239,11 +9634,10 @@
     },
     {
      "answer": "Montezuma's revenge",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "traveler's diarrhea",
       "delhi belly",
-      "the runs",
       "travellers diarrhoea"
      ]
     },
@@ -8260,7 +9654,8 @@
      "answer": "Flesh-eating disease",
      "tier": "mid",
      "aliases": [
-      "flesh-eating bacteria"
+      "flesh-eating bacteria",
+      "Flesh-eating"
      ]
     },
     {
@@ -8338,7 +9733,10 @@
     },
     {
      "answer": "Yeast infection",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Yeast"
+     ]
     },
     {
      "answer": "Hand foot and mouth",
@@ -8410,7 +9808,8 @@
      "answer": "Sixth disease",
      "tier": "low",
      "aliases": [
-      "baby measles"
+      "baby measles",
+      "Sixth"
      ]
     },
     {
@@ -8440,7 +9839,8 @@
      "answer": "Woolsorters' disease",
      "tier": "low",
      "aliases": [
-      "ragpicker's disease"
+      "ragpicker's disease",
+      "Woolsorters'"
      ]
     },
     {
@@ -8495,9 +9895,10 @@
     },
     {
      "answer": "Seven-year itch",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
-      "the itch"
+      "the itch",
+      "7-year itch"
      ]
     },
     {
@@ -8537,14 +9938,14 @@
     },
     {
      "answer": "Hundred-day cough",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "100-day cough"
      ]
     },
     {
      "answer": "Strangling angel of children",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "strangling angel",
       "strangling angel of death"
@@ -8552,65 +9953,326 @@
     },
     {
      "answer": "Captain of the men of death",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "captain of all these men of death"
      ]
     },
     {
      "answer": "Old man's friend",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hot tub rash",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hot tub folliculitis"
      ]
     },
     {
      "answer": "Lumpy jaw",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cupid's disease",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lues",
-      "venus's curse"
+      "venus's curse",
+      "Cupid's"
      ]
     },
     {
      "answer": "Gleet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "the drip"
      ]
     },
     {
      "answer": "Catarrhal jaundice",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "yellow jaundice"
      ]
     },
     {
      "answer": "Monkey fever",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bloody flux",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "the flux"
+     ]
+    },
+    {
+     "answer": "Dropsy",
+     "tier": "low"
+    },
+    {
+     "answer": "The trots",
+     "tier": "low",
+     "aliases": [
+      "the runs"
+     ]
+    },
+    {
+     "answer": "Brain fever",
+     "tier": "low",
+     "aliases": [
+      "brain fevers"
+     ]
+    },
+    {
+     "answer": "Galloping consumption",
+     "tier": "low"
+    },
+    {
+     "answer": "Lung fever",
+     "tier": "low"
+    },
+    {
+     "answer": "Quinsy",
+     "tier": "low"
+    },
+    {
+     "answer": "Apoplexy",
+     "tier": "low"
+    },
+    {
+     "answer": "Palsy",
+     "tier": "low"
+    },
+    {
+     "answer": "Catarrh",
+     "tier": "low"
+    },
+    {
+     "answer": "Cooties",
+     "tier": "mid",
+     "aliases": [
+      "cootie"
+     ]
+    },
+    {
+     "answer": "Man flu",
+     "tier": "mid",
+     "aliases": [
+      "man cold"
+     ]
+    },
+    {
+     "answer": "The crud",
+     "tier": "low",
+     "aliases": [
+      "creeping crud"
+     ]
+    },
+    {
+     "answer": "Falling sickness",
+     "tier": "low"
+    },
+    {
+     "answer": "Sweating sickness",
+     "tier": "low",
+     "aliases": [
+      "English sweat",
+      "sweat",
+      "the sweats"
+     ]
+    },
+    {
+     "answer": "Summer complaint",
+     "tier": "low"
+    },
+    {
+     "answer": "Milk sickness",
+     "tier": "low"
+    },
+    {
+     "answer": "Wasting disease",
+     "tier": "low",
+     "aliases": [
+      "Wasting"
+     ]
+    },
+    {
+     "answer": "Rocky Mountain fever",
+     "tier": "low"
+    },
+    {
+     "answer": "Jungle rot",
+     "tier": "low"
+    },
+    {
+     "answer": "Pestilence",
+     "tier": "low"
+    },
+    {
+     "answer": "Gout",
+     "tier": "low"
+    },
+    {
+     "answer": "Scurvy",
+     "tier": "low"
+    },
+    {
+     "answer": "Dysentery",
+     "tier": "low"
+    },
+    {
+     "answer": "Ergotism",
+     "tier": "low"
+    },
+    {
+     "answer": "Chilblains",
+     "tier": "low"
+    },
+    {
+     "answer": "Gripe",
+     "tier": "low"
+    },
+    {
+     "answer": "Lou Gehrig's disease",
+     "tier": "mid",
+     "aliases": [
+      "Lou Gehrig"
+     ]
+    },
+    {
+     "answer": "Hay fever",
+     "tier": "mid"
+    },
+    {
+     "answer": "Brittle bone disease",
+     "tier": "mid",
+     "aliases": [
+      "brittle bones"
+     ]
+    },
+    {
+     "answer": "Black lung",
+     "tier": "mid",
+     "aliases": [
+      "black lung disease",
+      "miner's lung"
+     ]
+    },
+    {
+     "answer": "The bends",
+     "tier": "low",
+     "aliases": [
+      "caisson disease",
+      "decompression sickness"
+     ]
+    },
+    {
+     "answer": "Popcorn lung",
+     "tier": "low"
+    },
+    {
+     "answer": "Mad hatter disease",
+     "tier": "low",
+     "aliases": [
+      "mad hatter's disease",
+      "hatter's shakes"
+     ]
+    },
+    {
+     "answer": "Phossy jaw",
+     "tier": "low"
+    },
+    {
+     "answer": "St. Vitus' dance",
+     "tier": "low",
+     "aliases": [
+      "Saint Vitus dance"
+     ]
+    },
+    {
+     "answer": "Broken heart syndrome",
+     "tier": "low"
+    },
+    {
+     "answer": "Trench foot",
+     "tier": "low"
+    },
+    {
+     "answer": "Shell shock",
+     "tier": "low"
+    },
+    {
+     "answer": "Sugar diabetes",
+     "tier": "low",
+     "aliases": [
+      "the sugars",
+      "the sugar"
+     ]
+    },
+    {
+     "answer": "Tennis elbow",
+     "tier": "low"
+    },
+    {
+     "answer": "Cattle plague",
+     "tier": "low"
+    },
+    {
+     "answer": "Farmer's lung",
+     "tier": "low"
+    },
+    {
+     "answer": "The vapors",
+     "tier": "low",
+     "aliases": [
+      "the vapours"
+     ]
+    },
+    {
+     "answer": "Bone-break fever",
+     "tier": "low"
+    },
+    {
+     "answer": "Morning sickness",
+     "tier": "low"
+    },
+    {
+     "answer": "Frozen shoulder",
+     "tier": "low"
+    },
+    {
+     "answer": "Laughing sickness",
+     "tier": "low",
+     "aliases": [
+      "kuru"
+     ]
+    },
+    {
+     "answer": "Nappy rash",
+     "tier": "low",
+     "aliases": [
+      "diaper rash"
+     ]
+    },
+    {
+     "answer": "Painter's colic",
+     "tier": "low"
+    },
+    {
+     "answer": "Maple syrup urine disease",
+     "tier": "low",
+     "aliases": [
+      "maple syrup disease"
      ]
     }
    ]
   },
   {
    "id": "microbes-viruses-20",
-   "text": "Name a drug, drug combination or natural remedy that has been used to treat or prevent malaria",
-   "difficulty": "medium",
+   "text": "Name something used to treat or prevent malaria",
+   "difficulty": "easy",
    "family": "malaria-drugs",
    "note": "Tu Youyou shared the 2015 Nobel Prize for artemisinin after an ancient Chinese remedy text pointed her team to sweet wormwood.",
    "sources": [
@@ -8623,9 +10285,7 @@
      "answer": "Quinine",
      "tier": "well",
      "aliases": [
-      "tonic water",
-      "qualaquin",
-      "gin and tonic"
+      "qualaquin"
      ]
     },
     {
@@ -8835,11 +10495,11 @@
     },
     {
      "answer": "Methylene blue",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pamaquine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "plasmochin",
       "plasmoquine"
@@ -8847,37 +10507,214 @@
     },
     {
      "answer": "Chlorproguanil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lapdap"
      ]
     },
     {
      "answer": "Cinchonine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cinchonidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Arterolane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sulfalene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfametopyrazine"
      ]
     },
     {
      "answer": "Eurartesim",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Naphthoquine",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Bed net",
+     "tier": "well",
+     "aliases": [
+      "mosquito net",
+      "bed nets",
+      "mosquito nets",
+      "insecticide-treated net",
+      "insecticide-treated nets",
+      "ITN",
+      "ITNs",
+      "mosquito netting",
+      "netting"
+     ]
+    },
+    {
+     "answer": "Insect repellent",
+     "tier": "high",
+     "aliases": [
+      "repellent",
+      "DEET",
+      "bug spray",
+      "mosquito repellent",
+      "mosquito spray",
+      "picaridin",
+      "icaridin",
+      "oil of lemon eucalyptus",
+      "citronella",
+      "bug repellent",
+      "OFF"
+     ]
+    },
+    {
+     "answer": "Malaria vaccine",
+     "tier": "high",
+     "aliases": [
+      "vaccine",
+      "RTS,S",
+      "R21",
+      "Mosquirix",
+      "R21/Matrix-M",
+      "RTS,S/AS01",
+      "plasmodium vaccine"
+     ]
+    },
+    {
+     "answer": "Insecticide",
+     "tier": "mid",
+     "aliases": [
+      "insecticides",
+      "pesticide",
+      "permethrin",
+      "pyrethroid",
+      "bug killer",
+      "mosquito coil",
+      "mosquito coils"
+     ]
+    },
+    {
+     "answer": "DDT",
+     "tier": "mid",
+     "aliases": [
+      "dichlorodiphenyltrichloroethane"
+     ]
+    },
+    {
+     "answer": "Indoor residual spraying",
+     "tier": "low",
+     "aliases": [
+      "IRS",
+      "indoor spraying",
+      "spraying homes"
+     ]
+    },
+    {
+     "answer": "Window screens",
+     "tier": "low",
+     "aliases": [
+      "screens",
+      "screen",
+      "window screen",
+      "screened windows",
+      "door screens"
+     ]
+    },
+    {
+     "answer": "Seasonal malaria chemoprevention",
+     "tier": "low",
+     "aliases": [
+      "SMC",
+      "chemoprevention",
+      "intermittent preventive treatment",
+      "IPTp",
+      "IPT",
+      "chemoprophylaxis",
+      "prophylaxis"
+     ]
+    },
+    {
+     "answer": "Draining swamps",
+     "tier": "low",
+     "aliases": [
+      "drain swamps",
+      "draining standing water",
+      "removing standing water",
+      "drain standing water",
+      "eliminate standing water",
+      "swamp drainage"
+     ]
+    },
+    {
+     "answer": "Larvicide",
+     "tier": "low",
+     "aliases": [
+      "larvicides",
+      "larvivorous fish",
+      "Gambusia",
+      "mosquito fish",
+      "mosquito larvae control"
+     ]
+    },
+    {
+     "answer": "Long sleeves",
+     "tier": "low",
+     "aliases": [
+      "long-sleeved clothes",
+      "long sleeves and pants",
+      "protective clothing",
+      "long-sleeved clothing",
+      "covering up"
+     ]
+    },
+    {
+     "answer": "Antimalarial",
+     "tier": "mid",
+     "aliases": [
+      "antimalarials",
+      "antimalarial drug",
+      "antimalarial drugs",
+      "malaria pills",
+      "malaria medication",
+      "malaria drug",
+      "antimalarial pills"
+     ]
+    },
+    {
+     "answer": "Sterile insect technique",
+     "tier": "low",
+     "aliases": [
+      "sterile mosquitoes",
+      "gene drive",
+      "genetically modified mosquitoes",
+      "Wolbachia",
+      "gene drive mosquitoes"
+     ]
+    },
+    {
+     "answer": "Tonic water",
+     "tier": "off",
+     "aliases": [
+      "gin tonic",
+      "G&T",
+      "tonic",
+      "gin and tonics",
+      "gin and tonic",
+      "quinine water"
+     ]
+    },
+    {
+     "answer": "Fan",
+     "tier": "low",
+     "aliases": [
+      "fans",
+      "air conditioning",
+      "AC"
+     ]
     }
    ],
    "reject": [
@@ -8889,7 +10726,7 @@
   },
   {
    "id": "microbes-viruses-21",
-   "text": "Name a stain, test or selective or differential agar that microbiologists use to identify bacteria",
+   "text": "Name a stain, plate or test used to identify bacteria",
    "difficulty": "medium",
    "family": "bacterial-id",
    "note": "Hans Christian Gram came up with his stain in 1884 while working in the morgue of a Berlin hospital.",
@@ -8919,7 +10756,8 @@
       "acid fast",
       "AFB",
       "kinyoun stain",
-      "acid-fast test"
+      "acid-fast test",
+      "Kinyoun"
      ]
     },
     {
@@ -8939,7 +10777,8 @@
       "hemolysis",
       "hemolysis test",
       "beta hemolysis",
-      "blood agar plate"
+      "blood agar plate",
+      "Blood"
      ]
     },
     {
@@ -8988,12 +10827,15 @@
      "tier": "mid",
      "aliases": [
       "polymerase chain reaction",
-      "qPCR"
+      "qPCR",
+      "PCR panel",
+      "multiplex PCR",
+      "RT-PCR"
      ]
     },
     {
      "answer": "MALDI-TOF",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "maldi",
       "mass spectrometry",
@@ -9024,7 +10866,9 @@
      "tier": "mid",
      "aliases": [
       "indole",
-      "kovacs test"
+      "kovacs test",
+      "tryptophanase",
+      "tryptophanase test"
      ]
     },
     {
@@ -9070,12 +10914,16 @@
       "spore stain",
       "schaeffer-fulton stain",
       "malachite green",
-      "schaeffer-fulton"
+      "schaeffer-fulton",
+      "Endospore"
      ]
     },
     {
      "answer": "Chocolate agar",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Chocolate"
+     ]
     },
     {
      "answer": "Capsule stain",
@@ -9083,7 +10931,8 @@
      "aliases": [
       "india ink",
       "negative stain",
-      "india ink stain"
+      "india ink stain",
+      "Capsule"
      ]
     },
     {
@@ -9095,7 +10944,8 @@
       "phenol red broth",
       "durham tube",
       "lactose fermentation",
-      "glucose fermentation"
+      "glucose fermentation",
+      "Fermentation"
      ]
     },
     {
@@ -9140,7 +10990,8 @@
      "answer": "Salmonella-Shigella agar",
      "tier": "low",
      "aliases": [
-      "SS agar"
+      "SS agar",
+      "Salmonella-Shigella"
      ]
     },
     {
@@ -9164,7 +11015,8 @@
      "aliases": [
       "BCYE",
       "BCYE agar",
-      "buffered charcoal yeast extract"
+      "buffered charcoal yeast extract",
+      "Charcoal yeast extract"
      ]
     },
     {
@@ -9220,7 +11072,10 @@
       "motility",
       "SIM medium",
       "SIM agar",
-      "hanging drop"
+      "hanging drop",
+      "wet mount",
+      "hanging drop motility",
+      "motility agar"
      ]
     },
     {
@@ -9284,7 +11139,8 @@
       "lysine decarboxylase",
       "ornithine decarboxylase",
       "LDC test",
-      "moeller decarboxylase"
+      "moeller decarboxylase",
+      "Decarboxylase"
      ]
     },
     {
@@ -9300,7 +11156,8 @@
      "aliases": [
       "warthin-starry",
       "warthin-starry stain",
-      "dieterle stain"
+      "dieterle stain",
+      "Silver"
      ]
     },
     {
@@ -9308,7 +11165,8 @@
      "tier": "low",
      "aliases": [
       "flagellar stain",
-      "leifson stain"
+      "leifson stain",
+      "Flagella"
      ]
     },
     {
@@ -9337,7 +11195,9 @@
      "aliases": [
       "H2S test",
       "H2S",
-      "hydrogen sulfide production"
+      "hydrogen sulfide production",
+      "hydrogen sulfide",
+      "sulfide indole motility"
      ]
     },
     {
@@ -9351,7 +11211,8 @@
      "answer": "Phenylethyl alcohol agar",
      "tier": "low",
      "aliases": [
-      "PEA agar"
+      "PEA agar",
+      "Phenylethyl alcohol"
      ]
     },
     {
@@ -9368,7 +11229,8 @@
      "aliases": [
       "auramine",
       "auramine O",
-      "fluorochrome stain"
+      "fluorochrome stain",
+      "Auramine-rhodamine"
      ]
     },
     {
@@ -9416,19 +11278,20 @@
      "answer": "FISH",
      "tier": "low",
      "aliases": [
-      "fluorescence in situ hybridization"
+      "fluorescence in situ hybridization",
+      "fluorescent in situ hybridization"
      ]
     },
     {
      "answer": "PYR test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PYR"
      ]
     },
     {
      "answer": "Bile solubility test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bile solubility",
       "deoxycholate test"
@@ -9436,7 +11299,7 @@
     },
     {
      "answer": "Phenylalanine deaminase test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "phenylalanine deaminase",
       "PAD test"
@@ -9444,7 +11307,7 @@
     },
     {
      "answer": "Lecithinase test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "egg yolk agar",
       "nagler reaction",
@@ -9453,7 +11316,7 @@
     },
     {
      "answer": "Bordet-Gengou agar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bordet-gengou",
       "regan-lowe agar"
@@ -9461,15 +11324,16 @@
     },
     {
      "answer": "String test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KOH test",
-      "KOH string test"
+      "KOH string test",
+      "String"
      ]
     },
     {
      "answer": "Hippurate test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hippurate hydrolysis",
       "hippurate"
@@ -9477,49 +11341,211 @@
     },
     {
      "answer": "Oxidative-fermentative test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "OF test",
-      "hugh-leifson test"
+      "hugh-leifson test",
+      "Oxidative-fermentative"
      ]
     },
     {
      "answer": "Albert stain",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "albert's stain",
-      "neisser stain"
+      "neisser stain",
+      "Albert"
      ]
     },
     {
      "answer": "Widal test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "widal"
      ]
     },
     {
      "answer": "Weil-Felix test",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "weil-felix"
      ]
     },
     {
      "answer": "Columbia CNA agar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CNA agar",
-      "colistin nalidixic acid agar"
+      "colistin nalidixic acid agar",
+      "Columbia CNA"
      ]
     },
     {
      "answer": "Gas chromatography of fatty acids",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FAME analysis",
       "fatty acid methyl ester analysis",
       "gas chromatography"
+     ]
+    },
+    {
+     "answer": "Bacterial culture",
+     "tier": "mid",
+     "aliases": [
+      "culture",
+      "cultures",
+      "blood culture",
+      "urine culture",
+      "stool culture",
+      "sputum culture",
+      "throat culture",
+      "cultured",
+      "culturing",
+      "bacterial cultures"
+     ]
+    },
+    {
+     "answer": "Selective media",
+     "tier": "low",
+     "aliases": [
+      "selective medium",
+      "differential media",
+      "differential medium",
+      "selective and differential media",
+      "selective plate",
+      "differential plate",
+      "selective agar"
+     ]
+    },
+    {
+     "answer": "Thioglycollate broth",
+     "tier": "low",
+     "aliases": [
+      "thioglycollate",
+      "thioglycolate",
+      "fluid thioglycollate medium"
+     ]
+    },
+    {
+     "answer": "Rapid strep test",
+     "tier": "low",
+     "aliases": [
+      "strep test",
+      "rapid strep",
+      "strep throat test",
+      "throat swab"
+     ]
+    },
+    {
+     "answer": "Phage typing",
+     "tier": "low",
+     "aliases": [
+      "phage type",
+      "bacteriophage typing"
+     ]
+    },
+    {
+     "answer": "Vitek",
+     "tier": "low",
+     "aliases": [
+      "VITEK 2",
+      "BD Phoenix",
+      "Phoenix",
+      "Biolog",
+      "automated identification"
+     ]
+    },
+    {
+     "answer": "Lipase test",
+     "tier": "low",
+     "aliases": [
+      "lipid hydrolysis",
+      "lipid hydrolysis test",
+      "lipase"
+     ]
+    },
+    {
+     "answer": "Simple stain",
+     "tier": "low",
+     "aliases": [
+      "simple staining",
+      "methylene blue simple stain",
+      "Simple"
+     ]
+    },
+    {
+     "answer": "Hemolysis pattern",
+     "tier": "mid",
+     "aliases": [
+      "haemolysis",
+      "alpha hemolysis",
+      "gamma hemolysis",
+      "blood agar hemolysis",
+      "hemolytic pattern"
+     ]
+    },
+    {
+     "answer": "Gimenez stain",
+     "tier": "low",
+     "aliases": [
+      "Gimenez"
+     ]
+    },
+    {
+     "answer": "Fontana stain",
+     "tier": "low",
+     "aliases": [
+      "Fontana",
+      "Fontana-Masson"
+     ]
+    },
+    {
+     "answer": "Arginine dihydrolase test",
+     "tier": "low",
+     "aliases": [
+      "arginine dihydrolase"
+     ]
+    },
+    {
+     "answer": "Litmus milk",
+     "tier": "low",
+     "aliases": [
+      "litmus milk test"
+     ]
+    },
+    {
+     "answer": "LAP test",
+     "tier": "low",
+     "aliases": [
+      "leucine aminopeptidase"
+     ]
+    },
+    {
+     "answer": "Biochemical tests",
+     "tier": "mid",
+     "aliases": [
+      "biochemical test",
+      "biochemical identification",
+      "biochemical panel"
+     ]
+    },
+    {
+     "answer": "Quellung reaction",
+     "tier": "low",
+     "aliases": [
+      "Quellung",
+      "capsular swelling"
+     ]
+    },
+    {
+     "answer": "Agar plate",
+     "tier": "mid",
+     "aliases": [
+      "agar",
+      "LB plate",
+      "petri dish",
+      "streak plate"
      ]
     }
    ],

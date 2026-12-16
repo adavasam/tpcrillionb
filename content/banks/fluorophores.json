@@ -3,8 +3,8 @@
  "prompts": [
   {
    "id": "fluorophores-01",
-   "text": "Name a dye used to stain DNA or RNA, in a gel, a cell or a test tube",
-   "difficulty": "easy",
+   "text": "Name a dye that stains DNA",
+   "difficulty": "medium",
    "family": "nucleic-acid-stains",
    "note": "DAPI was first made in 1971 in a search for drugs against sleeping sickness. It failed as a drug and became a DNA stain.",
    "sources": [
@@ -43,7 +43,8 @@
       "NucBlue",
       "33342",
       "hoescht",
-      "hoest"
+      "hoest",
+      "NucBlue Live"
      ]
     },
     {
@@ -123,7 +124,7 @@
     },
     {
      "answer": "Methylene blue",
-     "tier": "mid"
+     "tier": "off"
     },
     {
      "answer": "Crystal violet",
@@ -217,7 +218,8 @@
       "Qubit",
       "Qubit reagent",
       "Qubit dsDNA",
-      "AccuGreen"
+      "AccuGreen",
+      "Quant-iT"
      ]
     },
     {
@@ -335,7 +337,8 @@
      "tier": "low",
      "aliases": [
       "DyeCycle",
-      "DyeCycle Violet"
+      "DyeCycle Violet",
+      "Vybrant"
      ]
     },
     {
@@ -377,11 +380,11 @@
     },
     {
      "answer": "Stains-All",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quinacrine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mepacrine",
       "quinacrine mustard",
@@ -390,51 +393,51 @@
     },
     {
      "answer": "Chromomycin A3",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chromomycin"
      ]
     },
     {
      "answer": "Mithramycin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "plicamycin"
      ]
     },
     {
      "answer": "Hexidium iodide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "LDS 751",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LDS-751"
      ]
     },
     {
      "answer": "Nile blue",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "GelStar",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Gel Star"
      ]
     },
     {
      "answer": "Nancy-520",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "OliGreen",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "BOBO-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BOBO",
       "BOBO-3"
@@ -442,7 +445,7 @@
     },
     {
      "answer": "POPO-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "POPO",
       "POPO-3"
@@ -450,7 +453,37 @@
     },
     {
      "answer": "Acriflavine",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "Nuclear Yellow",
+     "tier": "low",
+     "aliases": [
+      "Hoechst S769121"
+     ]
+    },
+    {
+     "answer": "Carmine",
+     "tier": "low",
+     "aliases": [
+      "acetocarmine",
+      "aceto-carmine"
+     ]
+    },
+    {
+     "answer": "Orcein",
+     "tier": "low",
+     "aliases": [
+      "aceto-orcein"
+     ]
+    },
+    {
+     "answer": "NucSpot",
+     "tier": "low"
+    },
+    {
+     "answer": "Nuclear fast red",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -466,7 +499,7 @@
   },
   {
    "id": "fluorophores-02",
-   "text": "Name an everyday thing, animal or mineral that glows under a black (UV) light",
+   "text": "Name something that glows under a black light",
    "difficulty": "easy",
    "family": "black-light",
    "note": "Tonic water glows blue because of its quinine, the very molecule that helped 19th-century scientists discover fluorescence.",
@@ -474,7 +507,8 @@
     "General knowledge: Herschel (1845) and Stokes (1852) studied fluorescence with quinine, standard history in photochemistry texts",
     "Wikipedia, Blacklight, https://en.wikipedia.org/wiki/Black_light",
     "Science Notes, list of things that glow under black light, https://sciencenotes.org/list-of-things-that-glow-under-black-light/",
-    "Wikipedia, Fluorescence (organisms, minerals, products), https://en.wikipedia.org/wiki/Fluorescence"
+    "Wikipedia, Fluorescence (organisms, minerals, products), https://en.wikipedia.org/wiki/Fluorescence",
+    "Biofluorescence in the platypus (2020), https://www.sciencedaily.com/releases/2020/10/201029105011.htm"
    ],
    "answers": [
     {
@@ -545,7 +579,8 @@
       "washing powder",
       "tide",
       "optical brightener",
-      "optical brighteners"
+      "optical brighteners",
+      "Tide pods"
      ]
     },
     {
@@ -600,12 +635,12 @@
      ]
     },
     {
-     "answer": "Semen",
+     "answer": "Body fluids",
      "tier": "high",
      "aliases": [
+      "Semen",
       "sperm",
       "cum",
-      "body fluids",
       "bodily fluids",
       "bodily fluid",
       "stains",
@@ -960,10 +995,6 @@
      "tier": "low"
     },
     {
-     "answer": "Ketchup",
-     "tier": "low"
-    },
-    {
      "answer": "Postage stamps",
      "tier": "low",
      "aliases": [
@@ -1032,7 +1063,7 @@
     },
     {
      "answer": "Platypus",
-     "tier": "low"
+     "tier": "off"
     },
     {
      "answer": "Flying squirrel",
@@ -1213,7 +1244,7 @@
     },
     {
      "answer": "Crude oil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "petroleum",
       "motor oil",
@@ -1223,37 +1254,37 @@
     },
     {
      "answer": "Sphalerite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Selenite",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gypsum"
      ]
     },
     {
      "answer": "Apatite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Emerald",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Zircon",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Rock salt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "halite"
      ]
     },
     {
      "answer": "Sapphire",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sapphires",
       "corundum"
@@ -1261,43 +1292,73 @@
     },
     {
      "answer": "Autunite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Butterfly",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butterflies"
      ]
     },
     {
      "answer": "Millipede",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "millipedes"
      ]
     },
     {
      "answer": "LSD",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "acid tabs"
      ]
     },
     {
      "answer": "Pitcher plant",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Squid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sea turtle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "turtle",
       "hawksbill turtle"
+     ]
+    },
+    {
+     "answer": "GFP",
+     "tier": "mid",
+     "aliases": [
+      "green fluorescent protein",
+      "fluorescent protein",
+      "fluorescent proteins"
+     ]
+    },
+    {
+     "answer": "DAPI",
+     "tier": "low"
+    },
+    {
+     "answer": "GloFish",
+     "tier": "low",
+     "aliases": [
+      "glo fish",
+      "glowfish"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "low",
+     "aliases": [
+      "cats",
+      "dog",
+      "dogs"
      ]
     }
    ],
@@ -1310,7 +1371,7 @@
   },
   {
    "id": "fluorophores-03",
-   "text": "Name a part of a fluorescence microscope, anywhere from the light source to the camera",
+   "text": "Name a part of a fluorescence microscope",
    "difficulty": "easy",
    "family": "microscope-parts",
    "note": "The dichroic mirror does two jobs: it reflects the excitation light down to the sample and lets the redder emission pass through.",
@@ -1339,7 +1400,7 @@
     },
     {
      "answer": "Laser",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "lasers",
       "laser source",
@@ -1350,7 +1411,7 @@
     },
     {
      "answer": "Camera",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "CCD",
       "CCD camera",
@@ -1365,7 +1426,7 @@
     },
     {
      "answer": "Eyepiece",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "ocular",
       "oculars",
@@ -1404,7 +1465,7 @@
     },
     {
      "answer": "Light source",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "lamp",
       "light",
@@ -1439,7 +1500,7 @@
     },
     {
      "answer": "Filter",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "filters",
       "optical filter",
@@ -1581,7 +1642,8 @@
       "revolving nosepiece",
       "nose piece",
       "rotating turret",
-      "rotating nosepiece"
+      "rotating nosepiece",
+      "lens turret"
      ]
     },
     {
@@ -1624,7 +1686,8 @@
       "galvanometer mirrors",
       "scan head",
       "resonant scanner",
-      "galvos"
+      "galvos",
+      "galvo mirrors"
      ]
     },
     {
@@ -1742,7 +1805,7 @@
     },
     {
      "answer": "Joystick",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "stage joystick"
      ]
@@ -1795,7 +1858,7 @@
     },
     {
      "answer": "Acousto-optic tunable filter",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AOTF",
       "acousto-optic modulator",
@@ -1806,7 +1869,7 @@
     },
     {
      "answer": "Microlens array",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "microlens",
       "microlenses"
@@ -1814,7 +1877,7 @@
     },
     {
      "answer": "Spatial light modulator",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "SLM",
       "digital micromirror device",
@@ -1823,7 +1886,7 @@
     },
     {
      "answer": "Anti-vibration table",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "air table",
       "optical table",
@@ -1832,11 +1895,11 @@
     },
     {
      "answer": "Bertrand lens",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Light-tight box",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dark box",
       "enclosure",
@@ -1850,14 +1913,14 @@
     },
     {
      "answer": "Deformable mirror",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "adaptive optics"
      ]
     },
     {
      "answer": "Supercontinuum laser",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "white light laser",
       "supercontinuum source"
@@ -1867,7 +1930,7 @@
   },
   {
    "id": "fluorophores-04",
-   "text": "Name a type of light microscopy",
+   "text": "Name a type of microscopy",
    "difficulty": "easy",
    "family": "microscopy-methods",
    "note": "Maria Goeppert Mayer described two-photon absorption in her 1931 thesis, 59 years before anyone built a two-photon microscope.",
@@ -1899,7 +1962,9 @@
       "point scanning confocal microscopy",
       "point scanning confocal microscope",
       "LSM microscopy",
-      "LSM microscope"
+      "LSM microscope",
+      "confocal laser scanning",
+      "laser scanning"
      ]
     },
     {
@@ -2235,7 +2300,8 @@
       "fluorescence lifetime imaging",
       "fluorescence lifetime imaging microscopy",
       "FLIM microscopy",
-      "FLIM microscope"
+      "FLIM microscope",
+      "fluorescence lifetime"
      ]
     },
     {
@@ -2327,7 +2393,7 @@
     },
     {
      "answer": "Expansion microscopy",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "ExM",
       "expansion",
@@ -2467,7 +2533,8 @@
      "aliases": [
       "CLEM",
       "CLEM microscopy",
-      "CLEM microscope"
+      "CLEM microscope",
+      "correlative"
      ]
     },
     {
@@ -2487,7 +2554,8 @@
       "hoffmann microscopy",
       "hoffmann microscope",
       "oblique microscopy",
-      "oblique microscope"
+      "oblique microscope",
+      "Hoffman modulation"
      ]
     },
     {
@@ -2608,7 +2676,7 @@
     },
     {
      "answer": "Interference reflection microscopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "IRM",
       "RICM",
@@ -2625,7 +2693,7 @@
     },
     {
      "answer": "iSCAT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "interferometric scattering",
       "interferometric scattering microscopy",
@@ -2638,7 +2706,7 @@
     },
     {
      "answer": "4Pi",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "4Pi microscopy",
       "4Pi microscope"
@@ -2646,7 +2714,7 @@
     },
     {
      "answer": "RESOLFT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "RESOLFT microscopy",
       "RESOLFT microscope"
@@ -2654,7 +2722,7 @@
     },
     {
      "answer": "Rheinberg illumination",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rheinberg",
       "Rheinberg illumination microscopy",
@@ -2665,7 +2733,7 @@
     },
     {
      "answer": "Ptychography",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fourier ptychography",
       "fourier ptychographic microscopy",
@@ -2677,7 +2745,7 @@
     },
     {
      "answer": "Infrared",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "infrared microscopy",
       "IR microscopy",
@@ -2687,7 +2755,7 @@
     },
     {
      "answer": "Ultraviolet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "UV microscopy",
       "ultraviolet microscopy",
@@ -2696,7 +2764,7 @@
     },
     {
      "answer": "SOFI",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "super-resolution optical fluctuation imaging",
       "SOFI microscopy",
@@ -2705,7 +2773,7 @@
     },
     {
      "answer": "Hyperspectral",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spectral imaging",
       "hyperspectral microscopy",
@@ -2714,28 +2782,124 @@
     },
     {
      "answer": "Fluorescence speckle microscopy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "speckle microscopy"
      ]
+    },
+    {
+     "answer": "Electron microscopy",
+     "tier": "well",
+     "aliases": [
+      "electron",
+      "EM",
+      "electron microscope"
+     ]
+    },
+    {
+     "answer": "Transmission electron microscopy",
+     "tier": "mid",
+     "aliases": [
+      "TEM",
+      "transmission electron"
+     ]
+    },
+    {
+     "answer": "Scanning electron microscopy",
+     "tier": "mid",
+     "aliases": [
+      "SEM",
+      "scanning electron"
+     ]
+    },
+    {
+     "answer": "Cryo-EM",
+     "tier": "mid",
+     "aliases": [
+      "cryo electron microscopy",
+      "cryo-electron microscopy",
+      "cryoEM"
+     ]
+    },
+    {
+     "answer": "Atomic force microscopy",
+     "tier": "mid",
+     "aliases": [
+      "AFM"
+     ]
+    },
+    {
+     "answer": "Scanning tunneling microscopy",
+     "tier": "low",
+     "aliases": [
+      "STM",
+      "tunneling microscopy"
+     ]
+    },
+    {
+     "answer": "X-ray microscopy",
+     "tier": "low",
+     "aliases": [
+      "X-ray",
+      "xray"
+     ]
+    },
+    {
+     "answer": "Light microscopy",
+     "tier": "mid",
+     "aliases": [
+      "optical",
+      "optical microscopy",
+      "light",
+      "optical microscope",
+      "light microscope"
+     ]
+    },
+    {
+     "answer": "Scanning probe microscopy",
+     "tier": "low",
+     "aliases": [
+      "scanning probe",
+      "SPM"
+     ]
+    },
+    {
+     "answer": "Cryo-electron tomography",
+     "tier": "low",
+     "aliases": [
+      "cryo-ET",
+      "cryoET",
+      "electron tomography"
+     ]
+    },
+    {
+     "answer": "Magnetic force microscopy",
+     "tier": "low",
+     "aliases": [
+      "MFM"
+     ]
+    },
+    {
+     "answer": "Acoustic microscopy",
+     "tier": "low",
+     "aliases": [
+      "ultrasound microscopy"
+     ]
+    },
+    {
+     "answer": "STEM",
+     "tier": "low",
+     "aliases": [
+      "scanning transmission electron microscopy"
+     ]
     }
    ],
-   "reject": [
-    "electron microscopy",
-    "cryo-EM",
-    "transmission electron microscopy",
-    "scanning electron microscopy",
-    "atomic force microscopy",
-    "electron",
-    "scanning tunneling microscopy",
-    "x-ray microscopy",
-    "cryo-electron microscopy"
-   ]
+   "reject": []
   },
   {
    "id": "fluorophores-05",
-   "text": "Name a company or brand, past or present, that has made light microscopes",
-   "difficulty": "easy",
+   "text": "Name a company that makes microscopes",
+   "difficulty": "medium",
    "family": "microscope-brands",
    "note": "Carl Zeiss opened his workshop in Jena in November 1846, and by 1847 he was making microscopes full-time.",
    "sources": [
@@ -2749,7 +2913,10 @@
      "tier": "well",
      "aliases": [
       "carl zeiss",
-      "zeiss axio"
+      "zeiss axio",
+      "Zeiss Microscopy",
+      "Zeiss Jena",
+      "Carl Zeiss Microscopy"
      ]
     },
     {
@@ -2769,11 +2936,12 @@
     },
     {
      "answer": "Olympus",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "evident",
       "evident scientific",
-      "olympus evident"
+      "olympus evident",
+      "Olympus Corporation"
      ]
     },
     {
@@ -2806,7 +2974,7 @@
     },
     {
      "answer": "Bruker",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "luxendo",
       "vutara",
@@ -2914,7 +3082,9 @@
       "perkin elmer",
       "opera phenix",
       "operetta",
-      "evotec"
+      "evotec",
+      "Phenix",
+      "opera"
      ]
     },
     {
@@ -2958,7 +3128,8 @@
      "answer": "3i",
      "tier": "low",
      "aliases": [
-      "intelligent imaging innovations"
+      "intelligent imaging innovations",
+      "Intelligent Imaging"
      ]
     },
     {
@@ -3017,7 +3188,7 @@
     },
     {
      "answer": "National Geographic",
-     "tier": "low"
+     "tier": "off"
     },
     {
      "answer": "Dino-Lite",
@@ -3068,22 +3239,22 @@
     },
     {
      "answer": "Nanolive",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tomocube",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hamamatsu",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nanozoomer"
      ]
     },
     {
      "answer": "R and J Beck",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "beck",
       "R & J Beck"
@@ -3091,48 +3262,140 @@
     },
     {
      "answer": "LOMO",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Unitron",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Vision Engineering",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mantis"
      ]
     },
     {
      "answer": "Bresser",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Levenhuk",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Accu-Scope",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "accuscope"
      ]
     },
     {
      "answer": "Logos Biosystems",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "celena",
       "logos"
      ]
+    },
+    {
+     "answer": "Applied Scientific Instrumentation",
+     "tier": "low",
+     "aliases": [
+      "ASI"
+     ]
+    },
+    {
+     "answer": "Visitech",
+     "tier": "low"
+    },
+    {
+     "answer": "Hitachi",
+     "tier": "mid",
+     "aliases": [
+      "Hitachi High-Tech"
+     ]
+    },
+    {
+     "answer": "JEOL",
+     "tier": "mid"
+    },
+    {
+     "answer": "FEI",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tescan",
+     "tier": "low"
+    },
+    {
+     "answer": "Philips",
+     "tier": "low"
+    },
+    {
+     "answer": "Asylum Research",
+     "tier": "low"
+    },
+    {
+     "answer": "Park Systems",
+     "tier": "low"
+    },
+    {
+     "answer": "Nanosurf",
+     "tier": "low"
+    },
+    {
+     "answer": "Horiba",
+     "tier": "low"
+    },
+    {
+     "answer": "Renishaw",
+     "tier": "low"
+    },
+    {
+     "answer": "WITec",
+     "tier": "low"
+    },
+    {
+     "answer": "PicoQuant",
+     "tier": "low"
+    },
+    {
+     "answer": "Plugable",
+     "tier": "low"
+    },
+    {
+     "answer": "Phenom-World",
+     "tier": "low",
+     "aliases": [
+      "Phenom"
+     ]
+    },
+    {
+     "answer": "Cambridge Instruments",
+     "tier": "low"
+    },
+    {
+     "answer": "VWR",
+     "tier": "low"
+    },
+    {
+     "answer": "Edmund Optics",
+     "tier": "low",
+     "aliases": [
+      "edmund"
+     ]
+    },
+    {
+     "answer": "Mad City Labs",
+     "tier": "low"
     }
    ]
   },
   {
    "id": "fluorophores-06",
-   "text": "Name a kind of luminescence",
-   "difficulty": "easy",
+   "text": "Name a word that ends in \"-luminescence\"",
+   "difficulty": "medium",
    "family": "luminescence-kinds",
    "note": "Crush a wintergreen mint in the dark and it sparks blue: that is triboluminescence, helped along by a fluorescent mint flavor.",
    "sources": [
@@ -3149,13 +3412,6 @@
      ]
     },
     {
-     "answer": "Fluorescence",
-     "tier": "well",
-     "aliases": [
-      "fluorescent"
-     ]
-    },
-    {
      "answer": "Chemiluminescence",
      "tier": "well",
      "aliases": [
@@ -3168,17 +3424,8 @@
      ]
     },
     {
-     "answer": "Phosphorescence",
-     "tier": "high",
-     "aliases": [
-      "phosphorescent",
-      "phosphor",
-      "lanthanide luminescence"
-     ]
-    },
-    {
      "answer": "Photoluminescence",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "photo",
       "photoluminescent",
@@ -3206,7 +3453,7 @@
     },
     {
      "answer": "Triboluminescence",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "tribo"
      ]
@@ -3249,15 +3496,6 @@
      ]
     },
     {
-     "answer": "Delayed fluorescence",
-     "tier": "mid",
-     "aliases": [
-      "thermally activated delayed fluorescence",
-      "TADF",
-      "delayed"
-     ]
-    },
-    {
      "answer": "Crystalloluminescence",
      "tier": "low",
      "aliases": [
@@ -3279,9 +3517,7 @@
      "aliases": [
       "upconversion",
       "photon upconversion",
-      "anti-stokes luminescence",
-      "triplet-triplet annihilation",
-      "two-photon luminescence"
+      "anti-stokes luminescence"
      ]
     },
     {
@@ -3305,13 +3541,6 @@
       "OSL",
       "photostimulated luminescence",
       "infrared stimulated luminescence"
-     ]
-    },
-    {
-     "answer": "Autofluorescence",
-     "tier": "low",
-     "aliases": [
-      "intrinsic fluorescence"
      ]
     },
     {
@@ -3339,41 +3568,33 @@
      ]
     },
     {
-     "answer": "Aggregation-induced emission",
-     "tier": "low",
-     "aliases": [
-      "AIE",
-      "aggregation induced luminescence"
-     ]
-    },
-    {
      "answer": "Magnetoluminescence",
      "tier": "low"
     },
     {
      "answer": "Lyoluminescence",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "lyo"
      ]
     },
     {
      "answer": "Cryoluminescence",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cryo"
      ]
     },
     {
      "answer": "Galvanoluminescence",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "galvano"
      ]
     },
     {
      "answer": "Pyroluminescence",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pyro",
       "flame luminescence"
@@ -3381,26 +3602,52 @@
     },
     {
      "answer": "Vapoluminescence",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Circularly polarized luminescence",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CPL"
      ]
+    },
+    {
+     "answer": "Luminescence",
+     "tier": "mid",
+     "aliases": [
+      "luminescent"
+     ]
+    },
+    {
+     "answer": "Autoluminescence",
+     "tier": "low"
+    },
+    {
+     "answer": "Anodoluminescence",
+     "tier": "low"
+    },
+    {
+     "answer": "Delayed luminescence",
+     "tier": "low"
+    },
+    {
+     "answer": "Two-photon luminescence",
+     "tier": "low"
     }
    ],
    "reject": [
     "incandescence",
     "luminol",
     "luciferase",
-    "iridescence"
+    "iridescence",
+    "fluorescence",
+    "phosphorescence",
+    "autofluorescence"
    ]
   },
   {
    "id": "fluorophores-07",
-   "text": "Name something that can ruin a fluorescence microscopy image",
+   "text": "Name something that can ruin a microscopy image",
    "difficulty": "easy",
    "family": "image-problems",
    "note": "Bleaching on purpose is a method too: FRAP burns out one spot and times how fast fresh fluorophores drift back in.",
@@ -3422,7 +3669,8 @@
       "degraded dye",
       "expired dye",
       "old dye",
-      "bleached sample"
+      "bleached sample",
+      "bleach"
      ]
     },
     {
@@ -3442,7 +3690,7 @@
     },
     {
      "answer": "Out of focus",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "blur",
       "blurry",
@@ -3584,7 +3832,7 @@
     },
     {
      "answer": "Dust",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "dirt",
       "dirty lens",
@@ -3622,7 +3870,8 @@
       "sunlight",
       "light exposure",
       "turning on the lights",
-      "phone light"
+      "phone light",
+      "room lights"
      ]
     },
     {
@@ -3642,14 +3891,12 @@
       "door slam",
       "bumping",
       "construction",
-      "subway",
       "bumped table",
       "tremor",
       "shaky hands",
       "slamming door",
       "loud noise",
-      "talking",
-      "train"
+      "talking"
      ]
     },
     {
@@ -3777,7 +4024,9 @@
       "too much oil",
       "oil leak",
       "water",
-      "bad oil"
+      "bad oil",
+      "wrong immersion",
+      "wrong immersion oil"
      ]
     },
     {
@@ -4047,7 +4296,7 @@
     },
     {
      "answer": "Hot pixels",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dead pixels",
       "hot pixel",
@@ -4058,14 +4307,14 @@
     },
     {
      "answer": "Cosmic rays",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cosmic ray"
      ]
     },
     {
      "answer": "Interference fringes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "moire",
       "moire pattern",
@@ -4078,7 +4327,7 @@
     },
     {
      "answer": "Tiling artifact",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "stitching",
       "stitching artifact",
@@ -4089,7 +4338,7 @@
     },
     {
      "answer": "Photoconversion",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "photoswitching",
       "photoactivation",
@@ -4098,7 +4347,7 @@
     },
     {
      "answer": "Reflections",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "reflection",
       "glare",
@@ -4111,7 +4360,7 @@
     },
     {
      "answer": "Temperature change",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "temperature",
       "thermal drift",
@@ -4122,26 +4371,53 @@
      ]
     },
     {
-     "answer": "Eyelashes or eye strain",
-     "tier": "off",
+     "answer": "Eyelashes",
+     "tier": "low",
      "aliases": [
       "eyelash",
-      "user error",
-      "human error",
-      "the user",
-      "me",
-      "rotation student",
-      "grad student"
+      "eye strain",
+      "tired eyes"
      ]
     },
     {
      "answer": "Deconvolution artifacts",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bad deconvolution",
       "reconstruction artifacts",
       "deconvolution",
       "ringing"
+     ]
+    },
+    {
+     "answer": "Focus drift",
+     "tier": "low"
+    },
+    {
+     "answer": "The subway",
+     "tier": "off",
+     "aliases": [
+      "subway",
+      "subway train",
+      "train",
+      "trains",
+      "passing train",
+      "passing subway",
+      "subway vibration",
+      "subway vibrations",
+      "MTA"
+     ]
+    },
+    {
+     "answer": "User error",
+     "tier": "low",
+     "aliases": [
+      "human error",
+      "the user",
+      "me",
+      "operator error",
+      "bad training",
+      "inexperience"
      ]
     }
    ],
@@ -4153,8 +4429,8 @@
   },
   {
    "id": "fluorophores-08",
-   "text": "Name a small-molecule fluorescent dye known by an abbreviation or code of six characters or fewer",
-   "difficulty": "easy",
+   "text": "Name a fluorescent dye known by its initials",
+   "difficulty": "medium",
    "family": "dye-codes",
    "note": "The number in Cy3 and Cy5 counts the methine carbons between the rings. Two extra carbons shift the glow from orange to far red.",
    "sources": [
@@ -4250,7 +4526,7 @@
     },
     {
      "answer": "ICG",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "indocyanine green",
       "cardiogreen"
@@ -4814,7 +5090,7 @@
     },
     {
      "answer": "FlAsH",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "FlAsH-EDT2"
      ]
@@ -4930,65 +5206,65 @@
     },
     {
      "answer": "NED",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SPQ",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MQAE",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TSQ",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "SBFI",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PBFI",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TNS",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DDAO",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "POPOP",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "PPO",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "APF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aminophenyl fluorescein"
      ]
     },
     {
      "answer": "HPF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hydroxyphenyl fluorescein"
      ]
     },
     {
      "answer": "DCM",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "TPE",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetraphenylethylene",
       "tetraphenylethene"
@@ -4996,32 +5272,32 @@
     },
     {
      "answer": "BOBO-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BOBO"
      ]
     },
     {
      "answer": "POPO-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "POPO"
      ]
     },
     {
      "answer": "BTC",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MANT",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N-methylanthraniloyl"
      ]
     },
     {
      "answer": "LDS751",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LDS 751",
       "LDS-751"
@@ -5029,22 +5305,22 @@
     },
     {
      "answer": "TPB",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetraphenylbutadiene"
      ]
     },
     {
      "answer": "DASPEI",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DASPMI",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "DFHBI",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HBI",
       "DFHBI-1T"
@@ -5052,41 +5328,103 @@
     },
     {
      "answer": "MC540",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "merocyanine 540"
      ]
     },
     {
      "answer": "NAO",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nonyl acridine orange"
      ]
     },
     {
      "answer": "EthD-1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ethidium homodimer"
+     ]
+    },
+    {
+     "answer": "GFP",
+     "tier": "well",
+     "aliases": [
+      "green fluorescent protein",
+      "EGFP"
+     ]
+    },
+    {
+     "answer": "YFP",
+     "tier": "mid",
+     "aliases": [
+      "yellow fluorescent protein"
+     ]
+    },
+    {
+     "answer": "RFP",
+     "tier": "mid",
+     "aliases": [
+      "red fluorescent protein"
+     ]
+    },
+    {
+     "answer": "CFP",
+     "tier": "mid",
+     "aliases": [
+      "cyan fluorescent protein"
+     ]
+    },
+    {
+     "answer": "PE",
+     "tier": "high",
+     "aliases": [
+      "phycoerythrin",
+      "R-PE"
+     ]
+    },
+    {
+     "answer": "APC",
+     "tier": "high",
+     "aliases": [
+      "allophycocyanin"
+     ]
+    },
+    {
+     "answer": "PerCP",
+     "tier": "mid",
+     "aliases": [
+      "PerCP-Cy5.5"
+     ]
+    },
+    {
+     "answer": "PE-Cy7",
+     "tier": "low",
+     "aliases": [
+      "PE-Cy5"
+     ]
+    },
+    {
+     "answer": "APC-Cy7",
+     "tier": "low"
+    },
+    {
+     "answer": "BV421",
+     "tier": "low",
+     "aliases": [
+      "Brilliant Violet 421",
+      "BV"
      ]
     }
    ],
    "reject": [
-    "GFP",
-    "YFP",
-    "RFP",
-    "CFP",
-    "PE",
-    "APC",
-    "PerCP",
     "NADH",
     "BHQ",
     "FRET",
     "DMSO",
     "MTT",
     "DABCYL",
-    "EGFP",
     "HRP"
    ]
   },
@@ -5629,7 +5967,7 @@
   },
   {
    "id": "fluorophores-10",
-   "text": "Name a fixed laser line, in nanometers, used on confocal, STED or flow cytometry instruments",
+   "text": "Name the wavelength of a laser used in microscopy or flow cytometry",
    "difficulty": "medium",
    "family": "laser-lines",
    "note": "The 488 nm line comes from excited argon ions. It became so standard that many dyes are now designed to match it.",
@@ -5650,7 +5988,7 @@
     },
     {
      "answer": "405",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "405 nm",
       "405 nanometers"
@@ -5658,7 +5996,7 @@
     },
     {
      "answer": "561",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "561 nm",
       "561 nanometers"
@@ -5678,7 +6016,7 @@
     },
     {
      "answer": "640",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "640 nm",
       "640 nanometers"
@@ -5686,7 +6024,7 @@
     },
     {
      "answer": "532",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "532 nm",
       "532 nanometers"
@@ -5694,7 +6032,7 @@
     },
     {
      "answer": "594",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "594 nm",
       "594 nanometers",
@@ -5724,7 +6062,7 @@
     },
     {
      "answer": "647",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "647 nm",
       "647 nanometers",
@@ -6046,7 +6384,7 @@
     },
     {
      "answer": "325",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "325 nm",
       "325 nanometers"
@@ -6054,7 +6392,7 @@
     },
     {
      "answer": "320",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "320 nm",
       "320 nanometers"
@@ -6062,7 +6400,7 @@
     },
     {
      "answer": "413",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "413 nm",
       "413 nanometers"
@@ -6070,7 +6408,7 @@
     },
     {
      "answer": "415",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "415 nm",
       "415 nanometers"
@@ -6078,7 +6416,7 @@
     },
     {
      "answer": "592",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "592 nm",
       "592 nanometers"
@@ -6086,7 +6424,7 @@
     },
     {
      "answer": "595",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "595 nm",
       "595 nanometers"
@@ -6094,7 +6432,7 @@
     },
     {
      "answer": "530",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "530 nm",
       "530 nanometers",
@@ -6104,7 +6442,7 @@
     },
     {
      "answer": "612",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "612 nm",
       "612 nanometers",
@@ -6116,7 +6454,7 @@
     },
     {
      "answer": "628",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "628 nm",
       "628 nanometers"
@@ -6124,7 +6462,7 @@
     },
     {
      "answer": "676",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "676 nm",
       "676 nanometers",
@@ -6134,7 +6472,7 @@
     },
     {
      "answer": "685",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "685 nm",
       "685 nanometers"
@@ -6142,7 +6480,7 @@
     },
     {
      "answer": "752",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "752 nm",
       "752 nanometers",
@@ -6152,7 +6490,7 @@
     },
     {
      "answer": "780",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "780 nm",
       "780 nanometers"
@@ -6160,10 +6498,122 @@
     },
     {
      "answer": "1040",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1040 nm",
       "1040 nanometers"
+     ]
+    },
+    {
+     "answer": "700",
+     "tier": "low",
+     "aliases": [
+      "700 nm"
+     ]
+    },
+    {
+     "answer": "750",
+     "tier": "low",
+     "aliases": [
+      "750 nm"
+     ]
+    },
+    {
+     "answer": "800",
+     "tier": "low",
+     "aliases": [
+      "800 nm"
+     ]
+    },
+    {
+     "answer": "850",
+     "tier": "low",
+     "aliases": [
+      "850 nm"
+     ]
+    },
+    {
+     "answer": "900",
+     "tier": "low",
+     "aliases": [
+      "900 nm"
+     ]
+    },
+    {
+     "answer": "940",
+     "tier": "low",
+     "aliases": [
+      "940 nm"
+     ]
+    },
+    {
+     "answer": "960",
+     "tier": "low",
+     "aliases": [
+      "960 nm"
+     ]
+    },
+    {
+     "answer": "980",
+     "tier": "low",
+     "aliases": [
+      "980 nm"
+     ]
+    },
+    {
+     "answer": "1030",
+     "tier": "low",
+     "aliases": [
+      "1030 nm"
+     ]
+    },
+    {
+     "answer": "450",
+     "tier": "low",
+     "aliases": [
+      "450 nm"
+     ]
+    },
+    {
+     "answer": "520",
+     "tier": "low",
+     "aliases": [
+      "520 nm"
+     ]
+    },
+    {
+     "answer": "671",
+     "tier": "low",
+     "aliases": [
+      "671 nm"
+     ]
+    },
+    {
+     "answer": "690",
+     "tier": "low",
+     "aliases": [
+      "690 nm"
+     ]
+    },
+    {
+     "answer": "1300",
+     "tier": "low",
+     "aliases": [
+      "1300 nm"
+     ]
+    },
+    {
+     "answer": "1700",
+     "tier": "low",
+     "aliases": [
+      "1700 nm"
+     ]
+    },
+    {
+     "answer": "860",
+     "tier": "low",
+     "aliases": [
+      "860 nm"
      ]
     }
    ]
@@ -6485,7 +6935,7 @@
   },
   {
    "id": "fluorophores-12",
-   "text": "Name a law, effect, rule, diagram or part in fluorescence or microscopy that carries a person's name (SI units do not count)",
+   "text": "Name a microscopy or fluorescence term named after a person",
    "difficulty": "medium",
    "family": "optics-eponyms",
    "note": "Abbe's formula for the resolution limit of a microscope is engraved on his memorial in Jena, Germany.",
@@ -6493,7 +6943,8 @@
     "Wikipedia, Ernst Abbe, https://en.wikipedia.org/wiki/Ernst_Abbe",
     "Wikipedia, Fluorescence (Stokes shift, Kasha and Vavilov rules, Franck-Condon), https://en.wikipedia.org/wiki/Fluorescence",
     "Lakowicz, Quenching of Fluorescence chapter (Stern-Volmer), https://diverdi.colostate.edu/C372/experiments/steady%20state%20fluorescence%20of%20quinine%20and%20quenching%20by%20chloride/references/nice%20intro%20to%20quenching%20-%20lakowitz.pdf",
-    "General knowledge: named terms taught in optics, photophysics and microscopy courses"
+    "General knowledge: named terms taught in optics, photophysics and microscopy courses",
+    "General knowledge: the Pap stain is named after George Papanicolaou, taught in cell biology and medicine"
    ],
    "answers": [
     {
@@ -6517,7 +6968,7 @@
     },
     {
      "answer": "Förster resonance energy transfer",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "forster",
       "FRET",
@@ -6605,7 +7056,7 @@
     },
     {
      "answer": "Airy disk",
-     "tier": "mid",
+     "tier": "low",
      "aliases": [
       "airy",
       "airy pattern",
@@ -6620,7 +7071,8 @@
      "aliases": [
       "dexter",
       "dexter exchange",
-      "dexter electron transfer"
+      "dexter electron transfer",
+      "Dexter transfer"
      ]
     },
     {
@@ -6690,7 +7142,8 @@
       "planck relation",
       "planck-einstein relation",
       "planck's law",
-      "planck equation"
+      "planck equation",
+      "Planck constant"
      ]
     },
     {
@@ -7037,7 +7490,7 @@
     },
     {
      "answer": "Kasha-Vavilov rule",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vavilov",
       "vavilov's rule",
@@ -7046,7 +7499,7 @@
     },
     {
      "answer": "El-Sayed's rule",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "el-sayed",
       "el sayed"
@@ -7054,7 +7507,7 @@
     },
     {
      "answer": "Grotthuss-Draper law",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "grotthuss",
       "draper",
@@ -7063,7 +7516,7 @@
     },
     {
      "answer": "Hoffman modulation contrast",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hoffman",
       "hoffman modulation"
@@ -7071,7 +7524,7 @@
     },
     {
      "answer": "Pockels cell",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pockels",
       "pockels effect"
@@ -7079,7 +7532,7 @@
     },
     {
      "answer": "Kerr effect",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kerr",
       "kerr gate",
@@ -7088,21 +7541,21 @@
     },
     {
      "answer": "Kautsky effect",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kautsky"
      ]
     },
     {
      "answer": "Rheinberg illumination",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rheinberg"
      ]
     },
     {
      "answer": "Sparrow limit",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sparrow",
       "sparrow criterion"
@@ -7110,14 +7563,14 @@
     },
     {
      "answer": "Marcus theory",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "marcus"
      ]
     },
     {
      "answer": "Huygens principle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "huygens",
       "huygens-fresnel"
@@ -7125,7 +7578,7 @@
     },
     {
      "answer": "Richardson-Lucy deconvolution",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "richardson-lucy",
       "lucy-richardson"
@@ -7133,7 +7586,7 @@
     },
     {
      "answer": "Herzberg-Teller coupling",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "herzberg-teller",
       "herzberg"
@@ -7141,7 +7594,7 @@
     },
     {
      "answer": "Rehm-Weller equation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rehm-weller",
       "weller"
@@ -7149,25 +7602,154 @@
     },
     {
      "answer": "Stark-Einstein law",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "stark-einstein"
      ]
     },
     {
      "answer": "Shack-Hartmann sensor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "shack-hartmann",
       "hartmann"
+     ]
+    },
+    {
+     "answer": "Stokes radius",
+     "tier": "low"
+    },
+    {
+     "answer": "Scheimpflug principle",
+     "tier": "low",
+     "aliases": [
+      "Scheimpflug"
+     ]
+    },
+    {
+     "answer": "Fraunhofer diffraction",
+     "tier": "low",
+     "aliases": [
+      "Fraunhofer"
+     ]
+    },
+    {
+     "answer": "Brownian motion",
+     "tier": "mid",
+     "aliases": [
+      "Brownian"
+     ]
+    },
+    {
+     "answer": "Fick's law",
+     "tier": "low"
+    },
+    {
+     "answer": "Gram stain",
+     "tier": "high",
+     "aliases": [
+      "gram",
+      "gram staining",
+      "gram-positive",
+      "gram-negative"
+     ]
+    },
+    {
+     "answer": "Golgi stain",
+     "tier": "low",
+     "aliases": [
+      "golgi",
+      "golgi staining"
+     ]
+    },
+    {
+     "answer": "Giemsa stain",
+     "tier": "low",
+     "aliases": [
+      "giemsa"
+     ]
+    },
+    {
+     "answer": "Nissl stain",
+     "tier": "low",
+     "aliases": [
+      "nissl"
+     ]
+    },
+    {
+     "answer": "Ziehl-Neelsen stain",
+     "tier": "low",
+     "aliases": [
+      "ziehl-neelsen"
+     ]
+    },
+    {
+     "answer": "Wright stain",
+     "tier": "low",
+     "aliases": [
+      "wright",
+      "wrights stain"
+     ]
+    },
+    {
+     "answer": "Masson trichrome",
+     "tier": "low",
+     "aliases": [
+      "masson",
+      "masson stain"
+     ]
+    },
+    {
+     "answer": "Romanowsky stain",
+     "tier": "low",
+     "aliases": [
+      "romanowsky"
+     ]
+    },
+    {
+     "answer": "Petri dish",
+     "tier": "low",
+     "aliases": [
+      "petri"
+     ]
+    },
+    {
+     "answer": "Feulgen stain",
+     "tier": "low",
+     "aliases": [
+      "feulgen"
+     ]
+    },
+    {
+     "answer": "Pap smear",
+     "tier": "off",
+     "aliases": [
+      "Pap stain",
+      "Pap test",
+      "Pap",
+      "Papanicolaou",
+      "Papanicolaou stain",
+      "Papanicolaou test"
+     ]
+    },
+    {
+     "answer": "Zeeman effect",
+     "tier": "low",
+     "aliases": [
+      "zeeman"
+     ]
+    },
+    {
+     "answer": "Compton scattering",
+     "tier": "low",
+     "aliases": [
+      "compton"
      ]
     }
    ],
    "reject": [
     "hoechst",
     "coomassie",
-    "gram stain",
-    "golgi",
     "michaelis",
     "nernst"
    ]
@@ -8024,7 +8606,7 @@
   },
   {
    "id": "fluorophores-15",
-   "text": "Name a fluorescence-based technique whose abbreviation starts with F",
+   "text": "Name a fluorescence technique whose abbreviation starts with F",
    "difficulty": "medium",
    "family": "f-acronyms",
    "note": "Purists read the F in FRET as Förster, not fluorescence, because no real photon passes from donor to acceptor.",
@@ -8043,7 +8625,8 @@
       "fluorescence resonance energy transfer",
       "smFRET",
       "foerster resonance energy transfer",
-      "FRET microscopy"
+      "FRET microscopy",
+      "FRET imaging"
      ]
     },
     {
@@ -8055,7 +8638,7 @@
     },
     {
      "answer": "FACS",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "fluorescence-activated cell sorting",
       "fluorescence activated cell sorting",
@@ -8064,7 +8647,7 @@
     },
     {
      "answer": "FISH",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "fluorescence in situ hybridization",
       "fluorescent in situ hybridization",
@@ -8080,7 +8663,8 @@
      "aliases": [
       "fluorescence lifetime imaging",
       "fluorescence lifetime imaging microscopy",
-      "FLIM-FRET"
+      "FLIM-FRET",
+      "FLI"
      ]
     },
     {
@@ -8092,19 +8676,20 @@
       "fluorescence polarisation",
       "fluorescence polarization assay",
       "FPIA",
-      "fiber photometry"
+      "fiber photometry",
+      "FP assay"
      ]
     },
     {
      "answer": "FCS",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "fluorescence correlation spectroscopy"
      ]
     },
     {
      "answer": "FLIP",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "fluorescence loss in photobleaching"
      ]
@@ -8278,28 +8863,28 @@
     },
     {
      "answer": "FUCCI",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "fluorescent ubiquitination-based cell cycle indicator"
      ]
     },
     {
      "answer": "FLAP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluorescence localization after photobleaching"
      ]
     },
     {
      "answer": "FDAP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluorescence decay after photoactivation"
      ]
     },
     {
      "answer": "FIDA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluorescence intensity distribution analysis",
       "flow-induced dispersion analysis"
@@ -8307,14 +8892,14 @@
     },
     {
      "answer": "FAIM",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluorescence anisotropy imaging microscopy"
      ]
     },
     {
      "answer": "FSCS",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluorescence spectral correlation spectroscopy",
       "FLCS",
@@ -8323,7 +8908,7 @@
     },
     {
      "answer": "FTSA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluorescence-based thermal shift assay",
       "fluorescent thermal shift assay",
@@ -8807,7 +9392,7 @@
   },
   {
    "id": "fluorophores-17",
-   "text": "Name a molecule made by living things that fluoresces by itself (GFP and its relatives do not count)",
+   "text": "Name a natural molecule that fluoresces by itself",
    "difficulty": "medium",
    "family": "natural-fluorophores",
    "note": "In the 1560s, Spanish writers described a Mexican wood that turned water blue: the oldest known record of fluorescence.",
@@ -8874,7 +9459,9 @@
       "FMN",
       "flavins",
       "flavin adenine dinucleotide",
-      "flavin mononucleotide"
+      "flavin mononucleotide",
+      "riboflavin-5-phosphate",
+      "riboflavin phosphate"
      ]
     },
     {
@@ -8891,7 +9478,7 @@
     },
     {
      "answer": "Curcumin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "turmeric"
      ]
@@ -9309,11 +9896,11 @@
     },
     {
      "answer": "Matlaline",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hyloin-L1",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hyloin",
       "hyloins"
@@ -9321,7 +9908,7 @@
     },
     {
      "answer": "Pentosidine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "AGEs",
       "advanced glycation end products"
@@ -9329,14 +9916,14 @@
     },
     {
      "answer": "Wybutosine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Y base"
      ]
     },
     {
      "answer": "Anthraquinone (emodin)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "emodin",
       "anthraquinone",
@@ -9346,7 +9933,7 @@
     },
     {
      "answer": "Aureolic acid antibiotic (mithramycin)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mithramycin",
       "chromomycin",
@@ -9356,39 +9943,39 @@
     },
     {
      "answer": "Yohimbine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Reserpine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cinchonidine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Epicocconone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Violacein",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Staurosporine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Papaverine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lumazine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tryptamine alkaloid (psilocybin, DMT)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tryptamine",
       "psilocybin",
@@ -9399,11 +9986,43 @@
     },
     {
      "answer": "Griseofulvin",
-     "tier": "off"
+     "tier": "low"
+    },
+    {
+     "answer": "GFP",
+     "tier": "well",
+     "aliases": [
+      "green fluorescent protein"
+     ]
+    },
+    {
+     "answer": "Protein",
+     "tier": "low",
+     "aliases": [
+      "proteins"
+     ]
+    },
+    {
+     "answer": "Aromatic amino acids",
+     "tier": "low",
+     "aliases": [
+      "aromatic amino acid"
+     ]
+    },
+    {
+     "answer": "Chitin",
+     "tier": "low"
+    },
+    {
+     "answer": "DsRed",
+     "tier": "low",
+     "aliases": [
+      "red fluorescent protein",
+      "RFP"
+     ]
     }
    ],
    "reject": [
-    "GFP",
     "DAPI",
     "heme",
     "hemoglobin",
@@ -10026,7 +10645,7 @@
   },
   {
    "id": "fluorophores-19",
-   "text": "Name a dye, stain or pigment named after a real place (old spellings and forms like Prussian count)",
+   "text": "Name a dye or pigment named after a place",
    "difficulty": "medium",
    "family": "place-names",
    "note": "Hoechst dyes carry the maker's serial number, so Hoechst 33342 was the 33,342nd compound the German company made.",
@@ -10059,7 +10678,7 @@
     },
     {
      "answer": "Prussian blue",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "berlin blue",
       "prussian",
@@ -10089,7 +10708,7 @@
     },
     {
      "answer": "Coomassie blue",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "coomassie",
       "coomassie brilliant blue",
@@ -10155,7 +10774,7 @@
     },
     {
      "answer": "Magenta",
-     "tier": "mid"
+     "tier": "off"
     },
     {
      "answer": "Sudan black",
@@ -10340,7 +10959,9 @@
      "tier": "low",
      "aliases": [
       "cologne",
-      "cassel earth"
+      "cassel earth",
+      "Kassel brown",
+      "Cassel brown"
      ]
     },
     {
@@ -10444,42 +11065,42 @@
     },
     {
      "answer": "Gig Harbor Green",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gig harbor"
      ]
     },
     {
      "answer": "Pennsylvania Green",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pennsylvania"
      ]
     },
     {
      "answer": "Singapore Green",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "singapore"
      ]
     },
     {
      "answer": "Virginia Orange",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "virginia"
      ]
     },
     {
      "answer": "Brunswick green",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "brunswick"
      ]
     },
     {
      "answer": "Guinea green B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "guinea green",
       "guinea"
@@ -10487,7 +11108,7 @@
     },
     {
      "answer": "Berkeley Red",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "berkeley",
       "BeRST"
@@ -10495,14 +11116,14 @@
     },
     {
      "answer": "Armenian bole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "armenian"
      ]
     },
     {
      "answer": "Verona green",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "verona",
       "verona green earth",
@@ -10511,7 +11132,7 @@
     },
     {
      "answer": "Pozzuoli red",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pozzuoli",
       "pozzolana red"
@@ -10519,14 +11140,14 @@
     },
     {
      "answer": "Cyprus umber",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cyprus"
      ]
     },
     {
      "answer": "Manchester brown",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "manchester",
       "manchester yellow"
@@ -10534,14 +11155,14 @@
     },
     {
      "answer": "Bremen blue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bremen"
      ]
     },
     {
      "answer": "Florentine lake",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "florentine",
       "florence"
@@ -10549,17 +11170,29 @@
     },
     {
      "answer": "Munich lake",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "munich"
      ]
     },
     {
      "answer": "Gamboge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cambodia"
      ]
+    },
+    {
+     "answer": "Spanish brown",
+     "tier": "low"
+    },
+    {
+     "answer": "Magdala red",
+     "tier": "low"
+    },
+    {
+     "answer": "Solferino",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -10573,7 +11206,7 @@
   },
   {
    "id": "fluorophores-20",
-   "text": "Name a property or number scientists use to choose or compare fluorescent dyes",
+   "text": "Name something you would think about when choosing a fluorescent dye",
    "difficulty": "medium",
    "family": "dye-properties",
    "note": "Brightness is two numbers multiplied: how strongly a dye absorbs (extinction coefficient) and how often it emits (quantum yield).",
@@ -10585,7 +11218,7 @@
    "answers": [
     {
      "answer": "Quantum yield",
-     "tier": "well",
+     "tier": "high",
      "aliases": [
       "QY",
       "fluorescence quantum yield",
@@ -10624,7 +11257,10 @@
       "em max",
       "emission spectrum",
       "spectrum",
-      "spectra"
+      "spectra",
+      "emission color",
+      "what channel",
+      "channel"
      ]
     },
     {
@@ -10641,7 +11277,7 @@
     },
     {
      "answer": "Brightness",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "intensity",
       "molecular brightness",
@@ -10651,7 +11287,7 @@
     },
     {
      "answer": "Photostability",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "photobleaching",
       "bleaching",
@@ -10724,8 +11360,7 @@
      "answer": "Cost",
      "tier": "mid",
      "aliases": [
-      "price",
-      "availability"
+      "price"
      ]
     },
     {
@@ -10748,7 +11383,10 @@
       "bleedthrough",
       "spectral crosstalk",
       "spillover coefficient",
-      "compatibility with other dyes"
+      "compatibility with other dyes",
+      "multiplexing",
+      "what other dyes I'm using",
+      "other dyes"
      ]
     },
     {
@@ -10780,7 +11418,8 @@
       "forster",
       "FRET efficiency",
       "FRET pair",
-      "forster radius"
+      "forster radius",
+      "FRET compatibility"
      ]
     },
     {
@@ -10815,7 +11454,12 @@
       "handle",
       "linker",
       "conjugation",
-      "attachment"
+      "attachment",
+      "labeling method",
+      "maleimide",
+      "NHS ester",
+      "click chemistry",
+      "labeling chemistry"
      ]
     },
     {
@@ -10848,7 +11492,8 @@
       "dynamic range",
       "signal-to-noise",
       "signal to noise ratio",
-      "signal to background"
+      "signal to background",
+      "fluorogenic"
      ]
     },
     {
@@ -10892,7 +11537,8 @@
       "Kd",
       "binding affinity",
       "dissociation constant",
-      "target"
+      "target",
+      "what it binds"
      ]
     },
     {
@@ -10913,7 +11559,8 @@
       "storage stability",
       "reduction resistance",
       "thiol stability",
-      "metabolic stability"
+      "metabolic stability",
+      "storage"
      ]
     },
     {
@@ -10926,7 +11573,11 @@
       "filter set",
       "laser",
       "filter",
-      "instrument compatibility"
+      "instrument compatibility",
+      "compatibility with filters",
+      "laser lines",
+      "what lasers you have",
+      "filter sets"
      ]
     },
     {
@@ -10963,18 +11614,18 @@
     },
     {
      "answer": "Dark fraction",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Saturation intensity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "saturation"
      ]
     },
     {
      "answer": "Correction factor at 280 nm",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CF280",
       "correction factor",
@@ -10983,7 +11634,7 @@
     },
     {
      "answer": "Lactone-zwitterion equilibrium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "KL-Z",
       "KLZ",
@@ -10994,7 +11645,7 @@
     },
     {
      "answer": "Polarization or anisotropy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anisotropy",
       "polarization",
@@ -11005,7 +11656,7 @@
     },
     {
      "answer": "Radiative rate constant",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "radiative rate",
       "kr",
@@ -11016,7 +11667,7 @@
     },
     {
      "answer": "Purity",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HPLC purity",
       "dye purity"
@@ -11024,18 +11675,87 @@
     },
     {
      "answer": "Survival fraction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "switching cycles",
       "number of switching cycles",
       "fatigue resistance"
+     ]
+    },
+    {
+     "answer": "Live cell compatibility",
+     "tier": "mid",
+     "aliases": [
+      "live cell compatible",
+      "live-cell compatible"
+     ]
+    },
+    {
+     "answer": "Autofluorescence",
+     "tier": "low",
+     "aliases": [
+      "background autofluorescence"
+     ]
+    },
+    {
+     "answer": "In vivo use",
+     "tier": "low",
+     "aliases": [
+      "in vivo"
+     ]
+    },
+    {
+     "answer": "Tissue penetration",
+     "tier": "low",
+     "aliases": [
+      "near infrared",
+      "NIR"
+     ]
+    },
+    {
+     "answer": "Degree of labeling",
+     "tier": "low",
+     "aliases": [
+      "dye-to-protein ratio"
+     ]
+    },
+    {
+     "answer": "Already in the freezer",
+     "tier": "off",
+     "aliases": [
+      "availability",
+      "in stock",
+      "in the freezer",
+      "freezer",
+      "lab already has it",
+      "what the lab has",
+      "what the lab already has",
+      "what we have",
+      "what we already have",
+      "already have it",
+      "whatever is in the freezer",
+      "whats in the freezer",
+      "in the lab",
+      "fridge",
+      "leftovers",
+      "free sample",
+      "free samples"
+     ]
+    },
+    {
+     "answer": "Vendor",
+     "tier": "low",
+     "aliases": [
+      "brand",
+      "supplier",
+      "company"
      ]
     }
    ]
   },
   {
    "id": "fluorophores-21",
-   "text": "Name an Alexa Fluor dye (the number alone is enough)",
+   "text": "Name an Alexa Fluor dye, by number",
    "difficulty": "medium",
    "family": "alexa-numbers",
    "note": "The number is a rough guide to excitation, not a measurement: Alexa Fluor 488 really peaks at 495 nm, and 546 at 556 nm.",
@@ -11054,7 +11774,11 @@
       "AF488",
       "A488",
       "AF 488 dye",
-      "alexafluor 488"
+      "alexafluor 488",
+      "488 plus",
+      "Alexa Fluor 488 plus",
+      "Alexa Fluor Plus 488",
+      "Plus 488"
      ]
     },
     {
@@ -11066,12 +11790,16 @@
       "AF647",
       "A647",
       "AF 647 dye",
-      "alexafluor 647"
+      "alexafluor 647",
+      "647 plus",
+      "Alexa Fluor 647 plus",
+      "Alexa Fluor Plus 647",
+      "Plus 647"
      ]
     },
     {
      "answer": "Alexa Fluor 594",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "594",
       "Alexa 594",
@@ -11082,7 +11810,7 @@
     },
     {
      "answer": "Alexa Fluor 568",
-     "tier": "high",
+     "tier": "well",
      "aliases": [
       "568",
       "Alexa 568",
@@ -11099,12 +11827,16 @@
       "Alexa 555",
       "AF555",
       "A555",
-      "AF 555 dye"
+      "AF 555 dye",
+      "555 plus",
+      "Alexa Fluor 555 plus",
+      "Alexa Fluor Plus 555",
+      "Plus 555"
      ]
     },
     {
      "answer": "Alexa Fluor 546",
-     "tier": "high",
+     "tier": "mid",
      "aliases": [
       "546",
       "Alexa 546",
@@ -11115,7 +11847,7 @@
     },
     {
      "answer": "Alexa Fluor 405",
-     "tier": "mid",
+     "tier": "high",
      "aliases": [
       "405",
       "Alexa 405",
@@ -11170,7 +11902,7 @@
     },
     {
      "answer": "Alexa Fluor 750",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "750",
       "Alexa 750",
@@ -11250,7 +11982,7 @@
     },
     {
      "answer": "Alexa Fluor 430",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "430",
       "Alexa 430",
@@ -11261,7 +11993,7 @@
     },
     {
      "answer": "Alexa Fluor 610",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "610",
       "Alexa 610",
@@ -11272,7 +12004,7 @@
     },
     {
      "answer": "Alexa Fluor 635",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "635",
       "Alexa 635",
@@ -11283,7 +12015,7 @@
     },
     {
      "answer": "Alexa Fluor 500",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "500",
       "Alexa 500",

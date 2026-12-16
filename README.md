@@ -5,8 +5,8 @@ A daily chemical biology game for TPCB students: **https://adavasam.github.io/tp
 Seven prompts a day, 25 seconds each. Every answer is a band on a gel. The answer everyone gives is
 stuck in the well; the rarer yours is, the farther it runs and the more it scores (700 is perfect).
 
-**Status: beta.** Only prompts listed in `content/ready.json` are in the game. Each passed an accuracy check and a
-missing-answer check, and all but one a blind play-test with simulated students. Everything else in `content/banks/` is a draft or retired.
+**Status:** 182 days of questions, December 15, 2026 to June 14, 2027. Only prompts listed in `content/ready.json` are
+in the game. Each passed a blind guessing test and a fact-check. Other prompts in `content/banks/` are retired drafts.
 
 Each day has five easy prompts and two medium ones, including one about New York and one about TPCB, campus
 or lab life. Prompts are broad on purpose: the challenge is finding a rare answer, not decoding the question.
@@ -33,7 +33,8 @@ issue with the prompt and a source.
 1. Edit or add a file in `content/banks/`. The rules and format are in `content/AUTHORING.md`.
 2. `node tools/check-bank.mjs content/banks/<topic>.json`
 3. Fixing a prompt that is already scheduled: `node tools/refresh.mjs` updates the day files in place.
-   Building a new schedule: `node tools/schedule.mjs --days 182 --start YYYY-MM-DD` (this reshuffles every day).
+   Building a new schedule: `node tools/schedule.mjs --days 182 --start 2026-12-15 --keep N`, where N is how many
+   days have been played. Later days are reshuffled. It takes a few minutes.
 4. `node --test && node tools/validate.mjs`, then push to `main`. GitHub Actions checks and deploys.
 
 Tiers are editorial estimates of how often chemical biologists would give an answer, not player data. The one

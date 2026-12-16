@@ -1,0 +1,8756 @@
+{
+ "topic": "nature-mix",
+ "prompts": [
+  {
+   "id": "nature-mix-01",
+   "text": "Name a kind of shark, whale or dolphin",
+   "difficulty": "easy",
+   "family": "sharks-whales",
+   "note": "The orca, or killer whale, is really the largest member of the dolphin family.",
+   "sources": [
+    "General knowledge: marine mammals and sharks from any aquarium or intro biology course"
+   ],
+   "answers": [
+    {
+     "answer": "Great white shark",
+     "tier": "well",
+     "aliases": [
+      "great white",
+      "white shark",
+      "jaws"
+     ]
+    },
+    {
+     "answer": "Blue whale",
+     "tier": "well",
+     "aliases": [
+      "blue"
+     ]
+    },
+    {
+     "answer": "Orca",
+     "tier": "well",
+     "aliases": [
+      "killer whale",
+      "orcas"
+     ]
+    },
+    {
+     "answer": "Hammerhead shark",
+     "tier": "well",
+     "aliases": [
+      "hammerhead"
+     ]
+    },
+    {
+     "answer": "Bottlenose dolphin",
+     "tier": "high",
+     "aliases": [
+      "bottlenose"
+     ]
+    },
+    {
+     "answer": "Humpback whale",
+     "tier": "high",
+     "aliases": [
+      "humpback"
+     ]
+    },
+    {
+     "answer": "Sperm whale",
+     "tier": "high",
+     "aliases": [
+      "cachalot",
+      "moby dick",
+      "sperm"
+     ]
+    },
+    {
+     "answer": "Tiger shark",
+     "tier": "high",
+     "aliases": [
+      "tiger"
+     ]
+    },
+    {
+     "answer": "Whale shark",
+     "tier": "high"
+    },
+    {
+     "answer": "Beluga whale",
+     "tier": "high",
+     "aliases": [
+      "beluga",
+      "white whale"
+     ]
+    },
+    {
+     "answer": "Bull shark",
+     "tier": "high",
+     "aliases": [
+      "bull"
+     ]
+    },
+    {
+     "answer": "Narwhal",
+     "tier": "high",
+     "aliases": [
+      "narwhale"
+     ]
+    },
+    {
+     "answer": "Nurse shark",
+     "tier": "mid",
+     "aliases": [
+      "nurse"
+     ]
+    },
+    {
+     "answer": "Megalodon",
+     "tier": "mid",
+     "aliases": [
+      "meg",
+      "the meg",
+      "megalodon shark"
+     ]
+    },
+    {
+     "answer": "Gray whale",
+     "tier": "mid",
+     "aliases": [
+      "grey whale",
+      "gray"
+     ]
+    },
+    {
+     "answer": "Right whale",
+     "tier": "mid",
+     "aliases": [
+      "north atlantic right whale",
+      "southern right whale",
+      "right"
+     ]
+    },
+    {
+     "answer": "Mako shark",
+     "tier": "mid",
+     "aliases": [
+      "mako",
+      "shortfin mako"
+     ]
+    },
+    {
+     "answer": "Lemon shark",
+     "tier": "mid",
+     "aliases": [
+      "lemon"
+     ]
+    },
+    {
+     "answer": "Pilot whale",
+     "tier": "mid",
+     "aliases": [
+      "short finned pilot whale",
+      "long finned pilot whale",
+      "pilot"
+     ]
+    },
+    {
+     "answer": "Blue shark",
+     "tier": "mid"
+    },
+    {
+     "answer": "Reef shark",
+     "tier": "mid",
+     "aliases": [
+      "blacktip reef shark",
+      "whitetip reef shark",
+      "gray reef shark",
+      "caribbean reef shark",
+      "reef"
+     ]
+    },
+    {
+     "answer": "Pink river dolphin",
+     "tier": "mid",
+     "aliases": [
+      "river dolphin",
+      "amazon river dolphin",
+      "pink dolphin",
+      "boto",
+      "pink river"
+     ]
+    },
+    {
+     "answer": "Minke whale",
+     "tier": "mid",
+     "aliases": [
+      "minke",
+      "minky whale"
+     ]
+    },
+    {
+     "answer": "Fin whale",
+     "tier": "mid",
+     "aliases": [
+      "finback whale",
+      "fin back",
+      "fin"
+     ]
+    },
+    {
+     "answer": "Basking shark",
+     "tier": "mid",
+     "aliases": [
+      "basking"
+     ]
+    },
+    {
+     "answer": "Goblin shark",
+     "tier": "mid",
+     "aliases": [
+      "goblin"
+     ]
+    },
+    {
+     "answer": "Leopard shark",
+     "tier": "mid",
+     "aliases": [
+      "leopard"
+     ]
+    },
+    {
+     "answer": "Greenland shark",
+     "tier": "mid",
+     "aliases": [
+      "greenland"
+     ]
+    },
+    {
+     "answer": "Spinner dolphin",
+     "tier": "mid",
+     "aliases": [
+      "spinner"
+     ]
+    },
+    {
+     "answer": "Porpoise",
+     "tier": "mid",
+     "aliases": [
+      "harbor porpoise",
+      "harbour porpoise"
+     ]
+    },
+    {
+     "answer": "Bowhead whale",
+     "tier": "mid",
+     "aliases": [
+      "bowhead"
+     ]
+    },
+    {
+     "answer": "Thresher shark",
+     "tier": "low",
+     "aliases": [
+      "thresher"
+     ]
+    },
+    {
+     "answer": "Sand tiger shark",
+     "tier": "low",
+     "aliases": [
+      "sandtiger",
+      "ragged tooth shark"
+     ]
+    },
+    {
+     "answer": "Blacktip shark",
+     "tier": "low",
+     "aliases": [
+      "blacktip"
+     ]
+    },
+    {
+     "answer": "Oceanic whitetip shark",
+     "tier": "low",
+     "aliases": [
+      "oceanic whitetip",
+      "whitetip shark"
+     ]
+    },
+    {
+     "answer": "Dogfish",
+     "tier": "low",
+     "aliases": [
+      "spiny dogfish",
+      "dogfish shark",
+      "dog shark"
+     ]
+    },
+    {
+     "answer": "Wobbegong",
+     "tier": "low",
+     "aliases": [
+      "wobbegong shark",
+      "carpet shark"
+     ]
+    },
+    {
+     "answer": "Zebra shark",
+     "tier": "low",
+     "aliases": [
+      "zebra"
+     ]
+    },
+    {
+     "answer": "Angel shark",
+     "tier": "low",
+     "aliases": [
+      "angel"
+     ]
+    },
+    {
+     "answer": "Megamouth shark",
+     "tier": "low",
+     "aliases": [
+      "mega mouth"
+     ]
+    },
+    {
+     "answer": "Bonnethead shark",
+     "tier": "low",
+     "aliases": [
+      "bonnet head"
+     ]
+    },
+    {
+     "answer": "Frilled shark",
+     "tier": "low",
+     "aliases": [
+      "frill shark",
+      "frilled"
+     ]
+    },
+    {
+     "answer": "Lantern shark",
+     "tier": "low",
+     "aliases": [
+      "dwarf lantern shark",
+      "lantern"
+     ]
+    },
+    {
+     "answer": "Cat shark",
+     "tier": "low",
+     "aliases": [
+      "cat"
+     ]
+    },
+    {
+     "answer": "Bamboo shark",
+     "tier": "low",
+     "aliases": [
+      "bamboo"
+     ]
+    },
+    {
+     "answer": "Epaulette shark",
+     "tier": "low",
+     "aliases": [
+      "walking shark",
+      "epaulette"
+     ]
+    },
+    {
+     "answer": "Horn shark",
+     "tier": "low",
+     "aliases": [
+      "horn"
+     ]
+    },
+    {
+     "answer": "Port Jackson shark",
+     "tier": "low",
+     "aliases": [
+      "port jackson"
+     ]
+    },
+    {
+     "answer": "Silky shark",
+     "tier": "low",
+     "aliases": [
+      "silky"
+     ]
+    },
+    {
+     "answer": "Dusky shark",
+     "tier": "low",
+     "aliases": [
+      "dusky"
+     ]
+    },
+    {
+     "answer": "Sandbar shark",
+     "tier": "low",
+     "aliases": [
+      "sandbar"
+     ]
+    },
+    {
+     "answer": "Porbeagle",
+     "tier": "low",
+     "aliases": [
+      "porbeagle shark"
+     ]
+    },
+    {
+     "answer": "Salmon shark",
+     "tier": "low",
+     "aliases": [
+      "salmon"
+     ]
+    },
+    {
+     "answer": "Saw shark",
+     "tier": "low",
+     "aliases": [
+      "saw"
+     ]
+    },
+    {
+     "answer": "Sixgill shark",
+     "tier": "low",
+     "aliases": [
+      "six gill",
+      "bluntnose sixgill"
+     ]
+    },
+    {
+     "answer": "Great hammerhead",
+     "tier": "low",
+     "aliases": [
+      "great hammerhead shark"
+     ]
+    },
+    {
+     "answer": "Scalloped hammerhead",
+     "tier": "low"
+    },
+    {
+     "answer": "Baleen whale",
+     "tier": "low",
+     "aliases": [
+      "baleen"
+     ]
+    },
+    {
+     "answer": "Toothed whale",
+     "tier": "low",
+     "aliases": [
+      "toothed"
+     ]
+    },
+    {
+     "answer": "Beaked whale",
+     "tier": "low",
+     "aliases": [
+      "cuviers beaked whale",
+      "beaked"
+     ]
+    },
+    {
+     "answer": "Sei whale",
+     "tier": "low",
+     "aliases": [
+      "sei"
+     ]
+    },
+    {
+     "answer": "Bryde's whale",
+     "tier": "low",
+     "aliases": [
+      "brydes"
+     ]
+    },
+    {
+     "answer": "False killer whale",
+     "tier": "low",
+     "aliases": [
+      "false killer"
+     ]
+    },
+    {
+     "answer": "Pygmy killer whale",
+     "tier": "low",
+     "aliases": [
+      "pygmy killer"
+     ]
+    },
+    {
+     "answer": "Pygmy sperm whale",
+     "tier": "low",
+     "aliases": [
+      "dwarf sperm whale",
+      "pygmy sperm"
+     ]
+    },
+    {
+     "answer": "Melon-headed whale",
+     "tier": "low",
+     "aliases": [
+      "melon headed"
+     ]
+    },
+    {
+     "answer": "Bottlenose whale",
+     "tier": "low",
+     "aliases": [
+      "northern bottlenose whale"
+     ]
+    },
+    {
+     "answer": "Rice's whale",
+     "tier": "low",
+     "aliases": [
+      "rice whale",
+      "rice's"
+     ]
+    },
+    {
+     "answer": "Common dolphin",
+     "tier": "low"
+    },
+    {
+     "answer": "Spotted dolphin",
+     "tier": "low",
+     "aliases": [
+      "atlantic spotted dolphin",
+      "pantropical spotted dolphin",
+      "spotted"
+     ]
+    },
+    {
+     "answer": "Striped dolphin",
+     "tier": "low",
+     "aliases": [
+      "striped"
+     ]
+    },
+    {
+     "answer": "Dusky dolphin",
+     "tier": "low"
+    },
+    {
+     "answer": "White-sided dolphin",
+     "tier": "low",
+     "aliases": [
+      "pacific white sided dolphin",
+      "atlantic white sided dolphin",
+      "white-sided"
+     ]
+    },
+    {
+     "answer": "White-beaked dolphin",
+     "tier": "low",
+     "aliases": [
+      "white-beaked"
+     ]
+    },
+    {
+     "answer": "Risso's dolphin",
+     "tier": "low",
+     "aliases": [
+      "risso",
+      "grampus",
+      "risso's"
+     ]
+    },
+    {
+     "answer": "Commerson's dolphin",
+     "tier": "low",
+     "aliases": [
+      "commerson",
+      "commerson's"
+     ]
+    },
+    {
+     "answer": "Hector's dolphin",
+     "tier": "low",
+     "aliases": [
+      "hector",
+      "maui dolphin",
+      "hector's"
+     ]
+    },
+    {
+     "answer": "Irrawaddy dolphin",
+     "tier": "low",
+     "aliases": [
+      "irrawaddy"
+     ]
+    },
+    {
+     "answer": "Humpback dolphin",
+     "tier": "low",
+     "aliases": [
+      "chinese white dolphin"
+     ]
+    },
+    {
+     "answer": "Ganges river dolphin",
+     "tier": "low",
+     "aliases": [
+      "gangetic dolphin",
+      "south asian river dolphin",
+      "ganges river"
+     ]
+    },
+    {
+     "answer": "Yangtze river dolphin",
+     "tier": "low",
+     "aliases": [
+      "baiji",
+      "yangtze river"
+     ]
+    },
+    {
+     "answer": "Rough-toothed dolphin",
+     "tier": "low",
+     "aliases": [
+      "rough-toothed"
+     ]
+    },
+    {
+     "answer": "Right whale dolphin",
+     "tier": "low",
+     "aliases": [
+      "northern right whale dolphin"
+     ]
+    },
+    {
+     "answer": "Hourglass dolphin",
+     "tier": "low",
+     "aliases": [
+      "hourglass"
+     ]
+    },
+    {
+     "answer": "Vaquita",
+     "tier": "low"
+    },
+    {
+     "answer": "Cookiecutter shark",
+     "tier": "off",
+     "aliases": [
+      "cookie cutter",
+      "cookie cutter sharks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-02",
+   "text": "Name a kind of wild cat",
+   "difficulty": "easy",
+   "family": "wild-cats",
+   "note": "Cheetahs cannot roar; they purr, chirp and even meow instead.",
+   "sources": [
+    "General knowledge: the cat family, from zoos and nature shows"
+   ],
+   "answers": [
+    {
+     "answer": "Lion",
+     "tier": "well",
+     "aliases": [
+      "african lion",
+      "lioness",
+      "lions"
+     ]
+    },
+    {
+     "answer": "Tiger",
+     "tier": "well",
+     "aliases": [
+      "tigress",
+      "tigers"
+     ]
+    },
+    {
+     "answer": "Leopard",
+     "tier": "well",
+     "aliases": [
+      "leapord"
+     ]
+    },
+    {
+     "answer": "Cheetah",
+     "tier": "well"
+    },
+    {
+     "answer": "Jaguar",
+     "tier": "high"
+    },
+    {
+     "answer": "Cougar",
+     "tier": "high",
+     "aliases": [
+      "puma",
+      "mountain lion",
+      "pumas"
+     ]
+    },
+    {
+     "answer": "Panther",
+     "tier": "high",
+     "aliases": [
+      "black panther",
+      "black leopard",
+      "black jaguar"
+     ]
+    },
+    {
+     "answer": "Lynx",
+     "tier": "high",
+     "aliases": [
+      "lynxes"
+     ]
+    },
+    {
+     "answer": "Bobcat",
+     "tier": "high"
+    },
+    {
+     "answer": "Snow leopard",
+     "tier": "high"
+    },
+    {
+     "answer": "Ocelot",
+     "tier": "high"
+    },
+    {
+     "answer": "Serval",
+     "tier": "mid"
+    },
+    {
+     "answer": "Caracal",
+     "tier": "mid"
+    },
+    {
+     "answer": "Clouded leopard",
+     "tier": "mid"
+    },
+    {
+     "answer": "Saber-toothed tiger",
+     "tier": "mid",
+     "aliases": [
+      "sabertooth",
+      "sabre tooth",
+      "smilodon",
+      "saber toothed cat",
+      "saber tooth tiger"
+     ]
+    },
+    {
+     "answer": "Siberian tiger",
+     "tier": "mid",
+     "aliases": [
+      "amur tiger"
+     ]
+    },
+    {
+     "answer": "Bengal tiger",
+     "tier": "mid"
+    },
+    {
+     "answer": "White tiger",
+     "tier": "mid"
+    },
+    {
+     "answer": "Liger",
+     "tier": "mid",
+     "aliases": [
+      "ligers"
+     ]
+    },
+    {
+     "answer": "Florida panther",
+     "tier": "mid"
+    },
+    {
+     "answer": "Feral cat",
+     "tier": "mid",
+     "aliases": [
+      "stray cat",
+      "feral cats",
+      "stray",
+      "strays"
+     ]
+    },
+    {
+     "answer": "Sand cat",
+     "tier": "mid"
+    },
+    {
+     "answer": "Pallas's cat",
+     "tier": "off",
+     "aliases": [
+      "pallas cat",
+      "manul",
+      "pallas",
+      "manuls",
+      "manul",
+      "pallas cat",
+      "pallass cat",
+      "pallas"
+     ]
+    },
+    {
+     "answer": "Margay",
+     "tier": "low"
+    },
+    {
+     "answer": "Fishing cat",
+     "tier": "low"
+    },
+    {
+     "answer": "Jaguarundi",
+     "tier": "low"
+    },
+    {
+     "answer": "Black-footed cat",
+     "tier": "low"
+    },
+    {
+     "answer": "Jungle cat",
+     "tier": "low"
+    },
+    {
+     "answer": "Rusty-spotted cat",
+     "tier": "low"
+    },
+    {
+     "answer": "Leopard cat",
+     "tier": "low",
+     "aliases": [
+      "asian leopard cat"
+     ]
+    },
+    {
+     "answer": "Geoffroy's cat",
+     "tier": "low",
+     "aliases": [
+      "geoffroy"
+     ]
+    },
+    {
+     "answer": "Oncilla",
+     "tier": "low",
+     "aliases": [
+      "northern tiger cat",
+      "little spotted cat",
+      "tiger cat"
+     ]
+    },
+    {
+     "answer": "Kodkod",
+     "tier": "low",
+     "aliases": [
+      "guina",
+      "guinas"
+     ]
+    },
+    {
+     "answer": "Pampas cat",
+     "tier": "low",
+     "aliases": [
+      "colocolo"
+     ]
+    },
+    {
+     "answer": "Andean mountain cat",
+     "tier": "low",
+     "aliases": [
+      "andean cat"
+     ]
+    },
+    {
+     "answer": "Asian golden cat",
+     "tier": "low",
+     "aliases": [
+      "asiatic golden cat",
+      "temmincks cat",
+      "golden cat"
+     ]
+    },
+    {
+     "answer": "African golden cat",
+     "tier": "low"
+    },
+    {
+     "answer": "Marbled cat",
+     "tier": "low"
+    },
+    {
+     "answer": "Bay cat",
+     "tier": "low",
+     "aliases": [
+      "borneo bay cat"
+     ]
+    },
+    {
+     "answer": "Flat-headed cat",
+     "tier": "low"
+    },
+    {
+     "answer": "Chinese mountain cat",
+     "tier": "low",
+     "aliases": [
+      "chinese desert cat"
+     ]
+    },
+    {
+     "answer": "Sunda clouded leopard",
+     "tier": "low"
+    },
+    {
+     "answer": "Iberian lynx",
+     "tier": "low",
+     "aliases": [
+      "iberian lynxes"
+     ]
+    },
+    {
+     "answer": "Canada lynx",
+     "tier": "low",
+     "aliases": [
+      "canadian lynx",
+      "canada lynxes"
+     ]
+    },
+    {
+     "answer": "Eurasian lynx",
+     "tier": "low",
+     "aliases": [
+      "eurasian lynxes"
+     ]
+    },
+    {
+     "answer": "Sumatran tiger",
+     "tier": "low"
+    },
+    {
+     "answer": "Malayan tiger",
+     "tier": "low"
+    },
+    {
+     "answer": "Indochinese tiger",
+     "tier": "low"
+    },
+    {
+     "answer": "South China tiger",
+     "tier": "low"
+    },
+    {
+     "answer": "Caspian tiger",
+     "tier": "low"
+    },
+    {
+     "answer": "Javan tiger",
+     "tier": "low"
+    },
+    {
+     "answer": "Bali tiger",
+     "tier": "low"
+    },
+    {
+     "answer": "Asiatic lion",
+     "tier": "low",
+     "aliases": [
+      "asian lion"
+     ]
+    },
+    {
+     "answer": "Barbary lion",
+     "tier": "low"
+    },
+    {
+     "answer": "White lion",
+     "tier": "low"
+    },
+    {
+     "answer": "Cave lion",
+     "tier": "low"
+    },
+    {
+     "answer": "American lion",
+     "tier": "low"
+    },
+    {
+     "answer": "Amur leopard",
+     "tier": "low"
+    },
+    {
+     "answer": "African leopard",
+     "tier": "low"
+    },
+    {
+     "answer": "Indian leopard",
+     "tier": "low"
+    },
+    {
+     "answer": "King cheetah",
+     "tier": "low"
+    },
+    {
+     "answer": "Asiatic cheetah",
+     "tier": "low",
+     "aliases": [
+      "asian cheetah"
+     ]
+    },
+    {
+     "answer": "Tigon",
+     "tier": "low",
+     "aliases": [
+      "tiglon",
+      "tigons"
+     ]
+    },
+    {
+     "answer": "Wildcat",
+     "tier": "low",
+     "aliases": [
+      "european wildcat",
+      "african wildcat",
+      "scottish wildcat",
+      "felis silvestris",
+      "wildcats"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-03",
+   "text": "Name a reptile",
+   "difficulty": "easy",
+   "family": "reptiles",
+   "note": "Crocodiles are more closely related to birds than they are to lizards.",
+   "sources": [
+    "General knowledge: vertebrate groups from intro biology; birds are nested within reptiles on the family tree"
+   ],
+   "answers": [
+    {
+     "answer": "Snake",
+     "tier": "well",
+     "aliases": [
+      "serpent",
+      "snakes"
+     ]
+    },
+    {
+     "answer": "Lizard",
+     "tier": "well"
+    },
+    {
+     "answer": "Turtle",
+     "tier": "well"
+    },
+    {
+     "answer": "Alligator",
+     "tier": "well",
+     "aliases": [
+      "gator",
+      "gators"
+     ]
+    },
+    {
+     "answer": "Crocodile",
+     "tier": "high",
+     "aliases": [
+      "croc",
+      "crocs"
+     ]
+    },
+    {
+     "answer": "Gecko",
+     "tier": "high",
+     "aliases": [
+      "geckoes",
+      "geckos"
+     ]
+    },
+    {
+     "answer": "Tortoise",
+     "tier": "high"
+    },
+    {
+     "answer": "Iguana",
+     "tier": "high",
+     "aliases": [
+      "green iguana"
+     ]
+    },
+    {
+     "answer": "Chameleon",
+     "tier": "high"
+    },
+    {
+     "answer": "Komodo dragon",
+     "tier": "high",
+     "aliases": [
+      "komodo"
+     ]
+    },
+    {
+     "answer": "Dinosaur",
+     "tier": "high"
+    },
+    {
+     "answer": "Bearded dragon",
+     "tier": "mid",
+     "aliases": [
+      "beardie"
+     ]
+    },
+    {
+     "answer": "Python",
+     "tier": "mid",
+     "aliases": [
+      "ball python",
+      "burmese python",
+      "reticulated python"
+     ]
+    },
+    {
+     "answer": "Cobra",
+     "tier": "mid",
+     "aliases": [
+      "king cobra",
+      "cobras"
+     ]
+    },
+    {
+     "answer": "Rattlesnake",
+     "tier": "mid",
+     "aliases": [
+      "rattler",
+      "diamondback"
+     ]
+    },
+    {
+     "answer": "Anaconda",
+     "tier": "mid"
+    },
+    {
+     "answer": "Boa",
+     "tier": "mid",
+     "aliases": [
+      "boa constrictor",
+      "boas"
+     ]
+    },
+    {
+     "answer": "Skink",
+     "tier": "mid",
+     "aliases": [
+      "blue tongued skink",
+      "skinks"
+     ]
+    },
+    {
+     "answer": "Viper",
+     "tier": "mid",
+     "aliases": [
+      "pit viper",
+      "vipers"
+     ]
+    },
+    {
+     "answer": "Sea turtle",
+     "tier": "mid",
+     "aliases": [
+      "green sea turtle",
+      "loggerhead",
+      "leatherback"
+     ]
+    },
+    {
+     "answer": "Garter snake",
+     "tier": "mid",
+     "aliases": [
+      "garden snake"
+     ]
+    },
+    {
+     "answer": "Monitor lizard",
+     "tier": "mid",
+     "aliases": [
+      "monitor",
+      "varanus"
+     ]
+    },
+    {
+     "answer": "Caiman",
+     "tier": "mid",
+     "aliases": [
+      "cayman"
+     ]
+    },
+    {
+     "answer": "Gila monster",
+     "tier": "mid"
+    },
+    {
+     "answer": "Anole",
+     "tier": "mid",
+     "aliases": [
+      "green anole",
+      "brown anole",
+      "anoles"
+     ]
+    },
+    {
+     "answer": "Corn snake",
+     "tier": "mid"
+    },
+    {
+     "answer": "Leopard gecko",
+     "tier": "low",
+     "aliases": [
+      "leopard geckoes"
+     ]
+    },
+    {
+     "answer": "Crested gecko",
+     "tier": "low",
+     "aliases": [
+      "crested geckoes"
+     ]
+    },
+    {
+     "answer": "Tokay gecko",
+     "tier": "low",
+     "aliases": [
+      "tokay geckoes"
+     ]
+    },
+    {
+     "answer": "Galapagos tortoise",
+     "tier": "low",
+     "aliases": [
+      "giant tortoise"
+     ]
+    },
+    {
+     "answer": "Desert tortoise",
+     "tier": "low"
+    },
+    {
+     "answer": "Snapping turtle",
+     "tier": "low",
+     "aliases": [
+      "snapper"
+     ]
+    },
+    {
+     "answer": "Box turtle",
+     "tier": "low"
+    },
+    {
+     "answer": "Painted turtle",
+     "tier": "low"
+    },
+    {
+     "answer": "Red-eared slider",
+     "tier": "low",
+     "aliases": [
+      "slider"
+     ]
+    },
+    {
+     "answer": "Terrapin",
+     "tier": "low",
+     "aliases": [
+      "diamondback terrapin"
+     ]
+    },
+    {
+     "answer": "Softshell turtle",
+     "tier": "low"
+    },
+    {
+     "answer": "Black mamba",
+     "tier": "low",
+     "aliases": [
+      "mamba",
+      "mambas"
+     ]
+    },
+    {
+     "answer": "Green mamba",
+     "tier": "low"
+    },
+    {
+     "answer": "Copperhead",
+     "tier": "low"
+    },
+    {
+     "answer": "Cottonmouth",
+     "tier": "low",
+     "aliases": [
+      "water moccasin"
+     ]
+    },
+    {
+     "answer": "Coral snake",
+     "tier": "low"
+    },
+    {
+     "answer": "King snake",
+     "tier": "low"
+    },
+    {
+     "answer": "Milk snake",
+     "tier": "low"
+    },
+    {
+     "answer": "Rat snake",
+     "tier": "low"
+    },
+    {
+     "answer": "Hognose snake",
+     "tier": "low",
+     "aliases": [
+      "hognose"
+     ]
+    },
+    {
+     "answer": "Sea snake",
+     "tier": "low"
+    },
+    {
+     "answer": "Adder",
+     "tier": "low",
+     "aliases": [
+      "puff adder",
+      "adders"
+     ]
+    },
+    {
+     "answer": "Asp",
+     "tier": "low",
+     "aliases": [
+      "asps"
+     ]
+    },
+    {
+     "answer": "Taipan",
+     "tier": "low"
+    },
+    {
+     "answer": "Krait",
+     "tier": "low",
+     "aliases": [
+      "kraits"
+     ]
+    },
+    {
+     "answer": "Bushmaster",
+     "tier": "low"
+    },
+    {
+     "answer": "Sidewinder",
+     "tier": "low"
+    },
+    {
+     "answer": "Gaboon viper",
+     "tier": "low"
+    },
+    {
+     "answer": "Boomslang",
+     "tier": "low"
+    },
+    {
+     "answer": "Black snake",
+     "tier": "low",
+     "aliases": [
+      "black racer"
+     ]
+    },
+    {
+     "answer": "Tuatara",
+     "tier": "low"
+    },
+    {
+     "answer": "Gharial",
+     "tier": "low",
+     "aliases": [
+      "gavial"
+     ]
+    },
+    {
+     "answer": "Horned lizard",
+     "tier": "low",
+     "aliases": [
+      "horny toad",
+      "horned toad",
+      "texas horned lizard"
+     ]
+    },
+    {
+     "answer": "Thorny devil",
+     "tier": "low",
+     "aliases": [
+      "moloch"
+     ]
+    },
+    {
+     "answer": "Basilisk",
+     "tier": "low",
+     "aliases": [
+      "jesus lizard"
+     ]
+    },
+    {
+     "answer": "Frilled lizard",
+     "tier": "low",
+     "aliases": [
+      "frill necked lizard",
+      "frilled dragon"
+     ]
+    },
+    {
+     "answer": "Marine iguana",
+     "tier": "low"
+    },
+    {
+     "answer": "Flying dragon",
+     "tier": "low",
+     "aliases": [
+      "draco",
+      "flying lizard",
+      "dracoes",
+      "dracos"
+     ]
+    },
+    {
+     "answer": "Tegu",
+     "tier": "low",
+     "aliases": [
+      "tegus"
+     ]
+    },
+    {
+     "answer": "Water dragon",
+     "tier": "low",
+     "aliases": [
+      "chinese water dragon"
+     ]
+    },
+    {
+     "answer": "Goanna",
+     "tier": "low"
+    },
+    {
+     "answer": "Glass lizard",
+     "tier": "low",
+     "aliases": [
+      "slow worm",
+      "legless lizard"
+     ]
+    },
+    {
+     "answer": "Agama",
+     "tier": "low",
+     "aliases": [
+      "agamas"
+     ]
+    },
+    {
+     "answer": "Uromastyx",
+     "tier": "low",
+     "aliases": [
+      "uromastyxes"
+     ]
+    },
+    {
+     "answer": "Chuckwalla",
+     "tier": "low"
+    },
+    {
+     "answer": "Wall lizard",
+     "tier": "low"
+    },
+    {
+     "answer": "Fence lizard",
+     "tier": "low"
+    },
+    {
+     "answer": "Saltwater crocodile",
+     "tier": "low",
+     "aliases": [
+      "salty",
+      "salties"
+     ]
+    },
+    {
+     "answer": "Nile crocodile",
+     "tier": "low"
+    },
+    {
+     "answer": "Pterodactyl",
+     "tier": "low",
+     "aliases": [
+      "pterosaur",
+      "pteranodon"
+     ]
+    },
+    {
+     "answer": "Velociraptor",
+     "tier": "low",
+     "aliases": [
+      "raptor"
+     ]
+    },
+    {
+     "answer": "Triceratops",
+     "tier": "low",
+     "aliases": [
+      "triceratopses"
+     ]
+    },
+    {
+     "answer": "Stegosaurus",
+     "tier": "low",
+     "aliases": [
+      "stegosauruses"
+     ]
+    },
+    {
+     "answer": "Brontosaurus",
+     "tier": "low",
+     "aliases": [
+      "apatosaurus",
+      "brontosauruses"
+     ]
+    },
+    {
+     "answer": "Brachiosaurus",
+     "tier": "low",
+     "aliases": [
+      "brachiosauruses"
+     ]
+    },
+    {
+     "answer": "Plesiosaur",
+     "tier": "low",
+     "aliases": [
+      "plesiosaurus"
+     ]
+    },
+    {
+     "answer": "Mosasaur",
+     "tier": "low",
+     "aliases": [
+      "mosasaurus"
+     ]
+    },
+    {
+     "answer": "Ichthyosaur",
+     "tier": "low"
+    },
+    {
+     "answer": "Bird",
+     "tier": "low",
+     "aliases": [
+      "birds"
+     ]
+    },
+    {
+     "answer": "Chicken",
+     "tier": "off"
+    },
+    {
+     "answer": "Worm lizard",
+     "tier": "low",
+     "aliases": [
+      "amphisbaenian"
+     ]
+    },
+    {
+     "answer": "T. rex",
+     "tier": "low",
+     "aliases": [
+      "tyrannosaurus rex",
+      "tyrannosaurus",
+      "tyrannosaur",
+      "t. rexes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-04",
+   "text": "Name a sea creature with no bones",
+   "difficulty": "easy",
+   "family": "boneless-sea",
+   "note": "An octopus has three hearts and blue blood, and it can squeeze through any hole bigger than its beak.",
+   "sources": [
+    "General knowledge: marine invertebrates from intro biology; shark and ray skeletons are cartilage, not bone"
+   ],
+   "answers": [
+    {
+     "answer": "Jellyfish",
+     "tier": "well",
+     "aliases": [
+      "jelly",
+      "jellies"
+     ]
+    },
+    {
+     "answer": "Octopus",
+     "tier": "well",
+     "aliases": [
+      "octopi",
+      "octopuses"
+     ]
+    },
+    {
+     "answer": "Squid",
+     "tier": "well"
+    },
+    {
+     "answer": "Starfish",
+     "tier": "high",
+     "aliases": [
+      "sea star"
+     ]
+    },
+    {
+     "answer": "Crab",
+     "tier": "high",
+     "aliases": [
+      "crabs"
+     ]
+    },
+    {
+     "answer": "Shrimp",
+     "tier": "high"
+    },
+    {
+     "answer": "Sea cucumber",
+     "tier": "high"
+    },
+    {
+     "answer": "Clam",
+     "tier": "high",
+     "aliases": [
+      "clams"
+     ]
+    },
+    {
+     "answer": "Lobster",
+     "tier": "high"
+    },
+    {
+     "answer": "Sea anemone",
+     "tier": "high",
+     "aliases": [
+      "anemone",
+      "anenome",
+      "sea anenome"
+     ]
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "high",
+     "aliases": [
+      "urchin",
+      "uni",
+      "unis"
+     ]
+    },
+    {
+     "answer": "Sponge",
+     "tier": "high",
+     "aliases": [
+      "sea sponge",
+      "porifera"
+     ]
+    },
+    {
+     "answer": "Oyster",
+     "tier": "high"
+    },
+    {
+     "answer": "Coral",
+     "tier": "mid",
+     "aliases": [
+      "corals"
+     ]
+    },
+    {
+     "answer": "Stingray",
+     "tier": "mid"
+    },
+    {
+     "answer": "Mussel",
+     "tier": "mid",
+     "aliases": [
+      "muscle",
+      "mussels",
+      "muscles"
+     ]
+    },
+    {
+     "answer": "Scallop",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cuttlefish",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sea snail",
+     "tier": "mid",
+     "aliases": [
+      "snail",
+      "snails"
+     ]
+    },
+    {
+     "answer": "Sea slug",
+     "tier": "mid",
+     "aliases": [
+      "slug",
+      "slugs"
+     ]
+    },
+    {
+     "answer": "Manta ray",
+     "tier": "mid",
+     "aliases": [
+      "manta",
+      "mantas"
+     ]
+    },
+    {
+     "answer": "Ray",
+     "tier": "mid",
+     "aliases": [
+      "rays"
+     ]
+    },
+    {
+     "answer": "Krill",
+     "tier": "mid",
+     "aliases": [
+      "krills"
+     ]
+    },
+    {
+     "answer": "Barnacle",
+     "tier": "mid"
+    },
+    {
+     "answer": "Plankton",
+     "tier": "mid",
+     "aliases": [
+      "zooplankton"
+     ]
+    },
+    {
+     "answer": "Nautilus",
+     "tier": "mid",
+     "aliases": [
+      "chambered nautilus",
+      "nautiluses"
+     ]
+    },
+    {
+     "answer": "Conch",
+     "tier": "mid",
+     "aliases": [
+      "conches"
+     ]
+    },
+    {
+     "answer": "Hermit crab",
+     "tier": "mid"
+    },
+    {
+     "answer": "Horseshoe crab",
+     "tier": "mid"
+    },
+    {
+     "answer": "Portuguese man o' war",
+     "tier": "mid",
+     "aliases": [
+      "man of war",
+      "man o war",
+      "portuguese man of war"
+     ]
+    },
+    {
+     "answer": "Sand dollar",
+     "tier": "mid"
+    },
+    {
+     "answer": "Nudibranch",
+     "tier": "mid",
+     "aliases": [
+      "nudibranches"
+     ]
+    },
+    {
+     "answer": "Prawn",
+     "tier": "mid",
+     "aliases": [
+      "prawns"
+     ]
+    },
+    {
+     "answer": "Worm",
+     "tier": "mid",
+     "aliases": [
+      "sea worm",
+      "marine worm",
+      "worms"
+     ]
+    },
+    {
+     "answer": "Skate",
+     "tier": "low",
+     "aliases": [
+      "skates"
+     ]
+    },
+    {
+     "answer": "Sawfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Hagfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Lamprey",
+     "tier": "low"
+    },
+    {
+     "answer": "Chimaera",
+     "tier": "low",
+     "aliases": [
+      "ghost shark",
+      "ratfish",
+      "chimera"
+     ]
+    },
+    {
+     "answer": "Great white shark",
+     "tier": "low",
+     "aliases": [
+      "great white"
+     ]
+    },
+    {
+     "answer": "Hammerhead shark",
+     "tier": "low",
+     "aliases": [
+      "hammerhead"
+     ]
+    },
+    {
+     "answer": "Whale shark",
+     "tier": "low"
+    },
+    {
+     "answer": "Dogfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Giant squid",
+     "tier": "low"
+    },
+    {
+     "answer": "Colossal squid",
+     "tier": "low"
+    },
+    {
+     "answer": "Vampire squid",
+     "tier": "low"
+    },
+    {
+     "answer": "Dumbo octopus",
+     "tier": "low",
+     "aliases": [
+      "dumbo octopuses"
+     ]
+    },
+    {
+     "answer": "Blue-ringed octopus",
+     "tier": "low",
+     "aliases": [
+      "blue ring octopus",
+      "blue-ringed octopuses"
+     ]
+    },
+    {
+     "answer": "Mantis shrimp",
+     "tier": "low"
+    },
+    {
+     "answer": "Pistol shrimp",
+     "tier": "low"
+    },
+    {
+     "answer": "Crayfish",
+     "tier": "low",
+     "aliases": [
+      "crawfish"
+     ]
+    },
+    {
+     "answer": "Langoustine",
+     "tier": "low"
+    },
+    {
+     "answer": "King crab",
+     "tier": "low",
+     "aliases": [
+      "alaskan king crab"
+     ]
+    },
+    {
+     "answer": "Blue crab",
+     "tier": "low"
+    },
+    {
+     "answer": "Dungeness crab",
+     "tier": "low"
+    },
+    {
+     "answer": "Snow crab",
+     "tier": "low"
+    },
+    {
+     "answer": "Spider crab",
+     "tier": "low",
+     "aliases": [
+      "japanese spider crab"
+     ]
+    },
+    {
+     "answer": "Geoduck",
+     "tier": "low"
+    },
+    {
+     "answer": "Abalone",
+     "tier": "low"
+    },
+    {
+     "answer": "Whelk",
+     "tier": "low",
+     "aliases": [
+      "whelks"
+     ]
+    },
+    {
+     "answer": "Limpet",
+     "tier": "low"
+    },
+    {
+     "answer": "Cockle",
+     "tier": "low"
+    },
+    {
+     "answer": "Periwinkle",
+     "tier": "low"
+    },
+    {
+     "answer": "Cowrie",
+     "tier": "low",
+     "aliases": [
+      "cowry",
+      "cowries"
+     ]
+    },
+    {
+     "answer": "Cone snail",
+     "tier": "low"
+    },
+    {
+     "answer": "Chiton",
+     "tier": "low"
+    },
+    {
+     "answer": "Sea hare",
+     "tier": "low"
+    },
+    {
+     "answer": "Box jellyfish",
+     "tier": "low",
+     "aliases": [
+      "box jelly"
+     ]
+    },
+    {
+     "answer": "Moon jelly",
+     "tier": "low",
+     "aliases": [
+      "moon jellyfish",
+      "moon jellies"
+     ]
+    },
+    {
+     "answer": "Comb jelly",
+     "tier": "low",
+     "aliases": [
+      "ctenophore",
+      "comb jellies"
+     ]
+    },
+    {
+     "answer": "Sea squirt",
+     "tier": "low",
+     "aliases": [
+      "tunicate",
+      "ascidian"
+     ]
+    },
+    {
+     "answer": "Salp",
+     "tier": "low",
+     "aliases": [
+      "salps"
+     ]
+    },
+    {
+     "answer": "Brittle star",
+     "tier": "low"
+    },
+    {
+     "answer": "Sea lily",
+     "tier": "low",
+     "aliases": [
+      "crinoid",
+      "feather star",
+      "sea lilies"
+     ]
+    },
+    {
+     "answer": "Sea fan",
+     "tier": "low"
+    },
+    {
+     "answer": "Sea pen",
+     "tier": "low"
+    },
+    {
+     "answer": "Sea spider",
+     "tier": "low"
+    },
+    {
+     "answer": "Tube worm",
+     "tier": "low",
+     "aliases": [
+      "giant tube worm"
+     ]
+    },
+    {
+     "answer": "Bobbit worm",
+     "tier": "low"
+    },
+    {
+     "answer": "Christmas tree worm",
+     "tier": "low"
+    },
+    {
+     "answer": "Copepod",
+     "tier": "low"
+    },
+    {
+     "answer": "Amphipod",
+     "tier": "low"
+    },
+    {
+     "answer": "Isopod",
+     "tier": "low",
+     "aliases": [
+      "giant isopod"
+     ]
+    },
+    {
+     "answer": "Sea angel",
+     "tier": "low"
+    },
+    {
+     "answer": "Immortal jellyfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Trilobite",
+     "tier": "low"
+    },
+    {
+     "answer": "Ammonite",
+     "tier": "low"
+    },
+    {
+     "answer": "Mollusk",
+     "tier": "low",
+     "aliases": [
+      "mollusc"
+     ]
+    },
+    {
+     "answer": "Crustacean",
+     "tier": "low"
+    },
+    {
+     "answer": "Shark",
+     "tier": "off",
+     "aliases": [
+      "sharks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-05",
+   "text": "Name a bird that cannot fly",
+   "difficulty": "easy",
+   "family": "flightless-birds",
+   "note": "An ostrich lays the largest eggs of any living bird, each about as heavy as two dozen chicken eggs.",
+   "sources": [
+    "General knowledge: flightless birds from zoos and nature shows; heavy farm birds accepted as flightless in practice"
+   ],
+   "answers": [
+    {
+     "answer": "Penguin",
+     "tier": "well"
+    },
+    {
+     "answer": "Ostrich",
+     "tier": "well",
+     "aliases": [
+      "ostriches"
+     ]
+    },
+    {
+     "answer": "Emu",
+     "tier": "well",
+     "aliases": [
+      "emus"
+     ]
+    },
+    {
+     "answer": "Kiwi",
+     "tier": "high",
+     "aliases": [
+      "kiwi bird",
+      "kiwis"
+     ]
+    },
+    {
+     "answer": "Chicken",
+     "tier": "high",
+     "aliases": [
+      "hen",
+      "rooster",
+      "hens"
+     ]
+    },
+    {
+     "answer": "Dodo",
+     "tier": "high",
+     "aliases": [
+      "dodo bird",
+      "dodos",
+      "dodoes"
+     ]
+    },
+    {
+     "answer": "Cassowary",
+     "tier": "high",
+     "aliases": [
+      "cassowaries"
+     ]
+    },
+    {
+     "answer": "Turkey",
+     "tier": "high"
+    },
+    {
+     "answer": "Emperor penguin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Kakapo",
+     "tier": "off",
+     "aliases": [
+      "kakapo parrot",
+      "kakapoes"
+     ]
+    },
+    {
+     "answer": "Rhea",
+     "tier": "mid",
+     "aliases": [
+      "rheas"
+     ]
+    },
+    {
+     "answer": "Moa",
+     "tier": "mid",
+     "aliases": [
+      "giant moa",
+      "moas"
+     ]
+    },
+    {
+     "answer": "King penguin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Duck",
+     "tier": "mid",
+     "aliases": [
+      "pekin duck",
+      "domestic duck",
+      "ducks"
+     ]
+    },
+    {
+     "answer": "Baby bird",
+     "tier": "mid",
+     "aliases": [
+      "chick",
+      "hatchling",
+      "chicks"
+     ]
+    },
+    {
+     "answer": "Great auk",
+     "tier": "mid",
+     "aliases": [
+      "auk",
+      "auks"
+     ]
+    },
+    {
+     "answer": "Elephant bird",
+     "tier": "mid",
+     "aliases": [
+      "aepyornis"
+     ]
+    },
+    {
+     "answer": "Takahe",
+     "tier": "low"
+    },
+    {
+     "answer": "Weka",
+     "tier": "low",
+     "aliases": [
+      "wekas"
+     ]
+    },
+    {
+     "answer": "Steamer duck",
+     "tier": "low",
+     "aliases": [
+      "falkland steamer duck",
+      "flightless steamer duck"
+     ]
+    },
+    {
+     "answer": "Flightless cormorant",
+     "tier": "low",
+     "aliases": [
+      "galapagos cormorant"
+     ]
+    },
+    {
+     "answer": "Kagu",
+     "tier": "low",
+     "aliases": [
+      "kagus"
+     ]
+    },
+    {
+     "answer": "Terror bird",
+     "tier": "low",
+     "aliases": [
+      "phorusrhacos"
+     ]
+    },
+    {
+     "answer": "Adelie penguin",
+     "tier": "low",
+     "aliases": [
+      "adelie"
+     ]
+    },
+    {
+     "answer": "Gentoo penguin",
+     "tier": "low",
+     "aliases": [
+      "gentoo"
+     ]
+    },
+    {
+     "answer": "Chinstrap penguin",
+     "tier": "low",
+     "aliases": [
+      "chinstrap"
+     ]
+    },
+    {
+     "answer": "Macaroni penguin",
+     "tier": "low",
+     "aliases": [
+      "macaroni"
+     ]
+    },
+    {
+     "answer": "Rockhopper penguin",
+     "tier": "low",
+     "aliases": [
+      "rockhopper"
+     ]
+    },
+    {
+     "answer": "African penguin",
+     "tier": "low",
+     "aliases": [
+      "jackass penguin",
+      "black footed penguin"
+     ]
+    },
+    {
+     "answer": "Galapagos penguin",
+     "tier": "low"
+    },
+    {
+     "answer": "Little penguin",
+     "tier": "low",
+     "aliases": [
+      "fairy penguin",
+      "blue penguin",
+      "little blue penguin"
+     ]
+    },
+    {
+     "answer": "Humboldt penguin",
+     "tier": "low"
+    },
+    {
+     "answer": "Magellanic penguin",
+     "tier": "low"
+    },
+    {
+     "answer": "Yellow-eyed penguin",
+     "tier": "low",
+     "aliases": [
+      "hoiho",
+      "hoihoes",
+      "hoihos"
+     ]
+    },
+    {
+     "answer": "Royal penguin",
+     "tier": "low"
+    },
+    {
+     "answer": "Fiordland penguin",
+     "tier": "low"
+    },
+    {
+     "answer": "Snares penguin",
+     "tier": "low"
+    },
+    {
+     "answer": "Erect-crested penguin",
+     "tier": "low"
+    },
+    {
+     "answer": "Guam rail",
+     "tier": "low",
+     "aliases": [
+      "koko",
+      "kokoes",
+      "kokos"
+     ]
+    },
+    {
+     "answer": "Inaccessible Island rail",
+     "tier": "low"
+    },
+    {
+     "answer": "Lord Howe woodhen",
+     "tier": "low",
+     "aliases": [
+      "woodhen"
+     ]
+    },
+    {
+     "answer": "Wake Island rail",
+     "tier": "low"
+    },
+    {
+     "answer": "Laysan rail",
+     "tier": "low"
+    },
+    {
+     "answer": "Aldabra rail",
+     "tier": "low",
+     "aliases": [
+      "white throated rail"
+     ]
+    },
+    {
+     "answer": "Invisible rail",
+     "tier": "low"
+    },
+    {
+     "answer": "Tasmanian nativehen",
+     "tier": "low",
+     "aliases": [
+      "native hen"
+     ]
+    },
+    {
+     "answer": "Gough moorhen",
+     "tier": "low",
+     "aliases": [
+      "gough island moorhen"
+     ]
+    },
+    {
+     "answer": "Titicaca grebe",
+     "tier": "low",
+     "aliases": [
+      "lake titicaca grebe"
+     ]
+    },
+    {
+     "answer": "Junin grebe",
+     "tier": "low"
+    },
+    {
+     "answer": "Campbell teal",
+     "tier": "low",
+     "aliases": [
+      "campbell island teal"
+     ]
+    },
+    {
+     "answer": "Auckland teal",
+     "tier": "low",
+     "aliases": [
+      "auckland island teal"
+     ]
+    },
+    {
+     "answer": "Rodrigues solitaire",
+     "tier": "low",
+     "aliases": [
+      "solitaire"
+     ]
+    },
+    {
+     "answer": "Stephens Island wren",
+     "tier": "low",
+     "aliases": [
+      "lyalls wren"
+     ]
+    },
+    {
+     "answer": "Hesperornis",
+     "tier": "low",
+     "aliases": [
+      "hesperornises"
+     ]
+    },
+    {
+     "answer": "Gastornis",
+     "tier": "low",
+     "aliases": [
+      "diatryma",
+      "gastornises"
+     ]
+    },
+    {
+     "answer": "Dromornis",
+     "tier": "low",
+     "aliases": [
+      "thunder bird",
+      "mihirung",
+      "demon duck of doom",
+      "dromornises"
+     ]
+    },
+    {
+     "answer": "Darwin's rhea",
+     "tier": "low",
+     "aliases": [
+      "lesser rhea"
+     ]
+    },
+    {
+     "answer": "Greater rhea",
+     "tier": "low",
+     "aliases": [
+      "nandu",
+      "ñandú"
+     ]
+    },
+    {
+     "answer": "Southern cassowary",
+     "tier": "low",
+     "aliases": [
+      "southern cassowaries"
+     ]
+    },
+    {
+     "answer": "Brown kiwi",
+     "tier": "low"
+    },
+    {
+     "answer": "Silkie",
+     "tier": "low",
+     "aliases": [
+      "silkie chicken"
+     ]
+    },
+    {
+     "answer": "Goose",
+     "tier": "low",
+     "aliases": [
+      "domestic goose",
+      "geese",
+      "gooses",
+      "geeses"
+     ]
+    },
+    {
+     "answer": "Ratite",
+     "tier": "low"
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-06",
+   "text": "Name an animal with stripes or spots",
+   "difficulty": "easy",
+   "family": "stripes-spots",
+   "note": "Horses dressed in striped coats get fewer fly landings, which may be why zebras have stripes.",
+   "sources": [
+    "General knowledge: animal coat patterns, from zoos and nature shows; the fly result is from published field tests of striped horse coats"
+   ],
+   "answers": [
+    {
+     "answer": "Zebra",
+     "tier": "well",
+     "aliases": [
+      "zebras"
+     ]
+    },
+    {
+     "answer": "Tiger",
+     "tier": "well",
+     "aliases": [
+      "tigers"
+     ]
+    },
+    {
+     "answer": "Cheetah",
+     "tier": "well",
+     "aliases": [
+      "cheeta"
+     ]
+    },
+    {
+     "answer": "Leopard",
+     "tier": "well",
+     "aliases": [
+      "leapord"
+     ]
+    },
+    {
+     "answer": "Giraffe",
+     "tier": "high"
+    },
+    {
+     "answer": "Dalmatian",
+     "tier": "high",
+     "aliases": [
+      "dalmation"
+     ]
+    },
+    {
+     "answer": "Ladybug",
+     "tier": "high",
+     "aliases": [
+      "ladybird"
+     ]
+    },
+    {
+     "answer": "Skunk",
+     "tier": "high",
+     "aliases": [
+      "skunks"
+     ]
+    },
+    {
+     "answer": "Jaguar",
+     "tier": "high"
+    },
+    {
+     "answer": "Hyena",
+     "tier": "high",
+     "aliases": [
+      "spotted hyena",
+      "striped hyena",
+      "hyenas"
+     ]
+    },
+    {
+     "answer": "Bee",
+     "tier": "high",
+     "aliases": [
+      "honeybee",
+      "bees"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "high",
+     "aliases": [
+      "holstein",
+      "cows"
+     ]
+    },
+    {
+     "answer": "Chipmunk",
+     "tier": "mid"
+    },
+    {
+     "answer": "Raccoon",
+     "tier": "mid",
+     "aliases": [
+      "racoon"
+     ]
+    },
+    {
+     "answer": "Clownfish",
+     "tier": "mid",
+     "aliases": [
+      "nemo",
+      "nemoes",
+      "nemos"
+     ]
+    },
+    {
+     "answer": "Deer",
+     "tier": "mid",
+     "aliases": [
+      "fawn",
+      "white tailed deer",
+      "bambi",
+      "fawns",
+      "bambis"
+     ]
+    },
+    {
+     "answer": "Snow leopard",
+     "tier": "mid"
+    },
+    {
+     "answer": "Bumblebee",
+     "tier": "mid"
+    },
+    {
+     "answer": "Wasp",
+     "tier": "mid",
+     "aliases": [
+      "yellowjacket",
+      "wasps"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "mid",
+     "aliases": [
+      "tabby",
+      "tabby cat",
+      "cats",
+      "tabbies"
+     ]
+    },
+    {
+     "answer": "Dog",
+     "tier": "mid",
+     "aliases": [
+      "dogs"
+     ]
+    },
+    {
+     "answer": "Ocelot",
+     "tier": "mid"
+    },
+    {
+     "answer": "Okapi",
+     "tier": "mid",
+     "aliases": [
+      "okapis"
+     ]
+    },
+    {
+     "answer": "Snake",
+     "tier": "mid",
+     "aliases": [
+      "snakes"
+     ]
+    },
+    {
+     "answer": "Tapir",
+     "tier": "mid",
+     "aliases": [
+      "baby tapir",
+      "tapirs"
+     ]
+    },
+    {
+     "answer": "Lemur",
+     "tier": "mid",
+     "aliases": [
+      "ring tailed lemur",
+      "lemurs"
+     ]
+    },
+    {
+     "answer": "Frog",
+     "tier": "mid",
+     "aliases": [
+      "frogs"
+     ]
+    },
+    {
+     "answer": "Lynx",
+     "tier": "mid",
+     "aliases": [
+      "lynxes"
+     ]
+    },
+    {
+     "answer": "Zebrafish",
+     "tier": "mid"
+    },
+    {
+     "answer": "Serval",
+     "tier": "mid"
+    },
+    {
+     "answer": "Badger",
+     "tier": "mid"
+    },
+    {
+     "answer": "Bobcat",
+     "tier": "mid"
+    },
+    {
+     "answer": "Fish",
+     "tier": "mid",
+     "aliases": [
+      "fishes"
+     ]
+    },
+    {
+     "answer": "Butterfly",
+     "tier": "mid",
+     "aliases": [
+      "butterflies"
+     ]
+    },
+    {
+     "answer": "Red panda",
+     "tier": "mid"
+    },
+    {
+     "answer": "Shark",
+     "tier": "mid",
+     "aliases": [
+      "sharks"
+     ]
+    },
+    {
+     "answer": "Horse",
+     "tier": "mid",
+     "aliases": [
+      "appaloosa",
+      "paint horse",
+      "pinto",
+      "horses",
+      "pintoes",
+      "pintos"
+     ]
+    },
+    {
+     "answer": "Hornet",
+     "tier": "low"
+    },
+    {
+     "answer": "Whale shark",
+     "tier": "low"
+    },
+    {
+     "answer": "Tiger shark",
+     "tier": "low"
+    },
+    {
+     "answer": "Leopard shark",
+     "tier": "low"
+    },
+    {
+     "answer": "Leopard seal",
+     "tier": "low"
+    },
+    {
+     "answer": "Harbor seal",
+     "tier": "low",
+     "aliases": [
+      "seal",
+      "spotted seal",
+      "seals"
+     ]
+    },
+    {
+     "answer": "Leopard gecko",
+     "tier": "low",
+     "aliases": [
+      "gecko",
+      "leopard geckoes",
+      "geckoes",
+      "geckos"
+     ]
+    },
+    {
+     "answer": "Poison dart frog",
+     "tier": "low",
+     "aliases": [
+      "dart frog",
+      "poison frog"
+     ]
+    },
+    {
+     "answer": "Salamander",
+     "tier": "low",
+     "aliases": [
+      "spotted salamander",
+      "tiger salamander",
+      "fire salamander"
+     ]
+    },
+    {
+     "answer": "Coral snake",
+     "tier": "low"
+    },
+    {
+     "answer": "King snake",
+     "tier": "low",
+     "aliases": [
+      "milk snake"
+     ]
+    },
+    {
+     "answer": "Garter snake",
+     "tier": "low"
+    },
+    {
+     "answer": "Corn snake",
+     "tier": "low"
+    },
+    {
+     "answer": "Python",
+     "tier": "low",
+     "aliases": [
+      "ball python"
+     ]
+    },
+    {
+     "answer": "Monarch butterfly",
+     "tier": "low",
+     "aliases": [
+      "monarch",
+      "monarch butterflies"
+     ]
+    },
+    {
+     "answer": "Caterpillar",
+     "tier": "low",
+     "aliases": [
+      "monarch caterpillar"
+     ]
+    },
+    {
+     "answer": "Mosquito",
+     "tier": "low",
+     "aliases": [
+      "tiger mosquito",
+      "asian tiger mosquito",
+      "mosquitoes"
+     ]
+    },
+    {
+     "answer": "Spider",
+     "tier": "low"
+    },
+    {
+     "answer": "Lizard",
+     "tier": "low",
+     "aliases": [
+      "whiptail"
+     ]
+    },
+    {
+     "answer": "Turtle",
+     "tier": "low",
+     "aliases": [
+      "spotted turtle"
+     ]
+    },
+    {
+     "answer": "Pig",
+     "tier": "low",
+     "aliases": [
+      "piglet",
+      "pigs"
+     ]
+    },
+    {
+     "answer": "Wild boar",
+     "tier": "low",
+     "aliases": [
+      "boar",
+      "boars"
+     ]
+    },
+    {
+     "answer": "Bongo",
+     "tier": "low",
+     "aliases": [
+      "bongoes",
+      "bongos"
+     ]
+    },
+    {
+     "answer": "Kudu",
+     "tier": "low",
+     "aliases": [
+      "kudus"
+     ]
+    },
+    {
+     "answer": "Axis deer",
+     "tier": "low",
+     "aliases": [
+      "chital",
+      "spotted deer"
+     ]
+    },
+    {
+     "answer": "Antelope",
+     "tier": "low",
+     "aliases": [
+      "bushbuck"
+     ]
+    },
+    {
+     "answer": "Quoll",
+     "tier": "low",
+     "aliases": [
+      "quolls"
+     ]
+    },
+    {
+     "answer": "Numbat",
+     "tier": "low"
+    },
+    {
+     "answer": "Tasmanian tiger",
+     "tier": "low",
+     "aliases": [
+      "thylacine"
+     ]
+    },
+    {
+     "answer": "Clouded leopard",
+     "tier": "low"
+    },
+    {
+     "answer": "Zorse",
+     "tier": "low",
+     "aliases": [
+      "zonkey",
+      "zebroid",
+      "zorses"
+     ]
+    },
+    {
+     "answer": "Ground squirrel",
+     "tier": "low",
+     "aliases": [
+      "thirteen lined ground squirrel",
+      "13 lined ground squirrel",
+      "squirrel"
+     ]
+    },
+    {
+     "answer": "Sugar glider",
+     "tier": "low"
+    },
+    {
+     "answer": "Hamster",
+     "tier": "low"
+    },
+    {
+     "answer": "Guinea pig",
+     "tier": "low"
+    },
+    {
+     "answer": "Bengal cat",
+     "tier": "low",
+     "aliases": [
+      "bengal"
+     ]
+    },
+    {
+     "answer": "Owl",
+     "tier": "low",
+     "aliases": [
+      "spotted owl",
+      "barred owl",
+      "owls"
+     ]
+    },
+    {
+     "answer": "Zebra finch",
+     "tier": "low",
+     "aliases": [
+      "zebra finches"
+     ]
+    },
+    {
+     "answer": "Woodpecker",
+     "tier": "low"
+    },
+    {
+     "answer": "Peacock",
+     "tier": "low"
+    },
+    {
+     "answer": "Stingray",
+     "tier": "low",
+     "aliases": [
+      "ray",
+      "eagle ray",
+      "spotted eagle ray",
+      "rays"
+     ]
+    },
+    {
+     "answer": "Moray eel",
+     "tier": "low",
+     "aliases": [
+      "eel",
+      "eels"
+     ]
+    },
+    {
+     "answer": "Angelfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Lionfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Trout",
+     "tier": "low",
+     "aliases": [
+      "rainbow trout",
+      "brook trout",
+      "trouts"
+     ]
+    },
+    {
+     "answer": "Striped bass",
+     "tier": "low",
+     "aliases": [
+      "bass",
+      "striped basses"
+     ]
+    },
+    {
+     "answer": "Octopus",
+     "tier": "low",
+     "aliases": [
+      "blue ringed octopus",
+      "octopuses"
+     ]
+    },
+    {
+     "answer": "Pufferfish",
+     "tier": "low",
+     "aliases": [
+      "puffer"
+     ]
+    },
+    {
+     "answer": "Koi",
+     "tier": "low",
+     "aliases": [
+      "kois"
+     ]
+    },
+    {
+     "answer": "Beetle",
+     "tier": "low",
+     "aliases": [
+      "potato beetle"
+     ]
+    },
+    {
+     "answer": "Spotted lanternfly",
+     "tier": "off",
+     "aliases": [
+      "lanternfly",
+      "lanternflies",
+      "spotted lanternflies"
+     ]
+    },
+    {
+     "answer": "Genet",
+     "tier": "low",
+     "aliases": [
+      "spotted genet",
+      "genets"
+     ]
+    },
+    {
+     "answer": "Manta ray",
+     "tier": "low",
+     "aliases": [
+      "manta",
+      "mantas"
+     ]
+    },
+    {
+     "answer": "Axolotl",
+     "tier": "low"
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-07",
+   "text": "Name an animal with horns, tusks or antlers",
+   "difficulty": "easy",
+   "family": "horns-antlers",
+   "note": "True horns are kept for life, but antlers fall off and grow back every year.",
+   "sources": [
+    "General knowledge: horned and antlered mammals from intro biology and zoos"
+   ],
+   "answers": [
+    {
+     "answer": "Deer",
+     "tier": "well",
+     "aliases": [
+      "buck",
+      "stag",
+      "white tailed deer",
+      "bucks",
+      "stags"
+     ]
+    },
+    {
+     "answer": "Elephant",
+     "tier": "well"
+    },
+    {
+     "answer": "Rhino",
+     "tier": "well",
+     "aliases": [
+      "rhinoceros",
+      "rhinos",
+      "rhinoes"
+     ]
+    },
+    {
+     "answer": "Moose",
+     "tier": "well",
+     "aliases": [
+      "mooses"
+     ]
+    },
+    {
+     "answer": "Narwhal",
+     "tier": "high",
+     "aliases": [
+      "narwhale"
+     ]
+    },
+    {
+     "answer": "Goat",
+     "tier": "high",
+     "aliases": [
+      "billy goat",
+      "goats"
+     ]
+    },
+    {
+     "answer": "Bull",
+     "tier": "high",
+     "aliases": [
+      "bulls"
+     ]
+    },
+    {
+     "answer": "Elk",
+     "tier": "high",
+     "aliases": [
+      "wapiti",
+      "elks"
+     ]
+    },
+    {
+     "answer": "Reindeer",
+     "tier": "high",
+     "aliases": [
+      "caribou"
+     ]
+    },
+    {
+     "answer": "Ram",
+     "tier": "high",
+     "aliases": [
+      "rams",
+      "bighorn sheep"
+     ]
+    },
+    {
+     "answer": "Walrus",
+     "tier": "high",
+     "aliases": [
+      "walruses"
+     ]
+    },
+    {
+     "answer": "Antelope",
+     "tier": "mid"
+    },
+    {
+     "answer": "Buffalo",
+     "tier": "mid",
+     "aliases": [
+      "water buffalo",
+      "cape buffalo",
+      "african buffalo",
+      "buffaloes"
+     ]
+    },
+    {
+     "answer": "Bison",
+     "tier": "mid",
+     "aliases": [
+      "american bison"
+     ]
+    },
+    {
+     "answer": "Boar",
+     "tier": "mid",
+     "aliases": [
+      "wild boar",
+      "wild pig",
+      "boars"
+     ]
+    },
+    {
+     "answer": "Warthog",
+     "tier": "mid",
+     "aliases": [
+      "pumbaa"
+     ]
+    },
+    {
+     "answer": "Cow",
+     "tier": "mid",
+     "aliases": [
+      "cattle",
+      "cows"
+     ]
+    },
+    {
+     "answer": "Sheep",
+     "tier": "mid",
+     "aliases": [
+      "sheeps"
+     ]
+    },
+    {
+     "answer": "Gazelle",
+     "tier": "mid",
+     "aliases": [
+      "thomsons gazelle"
+     ]
+    },
+    {
+     "answer": "Triceratops",
+     "tier": "mid",
+     "aliases": [
+      "triceratopses"
+     ]
+    },
+    {
+     "answer": "Ox",
+     "tier": "mid",
+     "aliases": [
+      "oxen",
+      "oxes",
+      "oxens"
+     ]
+    },
+    {
+     "answer": "Giraffe",
+     "tier": "mid"
+    },
+    {
+     "answer": "Yak",
+     "tier": "mid",
+     "aliases": [
+      "yaks"
+     ]
+    },
+    {
+     "answer": "Ibex",
+     "tier": "mid",
+     "aliases": [
+      "ibexes"
+     ]
+    },
+    {
+     "answer": "Mammoth",
+     "tier": "mid",
+     "aliases": [
+      "woolly mammoth",
+      "wooly mammoth"
+     ]
+    },
+    {
+     "answer": "Longhorn",
+     "tier": "low",
+     "aliases": [
+      "texas longhorn",
+      "longhorn cattle"
+     ]
+    },
+    {
+     "answer": "Highland cow",
+     "tier": "low",
+     "aliases": [
+      "highland cattle"
+     ]
+    },
+    {
+     "answer": "African elephant",
+     "tier": "low"
+    },
+    {
+     "answer": "Asian elephant",
+     "tier": "low"
+    },
+    {
+     "answer": "White rhino",
+     "tier": "low",
+     "aliases": [
+      "white rhinoes"
+     ]
+    },
+    {
+     "answer": "Black rhino",
+     "tier": "low",
+     "aliases": [
+      "black rhinoes"
+     ]
+    },
+    {
+     "answer": "Impala",
+     "tier": "low"
+    },
+    {
+     "answer": "Wildebeest",
+     "tier": "low",
+     "aliases": [
+      "gnu",
+      "gnus"
+     ]
+    },
+    {
+     "answer": "Oryx",
+     "tier": "low",
+     "aliases": [
+      "oryxes"
+     ]
+    },
+    {
+     "answer": "Kudu",
+     "tier": "low",
+     "aliases": [
+      "kudus"
+     ]
+    },
+    {
+     "answer": "Eland",
+     "tier": "low",
+     "aliases": [
+      "elands"
+     ]
+    },
+    {
+     "answer": "Addax",
+     "tier": "low",
+     "aliases": [
+      "addaxes"
+     ]
+    },
+    {
+     "answer": "Gemsbok",
+     "tier": "low"
+    },
+    {
+     "answer": "Springbok",
+     "tier": "low"
+    },
+    {
+     "answer": "Hartebeest",
+     "tier": "low"
+    },
+    {
+     "answer": "Waterbuck",
+     "tier": "low"
+    },
+    {
+     "answer": "Nyala",
+     "tier": "low",
+     "aliases": [
+      "nyalas"
+     ]
+    },
+    {
+     "answer": "Bongo",
+     "tier": "low",
+     "aliases": [
+      "bongoes",
+      "bongos"
+     ]
+    },
+    {
+     "answer": "Sable antelope",
+     "tier": "low",
+     "aliases": [
+      "sable",
+      "sables"
+     ]
+    },
+    {
+     "answer": "Roan antelope",
+     "tier": "low"
+    },
+    {
+     "answer": "Bushbuck",
+     "tier": "low"
+    },
+    {
+     "answer": "Duiker",
+     "tier": "low"
+    },
+    {
+     "answer": "Dik-dik",
+     "tier": "low"
+    },
+    {
+     "answer": "Blackbuck",
+     "tier": "low"
+    },
+    {
+     "answer": "Nilgai",
+     "tier": "low"
+    },
+    {
+     "answer": "Saiga",
+     "tier": "low",
+     "aliases": [
+      "saiga antelope",
+      "saigas"
+     ]
+    },
+    {
+     "answer": "Pronghorn",
+     "tier": "low"
+    },
+    {
+     "answer": "Mountain goat",
+     "tier": "low"
+    },
+    {
+     "answer": "Markhor",
+     "tier": "low"
+    },
+    {
+     "answer": "Mouflon",
+     "tier": "low"
+    },
+    {
+     "answer": "Dall sheep",
+     "tier": "low"
+    },
+    {
+     "answer": "Aoudad",
+     "tier": "low",
+     "aliases": [
+      "barbary sheep"
+     ]
+    },
+    {
+     "answer": "Chamois",
+     "tier": "low",
+     "aliases": [
+      "chamoises"
+     ]
+    },
+    {
+     "answer": "Tahr",
+     "tier": "low",
+     "aliases": [
+      "himalayan tahr",
+      "tahrs"
+     ]
+    },
+    {
+     "answer": "Musk ox",
+     "tier": "low",
+     "aliases": [
+      "musk oxen",
+      "musk oxes"
+     ]
+    },
+    {
+     "answer": "Aurochs",
+     "tier": "low",
+     "aliases": [
+      "aurochses"
+     ]
+    },
+    {
+     "answer": "Gaur",
+     "tier": "low",
+     "aliases": [
+      "gaurs"
+     ]
+    },
+    {
+     "answer": "Zebu",
+     "tier": "low",
+     "aliases": [
+      "zebus"
+     ]
+    },
+    {
+     "answer": "Mule deer",
+     "tier": "low"
+    },
+    {
+     "answer": "Red deer",
+     "tier": "low"
+    },
+    {
+     "answer": "Fallow deer",
+     "tier": "low"
+    },
+    {
+     "answer": "Sika deer",
+     "tier": "low"
+    },
+    {
+     "answer": "Roe deer",
+     "tier": "low"
+    },
+    {
+     "answer": "Axis deer",
+     "tier": "low",
+     "aliases": [
+      "chital"
+     ]
+    },
+    {
+     "answer": "Muntjac",
+     "tier": "low",
+     "aliases": [
+      "barking deer"
+     ]
+    },
+    {
+     "answer": "Musk deer",
+     "tier": "low"
+    },
+    {
+     "answer": "Water deer",
+     "tier": "low",
+     "aliases": [
+      "chinese water deer"
+     ]
+    },
+    {
+     "answer": "Irish elk",
+     "tier": "low",
+     "aliases": [
+      "megaloceros"
+     ]
+    },
+    {
+     "answer": "Okapi",
+     "tier": "low",
+     "aliases": [
+      "okapis"
+     ]
+    },
+    {
+     "answer": "Mastodon",
+     "tier": "low"
+    },
+    {
+     "answer": "Hippo",
+     "tier": "low",
+     "aliases": [
+      "hippopotamus",
+      "hippoes",
+      "hippos"
+     ]
+    },
+    {
+     "answer": "Babirusa",
+     "tier": "low"
+    },
+    {
+     "answer": "Peccary",
+     "tier": "low",
+     "aliases": [
+      "javelina",
+      "peccaries"
+     ]
+    },
+    {
+     "answer": "Horned lizard",
+     "tier": "low",
+     "aliases": [
+      "horny toad",
+      "horned toad"
+     ]
+    },
+    {
+     "answer": "Jackson's chameleon",
+     "tier": "low",
+     "aliases": [
+      "chameleon",
+      "three horned chameleon"
+     ]
+    },
+    {
+     "answer": "Rhinoceros beetle",
+     "tier": "low",
+     "aliases": [
+      "rhino beetle",
+      "hercules beetle",
+      "beetle"
+     ]
+    },
+    {
+     "answer": "Stag beetle",
+     "tier": "low"
+    },
+    {
+     "answer": "Unicornfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Hyrax",
+     "tier": "low",
+     "aliases": [
+      "hyraxes"
+     ]
+    },
+    {
+     "answer": "Dinosaur",
+     "tier": "low"
+    },
+    {
+     "answer": "Rudolph",
+     "tier": "off",
+     "aliases": [
+      "rudolph the red nosed reindeer",
+      "rudolf",
+      "rudolph the reindeer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-08",
+   "text": "Name an animal that is awake at night",
+   "difficulty": "easy",
+   "family": "night-animals",
+   "note": "Owls cannot roll their eyes, so they turn their heads up to 270 degrees instead.",
+   "sources": [
+    "General knowledge: nocturnal and twilight-active animals from nature shows and pets"
+   ],
+   "answers": [
+    {
+     "answer": "Owl",
+     "tier": "well",
+     "aliases": [
+      "owls"
+     ]
+    },
+    {
+     "answer": "Bat",
+     "tier": "well",
+     "aliases": [
+      "bats"
+     ]
+    },
+    {
+     "answer": "Raccoon",
+     "tier": "well",
+     "aliases": [
+      "racoon",
+      "trash panda"
+     ]
+    },
+    {
+     "answer": "Possum",
+     "tier": "high",
+     "aliases": [
+      "opossum"
+     ]
+    },
+    {
+     "answer": "Cat",
+     "tier": "high",
+     "aliases": [
+      "cats"
+     ]
+    },
+    {
+     "answer": "Mouse",
+     "tier": "high",
+     "aliases": [
+      "mice",
+      "mouses",
+      "mices"
+     ]
+    },
+    {
+     "answer": "Rat",
+     "tier": "high",
+     "aliases": [
+      "rats"
+     ]
+    },
+    {
+     "answer": "Hamster",
+     "tier": "high"
+    },
+    {
+     "answer": "Fox",
+     "tier": "high",
+     "aliases": [
+      "foxes"
+     ]
+    },
+    {
+     "answer": "Hedgehog",
+     "tier": "high"
+    },
+    {
+     "answer": "Skunk",
+     "tier": "high",
+     "aliases": [
+      "skunks"
+     ]
+    },
+    {
+     "answer": "Wolf",
+     "tier": "high",
+     "aliases": [
+      "wolves",
+      "wolfs"
+     ]
+    },
+    {
+     "answer": "Moth",
+     "tier": "high",
+     "aliases": [
+      "moths"
+     ]
+    },
+    {
+     "answer": "Coyote",
+     "tier": "mid"
+    },
+    {
+     "answer": "Firefly",
+     "tier": "mid",
+     "aliases": [
+      "lightning bug",
+      "fireflies"
+     ]
+    },
+    {
+     "answer": "Cockroach",
+     "tier": "mid",
+     "aliases": [
+      "roach",
+      "roaches",
+      "cockroaches"
+     ]
+    },
+    {
+     "answer": "Mosquito",
+     "tier": "mid",
+     "aliases": [
+      "mosquitoes"
+     ]
+    },
+    {
+     "answer": "Cricket",
+     "tier": "mid"
+    },
+    {
+     "answer": "Human",
+     "tier": "mid",
+     "aliases": [
+      "person",
+      "people",
+      "humans",
+      "me",
+      "homo sapiens",
+      "mes"
+     ]
+    },
+    {
+     "answer": "Sugar glider",
+     "tier": "mid"
+    },
+    {
+     "answer": "Porcupine",
+     "tier": "mid"
+    },
+    {
+     "answer": "Badger",
+     "tier": "mid"
+    },
+    {
+     "answer": "Armadillo",
+     "tier": "mid",
+     "aliases": [
+      "armadilloes"
+     ]
+    },
+    {
+     "answer": "Moose",
+     "tier": "mid",
+     "aliases": [
+      "mooses"
+     ]
+    },
+    {
+     "answer": "Aardvark",
+     "tier": "mid"
+    },
+    {
+     "answer": "Leopard",
+     "tier": "mid"
+    },
+    {
+     "answer": "Frog",
+     "tier": "mid",
+     "aliases": [
+      "frogs"
+     ]
+    },
+    {
+     "answer": "Slow loris",
+     "tier": "mid",
+     "aliases": [
+      "loris",
+      "slow lorises"
+     ]
+    },
+    {
+     "answer": "Koala",
+     "tier": "mid",
+     "aliases": [
+      "koalas"
+     ]
+    },
+    {
+     "answer": "Bush baby",
+     "tier": "mid",
+     "aliases": [
+      "galago",
+      "bush babies"
+     ]
+    },
+    {
+     "answer": "Lion",
+     "tier": "mid",
+     "aliases": [
+      "lions"
+     ]
+    },
+    {
+     "answer": "Beaver",
+     "tier": "mid"
+    },
+    {
+     "answer": "Wombat",
+     "tier": "mid"
+    },
+    {
+     "answer": "Bed bug",
+     "tier": "mid"
+    },
+    {
+     "answer": "Spider",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tasmanian devil",
+     "tier": "mid"
+    },
+    {
+     "answer": "Snake",
+     "tier": "mid",
+     "aliases": [
+      "snakes"
+     ]
+    },
+    {
+     "answer": "Gecko",
+     "tier": "mid",
+     "aliases": [
+      "geckos",
+      "geckoes"
+     ]
+    },
+    {
+     "answer": "Flying squirrel",
+     "tier": "mid"
+    },
+    {
+     "answer": "Hyena",
+     "tier": "mid",
+     "aliases": [
+      "hyenas"
+     ]
+    },
+    {
+     "answer": "Aye-aye",
+     "tier": "mid"
+    },
+    {
+     "answer": "Barn owl",
+     "tier": "low"
+    },
+    {
+     "answer": "Great horned owl",
+     "tier": "low",
+     "aliases": [
+      "horned owl"
+     ]
+    },
+    {
+     "answer": "Fruit bat",
+     "tier": "low",
+     "aliases": [
+      "flying fox",
+      "vampire bat"
+     ]
+    },
+    {
+     "answer": "Tarsier",
+     "tier": "low"
+    },
+    {
+     "answer": "Kangaroo",
+     "tier": "low",
+     "aliases": [
+      "kangarooes"
+     ]
+    },
+    {
+     "answer": "Wallaby",
+     "tier": "low",
+     "aliases": [
+      "wallabies"
+     ]
+    },
+    {
+     "answer": "Echidna",
+     "tier": "low"
+    },
+    {
+     "answer": "Platypus",
+     "tier": "low",
+     "aliases": [
+      "platypuses"
+     ]
+    },
+    {
+     "answer": "Pangolin",
+     "tier": "low"
+    },
+    {
+     "answer": "Honey badger",
+     "tier": "low"
+    },
+    {
+     "answer": "Ocelot",
+     "tier": "low"
+    },
+    {
+     "answer": "Bobcat",
+     "tier": "low"
+    },
+    {
+     "answer": "Lynx",
+     "tier": "low",
+     "aliases": [
+      "lynxes"
+     ]
+    },
+    {
+     "answer": "Tiger",
+     "tier": "low",
+     "aliases": [
+      "tigers"
+     ]
+    },
+    {
+     "answer": "Jaguar",
+     "tier": "low"
+    },
+    {
+     "answer": "Red panda",
+     "tier": "low"
+    },
+    {
+     "answer": "Ferret",
+     "tier": "low",
+     "aliases": [
+      "polecat"
+     ]
+    },
+    {
+     "answer": "Mole",
+     "tier": "low",
+     "aliases": [
+      "moles"
+     ]
+    },
+    {
+     "answer": "Chinchilla",
+     "tier": "low"
+    },
+    {
+     "answer": "Gerbil",
+     "tier": "low"
+    },
+    {
+     "answer": "Kangaroo rat",
+     "tier": "low"
+    },
+    {
+     "answer": "Rabbit",
+     "tier": "low",
+     "aliases": [
+      "bunny",
+      "hare",
+      "bunnies",
+      "hares"
+     ]
+    },
+    {
+     "answer": "Deer",
+     "tier": "low"
+    },
+    {
+     "answer": "Tree frog",
+     "tier": "low",
+     "aliases": [
+      "red eyed tree frog"
+     ]
+    },
+    {
+     "answer": "Toad",
+     "tier": "low",
+     "aliases": [
+      "toads"
+     ]
+    },
+    {
+     "answer": "Salamander",
+     "tier": "low"
+    },
+    {
+     "answer": "Crocodile",
+     "tier": "low"
+    },
+    {
+     "answer": "Alligator",
+     "tier": "low"
+    },
+    {
+     "answer": "Bear",
+     "tier": "low",
+     "aliases": [
+      "black bear",
+      "bears"
+     ]
+    },
+    {
+     "answer": "Black panther",
+     "tier": "low",
+     "aliases": [
+      "panther"
+     ]
+    },
+    {
+     "answer": "Hippo",
+     "tier": "low",
+     "aliases": [
+      "hippopotamus",
+      "hippoes",
+      "hippos"
+     ]
+    },
+    {
+     "answer": "Elephant",
+     "tier": "low"
+    },
+    {
+     "answer": "Kiwi",
+     "tier": "low",
+     "aliases": [
+      "kiwis"
+     ]
+    },
+    {
+     "answer": "Nightjar",
+     "tier": "low",
+     "aliases": [
+      "whippoorwill",
+      "nighthawk"
+     ]
+    },
+    {
+     "answer": "Tawny frogmouth",
+     "tier": "low",
+     "aliases": [
+      "frogmouth"
+     ]
+    },
+    {
+     "answer": "Scorpion",
+     "tier": "low"
+    },
+    {
+     "answer": "Tarantula",
+     "tier": "low"
+    },
+    {
+     "answer": "Slug",
+     "tier": "low",
+     "aliases": [
+      "slugs"
+     ]
+    },
+    {
+     "answer": "Earthworm",
+     "tier": "low",
+     "aliases": [
+      "worm",
+      "nightcrawler",
+      "worms"
+     ]
+    },
+    {
+     "answer": "Octopus",
+     "tier": "low",
+     "aliases": [
+      "octopuses"
+     ]
+    },
+    {
+     "answer": "Shark",
+     "tier": "low",
+     "aliases": [
+      "sharks"
+     ]
+    },
+    {
+     "answer": "Lobster",
+     "tier": "low"
+    },
+    {
+     "answer": "Sloth",
+     "tier": "low",
+     "aliases": [
+      "sloths"
+     ]
+    },
+    {
+     "answer": "Newborn baby",
+     "tier": "low",
+     "aliases": [
+      "baby",
+      "infant",
+      "newborn babies",
+      "babies"
+     ]
+    },
+    {
+     "answer": "Postdoc",
+     "tier": "low"
+    },
+    {
+     "answer": "Boar",
+     "tier": "low",
+     "aliases": [
+      "wild boar",
+      "boars"
+     ]
+    },
+    {
+     "answer": "Grad student",
+     "tier": "off",
+     "aliases": [
+      "graduate student",
+      "phd student",
+      "grad students",
+      "student"
+     ]
+    },
+    {
+     "answer": "Kinkajou",
+     "tier": "low"
+    },
+    {
+     "answer": "Civet",
+     "tier": "low",
+     "aliases": [
+      "palm civet"
+     ]
+    },
+    {
+     "answer": "Genet",
+     "tier": "low"
+    },
+    {
+     "answer": "Katydid",
+     "tier": "low",
+     "aliases": [
+      "bush cricket"
+     ]
+    },
+    {
+     "answer": "Bilby",
+     "tier": "low"
+    },
+    {
+     "answer": "Lemur",
+     "tier": "low",
+     "aliases": [
+      "mouse lemur",
+      "ring-tailed lemur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-09",
+   "text": "Name an animal with a shell, spikes or a pouch",
+   "difficulty": "easy",
+   "family": "shell-spikes-pouch",
+   "note": "Wombats have backward-facing pouches, and their droppings come out shaped like cubes.",
+   "sources": [
+    "General knowledge: turtles, marsupials and spiny animals from intro biology and zoos"
+   ],
+   "answers": [
+    {
+     "answer": "Turtle",
+     "tier": "well"
+    },
+    {
+     "answer": "Kangaroo",
+     "tier": "well",
+     "aliases": [
+      "kangarooes"
+     ]
+    },
+    {
+     "answer": "Snail",
+     "tier": "well",
+     "aliases": [
+      "snails"
+     ]
+    },
+    {
+     "answer": "Hedgehog",
+     "tier": "well"
+    },
+    {
+     "answer": "Porcupine",
+     "tier": "high"
+    },
+    {
+     "answer": "Tortoise",
+     "tier": "high"
+    },
+    {
+     "answer": "Crab",
+     "tier": "high",
+     "aliases": [
+      "crabs"
+     ]
+    },
+    {
+     "answer": "Koala",
+     "tier": "high",
+     "aliases": [
+      "koala bear",
+      "koalas"
+     ]
+    },
+    {
+     "answer": "Armadillo",
+     "tier": "high",
+     "aliases": [
+      "armadilloes"
+     ]
+    },
+    {
+     "answer": "Clam",
+     "tier": "high",
+     "aliases": [
+      "clams"
+     ]
+    },
+    {
+     "answer": "Possum",
+     "tier": "high",
+     "aliases": [
+      "opossum"
+     ]
+    },
+    {
+     "answer": "Wallaby",
+     "tier": "high",
+     "aliases": [
+      "wallabies"
+     ]
+    },
+    {
+     "answer": "Pufferfish",
+     "tier": "mid",
+     "aliases": [
+      "puffer",
+      "blowfish"
+     ]
+    },
+    {
+     "answer": "Oyster",
+     "tier": "mid"
+    },
+    {
+     "answer": "Lobster",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sea urchin",
+     "tier": "mid",
+     "aliases": [
+      "urchin"
+     ]
+    },
+    {
+     "answer": "Wombat",
+     "tier": "mid"
+    },
+    {
+     "answer": "Echidna",
+     "tier": "mid",
+     "aliases": [
+      "spiny anteater"
+     ]
+    },
+    {
+     "answer": "Seahorse",
+     "tier": "mid"
+    },
+    {
+     "answer": "Hermit crab",
+     "tier": "mid"
+    },
+    {
+     "answer": "Mussel",
+     "tier": "mid",
+     "aliases": [
+      "muscle",
+      "mussels"
+     ]
+    },
+    {
+     "answer": "Scallop",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sea turtle",
+     "tier": "mid"
+    },
+    {
+     "answer": "Pelican",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sugar glider",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tasmanian devil",
+     "tier": "mid"
+    },
+    {
+     "answer": "Stegosaurus",
+     "tier": "mid",
+     "aliases": [
+      "stegosauruses"
+     ]
+    },
+    {
+     "answer": "Conch",
+     "tier": "mid",
+     "aliases": [
+      "conches"
+     ]
+    },
+    {
+     "answer": "Bearded dragon",
+     "tier": "mid"
+    },
+    {
+     "answer": "Bandicoot",
+     "tier": "low"
+    },
+    {
+     "answer": "Bilby",
+     "tier": "low",
+     "aliases": [
+      "bilbies"
+     ]
+    },
+    {
+     "answer": "Quoll",
+     "tier": "low",
+     "aliases": [
+      "quolls"
+     ]
+    },
+    {
+     "answer": "Potoroo",
+     "tier": "low",
+     "aliases": [
+      "potorooes"
+     ]
+    },
+    {
+     "answer": "Bettong",
+     "tier": "low",
+     "aliases": [
+      "rat kangaroo",
+      "woylie"
+     ]
+    },
+    {
+     "answer": "Wallaroo",
+     "tier": "low",
+     "aliases": [
+      "wallarooes"
+     ]
+    },
+    {
+     "answer": "Tree kangaroo",
+     "tier": "low",
+     "aliases": [
+      "tree kangarooes"
+     ]
+    },
+    {
+     "answer": "Red kangaroo",
+     "tier": "low",
+     "aliases": [
+      "red kangarooes"
+     ]
+    },
+    {
+     "answer": "Pademelon",
+     "tier": "low"
+    },
+    {
+     "answer": "Cuscus",
+     "tier": "low",
+     "aliases": [
+      "cuscuses"
+     ]
+    },
+    {
+     "answer": "Tasmanian tiger",
+     "tier": "low",
+     "aliases": [
+      "thylacine"
+     ]
+    },
+    {
+     "answer": "Box turtle",
+     "tier": "low"
+    },
+    {
+     "answer": "Snapping turtle",
+     "tier": "low"
+    },
+    {
+     "answer": "Terrapin",
+     "tier": "low"
+    },
+    {
+     "answer": "Horseshoe crab",
+     "tier": "low"
+    },
+    {
+     "answer": "Nautilus",
+     "tier": "low",
+     "aliases": [
+      "nautiluses"
+     ]
+    },
+    {
+     "answer": "Chiton",
+     "tier": "low"
+    },
+    {
+     "answer": "Cowrie",
+     "tier": "low",
+     "aliases": [
+      "cowry",
+      "cowries"
+     ]
+    },
+    {
+     "answer": "Abalone",
+     "tier": "low"
+    },
+    {
+     "answer": "Limpet",
+     "tier": "low"
+    },
+    {
+     "answer": "Whelk",
+     "tier": "low",
+     "aliases": [
+      "whelks"
+     ]
+    },
+    {
+     "answer": "Cockle",
+     "tier": "low"
+    },
+    {
+     "answer": "Periwinkle",
+     "tier": "low"
+    },
+    {
+     "answer": "Geoduck",
+     "tier": "low"
+    },
+    {
+     "answer": "Cone snail",
+     "tier": "low"
+    },
+    {
+     "answer": "Barnacle",
+     "tier": "low"
+    },
+    {
+     "answer": "Shrimp",
+     "tier": "low",
+     "aliases": [
+      "prawn",
+      "prawns"
+     ]
+    },
+    {
+     "answer": "Crayfish",
+     "tier": "low",
+     "aliases": [
+      "crawfish",
+      "crawdad"
+     ]
+    },
+    {
+     "answer": "Spiny lobster",
+     "tier": "low"
+    },
+    {
+     "answer": "Starfish",
+     "tier": "low",
+     "aliases": [
+      "sea star"
+     ]
+    },
+    {
+     "answer": "Crown-of-thorns starfish",
+     "tier": "low",
+     "aliases": [
+      "crown of thorns"
+     ]
+    },
+    {
+     "answer": "Sand dollar",
+     "tier": "low"
+    },
+    {
+     "answer": "Lionfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Stonefish",
+     "tier": "low"
+    },
+    {
+     "answer": "Stingray",
+     "tier": "low"
+    },
+    {
+     "answer": "Porcupinefish",
+     "tier": "low"
+    },
+    {
+     "answer": "Catfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Thorny devil",
+     "tier": "low",
+     "aliases": [
+      "moloch",
+      "thorny dragon",
+      "moloch"
+     ]
+    },
+    {
+     "answer": "Horned lizard",
+     "tier": "low",
+     "aliases": [
+      "horny toad",
+      "horned toad"
+     ]
+    },
+    {
+     "answer": "Iguana",
+     "tier": "low"
+    },
+    {
+     "answer": "Ankylosaurus",
+     "tier": "low",
+     "aliases": [
+      "ankylosauruses"
+     ]
+    },
+    {
+     "answer": "Dinosaur",
+     "tier": "low"
+    },
+    {
+     "answer": "Tenrec",
+     "tier": "low"
+    },
+    {
+     "answer": "Spiny mouse",
+     "tier": "low"
+    },
+    {
+     "answer": "Pangolin",
+     "tier": "low"
+    },
+    {
+     "answer": "Hamster",
+     "tier": "low"
+    },
+    {
+     "answer": "Chipmunk",
+     "tier": "low"
+    },
+    {
+     "answer": "Caterpillar",
+     "tier": "low"
+    },
+    {
+     "answer": "Roly-poly",
+     "tier": "low",
+     "aliases": [
+      "pill bug",
+      "isopod",
+      "roly-polies"
+     ]
+    },
+    {
+     "answer": "Ammonite",
+     "tier": "low"
+    },
+    {
+     "answer": "Giant clam",
+     "tier": "low"
+    },
+    {
+     "answer": "Giant African land snail",
+     "tier": "low",
+     "aliases": [
+      "giant african snail"
+     ]
+    },
+    {
+     "answer": "Galapagos tortoise",
+     "tier": "low",
+     "aliases": [
+      "giant tortoise"
+     ]
+    },
+    {
+     "answer": "Softshell turtle",
+     "tier": "low"
+    },
+    {
+     "answer": "Marsupial",
+     "tier": "low"
+    },
+    {
+     "answer": "Mollusk",
+     "tier": "low",
+     "aliases": [
+      "mollusc"
+     ]
+    },
+    {
+     "answer": "Quokka",
+     "tier": "off"
+    },
+    {
+     "answer": "Stickleback",
+     "tier": "low",
+     "aliases": [
+      "three-spined stickleback"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-10",
+   "text": "Name a kind of fish that people eat",
+   "difficulty": "easy",
+   "family": "food-fish",
+   "note": "Wild salmon is pink because of astaxanthin, a pigment it picks up from eating krill and shrimp.",
+   "sources": [
+    "General knowledge: fish sold at counters, sushi bars and restaurants"
+   ],
+   "answers": [
+    {
+     "answer": "Salmon",
+     "tier": "well",
+     "aliases": [
+      "lox",
+      "loxes"
+     ]
+    },
+    {
+     "answer": "Tuna",
+     "tier": "well",
+     "aliases": [
+      "tunas"
+     ]
+    },
+    {
+     "answer": "Cod",
+     "tier": "well",
+     "aliases": [
+      "cods"
+     ]
+    },
+    {
+     "answer": "Tilapia",
+     "tier": "high"
+    },
+    {
+     "answer": "Halibut",
+     "tier": "high"
+    },
+    {
+     "answer": "Trout",
+     "tier": "high",
+     "aliases": [
+      "trouts"
+     ]
+    },
+    {
+     "answer": "Bass",
+     "tier": "high",
+     "aliases": [
+      "basses"
+     ]
+    },
+    {
+     "answer": "Catfish",
+     "tier": "high"
+    },
+    {
+     "answer": "Sardine",
+     "tier": "high"
+    },
+    {
+     "answer": "Anchovy",
+     "tier": "high",
+     "aliases": [
+      "anchovies"
+     ]
+    },
+    {
+     "answer": "Mackerel",
+     "tier": "high",
+     "aliases": [
+      "saba",
+      "sabas"
+     ]
+    },
+    {
+     "answer": "Snapper",
+     "tier": "high",
+     "aliases": [
+      "red snapper"
+     ]
+    },
+    {
+     "answer": "Sea bass",
+     "tier": "mid",
+     "aliases": [
+      "black sea bass",
+      "sea basses"
+     ]
+    },
+    {
+     "answer": "Branzino",
+     "tier": "mid",
+     "aliases": [
+      "bronzino",
+      "european sea bass",
+      "branzini",
+      "branzinoes"
+     ]
+    },
+    {
+     "answer": "Swordfish",
+     "tier": "mid"
+    },
+    {
+     "answer": "Mahi-mahi",
+     "tier": "mid",
+     "aliases": [
+      "mahi",
+      "dorado",
+      "dolphinfish",
+      "mahis"
+     ]
+    },
+    {
+     "answer": "Haddock",
+     "tier": "mid"
+    },
+    {
+     "answer": "Herring",
+     "tier": "mid",
+     "aliases": [
+      "kipper"
+     ]
+    },
+    {
+     "answer": "Flounder",
+     "tier": "mid"
+    },
+    {
+     "answer": "Eel",
+     "tier": "mid",
+     "aliases": [
+      "unagi",
+      "anago",
+      "eels",
+      "unagis",
+      "anagoes",
+      "anagos"
+     ]
+    },
+    {
+     "answer": "Sole",
+     "tier": "mid",
+     "aliases": [
+      "dover sole",
+      "lemon sole",
+      "soles"
+     ]
+    },
+    {
+     "answer": "Pollock",
+     "tier": "mid",
+     "aliases": [
+      "alaskan pollock",
+      "pollack"
+     ]
+    },
+    {
+     "answer": "Grouper",
+     "tier": "mid"
+    },
+    {
+     "answer": "Carp",
+     "tier": "mid",
+     "aliases": [
+      "carps"
+     ]
+    },
+    {
+     "answer": "Monkfish",
+     "tier": "mid"
+    },
+    {
+     "answer": "Perch",
+     "tier": "mid",
+     "aliases": [
+      "perches"
+     ]
+    },
+    {
+     "answer": "Yellowtail",
+     "tier": "mid",
+     "aliases": [
+      "hamachi"
+     ]
+    },
+    {
+     "answer": "Arctic char",
+     "tier": "mid",
+     "aliases": [
+      "char",
+      "chars"
+     ]
+    },
+    {
+     "answer": "Yellowfin tuna",
+     "tier": "mid",
+     "aliases": [
+      "ahi",
+      "ahi tuna",
+      "yellowfin",
+      "ahis"
+     ]
+    },
+    {
+     "answer": "Bluefin tuna",
+     "tier": "mid",
+     "aliases": [
+      "bluefin"
+     ]
+    },
+    {
+     "answer": "Chilean sea bass",
+     "tier": "mid",
+     "aliases": [
+      "patagonian toothfish",
+      "toothfish",
+      "chilean sea basses"
+     ]
+    },
+    {
+     "answer": "Black cod",
+     "tier": "low",
+     "aliases": [
+      "sablefish"
+     ]
+    },
+    {
+     "answer": "Striped bass",
+     "tier": "low",
+     "aliases": [
+      "striper",
+      "striped basses"
+     ]
+    },
+    {
+     "answer": "Rockfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Albacore",
+     "tier": "low",
+     "aliases": [
+      "albacore tuna"
+     ]
+    },
+    {
+     "answer": "Skipjack",
+     "tier": "low",
+     "aliases": [
+      "skipjack tuna",
+      "katsuo"
+     ]
+    },
+    {
+     "answer": "Bonito",
+     "tier": "low",
+     "aliases": [
+      "bonitoes"
+     ]
+    },
+    {
+     "answer": "Sockeye salmon",
+     "tier": "low",
+     "aliases": [
+      "sockeye"
+     ]
+    },
+    {
+     "answer": "King salmon",
+     "tier": "low",
+     "aliases": [
+      "chinook",
+      "chinook salmon"
+     ]
+    },
+    {
+     "answer": "Coho salmon",
+     "tier": "low",
+     "aliases": [
+      "coho",
+      "cohoes",
+      "cohos"
+     ]
+    },
+    {
+     "answer": "Rainbow trout",
+     "tier": "low",
+     "aliases": [
+      "steelhead"
+     ]
+    },
+    {
+     "answer": "Pike",
+     "tier": "low",
+     "aliases": [
+      "pikes"
+     ]
+    },
+    {
+     "answer": "Walleye",
+     "tier": "low"
+    },
+    {
+     "answer": "Bluefish",
+     "tier": "low"
+    },
+    {
+     "answer": "Amberjack",
+     "tier": "low",
+     "aliases": [
+      "kampachi",
+      "kanpachi"
+     ]
+    },
+    {
+     "answer": "Turbot",
+     "tier": "low"
+    },
+    {
+     "answer": "Hake",
+     "tier": "low",
+     "aliases": [
+      "hakes"
+     ]
+    },
+    {
+     "answer": "Whiting",
+     "tier": "low"
+    },
+    {
+     "answer": "Skate",
+     "tier": "low",
+     "aliases": [
+      "skates"
+     ]
+    },
+    {
+     "answer": "Shark",
+     "tier": "low",
+     "aliases": [
+      "dogfish",
+      "sharks"
+     ]
+    },
+    {
+     "answer": "Sturgeon",
+     "tier": "low"
+    },
+    {
+     "answer": "Barramundi",
+     "tier": "low"
+    },
+    {
+     "answer": "Swai",
+     "tier": "low",
+     "aliases": [
+      "basa",
+      "pangasius",
+      "swais",
+      "basas"
+     ]
+    },
+    {
+     "answer": "Orange roughy",
+     "tier": "low",
+     "aliases": [
+      "orange roughies"
+     ]
+    },
+    {
+     "answer": "Pompano",
+     "tier": "low",
+     "aliases": [
+      "pompanoes"
+     ]
+    },
+    {
+     "answer": "Milkfish",
+     "tier": "low",
+     "aliases": [
+      "bangus"
+     ]
+    },
+    {
+     "answer": "Smelt",
+     "tier": "low",
+     "aliases": [
+      "smelts"
+     ]
+    },
+    {
+     "answer": "Shad",
+     "tier": "low",
+     "aliases": [
+      "shads"
+     ]
+    },
+    {
+     "answer": "Whitefish",
+     "tier": "low"
+    },
+    {
+     "answer": "Croaker",
+     "tier": "low",
+     "aliases": [
+      "yellow croaker"
+     ]
+    },
+    {
+     "answer": "Porgy",
+     "tier": "low",
+     "aliases": [
+      "scup",
+      "porgies",
+      "scups"
+     ]
+    },
+    {
+     "answer": "Sea bream",
+     "tier": "low",
+     "aliases": [
+      "bream",
+      "tai",
+      "madai",
+      "breams",
+      "tais",
+      "madais"
+     ]
+    },
+    {
+     "answer": "Lingcod",
+     "tier": "low"
+    },
+    {
+     "answer": "Kingfish",
+     "tier": "low",
+     "aliases": [
+      "king mackerel",
+      "surmai"
+     ]
+    },
+    {
+     "answer": "Wahoo",
+     "tier": "low",
+     "aliases": [
+      "ono",
+      "wahooes",
+      "wahoos",
+      "onoes",
+      "onos"
+     ]
+    },
+    {
+     "answer": "Mullet",
+     "tier": "low"
+    },
+    {
+     "answer": "Butterfish",
+     "tier": "low"
+    },
+    {
+     "answer": "Hilsa",
+     "tier": "low",
+     "aliases": [
+      "ilish",
+      "hilsas",
+      "ilishes"
+     ]
+    },
+    {
+     "answer": "Rohu",
+     "tier": "low",
+     "aliases": [
+      "rohus"
+     ]
+    },
+    {
+     "answer": "Pomfret",
+     "tier": "low"
+    },
+    {
+     "answer": "John Dory",
+     "tier": "low",
+     "aliases": [
+      "dory",
+      "st peters fish",
+      "john dories",
+      "dories"
+     ]
+    },
+    {
+     "answer": "Plaice",
+     "tier": "low"
+    },
+    {
+     "answer": "Barracuda",
+     "tier": "low"
+    },
+    {
+     "answer": "Marlin",
+     "tier": "low"
+    },
+    {
+     "answer": "Snakehead",
+     "tier": "low"
+    },
+    {
+     "answer": "Opah",
+     "tier": "low",
+     "aliases": [
+      "moonfish",
+      "opahs"
+     ]
+    },
+    {
+     "answer": "Fluke",
+     "tier": "low",
+     "aliases": [
+      "summer flounder",
+      "flukes"
+     ]
+    },
+    {
+     "answer": "Cobia",
+     "tier": "low",
+     "aliases": [
+      "cobias"
+     ]
+    },
+    {
+     "answer": "Redfish",
+     "tier": "low",
+     "aliases": [
+      "red drum",
+      "drum",
+      "drums"
+     ]
+    },
+    {
+     "answer": "Bluegill",
+     "tier": "low",
+     "aliases": [
+      "sunfish"
+     ]
+    },
+    {
+     "answer": "Tilefish",
+     "tier": "low"
+    },
+    {
+     "answer": "Largemouth bass",
+     "tier": "low",
+     "aliases": [
+      "largemouth basses"
+     ]
+    },
+    {
+     "answer": "Smallmouth bass",
+     "tier": "low",
+     "aliases": [
+      "smallmouth basses"
+     ]
+    },
+    {
+     "answer": "Blackfish",
+     "tier": "low",
+     "aliases": [
+      "tautog"
+     ]
+    },
+    {
+     "answer": "Spanish mackerel",
+     "tier": "low"
+    },
+    {
+     "answer": "Ribbonfish",
+     "tier": "low",
+     "aliases": [
+      "beltfish",
+      "hairtail"
+     ]
+    },
+    {
+     "answer": "Salt cod",
+     "tier": "low",
+     "aliases": [
+      "bacalao"
+     ]
+    },
+    {
+     "answer": "Fugu",
+     "tier": "off",
+     "aliases": [
+      "pufferfish",
+      "blowfish",
+      "puffer",
+      "fugus"
+     ]
+    },
+    {
+     "answer": "Sea trout",
+     "tier": "low",
+     "aliases": [
+      "seatrout",
+      "weakfish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-11",
+   "text": "Name a kind of tree",
+   "difficulty": "easy",
+   "family": "trees",
+   "note": "A bristlecone pine in California is more than 4,800 years old, older than the Great Pyramid.",
+   "sources": [
+    "General knowledge: common trees from parks, gardens and hikes"
+   ],
+   "answers": [
+    {
+     "answer": "Oak",
+     "tier": "well",
+     "aliases": [
+      "white oak",
+      "red oak",
+      "oak tree",
+      "white oak tree",
+      "red oak tree",
+      "oaks"
+     ]
+    },
+    {
+     "answer": "Maple",
+     "tier": "well",
+     "aliases": [
+      "sugar maple",
+      "red maple",
+      "japanese maple",
+      "maple tree",
+      "sugar maple tree",
+      "red maple tree",
+      "japanese maple tree",
+      "maples"
+     ]
+    },
+    {
+     "answer": "Pine",
+     "tier": "well",
+     "aliases": [
+      "white pine",
+      "pine tree",
+      "white pine tree",
+      "pines"
+     ]
+    },
+    {
+     "answer": "Birch",
+     "tier": "high",
+     "aliases": [
+      "white birch",
+      "paper birch",
+      "birches",
+      "birch tree",
+      "white birch tree",
+      "paper birch tree",
+      "birches tree",
+      "silver birch",
+      "paper birch",
+      "white birch"
+     ]
+    },
+    {
+     "answer": "Willow",
+     "tier": "high",
+     "aliases": [
+      "weeping willow",
+      "willow tree",
+      "weeping willow tree"
+     ]
+    },
+    {
+     "answer": "Apple",
+     "tier": "high",
+     "aliases": [
+      "crabapple",
+      "apple tree",
+      "crabapple tree",
+      "apples"
+     ]
+    },
+    {
+     "answer": "Cherry",
+     "tier": "high",
+     "aliases": [
+      "cherry blossom",
+      "sakura",
+      "cherry tree",
+      "cherry blossom tree",
+      "sakura tree",
+      "cherries"
+     ]
+    },
+    {
+     "answer": "Palm",
+     "tier": "high",
+     "aliases": [
+      "palm tree",
+      "palms"
+     ]
+    },
+    {
+     "answer": "Redwood",
+     "tier": "high",
+     "aliases": [
+      "redwood tree"
+     ]
+    },
+    {
+     "answer": "Elm",
+     "tier": "high",
+     "aliases": [
+      "american elm",
+      "elm tree",
+      "american elm tree",
+      "elms"
+     ]
+    },
+    {
+     "answer": "Spruce",
+     "tier": "high",
+     "aliases": [
+      "blue spruce",
+      "spruce tree",
+      "blue spruce tree"
+     ]
+    },
+    {
+     "answer": "Fir",
+     "tier": "high",
+     "aliases": [
+      "douglas fir",
+      "fir tree",
+      "douglas fir tree",
+      "firs"
+     ]
+    },
+    {
+     "answer": "Cedar",
+     "tier": "high",
+     "aliases": [
+      "cedar tree",
+      "cedars"
+     ]
+    },
+    {
+     "answer": "Sequoia",
+     "tier": "mid",
+     "aliases": [
+      "giant sequoia",
+      "sequoia tree",
+      "giant sequoia tree"
+     ]
+    },
+    {
+     "answer": "Ash",
+     "tier": "mid",
+     "aliases": [
+      "ash tree",
+      "ashes"
+     ]
+    },
+    {
+     "answer": "Aspen",
+     "tier": "mid",
+     "aliases": [
+      "aspen tree",
+      "aspens"
+     ]
+    },
+    {
+     "answer": "Sycamore",
+     "tier": "mid",
+     "aliases": [
+      "london plane",
+      "london plane tree",
+      "plane",
+      "sycamore tree",
+      "plane tree",
+      "planes"
+     ]
+    },
+    {
+     "answer": "Magnolia",
+     "tier": "mid",
+     "aliases": [
+      "magnolia tree"
+     ]
+    },
+    {
+     "answer": "Ginkgo",
+     "tier": "mid",
+     "aliases": [
+      "gingko",
+      "ginko",
+      "ginkgo tree",
+      "gingko tree",
+      "ginko tree",
+      "ginkgoes",
+      "ginkoes",
+      "ginkos"
+     ]
+    },
+    {
+     "answer": "Dogwood",
+     "tier": "mid",
+     "aliases": [
+      "dogwood tree"
+     ]
+    },
+    {
+     "answer": "Orange",
+     "tier": "mid",
+     "aliases": [
+      "orange tree"
+     ]
+    },
+    {
+     "answer": "Lemon",
+     "tier": "mid",
+     "aliases": [
+      "lemon tree",
+      "lemons"
+     ]
+    },
+    {
+     "answer": "Evergreen",
+     "tier": "mid",
+     "aliases": [
+      "conifer",
+      "evergreen tree",
+      "conifer tree"
+     ]
+    },
+    {
+     "answer": "Cypress",
+     "tier": "mid",
+     "aliases": [
+      "cypress tree",
+      "cypresses"
+     ]
+    },
+    {
+     "answer": "Eucalyptus",
+     "tier": "mid",
+     "aliases": [
+      "gum",
+      "eucalyptus tree",
+      "gum tree",
+      "eucalyptuses",
+      "gums"
+     ]
+    },
+    {
+     "answer": "Walnut",
+     "tier": "mid",
+     "aliases": [
+      "black walnut",
+      "walnut tree",
+      "black walnut tree"
+     ]
+    },
+    {
+     "answer": "Coconut",
+     "tier": "mid",
+     "aliases": [
+      "coconut palm",
+      "coconut tree",
+      "coconut palm tree"
+     ]
+    },
+    {
+     "answer": "Poplar",
+     "tier": "mid",
+     "aliases": [
+      "tulip poplar",
+      "poplar tree",
+      "tulip poplar tree"
+     ]
+    },
+    {
+     "answer": "Cottonwood",
+     "tier": "mid",
+     "aliases": [
+      "cottonwood tree"
+     ]
+    },
+    {
+     "answer": "Beech",
+     "tier": "mid",
+     "aliases": [
+      "beeches",
+      "beech tree",
+      "beeches tree"
+     ]
+    },
+    {
+     "answer": "Olive",
+     "tier": "mid",
+     "aliases": [
+      "olive tree",
+      "olives"
+     ]
+    },
+    {
+     "answer": "Mango",
+     "tier": "mid",
+     "aliases": [
+      "mango tree",
+      "mangoes",
+      "mangos"
+     ]
+    },
+    {
+     "answer": "Pear",
+     "tier": "mid",
+     "aliases": [
+      "callery pear",
+      "bradford pear",
+      "pear tree",
+      "callery pear tree",
+      "bradford pear tree",
+      "pears"
+     ]
+    },
+    {
+     "answer": "Peach",
+     "tier": "mid",
+     "aliases": [
+      "peach tree",
+      "peaches"
+     ]
+    },
+    {
+     "answer": "Lilac",
+     "tier": "mid",
+     "aliases": [
+      "lilac tree",
+      "lilacs"
+     ]
+    },
+    {
+     "answer": "Mahogany",
+     "tier": "mid",
+     "aliases": [
+      "mahogany tree",
+      "mahoganies"
+     ]
+    },
+    {
+     "answer": "Hickory",
+     "tier": "mid",
+     "aliases": [
+      "hickory tree",
+      "hickories"
+     ]
+    },
+    {
+     "answer": "Chestnut",
+     "tier": "mid",
+     "aliases": [
+      "chestnut tree"
+     ]
+    },
+    {
+     "answer": "Horse chestnut",
+     "tier": "mid",
+     "aliases": [
+      "horse chestnut tree"
+     ]
+    },
+    {
+     "answer": "Joshua tree",
+     "tier": "mid"
+    },
+    {
+     "answer": "Baobab",
+     "tier": "mid",
+     "aliases": [
+      "baobab tree"
+     ]
+    },
+    {
+     "answer": "Acacia",
+     "tier": "mid",
+     "aliases": [
+      "acacia tree"
+     ]
+    },
+    {
+     "answer": "Fig",
+     "tier": "mid",
+     "aliases": [
+      "ficus",
+      "fig tree",
+      "ficus tree",
+      "figs"
+     ]
+    },
+    {
+     "answer": "Juniper",
+     "tier": "mid",
+     "aliases": [
+      "juniper tree"
+     ]
+    },
+    {
+     "answer": "Hemlock",
+     "tier": "mid",
+     "aliases": [
+      "hemlock tree"
+     ]
+    },
+    {
+     "answer": "Mangrove",
+     "tier": "mid",
+     "aliases": [
+      "mangrove tree"
+     ]
+    },
+    {
+     "answer": "Avocado",
+     "tier": "mid",
+     "aliases": [
+      "avocado tree",
+      "avocadoes"
+     ]
+    },
+    {
+     "answer": "Plum",
+     "tier": "low",
+     "aliases": [
+      "plum tree",
+      "plums"
+     ]
+    },
+    {
+     "answer": "Pecan",
+     "tier": "low",
+     "aliases": [
+      "pecan tree",
+      "pecans"
+     ]
+    },
+    {
+     "answer": "Nectarine",
+     "tier": "low",
+     "aliases": [
+      "nectarine tree"
+     ]
+    },
+    {
+     "answer": "Linden",
+     "tier": "low",
+     "aliases": [
+      "basswood",
+      "linden tree",
+      "basswood tree"
+     ]
+    },
+    {
+     "answer": "Locust",
+     "tier": "low",
+     "aliases": [
+      "honey locust",
+      "black locust",
+      "locust tree",
+      "honey locust tree",
+      "black locust tree"
+     ]
+    },
+    {
+     "answer": "Alder",
+     "tier": "low",
+     "aliases": [
+      "alder tree",
+      "alders"
+     ]
+    },
+    {
+     "answer": "Larch",
+     "tier": "low",
+     "aliases": [
+      "tamarack",
+      "larch tree",
+      "tamarack tree",
+      "larches"
+     ]
+    },
+    {
+     "answer": "Yew",
+     "tier": "low",
+     "aliases": [
+      "yew tree",
+      "yews"
+     ]
+    },
+    {
+     "answer": "Holly",
+     "tier": "low",
+     "aliases": [
+      "holly tree",
+      "hollies"
+     ]
+    },
+    {
+     "answer": "Rubber",
+     "tier": "low",
+     "aliases": [
+      "rubber tree"
+     ]
+    },
+    {
+     "answer": "Teak",
+     "tier": "low",
+     "aliases": [
+      "teak tree",
+      "teaks"
+     ]
+    },
+    {
+     "answer": "Ebony",
+     "tier": "low",
+     "aliases": [
+      "ebony tree",
+      "ebonies"
+     ]
+    },
+    {
+     "answer": "Banyan",
+     "tier": "low",
+     "aliases": [
+      "banyan tree"
+     ]
+    },
+    {
+     "answer": "Jacaranda",
+     "tier": "low",
+     "aliases": [
+      "jacaranda tree"
+     ]
+    },
+    {
+     "answer": "Redbud",
+     "tier": "low",
+     "aliases": [
+      "redbud tree"
+     ]
+    },
+    {
+     "answer": "Crape myrtle",
+     "tier": "low",
+     "aliases": [
+      "crepe myrtle",
+      "myrtle",
+      "crape myrtle tree",
+      "crepe myrtle tree",
+      "myrtle tree"
+     ]
+    },
+    {
+     "answer": "Hawthorn",
+     "tier": "low",
+     "aliases": [
+      "hawthorn tree"
+     ]
+    },
+    {
+     "answer": "Sassafras",
+     "tier": "low",
+     "aliases": [
+      "sassafras tree",
+      "sassafrases"
+     ]
+    },
+    {
+     "answer": "Sweetgum",
+     "tier": "low",
+     "aliases": [
+      "sweetgum tree"
+     ]
+    },
+    {
+     "answer": "Mulberry",
+     "tier": "low",
+     "aliases": [
+      "mulberry tree",
+      "mulberries"
+     ]
+    },
+    {
+     "answer": "Persimmon",
+     "tier": "low",
+     "aliases": [
+      "persimmon tree"
+     ]
+    },
+    {
+     "answer": "Cacao",
+     "tier": "low",
+     "aliases": [
+      "cocoa",
+      "cacao tree",
+      "cocoa tree",
+      "cacaoes",
+      "cacaos",
+      "cocoas"
+     ]
+    },
+    {
+     "answer": "Almond",
+     "tier": "low",
+     "aliases": [
+      "almond tree"
+     ]
+    },
+    {
+     "answer": "Pistachio",
+     "tier": "low",
+     "aliases": [
+      "pistachio tree",
+      "pistachioes"
+     ]
+    },
+    {
+     "answer": "Hazel",
+     "tier": "low",
+     "aliases": [
+      "hazelnut",
+      "hazel tree",
+      "hazelnut tree",
+      "hazels"
+     ]
+    },
+    {
+     "answer": "Date palm",
+     "tier": "low",
+     "aliases": [
+      "date",
+      "date palm tree",
+      "date tree",
+      "dates"
+     ]
+    },
+    {
+     "answer": "Bristlecone pine",
+     "tier": "low",
+     "aliases": [
+      "bristlecone",
+      "bristlecone pine tree",
+      "bristlecone tree"
+     ]
+    },
+    {
+     "answer": "Tree of heaven",
+     "tier": "low",
+     "aliases": [
+      "ailanthus",
+      "tree of heaven tree",
+      "ailanthus tree"
+     ]
+    },
+    {
+     "answer": "Lychee",
+     "tier": "low",
+     "aliases": [
+      "litchi",
+      "lychee tree",
+      "litchi tree"
+     ]
+    },
+    {
+     "answer": "Pomegranate",
+     "tier": "low",
+     "aliases": [
+      "pomegranate tree"
+     ]
+    },
+    {
+     "answer": "Apricot",
+     "tier": "low",
+     "aliases": [
+      "apricot tree"
+     ]
+    },
+    {
+     "answer": "Lime",
+     "tier": "low",
+     "aliases": [
+      "lime tree",
+      "limes"
+     ]
+    },
+    {
+     "answer": "Bay laurel",
+     "tier": "low",
+     "aliases": [
+      "laurel",
+      "bay",
+      "bay laurel tree",
+      "laurel tree",
+      "bay tree",
+      "bays"
+     ]
+    },
+    {
+     "answer": "Cinnamon",
+     "tier": "low",
+     "aliases": [
+      "cinnamon tree"
+     ]
+    },
+    {
+     "answer": "Arborvitae",
+     "tier": "low",
+     "aliases": [
+      "thuja",
+      "arborvitae tree",
+      "thuja tree",
+      "thujas"
+     ]
+    },
+    {
+     "answer": "Buckeye",
+     "tier": "low",
+     "aliases": [
+      "buckeye tree"
+     ]
+    },
+    {
+     "answer": "Cork oak",
+     "tier": "low",
+     "aliases": [
+      "cork",
+      "cork oak tree",
+      "cork tree",
+      "corks"
+     ]
+    },
+    {
+     "answer": "Coffee",
+     "tier": "low",
+     "aliases": [
+      "coffee tree"
+     ]
+    },
+    {
+     "answer": "Christmas tree",
+     "tier": "off",
+     "aliases": [
+      "xmas tree"
+     ]
+    },
+    {
+     "answer": "Tulip tree",
+     "tier": "low",
+     "aliases": [
+      "tuliptree"
+     ]
+    },
+    {
+     "answer": "Catalpa",
+     "tier": "low"
+    },
+    {
+     "answer": "Bald cypress",
+     "tier": "low",
+     "aliases": [
+      "baldcypress"
+     ]
+    },
+    {
+     "answer": "Dawn redwood",
+     "tier": "low"
+    },
+    {
+     "answer": "Monkey puzzle",
+     "tier": "low",
+     "aliases": [
+      "monkey puzzle tree",
+      "araucaria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-12",
+   "text": "Name a kind of squash or melon",
+   "difficulty": "easy",
+   "family": "squash-melon",
+   "note": "Botanists call squashes and melons pepos, a kind of berry with a hard rind.",
+   "sources": [
+    "General knowledge: the gourd family, from grocery stores and farmers markets"
+   ],
+   "answers": [
+    {
+     "answer": "Watermelon",
+     "tier": "well"
+    },
+    {
+     "answer": "Butternut squash",
+     "tier": "well",
+     "aliases": [
+      "butternut"
+     ]
+    },
+    {
+     "answer": "Cantaloupe",
+     "tier": "well",
+     "aliases": [
+      "canteloupe",
+      "cantelope",
+      "rockmelon"
+     ]
+    },
+    {
+     "answer": "Pumpkin",
+     "tier": "well"
+    },
+    {
+     "answer": "Honeydew melon",
+     "tier": "high",
+     "aliases": [
+      "honeydew"
+     ]
+    },
+    {
+     "answer": "Zucchini",
+     "tier": "high",
+     "aliases": [
+      "courgette",
+      "zuchinni",
+      "green squash"
+     ]
+    },
+    {
+     "answer": "Acorn squash",
+     "tier": "high",
+     "aliases": [
+      "acorn"
+     ]
+    },
+    {
+     "answer": "Spaghetti squash",
+     "tier": "high",
+     "aliases": [
+      "spaghetti"
+     ]
+    },
+    {
+     "answer": "Yellow squash",
+     "tier": "high",
+     "aliases": [
+      "yellow"
+     ]
+    },
+    {
+     "answer": "Summer squash",
+     "tier": "high",
+     "aliases": [
+      "summer"
+     ]
+    },
+    {
+     "answer": "Kabocha",
+     "tier": "mid",
+     "aliases": [
+      "kabocha squash",
+      "japanese pumpkin"
+     ]
+    },
+    {
+     "answer": "Delicata squash",
+     "tier": "mid",
+     "aliases": [
+      "delicata"
+     ]
+    },
+    {
+     "answer": "Winter squash",
+     "tier": "mid",
+     "aliases": [
+      "winter"
+     ]
+    },
+    {
+     "answer": "Cucumber",
+     "tier": "mid"
+    },
+    {
+     "answer": "Bitter melon",
+     "tier": "mid",
+     "aliases": [
+      "bitter gourd",
+      "karela",
+      "goya",
+      "bitter"
+     ]
+    },
+    {
+     "answer": "Winter melon",
+     "tier": "mid",
+     "aliases": [
+      "wax gourd",
+      "ash gourd",
+      "white gourd"
+     ]
+    },
+    {
+     "answer": "Gourd",
+     "tier": "mid",
+     "aliases": [
+      "decorative gourd",
+      "ornamental gourd"
+     ]
+    },
+    {
+     "answer": "Muskmelon",
+     "tier": "mid"
+    },
+    {
+     "answer": "Pattypan squash",
+     "tier": "mid",
+     "aliases": [
+      "patty pan",
+      "scallop squash"
+     ]
+    },
+    {
+     "answer": "Canary melon",
+     "tier": "mid",
+     "aliases": [
+      "canary"
+     ]
+    },
+    {
+     "answer": "Korean melon",
+     "tier": "mid",
+     "aliases": [
+      "chamoe",
+      "oriental melon",
+      "korean"
+     ]
+    },
+    {
+     "answer": "Galia melon",
+     "tier": "mid",
+     "aliases": [
+      "galia"
+     ]
+    },
+    {
+     "answer": "Hami melon",
+     "tier": "mid",
+     "aliases": [
+      "hami"
+     ]
+    },
+    {
+     "answer": "Crookneck squash",
+     "tier": "mid",
+     "aliases": [
+      "yellow crookneck",
+      "crookneck"
+     ]
+    },
+    {
+     "answer": "Chayote",
+     "tier": "mid",
+     "aliases": [
+      "mirliton",
+      "chayote squash"
+     ]
+    },
+    {
+     "answer": "Honeynut squash",
+     "tier": "mid",
+     "aliases": [
+      "honeynut"
+     ]
+    },
+    {
+     "answer": "Hubbard squash",
+     "tier": "low",
+     "aliases": [
+      "blue hubbard",
+      "hubbard"
+     ]
+    },
+    {
+     "answer": "Turban squash",
+     "tier": "low",
+     "aliases": [
+      "turks turban",
+      "turban"
+     ]
+    },
+    {
+     "answer": "Buttercup squash",
+     "tier": "low",
+     "aliases": [
+      "buttercup"
+     ]
+    },
+    {
+     "answer": "Carnival squash",
+     "tier": "low",
+     "aliases": [
+      "carnival"
+     ]
+    },
+    {
+     "answer": "Sweet dumpling squash",
+     "tier": "low",
+     "aliases": [
+      "dumpling squash",
+      "sweet dumpling"
+     ]
+    },
+    {
+     "answer": "Red kuri squash",
+     "tier": "low",
+     "aliases": [
+      "kuri",
+      "hokkaido squash",
+      "hokkaido pumpkin",
+      "red kuri"
+     ]
+    },
+    {
+     "answer": "Banana squash",
+     "tier": "low",
+     "aliases": [
+      "banana"
+     ]
+    },
+    {
+     "answer": "Cushaw squash",
+     "tier": "low",
+     "aliases": [
+      "cushaw"
+     ]
+    },
+    {
+     "answer": "Calabaza",
+     "tier": "low"
+    },
+    {
+     "answer": "Straightneck squash",
+     "tier": "low",
+     "aliases": [
+      "straightneck"
+     ]
+    },
+    {
+     "answer": "Gem squash",
+     "tier": "low",
+     "aliases": [
+      "gem"
+     ]
+    },
+    {
+     "answer": "Tromboncino",
+     "tier": "low",
+     "aliases": [
+      "zucchetta"
+     ]
+    },
+    {
+     "answer": "Cousa squash",
+     "tier": "low",
+     "aliases": [
+      "kousa squash",
+      "mexican gray squash",
+      "cousa"
+     ]
+    },
+    {
+     "answer": "Marrow",
+     "tier": "low",
+     "aliases": [
+      "vegetable marrow"
+     ]
+    },
+    {
+     "answer": "Eight ball squash",
+     "tier": "low",
+     "aliases": [
+      "round zucchini",
+      "eight ball"
+     ]
+    },
+    {
+     "answer": "Georgia candy roaster",
+     "tier": "low",
+     "aliases": [
+      "candy roaster"
+     ]
+    },
+    {
+     "answer": "Koginut squash",
+     "tier": "low",
+     "aliases": [
+      "koginut"
+     ]
+    },
+    {
+     "answer": "Tatume squash",
+     "tier": "low",
+     "aliases": [
+      "tatuma",
+      "tatume"
+     ]
+    },
+    {
+     "answer": "Casaba melon",
+     "tier": "low",
+     "aliases": [
+      "cassaba",
+      "casaba"
+     ]
+    },
+    {
+     "answer": "Crenshaw melon",
+     "tier": "low",
+     "aliases": [
+      "crenshaw"
+     ]
+    },
+    {
+     "answer": "Santa Claus melon",
+     "tier": "off",
+     "aliases": [
+      "piel de sapo",
+      "christmas melon",
+      "toad skin melon",
+      "santa claus",
+      "santa melon",
+      "santa claus",
+      "christmas melon",
+      "piel de sapo"
+     ]
+    },
+    {
+     "answer": "Horned melon",
+     "tier": "low",
+     "aliases": [
+      "kiwano",
+      "jelly melon",
+      "horned"
+     ]
+    },
+    {
+     "answer": "Charentais melon",
+     "tier": "low",
+     "aliases": [
+      "french melon",
+      "charentais"
+     ]
+    },
+    {
+     "answer": "Persian melon",
+     "tier": "low",
+     "aliases": [
+      "persian"
+     ]
+    },
+    {
+     "answer": "Sprite melon",
+     "tier": "low",
+     "aliases": [
+      "sprite"
+     ]
+    },
+    {
+     "answer": "Sugar Kiss melon",
+     "tier": "low",
+     "aliases": [
+      "kiss melon",
+      "sugar kiss"
+     ]
+    },
+    {
+     "answer": "Ogen melon",
+     "tier": "low",
+     "aliases": [
+      "ogen"
+     ]
+    },
+    {
+     "answer": "Yubari King melon",
+     "tier": "low",
+     "aliases": [
+      "yubari melon",
+      "yubari king"
+     ]
+    },
+    {
+     "answer": "Crown melon",
+     "tier": "low",
+     "aliases": [
+      "japanese melon",
+      "crown"
+     ]
+    },
+    {
+     "answer": "Snow leopard melon",
+     "tier": "low",
+     "aliases": [
+      "snow leopard"
+     ]
+    },
+    {
+     "answer": "Ivory Gaya melon",
+     "tier": "low",
+     "aliases": [
+      "ivory gaya"
+     ]
+    },
+    {
+     "answer": "Armenian cucumber",
+     "tier": "low",
+     "aliases": [
+      "snake melon"
+     ]
+    },
+    {
+     "answer": "Bailan melon",
+     "tier": "low",
+     "aliases": [
+      "bailan"
+     ]
+    },
+    {
+     "answer": "Honey globe melon",
+     "tier": "low",
+     "aliases": [
+      "honey melon",
+      "honey globe"
+     ]
+    },
+    {
+     "answer": "Tuscan melon",
+     "tier": "low",
+     "aliases": [
+      "tuscan"
+     ]
+    },
+    {
+     "answer": "Pepino melon",
+     "tier": "low",
+     "aliases": [
+      "pepino"
+     ]
+    },
+    {
+     "answer": "Sugar pumpkin",
+     "tier": "low",
+     "aliases": [
+      "pie pumpkin"
+     ]
+    },
+    {
+     "answer": "White pumpkin",
+     "tier": "low",
+     "aliases": [
+      "lumina"
+     ]
+    },
+    {
+     "answer": "Cinderella pumpkin",
+     "tier": "low",
+     "aliases": [
+      "fairytale pumpkin"
+     ]
+    },
+    {
+     "answer": "Giant pumpkin",
+     "tier": "low",
+     "aliases": [
+      "atlantic giant"
+     ]
+    },
+    {
+     "answer": "Mini pumpkin",
+     "tier": "low",
+     "aliases": [
+      "jack be little"
+     ]
+    },
+    {
+     "answer": "Bottle gourd",
+     "tier": "low",
+     "aliases": [
+      "opo squash",
+      "calabash",
+      "lauki"
+     ]
+    },
+    {
+     "answer": "Luffa",
+     "tier": "low",
+     "aliases": [
+      "loofah",
+      "loofa",
+      "sponge gourd"
+     ]
+    },
+    {
+     "answer": "Snake gourd",
+     "tier": "low"
+    },
+    {
+     "answer": "Ridge gourd",
+     "tier": "low"
+    },
+    {
+     "answer": "Ivy gourd",
+     "tier": "low",
+     "aliases": [
+      "tindora"
+     ]
+    },
+    {
+     "answer": "Seedless watermelon",
+     "tier": "low"
+    },
+    {
+     "answer": "Yellow watermelon",
+     "tier": "low"
+    },
+    {
+     "answer": "Sugar Baby watermelon",
+     "tier": "low",
+     "aliases": [
+      "sugar baby"
+     ]
+    },
+    {
+     "answer": "Mini watermelon",
+     "tier": "low"
+    },
+    {
+     "answer": "Crimson Sweet watermelon",
+     "tier": "low",
+     "aliases": [
+      "crimson sweet"
+     ]
+    },
+    {
+     "answer": "Ambrosia melon",
+     "tier": "low",
+     "aliases": [
+      "ambrosia"
+     ]
+    },
+    {
+     "answer": "Jack-o'-lantern",
+     "tier": "low",
+     "aliases": [
+      "jack o lanterns",
+      "jack of lantern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-13",
+   "text": "Name a citrus fruit",
+   "difficulty": "easy",
+   "family": "citrus",
+   "note": "Oranges, lemons and grapefruit are all old hybrids; most citrus traces back to the citron, pomelo and mandarin.",
+   "sources": [
+    "General knowledge: citrus from grocery stores and the standard family history of cultivated citrus"
+   ],
+   "answers": [
+    {
+     "answer": "Orange",
+     "tier": "well"
+    },
+    {
+     "answer": "Lemon",
+     "tier": "well",
+     "aliases": [
+      "lemons"
+     ]
+    },
+    {
+     "answer": "Lime",
+     "tier": "well",
+     "aliases": [
+      "limes"
+     ]
+    },
+    {
+     "answer": "Grapefruit",
+     "tier": "well"
+    },
+    {
+     "answer": "Tangerine",
+     "tier": "high"
+    },
+    {
+     "answer": "Clementine",
+     "tier": "high"
+    },
+    {
+     "answer": "Mandarin",
+     "tier": "high",
+     "aliases": [
+      "mandarin orange"
+     ]
+    },
+    {
+     "answer": "Pomelo",
+     "tier": "high",
+     "aliases": [
+      "pummelo",
+      "shaddock",
+      "pamelo",
+      "pomeloes"
+     ]
+    },
+    {
+     "answer": "Kumquat",
+     "tier": "mid",
+     "aliases": [
+      "cumquat"
+     ]
+    },
+    {
+     "answer": "Blood orange",
+     "tier": "mid"
+    },
+    {
+     "answer": "Yuzu",
+     "tier": "mid",
+     "aliases": [
+      "yuja",
+      "yuzus",
+      "yujas"
+     ]
+    },
+    {
+     "answer": "Navel orange",
+     "tier": "mid",
+     "aliases": [
+      "naval orange"
+     ]
+    },
+    {
+     "answer": "Meyer lemon",
+     "tier": "mid"
+    },
+    {
+     "answer": "Key lime",
+     "tier": "mid"
+    },
+    {
+     "answer": "Satsuma",
+     "tier": "mid",
+     "aliases": [
+      "satsuma mandarin",
+      "mikan",
+      "mikans"
+     ]
+    },
+    {
+     "answer": "Sumo orange",
+     "tier": "mid",
+     "aliases": [
+      "sumo",
+      "sumo citrus",
+      "dekopon",
+      "sumo mandarin",
+      "sumoes",
+      "sumos"
+     ]
+    },
+    {
+     "answer": "Bergamot",
+     "tier": "mid",
+     "aliases": [
+      "bergamot orange"
+     ]
+    },
+    {
+     "answer": "Calamansi",
+     "tier": "mid",
+     "aliases": [
+      "calamondin",
+      "kalamansi"
+     ]
+    },
+    {
+     "answer": "Citron",
+     "tier": "mid"
+    },
+    {
+     "answer": "Cara Cara orange",
+     "tier": "mid",
+     "aliases": [
+      "cara cara",
+      "pink orange"
+     ]
+    },
+    {
+     "answer": "Tangelo",
+     "tier": "mid",
+     "aliases": [
+      "tangeloes"
+     ]
+    },
+    {
+     "answer": "Buddha's hand",
+     "tier": "off",
+     "aliases": [
+      "fingered citron",
+      "buddhas hand",
+      "buddha hand",
+      "fingered citron",
+      "buddhas hand citron"
+     ]
+    },
+    {
+     "answer": "Ugli fruit",
+     "tier": "low",
+     "aliases": [
+      "ugli",
+      "ugly fruit",
+      "uglis"
+     ]
+    },
+    {
+     "answer": "Valencia orange",
+     "tier": "low",
+     "aliases": [
+      "valencia"
+     ]
+    },
+    {
+     "answer": "Minneola",
+     "tier": "low",
+     "aliases": [
+      "honeybell",
+      "minneola tangelo"
+     ]
+    },
+    {
+     "answer": "Makrut lime",
+     "tier": "low",
+     "aliases": [
+      "kaffir lime",
+      "thai lime"
+     ]
+    },
+    {
+     "answer": "Finger lime",
+     "tier": "low",
+     "aliases": [
+      "caviar lime"
+     ]
+    },
+    {
+     "answer": "Etrog",
+     "tier": "low",
+     "aliases": [
+      "etrogs"
+     ]
+    },
+    {
+     "answer": "Seville orange",
+     "tier": "low",
+     "aliases": [
+      "bitter orange",
+      "sour orange",
+      "bigarade"
+     ]
+    },
+    {
+     "answer": "Ruby red grapefruit",
+     "tier": "low",
+     "aliases": [
+      "ruby red",
+      "red grapefruit",
+      "pink grapefruit"
+     ]
+    },
+    {
+     "answer": "White grapefruit",
+     "tier": "low"
+    },
+    {
+     "answer": "Persian lime",
+     "tier": "low",
+     "aliases": [
+      "tahiti lime"
+     ]
+    },
+    {
+     "answer": "Mexican lime",
+     "tier": "low"
+    },
+    {
+     "answer": "Sweet lime",
+     "tier": "low",
+     "aliases": [
+      "mosambi",
+      "sweet lemon"
+     ]
+    },
+    {
+     "answer": "Rangpur",
+     "tier": "low",
+     "aliases": [
+      "rangpur lime"
+     ]
+    },
+    {
+     "answer": "Desert lime",
+     "tier": "low"
+    },
+    {
+     "answer": "Blood lime",
+     "tier": "low"
+    },
+    {
+     "answer": "Limequat",
+     "tier": "low"
+    },
+    {
+     "answer": "Orangequat",
+     "tier": "low"
+    },
+    {
+     "answer": "Lemonquat",
+     "tier": "low"
+    },
+    {
+     "answer": "Sudachi",
+     "tier": "low"
+    },
+    {
+     "answer": "Kabosu",
+     "tier": "low"
+    },
+    {
+     "answer": "Oro blanco",
+     "tier": "low",
+     "aliases": [
+      "sweetie",
+      "oro blancoes"
+     ]
+    },
+    {
+     "answer": "Melogold",
+     "tier": "low"
+    },
+    {
+     "answer": "Citrange",
+     "tier": "low"
+    },
+    {
+     "answer": "Tangor",
+     "tier": "low"
+    },
+    {
+     "answer": "Murcott",
+     "tier": "low",
+     "aliases": [
+      "honey tangerine",
+      "honey murcott"
+     ]
+    },
+    {
+     "answer": "Temple orange",
+     "tier": "low"
+    },
+    {
+     "answer": "Ponkan",
+     "tier": "low"
+    },
+    {
+     "answer": "Kinnow",
+     "tier": "low"
+    },
+    {
+     "answer": "Pixie tangerine",
+     "tier": "low",
+     "aliases": [
+      "pixie",
+      "ojai pixie",
+      "pixies"
+     ]
+    },
+    {
+     "answer": "Trifoliate orange",
+     "tier": "low",
+     "aliases": [
+      "hardy orange",
+      "poncirus"
+     ]
+    },
+    {
+     "answer": "Eureka lemon",
+     "tier": "low"
+    },
+    {
+     "answer": "Lisbon lemon",
+     "tier": "low"
+    },
+    {
+     "answer": "Ponderosa lemon",
+     "tier": "low"
+    },
+    {
+     "answer": "Jaffa orange",
+     "tier": "low",
+     "aliases": [
+      "jaffa",
+      "jaffas"
+     ]
+    },
+    {
+     "answer": "Hamlin orange",
+     "tier": "low"
+    },
+    {
+     "answer": "Moro orange",
+     "tier": "low",
+     "aliases": [
+      "moro",
+      "moroes",
+      "moros"
+     ]
+    },
+    {
+     "answer": "Tarocco orange",
+     "tier": "low",
+     "aliases": [
+      "tarocco"
+     ]
+    },
+    {
+     "answer": "Sanguinello",
+     "tier": "low",
+     "aliases": [
+      "sanguinelloes"
+     ]
+    },
+    {
+     "answer": "Halo",
+     "tier": "low",
+     "aliases": [
+      "halos mandarin",
+      "haloes",
+      "halos"
+     ]
+    },
+    {
+     "answer": "Hassaku",
+     "tier": "low"
+    },
+    {
+     "answer": "Natsumikan",
+     "tier": "low",
+     "aliases": [
+      "amanatsu"
+     ]
+    },
+    {
+     "answer": "Iyokan",
+     "tier": "low"
+    },
+    {
+     "answer": "Shikwasa",
+     "tier": "low",
+     "aliases": [
+      "shiikuwasha",
+      "hirami lemon"
+     ]
+    },
+    {
+     "answer": "Amalfi lemon",
+     "tier": "low",
+     "aliases": [
+      "sorrento lemon"
+     ]
+    },
+    {
+     "answer": "Sweet orange",
+     "tier": "low"
+    },
+    {
+     "answer": "Juice orange",
+     "tier": "low"
+    },
+    {
+     "answer": "Jeju orange",
+     "tier": "low",
+     "aliases": [
+      "hallabong"
+     ]
+    },
+    {
+     "answer": "Lemonade fruit",
+     "tier": "low",
+     "aliases": [
+      "lemonade lemon"
+     ]
+    },
+    {
+     "answer": "Chinotto",
+     "tier": "low",
+     "aliases": [
+      "myrtle leaved orange",
+      "chinottoes"
+     ]
+    },
+    {
+     "answer": "Citrumelo",
+     "tier": "low",
+     "aliases": [
+      "citrumeloes"
+     ]
+    },
+    {
+     "answer": "Papeda",
+     "tier": "low"
+    },
+    {
+     "answer": "Cocktail grapefruit",
+     "tier": "low"
+    },
+    {
+     "answer": "Baby orange",
+     "tier": "low"
+    },
+    {
+     "answer": "Chandler pomelo",
+     "tier": "low",
+     "aliases": [
+      "chandler pomeloes"
+     ]
+    },
+    {
+     "answer": "Cuties",
+     "tier": "low",
+     "aliases": [
+      "cutie",
+      "cutie orange",
+      "cuties mandarin",
+      "cutieses"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-14",
+   "text": "Name a berry",
+   "difficulty": "easy",
+   "family": "berries",
+   "note": "To a botanist a strawberry is not a berry, but a banana is.",
+   "sources": [
+    "General knowledge: fruit from the grocery store, plus the botanical definition of a berry"
+   ],
+   "answers": [
+    {
+     "answer": "Strawberry",
+     "tier": "well",
+     "aliases": [
+      "strawberries"
+     ]
+    },
+    {
+     "answer": "Blueberry",
+     "tier": "well",
+     "aliases": [
+      "blueberries"
+     ]
+    },
+    {
+     "answer": "Raspberry",
+     "tier": "well",
+     "aliases": [
+      "red raspberry",
+      "raspberries"
+     ]
+    },
+    {
+     "answer": "Blackberry",
+     "tier": "well",
+     "aliases": [
+      "blackberries"
+     ]
+    },
+    {
+     "answer": "Cranberry",
+     "tier": "high",
+     "aliases": [
+      "cranberries"
+     ]
+    },
+    {
+     "answer": "Mulberry",
+     "tier": "high",
+     "aliases": [
+      "mulberries"
+     ]
+    },
+    {
+     "answer": "Goji berry",
+     "tier": "high",
+     "aliases": [
+      "goji",
+      "wolfberry",
+      "goji berries",
+      "gojis"
+     ]
+    },
+    {
+     "answer": "Açaí",
+     "tier": "high",
+     "aliases": [
+      "acai berry",
+      "açaís"
+     ]
+    },
+    {
+     "answer": "Elderberry",
+     "tier": "high",
+     "aliases": [
+      "elderberries"
+     ]
+    },
+    {
+     "answer": "Boysenberry",
+     "tier": "high",
+     "aliases": [
+      "boysenberries"
+     ]
+    },
+    {
+     "answer": "Gooseberry",
+     "tier": "high",
+     "aliases": [
+      "gooseberries"
+     ]
+    },
+    {
+     "answer": "Huckleberry",
+     "tier": "high",
+     "aliases": [
+      "huckleberries"
+     ]
+    },
+    {
+     "answer": "Juniper berry",
+     "tier": "mid",
+     "aliases": [
+      "juniper",
+      "juniper berries"
+     ]
+    },
+    {
+     "answer": "Banana",
+     "tier": "mid"
+    },
+    {
+     "answer": "Grape",
+     "tier": "mid",
+     "aliases": [
+      "grapes"
+     ]
+    },
+    {
+     "answer": "Tomato",
+     "tier": "mid",
+     "aliases": [
+      "tomatoes"
+     ]
+    },
+    {
+     "answer": "Currant",
+     "tier": "mid",
+     "aliases": [
+      "red currant"
+     ]
+    },
+    {
+     "answer": "Black currant",
+     "tier": "mid",
+     "aliases": [
+      "cassis"
+     ]
+    },
+    {
+     "answer": "Lingonberry",
+     "tier": "mid",
+     "aliases": [
+      "lingonberries"
+     ]
+    },
+    {
+     "answer": "Holly berry",
+     "tier": "mid",
+     "aliases": [
+      "holly",
+      "holly berries",
+      "hollies"
+     ]
+    },
+    {
+     "answer": "Cloudberry",
+     "tier": "mid",
+     "aliases": [
+      "cloudberries"
+     ]
+    },
+    {
+     "answer": "Black raspberry",
+     "tier": "mid",
+     "aliases": [
+      "black raspberries"
+     ]
+    },
+    {
+     "answer": "Loganberry",
+     "tier": "mid",
+     "aliases": [
+      "loganberries"
+     ]
+    },
+    {
+     "answer": "Marionberry",
+     "tier": "mid",
+     "aliases": [
+      "marionberries"
+     ]
+    },
+    {
+     "answer": "Avocado",
+     "tier": "mid",
+     "aliases": [
+      "avocadoes"
+     ]
+    },
+    {
+     "answer": "Kiwi",
+     "tier": "mid",
+     "aliases": [
+      "kiwis"
+     ]
+    },
+    {
+     "answer": "Golden berry",
+     "tier": "mid",
+     "aliases": [
+      "cape gooseberry",
+      "ground cherry",
+      "physalis",
+      "golden berries"
+     ]
+    },
+    {
+     "answer": "Bilberry",
+     "tier": "mid",
+     "aliases": [
+      "bilberries"
+     ]
+    },
+    {
+     "answer": "Serviceberry",
+     "tier": "mid",
+     "aliases": [
+      "juneberry",
+      "saskatoon berry",
+      "saskatoon",
+      "shadberry",
+      "serviceberries"
+     ]
+    },
+    {
+     "answer": "Salmonberry",
+     "tier": "mid",
+     "aliases": [
+      "salmonberries"
+     ]
+    },
+    {
+     "answer": "Golden raspberry",
+     "tier": "low",
+     "aliases": [
+      "golden raspberries"
+     ]
+    },
+    {
+     "answer": "Wild strawberry",
+     "tier": "low",
+     "aliases": [
+      "alpine strawberry",
+      "wild strawberries"
+     ]
+    },
+    {
+     "answer": "Pineberry",
+     "tier": "low",
+     "aliases": [
+      "white strawberry",
+      "pineberries"
+     ]
+    },
+    {
+     "answer": "Wild blueberry",
+     "tier": "low",
+     "aliases": [
+      "wild blueberries"
+     ]
+    },
+    {
+     "answer": "Dewberry",
+     "tier": "low",
+     "aliases": [
+      "dewberries"
+     ]
+    },
+    {
+     "answer": "Tayberry",
+     "tier": "low",
+     "aliases": [
+      "tayberries"
+     ]
+    },
+    {
+     "answer": "Olallieberry",
+     "tier": "low",
+     "aliases": [
+      "olallieberries"
+     ]
+    },
+    {
+     "answer": "Wineberry",
+     "tier": "low",
+     "aliases": [
+      "wineberries"
+     ]
+    },
+    {
+     "answer": "Thimbleberry",
+     "tier": "low",
+     "aliases": [
+      "thimbleberries"
+     ]
+    },
+    {
+     "answer": "Honeyberry",
+     "tier": "low",
+     "aliases": [
+      "haskap",
+      "honeyberries"
+     ]
+    },
+    {
+     "answer": "Chokeberry",
+     "tier": "low",
+     "aliases": [
+      "aronia",
+      "aronia berry",
+      "chokeberries"
+     ]
+    },
+    {
+     "answer": "Chokecherry",
+     "tier": "low",
+     "aliases": [
+      "chokecherries"
+     ]
+    },
+    {
+     "answer": "Barberry",
+     "tier": "low",
+     "aliases": [
+      "zereshk",
+      "barberries"
+     ]
+    },
+    {
+     "answer": "Bearberry",
+     "tier": "low",
+     "aliases": [
+      "bearberries"
+     ]
+    },
+    {
+     "answer": "Crowberry",
+     "tier": "low",
+     "aliases": [
+      "crowberries"
+     ]
+    },
+    {
+     "answer": "Baneberry",
+     "tier": "low",
+     "aliases": [
+      "baneberries"
+     ]
+    },
+    {
+     "answer": "Snowberry",
+     "tier": "low",
+     "aliases": [
+      "snowberries"
+     ]
+    },
+    {
+     "answer": "Hackberry",
+     "tier": "low",
+     "aliases": [
+      "hackberries"
+     ]
+    },
+    {
+     "answer": "Bayberry",
+     "tier": "low",
+     "aliases": [
+      "yangmei",
+      "yumberry",
+      "bayberries"
+     ]
+    },
+    {
+     "answer": "Beautyberry",
+     "tier": "low",
+     "aliases": [
+      "beautyberries"
+     ]
+    },
+    {
+     "answer": "Pokeberry",
+     "tier": "low",
+     "aliases": [
+      "pokeweed",
+      "pokeberries"
+     ]
+    },
+    {
+     "answer": "Mistletoe berry",
+     "tier": "low",
+     "aliases": [
+      "mistletoe",
+      "mistletoe berries"
+     ]
+    },
+    {
+     "answer": "Nightshade",
+     "tier": "low",
+     "aliases": [
+      "belladonna",
+      "deadly nightshade"
+     ]
+    },
+    {
+     "answer": "Rowan berry",
+     "tier": "low",
+     "aliases": [
+      "rowan",
+      "rowan berries",
+      "rowans"
+     ]
+    },
+    {
+     "answer": "Hawthorn berry",
+     "tier": "low",
+     "aliases": [
+      "hawthorn",
+      "haw",
+      "hawthorn berries",
+      "haws"
+     ]
+    },
+    {
+     "answer": "Sea buckthorn",
+     "tier": "low",
+     "aliases": [
+      "sea buckthorn berry"
+     ]
+    },
+    {
+     "answer": "Miracle berry",
+     "tier": "low",
+     "aliases": [
+      "miracle fruit",
+      "miracle berries"
+     ]
+    },
+    {
+     "answer": "Schisandra",
+     "tier": "low"
+    },
+    {
+     "answer": "Amla",
+     "tier": "low",
+     "aliases": [
+      "indian gooseberry",
+      "amlas"
+     ]
+    },
+    {
+     "answer": "White currant",
+     "tier": "low"
+    },
+    {
+     "answer": "Jostaberry",
+     "tier": "low",
+     "aliases": [
+      "jostaberries"
+     ]
+    },
+    {
+     "answer": "Acerola",
+     "tier": "low"
+    },
+    {
+     "answer": "Maqui berry",
+     "tier": "low",
+     "aliases": [
+      "maqui",
+      "maqui berries",
+      "maquis"
+     ]
+    },
+    {
+     "answer": "Camu camu",
+     "tier": "low"
+    },
+    {
+     "answer": "Wheat berry",
+     "tier": "low",
+     "aliases": [
+      "wheat berries"
+     ]
+    },
+    {
+     "answer": "Peppercorn",
+     "tier": "low",
+     "aliases": [
+      "black pepper"
+     ]
+    },
+    {
+     "answer": "Allspice berry",
+     "tier": "low",
+     "aliases": [
+      "allspice",
+      "allspice berries"
+     ]
+    },
+    {
+     "answer": "Eggplant",
+     "tier": "low"
+    },
+    {
+     "answer": "Pepper",
+     "tier": "low",
+     "aliases": [
+      "bell pepper",
+      "chili pepper",
+      "chili",
+      "chilis"
+     ]
+    },
+    {
+     "answer": "Persimmon",
+     "tier": "low"
+    },
+    {
+     "answer": "Pomegranate",
+     "tier": "low"
+    },
+    {
+     "answer": "Guava",
+     "tier": "low",
+     "aliases": [
+      "guavas"
+     ]
+    },
+    {
+     "answer": "Papaya",
+     "tier": "low"
+    },
+    {
+     "answer": "Cucumber",
+     "tier": "low"
+    },
+    {
+     "answer": "Pumpkin",
+     "tier": "low"
+    },
+    {
+     "answer": "Orange",
+     "tier": "low",
+     "aliases": [
+      "citrus"
+     ]
+    },
+    {
+     "answer": "Lemon",
+     "tier": "low",
+     "aliases": [
+      "lemons"
+     ]
+    },
+    {
+     "answer": "Dragon fruit",
+     "tier": "low",
+     "aliases": [
+      "pitaya"
+     ]
+    },
+    {
+     "answer": "Passion fruit",
+     "tier": "low"
+    },
+    {
+     "answer": "Partridgeberry",
+     "tier": "low",
+     "aliases": [
+      "partridgeberries"
+     ]
+    },
+    {
+     "answer": "Wintergreen berry",
+     "tier": "low",
+     "aliases": [
+      "teaberry",
+      "wintergreen",
+      "wintergreen berries"
+     ]
+    },
+    {
+     "answer": "Watermelon",
+     "tier": "off"
+    },
+    {
+     "answer": "Date",
+     "tier": "low",
+     "aliases": [
+      "dates"
+     ]
+    },
+    {
+     "answer": "Buffaloberry",
+     "tier": "low",
+     "aliases": [
+      "buffalo berry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-15",
+   "text": "Name a spice",
+   "difficulty": "easy",
+   "family": "spices",
+   "note": "Each saffron crocus flower gives only three red threads, which is why saffron costs so much.",
+   "sources": [
+    "General knowledge: common kitchen spices, herbs and blends"
+   ],
+   "answers": [
+    {
+     "answer": "Cinnamon",
+     "tier": "well"
+    },
+    {
+     "answer": "Pepper",
+     "tier": "well",
+     "aliases": [
+      "black pepper",
+      "peppercorn",
+      "peppercorns"
+     ]
+    },
+    {
+     "answer": "Paprika",
+     "tier": "well",
+     "aliases": [
+      "smoked paprika"
+     ]
+    },
+    {
+     "answer": "Cumin",
+     "tier": "well",
+     "aliases": [
+      "jeera",
+      "cumin seed",
+      "cumin seeds",
+      "ground cumin"
+     ]
+    },
+    {
+     "answer": "Turmeric",
+     "tier": "high",
+     "aliases": [
+      "tumeric"
+     ]
+    },
+    {
+     "answer": "Nutmeg",
+     "tier": "high"
+    },
+    {
+     "answer": "Salt",
+     "tier": "high",
+     "aliases": [
+      "sea salt",
+      "table salt",
+      "kosher salt"
+     ]
+    },
+    {
+     "answer": "Cayenne",
+     "tier": "high",
+     "aliases": [
+      "cayenne pepper"
+     ]
+    },
+    {
+     "answer": "Garlic powder",
+     "tier": "high",
+     "aliases": [
+      "garlic"
+     ]
+    },
+    {
+     "answer": "Ginger",
+     "tier": "high",
+     "aliases": [
+      "ground ginger"
+     ]
+    },
+    {
+     "answer": "Oregano",
+     "tier": "high"
+    },
+    {
+     "answer": "Saffron",
+     "tier": "high"
+    },
+    {
+     "answer": "Chili powder",
+     "tier": "high",
+     "aliases": [
+      "chili",
+      "chilli",
+      "chilli powder"
+     ]
+    },
+    {
+     "answer": "Cloves",
+     "tier": "high",
+     "aliases": [
+      "clove"
+     ]
+    },
+    {
+     "answer": "Cardamom",
+     "tier": "high",
+     "aliases": [
+      "cardamon",
+      "elaichi"
+     ]
+    },
+    {
+     "answer": "Coriander",
+     "tier": "mid",
+     "aliases": [
+      "coriander seed"
+     ]
+    },
+    {
+     "answer": "Basil",
+     "tier": "mid"
+    },
+    {
+     "answer": "Curry powder",
+     "tier": "mid",
+     "aliases": [
+      "curry"
+     ]
+    },
+    {
+     "answer": "Thyme",
+     "tier": "mid"
+    },
+    {
+     "answer": "Rosemary",
+     "tier": "mid"
+    },
+    {
+     "answer": "Allspice",
+     "tier": "mid"
+    },
+    {
+     "answer": "Star anise",
+     "tier": "mid"
+    },
+    {
+     "answer": "Garam masala",
+     "tier": "mid",
+     "aliases": [
+      "masala"
+     ]
+    },
+    {
+     "answer": "Red pepper flakes",
+     "tier": "mid",
+     "aliases": [
+      "chili flakes",
+      "red pepper",
+      "crushed red pepper",
+      "chilli flakes",
+      "pepper flakes"
+     ]
+    },
+    {
+     "answer": "Onion powder",
+     "tier": "mid",
+     "aliases": [
+      "onion"
+     ]
+    },
+    {
+     "answer": "Bay leaf",
+     "tier": "mid",
+     "aliases": [
+      "bay leaves"
+     ]
+    },
+    {
+     "answer": "Anise",
+     "tier": "mid",
+     "aliases": [
+      "aniseed"
+     ]
+    },
+    {
+     "answer": "Vanilla",
+     "tier": "mid"
+    },
+    {
+     "answer": "Parsley",
+     "tier": "mid"
+    },
+    {
+     "answer": "Sage",
+     "tier": "mid"
+    },
+    {
+     "answer": "Old Bay",
+     "tier": "mid",
+     "aliases": [
+      "old bay seasoning"
+     ]
+    },
+    {
+     "answer": "Fennel",
+     "tier": "mid",
+     "aliases": [
+      "fennel seed"
+     ]
+    },
+    {
+     "answer": "Dill",
+     "tier": "mid"
+    },
+    {
+     "answer": "Mustard",
+     "tier": "mid",
+     "aliases": [
+      "mustard powder",
+      "mustard seed"
+     ]
+    },
+    {
+     "answer": "Sumac",
+     "tier": "mid"
+    },
+    {
+     "answer": "Five spice",
+     "tier": "mid",
+     "aliases": [
+      "chinese five spice",
+      "5 spice"
+     ]
+    },
+    {
+     "answer": "White pepper",
+     "tier": "low"
+    },
+    {
+     "answer": "Sichuan pepper",
+     "tier": "low",
+     "aliases": [
+      "szechuan pepper",
+      "sichuan peppercorn",
+      "szechuan peppercorn"
+     ]
+    },
+    {
+     "answer": "Pink peppercorn",
+     "tier": "low",
+     "aliases": [
+      "pink pepper"
+     ]
+    },
+    {
+     "answer": "Long pepper",
+     "tier": "low"
+    },
+    {
+     "answer": "Mace",
+     "tier": "low"
+    },
+    {
+     "answer": "Caraway",
+     "tier": "low",
+     "aliases": [
+      "caraway seed"
+     ]
+    },
+    {
+     "answer": "Fenugreek",
+     "tier": "low",
+     "aliases": [
+      "methi"
+     ]
+    },
+    {
+     "answer": "Nigella",
+     "tier": "low",
+     "aliases": [
+      "black cumin",
+      "kalonji",
+      "nigella seed"
+     ]
+    },
+    {
+     "answer": "Asafoetida",
+     "tier": "low",
+     "aliases": [
+      "hing",
+      "asafetida"
+     ]
+    },
+    {
+     "answer": "Galangal",
+     "tier": "low"
+    },
+    {
+     "answer": "Lemongrass",
+     "tier": "low"
+    },
+    {
+     "answer": "Curry leaf",
+     "tier": "low",
+     "aliases": [
+      "curry leaves"
+     ]
+    },
+    {
+     "answer": "Cilantro",
+     "tier": "low"
+    },
+    {
+     "answer": "Mint",
+     "tier": "low"
+    },
+    {
+     "answer": "Tarragon",
+     "tier": "low"
+    },
+    {
+     "answer": "Marjoram",
+     "tier": "low"
+    },
+    {
+     "answer": "Chives",
+     "tier": "low"
+    },
+    {
+     "answer": "Lavender",
+     "tier": "low"
+    },
+    {
+     "answer": "Sesame",
+     "tier": "low",
+     "aliases": [
+      "sesame seed",
+      "sesame seeds"
+     ]
+    },
+    {
+     "answer": "Poppy seed",
+     "tier": "low",
+     "aliases": [
+      "poppy seeds"
+     ]
+    },
+    {
+     "answer": "Celery seed",
+     "tier": "low",
+     "aliases": [
+      "celery salt"
+     ]
+    },
+    {
+     "answer": "Juniper",
+     "tier": "low",
+     "aliases": [
+      "juniper berry",
+      "juniper berries"
+     ]
+    },
+    {
+     "answer": "Za'atar",
+     "tier": "low",
+     "aliases": [
+      "zatar"
+     ]
+    },
+    {
+     "answer": "Ras el hanout",
+     "tier": "low"
+    },
+    {
+     "answer": "Berbere",
+     "tier": "low"
+    },
+    {
+     "answer": "Baharat",
+     "tier": "low"
+    },
+    {
+     "answer": "Cajun seasoning",
+     "tier": "low",
+     "aliases": [
+      "cajun",
+      "cajun spice",
+      "creole seasoning"
+     ]
+    },
+    {
+     "answer": "Jerk seasoning",
+     "tier": "low",
+     "aliases": [
+      "jerk spice",
+      "jerk"
+     ]
+    },
+    {
+     "answer": "Taco seasoning",
+     "tier": "low"
+    },
+    {
+     "answer": "Italian seasoning",
+     "tier": "low"
+    },
+    {
+     "answer": "Herbes de Provence",
+     "tier": "low"
+    },
+    {
+     "answer": "Everything bagel seasoning",
+     "tier": "low",
+     "aliases": [
+      "everything but the bagel",
+      "everything bagel",
+      "everything seasoning"
+     ]
+    },
+    {
+     "answer": "Shichimi togarashi",
+     "tier": "low",
+     "aliases": [
+      "togarashi",
+      "shichimi"
+     ]
+    },
+    {
+     "answer": "Wasabi",
+     "tier": "low"
+    },
+    {
+     "answer": "Horseradish",
+     "tier": "low"
+    },
+    {
+     "answer": "MSG",
+     "tier": "low",
+     "aliases": [
+      "monosodium glutamate"
+     ]
+    },
+    {
+     "answer": "Gochugaru",
+     "tier": "low",
+     "aliases": [
+      "korean chili flakes"
+     ]
+    },
+    {
+     "answer": "Aleppo pepper",
+     "tier": "low",
+     "aliases": [
+      "aleppo"
+     ]
+    },
+    {
+     "answer": "Chipotle",
+     "tier": "low",
+     "aliases": [
+      "chipotle powder"
+     ]
+    },
+    {
+     "answer": "Jalapeño",
+     "tier": "low"
+    },
+    {
+     "answer": "Annatto",
+     "tier": "low",
+     "aliases": [
+      "achiote"
+     ]
+    },
+    {
+     "answer": "Carom seed",
+     "tier": "low",
+     "aliases": [
+      "ajwain"
+     ]
+    },
+    {
+     "answer": "Grains of paradise",
+     "tier": "low"
+    },
+    {
+     "answer": "Tonka bean",
+     "tier": "low",
+     "aliases": [
+      "tonka"
+     ]
+    },
+    {
+     "answer": "Licorice",
+     "tier": "low",
+     "aliases": [
+      "licorice root",
+      "liquorice"
+     ]
+    },
+    {
+     "answer": "Cassia",
+     "tier": "low"
+    },
+    {
+     "answer": "Adobo",
+     "tier": "low"
+    },
+    {
+     "answer": "Sazón",
+     "tier": "low"
+    },
+    {
+     "answer": "Tajín",
+     "tier": "low"
+    },
+    {
+     "answer": "Lemon pepper",
+     "tier": "low"
+    },
+    {
+     "answer": "Seasoned salt",
+     "tier": "low",
+     "aliases": [
+      "lawrys"
+     ]
+    },
+    {
+     "answer": "Pumpkin spice",
+     "tier": "off",
+     "aliases": [
+      "pumpkin pie spice",
+      "pumpkin spice mix"
+     ]
+    },
+    {
+     "answer": "Tamarind",
+     "tier": "low"
+    },
+    {
+     "answer": "Ancho",
+     "tier": "low",
+     "aliases": [
+      "ancho chile",
+      "ancho chili",
+      "ancho pepper"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nature-mix-16",
+   "text": "Name a metal you could find in a kitchen or toolbox",
+   "difficulty": "easy",
+   "family": "household-metals",
+   "note": "Stainless steel resists rust because its chromium forms a thin oxide layer that heals itself when scratched.",
+   "sources": [
+    "General knowledge: metals and alloys in cookware, tools, batteries and electronics; americium is the source in ionization smoke detectors"
+   ],
+   "answers": [
+    {
+     "answer": "Aluminum",
+     "tier": "well",
+     "aliases": [
+      "aluminium",
+      "aluminum foil",
+      "tin foil",
+      "foil",
+      "aluminium",
+      "aluminum foil",
+      "tin foil",
+      "tinfoil"
+     ]
+    },
+    {
+     "answer": "Iron",
+     "tier": "well"
+    },
+    {
+     "answer": "Steel",
+     "tier": "well"
+    },
+    {
+     "answer": "Copper",
+     "tier": "well"
+    },
+    {
+     "answer": "Stainless steel",
+     "tier": "high",
+     "aliases": [
+      "stainless"
+     ]
+    },
+    {
+     "answer": "Silver",
+     "tier": "high",
+     "aliases": [
+      "silverware"
+     ]
+    },
+    {
+     "answer": "Cast iron",
+     "tier": "high"
+    },
+    {
+     "answer": "Tin",
+     "tier": "high"
+    },
+    {
+     "answer": "Nickel",
+     "tier": "high",
+     "aliases": [
+      "nickle"
+     ]
+    },
+    {
+     "answer": "Brass",
+     "tier": "high"
+    },
+    {
+     "answer": "Zinc",
+     "tier": "high"
+    },
+    {
+     "answer": "Lead",
+     "tier": "high"
+    },
+    {
+     "answer": "Titanium",
+     "tier": "mid"
+    },
+    {
+     "answer": "Bronze",
+     "tier": "mid"
+    },
+    {
+     "answer": "Chromium",
+     "tier": "mid",
+     "aliases": [
+      "chrome"
+     ]
+    },
+    {
+     "answer": "Gold",
+     "tier": "mid"
+    },
+    {
+     "answer": "Carbon steel",
+     "tier": "mid",
+     "aliases": [
+      "high carbon steel"
+     ]
+    },
+    {
+     "answer": "Tungsten",
+     "tier": "mid",
+     "aliases": [
+      "wolfram"
+     ]
+    },
+    {
+     "answer": "Lithium",
+     "tier": "mid"
+    },
+    {
+     "answer": "Magnesium",
+     "tier": "mid"
+    },
+    {
+     "answer": "Galvanized steel",
+     "tier": "mid",
+     "aliases": [
+      "galvanized iron",
+      "galvanized",
+      "galvanised steel"
+     ]
+    },
+    {
+     "answer": "Mercury",
+     "tier": "mid",
+     "aliases": [
+      "quicksilver"
+     ]
+    },
+    {
+     "answer": "Cobalt",
+     "tier": "low"
+    },
+    {
+     "answer": "Vanadium",
+     "tier": "low"
+    },
+    {
+     "answer": "Molybdenum",
+     "tier": "low",
+     "aliases": [
+      "moly"
+     ]
+    },
+    {
+     "answer": "Manganese",
+     "tier": "low"
+    },
+    {
+     "answer": "Pewter",
+     "tier": "low"
+    },
+    {
+     "answer": "Sterling silver",
+     "tier": "low"
+    },
+    {
+     "answer": "Silver plate",
+     "tier": "low",
+     "aliases": [
+      "silver plated"
+     ]
+    },
+    {
+     "answer": "Solder",
+     "tier": "low",
+     "aliases": [
+      "lead solder"
+     ]
+    },
+    {
+     "answer": "Tungsten carbide",
+     "tier": "low",
+     "aliases": [
+      "carbide"
+     ]
+    },
+    {
+     "answer": "Chrome vanadium steel",
+     "tier": "low",
+     "aliases": [
+      "chrome vanadium",
+      "chromium vanadium"
+     ]
+    },
+    {
+     "answer": "Chromoly",
+     "tier": "low",
+     "aliases": [
+      "chrome moly",
+      "chromoly steel"
+     ]
+    },
+    {
+     "answer": "Tool steel",
+     "tier": "low"
+    },
+    {
+     "answer": "High speed steel",
+     "tier": "low",
+     "aliases": [
+      "hss"
+     ]
+    },
+    {
+     "answer": "Damascus steel",
+     "tier": "low",
+     "aliases": [
+      "damascus"
+     ]
+    },
+    {
+     "answer": "Spring steel",
+     "tier": "low"
+    },
+    {
+     "answer": "Mild steel",
+     "tier": "low",
+     "aliases": [
+      "low carbon steel"
+     ]
+    },
+    {
+     "answer": "Alloy steel",
+     "tier": "low"
+    },
+    {
+     "answer": "Surgical steel",
+     "tier": "low"
+    },
+    {
+     "answer": "Sheet metal",
+     "tier": "low"
+    },
+    {
+     "answer": "Wrought iron",
+     "tier": "low"
+    },
+    {
+     "answer": "Pig iron",
+     "tier": "low"
+    },
+    {
+     "answer": "Nichrome",
+     "tier": "low",
+     "aliases": [
+      "nickel chromium"
+     ]
+    },
+    {
+     "answer": "Kanthal",
+     "tier": "low"
+    },
+    {
+     "answer": "Zamak",
+     "tier": "low",
+     "aliases": [
+      "pot metal",
+      "zinc alloy"
+     ]
+    },
+    {
+     "answer": "Nickel silver",
+     "tier": "low",
+     "aliases": [
+      "german silver"
+     ]
+    },
+    {
+     "answer": "Cupronickel",
+     "tier": "low",
+     "aliases": [
+      "copper nickel"
+     ]
+    },
+    {
+     "answer": "Beryllium copper",
+     "tier": "low"
+    },
+    {
+     "answer": "Beryllium",
+     "tier": "low"
+    },
+    {
+     "answer": "Duralumin",
+     "tier": "low",
+     "aliases": [
+      "aluminum alloy"
+     ]
+    },
+    {
+     "answer": "Nitinol",
+     "tier": "low"
+    },
+    {
+     "answer": "Neodymium",
+     "tier": "low",
+     "aliases": [
+      "neodymium magnet"
+     ]
+    },
+    {
+     "answer": "Bismuth",
+     "tier": "low"
+    },
+    {
+     "answer": "Antimony",
+     "tier": "low"
+    },
+    {
+     "answer": "Cadmium",
+     "tier": "low"
+    },
+    {
+     "answer": "Alnico",
+     "tier": "low"
+    },
+    {
+     "answer": "Rose gold",
+     "tier": "low"
+    },
+    {
+     "answer": "Cerium",
+     "tier": "low",
+     "aliases": [
+      "ferrocerium",
+      "mischmetal"
+     ]
+    },
+    {
+     "answer": "Tinplate",
+     "tier": "low"
+    },
+    {
+     "answer": "Anodized aluminum",
+     "tier": "low",
+     "aliases": [
+      "hard anodized aluminum"
+     ]
+    },
+    {
+     "answer": "Americium",
+     "tier": "off",
+     "aliases": [
+      "americium 241"
+     ]
+    }
+   ]
+  }
+ ]
+}

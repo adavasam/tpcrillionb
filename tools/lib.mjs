@@ -3,6 +3,9 @@ import { normalize, keysOf, TIER_ORDER, distance, allowanceFor, encodeDay } from
 export const DIFFICULTIES = ['easy', 'medium', 'hard'];
 export const readJson = path => JSON.parse(readFileSync(path, 'utf8'));
 export const MIN_ANSWERS = 8;
+/** Each day has one New York (city) prompt, one about TPCB, campus or lab life (campus), and five science prompts. */
+const CAMPUS = new Set(['tpcb-tri-i', 'lab-life', 'grad-life', 'lab-objects', 'campus-life', 'campus-mix']);
+export const groupOf = topic => topic.startsWith('nyc-') ? 'city' : CAMPUS.has(topic) ? 'campus' : 'science';
 /** Returns { errors, warnings } for one prompt. final: it is approved, so it must have its one 100-point answer. */
 export function checkPrompt(p, final = false) {
   const errors = [], warnings = [], at = p.id || p.text || '(no id)', err = m => errors.push(`${at}: ${m}`), warn = m => warnings.push(`${at}: ${m}`);
@@ -65,6 +68,7 @@ function indexOf(lexicon) {
 export function nearTerms(prompt, lexicon) {
   const keys = [...new Set(prompt.answers.flatMap(keysOf))], own = new Set(keys), near = new Set((prompt.reject || []).map(normalize)), index = indexOf(lexicon);
   for (const k of keys) {
+    if (!allowanceFor(k) || k.length > LONGEST) continue;
     const mask = maskOf(k);
     for (let length = k.length - 2; length <= k.length + 2; length++) {
       const bucket = index.get(length); if (!bucket) continue;
@@ -74,7 +78,10 @@ export function nearTerms(prompt, lexicon) {
   }
   return [...near].filter(k => k && !own.has(k)).sort();
 }
-export const buildLexicon = (banks, lookalikes) => new Set([...banks.flatMap(b => b.prompts.flatMap(p => [...p.answers.flatMap(keysOf), ...(p.reject || []).map(normalize)])), ...lookalikes.map(normalize)]);
+// Real terms to keep apart: every displayed answer and every one-word alias. Long phrases are left out, because a
+// typo never turns one into another, and there are hundreds of thousands of them.
+const LONGEST = 18, oneWord = s => !/\s/.test(s.trim());
+export const buildLexicon = (banks, lookalikes) => new Set([...banks.flatMap(b => b.prompts.flatMap(p => [...p.answers.flatMap(a => [a.answer, ...(a.aliases || []).filter(oneWord)]), ...(p.reject || [])])), ...lookalikes].map(normalize).filter(k => k.length <= LONGEST + 2));
 export const dayPayload = (prompts, lexicon) => JSON.stringify(encodeDay({ prompts: prompts.map(p => ({ id: p.id, text: p.text, note: p.note, answers: p.answers.map(({ answer, tier, aliases }) => ({ answer, tier, ...(aliases?.length ? { aliases } : {}) })), near: nearTerms(p, lexicon) })) }));
 
 const CITEY = /\b(table|figure|fig\.) ?\d|et al|\breview\b|\bdbPTM\b|\bannotated\b|\bUniProt\b|\bbrowse\b|\bDSSP\b|\bMedlinePlus\b|(known|reported) by (the end of )?20\d\d/i;

@@ -2,7 +2,7 @@
 // Checks everything that ships: banks, day files, spacing and the site itself.
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { loadBanks, checkBank, readJson } from './lib.mjs';
+import { loadBanks, checkBank, readJson, groupOf } from './lib.mjs';
 import { decodeDay, normalize, matchAnswer, keysOf } from '../site/js/rules.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url)), errors = [], fail = m => errors.push(m);
 const banks = loadBanks(root + 'content/banks'), scheduled = new Set(readJson(root + 'content/schedule.json').flat()), ready = new Set(readJson(root + 'content/ready.json').ids);
@@ -17,7 +17,7 @@ for (let d = 1; d <= config.days; d++) {
   const path = `${root}site/data/days/${String(d).padStart(3, '0')}.json`; if (!existsSync(path)) { fail(`missing day ${d}`); continue; }
   const { prompts } = decodeDay(readJson(path)); if (prompts.length !== 7) fail(`day ${d} has ${prompts.length} prompts`);
   const mix = prompts.map(p => byId.get(p.id)?.difficulty[0]).join(''); if (mix !== 'eeeeemm') fail(`day ${d} difficulty order is ${mix}`);
-  const local = s => prompts.filter(p => s.some(t => p.id.startsWith(t))).length; if (local(['nyc-upper-east-side']) !== 1 || local(['tpcb-tri-i', 'lab-life']) !== 1) fail(`day ${d} needs one New York and one campus prompt`);
+  const local = g => prompts.filter(p => groupOf(p.id.replace(/-\d+$/, '')) === g).length; if (local('city') !== 1 || local('campus') !== 1) fail(`day ${d} needs one New York and one campus prompt`);
   for (const p of prompts) {
     const src = byId.get(p.id); if (!src) { fail(`day ${d}: ${p.id} is not in the banks`); continue; }
     if (!ready.has(p.id)) fail(`day ${d}: ${p.id} is not in content/ready.json`); if (p.text.length > 90) fail(`${p.id} is ${p.text.length} characters, too long to read at a glance (limit 90)`);
@@ -26,8 +26,10 @@ for (let d = 1; d <= config.days; d++) {
     if (ids.has(p.id)) fail(`${p.id} is used on days ${ids.get(p.id)} and ${d}`); ids.set(p.id, d);
     const t = normalize(p.text); if (texts.has(t)) fail(`days ${texts.get(t)} and ${d} share a prompt`); texts.set(t, d);
     if (lastFamily.has(src.family) && d - lastFamily.get(src.family) < 21) close++; lastFamily.set(src.family, d);
-    for (const a of p.answers) { answers++; for (const k of [a.answer, ...(a.aliases || [])]) if (matchAnswer(k, p.answers, p.near)?.answer !== a.answer) fail(`${p.id}: typing "${k}" does not give "${a.answer}"`); }
-    for (const n of p.near) if (p.answers.some(a => keysOf(a).includes(n))) fail(`${p.id}: near term "${n}" is also an answer`);
+    const owner = new Map(); for (const a of p.answers) for (const k of keysOf(a)) if (!owner.has(k)) owner.set(k, a.answer);
+    for (const a of p.answers) { answers++; for (const k of keysOf(a)) if (owner.get(k) !== a.answer) fail(`${p.id}: typing "${k}" does not give "${a.answer}"`); }
+    if (matchAnswer(gems[0]?.answer, p.answers, p.near)?.tier !== 'off') fail(`${p.id}: the 100 cannot be typed`);
+    for (const n of p.near) if (owner.has(n)) fail(`${p.id}: near term "${n}" is also an answer`);
   }
 }
 const walk = dir => readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? (e.name === 'days' ? [] : walk(`${dir}/${e.name}`)) : [`${dir}/${e.name}`]);

@@ -36,7 +36,8 @@ issue with the prompt and a source.
    Building a new schedule: `node tools/schedule.mjs --days 182 --start YYYY-MM-DD` (this reshuffles every day).
 4. `node --test && node tools/validate.mjs`, then push to `main`. GitHub Actions checks and deploys.
 
-Tiers are editorial estimates of how often chemical biologists would give an answer, not player data.
+Tiers are editorial estimates of how often chemical biologists would give an answer, not player data. The one
+answer worth 100 in each prompt is picked for fun, not because it is the rarest.
 
 ## Run locally
 

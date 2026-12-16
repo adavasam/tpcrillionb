@@ -166,12 +166,16 @@
     },
     {
      "answer": "Urea",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "carbamide",
       "Urea group",
       "Ureas",
-      "carbamide group"
+      "carbamide group",
+      "ureido",
+      "ureido group",
+      "urea linkage",
+      "urea bond"
      ]
     },
     {
@@ -500,7 +504,7 @@
     },
     {
      "answer": "Peroxyacid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "peracid",
       "peroxycarboxylic acid",
@@ -509,14 +513,14 @@
     },
     {
      "answer": "Acyl azide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Acyl azide group"
      ]
     },
     {
      "answer": "Acyl phosphate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mixed phosphoric anhydride",
       "Acyl phosphate group",
@@ -525,7 +529,7 @@
     },
     {
      "answer": "Ynone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "alkynyl ketone",
       "Ynone group",
@@ -535,14 +539,14 @@
     },
     {
      "answer": "Acylsilane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Acylsilane group"
      ]
     },
     {
      "answer": "Weinreb amide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N-methoxy-N-methylamide",
       "Weinreb amide group",
@@ -551,7 +555,7 @@
     },
     {
      "answer": "Acylurea",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N-acylurea",
       "Acylurea group",
@@ -560,7 +564,7 @@
     },
     {
      "answer": "Peroxyester",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "perester",
       "Peroxyester group",
@@ -569,7 +573,7 @@
     },
     {
      "answer": "Diacyl peroxide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "acyl peroxide",
       "Diacyl peroxide group",
@@ -578,14 +582,14 @@
     },
     {
      "answer": "Glyoxal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Glyoxal group"
      ]
     },
     {
      "answer": "Acyl imidazole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N-acylimidazole",
       "Acyl imidazole group",
@@ -594,7 +598,7 @@
     },
     {
      "answer": "Carbazate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carbazic ester",
       "Carbazate group",
@@ -607,7 +611,7 @@
     },
     {
      "answer": "Glyoxylate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "glyoxylic acid"
      ]
@@ -891,38 +895,38 @@
     },
     {
      "answer": "-peroxol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "-ylium",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "-sulfinic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "-thial",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "-ylidyne",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "-imidamide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "amidine"
      ]
     },
     {
      "answer": "-selenol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "-uide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "-ite",
@@ -933,10 +937,12 @@
     },
     {
      "answer": "-ose",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "ose",
-      "-oses"
+      "-oses",
+      "sugar ending -ose",
+      "ose ending"
      ]
     },
     {
@@ -1393,11 +1399,14 @@
     },
     {
      "answer": "Vinyl",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "ethenyl",
       "Vinyl group",
-      "ethenyl group"
+      "ethenyl group",
+      "vinyls",
+      "CH=CH2",
+      "CH2=CH"
      ]
     },
     {
@@ -1672,7 +1681,7 @@
     },
     {
      "answer": "Isopropylidene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "propan-2-ylidene",
       "Isopropylidene group",
@@ -1681,7 +1690,7 @@
     },
     {
      "answer": "Vinylidene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ethenylidene",
       "Vinylidene group",
@@ -1690,7 +1699,7 @@
     },
     {
      "answer": "Allenyl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "propadienyl",
       "Allenyl group",
@@ -1699,7 +1708,7 @@
     },
     {
      "answer": "Butynyl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "but-2-ynyl",
       "2-butynyl",
@@ -1710,7 +1719,7 @@
     },
     {
      "answer": "Homopropargyl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "3-butynyl",
       "but-3-ynyl",
@@ -1721,7 +1730,7 @@
     },
     {
      "answer": "Butadienyl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,3-butadienyl",
       "Butadienyl group",
@@ -1730,7 +1739,7 @@
     },
     {
      "answer": "Bicyclobutyl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bicyclo[1.1.0]butyl",
       "Bicyclobutyl group",
@@ -1739,7 +1748,7 @@
     },
     {
      "answer": "Tetramethylene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butylene",
       "butane-1,4-diyl",
@@ -2951,9 +2960,13 @@
     },
     {
      "answer": "Atropisomer",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "atropisomerism"
+      "atropisomerism",
+      "atropisomers",
+      "atropoisomer",
+      "atropisomeric",
+      "axial atropisomer"
      ]
     },
     {
@@ -3096,7 +3109,7 @@
     },
     {
      "answer": "Solvate isomer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hydrate isomer",
       "hydration isomer",
@@ -3106,14 +3119,14 @@
     },
     {
      "answer": "Metamer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "metamerism"
      ]
     },
     {
      "answer": "Nuclear isomer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isomeric nuclide",
       "nuclear isomerism"
@@ -3121,7 +3134,7 @@
     },
     {
      "answer": "Invertomer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "inversion isomer",
       "nitrogen invertomer"
@@ -3129,7 +3142,7 @@
     },
     {
      "answer": "Polymerization isomer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "polymerisation isomer",
       "polymerization isomerism"
@@ -3389,43 +3402,43 @@
     },
     {
      "answer": "seqcis",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "seqtrans",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "A",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "C",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "xi",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "myo",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "scyllo",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "all-E",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "lyxo",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "ambo",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "glycero",
@@ -3485,15 +3498,16 @@
     },
     {
      "answer": "gauche",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
-      "eclipsed",
-      "staggered"
+      "gauch",
+      "gosh",
+      "gauche conformation"
      ]
     },
     {
      "answer": "Re face",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Si face",
       "Re",
@@ -3503,6 +3517,14 @@
       "prochiral",
       "re/si"
      ]
+    },
+    {
+     "answer": "eclipsed",
+     "tier": "low"
+    },
+    {
+     "answer": "staggered",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -3679,9 +3701,12 @@
     },
     {
      "answer": "Sofa",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
-      "sofa conformation"
+      "sofa conformation",
+      "sofas",
+      "sofa form",
+      "sofa conformer"
      ]
     },
     {
@@ -3701,11 +3726,11 @@
     },
     {
      "answer": "Boat-chair",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Puckered",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butterfly",
       "puckered ring"
@@ -3713,26 +3738,26 @@
     },
     {
      "answer": "Zigzag",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "all-anti"
      ]
     },
     {
      "answer": "Twist-chair",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Boat-boat",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Partial cone",
-     "tier": "off"
+     "tier": "low"
     }
    ],
    "reject": [
@@ -3926,44 +3951,44 @@
     },
     {
      "answer": "Pentazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tellurophene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Selenazole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,3-selenazole"
      ]
     },
     {
      "answer": "1,2,5-Thiadiazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "1,2,3-Oxadiazole",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thiatriazole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,2,3,4-thiatriazole"
      ]
     },
     {
      "answer": "Tellurazole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,3-tellurazole"
      ]
     },
     {
      "answer": "Oxatriazole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,2,3,4-oxatriazole"
      ]
@@ -3985,12 +4010,15 @@
     },
     {
      "answer": "Purine",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "purines",
       "adenine",
       "guanine",
-      "xanthine"
+      "xanthine",
+      "purine ring",
+      "9H-purine",
+      "7H-purine"
      ]
     },
     {
@@ -4028,7 +4056,7 @@
     },
     {
      "answer": "Isoindole",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "2H-isoindole"
      ]
@@ -4451,11 +4479,16 @@
     },
     {
      "answer": "Heme",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "haem",
       "heme b",
-      "hemin"
+      "hemin",
+      "hem",
+      "haeme",
+      "heme group",
+      "haem b",
+      "iron protoporphyrin IX"
      ]
     },
     {
@@ -4799,115 +4832,115 @@
     },
     {
      "answer": "Traumatic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Brassylic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tridecanedioic acid"
      ]
     },
     {
      "answer": "Thapsic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hexadecanedioic acid"
      ]
     },
     {
      "answer": "Diphenic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Glutinic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Undecanedioic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lanthionine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Naphthalenedicarboxylic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "2,6-naphthalenedicarboxylic acid"
      ]
     },
     {
      "answer": "Tetradecanedioic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Citramalic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "citramalate"
      ]
     },
     {
      "answer": "Acetonedicarboxylic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "3-oxoglutaric acid"
      ]
     },
     {
      "answer": "Phenylmalonic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ethylmalonic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Moxalactam",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "latamoxef"
      ]
     },
     {
      "answer": "Temocillin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Nedocromil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tilade"
      ]
     },
     {
      "answer": "Octopine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Carbocisteine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carbocysteine"
      ]
     },
     {
      "answer": "Ceftibuten",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Strombine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Gemcabene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Uvitic acid",
-     "tier": "off"
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5067,7 +5100,13 @@
     },
     {
      "answer": "Penguinone",
-     "tier": "mid"
+     "tier": "off",
+     "aliases": [
+      "penguin",
+      "penguin molecule",
+      "penguinones",
+      "penguin ketone"
+     ]
     },
     {
      "answer": "Pincer ligand",
@@ -5309,64 +5348,64 @@
     },
     {
      "answer": "Bowtiediene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "spiropentadiene"
      ]
     },
     {
      "answer": "Pterodactylane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Volleyballene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Infinitene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Asterane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Iceane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "wurtzitane"
      ]
     },
     {
      "answer": "Israelane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Helvetane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Peristylane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Manxane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Sumanene",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Borromean rings",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "molecular Borromean rings"
      ]
     },
     {
      "answer": "Bottlebrush polymer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "brush polymer"
      ]
@@ -5377,7 +5416,7 @@
     },
     {
      "answer": "Triamantane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Triptycene",
@@ -6416,9 +6455,13 @@
     },
     {
      "answer": "Isothiocyanate",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "Isothiocyanate group"
+      "Isothiocyanate group",
+      "isothiocyanates",
+      "ITC",
+      "NCS",
+      "isothiocyanato"
      ]
     },
     {
@@ -6852,7 +6895,7 @@
     },
     {
      "answer": "Sulfilimine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfimide",
       "Sulfilimine group",
@@ -6861,21 +6904,21 @@
     },
     {
      "answer": "Thiosulfinate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thiosulfinate group"
      ]
     },
     {
      "answer": "Trithiocarbonate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trithiocarbonate group"
      ]
     },
     {
      "answer": "Sulfonimide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfonylimide",
       "Sulfonimide group",
@@ -6884,7 +6927,7 @@
     },
     {
      "answer": "Bunte salt",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "S-alkyl thiosulfate",
       "thiosulfate",
@@ -6895,14 +6938,14 @@
     },
     {
      "answer": "Sulfonimidamide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sulfonimidamide group"
      ]
     },
     {
      "answer": "Sulfenyl chloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfenyl halide",
       "Sulfenyl chloride group",
@@ -6911,7 +6954,7 @@
     },
     {
      "answer": "Fluorosulfate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fluorosulfonate",
       "Fluorosulfate group",
@@ -6920,14 +6963,14 @@
     },
     {
      "answer": "Thiosemicarbazone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thiosemicarbazone group"
      ]
     },
     {
      "answer": "Sulfinyl chloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfinyl halide",
       "Sulfinyl chloride group",
@@ -6936,21 +6979,21 @@
     },
     {
      "answer": "Sulfurane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Sulfurane group"
      ]
     },
     {
      "answer": "Thiocarbonate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thiocarbonate group"
      ]
     },
     {
      "answer": "Thiuram",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thiuram group"
      ]
@@ -6973,7 +7016,7 @@
     },
     {
      "answer": "Thioimidate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Isothiourea",
@@ -6981,7 +7024,7 @@
     },
     {
      "answer": "Thiohydroxamic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Thiophene",

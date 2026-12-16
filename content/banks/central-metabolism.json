@@ -110,13 +110,15 @@
     },
     {
      "answer": "Triose phosphate isomerase",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "TIM",
       "TPI",
       "TPI1",
       "triosephosphate isomerase",
-      "triose-phosphate isomerase"
+      "triose-phosphate isomerase",
+      "triose isomerase",
+      "TIM barrel"
      ]
     },
     {
@@ -146,7 +148,7 @@
     },
     {
      "answer": "Phosphoglycerate mutase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PGAM",
       "PGAM1",
@@ -157,7 +159,7 @@
     },
     {
      "answer": "ADP-dependent glucokinase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ADPGK",
       "ADP-GK"
@@ -283,7 +285,7 @@
     },
     {
      "answer": "Cis-aconitate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cis-aconitic acid",
       "aconitate",
@@ -292,7 +294,7 @@
     },
     {
      "answer": "Oxalosuccinate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "oxalosuccinic acid"
      ]
@@ -338,9 +340,10 @@
     },
     {
      "answer": "Carbon dioxide",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "CO2"
+      "CO2",
+      "CO2 gas"
      ]
     },
     {
@@ -361,7 +364,7 @@
     },
     {
      "answer": "GDP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "guanosine diphosphate"
      ]
@@ -410,7 +413,7 @@
     },
     {
      "answer": "Succinyl-CoA synthetase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "succinate thiokinase",
       "succinate-CoA ligase",
@@ -454,7 +457,7 @@
     },
     {
      "answer": "ADP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "adenosine diphosphate"
      ]
@@ -558,9 +561,12 @@
     },
     {
      "answer": "Acetone",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
-      "propanone"
+      "propanone",
+      "nail polish remover",
+      "dimethyl ketone",
+      "2-propanone"
      ]
     },
     {
@@ -701,7 +707,7 @@
     },
     {
      "answer": "1,3-Propanediol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "propanediol",
       "1,3-PDO",
@@ -710,14 +716,14 @@
     },
     {
      "answer": "Mannitol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "D-mannitol"
      ]
     },
     {
      "answer": "Isovalerate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isovaleric acid",
       "3-methylbutanoic acid",
@@ -726,7 +732,7 @@
     },
     {
      "answer": "Isobutyrate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isobutyric acid",
       "2-methylpropanoate",
@@ -735,7 +741,7 @@
     },
     {
      "answer": "p-Cresol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "4-methylphenol",
       "para-cresol",
@@ -744,7 +750,7 @@
     },
     {
      "answer": "Ethyl acetate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ethyl ethanoate"
      ]
@@ -1070,12 +1076,14 @@
     },
     {
      "answer": "Non-shivering thermogenesis",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "thermogenesis",
       "uncoupled respiration",
       "heat production",
-      "uncoupling"
+      "uncoupling",
+      "brown fat thermogenesis",
+      "proton leak"
      ]
     },
     {
@@ -1140,14 +1148,14 @@
     },
     {
      "answer": "Creatine synthesis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "creatine biosynthesis"
      ]
     },
     {
      "answer": "Choline oxidation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "betaine synthesis",
       "choline degradation",
@@ -1156,7 +1164,7 @@
     },
     {
      "answer": "Bile acid synthesis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bile acid biosynthesis",
       "bile salt synthesis"
@@ -1164,7 +1172,7 @@
     },
     {
      "answer": "Vitamin D activation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "calcitriol synthesis",
       "vitamin D metabolism"
@@ -1172,7 +1180,7 @@
     },
     {
      "answer": "Sulfide oxidation",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hydrogen sulfide oxidation",
       "H2S oxidation",
@@ -1181,7 +1189,7 @@
     },
     {
      "answer": "Itaconate synthesis",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "itaconate production",
       "itaconic acid synthesis"
@@ -1309,16 +1317,19 @@
     },
     {
      "answer": "Bilirubin",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "total bilirubin",
       "Tbili",
-      "bili"
+      "bili",
+      "billirubin",
+      "bilirubine",
+      "serum bilirubin"
      ]
     },
     {
      "answer": "Alkaline phosphatase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ALP",
       "alk phos"
@@ -1326,7 +1337,7 @@
     },
     {
      "answer": "Total protein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "protein",
       "serum protein",
@@ -1351,7 +1362,7 @@
     },
     {
      "answer": "Globulin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "globulins",
       "A/G ratio",
@@ -1361,7 +1372,7 @@
     },
     {
      "answer": "BUN/creatinine ratio",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BUN to creatinine ratio",
       "BUN creatinine ratio"
@@ -1546,10 +1557,12 @@
     },
     {
      "answer": "Ethanol",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "alcohol",
-      "EtOH"
+      "EtOH",
+      "ethyl alcohol",
+      "drinking alcohol"
      ]
     },
     {
@@ -1725,8 +1738,7 @@
     },
     {
      "answer": "Trehalose",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Ribose",
@@ -1753,7 +1765,7 @@
     },
     {
      "answer": "1,3-Butanediol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butanediol"
      ]
@@ -1764,7 +1776,7 @@
     },
     {
      "answer": "Xylitol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Propionate",
@@ -1777,11 +1789,11 @@
     },
     {
      "answer": "Inosine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Arginine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Arg",
       "R",
@@ -1790,7 +1802,7 @@
     },
     {
      "answer": "Asparagine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Asn",
       "N",
@@ -1799,7 +1811,7 @@
     },
     {
      "answer": "Proline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Pro",
       "P",
@@ -1808,7 +1820,7 @@
     },
     {
      "answer": "Threonine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Thr",
       "T",
@@ -1817,7 +1829,7 @@
     },
     {
      "answer": "Lysine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Lys",
       "K",
@@ -1826,7 +1838,7 @@
     },
     {
      "answer": "Methionine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Met",
       "M",
@@ -1835,7 +1847,7 @@
     },
     {
      "answer": "Histidine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "His",
       "H",
@@ -1844,7 +1856,7 @@
     },
     {
      "answer": "Phenylalanine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Phe",
       "F",
@@ -1853,7 +1865,7 @@
     },
     {
      "answer": "Tyrosine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Tyr",
       "Y",
@@ -1862,7 +1874,7 @@
     },
     {
      "answer": "Tryptophan",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trp",
       "W",
@@ -1871,7 +1883,7 @@
     },
     {
      "answer": "Cysteine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Cys",
       "C",
@@ -2179,7 +2191,14 @@
     },
     {
      "answer": "Ghrelin",
-     "tier": "low"
+     "tier": "off",
+     "aliases": [
+      "grehlin",
+      "grelin",
+      "gherlin",
+      "hunger hormone",
+      "acyl-ghrelin"
+     ]
     },
     {
      "answer": "IGF-1",
@@ -2214,11 +2233,11 @@
     },
     {
      "answer": "Asprosin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "IGF-2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "insulin-like growth factor 2",
       "IGF2"
@@ -2226,8 +2245,7 @@
     },
     {
      "answer": "Resistin",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Cholecystokinin",
@@ -2238,8 +2256,7 @@
     },
     {
      "answer": "Cortisone",
-     "tier": "low",
-     "aliases": []
+     "tier": "low"
     },
     {
      "answer": "Estrogen",
@@ -2256,22 +2273,22 @@
     },
     {
      "answer": "Progesterone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Melatonin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Prolactin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PRL"
      ]
     },
     {
      "answer": "Peptide YY",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "PYY"
      ]
@@ -3075,7 +3092,7 @@
     },
     {
      "answer": "Dimercaprol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "British anti-Lewisite",
       "BAL",
@@ -3084,40 +3101,40 @@
     },
     {
      "answer": "Efrapeptin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "efrapeptins"
      ]
     },
     {
      "answer": "Citreoviridin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bz-423",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Apoptolidin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "apoptolidin A"
      ]
     },
     {
      "answer": "Cyazofamid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "BAY 87-2243",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BAY87-2243"
      ]
     },
     {
      "answer": "Ilicicolin H",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ilicicolin"
      ]
@@ -3147,15 +3164,15 @@
     },
     {
      "answer": "Funiculosin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Ossamycin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cytovaricin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "2,4-Dinitrophenol",
@@ -3211,7 +3228,7 @@
     },
     {
      "answer": "Nigericin",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pentachlorophenol",
@@ -3222,12 +3239,15 @@
     },
     {
      "answer": "Arsenic",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "arsenite",
       "arsenate",
       "arsenic poisoning",
-      "arsenic trioxide"
+      "arsenic trioxide",
+      "As2O3",
+      "white arsenic",
+      "arsenous acid"
      ]
     },
     {
@@ -3241,11 +3261,11 @@
     },
     {
      "answer": "Niclosamide",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "BAM15",
-     "tier": "off"
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5124,10 +5144,14 @@
     },
     {
      "answer": "Dihydroxyacetone",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "glycerone",
-      "DHA"
+      "DHA",
+      "1,3-dihydroxyacetone",
+      "self tanner",
+      "fake tan",
+      "spray tan"
      ]
     },
     {
@@ -5238,7 +5262,7 @@
     },
     {
      "answer": "Guanidinoacetate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "guanidinoacetic acid",
       "glycocyamine"
@@ -5246,21 +5270,21 @@
     },
     {
      "answer": "Malondialdehyde",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MDA"
      ]
     },
     {
      "answer": "Acrolein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "propenal"
      ]
     },
     {
      "answer": "3-Mercaptopyruvate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mercaptopyruvate",
       "3-mercaptopyruvic acid",
@@ -5269,7 +5293,7 @@
     },
     {
      "answer": "Cysteine sulfinic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cysteinesulfinate",
       "cysteine sulfinate",
@@ -5278,25 +5302,25 @@
     },
     {
      "answer": "Cysteic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cysteate"
      ]
     },
     {
      "answer": "Lactaldehyde",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Hydroxyacetone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "acetol"
      ]
     },
     {
      "answer": "Malonate semialdehyde",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "malonic semialdehyde",
       "3-oxopropanoate"

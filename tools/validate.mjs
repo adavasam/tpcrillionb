@@ -7,7 +7,7 @@ import { decodeDay, normalize, matchAnswer, keysOf } from '../site/js/rules.mjs'
 const root = fileURLToPath(new URL('..', import.meta.url)), errors = [], fail = m => errors.push(m);
 const banks = loadBanks(root + 'content/banks'), scheduled = new Set(readJson(root + 'content/schedule.json').flat()), ready = new Set(readJson(root + 'content/ready.json').ids);
 // Banks that are still drafts may have problems; anything on the schedule may not.
-let drafts = 0; for (const b of banks) { const e = checkBank(b).errors; if (b.prompts.some(p => scheduled.has(p.id))) errors.push(...e); else if (e.length) drafts++; }
+let drafts = 0; for (const b of banks) { const e = checkBank(b, ready).errors; if (b.prompts.some(p => scheduled.has(p.id))) errors.push(...e); else if (e.length) drafts++; }
 const byId = new Map(banks.flatMap(b => b.prompts.map(p => [p.id, p])));
 const config = readJson(root + 'site/data/config.json'), files = readdirSync(root + 'site/data/days').sort();
 if (!/^\d{4}-\d\d-\d\d$/.test(config.start)) fail('config.start is not a date');
@@ -21,7 +21,8 @@ for (let d = 1; d <= config.days; d++) {
   for (const p of prompts) {
     const src = byId.get(p.id); if (!src) { fail(`day ${d}: ${p.id} is not in the banks`); continue; }
     if (!ready.has(p.id)) fail(`day ${d}: ${p.id} is not in content/ready.json`); if (p.text.length > 90) fail(`${p.id} is ${p.text.length} characters, too long to read at a glance (limit 90)`);
-    if (src.text !== p.text || src.answers.length !== p.answers.length) fail(`day ${d}: ${p.id} is out of date, run tools/schedule.mjs`);
+    const gems = p.answers.filter(a => a.tier === 'off'); if (gems.length !== 1) fail(`day ${d}: ${p.id} has ${gems.length} answers worth 100, needs exactly one`);
+    if (src.text !== p.text || src.answers.length !== p.answers.length || src.answers.find(a => a.tier === 'off')?.answer !== gems[0]?.answer) fail(`day ${d}: ${p.id} is out of date, run tools/schedule.mjs`);
     if (ids.has(p.id)) fail(`${p.id} is used on days ${ids.get(p.id)} and ${d}`); ids.set(p.id, d);
     const t = normalize(p.text); if (texts.has(t)) fail(`days ${texts.get(t)} and ${d} share a prompt`); texts.set(t, d);
     if (lastFamily.has(src.family) && d - lastFamily.get(src.family) < 21) close++; lastFamily.set(src.family, d);

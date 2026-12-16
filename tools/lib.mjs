@@ -3,8 +3,8 @@ import { normalize, keysOf, TIER_ORDER, distance, allowanceFor, encodeDay } from
 export const DIFFICULTIES = ['easy', 'medium', 'hard'];
 export const readJson = path => JSON.parse(readFileSync(path, 'utf8'));
 export const MIN_ANSWERS = 8;
-/** Returns { errors, warnings } for one prompt. */
-export function checkPrompt(p) {
+/** Returns { errors, warnings } for one prompt. final: it is approved, so it must have its one 100-point answer. */
+export function checkPrompt(p, final = false) {
   const errors = [], warnings = [], at = p.id || p.text || '(no id)', err = m => errors.push(`${at}: ${m}`), warn = m => warnings.push(`${at}: ${m}`);
   if (!/^[a-z0-9-]+-\d{2}$/.test(p.id || '')) err('id must look like topic-slug-01');
   if (typeof p.text !== 'string' || !/^Name /.test(p.text)) err('text must start with "Name "');
@@ -27,18 +27,19 @@ export function checkPrompt(p) {
       owner.set(k, a.answer);
     }
   }
-  for (const t of TIER_ORDER) if (answers.length && !counts[t]) err(`no answer in tier "${t}"`);
+  for (const t of TIER_ORDER) if (answers.length && !counts[t] && (final || t !== 'off')) err(`no answer in tier "${t}"`);
   if (counts.well > 5) warn(`${counts.well} answers in "well"`);
-  if (counts.off > Math.max(4, answers.length * .25)) err(`${counts.off} of ${answers.length} answers in "off" (limit is a quarter)`);
+  if (final && counts.off > 1) err(`${counts.off} answers in "off" (exactly one, the fun one)`);
   if (new Set(p.sources || []).size && (p.sources || []).every(s => !/https?:\/\//.test(s) && !/^General knowledge: /.test(s))) warn('sources have no URL and are not marked "General knowledge:"');
   for (const r of p.reject || []) if (owner.has(normalize(r))) err(`"${r}" is both accepted and rejected`);
   return { errors, warnings };
 }
-export function checkBank(bank) {
+/** ready: Set of approved ids, held to the final standard. */
+export function checkBank(bank, ready = new Set()) {
   const errors = [], warnings = [], ids = new Set(), texts = new Map();
   if (!bank || !/^[a-z0-9-]+$/.test(bank.topic || '') || !Array.isArray(bank.prompts)) return { errors: ['bank needs a topic slug and a prompts array'], warnings };
   for (const p of bank.prompts) {
-    const r = checkPrompt(p); errors.push(...r.errors); warnings.push(...r.warnings);
+    const r = checkPrompt(p, ready.has(p.id)); errors.push(...r.errors); warnings.push(...r.warnings);
     if (ids.has(p.id)) errors.push(`${p.id}: duplicate id`); ids.add(p.id);
     if (p.id && !p.id.startsWith(bank.topic + '-')) errors.push(`${p.id}: id must start with ${bank.topic}-`);
     const t = normalize(p.text || ''); if (texts.has(t)) errors.push(`${p.id}: same text as ${texts.get(t)}`); texts.set(t, p.id);

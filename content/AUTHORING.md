@@ -1,7 +1,7 @@
 # Writing questions for TPCrillionB
 
 Players are chemical biology PhD students, many in their first year. They see a prompt, have 25 seconds,
-and type one answer. Any answer in the list scores. Rarer answers score more. A correct answer that is
+and type one answer. Any answer in the list scores. Rarer answers score more, and one fun answer per prompt scores 100. A correct answer that is
 missing from the list gets rejected, which is the worst thing this game can do, so lists must be complete.
 
 ## The answerable test comes first
@@ -64,12 +64,25 @@ and anything only one lab in ten would know.
 | `high` | common | 25 |
 | `mid` | takes a moment | 50 |
 | `low` | few would think of it | 75 |
-| `off` | the rare gem | 100 |
+| `off` | the one fun answer | 100 |
 
-Typical shape: 1-3 `well`, then roughly even `high`/`mid`/`low`, and 1-4 `off`. Rarity means
-"rarely typed", not "rarely used": a boring but overlooked answer can be `off`. In long lists keep
-`off` to the true gems, no more than a quarter of the answers (the checker enforces this): a list
-where any obscure member pays 100 is too easy to farm.
+Typical shape: 1-3 `well`, then roughly even `high`/`mid`, and everything rarer in `low`. Rarity means
+"rarely typed", not "rarely used".
+
+### The one answer worth 100
+
+Every approved prompt has **exactly one** `off` answer, and it is chosen for fun, not for being the rarest.
+The player should grin when they see it: "of course, why didn't I say that?" Pick it last, from the whole list.
+
+- One specific thing, never a group label: "Surfboard", not "Surfboards and skis". Split a group if you have to.
+- A student recognizes it as soon as it is revealed. An obscure compound or forgotten name is a 75, not a 100.
+- Surprising, funny, vivid or a good story, and clever to think of. Not an answer many people would type.
+- Short and easy to type, clearly true, and in good taste.
+
+| Prompt | Good 100 | Poor 100 |
+|---|---|---|
+| Name something you might see on the subway | Surfboard | Wheelchairs and canes |
+| Name an unsaturated fatty acid | a food-linked one people half remember | Paullinic acid |
 
 ## Aliases
 

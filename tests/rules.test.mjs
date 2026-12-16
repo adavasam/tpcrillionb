@@ -62,5 +62,9 @@ test('share text has the score, one mark per lane and no answers', () => {
 });
 test('the bank checker catches collisions, missing tiers and short lists', () => {
   const p = { id: 't-01', text: 'Name a thing', difficulty: 'easy', family: 'x', note: 'A note that is long enough to pass.', sources: ['a textbook'], answers: [A('One', 'well', ['uno']), A('Two', 'high', ['uno'])] };
-  const { errors } = checkPrompt(p); assert.ok(errors.some(e => e.includes('points to both'))); assert.ok(errors.some(e => e.includes('need 8'))); assert.ok(errors.some(e => e.includes('tier "off"')));
+  const { errors } = checkPrompt(p, true); assert.ok(errors.some(e => e.includes('points to both'))); assert.ok(errors.some(e => e.includes('need 8'))); assert.ok(errors.some(e => e.includes('tier "off"')));
+});
+test('an approved prompt has exactly one answer worth 100', () => {
+  const tiers = ['well', 'high', 'mid', 'low', 'low', 'low', 'low', 'off', 'off'], p = { id: 't-01', text: 'Name a thing', difficulty: 'easy', family: 'x', note: 'A note that is long enough to pass.', sources: ['a textbook'], answers: tiers.map((t, i) => A('Answer' + i, t)) };
+  assert.equal(checkPrompt(p).errors.length, 0); assert.ok(checkPrompt(p, true).errors.some(e => e.includes('exactly one'))); p.answers.pop(); assert.equal(checkPrompt(p, true).errors.length, 0);
 });

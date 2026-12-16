@@ -5,15 +5,15 @@ export const TIERS = {
   high: { name: 'High band', score: 25, emoji: '🟨', color: '#f6d743', blurb: 'It entered the gel, at least.' },
   mid: { name: 'Mid-gel', score: 50, emoji: '🟧', color: '#ff9a3c', blurb: 'A clean band, right where you hoped.' },
   low: { name: 'Low band', score: 75, emoji: '🟥', color: '#ff5a36', blurb: 'Small, fast and rarely seen.' },
-  off: { name: 'Ran off the gel', score: 100, emoji: '🟪', color: '#c77dff', blurb: 'It is in the buffer now. Perfect.' },
+  off: { name: 'Ran off the gel', score: 100, emoji: '🟪', color: '#c77dff', blurb: 'The one answer that runs right off this gel. Perfect.' },
 };
 export const TIER_ORDER = ['well', 'high', 'mid', 'low', 'off'];
 export const BANDS = [
-  { min: 0, max: 140, tier: 'well', name: 'Check the leads', text: 'Was the power supply on?' },
-  { min: 141, max: 260, tier: 'high', name: 'Rotation student', text: 'A respectable first gel.' },
-  { min: 261, max: 400, tier: 'mid', name: 'Publishable', text: 'Supplementary figure, but publishable.' },
-  { min: 401, max: 550, tier: 'low', name: 'Main-text figure', text: 'Crisp lanes. Reviewer 2 has no notes.' },
-  { min: 551, max: 700, tier: 'off', name: 'Cover art', text: 'Frame this gel.' },
+  { min: 0, max: 120, tier: 'well', name: 'Check the leads', text: 'Was the power supply on?' },
+  { min: 121, max: 230, tier: 'high', name: 'Rotation student', text: 'A respectable first gel.' },
+  { min: 231, max: 350, tier: 'mid', name: 'Publishable', text: 'Supplementary figure, but publishable.' },
+  { min: 351, max: 475, tier: 'low', name: 'Main-text figure', text: 'Crisp lanes. Reviewer 2 has no notes.' },
+  { min: 476, max: 700, tier: 'off', name: 'Cover art', text: 'Frame this gel.' },
 ];
 export const ROUND_MS = 25000;
 export const PREVIEW_MS = 3000;

@@ -235,12 +235,17 @@
      "aliases": [
       "rattle",
       "snake rattle",
-      "rattlesnake rattles"
+      "rattlesnake rattles",
+      "rattlesnake's rattle",
+      "rattlesnake tail",
+      "snake's rattle",
+      "rattlesnake",
+      "rattles"
      ]
     },
     {
      "answer": "Gecko toe hairs",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gecko setae",
       "setae",
@@ -249,7 +254,7 @@
     },
     {
      "answer": "Cat tongue spines",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tongue papillae",
       "filiform papillae",
@@ -604,7 +609,7 @@
     },
     {
      "answer": "Fork",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "forkhead",
       "forkhead domain",
@@ -613,7 +618,7 @@
     },
     {
      "answer": "Clam",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clam fold",
       "clamshell"
@@ -621,7 +626,7 @@
     },
     {
      "answer": "Nest",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bird nest",
       "nest motif",
@@ -630,7 +635,7 @@
     },
     {
      "answer": "Pita bread",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pita",
       "pita bread fold",
@@ -639,7 +644,7 @@
     },
     {
      "answer": "Hedgehog",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hedgehog domain",
       "hedgehog domains"
@@ -647,7 +652,7 @@
     },
     {
      "answer": "Braid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "plait",
       "ferredoxin like plait",
@@ -657,7 +662,7 @@
     },
     {
      "answer": "Handshake",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "handshake motif",
       "histone handshake"
@@ -665,7 +670,7 @@
     },
     {
      "answer": "River bend",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "meander",
       "beta meander",
@@ -682,12 +687,13 @@
     },
     {
      "answer": "Hot dog",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "hotdog",
       "hot dog fold",
       "hotdog fold",
-      "hot dog bun"
+      "hot dog bun",
+      "hotdogs"
      ]
     },
     {
@@ -954,9 +960,6 @@
      "aliases": [
       "agitation",
       "shaking",
-      "whisking",
-      "whipping",
-      "beating",
       "vortexing",
       "mechanical force",
       "shear",
@@ -972,7 +975,6 @@
       "atomic force microscopy",
       "vortex",
       "foaming",
-      "beating egg whites",
       "physical force"
      ]
     },
@@ -1114,7 +1116,7 @@
     },
     {
      "answer": "Fluorinated alcohols such as trifluoroethanol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Trifluoroethanol",
       "tfe",
@@ -1128,7 +1130,7 @@
     },
     {
      "answer": "Removing a bound metal",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "edta",
       "chelators",
@@ -1143,7 +1145,7 @@
     },
     {
      "answer": "Electric field",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "electricity",
       "electric current",
@@ -1173,6 +1175,21 @@
       "fixing",
       "PFA",
       "methanol fixation"
+     ]
+    },
+    {
+     "answer": "Whipping",
+     "tier": "off",
+     "aliases": [
+      "whisking",
+      "whisk",
+      "beating",
+      "whipping egg whites",
+      "beating egg whites",
+      "whipping eggs",
+      "beating eggs",
+      "whip",
+      "egg beater"
      ]
     }
    ]
@@ -1290,12 +1307,7 @@
      "aliases": [
       "van der waals",
       "vdw",
-      "london dispersion",
-      "dispersion",
       "van der waals interactions",
-      "london forces",
-      "dispersion forces",
-      "london dispersion forces",
       "van der waals force",
       "induced dipole",
       "van der waal",
@@ -1453,7 +1465,7 @@
     },
     {
      "answer": "n to pi* interaction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "n to pi star",
       "n-pi*",
@@ -1467,7 +1479,7 @@
     },
     {
      "answer": "Chalcogen bond",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfur sigma hole",
       "s o interaction",
@@ -1477,7 +1489,7 @@
     },
     {
      "answer": "Anion-pi interaction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "anion pi",
       "anion-pi",
@@ -1486,7 +1498,7 @@
     },
     {
      "answer": "NOS bridge",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nos",
       "nitrogen oxygen sulfur bridge",
@@ -1498,7 +1510,7 @@
     },
     {
      "answer": "Ester bond",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ester",
       "thr gln ester",
@@ -1543,12 +1555,26 @@
     },
     {
      "answer": "Amide-pi interaction",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NH-pi",
       "amide pi",
       "NH pi",
       "amide-pi stacking"
+     ]
+    },
+    {
+     "answer": "London dispersion",
+     "tier": "off",
+     "aliases": [
+      "london forces",
+      "london dispersion force",
+      "london dispersion forces",
+      "london force",
+      "london interactions",
+      "dispersion",
+      "dispersion forces",
+      "dispersion force"
      ]
     }
    ],
@@ -1693,13 +1719,15 @@
     },
     {
      "answer": "Dodecamer",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "12-mer",
       "homododecamer",
       "heterododecamer",
       "dodecamers",
-      "dodecameric"
+      "dodecameric",
+      "dodecameric protein",
+      "twelve-mer"
      ]
     },
     {
@@ -1797,7 +1825,7 @@
     },
     {
      "answer": "Henicosamer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "21-mer",
       "homohenicosamer",
@@ -1811,7 +1839,7 @@
     },
     {
      "answer": "Docosamer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "22-mer",
       "homodocosamer",
@@ -1824,7 +1852,7 @@
     },
     {
      "answer": "Tricosamer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "23-mer",
       "homotricosamer",
@@ -1836,7 +1864,7 @@
     },
     {
      "answer": "Tetracosamer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "24-mer",
       "homotetracosamer",
@@ -1862,7 +1890,7 @@
     },
     {
      "answer": "60-mer",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hexacontamer",
       "sixty-mer",
@@ -2139,12 +2167,17 @@
     },
     {
      "answer": "Spidroin",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "spider silk",
       "spidroins",
       "spider silk protein",
-      "dragline silk"
+      "dragline silk",
+      "spidroin protein",
+      "spider silk fibroin",
+      "spider web protein",
+      "spider web",
+      "web silk"
      ]
     },
     {
@@ -2375,7 +2408,7 @@
     },
     {
      "answer": "Crescentin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cres",
       "crescentin protein"
@@ -2383,7 +2416,7 @@
     },
     {
      "answer": "ParM",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "par m",
       "parm filament"
@@ -2391,7 +2424,7 @@
     },
     {
      "answer": "CTP synthase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ctps1",
       "ctps",
@@ -2403,7 +2436,7 @@
     },
     {
      "answer": "ASC",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pycard",
       "asc speck",
@@ -2412,7 +2445,7 @@
     },
     {
      "answer": "MAVS",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cardif",
       "ips 1",
@@ -2421,14 +2454,14 @@
     },
     {
      "answer": "Peripherin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "prph"
      ]
     },
     {
      "answer": "Alpha-internexin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "internexin",
       "ina",
@@ -2437,7 +2470,7 @@
     },
     {
      "answer": "Synemin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "desmuslin",
       "synm"
@@ -2445,7 +2478,7 @@
     },
     {
      "answer": "IMP dehydrogenase",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "impdh",
       "impdh2",
@@ -2482,7 +2515,7 @@
     },
     {
      "answer": "Major sperm protein",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "msp"
      ]
@@ -2499,7 +2532,7 @@
     },
     {
      "answer": "PMEL",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pmel17",
       "gp100",
@@ -2586,7 +2619,7 @@
     },
     {
      "answer": "IAPP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "amylin",
       "islet amyloid polypeptide",
@@ -2595,7 +2628,7 @@
     },
     {
      "answer": "Transthyretin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TTR",
       "prealbumin",
@@ -2612,7 +2645,7 @@
     },
     {
      "answer": "Bactofilin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bactofilins"
      ]
@@ -3047,7 +3080,7 @@
     },
     {
      "answer": "Parchment",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vellum",
       "parchment paper made of skin",
@@ -3056,7 +3089,7 @@
     },
     {
      "answer": "Ballistic gel",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ballistics gel",
       "ballistic gelatin",
@@ -3071,12 +3104,16 @@
       "xiaolongbao",
       "xiao long bao",
       "soup dumpling",
-      "shanghai soup dumplings"
+      "shanghai soup dumplings",
+      "xlb",
+      "soup dumpling filling",
+      "xiao long baos",
+      "soupy dumplings"
      ]
     },
     {
      "answer": "Isinglass",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "beer finings",
       "finings",
@@ -3092,7 +3129,7 @@
     },
     {
      "answer": "Paintballs",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "paintball",
       "paint balls"
@@ -3100,7 +3137,7 @@
     },
     {
      "answer": "Matches",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "match heads",
       "match head",
@@ -4889,13 +4926,15 @@
     },
     {
      "answer": "Glucose",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "sugar",
       "blood sugar",
       "blood glucose",
       "hba1c sugar",
-      "d-glucose"
+      "d-glucose",
+      "glycated sugar",
+      "sugar glucose"
      ]
     },
     {
@@ -5033,14 +5072,14 @@
     },
     {
      "answer": "Bezafibrate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fibrate"
      ]
     },
     {
      "answer": "Efaproxiral",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rsr13",
       "rsr 13",
@@ -5049,7 +5088,7 @@
     },
     {
      "answer": "5-Hydroxymethylfurfural",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "5 hmf",
       "hmf",
@@ -5060,7 +5099,7 @@
     },
     {
      "answer": "Osivelotor",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gbt021601",
       "gbt601",
@@ -5069,7 +5108,7 @@
     },
     {
      "answer": "Ethylene oxide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "oxirane",
       "ethylene oxide gas"
@@ -5077,18 +5116,18 @@
     },
     {
      "answer": "Phenylhydrazine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Xenon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "xe"
      ]
     },
     {
      "answer": "Isocyanides",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isocyanide",
       "butyl isocyanide",
@@ -5426,11 +5465,13 @@
     },
     {
      "answer": "Obscurin",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "obscn",
       "obsl1",
-      "obscurin like 1"
+      "obscurin like 1",
+      "obscurins",
+      "obscurin protein"
      ]
     },
     {
@@ -5571,28 +5612,28 @@
     },
     {
      "answer": "Myopalladin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "mypn"
      ]
     },
     {
      "answer": "Palladin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "palld"
      ]
     },
     {
      "answer": "Nebulette",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nebl"
      ]
     },
     {
      "answer": "Alpha-B crystallin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cryab",
       "crystallin",
@@ -5602,7 +5643,7 @@
     },
     {
      "answer": "Synaptopodin-2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "synpo2",
       "myopodin"
@@ -5610,7 +5651,7 @@
     },
     {
      "answer": "Cofilin-2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cfl2",
       "cofilin"
@@ -5618,7 +5659,7 @@
     },
     {
      "answer": "UNC45B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "unc 45",
       "unc45",
@@ -5679,7 +5720,7 @@
     },
     {
      "answer": "Caldesmon",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CALD1",
       "smooth muscle caldesmon"
@@ -7650,14 +7691,8 @@
      "answer": "Fungus gnats and glowworms",
      "tier": "low",
      "aliases": [
-      "glowworm",
-      "glow worm",
       "fungus gnat",
-      "glowworms",
-      "arachnocampa",
-      "new zealand glowworm",
       "gnat",
-      "glow worms",
       "gnats"
      ]
     },
@@ -7787,7 +7822,7 @@
     },
     {
      "answer": "Pseudoscorpions",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pseudoscorpion",
       "false scorpion",
@@ -7797,7 +7832,7 @@
     },
     {
      "answer": "Barklice",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "booklice",
       "bark lice",
@@ -7810,7 +7845,7 @@
     },
     {
      "answer": "Thrips",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thrip",
       "thysanoptera"
@@ -7818,7 +7853,7 @@
     },
     {
      "answer": "Leafhoppers",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "leafhopper",
       "leaf hopper"
@@ -7826,7 +7861,7 @@
     },
     {
      "answer": "Millipedes, centipedes and symphylans",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Millipedes and symphylans",
       "millipede",
@@ -7841,7 +7876,7 @@
     },
     {
      "answer": "Amphipods",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "amphipod",
       "crustacean",
@@ -7881,7 +7916,7 @@
     },
     {
      "answer": "Sawflies",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sawfly",
       "webspinning sawfly",
@@ -7892,11 +7927,22 @@
     },
     {
      "answer": "Scallops",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "scallop",
       "young scallops",
       "juvenile scallop"
+     ]
+    },
+    {
+     "answer": "Glowworm",
+     "tier": "off",
+     "aliases": [
+      "glow worms",
+      "new zealand glowworm",
+      "cave glowworm",
+      "arachnocampa",
+      "glowworm larvae"
      ]
     }
    ],

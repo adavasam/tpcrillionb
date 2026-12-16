@@ -6,7 +6,7 @@
 import { readJson } from './lib.mjs';
 import { matchAnswer, normalize } from '../site/js/rules.mjs';
 const args = process.argv.slice(2), at = args.indexOf('--ids'), only = at < 0 ? null : new Set(args.splice(at, 2)[1].split(','));
-const [topic, mode, file] = args, bank = readJson(new URL(`../content/banks/${topic}.json`, import.meta.url).pathname);
+const [topic, mode, file] = args, bank = readJson(topic.endsWith('.json') ? topic : new URL(`../content/banks/${topic}.json`, import.meta.url).pathname);
 for (const p of bank.prompts) {
   if (only && !only.has(p.id)) continue;
   if (mode === '--prompts-only') console.log(`${p.id} [${p.difficulty}] ${p.text}`);

@@ -12,7 +12,7 @@ const DAYS = Number(arg('days', 182)), START = arg('start'), GAP = 21, MEDIUM = 
 if (!/^\d{4}-\d\d-\d\d$/.test(START || '')) stop('Give --start YYYY-MM-DD');
 let state = 20011; const random = () => { state = (state * 1103515245 + 12345) % 2147483648; return state / 2147483648; };
 const list = readJson(root + 'content/ready.json'), ready = new Set(list.ids), prefer = new Set(list.prefer || []), played = new Set(list.played || []), every = loadBanks(root + 'content/banks'), banks = every.filter(b => b.prompts.some(p => ready.has(p.id)));
-const errors = banks.flatMap(b => checkBank(b).errors); if (errors.length) stop(errors.join('\n'));
+const errors = banks.flatMap(b => checkBank(b, ready).errors); if (errors.length) stop(errors.join('\n'));
 const group = t => t === 'nyc-upper-east-side' ? 'city' : t === 'tpcb-tri-i' || t === 'lab-life' ? 'campus' : 'science';
 const all = banks.flatMap(b => b.prompts.filter(p => ready.has(p.id)).map(p => ({ ...p, topic: b.topic, group: group(b.topic), keys: new Set(p.answers.map(a => normalize(a.answer))) })));
 const hard = all.filter(p => p.difficulty === 'hard'); if (hard.length) stop(`Hard prompts cannot be scheduled: ${hard.map(p => p.id).join(', ')}`);

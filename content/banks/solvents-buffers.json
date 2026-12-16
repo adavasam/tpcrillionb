@@ -149,7 +149,7 @@
     },
     {
      "answer": "Propylene glycol",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "PG",
       "propane-1,2-diol",
@@ -320,21 +320,21 @@
     },
     {
      "answer": "Sulfolane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetramethylene sulfone"
      ]
     },
     {
      "answer": "DMPU",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N,N'-dimethylpropyleneurea"
      ]
     },
     {
      "answer": "DMI",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,3-dimethyl-2-imidazolidinone",
       "dimethylimidazolidinone"
@@ -342,14 +342,14 @@
     },
     {
      "answer": "Tetramethylurea",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TMU"
      ]
     },
     {
      "answer": "gamma-Butyrolactone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GBL",
       "butyrolactone"
@@ -357,29 +357,29 @@
     },
     {
      "answer": "Furfuryl alcohol",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "2-Butoxyethanol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "butyl cellosolve"
      ]
     },
     {
      "answer": "N-Methylformamide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "NMF"
      ]
     },
     {
      "answer": "Ethyl lactate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Cyrene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dihydrolevoglucosenone"
      ]
@@ -446,7 +446,7 @@
     },
     {
      "answer": "1,5-Pentanediol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pentanediol"
      ]
@@ -474,7 +474,7 @@
     },
     {
      "answer": "Carbitol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "diethylene glycol monoethyl ether",
       "DEGEE",
@@ -529,7 +529,7 @@
     },
     {
      "answer": "gamma-Valerolactone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "GVL",
       "valerolactone"
@@ -563,7 +563,7 @@
     },
     {
      "answer": "N-Methyldiethanolamine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methyldiethanolamine",
       "MDEA"
@@ -580,7 +580,7 @@
     },
     {
      "answer": "Solketal",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Dipropylene glycol",
@@ -591,7 +591,7 @@
     },
     {
      "answer": "Methyl carbitol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "diethylene glycol monomethyl ether",
       "DEGME"
@@ -1304,7 +1304,7 @@
     },
     {
      "answer": "Fluorosilicic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hexafluorosilicic acid",
       "H2SiF6",
@@ -1313,7 +1313,7 @@
     },
     {
      "answer": "Telluric acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H6TeO6",
       "Te(OH)6"
@@ -1321,7 +1321,7 @@
     },
     {
      "answer": "Chloroauric acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HAuCl4",
       "tetrachloroauric acid"
@@ -1329,7 +1329,7 @@
     },
     {
      "answer": "Chloroplatinic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2PtCl6",
       "hexachloroplatinic acid"
@@ -1339,12 +1339,14 @@
      "answer": "Magic acid",
      "tier": "off",
      "aliases": [
-      "FSO3H-SbF5"
+      "FSO3H-SbF5",
+      "magic",
+      "magic superacid"
      ]
     },
     {
      "answer": "Fluoroantimonic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HSbF6",
       "hexafluoroantimonic acid",
@@ -1353,18 +1355,18 @@
     },
     {
      "answer": "Molybdic acid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tungstic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "H2WO4"
      ]
     },
     {
      "answer": "Metaphosphoric acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HPO3"
      ]
@@ -1584,7 +1586,7 @@
     },
     {
      "answer": "Hydroxylamine-O-sulfonic acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HOSA",
       "hydroxylaminesulfonic acid"
@@ -1760,21 +1762,14 @@
      "answer": "Environment",
      "tier": "mid",
      "aliases": [
-      "dead fish",
-      "fish and tree",
       "aquatic toxicity",
       "environmental hazard",
-      "dead tree and fish",
       "hazardous to the environment",
-      "tree and fish",
       "aquatic hazard",
-      "dead fish and tree",
-      "fish",
       "toxic to aquatic life",
       "environmental",
       "tree",
       "dead tree",
-      "tree fish",
       "pollutant",
       "marine pollutant",
       "environmental toxicity",
@@ -1783,8 +1778,7 @@
       "ecotoxicity",
       "toxic to fish",
       "water pollutant",
-      "dangerous for the environment",
-      "fish tree"
+      "dangerous for the environment"
      ]
     },
     {
@@ -1849,7 +1843,7 @@
     },
     {
      "answer": "Flame over circle",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "oxidizer",
       "oxidiser",
@@ -1909,6 +1903,21 @@
       "colored diamond",
       "rainbow diamond",
       "HMIS"
+     ]
+    },
+    {
+     "answer": "Dead fish",
+     "tier": "off",
+     "aliases": [
+      "fish",
+      "dead fish and tree",
+      "dead tree and fish",
+      "fish and tree",
+      "tree and fish",
+      "fish tree",
+      "tree fish",
+      "dead fish symbol",
+      "belly up fish"
      ]
     }
    ],
@@ -2060,12 +2069,13 @@
     },
     {
      "answer": "Petroleum ether",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "pet ether",
       "light petroleum",
       "petrol ether",
-      "ligroin"
+      "ligroin",
+      "petroleum ethers"
      ]
     },
     {
@@ -2262,7 +2272,7 @@
     },
     {
      "answer": "Liquid ammonia",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ammonia",
       "NH3"
@@ -2270,32 +2280,32 @@
     },
     {
      "answer": "Dimethoxymethane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methylal"
      ]
     },
     {
      "answer": "Ethyl formate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "1,3-Dioxolane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dioxolane"
      ]
     },
     {
      "answer": "Dimethyl sulfide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "DMS"
      ]
     },
     {
      "answer": "Liquid sulfur dioxide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "sulfur dioxide",
       "SO2"
@@ -2303,21 +2313,21 @@
     },
     {
      "answer": "Hexafluorobenzene",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "C6F6"
      ]
     },
     {
      "answer": "Perfluorohexane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "FC-72"
      ]
     },
     {
      "answer": "Tetrahydropyran",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "THP"
      ]
@@ -2441,7 +2451,7 @@
     },
     {
      "answer": "Novec 7100",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "novec",
       "HFE-7100",
@@ -2674,13 +2684,15 @@
     },
     {
      "answer": "Egg white",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "egg whites",
       "eggs",
       "egg",
       "albumen",
-      "egg whites raw"
+      "egg whites raw",
+      "raw egg white",
+      "egg albumen"
      ]
     },
     {
@@ -2823,14 +2835,14 @@
     },
     {
      "answer": "Trisodium phosphate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "TSP"
      ]
     },
     {
      "answer": "Alkaline noodles",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ramen noodles",
       "kansui",
@@ -2840,7 +2852,7 @@
     },
     {
      "answer": "Century egg",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "preserved egg",
       "pidan"
@@ -2848,7 +2860,7 @@
     },
     {
      "answer": "Antifreeze",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "coolant",
       "engine coolant"
@@ -2897,11 +2909,11 @@
     },
     {
      "answer": "Brake fluid",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chalk or limestone",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "chalk",
       "limestone",
@@ -3075,7 +3087,7 @@
     },
     {
      "answer": "TEA",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "triethylamine",
       "Et3N",
@@ -3274,14 +3286,14 @@
     },
     {
      "answer": "DMPU",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N,N'-dimethylpropyleneurea"
      ]
     },
     {
      "answer": "GBL",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gamma-butyrolactone",
       "butyrolactone"
@@ -3289,7 +3301,7 @@
     },
     {
      "answer": "GVL",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "gamma-valerolactone",
       "valerolactone"
@@ -3297,14 +3309,14 @@
     },
     {
      "answer": "NMF",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "N-methylformamide"
      ]
     },
     {
      "answer": "DMI",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,3-dimethyl-2-imidazolidinone",
       "dimethylimidazolidinone"
@@ -3312,14 +3324,14 @@
     },
     {
      "answer": "TMU",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetramethylurea"
      ]
     },
     {
      "answer": "TCB",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "trichlorobenzene",
       "1,2,4-trichlorobenzene"
@@ -3327,7 +3339,7 @@
     },
     {
      "answer": "THP",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tetrahydropyran"
      ]
@@ -3537,7 +3549,7 @@
     },
     {
      "answer": "PGMEA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "propylene glycol methyl ether acetate"
      ]
@@ -3789,7 +3801,11 @@
     },
     {
      "answer": "Texas Red",
-     "tier": "mid"
+     "tier": "off",
+     "aliases": [
+      "texas red dye",
+      "texas red-x"
+     ]
     },
     {
      "answer": "GelRed",
@@ -3962,7 +3978,7 @@
     },
     {
      "answer": "Deep Purple",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Evans blue",
@@ -4306,7 +4322,7 @@
     },
     {
      "answer": "Azure A, B, C or II",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Azure B",
       "azure A",
@@ -4318,7 +4334,7 @@
     },
     {
      "answer": "Serva blue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "serva blue G",
       "serva blue R"
@@ -4326,14 +4342,14 @@
     },
     {
      "answer": "Magenta",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "basic fuchsin"
      ]
     },
     {
      "answer": "Solochrome black",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "eriochrome black T",
       "eriochrome black"
@@ -4341,19 +4357,19 @@
     },
     {
      "answer": "Acridine yellow",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quinoline yellow",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Martius yellow",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chicago sky blue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pontamine sky blue"
      ]
@@ -4627,7 +4643,7 @@
     },
     {
      "answer": "Astra blue",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Vital red",
@@ -4643,14 +4659,14 @@
     },
     {
      "answer": "Quinoline blue",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "cyanine"
      ]
     },
     {
      "answer": "Pinacryptol yellow",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Orange IV",
@@ -4696,7 +4712,7 @@
     },
     {
      "answer": "Cotton red",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Trypan red",
@@ -4844,12 +4860,17 @@
     },
     {
      "answer": "Tetrachloroethylene",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "perchloroethylene",
       "PCE",
       "perc",
-      "tetrachloroethene"
+      "tetrachloroethene",
+      "perchlor",
+      "perchloroethene",
+      "dry cleaning fluid",
+      "dry cleaning solvent",
+      "C2Cl4"
      ]
     },
     {
@@ -4997,21 +5018,21 @@
     },
     {
      "answer": "Bromoethane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ethyl bromide"
      ]
     },
     {
      "answer": "Diiodomethane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methylene iodide"
      ]
     },
     {
      "answer": "Methyl salicylate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "oil of wintergreen",
       "wintergreen oil"
@@ -5019,11 +5040,11 @@
     },
     {
      "answer": "Nitroethane",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Novec (hydrofluoroether)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "novec 7100",
       "HFE-7100",
@@ -5034,11 +5055,11 @@
     },
     {
      "answer": "Benzyl benzoate",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Freon-113",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "freon",
       "1,1,2-trichlorotrifluoroethane"
@@ -5046,7 +5067,7 @@
     },
     {
      "answer": "1,2-Dibromoethane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dibromoethane",
       "ethylene dibromide"
@@ -5171,7 +5192,7 @@
     },
     {
      "answer": "Tetrabromoethane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "acetylene tetrabromide",
       "1,1,2,2-tetrabromoethane"
@@ -6659,11 +6680,14 @@
     },
     {
      "answer": "Vanillin",
-     "tier": "high",
+     "tier": "off",
      "aliases": [
       "vanillin stain",
       "vanillin dip",
-      "vanillin sulfuric acid"
+      "vanillin sulfuric acid",
+      "vanilla",
+      "vanilla stain",
+      "vanillin staining"
      ]
     },
     {
@@ -6868,14 +6892,14 @@
     },
     {
      "answer": "Morin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "morin hydrate"
      ]
     },
     {
      "answer": "Pauly's reagent",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pauly",
       "diazotized sulfanilic acid",
@@ -6885,35 +6909,35 @@
     },
     {
      "answer": "Ceric ammonium sulfate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CAS"
      ]
     },
     {
      "answer": "Naphthoresorcinol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "1,3-naphthalenediol"
      ]
     },
     {
      "answer": "Liebermann-Burchard reagent",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "liebermann burchard"
      ]
     },
     {
      "answer": "Kedde reagent",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "kedde"
      ]
     },
     {
      "answer": "Antimony trichloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "carr-price reagent",
       "antimony chloride",
@@ -6922,11 +6946,11 @@
     },
     {
      "answer": "Anthrone",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Water spray",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "water"
      ]
@@ -6940,7 +6964,7 @@
     },
     {
      "answer": "Fast Blue B",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fast blue"
      ]
@@ -7204,7 +7228,7 @@
     },
     {
      "answer": "Vanillin-HCl",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "vanillin hydrochloric acid"
      ]
@@ -7284,7 +7308,7 @@
     },
     {
      "answer": "Rhodanine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Tollens' reagent",
@@ -7330,7 +7354,6 @@
     "ethidium bromide",
     "anisole",
     "benzaldehyde",
-    "vanilla",
     "silica",
     "potassium manganate"
    ]
@@ -7478,11 +7501,15 @@
     },
     {
      "answer": "Hydrangea",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "hydrangeas",
       "hydrangea flowers",
-      "hydrangea petals"
+      "hydrangea petals",
+      "hydrangea flower",
+      "hydrangia",
+      "hydrangea petal",
+      "hydrangea bush"
      ]
     },
     {
@@ -7671,55 +7698,55 @@
     },
     {
      "answer": "Bromophenol red",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Aurin",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rosolic acid"
      ]
     },
     {
      "answer": "Naphtholphthalein",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Quinaldine red",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Methyl purple",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Lacmoid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "resorcin blue"
      ]
     },
     {
      "answer": "Tashiro's indicator",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "tashiro"
      ]
     },
     {
      "answer": "Azo violet",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "magneson"
      ]
     },
     {
      "answer": "Metanil yellow",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Picric acid",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "trinitrophenol",
       "2,4,6-trinitrophenol"
@@ -7727,7 +7754,7 @@
     },
     {
      "answer": "2,4-Dinitrophenol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dinitrophenol"
      ]
@@ -7956,7 +7983,7 @@
     },
     {
      "answer": "Bicarbonate indicator",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "hydrogencarbonate indicator"
      ]
@@ -8141,13 +8168,18 @@
     },
     {
      "answer": "Brine",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "saturated sodium chloride",
       "sodium chloride",
       "NaCl",
       "saturated NaCl",
-      "salt"
+      "salt",
+      "salt water",
+      "saturated salt water",
+      "sat NaCl",
+      "brine wash",
+      "saturated brine"
      ]
     },
     {
@@ -8272,7 +8304,7 @@
     },
     {
      "answer": "Montmorillonite clay",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "clay",
       "bentonite",
@@ -8284,7 +8316,7 @@
     },
     {
      "answer": "Boric anhydride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "boron trioxide",
       "B2O3",
@@ -8294,14 +8326,14 @@
     },
     {
      "answer": "Lithium bromide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "LiBr"
      ]
     },
     {
      "answer": "Orthoformates (triethyl or trimethyl)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Triethyl orthoformate",
       "trimethyl orthoformate",
@@ -8310,21 +8342,21 @@
     },
     {
      "answer": "Cobalt chloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "CoCl2"
      ]
     },
     {
      "answer": "Zinc chloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "ZnCl2"
      ]
     },
     {
      "answer": "2,2-Dimethoxypropane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dimethoxypropane",
       "acetone dimethyl acetal"
@@ -9936,14 +9968,23 @@
     },
     {
      "answer": "Urine",
-     "tier": "mid",
+     "tier": "off",
      "aliases": [
       "pee",
       "cat litter",
       "cat urine",
       "animal urine",
       "sweat",
-      "body fluids"
+      "body fluids",
+      "cat pee",
+      "cat litter box",
+      "litter box",
+      "kitty litter",
+      "dog pee",
+      "dog urine",
+      "pet urine",
+      "human urine",
+      "piss"
      ]
     },
     {
@@ -10133,7 +10174,7 @@
     },
     {
      "answer": "Insecticide",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "pesticide",
       "bug spray",
@@ -10145,14 +10186,14 @@
     },
     {
      "answer": "Ethylene glycol",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "antifreeze"
      ]
     },
     {
      "answer": "Gasoline",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "fuel",
       "petrol",
@@ -10162,14 +10203,14 @@
     },
     {
      "answer": "Sodium thiosulfate",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "thiosulfate"
      ]
     },
     {
      "answer": "Ferric chloride",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "iron chloride",
       "FeCl3"
@@ -10177,7 +10218,7 @@
     },
     {
      "answer": "Aluminum salts (chloride or sulfate)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Aluminum chloride",
       "AlCl3",
@@ -10188,7 +10229,7 @@
     },
     {
      "answer": "Metals (copper, iron, nickel)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "copper",
       "iron",
@@ -10243,7 +10284,7 @@
     },
     {
      "answer": "Paint",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "interior paint",
       "exterior paint",
@@ -10561,11 +10602,16 @@
     },
     {
      "answer": "Ethanol-d6",
-     "tier": "low",
+     "tier": "off",
      "aliases": [
       "ethanol",
       "deuterated ethanol",
-      "CD3CD2OD"
+      "CD3CD2OD",
+      "d6-ethanol",
+      "EtOH-d6",
+      "d6-EtOH",
+      "deuterated etoh",
+      "heavy ethanol"
      ]
     },
     {
@@ -10617,7 +10663,7 @@
     },
     {
      "answer": "HFIP-d2",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "HFIP",
       "hexafluoroisopropanol-d2"
@@ -10633,7 +10679,7 @@
     },
     {
      "answer": "Nitrobenzene-d5",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "nitrobenzene",
       "C6D5NO2"
@@ -10641,7 +10687,7 @@
     },
     {
      "answer": "Bromobenzene-d5",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "bromobenzene"
      ]
@@ -10665,7 +10711,7 @@
     },
     {
      "answer": "Xylene-d10",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "xylene",
       "p-xylene-d10",
@@ -11007,7 +11053,6 @@
      "answer": "Processed meat",
      "tier": "high",
      "aliases": [
-      "bacon",
       "hot dogs",
       "ham",
       "sausage",
@@ -11689,22 +11734,22 @@
     },
     {
      "answer": "Semustine",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "methyl-CCNU"
      ]
     },
     {
      "answer": "Treosulfan",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Chlornaphazine",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Bis(chloromethyl) ether",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "BCME",
       "chloromethyl methyl ether",
@@ -11713,32 +11758,32 @@
     },
     {
      "answer": "MOCA",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "4,4'-methylenebis(2-chloroaniline)"
      ]
     },
     {
      "answer": "1,2-Dichloropropane",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "dichloropropane"
      ]
     },
     {
      "answer": "Erionite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Shale oil",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "shale oils"
      ]
     },
     {
      "answer": "Schistosoma haematobium",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "schistosoma",
       "schistosomiasis"
@@ -11746,7 +11791,7 @@
     },
     {
      "answer": "Liver flukes",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "Opisthorchis viverrini",
       "Clonorchis sinensis",
@@ -11758,7 +11803,7 @@
     },
     {
      "answer": "Rubber manufacturing",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "rubber industry",
       "rubber production",
@@ -11767,7 +11812,7 @@
     },
     {
      "answer": "Iron and steel founding",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "steel founding",
       "iron founding"
@@ -11775,36 +11820,36 @@
     },
     {
      "answer": "Aluminium production",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "aluminum production"
      ]
     },
     {
      "answer": "Coke production",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "MOPP chemotherapy",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "MOPP"
      ]
     },
     {
      "answer": "Auramine production",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Pentachlorodibenzofuran",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "2,3,4,7,8-pentachlorodibenzofuran"
      ]
     },
     {
      "answer": "Hematite mining",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "haematite mining",
       "underground hematite mining"
@@ -11812,15 +11857,15 @@
     },
     {
      "answer": "Fluoro-edenite",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Acheson process",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Isopropyl alcohol manufacture (strong-acid process)",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "isopropanol manufacture",
       "isopropyl alcohol manufacture"
@@ -11828,11 +11873,11 @@
     },
     {
      "answer": "Coal gasification",
-     "tier": "off"
+     "tier": "low"
     },
     {
      "answer": "Magenta production",
-     "tier": "off",
+     "tier": "low",
      "aliases": [
       "making magenta dye",
       "magenta manufacture"
@@ -11928,6 +11973,16 @@
       "alkylating agents",
       "alkylating agent",
       "chemo drugs"
+     ]
+    },
+    {
+     "answer": "Bacon",
+     "tier": "off",
+     "aliases": [
+      "bacons",
+      "bacon strips",
+      "crispy bacon",
+      "turkey bacon"
      ]
     }
    ],

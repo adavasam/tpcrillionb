@@ -12,6 +12,11 @@ const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
 const fast = local && params.has('fast');
 const clockShift = local && params.has('date') ? Date.parse(params.get('date') + 'T17:00:00Z') - Date.now() : 0;
 const now = () => Date.now() + clockShift;
+// Phones open the keyboard only for a focus that happens inside a tap, and some will not open it for a box
+// that a script focused earlier. So on touch screens focus moves only in response to taps.
+const touch = matchMedia('(pointer: coarse)').matches;
+const openKeyboard = () => { if (touch) $('kb-proxy').focus({ preventScroll: true }); };
+const focusAnswer = () => { if (!touch) $('answer').focus({ preventScroll: true }); };
 const gel = new Gel($('gel')), sound = new Sound();
 const getJson = async path => { const r = await fetch(path, { cache: 'no-cache' }); if (!r.ok) throw new Error('Could not load today’s gel. Check your connection and reload.'); return r.json(); };
 let api = null, game = null, phase = 'intro', busy = false, autoSent = false, correction = null, lastTick = -1, total = 0, shown = 0, countUp = null, review = null, paused = false;
@@ -41,7 +46,7 @@ function animateScore(from, to) {
   countUp = requestAnimationFrame(frame);
 }
 async function begin() {
-  if (busy || !api) return; busy = true; $('start-btn').disabled = true; $('boot-error').hidden = true; await sound.init();
+  if (busy || !api) return; busy = true; $('start-btn').disabled = true; $('boot-error').hidden = true; openKeyboard(); void sound.init();
   try { setGame(await api('start')); review = null; setScore(total); sound.event('begin'); showRound(); }
   catch (e) { $('boot-error').textContent = e.message; $('boot-error').hidden = false; }
   finally { busy = false; $('start-btn').disabled = false; }
@@ -49,7 +54,7 @@ async function begin() {
 function showRound() {
   setPhase('preview'); correction = null; autoSent = false; lastTick = -1; status('');
   $('prompt-number').textContent = `Lane ${game.round + 1}`; $('prompt-text').textContent = game.prompts[game.round].text;
-  $('answer').value = ''; $('answer').readOnly = true; $('submit-btn').disabled = true; gel.setActive(game.round); labelLane(game.round);
+  $('answer').value = ''; $('submit-btn').disabled = true; gel.setActive(game.round); labelLane(game.round);
   $('answer').focus({ preventScroll: true }); $('bench').scrollTop = 0; tick();
 }
 function status(html, kind = '') { $('answer-status').className = kind; $('answer-status').innerHTML = html; }
@@ -63,7 +68,7 @@ async function submit(timeout = false) {
     else if (r.correction) { correction = r.correction; $('answer').value = correction; status(`Reading “${escape(raw)}” as <b>${escape(correction)}</b>. Load again to accept, or edit it.`, 'fix'); }
     else if (r.result) { const before = total; setGame(r.state); sound.event('submit'); await run(r.result, before); }
   } catch (e) { status(escape(e.message), 'bad'); }
-  finally { busy = false; if (phase === 'answering') $('answer').focus({ preventScroll: true }); }
+  finally { busy = false; if (phase === 'answering') focusAnswer(); }
 }
 async function run(result, before) {
   setScore(before); $('running-answer').textContent = result.answer || (result.rawAnswer ? `“${result.rawAnswer}”` : 'Nothing loaded'); setPhase('running'); gel.setActive(result.round);
@@ -83,10 +88,10 @@ function land(result, before) {
   $('land-points').textContent = `+${result.score}`;
   $('land-quip').textContent = tier?.blurb || (result.rawAnswer ? `“${result.rawAnswer}” wasn’t on our list when time ran out.` : 'The timer beat you to the pipette.');
   $('land-note').textContent = result.note || ''; $('next-btn').textContent = game.completed ? 'Image the gel' : 'Next lane';
-  gel.land(result.round, result.tier); if (result.tier) sound.event(result.tier); animateScore(before, total); $('next-btn').focus({ preventScroll: true });
+  gel.land(result.round, result.tier); if (result.tier) sound.event(result.tier); animateScore(before, total); if (!touch) $('next-btn').focus({ preventScroll: true });
 }
 async function next() {
-  if (busy) return; busy = true;
+  if (busy) return; busy = true; if (!game.completed) openKeyboard();
   try { if (game.completed) { sound.event('finish'); await showResults(); } else { setGame(await api('next')); sound.event('begin'); showRound(); } }
   finally { busy = false; }
 }
@@ -120,14 +125,14 @@ async function copyResult(button) {
 }
 async function pause(on) {
   if (!game || on === paused || !['preview', 'answering'].includes(phase)) return;
-  setGame(await api('pause', { paused: on })); paused = on; if (!on) { tick(); $('answer').focus({ preventScroll: true }); }
+  setGame(await api('pause', { paused: on })); paused = on; if (!on) { tick(); focusAnswer(); }
 }
 function tick() {
   if (game && ['preview', 'answering'].includes(phase) && !paused) {
     const t = now();
     if (t < game.roundStart) { $('timer-number').textContent = '25'; document.documentElement.style.setProperty('--time', 1); status(`Timer starts in ${Math.ceil((game.roundStart - t) / 1000)}`); }
     else {
-      if (phase === 'preview') { setPhase('answering'); status(''); $('answer').readOnly = false; $('answer').focus({ preventScroll: true }); }
+      if (phase === 'preview') { setPhase('answering'); status(''); if (document.activeElement !== $('answer')) focusAnswer(); }
       const left = game.roundStart + ROUND_MS - t, seconds = Math.max(0, Math.ceil(left / 1000));
       $('timer-number').textContent = String(seconds).padStart(2, '0'); document.documentElement.style.setProperty('--time', Math.max(0, left / ROUND_MS));
       document.body.classList.toggle('hurry', seconds <= 5); $('submit-btn').disabled = busy || !$('answer').value.trim();
@@ -152,8 +157,22 @@ $('help-dialog').addEventListener('close', () => void pause(false));
 $('help-dialog').addEventListener('click', e => { if (e.target === $('help-dialog') || e.target.closest('[data-close]')) $('help-dialog').close(); });
 $('results').addEventListener('toggle', e => { if (e.target.matches('details[open]')) fillLane(e.target); }, true);
 $('results').addEventListener('click', e => { if (e.target.closest('#copy-btn')) void copyResult(e.target.closest('#copy-btn')); if (e.target.closest('#share-btn')) navigator.share({ text: shareText(game.dayNumber, game.results) }).catch(() => {}); });
-function viewport() { document.documentElement.style.setProperty('--vh', (window.visualViewport?.height || innerHeight) + 'px'); placeTierLines(); }
-viewport(); window.visualViewport?.addEventListener('resize', viewport); addEventListener('resize', viewport); new ResizeObserver(placeTierLines).observe($('gel'));
+// Fit the game to the part of the screen that is actually visible, above any on-screen keyboard.
+let fullHeight = 0, lastWidth = 0;
+function viewport() {
+  const v = window.visualViewport, height = v?.height || innerHeight, width = innerWidth, root = document.documentElement.style;
+  const typing = ['answer', 'kb-proxy'].includes(document.activeElement?.id);
+  // After a rotation the old full height is useless; if the keyboard is already up, estimate it from the screen.
+  if (width !== lastWidth) { fullHeight = typing ? .75 * (width >= 600 ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height)) : 0; lastWidth = width; }
+  fullHeight = Math.max(fullHeight, height);
+  const kb = touch && typing && height < fullHeight * .78;
+  document.body.classList.toggle('kb', kb); document.body.classList.toggle('tight', kb && height < 320);
+  root.setProperty('--vh', height + 'px'); root.setProperty('--vtop', (v?.offsetTop || 0) + 'px'); placeTierLines();
+}
+viewport(); for (const e of ['resize', 'scroll']) window.visualViewport?.addEventListener(e, viewport); addEventListener('resize', viewport);
+for (const e of ['focusin', 'focusout']) document.addEventListener(e, () => setTimeout(viewport, 60));
+$('submit-btn').addEventListener('mousedown', e => e.preventDefault()); // keep the keyboard open when Load is tapped
+new ResizeObserver(placeTierLines).observe($('gel'));
 applyMute(); setPhase('intro'); setInterval(tick, 80);
 (async () => {
   try {

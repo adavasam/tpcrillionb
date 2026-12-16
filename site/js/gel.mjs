@@ -24,7 +24,7 @@ export class Gel {
     this.canvas.width = this.w; this.canvas.height = this.h; this.ctx.imageSmoothingEnabled = false; this.draw();
   }
   box() {
-    const padX = Math.round(this.w * .05), top = Math.max(Math.round(this.h * .1), Math.ceil(34 / this.px)), bottom = this.h - Math.max(6, Math.round(this.h * .07));
+    const padX = Math.round(this.w * .05), small = this.h * this.px < 90, top = small ? Math.ceil(23 / this.px) : Math.max(Math.round(this.h * .1), Math.ceil(34 / this.px)), bottom = this.h - (small ? 5 : Math.max(6, Math.round(this.h * .07)));
     const left = padX, width = this.w - padX * 2, lane = width / 8, wellH = Math.max(3, Math.round(this.h * .022));
     return { left, width, top, bottom, lane, wellH, start: top + wellH + 2, run: bottom - top - wellH - 8 };
   }

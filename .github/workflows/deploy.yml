@@ -16,6 +16,7 @@ jobs:
           node-version: 24
       - run: node --test
       - run: node tools/validate.mjs
+      - run: node tools/stamp.mjs site "${GITHUB_SHA::8}"
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:

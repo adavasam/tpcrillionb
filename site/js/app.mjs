@@ -12,14 +12,17 @@ const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
 const fast = local && params.has('fast');
 const clockShift = local && params.has('date') ? Date.parse(params.get('date') + 'T17:00:00Z') - Date.now() : 0;
 const now = () => Date.now() + clockShift;
-// Phones open the keyboard only for a focus that happens inside a tap, and some will not open it for a box
-// that a script focused earlier. So on touch screens focus moves only in response to taps.
+// Phones open the keyboard only for a focus that happens inside a tap. So Start and Next show the prompt and
+// focus the real answer box immediately, and on touch screens nothing else ever moves the focus.
 const touch = matchMedia('(pointer: coarse)').matches;
-const openKeyboard = () => { if (touch) $('kb-proxy').focus({ preventScroll: true }); };
+function openCard(text) {
+  $('intro').hidden = $('landing').hidden = true; $('prompt-card').hidden = false;
+  $('prompt-text').textContent = text; $('answer').value = ''; $('answer').focus({ preventScroll: true });
+}
 const focusAnswer = () => { if (!touch) $('answer').focus({ preventScroll: true }); };
 const gel = new Gel($('gel')), sound = new Sound();
 const getJson = async path => { const r = await fetch(path, { cache: 'no-cache' }); if (!r.ok) throw new Error('Could not load today’s gel. Check your connection and reload.'); return r.json(); };
-let api = null, game = null, phase = 'intro', busy = false, autoSent = false, correction = null, lastTick = -1, total = 0, shown = 0, countUp = null, review = null, paused = false;
+let api = null, today = null, game = null, phase = 'intro', busy = false, autoSent = false, correction = null, lastTick = -1, total = 0, shown = 0, countUp = null, review = null, paused = false;
 
 function setPhase(value) {
   phase = value; document.body.dataset.phase = value; gel.setPhase(value);
@@ -46,25 +49,26 @@ function animateScore(from, to) {
   countUp = requestAnimationFrame(frame);
 }
 async function begin() {
-  if (busy || !api) return; busy = true; $('start-btn').disabled = true; $('boot-error').hidden = true; openKeyboard(); void sound.init();
+  if (busy || !api) return; busy = true; $('start-btn').disabled = true; $('boot-error').hidden = true; openCard(today.prompts[0].text); void sound.init();
   try { setGame(await api('start')); review = null; setScore(total); sound.event('begin'); showRound(); }
-  catch (e) { $('boot-error').textContent = e.message; $('boot-error').hidden = false; }
+  catch (e) { setPhase('intro'); $('boot-error').textContent = e.message; $('boot-error').hidden = false; }
   finally { busy = false; $('start-btn').disabled = false; }
 }
 function showRound() {
   setPhase('preview'); correction = null; autoSent = false; lastTick = -1; status('');
   $('prompt-number').textContent = `Lane ${game.round + 1}`; $('prompt-text').textContent = game.prompts[game.round].text;
-  $('answer').value = ''; $('submit-btn').disabled = true; gel.setActive(game.round); labelLane(game.round);
-  $('answer').focus({ preventScroll: true }); $('bench').scrollTop = 0; tick();
+  $('submit-btn').disabled = true; gel.setActive(game.round); labelLane(game.round);
+  if (document.activeElement !== $('answer')) focusAnswer(); $('bench').scrollTop = 0; tick();
 }
-function status(html, kind = '') { $('answer-status').className = kind; $('answer-status').innerHTML = html; }
+let statusNow = null;
+function status(html, kind = '') { if (statusNow === kind + html) return; statusNow = kind + html; $('answer-status').className = kind; $('answer-status').innerHTML = html; }
 async function submit(timeout = false) {
   if (!game || busy || paused || phase !== 'answering') return;
   const raw = $('answer').value.trim(); if (!raw && !timeout) return;
   busy = true; $('submit-btn').disabled = true;
   try {
     const r = await api('answer', { round: game.round, answer: raw, timeout, confirm: correction === raw });
-    if (r.rejected) { status(escape(r.message), 'bad'); sound.event('reject'); correction = null; $('answer').select(); $('answer-form').classList.remove('shake'); void $('answer-form').offsetWidth; $('answer-form').classList.add('shake'); }
+    if (r.rejected) { status(escape(r.message), 'bad'); sound.event('reject'); correction = null; if (touch) $('answer').value = ''; else $('answer').select(); $('answer-form').classList.remove('shake'); void $('answer-form').offsetWidth; $('answer-form').classList.add('shake'); }
     else if (r.correction) { correction = r.correction; $('answer').value = correction; status(`Reading “${escape(raw)}” as <b>${escape(correction)}</b>. Load again to accept, or edit it.`, 'fix'); }
     else if (r.result) { const before = total; setGame(r.state); sound.event('submit'); await run(r.result, before); }
   } catch (e) { status(escape(e.message), 'bad'); }
@@ -91,7 +95,7 @@ function land(result, before) {
   gel.land(result.round, result.tier); if (result.tier) sound.event(result.tier); animateScore(before, total); if (!touch) $('next-btn').focus({ preventScroll: true });
 }
 async function next() {
-  if (busy) return; busy = true; if (!game.completed) openKeyboard();
+  if (busy) return; busy = true; if (!game.completed) openCard(game.prompts[game.round].text);
   try { if (game.completed) { sound.event('finish'); await showResults(); } else { setGame(await api('next')); sound.event('begin'); showRound(); } }
   finally { busy = false; }
 }
@@ -157,20 +161,6 @@ $('help-dialog').addEventListener('close', () => void pause(false));
 $('help-dialog').addEventListener('click', e => { if (e.target === $('help-dialog') || e.target.closest('[data-close]')) $('help-dialog').close(); });
 $('results').addEventListener('toggle', e => { if (e.target.matches('details[open]')) fillLane(e.target); }, true);
 $('results').addEventListener('click', e => { if (e.target.closest('#copy-btn')) void copyResult(e.target.closest('#copy-btn')); if (e.target.closest('#share-btn')) navigator.share({ text: shareText(game.dayNumber, game.results) }).catch(() => {}); });
-// Fit the game to the part of the screen that is actually visible, above any on-screen keyboard.
-let fullHeight = 0, lastWidth = 0;
-function viewport() {
-  const v = window.visualViewport, height = v?.height || innerHeight, width = innerWidth, root = document.documentElement.style;
-  const typing = ['answer', 'kb-proxy'].includes(document.activeElement?.id);
-  // After a rotation the old full height is useless; if the keyboard is already up, estimate it from the screen.
-  if (width !== lastWidth) { fullHeight = typing ? .75 * (width >= 600 ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height)) : 0; lastWidth = width; }
-  fullHeight = Math.max(fullHeight, height);
-  const kb = touch && typing && height < fullHeight * .78;
-  document.body.classList.toggle('kb', kb); document.body.classList.toggle('tight', kb && height < 320);
-  root.setProperty('--vh', height + 'px'); root.setProperty('--vtop', (v?.offsetTop || 0) + 'px'); placeTierLines();
-}
-viewport(); for (const e of ['resize', 'scroll']) window.visualViewport?.addEventListener(e, viewport); addEventListener('resize', viewport);
-for (const e of ['focusin', 'focusout']) document.addEventListener(e, () => setTimeout(viewport, 60));
 $('submit-btn').addEventListener('mousedown', e => e.preventDefault()); // keep the keyboard open when Load is tapped
 new ResizeObserver(placeTierLines).observe($('gel'));
 applyMute(); setPhase('intro'); setInterval(tick, 80);
@@ -178,7 +168,7 @@ applyMute(); setPhase('intro'); setInterval(tick, 80);
   try {
     const config = await getJson('data/config.json');
     api = createApi({ config, now, loadDay: async file => decodeDay(await getJson(`data/days/${file}.json`)) });
-    const today = await api('today'); $('day-line').textContent = `Gel #${today.dayNumber} · same seven prompts for everyone today`; $('beta').hidden = !config.beta;
+    today = await api('today'); $('day-line').textContent = `Gel #${today.dayNumber} · same seven prompts for everyone today`; $('beta').hidden = !config.beta;
   } catch (e) { $('boot-error').textContent = e.message; $('boot-error').hidden = false; $('start-btn').disabled = true; }
 })();
 if (local) window.tpcb = { state: () => ({ phase, total, shown, paused, correction, game }), gel };

@@ -14,6 +14,9 @@ Read `README.md` first, then `content/AUTHORING.md`.
 
 ## What is left
 
+0. **Missing answers from December 27 on.** On December 16 a player found a right answer refused, and testers typing unusual
+   answers (brands, specific examples, slang) found about 1 in 7 right ones refused. December 16 to 26 was fixed. Do
+   the same for the other days: about 60 unusual guesses per question, `view.mjs --try`, add the right ones, `refresh.mjs`.
 1. **Another accuracy pass** to get under 2%. Start with the newest topics and the days coming up soonest, then
    run `node tools/refresh.mjs`, which updates answers without moving any question.
 2. Read the "should count?" issues players open and fix missing answers.

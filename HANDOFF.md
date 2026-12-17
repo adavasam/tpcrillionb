@@ -30,6 +30,7 @@ Read `README.md` first, then `content/AUTHORING.md`.
 - The day is chosen in the browser at midnight New York time. No scheduled job.
 - Broad questions students can answer; no specialist ones. Five science prompts a day, one New York, one TPCB,
   campus or lab life; five easy, two medium. New York should feel current, not historic. Solo play, nothing stored.
+- No "count it anyway" button. Refused right answers get added to the lists instead.
 - No ChatGPT or Codex. Claude Opus writes, Claude Sonnet checks, so different models still write and check.
 
 ## Things learned the hard way

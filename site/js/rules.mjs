@@ -56,6 +56,25 @@ export function distance(a, b, limit = Infinity) {
 export const allowanceFor = key => key.length < 6 ? 0 : key.length < 12 ? 1 : 2;
 const digits = key => key.replace(/[^0-9]/g, '');
 export const keysOf = answer => [...new Set([answer.answer, ...(answer.aliases || [])].map(normalize))].filter(Boolean);
+// Second chance for wording: ignores plurals, filler words and word order, and reads "tide laundry detergent" as
+// "laundry detergent". Anything but a plain plural is shown to the player to confirm, like a typo.
+const FILLER = new Set(['the', 'a', 'an', 'some', 'my', 'your', 'their', 'of', 'and', 'or', 'in', 'on', 'for', 'with', 'to']), NEGATIVE = new Set(['no', 'not', 'non', 'without', 'fake', 'anti']);
+const stem = w => w.length > 4 && /(?:ss|x|ch|sh)es$/.test(w) ? w.slice(0, -2) : w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 3 && /[^su]s$/.test(w) ? w.slice(0, -1) : w;
+const wordsOf = value => String(value).split(/[^\p{L}\p{N}\p{M}'’]+/u).map(normalize).filter(w => w && !FILLER.has(w)).map(stem);
+function matchWording(input, answers) {
+  const typed = wordsOf(input); if (!typed.length || typed.length > 12) return null;
+  const line = typed.join(' '), sorted = [...typed].sort().join(' '), negative = typed.some(w => NEGATIVE.has(w)); let best = null, size = 0, tied = false;
+  for (const a of answers) for (const text of [a.answer, ...(a.aliases || [])]) {
+    const words = wordsOf(text); if (!words.length || words.length > typed.length) continue;
+    const own = words.join(' '); let score = 0;
+    if (own === line) score = 1000; else if (words.length === typed.length && [...words].sort().join(' ') === sorted) score = 500;
+    else if (!negative && own.length > 3 && words.length < typed.length && line.endsWith(' ' + own)) score = words.length;
+    if (!score || score < size) continue;
+    if (score === size) { if (best.answer !== a.answer) tied = true; continue; }
+    best = a; size = score; tied = false;
+  }
+  return best && !tied ? { ...best, correction: size < 1000 } : null;
+}
 /** near: normalized real terms that are close to an accepted answer but are not one. */
 export function matchAnswer(input, answers, near = []) {
   const key = normalize(input);
@@ -64,11 +83,12 @@ export function matchAnswer(input, answers, near = []) {
   const exact = entries.find(e => e.key === key);
   if (exact) return { ...exact.a, correction: false };
   if (near.includes(key)) return null;
-  const allowance = allowanceFor(key);
-  if (!allowance) return null;
+  const allowance = allowanceFor(key), wording = matchWording(input, answers);
+  if (wording && !wording.correction) return wording;
+  if (!allowance) return wording;
   const close = entries.filter(e => digits(e.key) === digits(key) && allowanceFor(e.key) > 0)
     .map(e => ({ ...e, d: distance(key, e.key, allowance) })).filter(e => e.d <= allowance).sort((x, y) => x.d - y.d);
-  if (!close.length) return null;
+  if (!close.length) return wording;
   const tied = close.filter(e => e.d === close[0].d);
   if (tied.some(e => e.a.answer !== tied[0].a.answer)) return null;
   return { ...tied[0].a, correction: true };

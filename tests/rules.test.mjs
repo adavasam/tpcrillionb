@@ -68,3 +68,10 @@ test('an approved prompt has exactly one answer worth 100', () => {
   const tiers = ['well', 'high', 'mid', 'low', 'low', 'low', 'low', 'off', 'off'], p = { id: 't-01', text: 'Name a thing', difficulty: 'easy', family: 'x', note: 'A note that is long enough to pass.', sources: ['a textbook'], answers: tiers.map((t, i) => A('Answer' + i, t)) };
   assert.equal(checkPrompt(p).errors.length, 0); assert.ok(checkPrompt(p, true).errors.some(e => e.includes('exactly one'))); p.answers.pop(); assert.equal(checkPrompt(p, true).errors.length, 0);
 });
+test('plurals, filler words, word order and extra detail still match', () => {
+  const list = [A('Laundry detergent', 'well'), A('Dog', 'mid'), A('Methanol', 'mid'), A('Glass', 'mid'), A('Queensboro Bridge', 'mid', ['59th Street Bridge'])];
+  const hit = (t, near) => { const m = matchAnswer(t, list, near); return m && [m.answer, m.correction]; };
+  assert.deepEqual(hit('laundry detergents'), ['Laundry detergent', false]); assert.deepEqual(hit('my dogs'), ['Dog', false]);
+  assert.deepEqual(hit('Tide laundry detergent'), ['Laundry detergent', true]); assert.deepEqual(hit('bridge, queensboro'), ['Queensboro Bridge', true]);
+  assert.equal(hit('non methanol'), null); assert.equal(hit('methanol dehydrogenase'), null); assert.equal(hit('ethanols', ['ethanols']), null); assert.equal(hit('zebra'), null);
+});

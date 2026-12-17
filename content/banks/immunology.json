@@ -10914,7 +10914,9 @@
       "sandwich ELISA",
       "EIA",
       "enzyme immunoassay",
-      "ELISA assay"
+      "ELISA assay",
+      "Competitive ELISA",
+      "ELISA kit"
      ]
     },
     {
@@ -10936,7 +10938,11 @@
       "ICC",
       "immunocytochemistry",
       "immunolabeling",
-      "IF staining"
+      "IF staining",
+      "Multiplex immunofluorescence",
+      "fluorescent antibody test",
+      "FAT",
+      "DFA"
      ]
     },
     {
@@ -10990,7 +10996,10 @@
       "antigen test",
       "rapid test",
       "dipstick",
-      "Rapid antigen"
+      "Rapid antigen",
+      "antigen detection",
+      "immunochromatography",
+      "ICT"
      ]
     },
     {
@@ -11024,7 +11033,10 @@
       "ABO typing",
       "blood group test",
       "crossmatching",
-      "crossmatch"
+      "crossmatch",
+      "Rh typing",
+      "Rh test",
+      "Rhesus test"
      ]
     },
     {
@@ -11080,7 +11092,8 @@
      "tier": "mid",
      "aliases": [
       "HIV antibody test",
-      "HIV ELISA"
+      "HIV ELISA",
+      "Western blot HIV"
      ]
     },
     {
@@ -11127,7 +11140,9 @@
       "multiplex bead assay",
       "bead array",
       "Luminex assay",
-      "cytometric bead array"
+      "cytometric bead array",
+      "bead based assay",
+      "CBA"
      ]
     },
     {
@@ -11194,7 +11209,10 @@
       "direct antiglobulin test",
       "DAT",
       "indirect Coombs test",
-      "Coombs"
+      "Coombs",
+      "Direct Coombs test",
+      "direct Coombs",
+      "indirect Coombs"
      ]
     },
     {
@@ -11205,7 +11223,8 @@
       "double immunodiffusion",
       "Ouchterlony",
       "radial immunodiffusion",
-      "Mancini method"
+      "Mancini method",
+      "Ouchterlony double diffusion"
      ]
     },
     {
@@ -11260,7 +11279,8 @@
      "aliases": [
       "RPPA",
       "antibody array",
-      "antibody microarray"
+      "antibody microarray",
+      "cytokine array"
      ]
     },
     {
@@ -11294,7 +11314,8 @@
      "aliases": [
       "MSD",
       "electrochemiluminescence",
-      "MSD assay"
+      "MSD assay",
+      "Meso Scale"
      ]
     },
     {
@@ -11375,7 +11396,8 @@
       "imaging mass cytometry",
       "multiplexed immunofluorescence",
       "CycIF",
-      "cyclic immunofluorescence"
+      "cyclic immunofluorescence",
+      "IMC"
      ]
     },
     {
@@ -11516,7 +11538,8 @@
      "answer": "Immunoassay",
      "tier": "mid",
      "aliases": [
-      "immunoassays"
+      "immunoassays",
+      "multiplex immunoassay"
      ]
     },
     {
@@ -11555,7 +11578,8 @@
      "tier": "low",
      "aliases": [
       "SPR",
-      "Biacore"
+      "Biacore",
+      "SPR antibody binding"
      ]
     },
     {
@@ -11565,6 +11589,14 @@
       "BLI",
       "Octet"
      ]
+    },
+    {
+     "answer": "Antibody screen",
+     "tier": "low"
+    },
+    {
+     "answer": "CRP test",
+     "tier": "low"
     }
    ],
    "reject": [

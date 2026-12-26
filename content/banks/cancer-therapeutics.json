@@ -27,7 +27,9 @@
       "spread",
       "invading other tissues",
       "invasiveness",
-      "migration"
+      "migration",
+      "EMT",
+      "epithelial mesenchymal transition"
      ]
     },
     {
@@ -52,7 +54,14 @@
       "blocking apoptosis",
       "avoid apoptosis",
       "apoptosis resistant",
-      "resisting programmed cell death"
+      "resisting programmed cell death",
+      "anti-apoptosis",
+      "evasion of apoptosis",
+      "not dying",
+      "refusing to die",
+      "anoikis resistance",
+      "anchorage independent growth",
+      "anchorage independence"
      ]
     },
     {
@@ -108,7 +117,10 @@
       "vasculogenesis",
       "induced angiogenesis",
       "making blood vessels",
-      "induce angiogenesis"
+      "induce angiogenesis",
+      "growing blood vessels",
+      "growing new blood vessels",
+      "new blood vessel growth"
      ]
     },
     {
@@ -184,7 +196,10 @@
       "growth suppressors",
       "tumor suppressor evasion",
       "inactivating growth suppressors",
-      "inactivating tumor suppressors"
+      "inactivating tumor suppressors",
+      "ignoring stop signals",
+      "ignoring growth inhibitory signals",
+      "ignores stop signals"
      ]
     },
     {
@@ -227,7 +242,10 @@
       "altered cellular metabolism",
       "reprogramming metabolism",
       "dysregulated energetics",
-      "reprogrammed metabolism"
+      "reprogrammed metabolism",
+      "deregulated cellular energetics",
+      "glutamine addiction",
+      "deregulated energetics"
      ]
     },
     {
@@ -339,7 +357,8 @@
       "p53",
       "TRP53",
       "tumor protein 53",
-      "LFS1"
+      "LFS1",
+      "guardian of the genome"
      ]
     },
     {
@@ -3916,6 +3935,13 @@
       "FLJ13841",
       "Zfp750"
      ]
+    },
+    {
+     "answer": "BUB1B",
+     "tier": "low",
+     "aliases": [
+      "BUBR1"
+     ]
     }
    ],
    "reject": [
@@ -3956,7 +3982,9 @@
       "Ras",
       "KRAS2",
       "K-Ras4B",
-      "KRAS1"
+      "KRAS1",
+      "ras oncogene",
+      "ras gene"
      ]
     },
     {
@@ -3973,7 +4001,8 @@
      "tier": "well",
      "aliases": [
       "c-Src",
-      "SRC1"
+      "SRC1",
+      "vsrc"
      ]
     },
     {
@@ -3984,7 +4013,9 @@
       "c-Abl",
       "BCR-ABL",
       "BCR-ABL1",
-      "JTK7"
+      "JTK7",
+      "Philadelphia chromosome",
+      "Philadelphia chromosome gene"
      ]
     },
     {
@@ -4009,7 +4040,9 @@
      "answer": "BRAF",
      "tier": "high",
      "aliases": [
-      "BRAF1"
+      "BRAF1",
+      "BRAF V600E",
+      "V600E"
      ]
     },
     {
@@ -4062,7 +4095,9 @@
      "tier": "mid",
      "aliases": [
       "anaplastic lymphoma kinase",
-      "CD246"
+      "CD246",
+      "EML4-ALK",
+      "EML4 ALK fusion"
      ]
     },
     {
@@ -4168,7 +4203,9 @@
      "answer": "ERG",
      "tier": "mid",
      "aliases": [
-      "erg-3"
+      "erg-3",
+      "TMPRSS2-ERG",
+      "TMPRSS2 ERG fusion"
      ]
     },
     {
@@ -4598,14 +4635,6 @@
      ]
     },
     {
-     "answer": "ACVR2A",
-     "tier": "low",
-     "aliases": [
-      "ACTRII",
-      "ACVR2"
-     ]
-    },
-    {
      "answer": "ADARB2",
      "tier": "low",
      "aliases": [
@@ -4663,16 +4692,6 @@
      "aliases": [
       "hAGO1",
       "EIF2C1"
-     ]
-    },
-    {
-     "answer": "AIP",
-     "tier": "low",
-     "aliases": [
-      "XAP2",
-      "FKBP16",
-      "FKBP37",
-      "ARA9"
      ]
     },
     {
@@ -5452,15 +5471,6 @@
      ]
     },
     {
-     "answer": "DIS3L2",
-     "tier": "low",
-     "aliases": [
-      "FAM6A",
-      "FLJ36974",
-      "MGC42174"
-     ]
-    },
-    {
      "answer": "DLL3",
      "tier": "low",
      "aliases": [
@@ -6219,13 +6229,6 @@
      "aliases": [
       "HDAC7A",
       "DKFZP586J0917"
-     ]
-    },
-    {
-     "answer": "HFE",
-     "tier": "low",
-     "aliases": [
-      "HFE1"
      ]
     },
     {
@@ -7085,7 +7088,9 @@
       "NUT",
       "FAM22H",
       "C15orf55",
-      "DKFZp434O192"
+      "DKFZp434O192",
+      "BRD4-NUT",
+      "BRD4-NUTM1"
      ]
     },
     {
@@ -7369,7 +7374,9 @@
      "answer": "PRKACA",
      "tier": "low",
      "aliases": [
-      "PKACa"
+      "PKACa",
+      "DNAJB1-PRKACA",
+      "DNAJB1 PRKACA fusion"
      ]
     },
     {
@@ -8424,6 +8431,33 @@
       "CRM1",
       "exportin 1"
      ]
+    },
+    {
+     "answer": "HPV E6 and E7",
+     "tier": "low",
+     "aliases": [
+      "E6",
+      "E7",
+      "HPV E6",
+      "HPV E7",
+      "E6/E7"
+     ]
+    },
+    {
+     "answer": "LMP1",
+     "tier": "low",
+     "aliases": [
+      "EBV LMP1",
+      "latent membrane protein 1"
+     ]
+    },
+    {
+     "answer": "HTLV-1 Tax",
+     "tier": "low",
+     "aliases": [
+      "tax",
+      "Tax protein"
+     ]
     }
    ],
    "reject": [
@@ -8460,7 +8494,10 @@
      "aliases": [
       "Platinol",
       "cisplatinum",
-      "CDDP"
+      "CDDP",
+      "platinum",
+      "platinum drugs",
+      "platins"
      ]
     },
     {
@@ -8469,7 +8506,9 @@
      "aliases": [
       "Taxol",
       "Abraxane",
-      "nab-paclitaxel"
+      "nab-paclitaxel",
+      "taxane",
+      "taxanes"
      ]
     },
     {
@@ -8481,7 +8520,10 @@
       "dox",
       "liposomal doxorubicin",
       "hydroxydaunorubicin",
-      "Caelyx"
+      "Caelyx",
+      "the red devil",
+      "anthracycline",
+      "anthracyclines"
      ]
     },
     {
@@ -8540,7 +8582,9 @@
      "tier": "high",
      "aliases": [
       "Oncovin",
-      "Marqibo"
+      "Marqibo",
+      "vinca alkaloid",
+      "vinca alkaloids"
      ]
     },
     {
@@ -9080,6 +9124,13 @@
       "UFT",
       "S-1"
      ]
+    },
+    {
+     "answer": "Belotecan",
+     "tier": "low",
+     "aliases": [
+      "Camtobell"
+     ]
     }
    ],
    "reject": [
@@ -9175,7 +9226,12 @@
     },
     {
      "answer": "Glioma",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "DIPG",
+      "diffuse intrinsic pontine glioma",
+      "diffuse midline glioma"
+     ]
     },
     {
      "answer": "Osteosarcoma",
@@ -9821,6 +9877,10 @@
     },
     {
      "answer": "Lymphoepithelioma",
+     "tier": "low"
+    },
+    {
+     "answer": "Pinealoma",
      "tier": "low"
     }
    ],
@@ -10533,7 +10593,11 @@
       "x-ray therapy",
       "X-ray treatment",
       "external beam",
-      "linear accelerator"
+      "linear accelerator",
+      "cyber knife",
+      "FLASH radiotherapy",
+      "FLASH radiation",
+      "FLASH therapy"
      ]
     },
     {
@@ -10556,7 +10620,9 @@
       "removing the tumor",
       "cutting it out",
       "prostatectomy",
-      "colectomy"
+      "colectomy",
+      "amputation",
+      "orchiectomy"
      ]
     },
     {
@@ -10602,7 +10668,9 @@
       "small molecule inhibitor",
       "molecular targeted therapy",
       "Gleevec",
-      "imatinib"
+      "imatinib",
+      "proteasome inhibitor",
+      "proteasome inhibitors"
      ]
     },
     {
@@ -10919,7 +10987,9 @@
       "neoadjuvant therapy",
       "neoadjuvant chemotherapy",
       "adjuvant chemotherapy",
-      "adjuvant therapy"
+      "adjuvant therapy",
+      "neoadjuvant",
+      "adjuvant"
      ]
     },
     {
@@ -11014,6 +11084,18 @@
       "gamma knife radiosurgery",
       "gamma knife radiation"
      ]
+    },
+    {
+     "answer": "Phlebotomy",
+     "tier": "low",
+     "aliases": [
+      "therapeutic phlebotomy",
+      "bloodletting"
+     ]
+    },
+    {
+     "answer": "Electrochemotherapy",
+     "tier": "low"
     }
    ]
   },
@@ -11085,7 +11167,12 @@
       "lymphatic system",
       "lymph",
       "axillary lymph node",
-      "lymphatics"
+      "lymphatics",
+      "supraclavicular node",
+      "supraclavicular lymph node",
+      "sentinel node",
+      "axillary nodes",
+      "axillary lymph nodes"
      ]
     },
     {
@@ -11164,7 +11251,10 @@
       "bowel",
       "intestine",
       "intestines",
-      "gut"
+      "gut",
+      "GI tract",
+      "gastrointestinal tract",
+      "digestive tract"
      ]
     },
     {
@@ -11361,7 +11451,10 @@
     },
     {
      "answer": "Chest wall",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "chest"
+     ]
     },
     {
      "answer": "Pituitary gland",
@@ -11416,6 +11509,13 @@
      "aliases": [
       "voice box"
      ]
+    },
+    {
+     "answer": "Soft tissue",
+     "tier": "low",
+     "aliases": [
+      "soft tissues"
+     ]
     }
    ]
   },
@@ -11467,7 +11567,8 @@
       "human herpesvirus 4",
       "Epstein Barr",
       "mono virus",
-      "mononucleosis virus"
+      "mononucleosis virus",
+      "mono"
      ]
     },
     {
@@ -11507,7 +11608,8 @@
       "HHV-8",
       "human herpesvirus 8",
       "Kaposi's sarcoma-associated herpesvirus",
-      "Kaposi sarcoma virus"
+      "Kaposi sarcoma virus",
+      "gamma herpesvirus"
      ]
     },
     {
@@ -11737,7 +11839,10 @@
      "answer": "Chlamydia",
      "tier": "low",
      "aliases": [
-      "Chlamydia trachomatis"
+      "Chlamydia trachomatis",
+      "Chlamydia psittaci",
+      "C. psittaci",
+      "Chlamydophila psittaci"
      ]
     },
     {
@@ -11746,6 +11851,83 @@
      "aliases": [
       "Bacteroides",
       "B. fragilis"
+     ]
+    },
+    {
+     "answer": "Borrelia burgdorferi",
+     "tier": "low",
+     "aliases": [
+      "Borrelia",
+      "Lyme disease bacterium",
+      "Lyme bacteria"
+     ]
+    },
+    {
+     "answer": "Campylobacter jejuni",
+     "tier": "low",
+     "aliases": [
+      "Campylobacter",
+      "C. jejuni"
+     ]
+    },
+    {
+     "answer": "Porphyromonas gingivalis",
+     "tier": "low",
+     "aliases": [
+      "P. gingivalis",
+      "Porphyromonas"
+     ]
+    },
+    {
+     "answer": "Helicobacter hepaticus",
+     "tier": "low",
+     "aliases": [
+      "H. hepaticus"
+     ]
+    },
+    {
+     "answer": "Bovine leukemia virus",
+     "tier": "low",
+     "aliases": [
+      "BLV"
+     ]
+    },
+    {
+     "answer": "Shope papillomavirus",
+     "tier": "low",
+     "aliases": [
+      "cottontail rabbit papillomavirus",
+      "CRPV"
+     ]
+    },
+    {
+     "answer": "Jaagsiekte sheep retrovirus",
+     "tier": "low",
+     "aliases": [
+      "JSRV",
+      "Jaagsiekte"
+     ]
+    },
+    {
+     "answer": "Woodchuck hepatitis virus",
+     "tier": "low",
+     "aliases": [
+      "WHV"
+     ]
+    },
+    {
+     "answer": "Agrobacterium tumefaciens",
+     "tier": "low",
+     "aliases": [
+      "Agrobacterium",
+      "A. tumefaciens"
+     ]
+    },
+    {
+     "answer": "Spirocerca lupi",
+     "tier": "low",
+     "aliases": [
+      "Spirocerca"
      ]
     }
    ],
@@ -13226,7 +13408,8 @@
      "aliases": [
       "hereditary leiomyomatosis and renal cell cancer",
       "Reed syndrome",
-      "FH deficiency"
+      "FH deficiency",
+      "hereditary leiomyomatosis"
      ]
     },
     {
@@ -13311,7 +13494,8 @@
      "answer": "BAP1 tumor predisposition syndrome",
      "tier": "low",
      "aliases": [
-      "BAP1"
+      "BAP1",
+      "BAP1 syndrome"
      ]
     },
     {
@@ -13494,7 +13678,11 @@
     },
     {
      "answer": "Bannayan-Riley-Ruvalcaba syndrome",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Bannayan-Riley-Ruvalcaba",
+      "BRRS"
+     ]
     },
     {
      "answer": "Multiple osteochondromas",
@@ -13540,6 +13728,27 @@
     {
      "answer": "Schwannomatosis",
      "tier": "low"
+    },
+    {
+     "answer": "Sotos syndrome",
+     "tier": "low",
+     "aliases": [
+      "Sotos"
+     ]
+    },
+    {
+     "answer": "Epidermodysplasia verruciformis",
+     "tier": "low",
+     "aliases": [
+      "tree man syndrome"
+     ]
+    },
+    {
+     "answer": "Mulibrey nanism",
+     "tier": "low",
+     "aliases": [
+      "Mulibrey"
+     ]
     }
    ],
    "reject": [
@@ -13751,7 +13960,10 @@
       "cannabis",
       "marijuana",
       "Syndros",
-      "medical marijuana"
+      "medical marijuana",
+      "weed",
+      "CBD",
+      "medical weed"
      ]
     },
     {
@@ -14317,7 +14529,9 @@
       "penguin cap",
       "scalp cooling cap",
       "cooling cap",
-      "Paxman"
+      "Paxman",
+      "DigniCap",
+      "Paxman cap"
      ]
     },
     {
@@ -14346,7 +14560,10 @@
      "answer": "Acupuncture",
      "tier": "low",
      "aliases": [
-      "acupressure"
+      "acupressure",
+      "sea-bands",
+      "sea band",
+      "acupressure wristbands"
      ]
     },
     {
@@ -14489,7 +14706,10 @@
       "oral cryotherapy",
       "cryotherapy",
       "ice cubes",
-      "sucking on ice"
+      "sucking on ice",
+      "frozen gloves",
+      "cold gloves",
+      "frozen socks"
      ]
     },
     {
@@ -14513,6 +14733,21 @@
       "hats",
       "headscarf",
       "scarf"
+     ]
+    },
+    {
+     "answer": "Peppermint",
+     "tier": "low",
+     "aliases": [
+      "peppermint tea",
+      "peppermint oil"
+     ]
+    },
+    {
+     "answer": "Urea cream",
+     "tier": "low",
+     "aliases": [
+      "urea lotion"
      ]
     }
    ],
@@ -15110,7 +15345,9 @@
      "answer": "Buschke-Lowenstein tumor",
      "tier": "low",
      "aliases": [
-      "Buschke-Lowenstein"
+      "Buschke-Lowenstein",
+      "Buschke tumor",
+      "Buschke"
      ]
     },
     {
@@ -15154,7 +15391,9 @@
      "tier": "low",
      "aliases": [
       "Schmincke",
-      "Schmincke-Regaud tumor"
+      "Schmincke-Regaud tumor",
+      "Schminke tumor",
+      "Schminke"
      ]
     },
     {
@@ -15170,6 +15409,94 @@
      "aliases": [
       "Bartholin gland cancer",
       "Bartholin"
+     ]
+    },
+    {
+     "answer": "Masson tumor",
+     "tier": "low",
+     "aliases": [
+      "Masson's tumor",
+      "Masson"
+     ]
+    },
+    {
+     "answer": "Nora lesion",
+     "tier": "low",
+     "aliases": [
+      "Nora's lesion"
+     ]
+    },
+    {
+     "answer": "Ollier disease",
+     "tier": "low",
+     "aliases": [
+      "Ollier",
+      "Ollier's disease"
+     ]
+    },
+    {
+     "answer": "Castleman disease",
+     "tier": "low",
+     "aliases": [
+      "Castleman",
+      "Castleman's disease"
+     ]
+    },
+    {
+     "answer": "Rosai-Dorfman disease",
+     "tier": "low",
+     "aliases": [
+      "Rosai-Dorfman"
+     ]
+    },
+    {
+     "answer": "Gardner fibroma",
+     "tier": "low"
+    },
+    {
+     "answer": "Dabska tumor",
+     "tier": "low",
+     "aliases": [
+      "Dabska"
+     ]
+    },
+    {
+     "answer": "Epithelioma of Malherbe",
+     "tier": "low",
+     "aliases": [
+      "Malherbe",
+      "calcifying epithelioma of Malherbe"
+     ]
+    },
+    {
+     "answer": "Schneiderian papilloma",
+     "tier": "low",
+     "aliases": [
+      "Schneiderian"
+     ]
+    },
+    {
+     "answer": "Zuckerkandl tumor",
+     "tier": "low",
+     "aliases": [
+      "Zuckerkandl",
+      "organ of Zuckerkandl tumor"
+     ]
+    },
+    {
+     "answer": "Virchow node",
+     "tier": "low",
+     "aliases": [
+      "Virchow's node",
+      "Virchow"
+     ]
+    },
+    {
+     "answer": "Cancer of the ampulla of Vater",
+     "tier": "low",
+     "aliases": [
+      "Vater",
+      "ampulla of Vater cancer"
      ]
     }
    ],
@@ -15582,7 +15909,10 @@
       "drug pumps",
       "upregulation of efflux pumps",
       "efflux transporters",
-      "efflux transporter"
+      "efflux transporter",
+      "MRP1",
+      "pump the drug out",
+      "pumping it out"
      ]
     },
     {
@@ -15610,7 +15940,9 @@
       "mutate the target",
       "mutating drug target",
       "mutate target",
-      "binding pocket mutation"
+      "binding pocket mutation",
+      "C797S",
+      "T315I"
      ]
     },
     {
@@ -15634,7 +15966,10 @@
       "overexpression of target",
       "overexpression of the target",
       "target gene amplification",
-      "more target"
+      "more target",
+      "DHFR amplification",
+      "increase target expression",
+      "making more of the target"
      ]
     },
     {
@@ -15673,7 +16008,9 @@
       "pathway rewiring",
       "adaptive resistance",
       "adaptive rewiring",
-      "adaptive signaling"
+      "adaptive signaling",
+      "activate another kinase",
+      "PTEN loss"
      ]
     },
     {
@@ -15741,7 +16078,11 @@
       "metabolic inactivation",
       "inactivating the drug",
       "metabolism of the drug",
-      "drug detox"
+      "drug detox",
+      "GST",
+      "metabolizing enzymes",
+      "glutathione S-transferase",
+      "KEAP1 loss"
      ]
     },
     {
@@ -15761,7 +16102,10 @@
       "reduced drug accumulation",
       "drug accumulation",
       "decreased drug accumulation",
-      "poor permeability"
+      "poor permeability",
+      "reduced uptake",
+      "downregulating transporter",
+      "downregulating the transporter"
      ]
     },
     {
@@ -15834,7 +16178,9 @@
       "tumor stroma",
       "poor drug penetration",
       "TME",
-      "fibroblasts"
+      "fibroblasts",
+      "poor penetration",
+      "poor drug delivery"
      ]
     },
     {
@@ -15870,7 +16216,8 @@
       "receptor loss",
       "loss of expression",
       "loss of the drug target",
-      "target deletion"
+      "target deletion",
+      "trogocytosis"
      ]
     },
     {
@@ -15893,7 +16240,10 @@
       "immune escape",
       "immune checkpoint upregulation",
       "T cell exhaustion",
-      "immune suppression"
+      "immune suppression",
+      "HLA loss",
+      "JAK mutation",
+      "JAK1/2 loss"
      ]
     },
     {
@@ -15932,7 +16282,10 @@
       "loss of drug activation",
       "deoxycytidine kinase loss",
       "loss of activating enzyme",
-      "decreased drug activation"
+      "decreased drug activation",
+      "loss of dCK",
+      "fail to activate prodrug",
+      "dCK loss"
      ]
     },
     {
@@ -15996,7 +16349,9 @@
      "aliases": [
       "cereblon loss",
       "loss of E3 ligase",
-      "CRBN mutation"
+      "CRBN mutation",
+      "cereblon mutation",
+      "cereblon downregulation"
      ]
     },
     {
@@ -16443,7 +16798,11 @@
       "prostate-specific antigen",
       "PSA level",
       "PSA test",
-      "prostate antigen"
+      "prostate antigen",
+      "4K score",
+      "PHI",
+      "prostate health index",
+      "free PSA"
      ]
     },
     {
@@ -16511,7 +16870,8 @@
      "answer": "AFP",
      "tier": "high",
      "aliases": [
-      "alpha-fetoprotein"
+      "alpha-fetoprotein",
+      "AFP L3"
      ]
     },
     {
@@ -16547,7 +16907,9 @@
       "Guardant360",
       "FoundationOne",
       "circulating DNA",
-      "liquid biopsies"
+      "liquid biopsies",
+      "Galleri",
+      "Galleri test"
      ]
     },
     {
@@ -16745,7 +17107,8 @@
       "IgG",
       "kappa lambda ratio",
       "SPEP",
-      "serum protein electrophoresis"
+      "serum protein electrophoresis",
+      "IgM"
      ]
     },
     {
@@ -17331,6 +17694,71 @@
       "receptor status",
       "HR+"
      ]
+    },
+    {
+     "answer": "Insulin",
+     "tier": "low",
+     "aliases": [
+      "C-peptide"
+     ]
+    },
+    {
+     "answer": "PLAP",
+     "tier": "low",
+     "aliases": [
+      "placental alkaline phosphatase"
+     ]
+    },
+    {
+     "answer": "ProGRP",
+     "tier": "low",
+     "aliases": [
+      "pro-gastrin-releasing peptide"
+     ]
+    },
+    {
+     "answer": "UroVysion",
+     "tier": "low",
+     "aliases": [
+      "UroVysion FISH"
+     ]
+    },
+    {
+     "answer": "CA50",
+     "tier": "low"
+    },
+    {
+     "answer": "Tryptase",
+     "tier": "low",
+     "aliases": [
+      "serum tryptase"
+     ]
+    },
+    {
+     "answer": "DHEAS",
+     "tier": "low"
+    },
+    {
+     "answer": "Cortisol",
+     "tier": "low"
+    },
+    {
+     "answer": "PTHrP",
+     "tier": "low",
+     "aliases": [
+      "parathyroid hormone-related protein"
+     ]
+    },
+    {
+     "answer": "Cologuard",
+     "tier": "low",
+     "aliases": [
+      "stool DNA test"
+     ]
+    },
+    {
+     "answer": "Testosterone",
+     "tier": "low"
     }
    ]
   },

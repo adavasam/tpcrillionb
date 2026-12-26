@@ -52,7 +52,9 @@
       "PKLR",
       "PKL",
       "pyruvate kinase M2",
-      "pyruvate kinase M1"
+      "pyruvate kinase M1",
+      "muscle pyruvate kinase",
+      "liver pyruvate kinase"
      ]
     },
     {
@@ -93,7 +95,8 @@
       "ENO3",
       "neuron-specific enolase",
       "NSE",
-      "enolase 1"
+      "enolase 1",
+      "alpha-enolase"
      ]
     },
     {
@@ -105,7 +108,8 @@
       "hexokinase IV",
       "hexokinase 4",
       "hexokinase D",
-      "HK4"
+      "HK4",
+      "glucokinase GCK"
      ]
     },
     {
@@ -143,7 +147,8 @@
       "PHI",
       "phosphoglucoisomerase",
       "hexose phosphate isomerase",
-      "glucose phosphate isomerase"
+      "glucose phosphate isomerase",
+      "phosphoglucose isomerase PGI"
      ]
     },
     {
@@ -154,7 +159,8 @@
       "PGAM1",
       "PGAM2",
       "phosphoglyceromutase",
-      "PGM"
+      "PGM",
+      "phosphoglycerate mutase 1"
      ]
     },
     {
@@ -502,7 +508,8 @@
       "alcohol",
       "ethyl alcohol",
       "EtOH",
-      "booze"
+      "booze",
+      "bioethanol"
      ]
     },
     {
@@ -519,7 +526,8 @@
      "answer": "Carbon dioxide",
      "tier": "high",
      "aliases": [
-      "CO2"
+      "CO2",
+      "CO2 gas"
      ]
     },
     {
@@ -779,6 +787,37 @@
       "biogas",
       "marsh gas",
       "swamp gas"
+     ]
+    },
+    {
+     "answer": "Esters",
+     "tier": "low",
+     "aliases": [
+      "ester",
+      "fruity esters"
+     ]
+    },
+    {
+     "answer": "Isoamyl acetate",
+     "tier": "low",
+     "aliases": [
+      "banana ester",
+      "isopentyl acetate"
+     ]
+    },
+    {
+     "answer": "Heat",
+     "tier": "low",
+     "aliases": [
+      "thermal energy"
+     ]
+    },
+    {
+     "answer": "Organic acids",
+     "tier": "low",
+     "aliases": [
+      "organic acid",
+      "acids"
      ]
     }
    ],
@@ -1265,7 +1304,8 @@
       "sugar",
       "glucose level",
       "blood glucose level",
-      "fasting glucose"
+      "fasting glucose",
+      "glucose fasting"
      ]
     },
     {
@@ -1273,7 +1313,8 @@
      "tier": "high",
      "aliases": [
       "Na",
-      "Na+"
+      "Na+",
+      "sodium level"
      ]
     },
     {
@@ -1281,7 +1322,8 @@
      "tier": "high",
      "aliases": [
       "K",
-      "K+"
+      "K+",
+      "potassium level"
      ]
     },
     {
@@ -1290,7 +1332,8 @@
      "aliases": [
       "Ca",
       "Ca2+",
-      "Ca++"
+      "Ca++",
+      "calcium level"
      ]
     },
     {
@@ -1316,7 +1359,8 @@
      "aliases": [
       "BUN",
       "urea nitrogen",
-      "urea"
+      "urea",
+      "blood urea"
      ]
     },
     {
@@ -1420,6 +1464,23 @@
       "BUN to creatinine ratio",
       "BUN creatinine ratio"
      ]
+    },
+    {
+     "answer": "Electrolytes",
+     "tier": "low",
+     "aliases": [
+      "electrolyte"
+     ]
+    },
+    {
+     "answer": "Liver enzymes",
+     "tier": "low",
+     "aliases": [
+      "liver function",
+      "liver function tests",
+      "LFTs",
+      "transaminases"
+     ]
     }
    ],
    "reject": [
@@ -1494,7 +1555,10 @@
       "brown adipose tissue",
       "BAT",
       "body fat stores",
-      "oils"
+      "oils",
+      "stored fat",
+      "belly fat",
+      "blubber"
      ]
     },
     {
@@ -1520,7 +1584,8 @@
      "aliases": [
       "ketones",
       "ketone",
-      "ketone body"
+      "ketone body",
+      "exogenous ketones"
      ]
     },
     {
@@ -2122,7 +2187,9 @@
       "Novolog",
       "Levemir",
       "Tresiba",
-      "insulin detemir"
+      "insulin detemir",
+      "NPH insulin",
+      "NPH"
      ]
     },
     {
@@ -2145,7 +2212,8 @@
       "adrenaline",
       "adrenalin",
       "catecholamine",
-      "catecholamines"
+      "catecholamines",
+      "epi"
      ]
     },
     {
@@ -2837,7 +2905,8 @@
       "sodium cyanide",
       "NaCN",
       "prussic acid",
-      "cyanide poisoning"
+      "cyanide poisoning",
+      "cyanide gas"
      ]
     },
     {
@@ -2872,7 +2941,8 @@
      "aliases": [
       "sodium azide",
       "NaN3",
-      "hydrazoic acid"
+      "hydrazoic acid",
+      "azide ion"
      ]
     },
     {
@@ -3262,7 +3332,8 @@
      "answer": "Bongkrekic acid",
      "tier": "low",
      "aliases": [
-      "bongkrekate"
+      "bongkrekate",
+      "bongkrekic"
      ]
     },
     {
@@ -3299,7 +3370,8 @@
      "aliases": [
       "fluorocitrate",
       "compound 1080",
-      "sodium fluoroacetate"
+      "sodium fluoroacetate",
+      "1080"
      ]
     },
     {
@@ -3309,6 +3381,15 @@
     {
      "answer": "BAM15",
      "tier": "low"
+    },
+    {
+     "answer": "Salicylate",
+     "tier": "low",
+     "aliases": [
+      "aspirin overdose",
+      "salicylic acid",
+      "salicylates"
+     ]
     }
    ],
    "reject": [
@@ -5034,7 +5115,8 @@
       "D-lactate",
       "2-hydroxypropanoate",
       "2-hydroxypropionate",
-      "2-hydroxypropanoic acid"
+      "2-hydroxypropanoic acid",
+      "lactate anion"
      ]
     },
     {
@@ -5042,7 +5124,8 @@
      "tier": "high",
      "aliases": [
       "glycerin",
-      "glycerine"
+      "glycerine",
+      "triglyceride backbone"
      ]
     },
     {
@@ -5162,7 +5245,9 @@
       "2,3-BPGA",
       "2,3-DPG",
       "2,3-diphosphoglycerate",
-      "2,3-bisphosphoglyceric acid"
+      "2,3-bisphosphoglyceric acid",
+      "BPG",
+      "bisphosphoglycerate"
      ]
     },
     {

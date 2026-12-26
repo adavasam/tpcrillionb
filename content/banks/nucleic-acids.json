@@ -181,6 +181,59 @@
     {
      "answer": "guaca",
      "tier": "low"
+    },
+    {
+     "answer": "Guga",
+     "tier": "low",
+     "aliases": [
+      "guga"
+     ]
+    },
+    {
+     "answer": "Tuatua",
+     "tier": "low",
+     "aliases": [
+      "tuatua",
+      "tuatuas"
+     ]
+    },
+    {
+     "answer": "Atua",
+     "tier": "low",
+     "aliases": [
+      "atua",
+      "atuas"
+     ]
+    },
+    {
+     "answer": "Aua",
+     "tier": "low",
+     "aliases": [
+      "aua",
+      "auas"
+     ]
+    },
+    {
+     "answer": "Caa",
+     "tier": "low",
+     "aliases": [
+      "caa"
+     ]
+    },
+    {
+     "answer": "Gaut",
+     "tier": "low",
+     "aliases": [
+      "gaut",
+      "gauts"
+     ]
+    },
+    {
+     "answer": "Cacatua",
+     "tier": "low",
+     "aliases": [
+      "cacatua"
+     ]
     }
    ],
    "reject": []
@@ -199,7 +252,10 @@
      "answer": "Carbon",
      "tier": "well",
      "aliases": [
-      "C"
+      "C",
+      "carbon-14",
+      "C14",
+      "radiocarbon"
      ]
     },
     {
@@ -207,7 +263,8 @@
      "tier": "well",
      "aliases": [
       "Au",
-      "Aurum"
+      "Aurum",
+      "Au gold"
      ]
     },
     {
@@ -223,14 +280,19 @@
      "tier": "high",
      "aliases": [
       "Cu",
-      "Cuprum"
+      "Cuprum",
+      "coper"
      ]
     },
     {
      "answer": "Uranium",
      "tier": "high",
      "aliases": [
-      "U"
+      "U",
+      "Uranium 235",
+      "U235",
+      "uranium-238",
+      "U238"
      ]
     },
     {
@@ -244,35 +306,40 @@
      "answer": "Gallium",
      "tier": "mid",
      "aliases": [
-      "Ga"
+      "Ga",
+      "galium"
      ]
     },
     {
      "answer": "Tantalum",
      "tier": "low",
      "aliases": [
-      "Ta"
+      "Ta",
+      "tantulum"
      ]
     },
     {
      "answer": "Technetium",
      "tier": "off",
      "aliases": [
-      "Tc"
+      "Tc",
+      "technicium"
      ]
     },
     {
      "answer": "Actinium",
      "tier": "low",
      "aliases": [
-      "Ac"
+      "Ac",
+      "actinum"
      ]
     },
     {
      "answer": "Astatine",
      "tier": "low",
      "aliases": [
-      "At"
+      "At",
+      "astatin"
      ]
     }
    ],
@@ -368,7 +435,9 @@
      "tier": "high",
      "aliases": [
       "phosphate group",
-      "phosphates"
+      "phosphates",
+      "Phosphorus",
+      "phosphorus atom"
      ]
     },
     {
@@ -379,7 +448,10 @@
       "2'-deoxyribose",
       "sugar",
       "pentose",
-      "pentose sugar"
+      "pentose sugar",
+      "Furanose ring",
+      "furanose",
+      "sugar ring"
      ]
     },
     {
@@ -404,7 +476,11 @@
      "aliases": [
       "phosphodiester",
       "phosphodiester linkage",
-      "phosphodiester bonds"
+      "phosphodiester bonds",
+      "Phosphoester bond",
+      "ester bond",
+      "ester linkage",
+      "phosphate ester bond"
      ]
     },
     {
@@ -425,7 +501,10 @@
       "pi-pi stacking",
       "stacking interactions",
       "base-stacking",
-      "π-stacking"
+      "π-stacking",
+      "Base pair step",
+      "dinucleotide step",
+      "base step"
      ]
     },
     {
@@ -450,7 +529,11 @@
       "strands",
       "two strands",
       "Complementary strands",
-      "Two strands"
+      "Two strands",
+      "Template strand",
+      "coding strand",
+      "sense strand",
+      "antisense strand"
      ]
     },
     {
@@ -484,7 +567,9 @@
       "right handedness",
       "handedness",
       "right-handed helix",
-      "right handed"
+      "right handed",
+      "Chirality",
+      "helical chirality"
      ]
     },
     {
@@ -707,7 +792,11 @@
      "aliases": [
       "double helical",
       "two-stranded helix",
-      "Helix"
+      "Helix",
+      "Ladder",
+      "twisted ladder",
+      "spiral",
+      "spiral staircase"
      ]
     },
     {
@@ -777,6 +866,109 @@
      "aliases": [
       "OH group",
       "Hydroxyl"
+     ]
+    },
+    {
+     "answer": "Hoogsteen base pair",
+     "tier": "low",
+     "aliases": [
+      "Hoogsteen pair",
+      "Hoogsteen base pairing",
+      "Hoogsteen"
+     ]
+    },
+    {
+     "answer": "Counterions",
+     "tier": "low",
+     "aliases": [
+      "counterion",
+      "magnesium ions",
+      "sodium ions",
+      "ions",
+      "cations",
+      "ion atmosphere"
+     ]
+    },
+    {
+     "answer": "Methyl group",
+     "tier": "low",
+     "aliases": [
+      "thymine methyl",
+      "5-methylcytosine",
+      "5mC",
+      "methylation"
+     ]
+    },
+    {
+     "answer": "Mismatch",
+     "tier": "low",
+     "aliases": [
+      "mismatched base pair",
+      "base mismatch",
+      "wobble pair"
+     ]
+    },
+    {
+     "answer": "Nick",
+     "tier": "low",
+     "aliases": [
+      "nicks",
+      "single-strand break"
+     ]
+    },
+    {
+     "answer": "Overhang",
+     "tier": "low",
+     "aliases": [
+      "sticky end",
+      "sticky ends",
+      "overhangs"
+     ]
+    },
+    {
+     "answer": "Bulge",
+     "tier": "low",
+     "aliases": [
+      "DNA bulge"
+     ]
+    },
+    {
+     "answer": "Bubble",
+     "tier": "low",
+     "aliases": [
+      "DNA bubble",
+      "transcription bubble"
+     ]
+    },
+    {
+     "answer": "Kink",
+     "tier": "low",
+     "aliases": [
+      "kinks",
+      "bend"
+     ]
+    },
+    {
+     "answer": "Supercoil",
+     "tier": "low",
+     "aliases": [
+      "supercoiling",
+      "superhelix"
+     ]
+    },
+    {
+     "answer": "Linking number",
+     "tier": "low",
+     "aliases": [
+      "writhe"
+     ]
+    },
+    {
+     "answer": "A-tract",
+     "tier": "low",
+     "aliases": [
+      "A tract",
+      "A-tracts"
      ]
     }
    ],
@@ -940,7 +1132,8 @@
       "A form DNA",
       "ancient DNA",
       "A",
-      "a"
+      "a",
+      "ancient"
      ]
     },
     {
@@ -1043,7 +1236,9 @@
       "nuDNA",
       "n",
       "nuclear",
-      "nu"
+      "nu",
+      "nucDNA",
+      "nuc"
      ]
     },
     {
@@ -1116,7 +1311,10 @@
       "cell-free fetal DNA",
       "fetal DNA",
       "cell free foetal DNA",
-      "cff"
+      "cff",
+      "ffDNA",
+      "ff",
+      "free fetal DNA"
      ]
     },
     {
@@ -1366,6 +1564,126 @@
      "tier": "low",
      "aliases": [
       "Coding DNA"
+     ]
+    },
+    {
+     "answer": "Micro DNA",
+     "tier": "low",
+     "aliases": [
+      "micro DNA",
+      "micro"
+     ]
+    },
+    {
+     "answer": "CpG-DNA",
+     "tier": "low",
+     "aliases": [
+      "CpG"
+     ]
+    },
+    {
+     "answer": "Linker DNA",
+     "tier": "low",
+     "aliases": [
+      "linker"
+     ]
+    },
+    {
+     "answer": "Spacer DNA",
+     "tier": "low",
+     "aliases": [
+      "spacer"
+     ]
+    },
+    {
+     "answer": "Naked DNA",
+     "tier": "low",
+     "aliases": [
+      "naked"
+     ]
+    },
+    {
+     "answer": "Synthetic DNA",
+     "tier": "low",
+     "aliases": [
+      "synthetic",
+      "syn"
+     ]
+    },
+    {
+     "answer": "λDNA",
+     "tier": "low",
+     "aliases": [
+      "λ"
+     ]
+    },
+    {
+     "answer": "Phage DNA",
+     "tier": "low",
+     "aliases": [
+      "phage",
+      "M13 DNA",
+      "M13"
+     ]
+    },
+    {
+     "answer": "BAC DNA",
+     "tier": "low",
+     "aliases": [
+      "BAC",
+      "bacterial artificial chromosome DNA"
+     ]
+    },
+    {
+     "answer": "RF DNA",
+     "tier": "low",
+     "aliases": [
+      "RF",
+      "replicative form DNA"
+     ]
+    },
+    {
+     "answer": "PS-DNA",
+     "tier": "low",
+     "aliases": [
+      "PS",
+      "phosphorothioate DNA"
+     ]
+    },
+    {
+     "answer": "exo-DNA",
+     "tier": "low",
+     "aliases": [
+      "exo",
+      "exosomal DNA"
+     ]
+    },
+    {
+     "answer": "Oligo-DNA",
+     "tier": "low",
+     "aliases": [
+      "oligo-DNA",
+      "oligo"
+     ]
+    },
+    {
+     "answer": "hmDNA",
+     "tier": "low",
+     "aliases": [
+      "hm",
+      "5hmC DNA",
+      "hydroxymethylated DNA"
+     ]
+    },
+    {
+     "answer": "Target strand DNA",
+     "tier": "low",
+     "aliases": [
+      "tsDNA",
+      "ts",
+      "ntDNA",
+      "nt",
+      "non-target strand DNA"
      ]
     }
    ],
@@ -2299,7 +2617,17 @@
       "hot",
       "Melting",
       "Thermal denaturation",
-      "Thermal melting"
+      "Thermal melting",
+      "Boil",
+      "autoclave",
+      "Bunsen burner",
+      "fire",
+      "microwave",
+      "thermocycler",
+      "PCR",
+      "PCR machine",
+      "denaturation",
+      "heat denaturation"
      ]
     },
     {
@@ -2325,7 +2653,10 @@
       "MCM2-7",
       "CMG",
       "gp4",
-      "T7 gp4"
+      "T7 gp4",
+      "T7 helicase",
+      "Cas3",
+      "AddAB"
      ]
     },
     {
@@ -2344,7 +2675,10 @@
       "alkaline pH",
       "alkaline conditions",
       "basic conditions",
-      "basic pH"
+      "basic pH",
+      "Extreme pH",
+      "pH",
+      "pH change"
      ]
     },
     {
@@ -2369,7 +2703,10 @@
       "removing salt",
       "low salt concentration",
       "no salt",
-      "low magnesium"
+      "low magnesium",
+      "distilled water",
+      "dH2O",
+      "milliQ water"
      ]
     },
     {
@@ -2457,7 +2794,12 @@
       "AFM",
       "Applied force",
       "Pull",
-      "Pulling"
+      "Pulling",
+      "Unzipping force",
+      "unzipping",
+      "force spectroscopy",
+      "shear force",
+      "shear"
      ]
     },
     {
@@ -2635,7 +2977,9 @@
      "aliases": [
       "HCV NS3",
       "NS3 helicase",
-      "NS3"
+      "NS3",
+      "Hepatitis C NS3",
+      "hepatitis C NS3 helicase"
      ]
     },
     {
@@ -2648,7 +2992,67 @@
       "optical trap",
       "optical traps",
       "optical trapping",
-      "laser trap"
+      "laser trap",
+      "Laser",
+      "lasers"
+     ]
+    },
+    {
+     "answer": "Nanopore",
+     "tier": "low",
+     "aliases": [
+      "nanopores",
+      "nanopore sequencing",
+      "nanopore unzipping"
+     ]
+    },
+    {
+     "answer": "Electric field",
+     "tier": "low",
+     "aliases": [
+      "electricity",
+      "voltage",
+      "electrochemical melting"
+     ]
+    },
+    {
+     "answer": "Toehold-mediated strand displacement",
+     "tier": "low",
+     "aliases": [
+      "toehold",
+      "invading strand",
+      "competing strand"
+     ]
+    },
+    {
+     "answer": "Locked nucleic acid",
+     "tier": "low",
+     "aliases": [
+      "LNA",
+      "LNA invasion"
+     ]
+    },
+    {
+     "answer": "Betaine",
+     "tier": "low",
+     "aliases": [
+      "trimethylglycine"
+     ]
+    },
+    {
+     "answer": "Chemical denaturant",
+     "tier": "low",
+     "aliases": [
+      "denaturant",
+      "denaturants",
+      "chemical denaturation"
+     ]
+    },
+    {
+     "answer": "DNA replication",
+     "tier": "low",
+     "aliases": [
+      "replication"
      ]
     }
    ],
@@ -3136,7 +3540,8 @@
       "left-handed DNA",
       "Z",
       "Left-handed",
-      "Left handed"
+      "Left handed",
+      "zig zag"
      ]
     },
     {
@@ -3151,7 +3556,12 @@
       "G quartet",
       "G-quartet",
       "G4 DNA",
-      "Quadruplex DNA"
+      "Quadruplex DNA",
+      "Guanine quartet",
+      "quadruple helix",
+      "four-stranded",
+      "four stranded DNA",
+      "quartet"
      ]
     },
     {
@@ -3172,7 +3582,10 @@
       "stem-loop",
       "DNA hairpin",
       "stem loop",
-      "hairpin loop"
+      "hairpin loop",
+      "Loop",
+      "looped",
+      "DNA loop"
      ]
     },
     {
@@ -3181,7 +3594,9 @@
      "aliases": [
       "four-way junction",
       "4-way junction",
-      "Holliday structure"
+      "Holliday structure",
+      "X shape",
+      "X-shaped"
      ]
     },
     {
@@ -3245,7 +3660,9 @@
       "single-stranded DNA",
       "ssDNA",
       "random coil",
-      "single stranded"
+      "single stranded",
+      "Coil",
+      "coiled"
      ]
     },
     {
@@ -3264,7 +3681,9 @@
       "minicircle",
       "Plasmid",
       "Circular",
-      "Circular DNA"
+      "Circular DNA",
+      "t circle",
+      "ring"
      ]
     },
     {
@@ -3355,7 +3774,10 @@
      "aliases": [
       "catenated DNA",
       "interlocked rings",
-      "linked circles"
+      "linked circles",
+      "Kinetoplast network",
+      "Borromean rings",
+      "kDNA network"
      ]
     },
     {
@@ -3375,7 +3797,8 @@
       "replication bubble",
       "internal loop",
       "melted DNA",
-      "replication eye"
+      "replication eye",
+      "melted bubble"
      ]
     },
     {
@@ -3410,7 +3833,29 @@
       "DNA cube",
       "DNA smiley face",
       "smiley face",
-      "origami DNA"
+      "origami DNA",
+      "Nanotube",
+      "DNA nanotube",
+      "cube",
+      "DNA brick",
+      "DNA bricks",
+      "DX tile",
+      "double crossover",
+      "polyhedron",
+      "helix bundle",
+      "nanostructure",
+      "box",
+      "sheet",
+      "lattice",
+      "tile",
+      "star tile",
+      "triangle",
+      "star",
+      "sphere",
+      "Mobius strip",
+      "DNA hydrogel",
+      "hydrogel",
+      "dendrimer"
      ]
     },
     {
@@ -3421,7 +3866,8 @@
       "A-tract",
       "bent",
       "kinked DNA",
-      "DNA bend"
+      "DNA bend",
+      "Kink"
      ]
     },
     {
@@ -3574,7 +4020,77 @@
       "Chromatin",
       "Wrapped around histones",
       "Beads on a string",
-      "Histone-wrapped DNA"
+      "Histone-wrapped DNA",
+      "Chromosome",
+      "metaphase chromosome",
+      "30 nm fiber",
+      "histone wrapped",
+      "chromatin fiber",
+      "rosette"
+     ]
+    },
+    {
+     "answer": "Sticky end",
+     "tier": "low",
+     "aliases": [
+      "sticky ends",
+      "overhang",
+      "overhangs"
+     ]
+    },
+    {
+     "answer": "Branched DNA",
+     "tier": "low",
+     "aliases": [
+      "branched",
+      "branch",
+      "dendritic DNA"
+     ]
+    },
+    {
+     "answer": "DNA condensate",
+     "tier": "low",
+     "aliases": [
+      "condensate",
+      "DNA aggregate",
+      "aggregate"
+     ]
+    },
+    {
+     "answer": "Liquid crystal",
+     "tier": "low",
+     "aliases": [
+      "liquid crystalline DNA"
+     ]
+    },
+    {
+     "answer": "Crystal",
+     "tier": "low",
+     "aliases": [
+      "DNA crystal"
+     ]
+    },
+    {
+     "answer": "Aptamer",
+     "tier": "low",
+     "aliases": [
+      "aptamers"
+     ]
+    },
+    {
+     "answer": "DNAzyme",
+     "tier": "low",
+     "aliases": [
+      "DNAzymes",
+      "deoxyribozyme"
+     ]
+    },
+    {
+     "answer": "Concatemer",
+     "tier": "low",
+     "aliases": [
+      "concatemers",
+      "concatamer"
      ]
     }
    ],

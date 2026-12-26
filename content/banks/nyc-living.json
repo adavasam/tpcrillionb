@@ -32,7 +32,8 @@
       "train 6",
       "lex local",
       "express 6",
-      "number 6 train"
+      "number 6 train",
+      "circle 6"
      ]
     },
     {
@@ -43,7 +44,9 @@
       "Q line",
       "broadway express q",
       "Q subway",
-      "line Q"
+      "line Q",
+      "Q second ave",
+      "second avenue q"
      ]
     },
     {
@@ -154,7 +157,9 @@
       "6th avenue local",
       "culver express",
       "line F",
-      "F local"
+      "F local",
+      "diamond F",
+      "F diamond"
      ]
     },
     {
@@ -245,7 +250,8 @@
       "crosstown",
       "line G",
       "lime green line",
-      "light green line"
+      "light green line",
+      "lime green"
      ]
     },
     {
@@ -298,7 +304,10 @@
       "lex line",
       "lexington",
       "lexington ave line",
-      "lex"
+      "lex",
+      "IRT Lexington",
+      "East Side IRT",
+      "east side line"
      ]
     },
     {
@@ -360,7 +369,9 @@
       "23",
       "7th ave express",
       "7th avenue",
-      "broadway seventh avenue"
+      "broadway seventh avenue",
+      "West Side line",
+      "West Side IRT"
      ]
     },
     {
@@ -525,7 +536,8 @@
      "answer": "Dyre Avenue Line",
      "tier": "low",
      "aliases": [
-      "dyre line"
+      "dyre line",
+      "Dyre Avenue"
      ]
     },
     {
@@ -584,6 +596,81 @@
       "gray line",
       "grey line",
       "shuttle S"
+     ]
+    },
+    {
+     "answer": "White Plains Road Line",
+     "tier": "low",
+     "aliases": [
+      "White Plains Road",
+      "white plains line"
+     ]
+    },
+    {
+     "answer": "Lenox Avenue Line",
+     "tier": "low",
+     "aliases": [
+      "Lenox line",
+      "Lenox Avenue"
+     ]
+    },
+    {
+     "answer": "New Lots Line",
+     "tier": "low",
+     "aliases": [
+      "New Lots"
+     ]
+    },
+    {
+     "answer": "Nostrand Avenue Line",
+     "tier": "low",
+     "aliases": [
+      "Nostrand line"
+     ]
+    },
+    {
+     "answer": "Eastern Parkway Line",
+     "tier": "low",
+     "aliases": [
+      "Eastern Parkway"
+     ]
+    },
+    {
+     "answer": "Archer Avenue Line",
+     "tier": "low",
+     "aliases": [
+      "Archer line"
+     ]
+    },
+    {
+     "answer": "63rd Street Line",
+     "tier": "low",
+     "aliases": [
+      "63rd street tunnel line"
+     ]
+    },
+    {
+     "answer": "IRT (old division)",
+     "tier": "low",
+     "aliases": [
+      "IRT",
+      "IRT line"
+     ]
+    },
+    {
+     "answer": "BMT (old division)",
+     "tier": "low",
+     "aliases": [
+      "BMT",
+      "BMT line"
+     ]
+    },
+    {
+     "answer": "IND (old division)",
+     "tier": "low",
+     "aliases": [
+      "IND",
+      "IND line"
      ]
     }
    ],
@@ -4794,7 +4881,9 @@
       "breakdowns",
       "train breakdowns",
       "broken trains",
-      "broken down trains"
+      "broken down trains",
+      "police investigation",
+      "NYPD investigation"
      ]
     },
     {
@@ -5872,7 +5961,10 @@
       "person soliciting",
       "person asking for food",
       "person asking for help",
-      "person asking for donations"
+      "person asking for donations",
+      "unwanted solicitation",
+      "solicitors",
+      "solicitation"
      ]
     },
     {
@@ -6134,7 +6226,8 @@
       "people in way",
       "people standing in front of doors",
       "clogging door",
-      "people near door"
+      "people near door",
+      "door blocking"
      ]
     },
     {
@@ -7492,7 +7585,11 @@
       "skipping train skipping stops",
       "skipping my stop",
       "skipping your stop",
-      "skipping stops"
+      "skipping stops",
+      "express going local",
+      "unexpected express",
+      "express to local",
+      "skipped stop"
      ]
     },
     {
@@ -8439,7 +8536,8 @@
       "conductor conductor",
       "conductor conductors",
       "conductor intercom",
-      "conductor speaker announcements"
+      "conductor speaker announcements",
+      "MTA announcements"
      ]
     },
     {
@@ -9676,7 +9774,8 @@
       "too many holding doors",
       "holding door",
       "someone holding door",
-      "holding door open"
+      "holding door open",
+      "door holding"
      ]
     },
     {
@@ -9799,7 +9898,9 @@
       "trains not moving",
       "trains on the train",
       "stopping in tunnel",
-      "waiting in tunnel"
+      "waiting in tunnel",
+      "we are being held momentarily",
+      "being held momentarily"
      ]
     },
     {
@@ -10145,7 +10246,9 @@
       "not wearing masks",
       "germy people",
       "sniffling",
-      "people not wearing masks"
+      "people not wearing masks",
+      "not covering mouth",
+      "not covering your mouth"
      ]
     },
     {
@@ -10286,7 +10389,9 @@
       "large dogs",
       "barking dog",
       "smelly dog",
-      "smelly dogs"
+      "smelly dogs",
+      "dogs in bags",
+      "dog in a bag"
      ]
     },
     {
@@ -10555,7 +10660,8 @@
       "medical emergencies",
       "too many medical emergency",
       "too many sick passenger",
-      "too many sick passengers"
+      "too many sick passengers",
+      "we have a sick passenger"
      ]
     },
     {
@@ -11369,6 +11475,40 @@
       "too many someone's elbow",
       "getting elbow"
      ]
+    },
+    {
+     "answer": "Wrong countdown clocks",
+     "tier": "low",
+     "aliases": [
+      "countdown clock lying",
+      "ghost train",
+      "countdown clock",
+      "ghost trains"
+     ]
+    },
+    {
+     "answer": "Stuck doors",
+     "tier": "low",
+     "aliases": [
+      "broken doors",
+      "doors not opening"
+     ]
+    },
+    {
+     "answer": "AirDrop spam",
+     "tier": "low",
+     "aliases": [
+      "unwanted AirDrops"
+     ]
+    },
+    {
+     "answer": "Short trains",
+     "tier": "low",
+     "aliases": [
+      "G train short",
+      "short train",
+      "train too short"
+     ]
     }
    ]
   },
@@ -11620,7 +11760,13 @@
       "jump over turnstile",
       "not paying for bus",
       "pay for ride",
-      "paying for ride"
+      "paying for ride",
+      "hopping",
+      "sharing a swipe",
+      "selling swipes",
+      "swipe selling",
+      "OMNY cheating",
+      "child over 44 inches not paying"
      ]
     },
     {
@@ -11709,7 +11855,11 @@
       "smoke on platform",
       "smoking in station",
       "smoking on subway",
-      "smoking crack on train"
+      "smoking crack on train",
+      "carrying open flame",
+      "open flames",
+      "open flame",
+      "lit match"
      ]
     },
     {
@@ -11875,7 +12025,12 @@
       "using earphones",
       "don't use earphones",
       "no using earphones",
-      "not using earphones"
+      "not using earphones",
+      "no headphones",
+      "radio",
+      "amplifiers",
+      "amplifier",
+      "no amplifiers"
      ]
     },
     {
@@ -13235,7 +13390,9 @@
       "don't sell on the train",
       "no selling on the train",
       "not selling on the train",
-      "selling things on train"
+      "selling things on train",
+      "soliciting",
+      "solicitation"
      ]
     },
     {
@@ -13506,7 +13663,8 @@
       "not living in the station",
       "sleeping on train",
       "sleeping on subway",
-      "living on train"
+      "living on train",
+      "sleeping across seats"
      ]
     },
     {
@@ -13854,7 +14012,10 @@
       "opening gate for others",
       "going through gate",
       "entering through emergency exit",
-      "enter through exit"
+      "enter through exit",
+      "using emergency exit gate",
+      "holding the emergency gate open",
+      "going through the exit door"
      ]
     },
     {
@@ -14156,7 +14317,8 @@
       "no performing on the subway",
       "not performing on the subway",
       "dancing on train",
-      "performing on train"
+      "performing on train",
+      "busking"
      ]
     },
     {
@@ -14252,7 +14414,9 @@
       "riding on roof",
       "climbing on train",
       "standing on top of train",
-      "hanging outside train"
+      "hanging outside train",
+      "hitchhiking on the train",
+      "hitching a ride on the train"
      ]
     },
     {
@@ -14396,7 +14560,10 @@
       "no bikes on bus",
       "riding bicycle",
       "bringing scooter",
-      "bikes in subway"
+      "bikes in subway",
+      "moped",
+      "mopeds",
+      "hoverboard"
      ]
     },
     {
@@ -14799,7 +14966,9 @@
       "no recording",
       "not recording",
       "filming with tripod",
-      "using tripod"
+      "using tripod",
+      "unauthorized photography",
+      "unauthorized filming"
      ]
     },
     {
@@ -15003,7 +15172,8 @@
       "don't bring oversized items",
       "no bringing oversized items",
       "not bringing oversized items",
-      "moving furniture on train"
+      "moving furniture on train",
+      "carrying large items"
      ]
     },
     {
@@ -15061,7 +15231,9 @@
       "not bringing strollers on the bus",
       "folding stroller",
       "strollers on bus",
-      "open strollers on bus"
+      "open strollers on bus",
+      "strollers unfolded on bus",
+      "unfolded stroller"
      ]
     },
     {
@@ -15457,7 +15629,9 @@
       "standing on wrong side of escalator",
       "blocking escalator",
       "walk on left",
-      "standing in way"
+      "standing in way",
+      "standing by the doors",
+      "standing by the door"
      ]
     },
     {
@@ -16080,7 +16254,10 @@
       "dog without bag",
       "keep dog in bag",
       "bringing dog",
-      "pets on train"
+      "pets on train",
+      "unmuzzled pets",
+      "pets not in a carrier",
+      "unmuzzled dog"
      ]
     },
     {
@@ -16192,6 +16369,15 @@
       "climbing on poles",
       "hanging from poles"
      ]
+    },
+    {
+     "answer": "Panhandling",
+     "tier": "mid",
+     "aliases": [
+      "begging",
+      "panhandlers",
+      "asking for money"
+     ]
     }
    ]
   },
@@ -16279,7 +16465,11 @@
       "wailing siren",
       "wailing sirens",
       "sirens blaring",
-      "sirens at night"
+      "sirens at night",
+      "fire truck horn",
+      "police whoop",
+      "sireen",
+      "whoop whoop"
      ]
     },
     {
@@ -16444,7 +16634,8 @@
       "subway under the street",
       "subway arriving",
       "subway whistle",
-      "rumble of subway"
+      "rumble of subway",
+      "Metro-North horn"
      ]
     },
     {
@@ -16528,7 +16719,9 @@
       "power banging",
       "power workers",
       "power machines",
-      "power on the street"
+      "power on the street",
+      "scaffolding",
+      "scaffolding going up"
      ]
     },
     {
@@ -16842,7 +17035,9 @@
       "loud tweeting",
       "tweeting noise",
       "tweeting sound",
-      "tweets"
+      "tweets",
+      "parrots",
+      "monk parakeets"
      ]
     },
     {
@@ -16902,7 +17097,9 @@
       "train announcement sound",
       "stand clear of closing doors",
       "stand clear of closing doors please",
-      "there is train"
+      "there is train",
+      "this is a brooklyn bound train",
+      "this is a manhattan bound train"
      ]
     },
     {
@@ -16959,7 +17156,11 @@
       "trumpets",
       "violin noise",
       "violin sound",
-      "violins"
+      "violins",
+      "steel drums",
+      "erhu",
+      "opera singer",
+      "steel pan"
      ]
     },
     {
@@ -17033,7 +17234,8 @@
       "news helicopter noise",
       "news helicopter sound",
       "police helicopter noise",
-      "police helicopter sound"
+      "police helicopter sound",
+      "Coast Guard helicopter"
      ]
     },
     {
@@ -17075,7 +17277,10 @@
       "loud bus stopping",
       "loud buses",
       "loud city bus",
-      "loud hissing bus"
+      "loud hissing bus",
+      "air brakes",
+      "bus announcement",
+      "bus announcements"
      ]
     },
     {
@@ -17127,7 +17332,8 @@
       "subway screech sound",
       "subway screeches",
       "train screeching noise",
-      "train screeching sound"
+      "train screeching sound",
+      "squeaky brakes"
      ]
     },
     {
@@ -17260,7 +17466,8 @@
       "stomping noise",
       "stomping sound",
       "upstairs neighbors noise",
-      "upstairs neighbors sound"
+      "upstairs neighbors sound",
+      "upstairs neighbor footsteps"
      ]
     },
     {
@@ -17308,7 +17515,10 @@
       "radiators noise",
       "radiators sound",
       "steam heat noise",
-      "steam heat sound"
+      "steam heat sound",
+      "radiator hiss",
+      "knocking radiator",
+      "radiator knocking"
      ]
     },
     {
@@ -17412,7 +17622,9 @@
       "hey noise",
       "hey sound",
       "heys",
-      "loud hey"
+      "loud hey",
+      "im walkin here",
+      "walkin here"
      ]
     },
     {
@@ -17464,7 +17676,10 @@
       "street vendors selling water",
       "street vendors selling stuff",
       "people selling water",
-      "people selling stuff"
+      "people selling stuff",
+      "halal cart guy",
+      "how you doing my friend",
+      "mixtape guy"
      ]
     },
     {
@@ -17683,7 +17898,9 @@
       "loud fireworks",
       "loud m80s",
       "m80s noise",
-      "m80s sound"
+      "m80s sound",
+      "July 4th",
+      "fourth of july"
      ]
     },
     {
@@ -18300,7 +18517,9 @@
       "turnstile noise",
       "turnstile sound",
       "turnstiles noise",
-      "turnstiles sound"
+      "turnstiles sound",
+      "MetroCard error beep",
+      "please swipe again beep"
      ]
     },
     {
@@ -18339,7 +18558,9 @@
       "loud elevator",
       "loud elevator beep",
       "loud elevator ding",
-      "loud elevators"
+      "loud elevators",
+      "ping of elevator",
+      "elevator ping"
      ]
     },
     {
@@ -18422,7 +18643,8 @@
       "meow sound",
       "meows",
       "stray cats noise",
-      "stray cats sound"
+      "stray cats sound",
+      "bodega cat meow"
      ]
     },
     {
@@ -18574,7 +18796,9 @@
       "loud glass breaking",
       "loud recycling",
       "recycling noise",
-      "recycling sound"
+      "recycling sound",
+      "recycling glass crash",
+      "clinking bottles"
      ]
     },
     {
@@ -18624,7 +18848,10 @@
       "metal plates noise",
       "metal plates sound",
       "steel plates noise",
-      "steel plates sound"
+      "steel plates sound",
+      "manhole cover clank",
+      "truck hitting plate",
+      "truck hitting a metal plate"
      ]
     },
     {
@@ -18780,7 +19007,8 @@
       "loud shoes",
       "shoe",
       "shoes noise",
-      "shoes sound"
+      "shoes sound",
+      "heels on sidewalk"
      ]
     },
     {
@@ -19047,7 +19275,8 @@
       "skateboarding noise",
       "skateboarding sound",
       "skateboards noise",
-      "skateboards sound"
+      "skateboards sound",
+      "skateboard wheels"
      ]
     },
     {
@@ -19073,7 +19302,10 @@
       "fans noise",
       "fans sound",
       "loud fan",
-      "loud fans"
+      "loud fans",
+      "vents",
+      "exhaust vents",
+      "vent noise"
      ]
     },
     {
@@ -19472,7 +19704,10 @@
       "metal clanging noise",
       "metal clanging sound",
       "metal sound",
-      "metals"
+      "metals",
+      "garbage can lids",
+      "dumpster",
+      "dumpster lid"
      ]
     },
     {
@@ -19602,7 +19837,9 @@
       "water dripping noise",
       "water dripping sound",
       "water noise",
-      "water sound"
+      "water sound",
+      "AC units dripping",
+      "AC dripping"
      ]
     },
     {
@@ -19631,6 +19868,14 @@
       "wave",
       "waves noise",
       "waves sound"
+     ]
+    },
+    {
+     "answer": "Steam hissing",
+     "tier": "low",
+     "aliases": [
+      "steam pipe",
+      "hissing steam"
      ]
     }
    ]
@@ -19876,7 +20121,8 @@
       "smell of halal food",
       "smell of halal guys",
       "smell of street food",
-      "street food smell"
+      "street food smell",
+      "chicken and rice"
      ]
     },
     {
@@ -19926,7 +20172,8 @@
       "subway station smell",
       "subway tunnel smell",
       "the trains",
-      "train smell"
+      "train smell",
+      "hot subway air"
      ]
     },
     {
@@ -20263,7 +20510,8 @@
       "smell of bread",
       "smell of croissants",
       "smell of fresh bread",
-      "smell of pastries"
+      "smell of pastries",
+      "cheesecake"
      ]
     },
     {
@@ -20356,7 +20604,8 @@
       "wet concrete smell",
       "wet pavement smell",
       "wet sidewalk smell",
-      "after rain"
+      "after rain",
+      "ozone"
      ]
     },
     {
@@ -20445,7 +20694,10 @@
       "smell of palo santo",
       "smell of sage",
       "smell of street incense",
-      "street incense smell"
+      "street incense smell",
+      "body oils",
+      "street vendor oils",
+      "oil vendors"
      ]
     },
     {
@@ -20513,7 +20765,9 @@
       "smell of perfume",
       "smell of perfumes",
       "smell of santal",
-      "smell of santal 33"
+      "smell of santal 33",
+      "Lush store",
+      "Lush"
      ]
     },
     {
@@ -20578,7 +20832,8 @@
       "smell of tulips",
       "spring flowers smell",
       "tulip",
-      "tulips smell"
+      "tulips smell",
+      "flowers at bodega"
      ]
     },
     {
@@ -20643,7 +20898,9 @@
       "smell of noodles",
       "smell of peking duck",
       "smell of ramen",
-      "smell of roast duck"
+      "smell of roast duck",
+      "roast pork",
+      "pork buns"
      ]
     },
     {
@@ -20953,7 +21210,9 @@
       "smell of pine needles",
       "smell of pine tree",
       "smell of pine trees",
-      "christmas trees on sidewalk"
+      "christmas trees on sidewalk",
+      "sidewalk tree stands",
+      "tree stand"
      ]
     },
     {
@@ -21097,7 +21356,8 @@
       "smell of mildew",
       "smell of mold",
       "smell of moldy",
-      "smell of moldy basement"
+      "smell of moldy basement",
+      "damp basement"
      ]
     },
     {
@@ -21151,7 +21411,8 @@
       "smell of rubber",
       "smell of tires",
       "tire",
-      "tires smell"
+      "tires smell",
+      "burning brakes"
      ]
     },
     {
@@ -21361,7 +21622,8 @@
       "smell of soapy sidewalk",
       "soap smell",
       "soapy sidewalk smell",
-      "bleach on sidewalk"
+      "bleach on sidewalk",
+      "cleaning solution"
      ]
     },
     {
@@ -21486,7 +21748,8 @@
       "subway bread smell",
       "subway restaurant smell",
       "subway sandwich smell",
-      "subway sandwiches smell"
+      "subway sandwiches smell",
+      "Subway sandwich bread"
      ]
     },
     {
@@ -21691,7 +21954,8 @@
       "smell of wildfires",
       "wildfire smell",
       "wildfire smoke smell",
-      "wildfires smell"
+      "wildfires smell",
+      "smoke from wildfires"
      ]
     },
     {
@@ -21857,7 +22121,8 @@
       "smell of horse poop",
       "smell of horse shit",
       "smell of horses",
-      "smell of manure"
+      "smell of manure",
+      "Central Park horses"
      ]
     },
     {
@@ -21904,7 +22169,8 @@
       "smell of cookie",
       "smell of cookies",
       "smell of levain",
-      "smell of levain bakery"
+      "smell of levain bakery",
+      "chocolate chip cookies"
      ]
     },
     {
@@ -21990,7 +22256,8 @@
       "burning",
       "electrical fire smell",
       "smell of burning",
-      "smell of electrical fire"
+      "smell of electrical fire",
+      "electrical burning"
      ]
     },
     {
@@ -22320,7 +22587,8 @@
       "neighbor's cooking smell",
       "smell of cooked meat",
       "smell of cooking",
-      "smell of neighbor's cooking"
+      "smell of neighbor's cooking",
+      "burning food"
      ]
     },
     {
@@ -22522,6 +22790,46 @@
       "mustard smell",
       "smell of ketchup",
       "smell of mustard"
+     ]
+    },
+    {
+     "answer": "Mothballs",
+     "tier": "low",
+     "aliases": [
+      "mothball"
+     ]
+    },
+    {
+     "answer": "Cockroaches",
+     "tier": "low",
+     "aliases": [
+      "roaches",
+      "cockroach",
+      "roach"
+     ]
+    },
+    {
+     "answer": "Radiator heat",
+     "tier": "low",
+     "aliases": [
+      "radiator",
+      "radiators"
+     ]
+    },
+    {
+     "answer": "Pickles",
+     "tier": "low",
+     "aliases": [
+      "pickle shop",
+      "pickle barrels"
+     ]
+    },
+    {
+     "answer": "Old books",
+     "tier": "low",
+     "aliases": [
+      "used bookstore",
+      "the Strand"
      ]
     }
    ]
@@ -23133,7 +23441,8 @@
       "people stopping on sidewalk",
       "people who stop on sidewalk",
       "people on phones",
-      "people looking at phones"
+      "people looking at phones",
+      "other people walking slowly"
      ]
     },
     {
@@ -23253,7 +23562,10 @@
       "too many street parking",
       "finding parking spot",
       "finding spot",
-      "getting ticket"
+      "getting ticket",
+      "meter maids",
+      "ticket",
+      "tickets"
      ]
     },
     {
@@ -23555,7 +23867,8 @@
       "too many omny",
       "too many subway fare",
       "too many subway fares",
-      "price of subway"
+      "price of subway",
+      "MetroCard retiring"
      ]
     },
     {
@@ -23734,7 +24047,10 @@
       "too many queues",
       "too many waiting",
       "wait",
-      "waiting for table"
+      "waiting for table",
+      "brunch waits",
+      "Whole Foods line",
+      "Whole Foods"
      ]
     },
     {
@@ -23826,7 +24142,8 @@
       "too many late bus",
       "too many late buses",
       "too many slow bus",
-      "too many slow buses"
+      "too many slow buses",
+      "bus speed"
      ]
     },
     {
@@ -23925,7 +24242,12 @@
       "too many overheated apartments",
       "too many radiator",
       "too many radiators",
-      "too much heat in apartment"
+      "too much heat in apartment",
+      "no water",
+      "water shutoff",
+      "hot radiators",
+      "overheating apartment",
+      "radiators too hot"
      ]
     },
     {
@@ -24300,7 +24622,8 @@
       "too many empty storefronts",
       "too many restaurants closing",
       "too many stores closing",
-      "too many vacant storefronts"
+      "too many vacant storefronts",
+      "bodegas closing"
      ]
     },
     {
@@ -24791,7 +25114,8 @@
       "too many chain stores",
       "too many chains",
       "too many starbucks",
-      "everything is bank"
+      "everything is bank",
+      "bank branches"
      ]
     },
     {
@@ -24920,7 +25244,9 @@
       "too many amtrak",
       "too many lirr",
       "too many metro north",
-      "too many nj transit"
+      "too many nj transit",
+      "PATH train",
+      "PATH"
      ]
     },
     {
@@ -25128,7 +25454,8 @@
       "too many child care",
       "too many childcare costs",
       "too many daycare",
-      "too many daycare costs"
+      "too many daycare costs",
+      "cost of childcare"
      ]
     },
     {
@@ -25871,6 +26198,81 @@
       "no seats on subway",
       "no seat on train"
      ]
+    },
+    {
+     "answer": "Police",
+     "tier": "low",
+     "aliases": [
+      "police",
+      "cops",
+      "NYPD"
+     ]
+    },
+    {
+     "answer": "Mayor",
+     "tier": "low",
+     "aliases": [
+      "mayor",
+      "Mamdani",
+      "Eric Adams",
+      "de Blasio"
+     ]
+    },
+    {
+     "answer": "Jury duty",
+     "tier": "low",
+     "aliases": [
+      "jury summons"
+     ]
+    },
+    {
+     "answer": "DMV",
+     "tier": "low"
+    },
+    {
+     "answer": "Allergies",
+     "tier": "low",
+     "aliases": [
+      "allergy season",
+      "pollen"
+     ]
+    },
+    {
+     "answer": "Brown tap water",
+     "tier": "low",
+     "aliases": [
+      "brown water"
+     ]
+    },
+    {
+     "answer": "Homelessness",
+     "tier": "low",
+     "aliases": [
+      "homeless encampments"
+     ]
+    },
+    {
+     "answer": "Outdoor dining sheds",
+     "tier": "low",
+     "aliases": [
+      "dining sheds"
+     ]
+    },
+    {
+     "answer": "Speed cameras",
+     "tier": "low",
+     "aliases": [
+      "speeding tickets",
+      "red light cameras"
+     ]
+    },
+    {
+     "answer": "LinkNYC and 5G towers",
+     "tier": "low",
+     "aliases": [
+      "LinkNYC",
+      "5G towers"
+     ]
     }
    ]
   },
@@ -26302,7 +26704,8 @@
       "garbage on sidewalk",
       "garbage in streets",
       "trash in streets",
-      "trash cans on street"
+      "trash cans on street",
+      "how dirty"
      ]
     },
     {
@@ -26837,7 +27240,8 @@
       "chatty new yorkers",
       "chatty neighbors",
       "chatty locals",
-      "chatty subway riders"
+      "chatty subway riders",
+      "people help with strollers"
      ]
     },
     {
@@ -27073,7 +27477,8 @@
       "how old subway is",
       "how confusing subway is",
       "getting lost on subway",
-      "how efficient subway is"
+      "how efficient subway is",
+      "weekend service changes"
      ]
     },
     {
@@ -27223,7 +27628,8 @@
       "you don't need car",
       "don't need car",
       "not having car",
-      "don't have car"
+      "don't have car",
+      "car is useless"
      ]
     },
     {
@@ -27792,7 +28198,8 @@
       "no in unit laundry in the building",
       "no in unit washer or dryer",
       "no laundry in apartment",
-      "going to laundromat"
+      "going to laundromat",
+      "laundry drop off"
      ]
     },
     {
@@ -28554,7 +28961,9 @@
       "how late restaurants are open",
       "how late the subway runs",
       "how late people eat dinner",
-      "how late it is"
+      "how late it is",
+      "how early bars close 4am",
+      "4am last call"
      ]
     },
     {
@@ -28567,7 +28976,9 @@
       "city actually sleeps",
       "places close early",
       "nothing is open late",
-      "Things close early"
+      "Things close early",
+      "not actually 24 hours",
+      "not everything is open 24 hours"
      ]
     },
     {
@@ -28891,7 +29302,8 @@
       "so many jaywalking",
       "no one waits for light",
       "people ignoring crosswalk",
-      "crossing street"
+      "crossing street",
+      "jaywalking is legal"
      ]
     },
     {
@@ -29103,7 +29515,8 @@
       "so many pizza",
       "so many pizza everywhere",
       "so many pizza places",
-      "how good pizza is"
+      "how good pizza is",
+      "pizza is good"
      ]
     },
     {
@@ -29207,7 +29620,8 @@
       "how large everything is",
       "how large nyc is",
       "size of city",
-      "how big city is"
+      "how big city is",
+      "Queens is huge"
      ]
     },
     {
@@ -29345,7 +29759,8 @@
       "quiet blocks",
       "quiet pockets",
       "quiet corners",
-      "quiet side streets"
+      "quiet side streets",
+      "how quiet some streets are"
      ]
     },
     {
@@ -29497,7 +29912,8 @@
       "so many bathrooms",
       "so many public bathrooms",
       "finding bathroom",
-      "nowhere to use bathroom"
+      "nowhere to use bathroom",
+      "public bathrooms lack"
      ]
     },
     {
@@ -29967,7 +30383,10 @@
       "so many grid system",
       "so many numbered streets",
       "so many street grid",
-      "street grid everywhere"
+      "street grid everywhere",
+      "uptown vs downtown",
+      "West Village streets confusing",
+      "confusing West Village streets"
      ]
     },
     {
@@ -30433,7 +30852,8 @@
      "aliases": [
       "how big central park is",
       "size of central park",
-      "central park everywhere"
+      "central park everywhere",
+      "Central Park size"
      ]
     },
     {
@@ -30712,7 +31132,8 @@
       "wind everywhere",
       "wind tunnels everywhere",
       "windies",
-      "windy everywhere"
+      "windy everywhere",
+      "cold wind tunnels"
      ]
     },
     {
@@ -30723,7 +31144,8 @@
       "slush everywhere",
       "snow everywhere",
       "so many slush",
-      "so many snow"
+      "so many snow",
+      "the slush puddles"
      ]
     },
     {
@@ -30881,7 +31303,8 @@
       "hot dog everywhere",
       "hot dogs everywhere",
       "so many hot dog",
-      "so many hot dogs"
+      "so many hot dogs",
+      "hot dog price"
      ]
     },
     {
@@ -30929,7 +31352,9 @@
       "tap water qualities",
       "water everywhere",
       "water taste everywhere",
-      "how good tap water is"
+      "how good tap water is",
+      "tap water is good",
+      "the water is good"
      ]
     },
     {
@@ -30956,7 +31381,9 @@
       "so many sunset",
       "so many sunsets",
       "sunset everywhere",
-      "sunsets everywhere"
+      "sunsets everywhere",
+      "how dark in winter",
+      "how early it gets dark"
      ]
     },
     {
@@ -31064,7 +31491,11 @@
       "free events",
       "museum",
       "museums everywhere",
-      "so many museums"
+      "so many museums",
+      "pay what you wish",
+      "pay what you wish museums",
+      "SummerStage",
+      "Shakespeare in the Park"
      ]
     },
     {
@@ -31146,7 +31577,9 @@
       "so many ferry",
       "so many nyc ferry",
       "so many water taxi",
-      "water taxi everywhere"
+      "water taxi everywhere",
+      "the Staten Island ferry is free",
+      "free ferry"
      ]
     },
     {
@@ -31338,6 +31771,113 @@
       "so many disappointment",
       "so many overrated",
       "not like movies"
+     ]
+    },
+    {
+     "answer": "Liquor laws",
+     "tier": "low",
+     "aliases": [
+      "drinking laws",
+      "wine not sold in grocery stores",
+      "no liquor in supermarkets",
+      "liquor store",
+      "wine stores"
+     ]
+    },
+    {
+     "answer": "No right turn on red",
+     "tier": "low",
+     "aliases": [
+      "no right on red"
+     ]
+    },
+    {
+     "answer": "Cash only places",
+     "tier": "low",
+     "aliases": [
+      "cash only places",
+      "cash only"
+     ]
+    },
+    {
+     "answer": "Urban wildlife",
+     "tier": "low",
+     "aliases": [
+      "hawks",
+      "coyotes",
+      "deer",
+      "turkeys",
+      "geese",
+      "parrots in Brooklyn"
+     ]
+    },
+    {
+     "answer": "Spotted lanternflies",
+     "tier": "low",
+     "aliases": [
+      "lanternflies",
+      "lanternfly"
+     ]
+    },
+    {
+     "answer": "Subway grates",
+     "tier": "low",
+     "aliases": [
+      "sidewalk grates"
+     ]
+    },
+    {
+     "answer": "Roosevelt Island tram",
+     "tier": "low",
+     "aliases": [
+      "the tram"
+     ]
+    },
+    {
+     "answer": "Trash and compost rules",
+     "tier": "low",
+     "aliases": [
+      "composting",
+      "compost rules",
+      "trash rules",
+      "empire bins"
+     ]
+    },
+    {
+     "answer": "No garbage disposals",
+     "tier": "low",
+     "aliases": [
+      "no garbage disposal"
+     ]
+    },
+    {
+     "answer": "Late dinners",
+     "tier": "low",
+     "aliases": [
+      "how late people eat",
+      "dinner at 9"
+     ]
+    },
+    {
+     "answer": "Brunch culture",
+     "tier": "low",
+     "aliases": [
+      "brunch"
+     ]
+    },
+    {
+     "answer": "How clean it is",
+     "tier": "low",
+     "aliases": [
+      "how clean",
+      "clean streets"
+     ]
+    },
+    {
+     "answer": "Santa con",
+     "tier": "low",
+     "aliases": [
+      "santa con"
      ]
     }
    ]
@@ -31533,7 +32073,8 @@
       "private closet space",
       "private closets",
       "private coat closet",
-      "private linen closet"
+      "private linen closet",
+      "hallway closet"
      ]
     },
     {
@@ -33137,7 +33678,8 @@
       "private vent",
       "private vent hood",
       "private ventilation",
-      "vents"
+      "vents",
+      "vent fan"
      ]
     },
     {
@@ -33712,7 +34254,8 @@
       "no video doorbell",
       "private doorbell",
       "private ring doorbell",
-      "private video doorbell"
+      "private video doorbell",
+      "working buzzer"
      ]
     },
     {
@@ -34173,6 +34716,68 @@
       "private long hallway",
       "private wide hallways"
      ]
+    },
+    {
+     "answer": "Heated floors",
+     "tier": "low",
+     "aliases": [
+      "radiant floors"
+     ]
+    },
+    {
+     "answer": "Skylight",
+     "tier": "low",
+     "aliases": [
+      "skylights"
+     ]
+    },
+    {
+     "answer": "Heated towel rack",
+     "tier": "low",
+     "aliases": [
+      "towel warmer"
+     ]
+    },
+    {
+     "answer": "Laundry chute",
+     "tier": "low"
+    },
+    {
+     "answer": "Breakfast nook",
+     "tier": "low"
+    },
+    {
+     "answer": "Steam shower",
+     "tier": "low"
+    },
+    {
+     "answer": "Solar panels",
+     "tier": "low"
+    },
+    {
+     "answer": "EV charger",
+     "tier": "low",
+     "aliases": [
+      "car charger"
+     ]
+    },
+    {
+     "answer": "Sunroom",
+     "tier": "low"
+    },
+    {
+     "answer": "Shed",
+     "tier": "low",
+     "aliases": [
+      "tool shed"
+     ]
+    },
+    {
+     "answer": "White picket fence",
+     "tier": "low",
+     "aliases": [
+      "picket fence"
+     ]
     }
    ]
   },
@@ -34251,7 +34856,11 @@
       "bedrooms included",
       "one bedroom included",
       "room",
-      "two bedroom included"
+      "two bedroom included",
+      "jr 1",
+      "junior one",
+      "junior 1",
+      "jr 1 bed"
      ]
     },
     {
@@ -34313,7 +34922,8 @@
       "laundry nearbies",
       "washer dryer included",
       "washer included",
-      "washers"
+      "washers",
+      "laundry hookup"
      ]
     },
     {
@@ -34552,7 +35162,8 @@
       "minutes from train",
       "minutes to subway",
       "blocks from subway",
-      "next to subway"
+      "next to subway",
+      "steps from the L"
      ]
     },
     {
@@ -34569,7 +35180,9 @@
       "broker's fee included",
       "fee apartment included",
       "fee included",
-      "fees included"
+      "fees included",
+      "CYOF",
+      "collect your own fee"
      ]
     },
     {
@@ -34779,7 +35392,8 @@
       "newly renovated included",
       "recently renovated included",
       "renovated included",
-      "renovation included"
+      "renovation included",
+      "mint condition"
      ]
     },
     {
@@ -34871,7 +35485,8 @@
       "income requirement included",
       "incomes",
       "minimum income included",
-      "requirements included"
+      "requirements included",
+      "40x income"
      ]
     },
     {
@@ -34938,7 +35553,9 @@
       "pet policy included",
       "pets allowed included",
       "pets included",
-      "pets policies"
+      "pets policies",
+      "dogs case by case",
+      "case by case"
      ]
     },
     {
@@ -35124,7 +35741,8 @@
       "flex wall included",
       "flexes",
       "junior 4 included",
-      "junior four included"
+      "junior four included",
+      "convertible 3"
      ]
     },
     {
@@ -35282,7 +35900,8 @@
       "spacious closets",
       "closet space included",
       "closets included",
-      "walk-in closet included"
+      "walk-in closet included",
+      "tons of closets"
      ]
     },
     {
@@ -35790,7 +36409,8 @@
       "toilet included",
       "toilets",
       "tub included",
-      "tubs"
+      "tubs",
+      "clawfoot tub"
      ]
     },
     {
@@ -36378,7 +36998,8 @@
       "guarantors allowed",
       "guarantor included",
       "guarantors accepted included",
-      "guarantors allowed included"
+      "guarantors allowed included",
+      "guarantors welcome"
      ]
     },
     {
@@ -36400,7 +37021,9 @@
       "no broker fee",
       "no fees",
       "no fee apartment",
-      "no-fee included"
+      "no-fee included",
+      "OP",
+      "owner pays"
      ]
     },
     {
@@ -36449,6 +37072,41 @@
       "tinies",
       "tiny included"
      ]
+    },
+    {
+     "answer": "Bed size",
+     "tier": "low",
+     "aliases": [
+      "fits a queen",
+      "king sized",
+      "queen bedroom"
+     ]
+    },
+    {
+     "answer": "Bay windows",
+     "tier": "low",
+     "aliases": [
+      "bay window"
+     ]
+    },
+    {
+     "answer": "Subway tile",
+     "tier": "low"
+    },
+    {
+     "answer": "Skylight",
+     "tier": "low",
+     "aliases": [
+      "skylights"
+     ]
+    },
+    {
+     "answer": "Exposed pipes",
+     "tier": "low"
+    },
+    {
+     "answer": "French doors",
+     "tier": "low"
     }
    ]
   },
@@ -36521,7 +37179,9 @@
       "good guarantors",
       "good insurent",
       "guaranties",
-      "leaps"
+      "leaps",
+      "gaurantor",
+      "80x rent"
      ]
     },
     {
@@ -36592,7 +37252,8 @@
       "high salaries",
       "incomes",
       "salaries",
-      "stipends"
+      "stipends",
+      "CPA letter"
      ]
     },
     {
@@ -36637,7 +37298,9 @@
       "good security",
       "good security deposit",
       "one month securities",
-      "securities"
+      "securities",
+      "Rhino",
+      "Rhino deposit"
      ]
     },
     {
@@ -36695,7 +37358,8 @@
       "good bank statements",
       "good financial documents",
       "good financial records",
-      "good financial statements"
+      "good financial statements",
+      "bank statment"
      ]
     },
     {
@@ -36757,7 +37421,8 @@
       "good job letter",
       "good job offer",
       "good offer letter",
-      "letter from pi"
+      "letter from pi",
+      "employer phone number"
      ]
     },
     {
@@ -36946,7 +37611,8 @@
       "good rental references",
       "rental histories",
       "renter histories",
-      "reference from previous landlord"
+      "reference from previous landlord",
+      "previous landlord letter"
      ]
     },
     {
@@ -36966,7 +37632,8 @@
       "itins",
       "social securities",
       "socials",
-      "ssns"
+      "ssns",
+      "SS card"
      ]
     },
     {
@@ -36996,7 +37663,8 @@
       "good zillow",
       "renthops",
       "websites",
-      "zillows"
+      "zillows",
+      "Listings Project"
      ]
     },
     {
@@ -37336,7 +38004,8 @@
       "good moving van",
       "good u-haul",
       "moving companies",
-      "uhauls"
+      "uhauls",
+      "a van"
      ]
     },
     {
@@ -37394,7 +38063,9 @@
       "good pet photo",
       "good pet references",
       "good pet resume",
-      "pet fees"
+      "pet fees",
+      "photo of your dog",
+      "pet interview"
      ]
     },
     {
@@ -37436,7 +38107,8 @@
       "good current address",
       "good previous address",
       "good utility bill",
-      "proof of residencies"
+      "proof of residencies",
+      "mailing address"
      ]
     },
     {
@@ -37712,7 +38384,8 @@
       "student id card",
       "enrollment letter",
       "good enrollment letter",
-      "good student id"
+      "good student id",
+      "student letter"
      ]
     },
     {
@@ -38021,6 +38694,51 @@
       "good life savings",
       "good savings account"
      ]
+    },
+    {
+     "answer": "Co-op board approval",
+     "tier": "low",
+     "aliases": [
+      "board approval",
+      "co-op board package",
+      "interview",
+      "board package"
+     ]
+    },
+    {
+     "answer": "Move in fee",
+     "tier": "low",
+     "aliases": [
+      "move in fee",
+      "move-out deposit"
+     ]
+    },
+    {
+     "answer": "Certificate of insurance",
+     "tier": "low",
+     "aliases": [
+      "COI",
+      "elevator reservation"
+     ]
+    },
+    {
+     "answer": "Emergency contact",
+     "tier": "low"
+    },
+    {
+     "answer": "Cover letter",
+     "tier": "low"
+    },
+    {
+     "answer": "Utility account",
+     "tier": "low",
+     "aliases": [
+      "Con Ed account"
+     ]
+    },
+    {
+     "answer": "Resume",
+     "tier": "low"
     }
    ]
   },
@@ -38243,7 +38961,10 @@
       "halal carts on the sidewalk",
       "halal guys on the sidewalk",
       "halals",
-      "nut carts"
+      "nut carts",
+      "ice cream cart",
+      "tamales",
+      "elote"
      ]
     },
     {
@@ -38573,7 +39294,8 @@
       "e-bike on the sidewalk",
       "e-bikes on the sidewalk",
       "electric bike on the sidewalk",
-      "moped on the sidewalk"
+      "moped on the sidewalk",
+      "e-bike battery"
      ]
     },
     {
@@ -38653,7 +39375,9 @@
       "trash bin on the sidewalk",
       "trash bins on the sidewalk",
       "trash can on the sidewalk",
-      "trash cans on the sidewalk"
+      "trash cans on the sidewalk",
+      "Big Belly",
+      "Big Belly bin"
      ]
     },
     {
@@ -38988,7 +39712,8 @@
       "manhole cover on the sidewalk",
       "manhole covers on the sidewalk",
       "manhole on the sidewalk",
-      "manholes on the sidewalk"
+      "manholes on the sidewalk",
+      "sewer cap"
      ]
     },
     {
@@ -40039,7 +40764,9 @@
       "cement on the sidewalk",
       "cements",
       "concrete on the sidewalk",
-      "pavement on the sidewalk"
+      "pavement on the sidewalk",
+      "sidewalk squares",
+      "sidewalk square"
      ]
     },
     {
@@ -40736,7 +41463,8 @@
       "italian ice on the sidewalk",
       "mango lady on the sidewalk",
       "mango on the sidewalk",
-      "mangos"
+      "mangos",
+      "mango cart"
      ]
     },
     {
@@ -40809,7 +41537,9 @@
       "handprints",
       "handprint on the sidewalk",
       "handprints on the sidewalk",
-      "initials on the sidewalk"
+      "initials on the sidewalk",
+      "cement stamps",
+      "contractor stamps"
      ]
     },
     {
@@ -40869,7 +41599,8 @@
       "amazon delivery on the sidewalk",
       "amazon packages on the sidewalk",
       "package on the sidewalk",
-      "packages on the sidewalk"
+      "packages on the sidewalk",
+      "delivery packages"
      ]
     },
     {
@@ -41059,7 +41790,8 @@
       "table of books",
       "book vendor",
       "book stand on the sidewalk",
-      "book vendor on the sidewalk"
+      "book vendor on the sidewalk",
+      "books for sale"
      ]
     },
     {
@@ -41348,6 +42080,79 @@
       "mats",
       "welcome mat on the sidewalk"
      ]
+    },
+    {
+     "answer": "Sidewalk memorial",
+     "tier": "low",
+     "aliases": [
+      "memorial",
+      "candles",
+      "memorial flowers",
+      "altar"
+     ]
+    },
+    {
+     "answer": "Hand truck",
+     "tier": "low",
+     "aliases": [
+      "dolly"
+     ]
+    },
+    {
+     "answer": "Fire alarm box",
+     "tier": "low",
+     "aliases": [
+      "fire alarm call box",
+      "fire call box"
+     ]
+    },
+    {
+     "answer": "Standpipe",
+     "tier": "low",
+     "aliases": [
+      "siamese connection"
+     ]
+    },
+    {
+     "answer": "Storm drain",
+     "tier": "low",
+     "aliases": [
+      "catch basin"
+     ]
+    },
+    {
+     "answer": "Horse poop",
+     "tier": "low",
+     "aliases": [
+      "horse manure"
+     ]
+    },
+    {
+     "answer": "Chess players",
+     "tier": "low",
+     "aliases": [
+      "street chess",
+      "chess tables",
+      "dominoes table"
+     ]
+    },
+    {
+     "answer": "ATM",
+     "tier": "low"
+    },
+    {
+     "answer": "Little free library",
+     "tier": "low",
+     "aliases": [
+      "free library"
+     ]
+    },
+    {
+     "answer": "Porta potty",
+     "tier": "low",
+     "aliases": [
+      "portable toilet"
+     ]
     }
    ]
   },
@@ -41462,7 +42267,8 @@
       "old box spring",
       "old dirty mattress",
       "old mattresses",
-      "old twin mattress"
+      "old twin mattress",
+      "air mattress"
      ]
     },
     {
@@ -41526,7 +42332,8 @@
       "old jackets",
       "old shirt",
       "old shirts",
-      "pant"
+      "pant",
+      "lab coat"
      ]
     },
     {
@@ -42152,7 +42959,8 @@
       "old french press",
       "old kettle",
       "old keurig",
-      "old nespresso"
+      "old nespresso",
+      "electric kettle"
      ]
     },
     {
@@ -42660,7 +43468,9 @@
       "old leftovers",
       "old pizza",
       "pizzas",
-      "snack"
+      "snack",
+      "spices",
+      "pet food"
      ]
     },
     {
@@ -43613,7 +44423,8 @@
       "broken ladder",
       "broken ladders",
       "old ladder",
-      "old ladders"
+      "old ladders",
+      "step ladder"
      ]
     },
     {
@@ -44847,7 +45658,10 @@
      "tier": "low",
      "aliases": [
       "broken tupperware",
-      "old tupperware"
+      "old tupperware",
+      "food storage",
+      "jars",
+      "mason jars"
      ]
     },
     {
@@ -45111,7 +45925,9 @@
       "broken textbook",
       "broken textbooks",
       "old textbook",
-      "old textbooks"
+      "old textbooks",
+      "GRE books",
+      "MCAT books"
      ]
     },
     {
@@ -45288,7 +46104,8 @@
       "knifes",
       "old knife",
       "old knife block",
-      "old knives"
+      "old knives",
+      "kitchen knives"
      ]
     },
     {
@@ -45442,7 +46259,8 @@
       "old kallax",
       "old organizer",
       "old organizers",
-      "old storage cubes"
+      "old storage cubes",
+      "Ikea Kallax"
      ]
     },
     {
@@ -45458,6 +46276,64 @@
       "old junk box",
       "old random junk"
      ]
+    },
+    {
+     "answer": "Shower caddy",
+     "tier": "low"
+    },
+    {
+     "answer": "Soda stream",
+     "tier": "low",
+     "aliases": [
+      "soda stream"
+     ]
+    },
+    {
+     "answer": "Water filter pitcher",
+     "tier": "low",
+     "aliases": [
+      "Brita",
+      "Brita filter"
+     ]
+    },
+    {
+     "answer": "Water bottles",
+     "tier": "low",
+     "aliases": [
+      "water bottle",
+      "thermos"
+     ]
+    },
+    {
+     "answer": "Bookends",
+     "tier": "low"
+    },
+    {
+     "answer": "Yarn and fabric",
+     "tier": "low",
+     "aliases": [
+      "yarn",
+      "fabric"
+     ]
+    },
+    {
+     "answer": "Calculator",
+     "tier": "low"
+    },
+    {
+     "answer": "Shower curtain",
+     "tier": "low",
+     "aliases": [
+      "bath mat"
+     ]
+    },
+    {
+     "answer": "Recycling bin",
+     "tier": "low"
+    },
+    {
+     "answer": "Snow shovel",
+     "tier": "low"
     }
    ]
   },
@@ -45508,7 +46384,11 @@
       "flying jets",
       "flying passenger plane",
       "flying plane",
-      "flying planes"
+      "flying planes",
+      "LaGuardia flights",
+      "JFK flights",
+      "JFK",
+      "LaGuardia"
      ]
     },
     {
@@ -45546,7 +46426,8 @@
       "flying news helicopter",
       "flying police helicopter",
       "flying tour helicopter",
-      "medevacs"
+      "medevacs",
+      "Coast Guard helicopter"
      ]
     },
     {
@@ -45637,7 +46518,8 @@
       "flying hawks",
       "flying pale male",
       "flying red-tailed hawk",
-      "flying red-tailed hawks"
+      "flying red-tailed hawks",
+      "Cooper's hawk"
      ]
     },
     {
@@ -45657,7 +46539,8 @@
       "flying blimps",
       "flying dirigible",
       "flying goodyear blimp",
-      "flying zeppelin"
+      "flying zeppelin",
+      "Goodyear"
      ]
     },
     {
@@ -45702,7 +46585,9 @@
       "flying canadian goose",
       "flying geese",
       "flying goose",
-      "gooses"
+      "gooses",
+      "brant",
+      "brant goose"
      ]
     },
     {
@@ -45725,7 +46610,9 @@
       "brown bat",
       "flying bat",
       "flying bats",
-      "flying brown bat"
+      "flying brown bat",
+      "red bat",
+      "eastern red bat"
      ]
     },
     {
@@ -45920,7 +46807,9 @@
       "smoke from wildfires",
       "flying smoke",
       "flying weed smoke",
-      "flying wildfire smoke"
+      "flying wildfire smoke",
+      "ash",
+      "Canadian smoke"
      ]
     },
     {
@@ -46228,7 +47117,12 @@
       "flying insects",
       "flying bug",
       "flying bugs",
-      "flying insect"
+      "flying insect",
+      "hoverfly",
+      "mayfly",
+      "termites",
+      "flying ants",
+      "stink bugs"
      ]
     },
     {
@@ -46457,7 +47351,8 @@
       "american kestrel",
       "flying american kestrel",
       "flying kestrel",
-      "flying kestrels"
+      "flying kestrels",
+      "sparrow hawk"
      ]
     },
     {
@@ -46497,7 +47392,9 @@
       "flying pollen",
       "flying pollen grains",
       "flying seeds",
-      "seed"
+      "seed",
+      "dandelion fluff",
+      "helicopter seeds"
      ]
     },
     {
@@ -47304,6 +48201,136 @@
       "flying super heroes",
       "flying superhero"
      ]
+    },
+    {
+     "answer": "Flags",
+     "tier": "low",
+     "aliases": [
+      "flag"
+     ]
+    },
+    {
+     "answer": "Snow",
+     "tier": "low",
+     "aliases": [
+      "snowflakes",
+      "snow flurries"
+     ]
+    },
+    {
+     "answer": "American woodcock",
+     "tier": "low",
+     "aliases": [
+      "woodcock"
+     ]
+    },
+    {
+     "answer": "Flying squirrels",
+     "tier": "low",
+     "aliases": [
+      "flying squirrel"
+     ]
+    },
+    {
+     "answer": "Grackles",
+     "tier": "low",
+     "aliases": [
+      "grackle"
+     ]
+    },
+    {
+     "answer": "Nighthawks",
+     "tier": "low",
+     "aliases": [
+      "nighthawk"
+     ]
+    },
+    {
+     "answer": "Kingfishers",
+     "tier": "low",
+     "aliases": [
+      "kingfisher",
+      "belted kingfisher"
+     ]
+    },
+    {
+     "answer": "Goldfinches",
+     "tier": "low",
+     "aliases": [
+      "goldfinch"
+     ]
+    },
+    {
+     "answer": "Juncos",
+     "tier": "low",
+     "aliases": [
+      "junco"
+     ]
+    },
+    {
+     "answer": "Chickadees",
+     "tier": "low",
+     "aliases": [
+      "chickadee"
+     ]
+    },
+    {
+     "answer": "Nuthatches",
+     "tier": "low",
+     "aliases": [
+      "nuthatch"
+     ]
+    },
+    {
+     "answer": "Tufted titmice",
+     "tier": "low",
+     "aliases": [
+      "tufted titmouse"
+     ]
+    },
+    {
+     "answer": "Mockingbirds",
+     "tier": "low",
+     "aliases": [
+      "mockingbird"
+     ]
+    },
+    {
+     "answer": "Orioles",
+     "tier": "low",
+     "aliases": [
+      "oriole",
+      "Baltimore oriole"
+     ]
+    },
+    {
+     "answer": "Tanagers",
+     "tier": "low",
+     "aliases": [
+      "tanager",
+      "scarlet tanager"
+     ]
+    },
+    {
+     "answer": "Merlins",
+     "tier": "low",
+     "aliases": [
+      "merlin"
+     ]
+    },
+    {
+     "answer": "Terns",
+     "tier": "low",
+     "aliases": [
+      "tern"
+     ]
+    },
+    {
+     "answer": "Loons",
+     "tier": "low",
+     "aliases": [
+      "loon"
+     ]
     }
    ]
   },
@@ -47333,7 +48360,12 @@
       "rat with wings",
       "columba livia",
       "common pigeon",
-      "pigeons"
+      "pigeons",
+      "sky rat",
+      "sky rats",
+      "piegon",
+      "pidgeon",
+      "pidgeons"
      ]
     },
     {
@@ -48285,6 +49317,14 @@
     {
      "answer": "Tree swallow",
      "tier": "low"
+    },
+    {
+     "answer": "Raven",
+     "tier": "low",
+     "aliases": [
+      "common raven",
+      "ravens"
+     ]
     }
    ],
    "reject": [
@@ -48471,7 +49511,11 @@
       "wild flies",
       "wild fly",
       "wild horse fly",
-      "wild house fly"
+      "wild house fly",
+      "phorid fly",
+      "phorid",
+      "phorid flies",
+      "scuttle fly"
      ]
     },
     {
@@ -48676,7 +49720,10 @@
       "wild drain flies",
       "wild drain fly",
       "wild sewer flies",
-      "wild sewer fly"
+      "wild sewer fly",
+      "moth fly",
+      "moth flies",
+      "sewer gnat"
      ]
     },
     {
@@ -49371,7 +50418,8 @@
      "aliases": [
       "rodents",
       "wild rodent",
-      "wild rodents"
+      "wild rodents",
+      "vermin"
      ]
     }
    ]
@@ -49492,7 +50540,9 @@
       "watch shore",
       "watch the beach",
       "watch the beaches",
-      "watch the shore"
+      "watch the shore",
+      "Jones Beach",
+      "go to Jones Beach"
      ]
     },
     {
@@ -49537,7 +50587,10 @@
       "visiting hamptons",
       "watch hamptons",
       "watch the hamptons",
-      "weekend in hamptons"
+      "weekend in hamptons",
+      "share house",
+      "summer share house",
+      "share a summer house"
      ]
     },
     {
@@ -49793,7 +50846,9 @@
       "taking vacation",
       "traveling",
       "travels",
-      "trips"
+      "trips",
+      "summering",
+      "go summering"
      ]
     },
     {
@@ -49988,7 +51043,9 @@
       "watch pool",
       "watch public pool",
       "watch the pool",
-      "watch the public pool"
+      "watch the public pool",
+      "swim at a public pool",
+      "swim in a public pool"
      ]
     },
     {
@@ -50293,7 +51350,8 @@
       "watching a movie outside",
       "watching movie outside",
       "watching movies outside",
-      "watching outdoor movies"
+      "watching outdoor movies",
+      "rooftop movies"
      ]
     },
     {
@@ -50550,7 +51608,9 @@
       "tan in park",
       "tanning in park",
       "tanning in the park",
-      "tans"
+      "tans",
+      "tan in Sheep Meadow",
+      "sunbathe in Sheep Meadow"
      ]
     },
     {
@@ -52842,7 +53902,11 @@
       "see streetball",
       "visit basketball",
       "visit shoot hoops",
-      "visit streetball"
+      "visit streetball",
+      "play pickup basketball",
+      "pickup basketball",
+      "Rucker Park",
+      "Ruckers"
      ]
     },
     {
@@ -52974,7 +54038,8 @@
       "visit jacob riis park",
       "visit riis",
       "visit riis beach",
-      "visit riis beaches"
+      "visit riis beaches",
+      "Jacob Riis"
      ]
     },
     {
@@ -54615,6 +55680,21 @@
       "wine in park",
       "wines"
      ]
+    },
+    {
+     "answer": "Restaurant Week",
+     "tier": "low",
+     "aliases": [
+      "NYC Restaurant Week",
+      "summer restaurant week"
+     ]
+    },
+    {
+     "answer": "Feed the ducks",
+     "tier": "low",
+     "aliases": [
+      "feeding the ducks"
+     ]
     }
    ]
   },
@@ -55382,7 +56462,8 @@
       "visiting mountains",
       "watch mountains",
       "watch the mountains",
-      "windhams"
+      "windhams",
+      "après-ski"
      ]
     },
     {
@@ -55634,7 +56715,8 @@
       "watching ball drop",
       "watching ball drop on tv",
       "watching the ball drop",
-      "watching the ball drop on tv"
+      "watching the ball drop on tv",
+      "New Year's ball drop"
      ]
     },
     {
@@ -56597,7 +57679,8 @@
       "watch the bar",
       "whiskey",
       "whiskeys",
-      "wine bars"
+      "wine bars",
+      "bar trivia"
      ]
     },
     {
@@ -56933,7 +58016,9 @@
       "watching movie",
       "watching movies",
       "watching netflix",
-      "watching tv"
+      "watching tv",
+      "movie marathon",
+      "have a movie marathon"
      ]
     },
     {
@@ -58480,7 +59565,8 @@
       "see menorah lighting",
       "visit hanukkah",
       "visit menorah",
-      "visit menorah lighting"
+      "visit menorah lighting",
+      "light Hanukkah candles"
      ]
     },
     {
@@ -59192,7 +60278,9 @@
       "turning on the heat",
       "turning on the radiator",
       "turning up heat",
-      "turning up the heat"
+      "turning up the heat",
+      "bang on the radiator",
+      "bang the radiator"
      ]
     },
     {
@@ -59776,7 +60864,9 @@
       "visit concerts",
       "visiting concert",
       "watch a concert",
-      "watch concert"
+      "watch concert",
+      "Winter Jazzfest",
+      "Jazzfest"
      ]
     },
     {
@@ -59911,6 +61001,31 @@
       "watch family",
       "watch friends"
      ]
+    },
+    {
+     "answer": "Wear all black",
+     "tier": "low",
+     "aliases": [
+      "wearing all black",
+      "all black everything"
+     ]
+    },
+    {
+     "answer": "Westminster Dog Show",
+     "tier": "low",
+     "aliases": [
+      "Westminster Kennel Club Dog Show",
+      "go to the Westminster dog show",
+      "dog show"
+     ]
+    },
+    {
+     "answer": "Orchid Show",
+     "tier": "low",
+     "aliases": [
+      "NYBG Orchid Show",
+      "see the orchid show"
+     ]
     }
    ]
   },
@@ -59959,7 +61074,9 @@
       "sledding down a hill",
       "sledding down hill",
       "sledding in park",
-      "sledding in the park"
+      "sledding in the park",
+      "sled on a trash bag lid",
+      "trash can lid sled"
      ]
     },
     {
@@ -60287,7 +61404,9 @@
       "taking snow pictures",
       "taking videos",
       "video",
-      "videos"
+      "videos",
+      "post instagram stories",
+      "post snow pics on instagram"
      ]
     },
     {
@@ -60388,7 +61507,9 @@
       "ordering uber eats",
       "pizza",
       "pizzas",
-      "takeouts"
+      "takeouts",
+      "tip the delivery guy",
+      "tip the delivery driver extra"
      ]
     },
     {
@@ -60953,7 +62074,8 @@
       "visiting trader joe's",
       "watch grocery store",
       "watch the grocery store",
-      "watch trader joe's"
+      "watch trader joe's",
+      "panic buy at Trader Joe's"
      ]
     },
     {
@@ -61341,7 +62463,9 @@
       "ski in park",
       "skiing in central park",
       "skiing in park",
-      "skiing in the park"
+      "skiing in the park",
+      "go skiing in Prospect Park",
+      "ski in Prospect Park"
      ]
     },
     {
@@ -61524,7 +62648,9 @@
       "have the snow",
       "licking snow",
       "making snow ice cream",
-      "snowflakes"
+      "snowflakes",
+      "maple taffy",
+      "sugar on snow"
      ]
     },
     {
@@ -62622,7 +63748,8 @@
       "grab hot toddies",
       "grab hot toddy",
       "have hot toddies",
-      "have hot toddy"
+      "have hot toddy",
+      "make hot toddies"
      ]
     },
     {
@@ -63386,7 +64513,8 @@
       "sledding with pizza boxes",
       "use pizza box as sled",
       "using a pizza box as a sled",
-      "using pizza box as sled"
+      "using pizza box as sled",
+      "cardboard sledding"
      ]
     },
     {
@@ -63396,6 +64524,23 @@
       "snow cones",
       "snow cone",
       "making snow cones"
+     ]
+    },
+    {
+     "answer": "Skip alternate side parking",
+     "tier": "low",
+     "aliases": [
+      "alternate side parking suspended",
+      "enjoy no alternate side parking",
+      "no alternate side parking"
+     ]
+    },
+    {
+     "answer": "Doomscroll",
+     "tier": "low",
+     "aliases": [
+      "doomscrolling",
+      "scroll on their phone"
      ]
     }
    ]
@@ -63620,7 +64765,8 @@
       "watch central park",
       "watch park",
       "watch prospect park",
-      "watch the park"
+      "watch the park",
+      "touch grass"
      ]
     },
     {
@@ -63764,7 +64910,9 @@
       "have bagels",
       "loxes",
       "standing in line for bagels",
-      "waiting in line for bagels"
+      "waiting in line for bagels",
+      "everything bagel",
+      "everything bagels"
      ]
     },
     {
@@ -64320,7 +65468,8 @@
       "running club",
       "running in central park",
       "running in park",
-      "running in the park"
+      "running in the park",
+      "run in Prospect Park"
      ]
     },
     {
@@ -64890,7 +66039,8 @@
       "riding a bike",
       "riding bike",
       "riding bikes",
-      "riding citi bikes"
+      "riding citi bikes",
+      "Citibike ride"
      ]
     },
     {
@@ -66325,7 +67475,8 @@
       "play chess in park",
       "playing chess",
       "playing chess in park",
-      "playing chess in the park"
+      "playing chess in the park",
+      "play chess in Washington Square"
      ]
     },
     {
@@ -68351,6 +69502,14 @@
       "waiting in line",
       "waiting in lines"
      ]
+    },
+    {
+     "answer": "Drum circle",
+     "tier": "low",
+     "aliases": [
+      "Drummer's Grove",
+      "go to a drum circle"
+     ]
     }
    ]
   },
@@ -69469,7 +70628,8 @@
       "take nap",
       "taking a nap",
       "taking nap",
-      "taking naps"
+      "taking naps",
+      "Sunday nap"
      ]
     },
     {
@@ -69880,7 +71040,8 @@
       "watch a diner",
       "watch a restaurant",
       "watch diner",
-      "watch restaurant"
+      "watch restaurant",
+      "sit in a diner"
      ]
     },
     {
@@ -71212,7 +72373,9 @@
       "visit indoor rock climbing",
       "visit rock climb",
       "visit rock climbing",
-      "visit rock climbing gym"
+      "visit rock climbing gym",
+      "Vital",
+      "Vital Climbing Gym"
      ]
     },
     {
@@ -73649,7 +74812,8 @@
       "see museum of illusions",
       "visit immersive exhibit",
       "visit mercer labs",
-      "visit museum of illusions"
+      "visit museum of illusions",
+      "Color Factory"
      ]
     },
     {
@@ -74977,17 +76141,6 @@
      ]
     },
     {
-     "answer": "Ripley's",
-     "tier": "low",
-     "aliases": [
-      "go to ripley's",
-      "go to the ripley's",
-      "ripley",
-      "see ripley's",
-      "visit ripley's"
-     ]
-    },
-    {
      "answer": "Spyscape",
      "tier": "low",
      "aliases": [
@@ -75606,16 +76759,6 @@
       "visit drag show",
       "watch burlesque show",
       "watch drag show"
-     ]
-    },
-    {
-     "answer": "Sleep No More",
-     "tier": "low",
-     "aliases": [
-      "immersive theater",
-      "immersive theatre",
-      "masquerade",
-      "sleeping no more"
      ]
     },
     {
@@ -77515,7 +78658,8 @@
       "watching a parade",
       "watching parade",
       "watching parades",
-      "watching the parade"
+      "watching the parade",
+      "Dominican Day Parade"
      ]
     },
     {
@@ -78093,7 +79237,9 @@
       "visit lincoln center",
       "visit lincoln center dancing",
       "visit outdoor dancing",
-      "visit silent disco"
+      "visit silent disco",
+      "free salsa dancing",
+      "salsa in the park"
      ]
     },
     {
@@ -78428,7 +79574,8 @@
       "visit streetball",
       "watching basketball",
       "watching pickup basketball",
-      "watching streetball"
+      "watching streetball",
+      "Ruckers"
      ]
     },
     {
@@ -81388,7 +82535,8 @@
       "see brooklyn bridge park",
       "visit brooklyn bridge park",
       "visiting brooklyn bridge park",
-      "watch brooklyn bridge park"
+      "watch brooklyn bridge park",
+      "Pier 1"
      ]
     },
     {
@@ -82284,7 +83432,9 @@
       "watch metropolitan opera",
       "watch opera",
       "watch outdoor opera",
-      "watch the opera"
+      "watch the opera",
+      "Met Opera Summer Recital",
+      "Met Summer Recital Series"
      ]
     },
     {
@@ -83114,7 +84264,8 @@
       "gay parade",
       "gay pride parade",
       "LGBTQ parade",
-      "pride day"
+      "pride day",
+      "NYC Pride March"
      ]
     },
     {
@@ -83244,7 +84395,9 @@
       "Israel parade",
       "Celebrate Israel Parade",
       "Salute to Israel Parade",
-      "Israel Day"
+      "Israel Day",
+      "Celebrate Israel",
+      "Salute to Israel"
      ]
     },
     {
@@ -83522,7 +84675,8 @@
      "tier": "low",
      "aliases": [
       "Colombian parade",
-      "Colombian independence day"
+      "Colombian independence day",
+      "Colombian Independence"
      ]
     },
     {
@@ -83737,7 +84891,9 @@
       "Norwegian Constitution Day",
       "17th of May",
       "Syttende Mai",
-      "Norwegian parade"
+      "Norwegian parade",
+      "17 de Mai",
+      "17. mai"
      ]
     },
     {
@@ -83991,7 +85147,9 @@
       "builder",
       "hard hat",
       "laborer",
-      "construction work"
+      "construction work",
+      "sandhog",
+      "sandhogs"
      ]
     },
     {
@@ -84955,6 +86113,15 @@
       "electrical engineer",
       "mechanical engineer"
      ]
+    },
+    {
+     "answer": "Tutor",
+     "tier": "low",
+     "aliases": [
+      "tutoring",
+      "private tutor",
+      "SAT tutor"
+     ]
     }
    ]
   },
@@ -84998,7 +86165,9 @@
       "wawtuh",
       "watah",
       "wadder",
-      "wudder"
+      "wudder",
+      "wawtah",
+      "waw-ter"
      ]
     },
     {
@@ -85258,7 +86427,9 @@
      "tier": "mid",
      "aliases": [
       "awf",
-      "awff"
+      "awff",
+      "office",
+      "awffice"
      ]
     },
     {
@@ -85627,7 +86798,8 @@
      "tier": "low",
      "aliases": [
       "manigott",
-      "manicott"
+      "manicott",
+      "manigot"
      ]
     },
     {
@@ -86592,6 +87764,28 @@
       "toity",
       "thoity"
      ]
+    },
+    {
+     "answer": "Bought",
+     "tier": "low",
+     "aliases": [
+      "bawt"
+     ]
+    },
+    {
+     "answer": "Mosholu",
+     "tier": "low",
+     "aliases": [
+      "Mosholu Parkway",
+      "Moshulu"
+     ]
+    },
+    {
+     "answer": "rad-iator",
+     "tier": "low",
+     "aliases": [
+      "raddiator"
+     ]
     }
    ],
    "reject": [
@@ -87080,7 +88274,8 @@
      "aliases": [
       "Bukhori",
       "Bukharian",
-      "Judeo-Tajik"
+      "Judeo-Tajik",
+      "Bukhari"
      ]
     },
     {
@@ -87731,6 +88926,10 @@
      "aliases": [
       "Igpay Atinlay"
      ]
+    },
+    {
+     "answer": "Seke",
+     "tier": "low"
     }
    ]
   },
@@ -87925,7 +89124,8 @@
      "aliases": [
       "Guyanese",
       "British Guiana",
-      "Guiana"
+      "Guiana",
+      "Guyanna"
      ]
     },
     {
@@ -89063,7 +90263,12 @@
       "police department",
       "cops",
       "New York Police Department",
-      "NYC police"
+      "NYC police",
+      "meter maids",
+      "traffic enforcement",
+      "traffic agents",
+      "traffic cops",
+      "New York's Finest"
      ]
     },
     {
@@ -89075,7 +90280,8 @@
       "firefighters",
       "New York Fire Department",
       "NYC fire department",
-      "firemen"
+      "firemen",
+      "New York's Bravest"
      ]
     },
     {
@@ -89114,7 +90320,8 @@
       "Sanitation Department",
       "garbage pickup",
       "trash pickup",
-      "Dept of Sanitation"
+      "Dept of Sanitation",
+      "New York's Strongest"
      ]
     },
     {
@@ -89126,7 +90333,9 @@
       "NYC public schools",
       "education department",
       "board of education",
-      "schools"
+      "schools",
+      "NYCPS",
+      "New York City Public Schools"
      ]
     },
     {
@@ -89237,7 +90446,8 @@
       "SNAP",
       "EBT",
       "public assistance",
-      "cash assistance"
+      "cash assistance",
+      "Medicaid"
      ]
     },
     {
@@ -89298,7 +90508,9 @@
      "aliases": [
       "Port Authority of New York and New Jersey",
       "PANYNJ",
-      "Port Authority Bus Terminal"
+      "Port Authority Bus Terminal",
+      "PATH",
+      "PATH train"
      ]
     },
     {
@@ -89311,7 +90523,8 @@
       "Rikers Island",
       "jail",
       "correction department",
-      "Department of Corrections"
+      "Department of Corrections",
+      "New York's Boldest"
      ]
     },
     {
@@ -89725,7 +90938,8 @@
      "aliases": [
       "OTI",
       "DoITT",
-      "NYC tech office"
+      "NYC tech office",
+      "Big Apple Connect"
      ]
     },
     {
@@ -89808,7 +91022,10 @@
       "Rat Academy",
       "rat czar",
       "rat mitigation",
-      "Rodent control"
+      "Rodent control",
+      "Office of Rodent Mitigation",
+      "Mayor's Office of Rodent Mitigation",
+      "Office of Rodent Control"
      ]
     },
     {
@@ -90248,7 +91465,10 @@
       "freezing the rent",
       "rent control",
       "rents",
-      "rent stabilization"
+      "rent stabilization",
+      "Rent Guidelines Board",
+      "RGB",
+      "rent guidelines"
      ]
     },
     {
@@ -90465,7 +91685,10 @@
      "tier": "mid",
      "aliases": [
       "federal funding",
-      "Washington"
+      "Washington",
+      "Federal funding cuts",
+      "funding cuts",
+      "federal cuts"
      ]
     },
     {
@@ -90490,7 +91713,10 @@
       "press conferences",
       "press conference",
       "bad press",
-      "interviews"
+      "interviews",
+      "Tabloids",
+      "New York Post",
+      "tabloid"
      ]
     },
     {
@@ -90519,7 +91745,11 @@
       "city workers",
       "labor",
       "union",
-      "workers"
+      "workers",
+      "UFT",
+      "United Federation of Teachers",
+      "nurses union",
+      "DC37"
      ]
     },
     {
@@ -90701,7 +91931,9 @@
       "helicopters",
       "noise pollution",
       "noise complaint",
-      "fireworks"
+      "fireworks",
+      "Helicopter noise",
+      "helicopter complaints"
      ]
     },
     {
@@ -91632,7 +92864,10 @@
       "Jamaica Station",
       "Jamaica LIRR",
       "Sutphin Boulevard",
-      "Jamaica Center"
+      "Jamaica Center",
+      "Sutphin Blvd",
+      "Sutphin",
+      "Sutphin Blvd-Archer Av"
      ]
     },
     {
@@ -91643,7 +92878,9 @@
       "Barclays Center",
       "Atlantic Ave Barclays",
       "Atlantic Avenue Terminal",
-      "Atlantic Avenue-Barclays Center"
+      "Atlantic Avenue-Barclays Center",
+      "Barclays",
+      "Barclays station"
      ]
     },
     {
@@ -92262,7 +93499,8 @@
       "Terminal 5",
       "T5",
       "JetBlue terminal",
-      "TWA Terminal"
+      "TWA Terminal",
+      "TWA"
      ]
     },
     {
@@ -92593,6 +93831,54 @@
      "answer": "New Brunswick",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "LaGuardia Terminal A",
+     "tier": "low",
+     "aliases": [
+      "Marine Air Terminal",
+      "LGA Terminal A"
+     ]
+    },
+    {
+     "answer": "Broad Channel",
+     "tier": "low",
+     "aliases": [
+      "Broad Channel station"
+     ]
+    },
+    {
+     "answer": "Christopher Street",
+     "tier": "low",
+     "aliases": [
+      "Christopher St",
+      "Christopher Street PATH"
+     ]
+    },
+    {
+     "answer": "Linden Airport",
+     "tier": "low",
+     "aliases": [
+      "Linden",
+      "LDJ"
+     ]
+    },
+    {
+     "answer": "Essex County Airport",
+     "tier": "low",
+     "aliases": [
+      "Caldwell Airport",
+      "CDW"
+     ]
+    },
+    {
+     "answer": "Morristown",
+     "tier": "low",
+     "aliases": [
+      "Morristown Airport",
+      "MMU",
+      "Morristown station"
+     ]
     }
    ]
   },
@@ -92630,7 +93916,9 @@
       "yellow cab",
       "taxicab",
       "yellow taxi",
-      "green cab"
+      "green cab",
+      "Curb",
+      "Curb app"
      ]
     },
     {
@@ -92772,7 +94060,8 @@
       "get a lift",
       "lift",
       "carpool",
-      "have a friend drive you"
+      "have a friend drive you",
+      "a friend drives"
      ]
     },
     {
@@ -93357,6 +94646,13 @@
      "aliases": [
       "Lime bike"
      ]
+    },
+    {
+     "answer": "Q90 bus",
+     "tier": "low",
+     "aliases": [
+      "Q90"
+     ]
     }
    ]
   },
@@ -93419,7 +94715,9 @@
      "tier": "high",
      "aliases": [
       "Greyhound bus",
-      "Greyhound Lines"
+      "Greyhound Lines",
+      "Greyhond",
+      "Grayhound"
      ]
     },
     {
@@ -93953,6 +95251,31 @@
       "Lakeland",
       "Lakeland Bus"
      ]
+    },
+    {
+     "answer": "TripperBus",
+     "tier": "low",
+     "aliases": [
+      "Tripper"
+     ]
+    },
+    {
+     "answer": "Best Bus",
+     "tier": "low"
+    },
+    {
+     "answer": "GoBuses",
+     "tier": "low",
+     "aliases": [
+      "Go Bus"
+     ]
+    },
+    {
+     "answer": "Berkshire Flyer",
+     "tier": "low",
+     "aliases": [
+      "Amtrak Berkshire Flyer"
+     ]
     }
    ]
   },
@@ -94220,7 +95543,9 @@
      "answer": "Florida",
      "tier": "mid",
      "aliases": [
-      "Tampa"
+      "Tampa",
+      "Flordia",
+      "Floirda"
      ]
     },
     {
@@ -95106,7 +96431,11 @@
       "hometown",
       "family",
       "in-laws",
-      "grandma's house"
+      "grandma's house",
+      "Home to their parents",
+      "visit parents",
+      "visit family",
+      "go home"
      ]
     },
     {
@@ -95510,6 +96839,20 @@
      "answer": "Quebec",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Narrowsburg",
+     "tier": "low",
+     "aliases": [
+      "Narrowsburg NY"
+     ]
+    },
+    {
+     "answer": "Phoenicia",
+     "tier": "low",
+     "aliases": [
+      "Phoenicia NY"
+     ]
     }
    ]
   },
@@ -95536,7 +96879,9 @@
      "tier": "well",
      "aliases": [
       "FL",
-      "sunshine state"
+      "sunshine state",
+      "Flordia",
+      "Floirda"
      ]
     },
     {
@@ -96857,7 +98202,9 @@
       "cold brew",
       "Starbucks",
       "travel mug",
-      "cup"
+      "cup",
+      "Deli coffee",
+      "bodega coffee"
      ]
     },
     {
@@ -96877,7 +98224,8 @@
       "OMNY card",
       "OMNY",
       "transit card",
-      "bus pass"
+      "bus pass",
+      "metrocards"
      ]
     },
     {
@@ -96888,7 +98236,10 @@
       "tote bags",
       "New Yorker tote",
       "canvas bag",
-      "canvas tote"
+      "canvas tote",
+      "Baggu",
+      "Baggu bag",
+      "Longchamp"
      ]
     },
     {
@@ -96899,7 +98250,10 @@
       "pocketbook",
       "designer bag",
       "clutch",
-      "designer purse"
+      "designer purse",
+      "Telfar bag",
+      "Telfar",
+      "Birkin"
      ]
     },
     {
@@ -96944,7 +98298,9 @@
       "earphones",
       "airpod",
       "AirPods Max",
-      "headphone"
+      "headphone",
+      "Wired headphones",
+      "wired earbuds"
      ]
     },
     {
@@ -96957,7 +98313,10 @@
       "Stanley cup",
       "reusable water bottle",
       "Hydro Flask",
-      "Stanley"
+      "Stanley",
+      "Owala",
+      "Owala bottle",
+      "Yeti"
      ]
     },
     {
@@ -96981,7 +98340,10 @@
       "plastic bags",
       "reusable bag",
       "paper bag",
-      "reusable bags"
+      "reusable bags",
+      "Bodega bag",
+      "black plastic bag",
+      "deli bag"
      ]
     },
     {
@@ -97486,7 +98848,10 @@
       "extra shoes",
       "spare shoes",
       "shoes",
-      "flats"
+      "flats",
+      "Shoes to change into",
+      "work shoes",
+      "commuting shoes"
      ]
     },
     {
@@ -98143,7 +99508,10 @@
     {
      "answer": "Fanny pack",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "Belt bag",
+      "bum bag"
+     ]
     },
     {
      "answer": "Souvenirs",
@@ -98217,7 +99585,11 @@
      "answer": "Whistle",
      "tier": "low",
      "aliases": [
-      "rape whistle"
+      "rape whistle",
+      "Personal alarm",
+      "personal safety alarm",
+      "safety alarm",
+      "Birdie alarm"
      ]
     },
     {
@@ -98258,6 +99630,40 @@
      "aliases": [
       "musical instruments",
       "instruments"
+     ]
+    },
+    {
+     "answer": "Sunscreen",
+     "tier": "low",
+     "aliases": [
+      "sunblock",
+      "SPF"
+     ]
+    },
+    {
+     "answer": "Ear plugs",
+     "tier": "low",
+     "aliases": [
+      "ear plugs",
+      "Loop earplugs",
+      "Loops"
+     ]
+    },
+    {
+     "answer": "Labubu",
+     "tier": "low",
+     "aliases": [
+      "Labubus",
+      "bag charm",
+      "Jellycat"
+     ]
+    },
+    {
+     "answer": "Zyn",
+     "tier": "low",
+     "aliases": [
+      "Zyns",
+      "nicotine pouches"
      ]
     }
    ]
@@ -98304,7 +99710,14 @@
       "Hokas",
       "Sambas",
       "Air Force 1s",
-      "kicks"
+      "kicks",
+      "On Clouds",
+      "On Cloud",
+      "On running shoes",
+      "Salomons",
+      "Salomon",
+      "Asics",
+      "Onitsuka Tigers"
      ]
     },
     {
@@ -98318,7 +99731,9 @@
       "overcoat",
       "peacoat",
       "warm coat",
-      "black coat"
+      "black coat",
+      "Long black coat",
+      "long black coats"
      ]
     },
     {
@@ -98343,7 +99758,12 @@
       "jackets",
       "windbreaker",
       "Barbour jacket",
-      "chore coat"
+      "chore coat",
+      "Denim jacket",
+      "jean jacket",
+      "Barbour",
+      "barn jacket",
+      "Arcteryx"
      ]
     },
     {
@@ -98550,7 +99970,9 @@
       "dresses",
       "sundress",
       "gown",
-      "little black dress"
+      "little black dress",
+      "Slip dress",
+      "slip dresses"
      ]
     },
     {
@@ -98872,7 +100294,10 @@
      "tier": "low",
      "aliases": [
       "boxers",
-      "briefs"
+      "briefs",
+      "Skims",
+      "SKIMS shapewear",
+      "shapewear"
      ]
     },
     {
@@ -99531,6 +100956,14 @@
      "answer": "Cardigan",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Aritzia",
+     "tier": "low",
+     "aliases": [
+      "Aritzia puffer",
+      "Super Puff"
+     ]
     }
    ]
   },
@@ -99666,7 +101099,9 @@
       "seminar food",
       "eat at seminars",
       "leftover seminar food",
-      "go to seminars"
+      "go to seminars",
+      "Lab leftovers",
+      "leftover lab food"
      ]
     },
     {
@@ -99914,7 +101349,9 @@
       "free comedy shows",
       "free shows",
       "free things",
-      "free entertainment"
+      "free entertainment",
+      "Summer Streets",
+      "free summer events"
      ]
     },
     {
@@ -99977,7 +101414,11 @@
       "halal",
       "halal food",
       "halal guys",
-      "Food truck"
+      "Food truck",
+      "Street fruit carts",
+      "fruit carts",
+      "fruit cart",
+      "buy fruit from carts"
      ]
     },
     {
@@ -100996,7 +102437,8 @@
      "tier": "low",
      "aliases": [
       "Planet Fitness",
-      "Blink"
+      "Blink",
+      "Class Pass"
      ]
     },
     {
@@ -101006,7 +102448,10 @@
       "student gym",
       "gym at work",
       "rec center",
-      "city rec center"
+      "city rec center",
+      "Gym at school",
+      "school gym",
+      "university gym"
      ]
     },
     {
@@ -101131,6 +102576,30 @@
       "no brunch",
       "skip brunch"
      ]
+    },
+    {
+     "answer": "ID NYC",
+     "tier": "low",
+     "aliases": [
+      "IDNYC card"
+     ]
+    },
+    {
+     "answer": "Cancel subscriptions",
+     "tier": "low",
+     "aliases": [
+      "cancel subscription",
+      "unsubscribe"
+     ]
+    },
+    {
+     "answer": "Go to a CUNY school",
+     "tier": "low",
+     "aliases": [
+      "CUNY",
+      "go to CUNY",
+      "attend CUNY"
+     ]
     }
    ]
   },
@@ -101198,7 +102667,10 @@
       "Ram",
       "Rose Hill",
       "Fordham Lincoln Center",
-      "Fordham Ram"
+      "Fordham Ram",
+      "Lincoln Center",
+      "Fordham Law",
+      "Fordham Law School"
      ]
     },
     {
@@ -101507,14 +102979,6 @@
      ]
     },
     {
-     "answer": "Marymount Manhattan",
-     "tier": "mid",
-     "aliases": [
-      "Marymount",
-      "Marymount Manhattan College"
-     ]
-    },
-    {
      "answer": "Columbia Medical Center",
      "tier": "mid",
      "aliases": [
@@ -101767,7 +103231,9 @@
       "Sloan Kettering",
       "Gerstner Sloan Kettering",
       "MSKCC",
-      "GSK"
+      "GSK",
+      "Gerstner",
+      "Gerstner Graduate School"
      ]
     },
     {
@@ -102027,6 +103493,14 @@
      "aliases": [
       "State University of New York"
      ]
+    },
+    {
+     "answer": "CUNY Advanced Science Research Center",
+     "tier": "low",
+     "aliases": [
+      "ASRC",
+      "Advanced Science Research Center"
+     ]
     }
    ]
   },
@@ -102168,7 +103642,10 @@
       "Hudson Yards station",
       "7",
       "34th Street Hudson Yards",
-      "Hudson Yards subway"
+      "Hudson Yards subway",
+      "34th St Hudson Yards station",
+      "34th St-Hudson Yards",
+      "34 St Hudson Yards station"
      ]
     },
     {
@@ -102200,7 +103677,8 @@
      "aliases": [
       "Cornell Tech campus",
       "Roosevelt Island campus",
-      "Cornell Tech Roosevelt Island"
+      "Cornell Tech Roosevelt Island",
+      "Roosevelt Island Cornell Tech"
      ]
     },
     {
@@ -102217,7 +103695,9 @@
       "LaGuardia Terminal C",
       "Terminal B",
       "Terminal C",
-      "LaGuardia terminal"
+      "LaGuardia terminal",
+      "new LaGuardia Terminal B",
+      "new Terminal B"
      ]
     },
     {
@@ -102238,7 +103718,9 @@
      "aliases": [
       "the ferry",
       "East River Ferry",
-      "NYC Ferry system"
+      "NYC Ferry system",
+      "Rockaway ferry",
+      "Rockaway NYC Ferry"
      ]
     },
     {
@@ -102530,7 +104012,8 @@
       "Perelman Center",
       "Perelman",
       "PAC",
-      "Ronald O. Perelman Performing Arts Center"
+      "Ronald O. Perelman Performing Arts Center",
+      "Perelman Arts Center"
      ]
     },
     {
@@ -103100,6 +104583,65 @@
      "answer": "Bronx Point",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Greenpoint Library",
+     "tier": "low",
+     "aliases": [
+      "Greenpoint Library and Environmental Education Center"
+     ]
+    },
+    {
+     "answer": "Hunter's Point Library",
+     "tier": "low",
+     "aliases": [
+      "Hunters Point Community Library"
+     ]
+    },
+    {
+     "answer": "Naval Cemetery Landscape",
+     "tier": "low",
+     "aliases": [
+      "Naval Cemetery park"
+     ]
+    },
+    {
+     "answer": "Coney Island Amphitheater",
+     "tier": "low",
+     "aliases": [
+      "Ford Amphitheater",
+      "Coney Island Amphitheatre"
+     ]
+    },
+    {
+     "answer": "Bushwick Inlet Park",
+     "tier": "low",
+     "aliases": [
+      "Bushwick Inlet",
+      "Motiva park"
+     ]
+    },
+    {
+     "answer": "Gotham Park",
+     "tier": "low",
+     "aliases": [
+      "Brooklyn Banks",
+      "The Arches"
+     ]
+    },
+    {
+     "answer": "Pier 76",
+     "tier": "low",
+     "aliases": [
+      "Pier 76 park"
+     ]
+    },
+    {
+     "answer": "Emily Warren Roebling Plaza",
+     "tier": "low",
+     "aliases": [
+      "Roebling Plaza"
+     ]
     }
    ],
    "reject": [
@@ -103424,7 +104966,10 @@
       "junior 1",
       "convertible",
       "junior 4",
-      "convertible studio"
+      "convertible studio",
+      "Junior four",
+      "jr 4",
+      "junior four apartment"
      ]
     },
     {
@@ -103730,7 +105275,9 @@
       "multifamily",
       "multi-family house",
       "semi-detached house",
-      "duplex house"
+      "duplex house",
+      "semi detached",
+      "semi"
      ]
     },
     {
@@ -104228,6 +105775,29 @@
      "aliases": [
       "expensive",
       "overpriced"
+     ]
+    },
+    {
+     "answer": "Greystone",
+     "tier": "low",
+     "aliases": [
+      "graystone",
+      "greystones"
+     ]
+    },
+    {
+     "answer": "5 over 1",
+     "tier": "low",
+     "aliases": [
+      "five over one"
+     ]
+    },
+    {
+     "answer": "Bathtub-in-kitchen apartment",
+     "tier": "low",
+     "aliases": [
+      "bathtub in kitchen",
+      "tub in the kitchen"
      ]
     }
    ]
@@ -106396,6 +107966,16 @@
      "aliases": [
       "cigar store",
       "tobacco store"
+     ]
+    },
+    {
+     "answer": "Tax preparation office",
+     "tier": "low",
+     "aliases": [
+      "tax prep",
+      "tax preparer",
+      "H&R Block",
+      "Jackson Hewitt"
      ]
     }
    ]

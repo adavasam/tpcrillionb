@@ -31,7 +31,13 @@
       "methyl ketone group",
       "aryl ketone group",
       "cyclic ketone",
-      "cyclohexanone"
+      "cyclohexanone",
+      "Ketone (keton)",
+      "keton",
+      "chromone",
+      "flavone",
+      "tropone",
+      "cyclopropenone"
      ]
     },
     {
@@ -44,7 +50,8 @@
       "alkanal",
       "Aldehyde group",
       "formyl group",
-      "alkanal group"
+      "alkanal group",
+      "aldehide"
      ]
     },
     {
@@ -83,7 +90,12 @@
       "carboxylic ester group",
       "acetate group",
       "carboxylate ester group",
-      "carboalkoxy group"
+      "carboalkoxy group",
+      "Ester bond",
+      "depsipeptide",
+      "malonate ester",
+      "malonate",
+      "Acylal"
      ]
     },
     {
@@ -101,7 +113,14 @@
       "carboxamide group",
       "peptide bond group",
       "peptide group",
-      "formamide group"
+      "formamide group",
+      "Oxamide",
+      "amide bond",
+      "anilide",
+      "isopeptide",
+      "isopeptide bond",
+      "benzamide",
+      "oxamate"
      ]
     },
     {
@@ -133,7 +152,9 @@
       "acid chloride group",
       "acid halide group",
       "acyl bromide group",
-      "acyl fluoride group"
+      "acyl fluoride group",
+      "Acid chlorid",
+      "acyl chlorid"
      ]
     },
     {
@@ -161,7 +182,16 @@
       "urethane group",
       "carbamate ester group",
       "oxazolidinone group",
-      "cyclic carbamate group"
+      "cyclic carbamate group",
+      "Boc group",
+      "Boc",
+      "Fmoc",
+      "Fmoc group",
+      "Cbz",
+      "Cbz group",
+      "Alloc",
+      "Troc",
+      "uretane"
      ]
     },
     {
@@ -175,7 +205,8 @@
       "ureido",
       "ureido group",
       "urea linkage",
-      "urea bond"
+      "urea bond",
+      "Biuret"
      ]
     },
     {
@@ -184,7 +215,12 @@
      "aliases": [
       "cyclic ester",
       "Lactone group",
-      "cyclic ester group"
+      "cyclic ester group",
+      "Macrolide",
+      "lactide",
+      "coumarin",
+      "azlactone",
+      "oxazolone"
      ]
     },
     {
@@ -211,7 +247,9 @@
       "Enones",
       "alpha,beta-unsaturated ketone group",
       "alpha,beta-unsaturated carbonyl group",
-      "unsaturated ketone group"
+      "unsaturated ketone group",
+      "Enaminone",
+      "vinylogous amide"
      ]
     },
     {
@@ -224,7 +262,10 @@
       "benzoyl",
       "acetyl group",
       "alkanoyl group",
-      "benzoyl group"
+      "benzoyl group",
+      "Pivaloyl",
+      "Piv",
+      "oxalyl"
      ]
     },
     {
@@ -247,7 +288,10 @@
       "Imides",
       "carboximide group",
       "maleimide group",
-      "succinimide group"
+      "succinimide group",
+      "Phthalimide",
+      "glutarimide",
+      "barbiturate"
      ]
     },
     {
@@ -593,7 +637,8 @@
      "aliases": [
       "N-acylimidazole",
       "Acyl imidazole group",
-      "N-acylimidazole group"
+      "N-acylimidazole group",
+      "Carbonylimidazole"
      ]
     },
     {
@@ -629,6 +674,26 @@
       "enal group",
       "acrolein"
      ]
+    },
+    {
+     "answer": "Diazoketone",
+     "tier": "low",
+     "aliases": [
+      "alpha-diazoketone",
+      "diazocarbonyl"
+     ]
+    },
+    {
+     "answer": "Allophanate",
+     "tier": "low"
+    },
+    {
+     "answer": "Uretdione",
+     "tier": "low"
+    },
+    {
+     "answer": "Hydantoin",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -662,7 +727,11 @@
       "diol",
       "triol",
       "anol",
-      "alcohol -ol"
+      "alcohol -ol",
+      "-ane diol",
+      "-yne diol",
+      "-enol",
+      "-ynol"
      ]
     },
     {
@@ -670,7 +739,9 @@
      "tier": "well",
      "aliases": [
       "dione",
-      "anone"
+      "anone",
+      "-enone",
+      "-trione"
      ]
     },
     {
@@ -679,14 +750,25 @@
      "aliases": [
       "diene",
       "triene",
-      "alkene -ene"
+      "alkene -ene",
+      "-acene",
+      "-helicene",
+      "-annulene",
+      "-irene",
+      "-ete"
      ]
     },
     {
      "answer": "-ane",
      "tier": "high",
      "aliases": [
-      "alkane -ane"
+      "alkane -ane",
+      "-irane",
+      "-etane",
+      "-olane",
+      "-inane",
+      "-epane",
+      "-ocane"
      ]
     },
     {
@@ -694,7 +776,9 @@
      "tier": "high",
      "aliases": [
       "dial",
-      "anal"
+      "anal",
+      "-enal",
+      "-ynal"
      ]
     },
     {
@@ -709,7 +793,9 @@
       "-ic",
       "-ic acid",
       "-ous",
-      "ous"
+      "ous",
+      "-enoic acid",
+      "-ynoic acid"
      ]
     },
     {
@@ -755,7 +841,8 @@
      "aliases": [
       "anyl",
       "enyl",
-      "ynyl"
+      "ynyl",
+      "-yl chloride"
      ]
     },
     {
@@ -942,7 +1029,9 @@
       "ose",
       "-oses",
       "sugar ending -ose",
-      "ose ending"
+      "ose ending",
+      "-furanose",
+      "-pyranose"
      ]
     },
     {
@@ -952,7 +1041,15 @@
       "ine",
       "-idine",
       "idine",
-      "-pyridine"
+      "-pyridine",
+      "-olidine",
+      "-iridine",
+      "-etidine",
+      "-oline",
+      "-azine",
+      "-irine",
+      "-quinoline",
+      "-guanidine"
      ]
     },
     {
@@ -968,7 +1065,8 @@
      "aliases": [
       "azole",
       "-ole",
-      "ole"
+      "ole",
+      "-conazole"
      ]
     },
     {
@@ -990,6 +1088,233 @@
       "-glycoside",
       "glycoside"
      ]
+    },
+    {
+     "answer": "-epine",
+     "tier": "low",
+     "aliases": [
+      "-epin",
+      "-azepine"
+     ]
+    },
+    {
+     "answer": "-in",
+     "tier": "low",
+     "aliases": [
+      "-etin",
+      "-idin",
+      "-anin"
+     ]
+    },
+    {
+     "answer": "-olide",
+     "tier": "low",
+     "aliases": [
+      "-macrolide"
+     ]
+    },
+    {
+     "answer": "-onium",
+     "tier": "low"
+    },
+    {
+     "answer": "-quinone",
+     "tier": "low"
+    },
+    {
+     "answer": "-phane",
+     "tier": "low"
+    },
+    {
+     "answer": "-mer",
+     "tier": "low"
+    },
+    {
+     "answer": "-ulose",
+     "tier": "low"
+    },
+    {
+     "answer": "-itol",
+     "tier": "low"
+    },
+    {
+     "answer": "-onic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "-uronic acid",
+     "tier": "low"
+    },
+    {
+     "answer": "-aric acid",
+     "tier": "low"
+    },
+    {
+     "answer": "-saccharide",
+     "tier": "low"
+    },
+    {
+     "answer": "-tide",
+     "tier": "low",
+     "aliases": [
+      "-peptide"
+     ]
+    },
+    {
+     "answer": "-oxime",
+     "tier": "low",
+     "aliases": [
+      "-aldoxime"
+     ]
+    },
+    {
+     "answer": "-hydrazone",
+     "tier": "low"
+    },
+    {
+     "answer": "-genin",
+     "tier": "low"
+    },
+    {
+     "answer": "-phyrin",
+     "tier": "low",
+     "aliases": [
+      "-porphyrin"
+     ]
+    },
+    {
+     "answer": "-mab",
+     "tier": "low",
+     "aliases": [
+      "-ximab",
+      "-zumab"
+     ]
+    },
+    {
+     "answer": "-nib",
+     "tier": "low",
+     "aliases": [
+      "-tinib"
+     ]
+    },
+    {
+     "answer": "-statin",
+     "tier": "low"
+    },
+    {
+     "answer": "-pril",
+     "tier": "low"
+    },
+    {
+     "answer": "-sartan",
+     "tier": "low"
+    },
+    {
+     "answer": "-vir",
+     "tier": "low"
+    },
+    {
+     "answer": "-caine",
+     "tier": "low"
+    },
+    {
+     "answer": "-olol",
+     "tier": "low"
+    },
+    {
+     "answer": "-azepam",
+     "tier": "low"
+    },
+    {
+     "answer": "-cillin",
+     "tier": "low"
+    },
+    {
+     "answer": "-mycin",
+     "tier": "low",
+     "aliases": [
+      "-micin"
+     ]
+    },
+    {
+     "answer": "-rubicin",
+     "tier": "low"
+    },
+    {
+     "answer": "-cycline",
+     "tier": "low"
+    },
+    {
+     "answer": "-oxacin",
+     "tier": "low"
+    },
+    {
+     "answer": "-prazole",
+     "tier": "low"
+    },
+    {
+     "answer": "-gliptin",
+     "tier": "low"
+    },
+    {
+     "answer": "-gliflozin",
+     "tier": "low"
+    },
+    {
+     "answer": "-lukast",
+     "tier": "low"
+    },
+    {
+     "answer": "-parib",
+     "tier": "low"
+    },
+    {
+     "answer": "-ciclib",
+     "tier": "low"
+    },
+    {
+     "answer": "-zomib",
+     "tier": "low"
+    },
+    {
+     "answer": "-parin",
+     "tier": "low"
+    },
+    {
+     "answer": "-siran",
+     "tier": "low"
+    },
+    {
+     "answer": "-meran",
+     "tier": "low"
+    },
+    {
+     "answer": "-profen",
+     "tier": "low"
+    },
+    {
+     "answer": "-dipine",
+     "tier": "low"
+    },
+    {
+     "answer": "-xaban",
+     "tier": "low"
+    },
+    {
+     "answer": "-gatran",
+     "tier": "low"
+    },
+    {
+     "answer": "-triptan",
+     "tier": "low"
+    },
+    {
+     "answer": "-setron",
+     "tier": "low"
+    },
+    {
+     "answer": "-dronate",
+     "tier": "low"
     }
    ]
   },
@@ -1325,7 +1650,11 @@
       "Me",
       "CH3",
       "Methyl group",
-      "Me group"
+      "Me group",
+      "Alanine side chain",
+      "metil",
+      "angular methyl",
+      "gem-dimethyl"
      ]
     },
     {
@@ -1336,7 +1665,8 @@
       "C2H5",
       "CH2CH3",
       "Ethyl group",
-      "Et group"
+      "Et group",
+      "Ethan-1-yl"
      ]
     },
     {
@@ -1366,7 +1696,9 @@
       "i-propyl group",
       "iPr group",
       "propan-2-yl group",
-      "1-methylethyl group"
+      "1-methylethyl group",
+      "Valine side chain",
+      "isopropanyl"
      ]
     },
     {
@@ -1381,7 +1713,8 @@
       "t-butyl group",
       "tBu group",
       "tertiary butyl group",
-      "1,1-dimethylethyl group"
+      "1,1-dimethylethyl group",
+      "terbutyl"
      ]
     },
     {
@@ -1394,7 +1727,9 @@
       "Butyl group",
       "n-butyl group",
       "nBu group",
-      "Bu group"
+      "Bu group",
+      "Normal butyl",
+      "butan-1-yl"
      ]
     },
     {
@@ -1436,7 +1771,8 @@
       "sBu group",
       "secondary butyl group",
       "butan-2-yl group",
-      "1-methylpropyl group"
+      "1-methylpropyl group",
+      "Isoleucine side chain"
      ]
     },
     {
@@ -1449,7 +1785,8 @@
       "Isobutyl group",
       "i-butyl group",
       "iBu group",
-      "2-methylpropyl group"
+      "2-methylpropyl group",
+      "Leucine side chain"
      ]
     },
     {
@@ -1458,7 +1795,8 @@
      "aliases": [
       "cPr",
       "Cyclopropyl group",
-      "cPr group"
+      "cPr group",
+      "Cyclopropanyl"
      ]
     },
     {
@@ -1578,7 +1916,8 @@
      "aliases": [
       "cyclopropanemethyl",
       "Cyclopropylmethyl group",
-      "cyclopropanemethyl group"
+      "cyclopropanemethyl group",
+      "Cyclopropylcarbinyl"
      ]
     },
     {
@@ -1774,7 +2113,65 @@
     },
     {
      "answer": "Methylidyne",
+     "tier": "low",
+     "aliases": [
+      "Carbyne"
+     ]
+    },
+    {
+     "answer": "Methine",
+     "tier": "low",
+     "aliases": [
+      "methyne",
+      "methine group"
+     ]
+    },
+    {
+     "answer": "Isobutenyl",
+     "tier": "low",
+     "aliases": [
+      "2-methylprop-1-enyl",
+      "2-methylpropenyl"
+     ]
+    },
+    {
+     "answer": "1-Methylallyl",
+     "tier": "low",
+     "aliases": [
+      "but-3-en-2-yl"
+     ]
+    },
+    {
+     "answer": "1-Methylpropargyl",
+     "tier": "low",
+     "aliases": [
+      "but-3-yn-2-yl"
+     ]
+    },
+    {
+     "answer": "But-2-en-2-yl",
+     "tier": "low",
+     "aliases": [
+      "buten-2-yl"
+     ]
+    },
+    {
+     "answer": "Cyclobutylidene",
      "tier": "low"
+    },
+    {
+     "answer": "Butenynyl",
+     "tier": "low",
+     "aliases": [
+      "enynyl"
+     ]
+    },
+    {
+     "answer": "Butadiynyl",
+     "tier": "low",
+     "aliases": [
+      "diynyl"
+     ]
     }
    ],
    "reject": [
@@ -3172,7 +3569,8 @@
      "tier": "well",
      "aliases": [
       "rectus",
-      "R,R"
+      "R,R",
+      "R-configured"
      ]
     },
     {
@@ -3180,21 +3578,27 @@
      "tier": "well",
      "aliases": [
       "sinister",
-      "S,S"
+      "S,S",
+      "es-"
      ]
     },
     {
      "answer": "cis",
      "tier": "well",
      "aliases": [
-      "cis/trans"
+      "cis/trans",
+      "Cisoid",
+      "cis-fused"
      ]
     },
     {
      "answer": "trans",
      "tier": "high",
      "aliases": [
-      "t"
+      "t",
+      "Transoid",
+      "trans-fused",
+      "trans-trans"
      ]
     },
     {
@@ -3209,7 +3613,8 @@
      "answer": "Z",
      "tier": "high",
      "aliases": [
-      "zusammen"
+      "zusammen",
+      "Z-configured"
      ]
     },
     {
@@ -3228,12 +3633,18 @@
       "alpha anomer",
       "beta anomer",
       "a anomer",
-      "anomer"
+      "anomer",
+      "alfa",
+      "alpha-D",
+      "anomeric"
      ]
     },
     {
      "answer": "beta",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "beta-L"
+     ]
     },
     {
      "answer": "racemic",
@@ -3279,7 +3690,10 @@
     },
     {
      "answer": "endo",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "endo/exo"
+     ]
     },
     {
      "answer": "exo",
@@ -3291,7 +3705,10 @@
     },
     {
      "answer": "erythro",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "erythro/threo"
+     ]
     },
     {
      "answer": "fac",
@@ -3324,7 +3741,11 @@
     },
     {
      "answer": "P",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Helical",
+      "helicity"
+     ]
     },
     {
      "answer": "M",
@@ -3354,11 +3775,18 @@
     },
     {
      "answer": "epi",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Epimer",
+      "epimeric"
+     ]
     },
     {
      "answer": "ent",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "enantio-"
+     ]
     },
     {
      "answer": "allo",
@@ -3370,7 +3798,10 @@
     },
     {
      "answer": "gluco",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "D-gluco"
+     ]
     },
     {
      "answer": "galacto",
@@ -3386,7 +3817,10 @@
     },
     {
      "answer": "ribo",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "L-ribo"
+     ]
     },
     {
      "answer": "xylo",
@@ -3485,7 +3919,18 @@
       "enantiopure",
       "enantiomerically pure",
       "scalemic",
-      "optically active"
+      "optically active",
+      "Enantiomer",
+      "enantiomeric",
+      "enantioenriched",
+      "homochiral",
+      "heterochiral",
+      "axial chirality",
+      "planar chirality",
+      "point chirality",
+      "stereogenic",
+      "optical",
+      "optical isomer"
      ]
     },
     {
@@ -3517,6 +3962,72 @@
     {
      "answer": "staggered",
      "tier": "low"
+    },
+    {
+     "answer": "Diastereo",
+     "tier": "low",
+     "aliases": [
+      "diastereomer",
+      "diastereomeric"
+     ]
+    },
+    {
+     "answer": "Atrop-",
+     "tier": "low",
+     "aliases": [
+      "atrop-",
+      "atropisomer",
+      "atropisomeric"
+     ]
+    },
+    {
+     "answer": "Isotactic",
+     "tier": "low"
+    },
+    {
+     "answer": "Syndiotactic",
+     "tier": "low"
+    },
+    {
+     "answer": "Atactic",
+     "tier": "low",
+     "aliases": [
+      "tactic"
+     ]
+    },
+    {
+     "answer": "Like/unlike",
+     "tier": "low",
+     "aliases": [
+      "like/unlike",
+      "like",
+      "unlike",
+      "lk",
+      "ul"
+     ]
+    },
+    {
+     "answer": "Pref/parf",
+     "tier": "low",
+     "aliases": [
+      "pref/parf",
+      "pref",
+      "parf"
+     ]
+    },
+    {
+     "answer": "sn-",
+     "tier": "low",
+     "aliases": [
+      "stereospecific numbering"
+     ]
+    },
+    {
+     "answer": "in-out",
+     "tier": "low",
+     "aliases": [
+      "out-in"
+     ]
     }
    ],
    "reject": [
@@ -3553,7 +4064,8 @@
       "4C1",
       "chair form",
       "1C4",
-      "cyclohexane chair"
+      "cyclohexane chair",
+      "Inverted chair"
      ]
     },
     {
@@ -3561,7 +4073,9 @@
      "tier": "well",
      "aliases": [
       "boat conformation",
-      "boat form"
+      "boat form",
+      "Distorted boat",
+      "bent boat"
      ]
     },
     {
@@ -3583,7 +4097,11 @@
      "tier": "high",
      "aliases": [
       "synclinal",
-      "gauche conformation"
+      "gauche conformation",
+      "g+",
+      "double gauche",
+      "s-gauche",
+      "gauche-gauche"
      ]
     },
     {
@@ -3601,7 +4119,9 @@
      "aliases": [
       "skew boat",
       "twisted boat",
-      "skew"
+      "skew",
+      "Skewed",
+      "skewed boat"
      ]
     },
     {
@@ -3615,7 +4135,8 @@
      "answer": "Envelope",
      "tier": "mid",
      "aliases": [
-      "envelope conformation"
+      "envelope conformation",
+      "envlope"
      ]
     },
     {
@@ -3698,7 +4219,8 @@
       "sofa conformation",
       "sofas",
       "sofa form",
-      "sofa conformer"
+      "sofa conformer",
+      "half boat"
      ]
     },
     {
@@ -3718,30 +4240,44 @@
     },
     {
      "answer": "Boat-chair",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Chair-boat"
+     ]
     },
     {
      "answer": "Puckered",
      "tier": "low",
      "aliases": [
       "butterfly",
-      "puckered ring"
+      "puckered ring",
+      "Folded",
+      "creased"
      ]
     },
     {
      "answer": "Zigzag",
      "tier": "low",
      "aliases": [
-      "all-anti"
+      "all-anti",
+      "Extended",
+      "extended conformation"
      ]
     },
     {
      "answer": "Twist-chair",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Twisted chair"
+     ]
     },
     {
      "answer": "Cone",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Bowl",
+      "bowl conformation"
+     ]
     },
     {
      "answer": "Boat-boat",
@@ -3750,6 +4286,98 @@
     {
      "answer": "Partial cone",
      "tier": "low"
+    },
+    {
+     "answer": "Periplanar",
+     "tier": "low"
+    },
+    {
+     "answer": "Saddle",
+     "tier": "low",
+     "aliases": [
+      "saddle shaped"
+     ]
+    },
+    {
+     "answer": "Sugar pucker",
+     "tier": "low",
+     "aliases": [
+      "C2'-exo",
+      "C3'-exo",
+      "C4'-exo",
+      "O4'-endo"
+     ]
+    },
+    {
+     "answer": "W conformation",
+     "tier": "low",
+     "aliases": [
+      "W",
+      "W-shaped"
+     ]
+    },
+    {
+     "answer": "U conformation",
+     "tier": "low",
+     "aliases": [
+      "U"
+     ]
+    },
+    {
+     "answer": "Sickle",
+     "tier": "low",
+     "aliases": [
+      "sickle conformation"
+     ]
+    },
+    {
+     "answer": "1,3-Alternate",
+     "tier": "low"
+    },
+    {
+     "answer": "1,2-Alternate",
+     "tier": "low"
+    },
+    {
+     "answer": "Chair-chair",
+     "tier": "low",
+     "aliases": [
+      "double chair"
+     ]
+    },
+    {
+     "answer": "Perpendicular",
+     "tier": "low",
+     "aliases": [
+      "orthogonal"
+     ]
+    },
+    {
+     "answer": "Syn pentane",
+     "tier": "low",
+     "aliases": [
+      "syn pentane"
+     ]
+    },
+    {
+     "answer": "Propeller",
+     "tier": "low"
+    },
+    {
+     "answer": "Helical",
+     "tier": "low",
+     "aliases": [
+      "helix"
+     ]
+    },
+    {
+     "answer": "Trans-gauche",
+     "tier": "low",
+     "aliases": [
+      "tg",
+      "gg",
+      "gt"
+     ]
     }
    ],
    "reject": [
@@ -3774,14 +4402,21 @@
      "answer": "Pyrrole",
      "tier": "well",
      "aliases": [
-      "1H-pyrrole"
+      "1H-pyrrole",
+      "Pyrrolyl",
+      "pyrolle",
+      "pyrol",
+      "pyrole",
+      "pyrrolide"
      ]
     },
     {
      "answer": "Furan",
      "tier": "well",
      "aliases": [
-      "furyl"
+      "furyl",
+      "furane",
+      "furfural"
      ]
     },
     {
@@ -3789,28 +4424,40 @@
      "tier": "well",
      "aliases": [
       "1H-imidazole",
-      "1,3-diazole"
+      "1,3-diazole",
+      "Imidazol",
+      "imidazolyl",
+      "immidazole",
+      "imidazolate",
+      "histidine",
+      "N-methylimidazole",
+      "diazole"
      ]
     },
     {
      "answer": "Thiophene",
      "tier": "high",
      "aliases": [
-      "thienyl"
+      "thienyl",
+      "Thiophen",
+      "thiofene"
      ]
     },
     {
      "answer": "Thiazole",
      "tier": "high",
      "aliases": [
-      "1,3-thiazole"
+      "1,3-thiazole",
+      "thiazol"
      ]
     },
     {
      "answer": "Oxazole",
      "tier": "high",
      "aliases": [
-      "1,3-oxazole"
+      "1,3-oxazole",
+      "Oxazol",
+      "oxazolyl"
      ]
     },
     {
@@ -3818,7 +4465,9 @@
      "tier": "high",
      "aliases": [
       "1H-pyrazole",
-      "1,2-diazole"
+      "1,2-diazole",
+      "Pyrazol",
+      "pyrazolyl"
      ]
     },
     {
@@ -3827,7 +4476,9 @@
      "aliases": [
       "triazole",
       "1H-1,2,3-triazole",
-      "v-triazole"
+      "v-triazole",
+      "Triazol",
+      "triazolyl"
      ]
     },
     {
@@ -3835,7 +4486,8 @@
      "tier": "mid",
      "aliases": [
       "1H-1,2,4-triazole",
-      "s-triazole"
+      "s-triazole",
+      "1,3,4-Triazole"
      ]
     },
     {
@@ -3843,14 +4495,19 @@
      "tier": "mid",
      "aliases": [
       "1H-tetrazole",
-      "2H-tetrazole"
+      "2H-tetrazole",
+      "Tetrazol",
+      "tetrazolyl",
+      "tetrazolate"
      ]
     },
     {
      "answer": "Isoxazole",
      "tier": "mid",
      "aliases": [
-      "1,2-oxazole"
+      "1,2-oxazole",
+      "Isoxazol",
+      "isoxazolyl"
      ]
     },
     {
@@ -3864,7 +4521,8 @@
      "answer": "1,2,4-Oxadiazole",
      "tier": "low",
      "aliases": [
-      "oxadiazole"
+      "oxadiazole",
+      "Oxadiazol"
      ]
     },
     {
@@ -3890,7 +4548,9 @@
      "answer": "Imidazolium",
      "tier": "low",
      "aliases": [
-      "imidazolium ion"
+      "imidazolium ion",
+      "NHC",
+      "N-heterocyclic carbene"
      ]
     },
     {
@@ -3990,14 +4650,17 @@
      "tier": "high",
      "aliases": [
       "1H-indole",
-      "indolyl"
+      "indolyl",
+      "Indol",
+      "tryptophan"
      ]
     },
     {
      "answer": "Benzimidazole",
      "tier": "mid",
      "aliases": [
-      "benzoimidazole"
+      "benzoimidazole",
+      "Benzimidazol"
      ]
     },
     {
@@ -4010,7 +4673,10 @@
       "xanthine",
       "purine ring",
       "9H-purine",
-      "7H-purine"
+      "7H-purine",
+      "Caffeine",
+      "theobromine",
+      "uric acid"
      ]
     },
     {
@@ -4095,6 +4761,39 @@
      "aliases": [
       "1,2-benzisoxazole"
      ]
+    },
+    {
+     "answer": "Azole",
+     "tier": "low",
+     "aliases": [
+      "azoles"
+     ]
+    },
+    {
+     "answer": "Sydnone",
+     "tier": "low",
+     "aliases": [
+      "munchnone"
+     ]
+    },
+    {
+     "answer": "Dithiolium",
+     "tier": "low"
+    },
+    {
+     "answer": "Thienothiophene",
+     "tier": "low",
+     "aliases": [
+      "thienofuran"
+     ]
+    },
+    {
+     "answer": "Imidazopyridine",
+     "tier": "low"
+    },
+    {
+     "answer": "Pyrrolopyrimidine",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -4131,7 +4830,8 @@
      "tier": "well",
      "aliases": [
       "oxalate",
-      "ethanedioic acid"
+      "ethanedioic acid",
+      "oxalic"
      ]
     },
     {
@@ -4157,7 +4857,8 @@
      "tier": "high",
      "aliases": [
       "fumarate",
-      "trans-butenedioic acid"
+      "trans-butenedioic acid",
+      "fumaric"
      ]
     },
     {
@@ -4165,7 +4866,8 @@
      "tier": "high",
      "aliases": [
       "maleate",
-      "cis-butenedioic acid"
+      "cis-butenedioic acid",
+      "maleic"
      ]
     },
     {
@@ -4181,7 +4883,8 @@
      "tier": "high",
      "aliases": [
       "malate",
-      "hydroxysuccinic acid"
+      "hydroxysuccinic acid",
+      "malic"
      ]
     },
     {
@@ -4189,7 +4892,8 @@
      "tier": "high",
      "aliases": [
       "adipate",
-      "hexanedioic acid"
+      "hexanedioic acid",
+      "adipic"
      ]
     },
     {
@@ -4197,7 +4901,8 @@
      "tier": "high",
      "aliases": [
       "glutarate",
-      "pentanedioic acid"
+      "pentanedioic acid",
+      "glutaric"
      ]
     },
     {
@@ -4227,14 +4932,16 @@
      "tier": "mid",
      "aliases": [
       "phthalate",
-      "o-phthalic acid"
+      "o-phthalic acid",
+      "phthalic"
      ]
     },
     {
      "answer": "Terephthalic acid",
      "tier": "mid",
      "aliases": [
-      "terephthalate"
+      "terephthalate",
+      "terephthalic"
      ]
     },
     {
@@ -4262,7 +4969,8 @@
      "answer": "Itaconic acid",
      "tier": "mid",
      "aliases": [
-      "itaconate"
+      "itaconate",
+      "itaconic"
      ]
     },
     {
@@ -4279,7 +4987,8 @@
      "tier": "mid",
      "aliases": [
       "sebacate",
-      "decanedioic acid"
+      "decanedioic acid",
+      "sebacic"
      ]
     },
     {
@@ -4287,7 +4996,10 @@
      "tier": "mid",
      "aliases": [
       "azelate",
-      "nonanedioic acid"
+      "nonanedioic acid",
+      "Azelaic",
+      "The Ordinary azelaic acid",
+      "Finacea"
      ]
     },
     {
@@ -4326,7 +5038,8 @@
      "answer": "Muconic acid",
      "tier": "low",
      "aliases": [
-      "muconate"
+      "muconate",
+      "muconic"
      ]
     },
     {
@@ -4933,6 +5646,45 @@
     {
      "answer": "Uvitic acid",
      "tier": "low"
+    },
+    {
+     "answer": "Chelidonic acid",
+     "tier": "low",
+     "aliases": [
+      "chelidonate"
+     ]
+    },
+    {
+     "answer": "Ertapenem",
+     "tier": "low",
+     "aliases": [
+      "Invanz"
+     ]
+    },
+    {
+     "answer": "N-Oxalylglycine",
+     "tier": "low",
+     "aliases": [
+      "NOG",
+      "oxalylglycine"
+     ]
+    },
+    {
+     "answer": "Ethylenediaminediacetic acid",
+     "tier": "low",
+     "aliases": [
+      "EDDA"
+     ]
+    },
+    {
+     "answer": "Pyridinedicarboxylic acid",
+     "tier": "low",
+     "aliases": [
+      "2,4-PDCA",
+      "lutidinic acid",
+      "isocinchomeronic acid",
+      "cinchomeronic acid"
+     ]
     }
    ],
    "reject": [
@@ -5113,7 +5865,9 @@
      "tier": "low",
      "aliases": [
       "windowpane",
-      "fenestranes"
+      "fenestranes",
+      "Broken windowpane",
+      "broken window"
      ]
     },
     {
@@ -5203,7 +5957,9 @@
      "tier": "low",
      "aliases": [
       "trefoil knot",
-      "knotane"
+      "knotane",
+      "Molecular knot (knot)",
+      "knot"
      ]
     },
     {
@@ -5284,7 +6040,9 @@
      "answer": "Nanobelt",
      "tier": "low",
      "aliases": [
-      "carbon nanobelt"
+      "carbon nanobelt",
+      "Molecular belt",
+      "belt"
      ]
     },
     {
@@ -5336,18 +6094,26 @@
     },
     {
      "answer": "Molecular wheel",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Molecular wheel (wheel)",
+      "wheel"
+     ]
     },
     {
      "answer": "Bowtiediene",
      "tier": "low",
      "aliases": [
-      "spiropentadiene"
+      "spiropentadiene",
+      "bowtie"
      ]
     },
     {
      "answer": "Pterodactylane",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Pterodactyladiene"
+     ]
     },
     {
      "answer": "Volleyballene",
@@ -5412,7 +6178,11 @@
     },
     {
      "answer": "Triptycene",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Iptycene",
+      "pentiptycene"
+     ]
     },
     {
      "answer": "Buckybowl",
@@ -5422,6 +6192,66 @@
       "buckybowls",
       "bowl"
      ]
+    },
+    {
+     "answer": "Cavitand",
+     "tier": "low",
+     "aliases": [
+      "cavitands"
+     ]
+    },
+    {
+     "answer": "Carcerand",
+     "tier": "low",
+     "aliases": [
+      "hemicarcerand"
+     ]
+    },
+    {
+     "answer": "Cryptand",
+     "tier": "low",
+     "aliases": [
+      "cryptands",
+      "cryptophane"
+     ]
+    },
+    {
+     "answer": "Starphene",
+     "tier": "low",
+     "aliases": [
+      "starphenes"
+     ]
+    },
+    {
+     "answer": "Molecular clip",
+     "tier": "low",
+     "aliases": [
+      "clip"
+     ]
+    },
+    {
+     "answer": "Clathrin",
+     "tier": "low"
+    },
+    {
+     "answer": "Staffane",
+     "tier": "low",
+     "aliases": [
+      "staffanes"
+     ]
+    },
+    {
+     "answer": "Tennis ball capsule",
+     "tier": "low",
+     "aliases": [
+      "tennis ball",
+      "Rebek's tennis ball",
+      "softball"
+     ]
+    },
+    {
+     "answer": "Molecular square",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6332,7 +7162,8 @@
       "mercapto group",
       "sulfanyl group",
       "thiophenol",
-      "thiophenols"
+      "thiophenols",
+      "Enethiol"
      ]
     },
     {
@@ -6361,7 +7192,10 @@
       "sulfide group",
       "sulphide group",
       "alkyl sulfide group",
-      "aryl sulfide group"
+      "aryl sulfide group",
+      "Thioglycoside",
+      "thiophenyl",
+      "phenylthio"
      ]
     },
     {
@@ -6370,7 +7204,8 @@
      "aliases": [
       "thiolester",
       "Thioester group",
-      "thiolester group"
+      "thiolester group",
+      "Thioate"
      ]
     },
     {
@@ -6392,7 +7227,15 @@
       "sulphone",
       "Sulfone group",
       "sulfonyl group",
-      "sulphone group"
+      "sulphone group",
+      "SO2",
+      "disulfone",
+      "sulfolane",
+      "benzenesulfonyl",
+      "besyl",
+      "besylate",
+      "brosyl",
+      "brosylate"
      ]
     },
     {
@@ -6403,7 +7246,9 @@
       "sulphoxide",
       "Sulfoxide group",
       "sulfinyl group",
-      "sulphoxide group"
+      "sulphoxide group",
+      "Thionyl",
+      "S=O"
      ]
     },
     {
@@ -6666,7 +7511,8 @@
      "answer": "Thioacid",
      "tier": "low",
      "aliases": [
-      "thiocarboxylic acid"
+      "thiocarboxylic acid",
+      "Thiocarboxylate"
      ]
     },
     {
@@ -6999,7 +7845,9 @@
      "tier": "low",
      "aliases": [
       "thiocarbonyl group",
-      "C=S"
+      "C=S",
+      "Thioxo",
+      "thioyl"
      ]
     },
     {
@@ -7032,6 +7880,32 @@
      "aliases": [
       "thiazole ring",
       "thiazolyl"
+     ]
+    },
+    {
+     "answer": "Sulfine",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulfene",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiazolidine",
+     "tier": "low",
+     "aliases": [
+      "thiazoline"
+     ]
+    },
+    {
+     "answer": "Thiadiazole",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiolane",
+     "tier": "low",
+     "aliases": [
+      "tetrahydrothiophene"
      ]
     }
    ],

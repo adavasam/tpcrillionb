@@ -305,7 +305,9 @@
       "TFA",
       "trifluoroacetamide",
       "Tfac",
-      "trifluoroacetate"
+      "trifluoroacetate",
+      "TFA group",
+      "trifluoroacetyl group"
      ]
     },
     {
@@ -628,6 +630,124 @@
       "2-Cl-Z",
       "ClZ"
      ]
+    },
+    {
+     "answer": "Pbf",
+     "tier": "low",
+     "aliases": [
+      "pentamethyldihydrobenzofuransulfonyl"
+     ]
+    },
+    {
+     "answer": "Pmc",
+     "tier": "low",
+     "aliases": [
+      "pentamethylchromansulfonyl"
+     ]
+    },
+    {
+     "answer": "Mtr",
+     "tier": "low",
+     "aliases": [
+      "4-methoxy-2,3,6-trimethylbenzenesulfonyl"
+     ]
+    },
+    {
+     "answer": "NPPOC",
+     "tier": "low",
+     "aliases": [
+      "2-(2-nitrophenyl)propoxycarbonyl"
+     ]
+    },
+    {
+     "answer": "Photolabile group (photocage)",
+     "tier": "low",
+     "aliases": [
+      "photocage",
+      "photocaging group",
+      "photolabile protecting group",
+      "photoremovable group",
+      "caging group"
+     ]
+    },
+    {
+     "answer": "EOM",
+     "tier": "low",
+     "aliases": [
+      "ethoxymethyl",
+      "EOM ether"
+     ]
+    },
+    {
+     "answer": "2'-ACE",
+     "tier": "low",
+     "aliases": [
+      "ACE orthoester",
+      "bis(2-acetoxyethoxy)methyl"
+     ]
+    },
+    {
+     "answer": "DEIPS",
+     "tier": "low",
+     "aliases": [
+      "diethylisopropylsilyl"
+     ]
+    },
+    {
+     "answer": "Dinitrophenyl",
+     "tier": "low",
+     "aliases": [
+      "DNP",
+      "2,4-dinitrophenyl",
+      "Dnp group"
+     ]
+    },
+    {
+     "answer": "Bsmoc",
+     "tier": "low",
+     "aliases": [
+      "1,1-dioxobenzo[b]thiophene-2-ylmethyloxycarbonyl"
+     ]
+    },
+    {
+     "answer": "Poc",
+     "tier": "low",
+     "aliases": [
+      "propargyloxycarbonyl"
+     ]
+    },
+    {
+     "answer": "Azoc",
+     "tier": "low",
+     "aliases": [
+      "azidomethoxycarbonyl",
+      "azidomethyloxycarbonyl"
+     ]
+    },
+    {
+     "answer": "Azide (masked amine)",
+     "tier": "low",
+     "aliases": [
+      "azide",
+      "azido",
+      "azido group"
+     ]
+    },
+    {
+     "answer": "Pixyl",
+     "tier": "low",
+     "aliases": [
+      "Px",
+      "9-phenylxanthen-9-yl"
+     ]
+    },
+    {
+     "answer": "Adoc",
+     "tier": "low",
+     "aliases": [
+      "adamantyloxycarbonyl",
+      "1-adamantyloxycarbonyl"
+     ]
     }
    ],
    "reject": [
@@ -735,7 +855,8 @@
       "nitroxyl radical",
       "nitroxide",
       "nitroxyl",
-      "TEMPO radical"
+      "TEMPO radical",
+      "copper TEMPO"
      ]
     },
     {
@@ -793,7 +914,10 @@
      "tier": "mid",
      "aliases": [
       "2-iodoxybenzoic acid",
-      "iodoxybenzoic acid"
+      "iodoxybenzoic acid",
+      "Stabilized IBX",
+      "SIBX",
+      "stabilised IBX"
      ]
     },
     {
@@ -804,7 +928,10 @@
       "Ley-Griffith",
       "Ley oxidation",
       "perruthenate",
-      "TPAP/NMO"
+      "TPAP/NMO",
+      "Ley reagent",
+      "Ley's reagent",
+      "Ley catalyst"
      ]
     },
     {
@@ -973,7 +1100,8 @@
       "ruthenium",
       "RuCl3",
       "ruthenium trichloride",
-      "RuO2"
+      "RuO2",
+      "RuCl3 NaIO4"
      ]
     },
     {
@@ -1065,7 +1193,8 @@
      "answer": "TFAA",
      "tier": "low",
      "aliases": [
-      "trifluoroacetic anhydride"
+      "trifluoroacetic anhydride",
+      "TFAA DMSO"
      ]
     },
     {
@@ -1167,6 +1296,58 @@
       "iodine(III)",
       "iodine(V)",
       "iodosobenzene"
+     ]
+    },
+    {
+     "answer": "Sodium chlorite",
+     "tier": "low",
+     "aliases": [
+      "NaClO2"
+     ]
+    },
+    {
+     "answer": "Alcohol dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "ADH"
+     ]
+    },
+    {
+     "answer": "Alcohol oxidase",
+     "tier": "low",
+     "aliases": [
+      "AOX"
+     ]
+    },
+    {
+     "answer": "Galactose oxidase",
+     "tier": "low",
+     "aliases": [
+      "GOase"
+     ]
+    },
+    {
+     "answer": "Laccase",
+     "tier": "low",
+     "aliases": [
+      "laccase TEMPO"
+     ]
+    },
+    {
+     "answer": "Cytochrome P450",
+     "tier": "low",
+     "aliases": [
+      "P450",
+      "CYP450",
+      "cytochrome P450s"
+     ]
+    },
+    {
+     "answer": "Shvo catalyst",
+     "tier": "low",
+     "aliases": [
+      "Shvo's catalyst",
+      "Shvo"
      ]
     }
    ],
@@ -1979,7 +2160,10 @@
       "carboxylic acids",
       "carboxyl group",
       "carboxy group",
-      "dicarboxylic acid"
+      "dicarboxylic acid",
+      "Carboxylic acid salt",
+      "salt of acid",
+      "carboxylate salt"
      ]
     },
     {
@@ -1989,7 +2173,9 @@
       "amides",
       "primary amide",
       "tertiary amide",
-      "carboxamide"
+      "carboxamide",
+      "Formamide",
+      "formamides"
      ]
     },
     {
@@ -2301,6 +2487,71 @@
      "tier": "low",
      "aliases": [
       "oxetanes"
+     ]
+    },
+    {
+     "answer": "Acyl azide",
+     "tier": "low",
+     "aliases": [
+      "acyl azides"
+     ]
+    },
+    {
+     "answer": "Hydrazide",
+     "tier": "low",
+     "aliases": [
+      "hydrazides",
+      "acyl hydrazide"
+     ]
+    },
+    {
+     "answer": "Ozonide",
+     "tier": "low",
+     "aliases": [
+      "ozonides"
+     ]
+    },
+    {
+     "answer": "Phosphine oxide",
+     "tier": "low",
+     "aliases": [
+      "phosphine oxides"
+     ]
+    },
+    {
+     "answer": "Thioamide",
+     "tier": "low",
+     "aliases": [
+      "thioamides"
+     ]
+    },
+    {
+     "answer": "Nitroso",
+     "tier": "low",
+     "aliases": [
+      "nitroso group",
+      "nitroso compound"
+     ]
+    },
+    {
+     "answer": "Chloroformate",
+     "tier": "low",
+     "aliases": [
+      "chloroformates"
+     ]
+    },
+    {
+     "answer": "Nitrone",
+     "tier": "low",
+     "aliases": [
+      "nitrones"
+     ]
+    },
+    {
+     "answer": "Carbamoyl chloride",
+     "tier": "low",
+     "aliases": [
+      "carbamoyl chlorides"
      ]
     }
    ],
@@ -2912,7 +3163,10 @@
       "Jacobsen salen",
       "Jacobsen ligand",
       "Jacobsen's",
-      "Jacobsen's ligand"
+      "Jacobsen's ligand",
+      "Katsuki catalyst",
+      "Katsuki",
+      "Jacobsen-Katsuki"
      ]
     },
     {
@@ -2921,7 +3175,10 @@
      "aliases": [
       "Noyori",
       "Noyori's",
-      "Noyori's catalyst"
+      "Noyori's catalyst",
+      "Noyori-Ikariya catalyst",
+      "Noyori-Ikariya",
+      "Ikariya"
      ]
     },
     {
@@ -3370,7 +3627,9 @@
       "Woodward",
       "Woodward reagent",
       "Woodward's",
-      "Woodward's reagent"
+      "Woodward's reagent",
+      "Woodward's K",
+      "Woodward K"
      ]
     },
     {
@@ -3456,7 +3715,8 @@
       "Hayashi catalyst",
       "Hayashi's catalyst",
       "Jorgensen-Hayashi's",
-      "Jorgensen-Hayashi's catalyst"
+      "Jorgensen-Hayashi's catalyst",
+      "Hayashi-Jorgensen"
      ]
     },
     {
@@ -3849,7 +4109,9 @@
      "aliases": [
       "Pfaltz",
       "Pfaltz's",
-      "Pfaltz's catalyst"
+      "Pfaltz's catalyst",
+      "Pfaltz PHOX",
+      "Pfaltz PHOX ligand"
      ]
     },
     {
@@ -3905,7 +4167,9 @@
       "turbo Grignard",
       "Knochel Grignard",
       "Knochel's Grignard",
-      "turbo grignards"
+      "turbo grignards",
+      "Knochel turbo Grignard",
+      "Knochel turbo-Grignard reagent"
      ]
     },
     {
@@ -4181,6 +4445,205 @@
       "Negishi",
       "Negishi's reagent"
      ]
+    },
+    {
+     "answer": "Still-Gennari reagent",
+     "tier": "low",
+     "aliases": [
+      "Still-Gennari",
+      "Still-Gennari phosphonate"
+     ]
+    },
+    {
+     "answer": "Ando phosphonate",
+     "tier": "low",
+     "aliases": [
+      "Ando",
+      "Ando reagent"
+     ]
+    },
+    {
+     "answer": "Weinreb amide",
+     "tier": "low",
+     "aliases": [
+      "Weinreb",
+      "Weinreb's amide"
+     ]
+    },
+    {
+     "answer": "Hartwig catalyst",
+     "tier": "low",
+     "aliases": [
+      "Hartwig",
+      "Hartwig ligand"
+     ]
+    },
+    {
+     "answer": "Baran diversinates",
+     "tier": "low",
+     "aliases": [
+      "Baran",
+      "Baran reagent",
+      "Baran Diversinate"
+     ]
+    },
+    {
+     "answer": "Yamaguchi reagent",
+     "tier": "low",
+     "aliases": [
+      "Yamaguchi",
+      "Yamaguchi's reagent"
+     ]
+    },
+    {
+     "answer": "Shiina reagent",
+     "tier": "low",
+     "aliases": [
+      "Shiina",
+      "Shiina's reagent"
+     ]
+    },
+    {
+     "answer": "Kobayashi aryne precursor",
+     "tier": "low",
+     "aliases": [
+      "Kobayashi",
+      "Kobayashi precursor",
+      "Kobayashi reagent"
+     ]
+    },
+    {
+     "answer": "Julia-Kocienski reagent",
+     "tier": "low",
+     "aliases": [
+      "Julia",
+      "Kocienski",
+      "Julia-Kocienski",
+      "Julia sulfone"
+     ]
+    },
+    {
+     "answer": "Normant reagent",
+     "tier": "low",
+     "aliases": [
+      "Normant",
+      "Normant cuprate"
+     ]
+    },
+    {
+     "answer": "Stahl catalyst",
+     "tier": "low",
+     "aliases": [
+      "Stahl",
+      "Stahl's catalyst"
+     ]
+    },
+    {
+     "answer": "Fu catalyst",
+     "tier": "low",
+     "aliases": [
+      "Fu",
+      "Fu's catalyst",
+      "Fu ligand"
+     ]
+    },
+    {
+     "answer": "Du Bois catalyst",
+     "tier": "low",
+     "aliases": [
+      "DuBois",
+      "Du Bois's catalyst"
+     ]
+    },
+    {
+     "answer": "Davies catalyst",
+     "tier": "low",
+     "aliases": [
+      "Davies",
+      "Davies's catalyst"
+     ]
+    },
+    {
+     "answer": "Doyle catalyst",
+     "tier": "low",
+     "aliases": [
+      "Doyle",
+      "Doyle's catalyst"
+     ]
+    },
+    {
+     "answer": "Nozaki-Hiyama-Kishi reagent",
+     "tier": "low",
+     "aliases": [
+      "Nozaki",
+      "Kishi",
+      "Nozaki-Hiyama-Kishi",
+      "Nozaki-Hiyama"
+     ]
+    },
+    {
+     "answer": "Rawal diene",
+     "tier": "low",
+     "aliases": [
+      "Rawal",
+      "Rawal's diene"
+     ]
+    },
+    {
+     "answer": "Akiyama-Terada catalyst",
+     "tier": "low",
+     "aliases": [
+      "Akiyama-Terada",
+      "Akiyama",
+      "Terada"
+     ]
+    },
+    {
+     "answer": "Midland reagent",
+     "tier": "low",
+     "aliases": [
+      "Midland",
+      "Midland Alpine borane"
+     ]
+    },
+    {
+     "answer": "Kulinkovich reagent",
+     "tier": "low",
+     "aliases": [
+      "Kulinkovich"
+     ]
+    },
+    {
+     "answer": "Bronsted acid",
+     "tier": "low",
+     "aliases": [
+      "Bronsted base",
+      "Bronsted"
+     ]
+    },
+    {
+     "answer": "Nolan catalyst",
+     "tier": "low",
+     "aliases": [
+      "Nolan",
+      "Nolan's catalyst"
+     ]
+    },
+    {
+     "answer": "Rovis catalyst",
+     "tier": "low",
+     "aliases": [
+      "Rovis",
+      "Rovis's catalyst"
+     ]
+    },
+    {
+     "answer": "Bode catalyst",
+     "tier": "low",
+     "aliases": [
+      "Bode",
+      "Bode's catalyst"
+     ]
     }
    ],
    "reject": [
@@ -4225,7 +4688,8 @@
       "magnesium turnings",
       "magnesium metal",
       "magnesium ribbon",
-      "Rieke magnesium"
+      "Rieke magnesium",
+      "Mg turnings"
      ]
     },
     {
@@ -4240,7 +4704,8 @@
       "zinc-copper couple",
       "Zn-Cu couple",
       "zinc powder",
-      "zinc metal"
+      "zinc metal",
+      "Zn dust"
      ]
     },
     {
@@ -4253,7 +4718,8 @@
       "sodium metal",
       "sodium wire",
       "sodium chunks",
-      "sodium shot"
+      "sodium shot",
+      "Na sand"
      ]
     },
     {
@@ -4264,7 +4730,8 @@
       "lithium wire",
       "lithium metal",
       "lithium ribbon",
-      "lithium shot"
+      "lithium shot",
+      "Li wire"
      ]
     },
     {
@@ -4313,7 +4780,8 @@
      "answer": "Potassium",
      "tier": "mid",
      "aliases": [
-      "K"
+      "K",
+      "K metal"
      ]
     },
     {
@@ -4462,6 +4930,77 @@
      "aliases": [
       "Pb"
      ]
+    },
+    {
+     "answer": "Cesium",
+     "tier": "low",
+     "aliases": [
+      "Cs",
+      "caesium"
+     ]
+    },
+    {
+     "answer": "Rubidium",
+     "tier": "low",
+     "aliases": [
+      "Rb"
+     ]
+    },
+    {
+     "answer": "Cerium",
+     "tier": "low",
+     "aliases": [
+      "Ce"
+     ]
+    },
+    {
+     "answer": "Lanthanum",
+     "tier": "low",
+     "aliases": [
+      "La"
+     ]
+    },
+    {
+     "answer": "Strontium",
+     "tier": "low",
+     "aliases": [
+      "Sr"
+     ]
+    },
+    {
+     "answer": "Neodymium",
+     "tier": "low",
+     "aliases": [
+      "Nd"
+     ]
+    },
+    {
+     "answer": "Praseodymium",
+     "tier": "low",
+     "aliases": [
+      "Pr"
+     ]
+    },
+    {
+     "answer": "Sodium-potassium alloy",
+     "tier": "low",
+     "aliases": [
+      "NaK"
+     ]
+    },
+    {
+     "answer": "Misch metal",
+     "tier": "low",
+     "aliases": [
+      "misch metal"
+     ]
+    },
+    {
+     "answer": "Devarda's alloy",
+     "tier": "low",
+     "aliases": [
+      "Devarda"
+     ]
     }
    ],
    "reject": [
@@ -4513,7 +5052,11 @@
      "answer": "Carbon dioxide",
      "tier": "high",
      "aliases": [
-      "CO2"
+      "CO2",
+      "13CO2",
+      "11CO2",
+      "14CO2",
+      "labelled CO2"
      ]
     },
     {
@@ -4583,7 +5126,8 @@
      "answer": "Methane",
      "tier": "mid",
      "aliases": [
-      "CH4"
+      "CH4",
+      "Natural gas"
      ]
     },
     {
@@ -5006,6 +5550,40 @@
       "methyl fluoride",
       "CH3F"
      ]
+    },
+    {
+     "answer": "Cyclopropane",
+     "tier": "low"
+    },
+    {
+     "answer": "Xenon",
+     "tier": "low",
+     "aliases": [
+      "Xe"
+     ]
+    },
+    {
+     "answer": "Krypton",
+     "tier": "low",
+     "aliases": [
+      "Kr"
+     ]
+    },
+    {
+     "answer": "Chlorine dioxide",
+     "tier": "low",
+     "aliases": [
+      "ClO2"
+     ]
+    },
+    {
+     "answer": "Steam",
+     "tier": "low",
+     "aliases": [
+      "water vapor",
+      "water vapour",
+      "H2O vapor"
+     ]
     }
    ],
    "reject": [
@@ -5058,7 +5636,10 @@
       "EDAC",
       "EDC-HCl",
       "carbodiimide",
-      "1-ethyl-3-(3-dimethylaminopropyl)carbodiimide"
+      "1-ethyl-3-(3-dimethylaminopropyl)carbodiimide",
+      "water soluble carbodiimide",
+      "WSC",
+      "WSCI"
      ]
     },
     {
@@ -5180,7 +5761,10 @@
     },
     {
      "answer": "HCTU",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "HCTU DIPEA"
+     ]
     },
     {
      "answer": "Sulfo-NHS",
@@ -5596,6 +6180,158 @@
      "aliases": [
       "DPPCl",
       "Ph2P(O)Cl"
+     ]
+    },
+    {
+     "answer": "Sortase",
+     "tier": "low",
+     "aliases": [
+      "sortase A"
+     ]
+    },
+    {
+     "answer": "Peptide ligase",
+     "tier": "low",
+     "aliases": [
+      "ligase",
+      "amide ligase"
+     ]
+    },
+    {
+     "answer": "Lipase",
+     "tier": "low",
+     "aliases": [
+      "CALB",
+      "Novozym 435",
+      "Candida antarctica lipase B"
+     ]
+    },
+    {
+     "answer": "Transglutaminase",
+     "tier": "low",
+     "aliases": [
+      "meat glue"
+     ]
+    },
+    {
+     "answer": "Subtiligase",
+     "tier": "low"
+    },
+    {
+     "answer": "Peptiligase",
+     "tier": "low",
+     "aliases": [
+      "omniligase"
+     ]
+    },
+    {
+     "answer": "Butelase",
+     "tier": "low",
+     "aliases": [
+      "butelase 1"
+     ]
+    },
+    {
+     "answer": "Trypsiligase",
+     "tier": "low"
+    },
+    {
+     "answer": "Amide bond synthetase",
+     "tier": "low",
+     "aliases": [
+      "amide synthetase"
+     ]
+    },
+    {
+     "answer": "Ribosome",
+     "tier": "low",
+     "aliases": [
+      "ribosomes"
+     ]
+    },
+    {
+     "answer": "ATP",
+     "tier": "low",
+     "aliases": [
+      "adenosine triphosphate"
+     ]
+    },
+    {
+     "answer": "Phosphine",
+     "tier": "low",
+     "aliases": [
+      "triphenylphosphine",
+      "PPh3"
+     ]
+    },
+    {
+     "answer": "HSTU",
+     "tier": "low"
+    },
+    {
+     "answer": "DeoxoFluor",
+     "tier": "low"
+    },
+    {
+     "answer": "BroP",
+     "tier": "low"
+    },
+    {
+     "answer": "CIP",
+     "tier": "low",
+     "aliases": [
+      "2-chloro-1,3-dimethylimidazolidinium hexafluorophosphate"
+     ]
+    },
+    {
+     "answer": "DMC",
+     "tier": "low",
+     "aliases": [
+      "2-chloro-1,3-dimethylimidazolinium chloride"
+     ]
+    },
+    {
+     "answer": "B(OCH2CF3)3",
+     "tier": "low",
+     "aliases": [
+      "Sheppard reagent",
+      "Sheppard's reagent",
+      "tris(2,2,2-trifluoroethyl) borate"
+     ]
+    },
+    {
+     "answer": "MNBA",
+     "tier": "low",
+     "aliases": [
+      "Shiina reagent",
+      "2-methyl-6-nitrobenzoic anhydride"
+     ]
+    },
+    {
+     "answer": "HOTT",
+     "tier": "low"
+    },
+    {
+     "answer": "Mesyl chloride",
+     "tier": "low",
+     "aliases": [
+      "MsCl",
+      "methanesulfonyl chloride"
+     ]
+    },
+    {
+     "answer": "Tosyl chloride",
+     "tier": "low",
+     "aliases": [
+      "TsCl",
+      "toluenesulfonyl chloride"
+     ]
+    },
+    {
+     "answer": "BEP",
+     "tier": "low",
+     "aliases": [
+      "2-bromo-1-ethylpyridinium tetrafluoroborate"
      ]
     }
    ],

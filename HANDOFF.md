@@ -11,12 +11,15 @@ Read `README.md` first, then `content/AUTHORING.md`.
 - **Spare:** 16 approved prompts are not scheduled.
 - **Measured error rate, December 16:** fresh reviewers rechecked 1,600 random accepted answers and flagged 62. About 38
   (2.4%) were really wrong, mostly answers that were too generous. Those were fixed; the rest of the 155,000 were not rechecked.
+- **Missing answers, December 25:** testers typed 91,879 unusual answers (brands, specific examples, slang) across all
+  1,190 questions from December 27 on. 12,334 right ones were refused, so about 21,000 answers and spellings were added
+  and 241 wrong or stale ones removed. December 16 to 26 had the same treatment on December 16.
 
 ## What is left
 
-0. **Missing answers from December 27 on.** On December 16 a player found a right answer refused, and testers typing unusual
-   answers (brands, specific examples, slang) found about 1 in 7 right ones refused. December 16 to 26 was fixed. Do
-   the same for the other days: about 60 unusual guesses per question, `view.mjs --try`, add the right ones, `refresh.mjs`.
+0. **Stale aliases.** 60 flags from the December 25 pass were left alone because the wrong part was an alias, not
+   the displayed answer (for example `Moped` keeps a `Revel` alias, and `nyc-living-47` keeps `Rite Aid`). They make the
+   game generous rather than refusing anyone, so they are low priority. The full list is in the commit of that date.
 1. **Another accuracy pass** to get under 2%. Start with the newest topics and the days coming up soonest, then
    run `node tools/refresh.mjs`, which updates answers without moving any question.
 2. Read the "should count?" issues players open and fix missing answers.

@@ -22,7 +22,9 @@
      "aliases": [
       "ionisation",
       "ion",
-      "ionizing"
+      "ionizing",
+      "ionising",
+      "ionize"
      ]
     },
     {
@@ -30,7 +32,8 @@
      "tier": "high",
      "aliases": [
       "lasers",
-      "laser desorption"
+      "laser desorption",
+      "lazer"
      ]
     },
     {
@@ -48,7 +51,8 @@
      "answer": "Time",
      "tier": "high",
      "aliases": [
-      "time of flight"
+      "time of flight",
+      "flight time"
      ]
     },
     {
@@ -59,18 +63,23 @@
      "answer": "Matrix",
      "tier": "high",
      "aliases": [
-      "matrix-assisted"
+      "matrix-assisted",
+      "matrices"
      ]
     },
     {
      "answer": "Liquid",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "liquid chromatography"
+     ]
     },
     {
      "answer": "Chromatography",
      "tier": "mid",
      "aliases": [
-      "chromatograph"
+      "chromatograph",
+      "chromotography"
      ]
     },
     {
@@ -81,21 +90,25 @@
       "spray",
       "electro-spray",
       "electrospray ionization",
-      "ESI spray"
+      "ESI spray",
+      "spraying"
      ]
     },
     {
      "answer": "Desorption",
      "tier": "mid",
      "aliases": [
-      "desorb"
+      "desorb",
+      "desorbtion",
+      "disorption"
      ]
     },
     {
      "answer": "Assisted",
      "tier": "low",
      "aliases": [
-      "assist"
+      "assist",
+      "assisted laser"
      ]
     },
     {
@@ -114,14 +127,18 @@
      "answer": "Dependent",
      "tier": "low",
      "aliases": [
-      "data-dependent"
+      "data-dependent",
+      "dependant",
+      "depend",
+      "dependence"
      ]
     },
     {
      "answer": "Independent",
      "tier": "low",
      "aliases": [
-      "data-independent"
+      "data-independent",
+      "independant"
      ]
     },
     {
@@ -177,7 +194,8 @@
      "answer": "Proteomics",
      "tier": "well",
      "aliases": [
-      "proteome"
+      "proteome",
+      "single cell proteomics"
      ]
     },
     {
@@ -230,7 +248,9 @@
      "answer": "Glycomics",
      "tier": "mid",
      "aliases": [
-      "glycome"
+      "glycome",
+      "O glycomics",
+      "N-glycomics"
      ]
     },
     {
@@ -247,7 +267,8 @@
       "multi-omics",
       "integrative omics",
       "panomics",
-      "pan-omics"
+      "pan-omics",
+      "single cell multiomics"
      ]
     },
     {
@@ -305,7 +326,8 @@
      "answer": "Peptidomics",
      "tier": "low",
      "aliases": [
-      "peptidome"
+      "peptidome",
+      "Neuropeptidomics"
      ]
     },
     {
@@ -829,6 +851,60 @@
      "aliases": [
       "ecological genomics"
      ]
+    },
+    {
+     "answer": "Breathomics",
+     "tier": "low",
+     "aliases": [
+      "breathomic"
+     ]
+    },
+    {
+     "answer": "Fragmentomics",
+     "tier": "low",
+     "aliases": [
+      "cfDNA fragmentomics"
+     ]
+    },
+    {
+     "answer": "Sportomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Metatranscriptomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Organellomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Reactomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Agrigenomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Radiogenomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Optogenomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Thanatotranscriptomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Glycoproteogenomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Epiproteomics",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -879,7 +955,11 @@
      "answer": "Urine",
      "tier": "well",
      "aliases": [
-      "pee"
+      "pee",
+      "wee",
+      "tinkle",
+      "whiz",
+      "number one"
      ]
     },
     {
@@ -888,7 +968,9 @@
      "aliases": [
       "spit",
       "drool",
-      "spittle"
+      "spittle",
+      "slobber",
+      "gleek"
      ]
     },
     {
@@ -907,7 +989,9 @@
      "aliases": [
       "tear fluid",
       "tear",
-      "tear film"
+      "tear film",
+      "lacrimal fluid",
+      "lacrimal"
      ]
     },
     {
@@ -923,7 +1007,9 @@
      "aliases": [
       "milk",
       "human milk",
-      "colostrum"
+      "colostrum",
+      "mothers milk",
+      "liquid gold"
      ]
     },
     {
@@ -945,7 +1031,10 @@
       "nasal fluid",
       "nasal lavage",
       "nasal secretion",
-      "boogers"
+      "boogers",
+      "mucous",
+      "sinus drainage",
+      "postnasal drip"
      ]
     },
     {
@@ -987,7 +1076,8 @@
      "answer": "Sputum",
      "tier": "mid",
      "aliases": [
-      "phlegm"
+      "phlegm",
+      "loogie"
      ]
     },
     {
@@ -999,7 +1089,8 @@
       "BAL fluid",
       "lung fluid",
       "lung lavage",
-      "epithelial lining fluid"
+      "epithelial lining fluid",
+      "bronchoalveolar lavage"
      ]
     },
     {
@@ -1026,7 +1117,8 @@
       "cervicovaginal fluid",
       "vaginal discharge",
       "vaginal secretions",
-      "cervical fluid"
+      "cervical fluid",
+      "discharge"
      ]
     },
     {
@@ -1154,7 +1246,10 @@
      "answer": "Sebum",
      "tier": "low",
      "aliases": [
-      "skin oil"
+      "skin oil",
+      "body oil",
+      "oil",
+      "oils"
      ]
     },
     {
@@ -1169,7 +1264,9 @@
       "emesis",
       "throw up",
       "barf",
-      "vomitus"
+      "vomitus",
+      "upchuck",
+      "hurl"
      ]
     },
     {
@@ -1186,6 +1283,43 @@
      "tier": "off",
      "aliases": [
       "purulent fluid"
+     ]
+    },
+    {
+     "answer": "Lochia",
+     "tier": "low",
+     "aliases": [
+      "postpartum discharge"
+     ]
+    },
+    {
+     "answer": "Meibum",
+     "tier": "low",
+     "aliases": [
+      "meibomian oil",
+      "meibomian gland secretion"
+     ]
+    },
+    {
+     "answer": "Eye discharge (rheum)",
+     "tier": "low",
+     "aliases": [
+      "rheum",
+      "eye gunk",
+      "eye boogers",
+      "eye discharge"
+     ]
+    },
+    {
+     "answer": "Chyle",
+     "tier": "low"
+    },
+    {
+     "answer": "Cyst fluid",
+     "tier": "low",
+     "aliases": [
+      "seroma",
+      "seroma fluid"
      ]
     }
    ],
@@ -1225,7 +1359,11 @@
       "human skin",
       "fingerprints",
       "human hair",
-      "skin flakes"
+      "skin flakes",
+      "eyelash",
+      "eyelashes",
+      "beard hair",
+      "beard"
      ]
     },
     {
@@ -1243,7 +1381,13 @@
       "sodium dodecyl sulfate",
       "surfactant",
       "CHAPS",
-      "surfactants"
+      "surfactants",
+      "dish soap",
+      "Alconox",
+      "Pluronic",
+      "poloxamer",
+      "polysorbate",
+      "polysorbate 20"
      ]
     },
     {
@@ -1318,7 +1462,8 @@
       "antibodies",
       "heavy chain",
       "light chain",
-      "immunoglobulins"
+      "immunoglobulins",
+      "mouse IgG"
      ]
     },
     {
@@ -1339,7 +1484,9 @@
       "plasticizers",
       "bisphenol A",
       "BPA",
-      "DEHP"
+      "DEHP",
+      "microplastics",
+      "microplastic"
      ]
     },
     {
@@ -1365,7 +1512,8 @@
       "sweater",
       "sweater fibers",
       "wool keratin",
-      "sheep wool"
+      "sheep wool",
+      "fleece"
      ]
     },
     {
@@ -1400,7 +1548,9 @@
       "fatty acids",
       "phospholipid",
       "fatty acid",
-      "fat"
+      "fat",
+      "sebum",
+      "skin oil"
      ]
     },
     {
@@ -1409,7 +1559,10 @@
      "aliases": [
       "spit",
       "amylase",
-      "salivary amylase"
+      "salivary amylase",
+      "sneeze",
+      "cough",
+      "breath"
      ]
     },
     {
@@ -1442,7 +1595,8 @@
       "glove powder",
       "latex glove",
       "rubber elongation factor",
-      "nitrile gloves"
+      "nitrile gloves",
+      "nitrile"
      ]
     },
     {
@@ -1779,7 +1933,9 @@
       "vacuum grease",
       "silicone grease",
       "lubricant",
-      "oil"
+      "oil",
+      "vacuum pump oil",
+      "pump oil"
      ]
     },
     {
@@ -1799,7 +1955,9 @@
       "fiber",
       "fibre",
       "synthetic fibers",
-      "clothing fibers"
+      "clothing fibers",
+      "Lab coat fibers",
+      "lab coat"
      ]
     },
     {
@@ -1848,7 +2006,75 @@
       "perfume",
       "cologne",
       "hair product",
-      "shampoo"
+      "shampoo",
+      "Chapstick",
+      "lip balm"
+     ]
+    },
+    {
+     "answer": "Sweat",
+     "tier": "low",
+     "aliases": [
+      "perspiration"
+     ]
+    },
+    {
+     "answer": "Parafilm",
+     "tier": "low"
+    },
+    {
+     "answer": "Filter membranes",
+     "tier": "low",
+     "aliases": [
+      "filter",
+      "filters",
+      "spin filter"
+     ]
+    },
+    {
+     "answer": "Glass",
+     "tier": "low",
+     "aliases": [
+      "glassware",
+      "glass vials"
+     ]
+    },
+    {
+     "answer": "Guanidine",
+     "tier": "low",
+     "aliases": [
+      "guanidinium",
+      "guanidine hydrochloride"
+     ]
+    },
+    {
+     "answer": "Food or drink",
+     "tier": "low",
+     "aliases": [
+      "food",
+      "coffee"
+     ]
+    },
+    {
+     "answer": "PFAS",
+     "tier": "low",
+     "aliases": [
+      "forever chemicals",
+      "PFOA"
+     ]
+    },
+    {
+     "answer": "Triethylamine",
+     "tier": "low",
+     "aliases": [
+      "TEA"
+     ]
+    },
+    {
+     "answer": "Ammonium",
+     "tier": "low",
+     "aliases": [
+      "ammonium adducts"
      ]
     }
    ],
@@ -1921,7 +2147,9 @@
       "analyzer",
       "mass analyser",
       "analyser",
-      "mass filter"
+      "mass filter",
+      "Astral analyzer",
+      "Astral"
      ]
     },
     {
@@ -2058,7 +2286,8 @@
       "heated capillary",
       "inlet capillary",
       "transfer tube",
-      "inlet"
+      "inlet",
+      "desolvation line"
      ]
     },
     {
@@ -2119,7 +2348,8 @@
       "orifice",
       "counter electrode",
       "orifice plate",
-      "curtain plate"
+      "curtain plate",
+      "sweep cone"
      ]
     },
     {
@@ -2138,7 +2368,10 @@
       "helium",
       "drying gas",
       "desolvation gas",
-      "nebulizer gas"
+      "nebulizer gas",
+      "collision gas",
+      "argon",
+      "argon gas"
      ]
     },
     {
@@ -2242,7 +2475,9 @@
      "aliases": [
       "switching valve",
       "six-port valve",
-      "divert valve"
+      "divert valve",
+      "check valve",
+      "check valves"
      ]
     },
     {
@@ -2253,7 +2488,9 @@
       "tubes",
       "PEEK tubing",
       "fused silica",
-      "fused silica capillary"
+      "fused silica capillary",
+      "union",
+      "unions"
      ]
     },
     {
@@ -2264,7 +2501,10 @@
       "waste container",
       "waste bucket",
       "waste jug",
-      "solvent waste"
+      "solvent waste",
+      "drain",
+      "drain line",
+      "drain tube"
      ]
     },
     {
@@ -2449,6 +2689,33 @@
       "photomultiplier tube",
       "PMT"
      ]
+    },
+    {
+     "answer": "Seals and ferrules",
+     "tier": "low",
+     "aliases": [
+      "seal",
+      "seals",
+      "rotor seal",
+      "ferrule",
+      "ferrules"
+     ]
+    },
+    {
+     "answer": "Pusher",
+     "tier": "low",
+     "aliases": [
+      "TOF pusher",
+      "orthogonal accelerator"
+     ]
+    },
+    {
+     "answer": "Mass spectrometer",
+     "tier": "low",
+     "aliases": [
+      "mass spec",
+      "MS"
+     ]
     }
    ],
    "reject": [
@@ -2488,14 +2755,17 @@
       "Q Exactive",
       "Exactive",
       "Thermo Orbitrap",
-      "LTQ"
+      "LTQ",
+      "Termo",
+      "Termo Fisher"
      ]
     },
     {
      "answer": "Agilent",
      "tier": "high",
      "aliases": [
-      "Agilent Technologies"
+      "Agilent Technologies",
+      "Agillent"
      ]
     },
     {
@@ -2517,7 +2787,8 @@
       "Bruker Daltonics",
       "Bruker Daltonik",
       "timsTOF",
-      "Bruker timsTOF"
+      "Bruker timsTOF",
+      "Brucker"
      ]
     },
     {
@@ -2541,7 +2812,8 @@
      "tier": "mid",
      "aliases": [
       "Shimadzu Corporation",
-      "Shimadzu Scientific"
+      "Shimadzu Scientific",
+      "Shimazu"
      ]
     },
     {
@@ -2558,7 +2830,8 @@
      "tier": "mid",
      "aliases": [
       "Perkin Elmer",
-      "Perkin-Elmer"
+      "Perkin-Elmer",
+      "Perkin"
      ]
     },
     {
@@ -2878,7 +3151,8 @@
      "answer": "bioMérieux",
      "tier": "low",
      "aliases": [
-      "VITEK MS"
+      "VITEK MS",
+      "Vitek"
      ]
     },
     {
@@ -2893,6 +3167,104 @@
      "tier": "low",
      "aliases": [
       "Markes International"
+     ]
+    },
+    {
+     "answer": "Sercon",
+     "tier": "low"
+    },
+    {
+     "answer": "SPECTRO",
+     "tier": "low",
+     "aliases": [
+      "SPECTRO Analytical",
+      "SPECTRO Analytical Instruments"
+     ]
+    },
+    {
+     "answer": "GBC Scientific",
+     "tier": "low",
+     "aliases": [
+      "GBC",
+      "GBC Scientific Equipment"
+     ]
+    },
+    {
+     "answer": "Skyray",
+     "tier": "low",
+     "aliases": [
+      "Skyray Instrument"
+     ]
+    },
+    {
+     "answer": "Hexin",
+     "tier": "low",
+     "aliases": [
+      "Hexin Instrument",
+      "Guangzhou Hexin"
+     ]
+    },
+    {
+     "answer": "PurSpec",
+     "tier": "low",
+     "aliases": [
+      "PurSpec Technologies"
+     ]
+    },
+    {
+     "answer": "1st Detect",
+     "tier": "low",
+     "aliases": [
+      "First Detect",
+      "Astrotech"
+     ]
+    },
+    {
+     "answer": "V and F",
+     "tier": "low",
+     "aliases": [
+      "V&F Analyse"
+     ]
+    },
+    {
+     "answer": "Ulvac PHI",
+     "tier": "low",
+     "aliases": [
+      "Physical Electronics",
+      "PHI"
+     ]
+    },
+    {
+     "answer": "Exum Instruments",
+     "tier": "low",
+     "aliases": [
+      "Exum"
+     ]
+    },
+    {
+     "answer": "IONpath",
+     "tier": "low"
+    },
+    {
+     "answer": "Atonarp",
+     "tier": "low"
+    },
+    {
+     "answer": "Zybio",
+     "tier": "low"
+    },
+    {
+     "answer": "Autobio",
+     "tier": "low",
+     "aliases": [
+      "Autobio Diagnostics"
+     ]
+    },
+    {
+     "answer": "EWAI",
+     "tier": "low",
+     "aliases": [
+      "East & West Analytical Instruments"
      ]
     }
    ],
@@ -3121,7 +3493,10 @@
       "enzyme",
       "digestion enzyme",
       "digest enzyme",
-      "sequencing grade trypsin"
+      "sequencing grade trypsin",
+      "Trypsin Gold",
+      "Promega trypsin",
+      "SMART Digest"
      ]
     },
     {
@@ -3170,7 +3545,8 @@
      "answer": "TCEP",
      "tier": "high",
      "aliases": [
-      "tris(2-carboxyethyl)phosphine"
+      "tris(2-carboxyethyl)phosphine",
+      "TCEP HCl"
      ]
     },
     {
@@ -3508,7 +3884,8 @@
      "aliases": [
       "Fe-IMAC",
       "IMAC beads",
-      "Fe-NTA"
+      "Fe-NTA",
+      "IMAC"
      ]
     },
     {
@@ -3573,7 +3950,10 @@
       "heavy peptides",
       "spike-in peptide",
       "internal standard",
-      "iRT"
+      "iRT",
+      "heavy labeled peptides",
+      "QconCAT",
+      "heavy labelled peptides"
      ]
     },
     {
@@ -3777,7 +4157,9 @@
       "heavy label",
       "heavy amino acids",
       "dimethyl labeling",
-      "stable isotope label"
+      "stable isotope label",
+      "dimethyl label",
+      "dimethyl labelling"
      ]
     },
     {
@@ -3796,6 +4178,98 @@
       "H218O",
       "heavy oxygen water"
      ]
+    },
+    {
+     "answer": "LysargiNase",
+     "tier": "low",
+     "aliases": [
+      "Ulilysin"
+     ]
+    },
+    {
+     "answer": "LysN",
+     "tier": "low"
+    },
+    {
+     "answer": "TrypN",
+     "tier": "low"
+    },
+    {
+     "answer": "ProAlanase",
+     "tier": "low"
+    },
+    {
+     "answer": "Thermolysin",
+     "tier": "low"
+    },
+    {
+     "answer": "Papain",
+     "tier": "low"
+    },
+    {
+     "answer": "GingisKHAN",
+     "tier": "low",
+     "aliases": [
+      "Kgp"
+     ]
+    },
+    {
+     "answer": "IdeS",
+     "tier": "low",
+     "aliases": [
+      "FabRICATOR"
+     ]
+    },
+    {
+     "answer": "Protein standard",
+     "tier": "low",
+     "aliases": [
+      "UPS2",
+      "UPS1",
+      "spike-in protein",
+      "protein standards"
+     ]
+    },
+    {
+     "answer": "Antibody",
+     "tier": "low",
+     "aliases": [
+      "antibodies"
+     ]
+    },
+    {
+     "answer": "Azo surfactant",
+     "tier": "low",
+     "aliases": [
+      "Azo"
+     ]
+    },
+    {
+     "answer": "Acrylamide",
+     "tier": "low"
+    },
+    {
+     "answer": "Thiourea",
+     "tier": "low"
+    },
+    {
+     "answer": "Trifluoroethanol",
+     "tier": "low",
+     "aliases": [
+      "TFE",
+      "2,2,2-trifluoroethanol"
+     ]
+    },
+    {
+     "answer": "SPITC",
+     "tier": "low",
+     "aliases": [
+      "4-sulfophenyl isothiocyanate"
+     ]
+    },
+    {
+     "answer": "Performic acid",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -3865,7 +4339,8 @@
       "trap",
       "three-dimensional ion trap",
       "QUISTOR",
-      "ion-trap mass spectrometer"
+      "ion-trap mass spectrometer",
+      "Omnitrap"
      ]
     },
     {
@@ -3876,7 +4351,10 @@
       "triple quad",
       "TQ",
       "tandem quadrupole",
-      "QqQ"
+      "QqQ",
+      "Xevo TQ Absolute",
+      "Agilent 6495",
+      "Sciex 7500"
      ]
     },
     {
@@ -3894,7 +4372,10 @@
       "Xevo",
       "maXis",
       "Impact II",
-      "X500"
+      "X500",
+      "ZenoTOF",
+      "ZenoTOF 7600",
+      "timsTOF Ultra"
      ]
     },
     {
@@ -3907,7 +4388,10 @@
       "FTMS",
       "ion cyclotron resonance",
       "Fourier transform",
-      "FT-MS"
+      "FT-MS",
+      "MRMS",
+      "magnetic resonance mass spectrometry",
+      "scimaX"
      ]
     },
     {
@@ -3919,7 +4403,10 @@
       "linear trap",
       "linear trap quadrupole",
       "2D ion trap",
-      "two-dimensional ion trap"
+      "two-dimensional ion trap",
+      "Stellar",
+      "Thermo Stellar",
+      "Stellar MS"
      ]
     },
     {
@@ -3944,7 +4431,10 @@
       "quadrupole Orbitrap",
       "Orbitrap hybrid",
       "Exploris",
-      "Orbitrap Exploris"
+      "Orbitrap Exploris",
+      "Exploris 480",
+      "Orbitrap Excedion",
+      "QE"
      ]
     },
     {
@@ -4013,7 +4503,8 @@
       "Orbitrap Eclipse",
       "Orbitrap Lumos",
       "Orbitrap Ascend",
-      "Ascend"
+      "Ascend",
+      "Fusion Lumos"
      ]
     },
     {
@@ -4025,7 +4516,9 @@
       "asymmetric track lossless time-of-flight",
       "asymmetric track lossless time-of-flight analyzer",
       "Orbitrap Astral",
-      "Thermo Astral"
+      "Thermo Astral",
+      "Astral Zoom",
+      "Orbitrap Astral Zoom"
      ]
     },
     {
@@ -4036,7 +4529,10 @@
       "multireflecting TOF",
       "multi-reflection TOF",
       "MR-TOF",
-      "MRTOF"
+      "MRTOF",
+      "multiple reflecting TOF",
+      "Xevo MRT",
+      "multiple reflection TOF"
      ]
     },
     {
@@ -4095,7 +4591,9 @@
       "inductively coupled plasma mass spectrometer",
       "ICP mass spec",
       "ICP-TOF",
-      "ICP"
+      "ICP",
+      "multicollector ICP-MS",
+      "MC-ICP-MS"
      ]
     },
     {
@@ -4122,7 +4620,12 @@
       "drift tube",
       "IMS",
       "ion mobility",
-      "ion mobility mass spectrometer"
+      "ion mobility mass spectrometer",
+      "TIMS",
+      "trapped ion mobility spectrometer",
+      "SELECT SERIES Cyclic IMS",
+      "Cyclic IMS",
+      "cyclic ion mobility"
      ]
     },
     {
@@ -4186,6 +4689,89 @@
       "secondary ion mass spectrometer",
       "nanoSIMS"
      ]
+    },
+    {
+     "answer": "Isotope ratio mass spectrometer",
+     "tier": "low",
+     "aliases": [
+      "IRMS",
+      "isotope ratio",
+      "isotope ratio MS"
+     ]
+    },
+    {
+     "answer": "Charge detection mass spectrometer",
+     "tier": "low",
+     "aliases": [
+      "CDMS",
+      "charge detection",
+      "charge detection MS"
+     ]
+    },
+    {
+     "answer": "Membrane inlet mass spectrometer",
+     "tier": "low",
+     "aliases": [
+      "MIMS",
+      "membrane inlet MS"
+     ]
+    },
+    {
+     "answer": "SIFT-MS",
+     "tier": "low",
+     "aliases": [
+      "selected ion flow tube",
+      "SIFT"
+     ]
+    },
+    {
+     "answer": "PTR-MS",
+     "tier": "low",
+     "aliases": [
+      "proton transfer reaction MS",
+      "PTR-TOF"
+     ]
+    },
+    {
+     "answer": "Hybrid mass spectrometer",
+     "tier": "low",
+     "aliases": [
+      "hybrid",
+      "hybrid instrument"
+     ]
+    },
+    {
+     "answer": "Electrostatic linear ion trap",
+     "tier": "low",
+     "aliases": [
+      "ELIT"
+     ]
+    },
+    {
+     "answer": "Miniature mass spectrometer",
+     "tier": "low",
+     "aliases": [
+      "portable mass spectrometer",
+      "handheld mass spectrometer",
+      "mini mass spec",
+      "MX908"
+     ]
+    },
+    {
+     "answer": "Residual gas analyzer",
+     "tier": "low",
+     "aliases": [
+      "RGA",
+      "residual gas analyser"
+     ]
+    },
+    {
+     "answer": "Thermal ionization mass spectrometer",
+     "tier": "low",
+     "aliases": [
+      "TIMS thermal ionization",
+      "TIMS-MS"
+     ]
     }
    ],
    "reject": [
@@ -4226,7 +4812,10 @@
       "ESI-MS",
       "heated ESI",
       "ESI source",
-      "spray"
+      "spray",
+      "jet stream",
+      "Agilent Jet Stream",
+      "AJS"
      ]
     },
     {
@@ -4239,7 +4828,9 @@
       "MALDI imaging",
       "IR-MALDI",
       "UV-MALDI",
-      "MALDI-TOF"
+      "MALDI-TOF",
+      "vacuum MALDI",
+      "MALDI-2"
      ]
     },
     {
@@ -4267,7 +4858,9 @@
      "tier": "high",
      "aliases": [
       "atmospheric pressure chemical ionization",
-      "atmospheric pressure chemical ionisation"
+      "atmospheric pressure chemical ionisation",
+      "APGC",
+      "atmospheric pressure gas chromatography"
      ]
     },
     {
@@ -4275,7 +4868,9 @@
      "tier": "off",
      "aliases": [
       "FAB",
-      "fast atom bombardment ionization"
+      "fast atom bombardment ionization",
+      "continuous flow FAB",
+      "CF-FAB"
      ]
     },
     {
@@ -4286,7 +4881,8 @@
       "nano-ESI",
       "nESI",
       "nanoESI",
-      "nano-electrospray"
+      "nano-electrospray",
+      "captive spray"
      ]
     },
     {
@@ -4362,7 +4958,9 @@
       "LD",
       "UV laser",
       "LIAD",
-      "laser beam"
+      "laser beam",
+      "zap it with a laser",
+      "zap it with a laser beam"
      ]
     },
     {
@@ -4372,7 +4970,9 @@
       "TIMS",
       "TI",
       "surface ionization",
-      "SI"
+      "SI",
+      "heat",
+      "heating"
      ]
     },
     {
@@ -4406,7 +5006,8 @@
       "plasma desorption ionization",
       "fission fragment ionization",
       "PDMS",
-      "PDI"
+      "PDI",
+      "californium"
      ]
     },
     {
@@ -4492,7 +5093,10 @@
      "answer": "SALDI",
      "tier": "low",
      "aliases": [
-      "surface-assisted laser desorption ionization"
+      "surface-assisted laser desorption ionization",
+      "NALDI",
+      "graphene assisted laser desorption",
+      "nanostructure assisted laser desorption ionization"
      ]
     },
     {
@@ -4536,7 +5140,8 @@
      "answer": "SESI",
      "tier": "low",
      "aliases": [
-      "secondary electrospray ionization"
+      "secondary electrospray ionization",
+      "secondary electrospray"
      ]
     },
     {
@@ -4571,7 +5176,8 @@
      "answer": "Dielectric barrier discharge ionization",
      "tier": "low",
      "aliases": [
-      "DBDI"
+      "DBDI",
+      "SICRIT"
      ]
     },
     {
@@ -4582,14 +5188,16 @@
       "laserspray ionization",
       "laserspray",
       "MAII",
-      "MAIV"
+      "MAIV",
+      "matrix assisted inlet ionization"
      ]
     },
     {
      "answer": "Probe electrospray ionization",
      "tier": "low",
      "aliases": [
-      "PESI"
+      "PESI",
+      "probe electrospray"
      ]
     },
     {
@@ -4597,14 +5205,6 @@
      "tier": "low",
      "aliases": [
       "LDTD"
-     ]
-    },
-    {
-     "answer": "Pyrolysis",
-     "tier": "low",
-     "aliases": [
-      "PyMS",
-      "pyrolysis mass spectrometry"
      ]
     },
     {
@@ -4753,7 +5353,9 @@
      "answer": "AFADESI",
      "tier": "low",
      "aliases": [
-      "air flow-assisted desorption electrospray ionization"
+      "air flow-assisted desorption electrospray ionization",
+      "air flow assisted ionization",
+      "AFAI"
      ]
     },
     {
@@ -4787,6 +5389,52 @@
      "tier": "low",
      "aliases": [
       "intelligent knife"
+     ]
+    },
+    {
+     "answer": "SIFT",
+     "tier": "low",
+     "aliases": [
+      "selected ion flow tube"
+     ]
+    },
+    {
+     "answer": "Desorption ionization",
+     "tier": "low"
+    },
+    {
+     "answer": "Low temperature plasma",
+     "tier": "low",
+     "aliases": [
+      "LTP",
+      "low-temperature plasma probe"
+     ]
+    },
+    {
+     "answer": "Coated blade spray",
+     "tier": "low",
+     "aliases": [
+      "CBS"
+     ]
+    },
+    {
+     "answer": "Electrohydrodynamic ionization",
+     "tier": "low",
+     "aliases": [
+      "electrohydrodynamic",
+      "EHD",
+      "EHDI"
+     ]
+    },
+    {
+     "answer": "UniSpray",
+     "tier": "low"
+    },
+    {
+     "answer": "Surface acoustic wave nebulization",
+     "tier": "low",
+     "aliases": [
+      "SAWN"
      ]
     }
    ],
@@ -6887,7 +7535,9 @@
       "pTyr",
       "phosphotyrosine",
       "phosphothreonine",
-      "phosphorylate"
+      "phosphorylate",
+      "phosphoryl",
+      "phosphoryl group"
      ]
     },
     {
@@ -7006,7 +7656,8 @@
       "sulfonation",
       "sulfated",
       "sulphation",
-      "sulfate"
+      "sulfate",
+      "sulfuryl"
      ]
     },
     {
@@ -7045,7 +7696,8 @@
      "aliases": [
       "carbamyl",
       "urea modification",
-      "homocitrulline"
+      "homocitrulline",
+      "carbamoylation"
      ]
     },
     {
@@ -7324,7 +7976,10 @@
     },
     {
      "answer": "Selenylation",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "selenation"
+     ]
     },
     {
      "answer": "Methylglyoxal hydroimidazolone",
@@ -7387,6 +8042,55 @@
       "hydroperoxide",
       "peroxidation",
       "hydroperoxy"
+     ]
+    },
+    {
+     "answer": "Isobutyrylation",
+     "tier": "low",
+     "aliases": [
+      "isobutyryl"
+     ]
+    },
+    {
+     "answer": "Thiocarboxylation",
+     "tier": "low",
+     "aliases": [
+      "thiocarboxylate"
+     ]
+    },
+    {
+     "answer": "Methacrylation",
+     "tier": "low",
+     "aliases": [
+      "methacrylyl"
+     ]
+    },
+    {
+     "answer": "Acrylylation",
+     "tier": "low",
+     "aliases": [
+      "acryloylation"
+     ]
+    },
+    {
+     "answer": "Methyl esterification",
+     "tier": "low",
+     "aliases": [
+      "methyl ester"
+     ]
+    },
+    {
+     "answer": "Aminoadipic acid",
+     "tier": "low",
+     "aliases": [
+      "aminoadipate"
+     ]
+    },
+    {
+     "answer": "Hydroxyethylation",
+     "tier": "low",
+     "aliases": [
+      "hydroxyethyl"
      ]
     }
    ],
@@ -7823,7 +8527,11 @@
       "column chromatography",
       "high-performance liquid chromatography",
       "FPLC",
-      "fast protein liquid chromatography"
+      "fast protein liquid chromatography",
+      "Evosep",
+      "Evosep One",
+      "uPAC",
+      "ÄKTA"
      ]
     },
     {
@@ -7841,7 +8549,10 @@
       "1D gel electrophoresis",
       "1D PAGE",
       "SDS gel",
-      "protein gel"
+      "protein gel",
+      "Phos-tag gel",
+      "Phos-tag",
+      "running a gel"
      ]
     },
     {
@@ -7904,7 +8615,11 @@
       "streptavidin pulldown",
       "tagged purification",
       "Strep-Tactin",
-      "FLAG pulldown"
+      "FLAG pulldown",
+      "enrichment",
+      "streptavidin beads",
+      "boronate affinity",
+      "boronate affinity chromatography"
      ]
     },
     {
@@ -7917,7 +8632,9 @@
       "immunoaffinity purification",
       "coimmunoprecipitation",
       "antibody pulldown",
-      "immunopurification"
+      "immunopurification",
+      "antibody",
+      "antibodies"
      ]
     },
     {
@@ -7995,7 +8712,9 @@
       "IEF",
       "OFFGEL",
       "off-gel electrophoresis",
-      "electrofocusing"
+      "electrofocusing",
+      "CIEF",
+      "capillary isoelectric focusing"
      ]
     },
     {
@@ -8064,7 +8783,8 @@
       "spin column",
       "cartridge",
       "C18 cartridge",
-      "desalting column"
+      "desalting column",
+      "SISPROT"
      ]
     },
     {
@@ -8088,7 +8808,8 @@
       "FASP",
       "Amicon",
       "filter",
-      "size filter"
+      "size filter",
+      "MWCO filter"
      ]
     },
     {
@@ -8309,6 +9030,24 @@
      "aliases": [
       "two-dimensional liquid chromatography",
       "multidimensional chromatography"
+     ]
+    },
+    {
+     "answer": "PEPPI",
+     "tier": "low"
+    },
+    {
+     "answer": "Chromatofocusing",
+     "tier": "low"
+    },
+    {
+     "answer": "Nanoparticle enrichment",
+     "tier": "low",
+     "aliases": [
+      "Seer Proteograph",
+      "Proteograph",
+      "nanoparticles",
+      "protein corona"
      ]
     }
    ],

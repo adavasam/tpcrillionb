@@ -26,7 +26,14 @@
       "polymerases",
       "pol",
       "DNA copier",
-      "DNA-polymerase"
+      "DNA-polymerase",
+      "Other DNA polymerases",
+      "DNA pol kappa",
+      "pol kappa",
+      "Pol II",
+      "Pol IV",
+      "Pol V",
+      "Bsu polymerase"
      ]
     },
     {
@@ -35,7 +42,14 @@
      "aliases": [
       "DNA helicase",
       "replicative helicase",
-      "helicases"
+      "helicases",
+      "Viral and restart helicases",
+      "large T antigen",
+      "T antigen",
+      "E1 helicase",
+      "SF3 helicase",
+      "PriA",
+      "Rep helicase"
      ]
     },
     {
@@ -297,7 +311,9 @@
      "aliases": [
       "T7 polymerase",
       "gp5",
-      "T7 DNA pol"
+      "T7 DNA pol",
+      "Sequenase",
+      "Sequenase 2.0"
      ]
     },
     {
@@ -579,6 +595,99 @@
       "Tus protein",
       "Ter-binding protein",
       "replication terminator protein"
+     ]
+    },
+    {
+     "answer": "Bst polymerase",
+     "tier": "low",
+     "aliases": [
+      "Bst",
+      "Bst DNA polymerase",
+      "Bst 2.0"
+     ]
+    },
+    {
+     "answer": "DnaC",
+     "tier": "low",
+     "aliases": [
+      "DnaC helicase loader",
+      "helicase loader"
+     ]
+    },
+    {
+     "answer": "DDK",
+     "tier": "low",
+     "aliases": [
+      "Cdc7",
+      "Dbf4",
+      "Cdc7-Dbf4",
+      "Dbf4-dependent kinase"
+     ]
+    },
+    {
+     "answer": "CDK",
+     "tier": "low",
+     "aliases": [
+      "CDK2",
+      "cyclin-dependent kinase",
+      "S-CDK"
+     ]
+    },
+    {
+     "answer": "Treslin",
+     "tier": "low",
+     "aliases": [
+      "Sld3",
+      "TICRR"
+     ]
+    },
+    {
+     "answer": "RecQL4",
+     "tier": "low",
+     "aliases": [
+      "Sld2",
+      "RECQ4"
+     ]
+    },
+    {
+     "answer": "Replisome",
+     "tier": "low",
+     "aliases": [
+      "replisomes",
+      "replisome complex"
+     ]
+    },
+    {
+     "answer": "DNA polymerase theta",
+     "tier": "low",
+     "aliases": [
+      "pol theta",
+      "DNA pol theta",
+      "POLQ"
+     ]
+    },
+    {
+     "answer": "DNA polymerase beta",
+     "tier": "low",
+     "aliases": [
+      "pol beta",
+      "DNA pol beta",
+      "POLB"
+     ]
+    },
+    {
+     "answer": "Thymidylate synthase",
+     "tier": "low",
+     "aliases": [
+      "TYMS",
+      "thymidylate synthetase"
+     ]
+    },
+    {
+     "answer": "Terminal protein",
+     "tier": "low",
+     "aliases": [
+      "adenovirus terminal protein"
      ]
     }
    ],
@@ -1713,7 +1822,9 @@
       "base methylation",
       "aberrant methylation",
       "methylated guanine",
-      "methyl adduct"
+      "methyl adduct",
+      "Methylation damage",
+      "methyl damage"
      ]
     },
     {
@@ -1753,7 +1864,10 @@
       "bulky adducts",
       "DNA adducts",
       "bulky lesions",
-      "helix-distorting lesion"
+      "helix-distorting lesion",
+      "BPDE adduct",
+      "aflatoxin adduct",
+      "benzo[a]pyrene adduct"
      ]
     },
     {
@@ -1789,7 +1903,9 @@
       "misincorporated uracil",
       "deoxyuridine",
       "dUTP incorporation",
-      "U instead of T"
+      "U instead of T",
+      "Uracil incorporation",
+      "uracil misincorporation"
      ]
     },
     {
@@ -2018,7 +2134,10 @@
       "copying error",
       "SNP",
       "single base change",
-      "mutations"
+      "mutations",
+      "Typo",
+      "typos",
+      "copying typo"
      ]
     },
     {
@@ -2040,7 +2159,9 @@
       "rare tautomer",
       "tautomeric base",
       "imino tautomer",
-      "enol tautomer"
+      "enol tautomer",
+      "Tautomer shift",
+      "tautomer shifts"
      ]
     },
     {
@@ -2110,7 +2231,10 @@
      "tier": "low",
      "aliases": [
       "repeat expansion",
-      "duplications"
+      "duplications",
+      "Trinucleotide expansion",
+      "triplet expansion",
+      "trinucleotide repeat expansion"
      ]
     },
     {
@@ -2139,6 +2263,21 @@
      "aliases": [
       "chromosome shattering",
       "shattered chromosome"
+     ]
+    },
+    {
+     "answer": "Kataegis",
+     "tier": "low",
+     "aliases": [
+      "mutation shower"
+     ]
+    },
+    {
+     "answer": "Copy number variation",
+     "tier": "low",
+     "aliases": [
+      "CNV",
+      "copy number change"
      ]
     }
    ],
@@ -2185,7 +2324,9 @@
      "aliases": [
       "missense mutation",
       "mis-sense",
-      "mis-sense mutation"
+      "mis-sense mutation",
+      "Misense",
+      "misense mutation"
      ]
     },
     {
@@ -2649,7 +2790,9 @@
       "nonstop mutation",
       "stop-loss mutation",
       "non-stop mutation",
-      "stop lost"
+      "stop lost",
+      "read-through",
+      "non-stop"
      ]
     },
     {
@@ -2907,6 +3050,21 @@
      "aliases": [
       "homeotic"
      ]
+    },
+    {
+     "answer": "Synthetic lethal mutation",
+     "tier": "low",
+     "aliases": [
+      "synthetic lethal",
+      "synthetic lethality"
+     ]
+    },
+    {
+     "answer": "Epimutation",
+     "tier": "low",
+     "aliases": [
+      "epimutations"
+     ]
     }
    ],
    "reject": [
@@ -3026,7 +3184,10 @@
       "exonuclease proofreading",
       "proofreading by DNA polymerase",
       "polymerase proof reading",
-      "editing"
+      "editing",
+      "Exonuclease",
+      "exonuclease activity",
+      "exonucleases"
      ]
     },
     {
@@ -3095,7 +3256,9 @@
       "PARP repair",
       "PARP",
       "PARP1",
-      "PARP1 repair"
+      "PARP1 repair",
+      "PARylation",
+      "PARP1 signaling"
      ]
     },
     {
@@ -3198,7 +3361,9 @@
       "DNA damage tolerance",
       "postreplicative gap filling",
       "gap repair",
-      "gap filling"
+      "gap filling",
+      "Damage tolerance",
+      "damage tolerance pathway"
      ]
     },
     {
@@ -3258,7 +3423,10 @@
       "DPC repair",
       "SPRTN",
       "protein crosslink repair",
-      "DPCR"
+      "DPCR",
+      "TDP1 repair",
+      "TDP1",
+      "TDP2"
      ]
     },
     {
@@ -3379,7 +3547,9 @@
       "uracil DNA glycosylase",
       "UDG",
       "OGG1",
-      "glycosylases"
+      "glycosylases",
+      "NEIL3 pathway",
+      "NEIL3"
      ]
     }
    ],
@@ -3485,7 +3655,9 @@
      "tier": "high",
      "aliases": [
       "zippers",
-      "zip"
+      "zip",
+      "Leucine zipper",
+      "leucine zippers"
      ]
     },
     {
@@ -3659,7 +3831,10 @@
      "tier": "mid",
      "aliases": [
       "ladders",
-      "DNA ladder"
+      "DNA ladder",
+      "Rung",
+      "rungs",
+      "ladder rung"
      ]
     },
     {
@@ -3679,7 +3854,9 @@
       "spring",
       "telephone cord",
       "phone cord",
-      "slinky"
+      "slinky",
+      "Solenoid",
+      "solenoids"
      ]
     },
     {
@@ -4080,7 +4257,9 @@
      "tier": "high",
      "aliases": [
       "hedgehogs",
-      "sonic hedgehog"
+      "sonic hedgehog",
+      "Sonic",
+      "Sonic the Hedgehog"
      ]
     },
     {
@@ -4358,6 +4537,60 @@
      "aliases": [
       "pins"
      ]
+    },
+    {
+     "answer": "Kink",
+     "tier": "low",
+     "aliases": [
+      "kinks"
+     ]
+    },
+    {
+     "answer": "Sushi",
+     "tier": "low",
+     "aliases": [
+      "sushi domain"
+     ]
+    },
+    {
+     "answer": "Tower",
+     "tier": "low",
+     "aliases": [
+      "towers",
+      "tower domain",
+      "BRCA2 tower"
+     ]
+    },
+    {
+     "answer": "Snake",
+     "tier": "low",
+     "aliases": [
+      "snakes"
+     ]
+    },
+    {
+     "answer": "WHIP",
+     "tier": "low",
+     "aliases": [
+      "whips",
+      "WRNIP1"
+     ]
+    },
+    {
+     "answer": "Lamp brush",
+     "tier": "low",
+     "aliases": [
+      "lamp brush",
+      "lampbrush chromosome"
+     ]
+    },
+    {
+     "answer": "Ribbon",
+     "tier": "low",
+     "aliases": [
+      "ribbons",
+      "zinc ribbon"
+     ]
     }
    ],
    "reject": [
@@ -4396,7 +4629,26 @@
       "wearing sunscreen",
       "putting on sunscreen",
       "applying sunscreen",
-      "sunscreen and sunblock"
+      "sunscreen and sunblock",
+      "Sunscreen brands",
+      "mineral sunscreen",
+      "tinted sunscreen",
+      "sunscreen stick",
+      "La Roche-Posay",
+      "Anthelios",
+      "Supergoop",
+      "EltaMD",
+      "Neutrogena",
+      "CeraVe",
+      "Banana Boat",
+      "Coppertone",
+      "Vanicream",
+      "Aveeno",
+      "Beauty of Joseon",
+      "Sun Bum",
+      "Blue Lizard",
+      "Black Girl Sunscreen",
+      "Biore UV"
      ]
     },
     {
@@ -4457,7 +4709,9 @@
       "jacket",
       "shoes",
       "coat",
-      "socks"
+      "socks",
+      "UPF shirt",
+      "Coolibar"
      ]
     },
     {
@@ -4622,7 +4876,9 @@
       "safety goggles",
       "UV-blocking glasses",
       "UV glasses",
-      "UV shield"
+      "UV shield",
+      "Ray-Bans",
+      "Ray-Ban"
      ]
     },
     {
@@ -4637,7 +4893,10 @@
       "chromatin compaction",
       "DNA packaging",
       "chromosomes",
-      "chromatin structure"
+      "chromatin structure",
+      "DNA condensation",
+      "condensation",
+      "chromatin condensation"
      ]
     },
     {
@@ -4669,7 +4928,8 @@
       "repair machinery",
       "repair pathways",
       "repair systems",
-      "polymerase proofreading"
+      "polymerase proofreading",
+      "PARP"
      ]
     },
     {
@@ -4708,7 +4968,9 @@
       "no tanning",
       "avoid tanning",
       "not tanning",
-      "avoiding sunbeds"
+      "avoiding sunbeds",
+      "Avoiding tanning",
+      "tanning avoidance"
      ]
     },
     {
@@ -4886,7 +5148,9 @@
      "aliases": [
       "GPX",
       "GPX1",
-      "GPX4"
+      "GPX4",
+      "Peroxidases",
+      "peroxidase"
      ]
     },
     {
@@ -5275,6 +5539,14 @@
      "aliases": [
       "B12",
       "cobalamin"
+     ]
+    },
+    {
+     "answer": "HPV vaccine",
+     "tier": "low",
+     "aliases": [
+      "Gardasil",
+      "Gardasil 9"
      ]
     }
    ],
@@ -7507,7 +7779,10 @@
       "gamma irradiation",
       "cesium irradiator",
       "ionizing radiation",
-      "radiation"
+      "radiation",
+      "Atomic gardening",
+      "gamma garden",
+      "atomic garden"
      ]
     },
     {
@@ -7589,7 +7864,8 @@
       "bromouracil",
       "5-BrU",
       "bromodeoxyuridine",
-      "5-BU"
+      "5-BU",
+      "5BrdU"
      ]
     },
     {
@@ -7643,7 +7919,11 @@
       "Gibson assembly",
       "Gibson",
       "overlap extension PCR",
-      "primer-directed mutagenesis"
+      "primer-directed mutagenesis",
+      "Site-directed mutagenesis kit",
+      "Q5 site directed mutagenesis kit",
+      "KLD",
+      "KLD reaction"
      ]
     },
     {
@@ -7660,7 +7940,8 @@
       "viral insertion",
       "virus",
       "AAV",
-      "gene trap vector"
+      "gene trap vector",
+      "Agrobacterium T-DNA"
      ]
     },
     {
@@ -7754,7 +8035,9 @@
       "activation-induced cytidine deaminase",
       "APOBEC3A",
       "T7-deaminase fusion",
-      "TadA"
+      "TadA",
+      "MutaT7",
+      "CRISPR-X"
      ]
     },
     {
@@ -7785,7 +8068,11 @@
       "lambda red",
       "homology arms",
       "HDR",
-      "knockout by homologous recombination"
+      "knockout by homologous recombination",
+      "MAGE",
+      "multiplex automated genome engineering",
+      "retrons",
+      "retron recombineering"
      ]
     },
     {
@@ -9429,7 +9716,9 @@
       "single cell gel electrophoresis",
       "neutral comet assay",
       "CometChip",
-      "comet chip"
+      "comet chip",
+      "Neutral comet",
+      "alkaline comet"
      ]
     },
     {
@@ -9476,7 +9765,10 @@
       "click chemistry",
       "Click-iT",
       "F-ara-EdU",
-      "S-phase labeling"
+      "S-phase labeling",
+      "EdU flow",
+      "EdU Click-iT",
+      "EdU flow cytometry"
      ]
     },
     {
@@ -9487,7 +9779,9 @@
       "BrdU incorporation",
       "BrdU assay",
       "bromodeoxyuridine",
-      "BrdU staining"
+      "BrdU staining",
+      "Hoechst quenching",
+      "BrdU Hoechst quenching"
      ]
     },
     {
@@ -9496,7 +9790,9 @@
      "aliases": [
       "TUNEL assay",
       "TUNEL staining",
-      "terminal deoxynucleotidyl transferase dUTP nick end labeling"
+      "terminal deoxynucleotidyl transferase dUTP nick end labeling",
+      "APO-BrdU",
+      "APO-BrdU assay"
      ]
     },
     {
@@ -9531,7 +9827,9 @@
       "long range PCR",
       "LR-PCR",
       "PCR stop assay",
-      "polymerase stop"
+      "polymerase stop",
+      "LORD-Q",
+      "LORD-Q PCR"
      ]
     },
     {
@@ -9544,7 +9842,10 @@
       "phospho-Chk1",
       "p53 western",
       "Chk2 western",
-      "phospho-ATM western"
+      "phospho-ATM western",
+      "Phospho-checkpoint blot",
+      "pChk1",
+      "pChk2"
      ]
     },
     {
@@ -9662,7 +9963,10 @@
       "amplicon sequencing",
       "whole genome sequencing",
       "deep sequencing",
-      "mutational signature analysis"
+      "mutational signature analysis",
+      "SMRT sequencing",
+      "PacBio sequencing",
+      "SMRT-seq"
      ]
     },
     {
@@ -9870,7 +10174,10 @@
       "fluorescence microscopy",
       "microscopy",
       "fluorescent microscopy",
-      "confocal microscopy"
+      "confocal microscopy",
+      "PCNA staining",
+      "PCNA IHC",
+      "PCNA immunostaining"
      ]
     },
     {
@@ -9960,7 +10267,9 @@
       "SNS-seq",
       "EdU-seq",
       "nascent strand sequencing",
-      "replication timing sequencing"
+      "replication timing sequencing",
+      "Okazaki fragment mapping",
+      "Okazaki mapping"
      ]
     },
     {
@@ -10161,16 +10470,6 @@
      ]
     },
     {
-     "answer": "Annexin V staining",
-     "tier": "low",
-     "aliases": [
-      "Annexin V",
-      "apoptosis assay",
-      "apoptosis staining",
-      "caspase assay"
-     ]
-    },
-    {
      "answer": "Meselson-Stahl experiment",
      "tier": "off",
      "aliases": [
@@ -10179,6 +10478,14 @@
       "Meselson Stahl",
       "Meselson",
       "Stahl"
+     ]
+    },
+    {
+     "answer": "Halo assay",
+     "tier": "low",
+     "aliases": [
+      "DNA halo assay",
+      "halo test"
      ]
     }
    ],
@@ -11094,7 +11401,9 @@
       "looped",
       "looping",
       "loops",
-      "loop domain"
+      "loop domain",
+      "Loop extrusion",
+      "extruded loop"
      ]
     },
     {
@@ -11309,7 +11618,10 @@
      "aliases": [
       "topologically closed domain",
       "supercoiled domain",
-      "topological domains"
+      "topological domains",
+      "TAD",
+      "TADs",
+      "topologically associating domain"
      ]
     },
     {
@@ -11501,6 +11813,13 @@
       "curved",
       "bends",
       "curve"
+     ]
+    },
+    {
+     "answer": "Euchromatin",
+     "tier": "low",
+     "aliases": [
+      "open chromatin"
      ]
     }
    ],
@@ -12234,7 +12553,9 @@
       "mismatches",
       "DNA replication errors",
       "polymerase errors",
-      "copying mistakes"
+      "copying mistakes",
+      "Polymerase",
+      "polymerases"
      ]
     },
     {
@@ -12977,6 +13298,28 @@
       "cellular enzymes",
       "repair enzymes"
      ]
+    },
+    {
+     "answer": "Granzymes",
+     "tier": "low",
+     "aliases": [
+      "granzyme",
+      "granzyme A",
+      "granzyme B"
+     ]
+    },
+    {
+     "answer": "Reactive metabolites",
+     "tier": "low",
+     "aliases": [
+      "metabolites",
+      "electrophiles",
+      "reactive electrophiles"
+     ]
+    },
+    {
+     "answer": "Homocysteine",
+     "tier": "low"
     }
    ],
    "reject": [

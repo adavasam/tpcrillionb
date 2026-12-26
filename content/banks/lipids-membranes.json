@@ -23,7 +23,10 @@
       "16:0",
       "C16",
       "palmitic",
-      "hexadecanoic"
+      "hexadecanoic",
+      "Sodium palmitate",
+      "palmatic acid",
+      "palmitc acid"
      ]
     },
     {
@@ -37,7 +40,10 @@
       "18:0",
       "C18",
       "stearic",
-      "octadecanoic"
+      "octadecanoic",
+      "Sodium stearate",
+      "steric acid",
+      "stearc acid"
      ]
     },
     {
@@ -79,7 +85,8 @@
       "14:0",
       "C14",
       "myristic",
-      "tetradecanoic"
+      "tetradecanoic",
+      "Mystiric acid"
      ]
     },
     {
@@ -96,7 +103,8 @@
       "C20",
       "arachidic",
       "eicosanoic",
-      "icosanoic"
+      "icosanoic",
+      "Arachadic acid"
      ]
     },
     {
@@ -264,7 +272,8 @@
       "15:0",
       "C15",
       "Pentadecanoic",
-      "pentadecylic"
+      "pentadecylic",
+      "Fatty15"
      ]
     },
     {
@@ -424,6 +433,46 @@
       "propionate",
       "propanoic acid"
      ]
+    },
+    {
+     "answer": "Phytanic acid",
+     "tier": "low",
+     "aliases": [
+      "phytanate"
+     ]
+    },
+    {
+     "answer": "Pristanic acid",
+     "tier": "low",
+     "aliases": [
+      "pristanate"
+     ]
+    },
+    {
+     "answer": "Tuberculostearic acid",
+     "tier": "low",
+     "aliases": [
+      "10-methylstearic acid"
+     ]
+    },
+    {
+     "answer": "12-Hydroxystearic acid",
+     "tier": "low",
+     "aliases": [
+      "12-hydroxystearate",
+      "12-HSA"
+     ]
+    },
+    {
+     "answer": "Lacceroic acid",
+     "tier": "low",
+     "aliases": [
+      "dotriacontanoic acid"
+     ]
+    },
+    {
+     "answer": "Dihydrosterculic acid",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -470,7 +519,13 @@
       "GPCho",
       "DSPC",
       "DMPC",
-      "dipalmitoylphosphatidylcholine"
+      "dipalmitoylphosphatidylcholine",
+      "DLPC",
+      "SOPC",
+      "DPhPC",
+      "PAPC",
+      "phosphotidylcholine",
+      "phosphytidylcholine"
      ]
     },
     {
@@ -481,7 +536,9 @@
       "PtdSer",
       "phosphatidylserines",
       "DOPS",
-      "POPS"
+      "POPS",
+      "DPPS",
+      "phosphotidylserine"
      ]
     },
     {
@@ -493,7 +550,17 @@
       "PtdEtn",
       "DOPE",
       "POPE",
-      "kephalin"
+      "kephalin",
+      "DSPE",
+      "DPPE",
+      "DMPE",
+      "DLPE",
+      "PEG-DSPE",
+      "DSPE-PEG",
+      "DOPE-PEG",
+      "NBD-PE",
+      "rhodamine PE",
+      "phosphotidylethanolamine"
      ]
     },
     {
@@ -502,7 +569,9 @@
      "aliases": [
       "PI",
       "PtdIns",
-      "phosphatidylinositols"
+      "phosphatidylinositols",
+      "DOPI",
+      "phosphotidylinositol"
      ]
     },
     {
@@ -522,7 +591,9 @@
      "aliases": [
       "SM",
       "sphingomyelins",
-      "ceramide phosphocholine"
+      "ceramide phosphocholine",
+      "Phosphosphingolipid",
+      "sphingophospholipid"
      ]
     },
     {
@@ -543,7 +614,10 @@
      "aliases": [
       "PG",
       "PtdGro",
-      "POPG"
+      "POPG",
+      "DPPG",
+      "DOPG",
+      "DMPG"
      ]
     },
     {
@@ -552,7 +626,9 @@
      "aliases": [
       "PA",
       "phosphatidate",
-      "PtdOH"
+      "PtdOH",
+      "DOPA",
+      "DPPA"
      ]
     },
     {
@@ -574,7 +650,10 @@
       "lysolecithin",
       "lysoPC",
       "lysophospholipid",
-      "lysophospholipids"
+      "lysophospholipids",
+      "Lysolipid",
+      "lysolipids",
+      "lyso-PAF"
      ]
     },
     {
@@ -764,7 +843,8 @@
       "archaetidylserine",
       "archaetidylethanolamine",
       "caldarchaeol phospholipid",
-      "archaeal phospholipid"
+      "archaeal phospholipid",
+      "Archaetidylcholine"
      ]
     },
     {
@@ -864,6 +944,26 @@
       "soya lecithin",
       "lecitin"
      ]
+    },
+    {
+     "answer": "Alkylphospholipid drug (such as miltefosine)",
+     "tier": "low",
+     "aliases": [
+      "miltefosine",
+      "edelfosine",
+      "perifosine",
+      "alkylphospholipid",
+      "alkylphosphocholine"
+     ]
+    },
+    {
+     "answer": "Oxidized phospholipid",
+     "tier": "low",
+     "aliases": [
+      "OxPAPC",
+      "POVPC",
+      "oxPL"
+     ]
     }
    ],
    "reject": [
@@ -898,7 +998,9 @@
       "T",
       "testosteron",
       "androgen",
-      "androgens"
+      "androgens",
+      "Sex steroid",
+      "testostrone"
      ]
     },
     {
@@ -912,7 +1014,8 @@
       "E2",
       "17-beta-estradiol",
       "beta-estradiol",
-      "estrogens"
+      "estrogens",
+      "Estradoil"
      ]
     },
     {
@@ -922,7 +1025,11 @@
       "hydrocortisone",
       "glucocorticoid",
       "compound F",
-      "glucocorticoids"
+      "glucocorticoids",
+      "Corticosteroid",
+      "adrenal steroid",
+      "cortisole",
+      "cortizol"
      ]
     },
     {
@@ -930,7 +1037,9 @@
      "tier": "high",
      "aliases": [
       "P4",
-      "progestogen"
+      "progestogen",
+      "Progestrone",
+      "progesteron"
      ]
     },
     {
@@ -938,7 +1047,8 @@
      "tier": "high",
      "aliases": [
       "mineralocorticoid",
-      "mineralocorticoids"
+      "mineralocorticoids",
+      "Aldosteron"
      ]
     },
     {
@@ -963,7 +1073,8 @@
      "aliases": [
       "dehydroepiandrosterone",
       "prasterone",
-      "androstenolone"
+      "androstenolone",
+      "Adrenal androgen"
      ]
     },
     {
@@ -1064,7 +1175,8 @@
      "tier": "low",
      "aliases": [
       "brexanolone",
-      "3-alpha,5-alpha-tetrahydroprogesterone"
+      "3-alpha,5-alpha-tetrahydroprogesterone",
+      "Neurosteroid"
      ]
     },
     {
@@ -1213,7 +1325,8 @@
      "aliases": [
       "vitamin D3",
       "D3",
-      "colecalciferol"
+      "colecalciferol",
+      "vit D3"
      ]
     },
     {
@@ -1221,6 +1334,32 @@
      "tier": "low",
      "aliases": [
       "17alpha-testosterone"
+     ]
+    },
+    {
+     "answer": "2-Methoxyestradiol",
+     "tier": "low",
+     "aliases": [
+      "2-ME2"
+     ]
+    },
+    {
+     "answer": "Epiandrosterone",
+     "tier": "low"
+    },
+    {
+     "answer": "11-Ketodihydrotestosterone",
+     "tier": "low",
+     "aliases": [
+      "11KDHT",
+      "11-keto-DHT"
+     ]
+    },
+    {
+     "answer": "Androstanedione",
+     "tier": "low",
+     "aliases": [
+      "5-alpha-androstanedione"
      ]
     }
    ],
@@ -1298,21 +1437,24 @@
      "tier": "high",
      "aliases": [
       "lipofection",
-      "lipofect"
+      "lipofect",
+      "Lipofectin"
      ]
     },
     {
      "answer": "Lipolysis",
      "tier": "high",
      "aliases": [
-      "lipolytic"
+      "lipolytic",
+      "Lipolyse"
      ]
     },
     {
      "answer": "Lipogenesis",
      "tier": "mid",
      "aliases": [
-      "lipogenic"
+      "lipogenic",
+      "Liponeogenesis"
      ]
     },
     {
@@ -1331,7 +1473,8 @@
       "lipoyl",
       "lipoamide",
       "lipoylation",
-      "lipoic"
+      "lipoic",
+      "Lipoyltransferase"
      ]
     },
     {
@@ -1374,7 +1517,10 @@
     },
     {
      "answer": "Lipofuscin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Lipofuscinosis"
+     ]
     },
     {
      "answer": "Liposarcoma",
@@ -1414,7 +1560,8 @@
      "answer": "Lipoplex",
      "tier": "low",
      "aliases": [
-      "lipoplexes"
+      "lipoplexes",
+      "Lipopolyplex"
      ]
     },
     {
@@ -1426,7 +1573,9 @@
      "tier": "low",
      "aliases": [
       "lipotropic",
-      "lipotrophin"
+      "lipotrophin",
+      "Lipotrope",
+      "lipotropism"
      ]
     },
     {
@@ -1524,7 +1673,10 @@
     },
     {
      "answer": "Lipoaspirate",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Lipoaspiration"
+     ]
     },
     {
      "answer": "Lipogranuloma",
@@ -1538,14 +1690,17 @@
      "tier": "low",
      "aliases": [
       "lipotransfer",
-      "lipoinjection"
+      "lipoinjection",
+      "Lipograft",
+      "lipostructure"
      ]
     },
     {
      "answer": "Lipoplasty",
      "tier": "low",
      "aliases": [
-      "liposculpture"
+      "liposculpture",
+      "Liposculpting"
      ]
     },
     {
@@ -1627,6 +1782,72 @@
      "aliases": [
       "LBP"
      ]
+    },
+    {
+     "answer": "Lipokine",
+     "tier": "low",
+     "aliases": [
+      "lipokines"
+     ]
+    },
+    {
+     "answer": "Lipotype",
+     "tier": "low",
+     "aliases": [
+      "lipotypes"
+     ]
+    },
+    {
+     "answer": "Lipomics",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipoxidation",
+     "tier": "low",
+     "aliases": [
+      "lipoperoxidation"
+     ]
+    },
+    {
+     "answer": "Liponecrosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipocele",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipoviroparticle",
+     "tier": "low",
+     "aliases": [
+      "lipoviral particle"
+     ]
+    },
+    {
+     "answer": "Liporegulation",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipolanthine",
+     "tier": "low",
+     "aliases": [
+      "lipolanthines"
+     ]
+    },
+    {
+     "answer": "Lipopexia",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipodissolve",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipocartilage",
+     "tier": "low",
+     "aliases": [
+      "lipochondrocyte"
+     ]
     }
    ],
    "reject": [
@@ -1676,7 +1897,8 @@
       "coronaviridae",
       "SARS2",
       "corona",
-      "omicron"
+      "omicron",
+      "Delta variant"
      ]
     },
     {
@@ -1726,7 +1948,8 @@
      "aliases": [
       "ebola",
       "filovirus",
-      "filoviridae"
+      "filoviridae",
+      "Zaire ebolavirus"
      ]
     },
     {
@@ -1931,7 +2154,12 @@
       "hantaviridae",
       "bunyavirus",
       "bunyaviridae",
-      "bunyaviruses"
+      "bunyaviruses",
+      "Sin Nombre",
+      "Andes virus",
+      "Andes hantavirus",
+      "Seoul virus",
+      "Puumala"
      ]
     },
     {
@@ -2059,7 +2287,9 @@
       "CCHFV",
       "crimean-congo",
       "nairovirus",
-      "crimean congo haemorrhagic fever virus"
+      "crimean congo haemorrhagic fever virus",
+      "Crimean-Congo hemorrhagic fever",
+      "Crimean Congo fever"
      ]
     },
     {
@@ -2111,7 +2341,8 @@
       "EEE",
       "EEEV",
       "triple E",
-      "equine encephalitis virus"
+      "equine encephalitis virus",
+      "Eastern equine encephalitis"
      ]
     },
     {
@@ -2152,7 +2383,8 @@
      "aliases": [
       "St. Louis encephalitis",
       "St Louis encephalitis virus",
-      "SLEV"
+      "SLEV",
+      "Saint Louis encephalitis"
      ]
     },
     {
@@ -2253,14 +2485,16 @@
      "answer": "Western equine encephalitis virus",
      "tier": "low",
      "aliases": [
-      "WEEV"
+      "WEEV",
+      "Western equine encephalitis"
      ]
     },
     {
      "answer": "Venezuelan equine encephalitis virus",
      "tier": "low",
      "aliases": [
-      "VEEV"
+      "VEEV",
+      "Venezuelan equine encephalitis"
      ]
     },
     {
@@ -2318,6 +2552,37 @@
       "hep E",
       "eHEV",
       "quasi-enveloped hepatitis E virus"
+     ]
+    },
+    {
+     "answer": "Orf virus",
+     "tier": "low",
+     "aliases": [
+      "orf"
+     ]
+    },
+    {
+     "answer": "Heartland virus",
+     "tier": "low"
+    },
+    {
+     "answer": "Bourbon virus",
+     "tier": "low"
+    },
+    {
+     "answer": "Alaskapox virus",
+     "tier": "low",
+     "aliases": [
+      "alaskapox",
+      "borealpox"
+     ]
+    },
+    {
+     "answer": "Langya virus",
+     "tier": "low",
+     "aliases": [
+      "LayV",
+      "langya"
      ]
     }
    ],
@@ -2469,7 +2734,8 @@
      "tier": "mid",
      "aliases": [
       "safflower oil",
-      "safflower seed"
+      "safflower seed",
+      "Carthamus"
      ]
     },
     {
@@ -2529,7 +2795,8 @@
      "tier": "mid",
      "aliases": [
       "mustard seed",
-      "mustard oil"
+      "mustard oil",
+      "Carinata"
      ]
     },
     {
@@ -2870,7 +3137,8 @@
      "tier": "low",
      "aliases": [
       "egusi melon",
-      "egusi seed"
+      "egusi seed",
+      "Melon seed"
      ]
     },
     {
@@ -3035,7 +3303,11 @@
       "orange oil",
       "lemon oil",
       "lemons",
-      "oranges"
+      "oranges",
+      "Lemon peel",
+      "bergamot",
+      "grapefruit",
+      "lime"
      ]
     },
     {
@@ -3287,6 +3559,129 @@
       "passionfruit",
       "passion fruit oil"
      ]
+    },
+    {
+     "answer": "Karanja",
+     "tier": "low",
+     "aliases": [
+      "pongamia",
+      "karanj",
+      "pongam"
+     ]
+    },
+    {
+     "answer": "Meadowfoam",
+     "tier": "low"
+    },
+    {
+     "answer": "Pracaxi",
+     "tier": "low"
+    },
+    {
+     "answer": "Andiroba",
+     "tier": "low"
+    },
+    {
+     "answer": "Ahiflower",
+     "tier": "low"
+    },
+    {
+     "answer": "Crambe",
+     "tier": "low",
+     "aliases": [
+      "abyssinian"
+     ]
+    },
+    {
+     "answer": "Echium",
+     "tier": "low"
+    },
+    {
+     "answer": "Cacay",
+     "tier": "low",
+     "aliases": [
+      "kahai"
+     ]
+    },
+    {
+     "answer": "Ucuuba",
+     "tier": "low"
+    },
+    {
+     "answer": "Murumuru",
+     "tier": "low"
+    },
+    {
+     "answer": "Tucuma",
+     "tier": "low"
+    },
+    {
+     "answer": "Cumaru",
+     "tier": "low",
+     "aliases": [
+      "tonka bean"
+     ]
+    },
+    {
+     "answer": "Chaulmoogra",
+     "tier": "low"
+    },
+    {
+     "answer": "Kiwi seed",
+     "tier": "low",
+     "aliases": [
+      "kiwi"
+     ]
+    },
+    {
+     "answer": "Strawberry seed",
+     "tier": "low",
+     "aliases": [
+      "strawberry"
+     ]
+    },
+    {
+     "answer": "Blueberry seed",
+     "tier": "low",
+     "aliases": [
+      "blueberry"
+     ]
+    },
+    {
+     "answer": "Lesquerella",
+     "tier": "low"
+    },
+    {
+     "answer": "Penny cress",
+     "tier": "low",
+     "aliases": [
+      "penny cress"
+     ]
+    },
+    {
+     "answer": "Kalahari melon",
+     "tier": "low"
+    },
+    {
+     "answer": "Cape chestnut",
+     "tier": "low",
+     "aliases": [
+      "yangu"
+     ]
+    },
+    {
+     "answer": "Sapucaia",
+     "tier": "low"
+    },
+    {
+     "answer": "Prickly pear seed",
+     "tier": "low",
+     "aliases": [
+      "prickly pear",
+      "barbary fig",
+      "cactus seed",
+      "cactus"
+     ]
     }
    ],
    "reject": [
@@ -3320,7 +3715,13 @@
       "cold",
       "cooling",
       "warming",
-      "temp"
+      "temp",
+      "Fever",
+      "freezing",
+      "cold shock",
+      "heat shock",
+      "hyperthermia",
+      "homeoviscous adaptation"
      ]
     },
     {
@@ -3386,7 +3787,13 @@
       "oleic acid",
       "linoleic acid",
       "palmitic acid",
-      "stearic acid"
+      "stearic acid",
+      "FADS",
+      "SCD1",
+      "stearoyl-CoA desaturase",
+      "delta9 desaturase",
+      "DesK",
+      "EPA"
      ]
     },
     {
@@ -3517,7 +3924,8 @@
       "anesthetic",
       "propofol",
       "ether",
-      "diethyl ether"
+      "diethyl ether",
+      "General anesthesia"
      ]
     },
     {
@@ -3815,6 +4223,15 @@
       "Tm",
       "lipid melting point"
      ]
+    },
+    {
+     "answer": "Membrane fluidizer (such as A2C)",
+     "tier": "low",
+     "aliases": [
+      "A2C",
+      "membrane fluidizer",
+      "fluidizer"
+     ]
     }
    ]
   },
@@ -3861,7 +4278,6 @@
      "tier": "high",
      "aliases": [
       "Zocor",
-      "Simcor",
       "simva"
      ]
     },
@@ -3873,7 +4289,8 @@
       "Altoprev",
       "mevinolin",
       "monacolin K",
-      "Advicor"
+      "Advicor",
+      "Red yeast rice"
      ]
     },
     {
@@ -3905,7 +4322,8 @@
      "answer": "Alirocumab",
      "tier": "mid",
      "aliases": [
-      "Praluent"
+      "Praluent",
+      "Praluant"
      ]
     },
     {
@@ -3953,7 +4371,8 @@
      "aliases": [
       "Nexletol",
       "Nexlizet",
-      "bempedoate"
+      "bempedoate",
+      "ETC-1002"
      ]
     },
     {
@@ -3996,13 +4415,6 @@
      ]
     },
     {
-     "answer": "Cerivastatin",
-     "tier": "low",
-     "aliases": [
-      "Baycol"
-     ]
-    },
-    {
      "answer": "Colesevelam",
      "tier": "low",
      "aliases": [
@@ -4029,7 +4441,8 @@
      "tier": "low",
      "aliases": [
       "Evkeeza",
-      "evinacumab-dgnb"
+      "evinacumab-dgnb",
+      "ANGPTL3 inhibitor"
      ]
     },
     {
@@ -4044,17 +4457,11 @@
      ]
     },
     {
-     "answer": "Mipomersen",
-     "tier": "low",
-     "aliases": [
-      "Kynamro"
-     ]
-    },
-    {
      "answer": "Olezarsen",
      "tier": "low",
      "aliases": [
-      "Tryngolza"
+      "Tryngolza",
+      "APOC3 inhibitor"
      ]
     },
     {
@@ -4088,33 +4495,11 @@
      ]
     },
     {
-     "answer": "Dextrothyroxine",
-     "tier": "low",
-     "aliases": [
-      "Choloxin",
-      "D-thyroxine"
-     ]
-    },
-    {
-     "answer": "Omega-3-carboxylic acids",
-     "tier": "low",
-     "aliases": [
-      "Epanova"
-     ]
-    },
-    {
      "answer": "Fenofibric acid",
      "tier": "low",
      "aliases": [
       "Trilipix",
       "Fibricor"
-     ]
-    },
-    {
-     "answer": "Triparanol",
-     "tier": "low",
-     "aliases": [
-      "MER/29"
      ]
     },
     {
@@ -4155,12 +4540,43 @@
       "fish oil capsules",
       "omega-3 fish oil"
      ]
+    },
+    {
+     "answer": "Enlicitide",
+     "tier": "low",
+     "aliases": [
+      "Lipfendra",
+      "enlicitide decanoate",
+      "MK-0616"
+     ]
+    },
+    {
+     "answer": "Obicetrapib",
+     "tier": "low",
+     "aliases": [
+      "Ubeslo",
+      "CETP inhibitor"
+     ]
+    },
+    {
+     "answer": "Saroglitazar",
+     "tier": "low",
+     "aliases": [
+      "Lipaglyn"
+     ]
+    },
+    {
+     "answer": "Psyllium",
+     "tier": "low",
+     "aliases": [
+      "Metamucil",
+      "psyllium husk"
+     ]
     }
    ],
    "reject": [
     "compactin",
     "mevastatin",
-    "obicetrapib",
     "orlistat",
     "nystatin",
     "pentostatin",
@@ -7451,7 +7867,12 @@
       "candle",
       "crayon wax",
       "crayon",
-      "scented candle wax"
+      "scented candle wax",
+      "slackwax",
+      "parafin",
+      "paraffine",
+      "parrafin",
+      "gulfwax"
      ]
     },
     {
@@ -7469,7 +7890,8 @@
       "car wax",
       "brazil wax",
       "Copernicia wax",
-      "carnuba"
+      "carnuba",
+      "Turtle Wax"
      ]
     },
     {
@@ -7510,7 +7932,10 @@
      "tier": "mid",
      "aliases": [
       "surfboard wax",
-      "board wax"
+      "board wax",
+      "Sex Wax",
+      "Mr. Zogs",
+      "Zogs"
      ]
     },
     {
@@ -7518,7 +7943,10 @@
      "tier": "mid",
      "aliases": [
       "snowboard wax",
-      "glide wax"
+      "glide wax",
+      "Swix",
+      "Swix wax",
+      "Toko wax"
      ]
     },
     {
@@ -7548,7 +7976,9 @@
       "body wax",
       "sugar wax",
       "bikini wax",
-      "waxing"
+      "waxing",
+      "Hard wax",
+      "strip wax"
      ]
     },
     {
@@ -7619,7 +8049,8 @@
       "cuticle wax",
       "apple wax",
       "fruit wax",
-      "vegetable wax"
+      "vegetable wax",
+      "Apple peel wax"
      ]
     },
     {
@@ -7853,7 +8284,24 @@
      "answer": "Wax ester",
      "tier": "low",
      "aliases": [
-      "wax esters"
+      "wax esters",
+      "Myricyl palmitate",
+      "triacontyl palmitate"
+     ]
+    },
+    {
+     "answer": "Rapeseed wax",
+     "tier": "low",
+     "aliases": [
+      "canola wax"
+     ]
+    },
+    {
+     "answer": "Mycobacterial wax (PDIM)",
+     "tier": "low",
+     "aliases": [
+      "PDIM",
+      "phthiocerol dimycocerosate"
      ]
     }
    ],

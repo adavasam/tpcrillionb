@@ -87,7 +87,10 @@
       "mature miRNA",
       "miRNAs",
       "microRNAs",
-      "mature miRNAs"
+      "mature miRNAs",
+      "amiRNA",
+      "artificial microRNA",
+      "artificial miRNA"
      ]
     },
     {
@@ -118,7 +121,9 @@
       "sgRNAs",
       "single guide RNAs",
       "pegRNAs",
-      "prime editing guide RNAs"
+      "prime editing guide RNAs",
+      "epegRNA",
+      "kinetoplast gRNA"
      ]
     },
     {
@@ -127,7 +132,12 @@
      "aliases": [
       "long noncoding RNA",
       "lncRNAs",
-      "long noncoding RNAs"
+      "long noncoding RNAs",
+      "Xist",
+      "Xist RNA",
+      "HOTAIR",
+      "MALAT1",
+      "NEAT1"
      ]
     },
     {
@@ -310,7 +320,11 @@
       "small noncoding RNAs",
       "6S RNA",
       "bacterial sRNA",
-      "bacterial regulatory RNA"
+      "bacterial regulatory RNA",
+      "OxyS",
+      "DsrA",
+      "OxyS RNA",
+      "DsrA RNA"
      ]
     },
     {
@@ -471,7 +485,10 @@
      "answer": "aptamer",
      "tier": "low",
      "aliases": [
-      "RNA aptamer"
+      "RNA aptamer",
+      "Spinach aptamer",
+      "Broccoli aptamer",
+      "Spinach RNA aptamer"
      ]
     },
     {
@@ -756,6 +773,70 @@
       "intron RNAs",
       "sisRNAs"
      ]
+    },
+    {
+     "answer": "Bridge RNA",
+     "tier": "low",
+     "aliases": [
+      "bridge RNAs",
+      "bRNA"
+     ]
+    },
+    {
+     "answer": "ωRNA",
+     "tier": "low",
+     "aliases": [
+      "omega RNAs"
+     ]
+    },
+    {
+     "answer": "Retron ncRNA",
+     "tier": "low",
+     "aliases": [
+      "retron RNA",
+      "msr RNA",
+      "msRNA"
+     ]
+    },
+    {
+     "answer": "Obelisk RNA",
+     "tier": "low",
+     "aliases": [
+      "obelisk",
+      "obelisks"
+     ]
+    },
+    {
+     "answer": "cheRNA",
+     "tier": "low",
+     "aliases": [
+      "chromatin-enriched RNA",
+      "chromatin-associated RNA",
+      "caRNA"
+     ]
+    },
+    {
+     "answer": "Cryptic unstable transcript",
+     "tier": "low",
+     "aliases": [
+      "CUT",
+      "CUTs"
+     ]
+    },
+    {
+     "answer": "Sense RNA",
+     "tier": "low",
+     "aliases": [
+      "sense strand RNA"
+     ]
+    },
+    {
+     "answer": "taRNA",
+     "tier": "low",
+     "aliases": [
+      "transactivating RNA",
+      "trans-acting RNA"
+     ]
     }
    ],
    "reject": [
@@ -828,7 +909,8 @@
       "polysome",
       "translation regulation",
       "translational control",
-      "regulation of translation"
+      "regulation of translation",
+      "gets read by ribosome"
      ]
     },
     {
@@ -904,7 +986,13 @@
       "cut up",
       "cutting",
       "destruction",
-      "getting degraded"
+      "getting degraded",
+      "getting chopped up",
+      "getting destroyed",
+      "destroyed",
+      "chewed up",
+      "getting chewed up",
+      "dies"
      ]
     },
     {
@@ -977,7 +1065,9 @@
       "methylated",
       "pseudouridylated",
       "chemical modification",
-      "N6 methylation"
+      "N6 methylation",
+      "ac4C acetylation",
+      "2'-O-methylation"
      ]
     },
     {
@@ -1077,7 +1167,9 @@
       "P-body storage",
       "stored",
       "P-bodies",
-      "stress granules"
+      "stress granules",
+      "phase separation",
+      "condensation into granules"
      ]
     },
     {
@@ -1215,6 +1307,31 @@
       "stalling",
       "ribosome collision"
      ]
+    },
+    {
+     "answer": "Secretion in extracellular vesicles",
+     "tier": "low",
+     "aliases": [
+      "secretion",
+      "packaged into exosomes",
+      "exosome packaging",
+      "export in exosomes"
+     ]
+    },
+    {
+     "answer": "Ribosomal frameshifting",
+     "tier": "low",
+     "aliases": [
+      "frameshifting",
+      "programmed frameshifting"
+     ]
+    },
+    {
+     "answer": "stop-codon read-through",
+     "tier": "low",
+     "aliases": [
+      "readthrough"
+     ]
     }
    ],
    "reject": [
@@ -1254,7 +1371,9 @@
       "cap structure",
       "cap analog",
       "5' cap structure",
-      "7mG cap"
+      "7mG cap",
+      "cap1",
+      "cap0"
      ]
     },
     {
@@ -1358,7 +1477,8 @@
       "open reading frame",
       "coding region",
       "reading frame",
-      "protein-coding region"
+      "protein-coding region",
+      "cistron"
      ]
     },
     {
@@ -1505,7 +1625,12 @@
      "aliases": [
       "hairpin",
       "secondary structure",
-      "pseudoknot"
+      "pseudoknot",
+      "attenuator",
+      "TAR",
+      "TAR element",
+      "RRE",
+      "Rev response element"
      ]
     },
     {
@@ -1594,7 +1719,8 @@
      "aliases": [
       "slippery site",
       "frameshift site",
-      "frameshift element"
+      "frameshift element",
+      "frameshift signal"
      ]
     },
     {
@@ -1703,7 +1829,11 @@
       "nucleobases",
       "nucleotide",
       "ribonucleotides",
-      "nucleosides"
+      "nucleosides",
+      "uridine",
+      "adenosine",
+      "guanosine",
+      "cytidine"
      ]
     },
     {
@@ -1716,6 +1846,45 @@
       "sugar",
       "phosphate",
       "phosphates"
+     ]
+    },
+    {
+     "answer": "Intrinsic terminator",
+     "tier": "low",
+     "aliases": [
+      "terminator",
+      "terminator hairpin",
+      "transcription terminator"
+     ]
+    },
+    {
+     "answer": "Rut site",
+     "tier": "low",
+     "aliases": [
+      "Rho utilization site",
+      "rut"
+     ]
+    },
+    {
+     "answer": "Intercistronic region",
+     "tier": "low",
+     "aliases": [
+      "intercistronic spacer"
+     ]
+    },
+    {
+     "answer": "Spliced leader",
+     "tier": "low",
+     "aliases": [
+      "spliced leader sequence",
+      "SL sequence"
+     ]
+    },
+    {
+     "answer": "Readthrough element",
+     "tier": "low",
+     "aliases": [
+      "stop codon readthrough element"
      ]
     }
    ],
@@ -1756,7 +1925,12 @@
       "ribosomes 70S",
       "70S",
       "80S",
-      "ribosomal particles"
+      "ribosomal particles",
+      "30S",
+      "50S",
+      "40S",
+      "60S",
+      "30S and 50S subunits"
      ]
     },
     {
@@ -1776,7 +1950,10 @@
       "L-amino acids",
       "amino acid mix",
       "amino acid mixture",
-      "all 20 amino acids"
+      "all 20 amino acids",
+      "formylmethionine",
+      "fMet",
+      "N-formylmethionine"
      ]
     },
     {
@@ -1872,7 +2049,11 @@
       "extract",
       "cell-free system",
       "cell free extract",
-      "S100"
+      "S100",
+      "E. coli lysate",
+      "insect cell lysate",
+      "insect lysate",
+      "CHO lysate"
      ]
     },
     {
@@ -1913,7 +2094,9 @@
       "IF3",
       "eIFs",
       "translation factors",
-      "translation initiation factors"
+      "translation initiation factors",
+      "eIF4E",
+      "eIF4F"
      ]
     },
     {
@@ -1956,7 +2139,9 @@
       "salt",
       "salts",
       "pH buffer",
-      "buffering agent"
+      "buffering agent",
+      "pH 7.5",
+      "neutral pH"
      ]
     },
     {
@@ -2171,7 +2356,8 @@
      "answer": "Methionyl-tRNA formyltransferase",
      "tier": "low",
      "aliases": [
-      "MTF"
+      "MTF",
+      "formyltransferase"
      ]
     },
     {
@@ -2238,7 +2424,8 @@
       "glucose",
       "maltodextrin",
       "glycogen",
-      "D-glucose"
+      "D-glucose",
+      "sugar"
      ]
     },
     {
@@ -2265,7 +2452,13 @@
       "PURE system",
       "protein synthesis kit",
       "cell-free kit",
-      "PURE"
+      "PURE",
+      "NEBExpress",
+      "myTXTL",
+      "TXTL",
+      "Promega kit",
+      "Expressway",
+      "Thermo Expressway"
      ]
     },
     {
@@ -2316,6 +2509,42 @@
       "micropipette",
       "pipette tips"
      ]
+    },
+    {
+     "answer": "Oxalate",
+     "tier": "low",
+     "aliases": [
+      "potassium oxalate",
+      "sodium oxalate"
+     ]
+    },
+    {
+     "answer": "Start codon",
+     "tier": "low",
+     "aliases": [
+      "AUG",
+      "AUG start codon"
+     ]
+    },
+    {
+     "answer": "Promoter",
+     "tier": "low",
+     "aliases": [
+      "T7 promoter"
+     ]
+    },
+    {
+     "answer": "5' cap",
+     "tier": "low",
+     "aliases": [
+      "cap",
+      "m7G cap",
+      "cap analog"
+     ]
+    },
+    {
+     "answer": "polyA tail",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -2345,7 +2574,8 @@
      "aliases": [
       "nuclei",
       "cell nucleus",
-      "nucleoplasm"
+      "nucleoplasm",
+      "nucleomorph"
      ]
     },
     {
@@ -2367,7 +2597,9 @@
      "tier": "high",
      "aliases": [
       "mitochondria",
-      "mitochondrial matrix"
+      "mitochondrial matrix",
+      "kinetoplast",
+      "outer mitochondrial membrane"
      ]
     },
     {
@@ -2435,7 +2667,9 @@
       "speckles",
       "nuclear speckles",
       "interchromatin granule cluster",
-      "splicing speckles"
+      "splicing speckles",
+      "interchromatin granules",
+      "SC35 domains"
      ]
     },
     {
@@ -2470,7 +2704,9 @@
       "gene",
       "genome",
       "X chromosome",
-      "chromatid"
+      "chromatid",
+      "perichromosomal layer",
+      "transcription bubble"
      ]
     },
     {
@@ -2527,7 +2763,10 @@
       "neuron",
       "neurons",
       "neuronal processes",
-      "nerve cells"
+      "nerve cells",
+      "synaptic terminal",
+      "axon terminal",
+      "presynaptic terminal"
      ]
     },
     {
@@ -2547,7 +2786,8 @@
      "answer": "Lysosome",
      "tier": "low",
      "aliases": [
-      "lysosomes"
+      "lysosomes",
+      "autophagosome"
      ]
     },
     {
@@ -2576,7 +2816,8 @@
       "P granules",
       "P granules germ",
       "Balbiani body",
-      "polar granules"
+      "polar granules",
+      "germ plasm"
      ]
     },
     {
@@ -2609,7 +2850,8 @@
      "tier": "off",
      "aliases": [
       "inactive X chromosome",
-      "inactive X"
+      "inactive X",
+      "the Xi"
      ]
     },
     {
@@ -2665,7 +2907,9 @@
      "aliases": [
       "microtubule",
       "microtubules",
-      "actin"
+      "actin",
+      "mitotic spindle",
+      "spindle"
      ]
     },
     {
@@ -2693,7 +2937,9 @@
       "plastid",
       "plastids",
       "chloroplast stroma",
-      "thylakoid"
+      "thylakoid",
+      "stroma",
+      "apicoplast"
      ]
     },
     {
@@ -2729,7 +2975,46 @@
       "virus particle",
       "viral particle",
       "viral factory",
-      "viral replication organelle"
+      "viral replication organelle",
+      "replication organelle"
+     ]
+    },
+    {
+     "answer": "RISC",
+     "tier": "low",
+     "aliases": [
+      "RNA-induced silencing complex"
+     ]
+    },
+    {
+     "answer": "Signal recognition particle",
+     "tier": "low",
+     "aliases": [
+      "SRP"
+     ]
+    },
+    {
+     "answer": "Telomerase",
+     "tier": "low",
+     "aliases": [
+      "telomerase complex"
+     ]
+    },
+    {
+     "answer": "Leading edge",
+     "tier": "low",
+     "aliases": [
+      "lamellipodium",
+      "lamellipodia",
+      "leading edge of a fibroblast"
+     ]
+    },
+    {
+     "answer": "Vegetal or posterior pole",
+     "tier": "low",
+     "aliases": [
+      "vegetal pole",
+      "posterior pole"
      ]
     }
    ],
@@ -2766,7 +3051,8 @@
       "minimal promoter",
       "promoter-proximal element",
       "proximal promoter element",
-      "PPE"
+      "PPE",
+      "U6 promoter"
      ]
     },
     {
@@ -2780,7 +3066,10 @@
       "poised enhancer",
       "active enhancer",
       "shadow enhancer",
-      "tissue-specific enhancer"
+      "tissue-specific enhancer",
+      "stripe 2 enhancer",
+      "ZRS",
+      "eve stripe 2 enhancer"
      ]
     },
     {
@@ -2889,7 +3178,8 @@
       "motif",
       "transcription factor motif",
       "TF site",
-      "repressor site"
+      "repressor site",
+      "GATA motif"
      ]
     },
     {
@@ -2922,7 +3212,13 @@
       "TPA response element",
       "TRE element",
       "heat shock response element",
-      "AP-1 response element"
+      "AP-1 response element",
+      "p53 response element",
+      "kappa B site",
+      "GAS element",
+      "sterol response element",
+      "metal response element",
+      "MRE"
      ]
     },
     {
@@ -2981,7 +3277,8 @@
      "aliases": [
       "UAS",
       "upstream activation sequence",
-      "upstream activator sequence"
+      "upstream activator sequence",
+      "GAL UAS"
      ]
     },
     {
@@ -3086,7 +3383,8 @@
       "control region",
       "control element",
       "regulatory elements",
-      "noncoding regulatory DNA"
+      "noncoding regulatory DNA",
+      "CRM"
      ]
     },
     {
@@ -3191,7 +3489,10 @@
      "aliases": [
       "nucleosome-depleted region",
       "NDR",
-      "NFR"
+      "NFR",
+      "DNase hypersensitive site",
+      "DNase I hypersensitive site",
+      "open chromatin"
      ]
     },
     {
@@ -3225,6 +3526,49 @@
       "5' UTR",
       "3' UTR",
       "untranslated region"
+     ]
+    },
+    {
+     "answer": "Upstream repressing sequence",
+     "tier": "low",
+     "aliases": [
+      "URS",
+      "upstream repression sequence"
+     ]
+    },
+    {
+     "answer": "Tethering element",
+     "tier": "low",
+     "aliases": [
+      "promoter tethering element"
+     ]
+    },
+    {
+     "answer": "Splicing enhancer or silencer",
+     "tier": "low",
+     "aliases": [
+      "splicing enhancer",
+      "ESE",
+      "ISE",
+      "ESS",
+      "exonic splicing enhancer"
+     ]
+    },
+    {
+     "answer": "Transposable element",
+     "tier": "low",
+     "aliases": [
+      "transposon",
+      "retrotransposon"
+     ]
+    },
+    {
+     "answer": "Tandem repeat",
+     "tier": "low",
+     "aliases": [
+      "VNTR",
+      "microsatellite",
+      "short tandem repeat"
      ]
     }
    ],
@@ -3307,7 +3651,11 @@
       "coding sequence",
       "spike-encoding mRNA",
       "spike RNA",
-      "spike mRNA sequence"
+      "spike mRNA sequence",
+      "spike protein code",
+      "spike sequence",
+      "RBD",
+      "receptor binding domain"
      ]
     },
     {
@@ -3434,7 +3782,8 @@
       "GC enrichment",
       "codon-optimized sequence",
       "codon optimised",
-      "codon optimized"
+      "codon optimized",
+      "GC-rich codons"
      ]
     },
     {
@@ -3442,7 +3791,8 @@
      "tier": "mid",
      "aliases": [
       "stop codons",
-      "tandem stop codons"
+      "tandem stop codons",
+      "double stop codon"
      ]
     },
     {
@@ -3461,7 +3811,8 @@
       "sodium chloride",
       "NaCl",
       "table salt",
-      "sodium"
+      "sodium",
+      "saline"
      ]
     },
     {
@@ -3487,7 +3838,8 @@
       "1,2-distearoyl-sn-glycero-3-phosphocholine",
       "phosphatidylcholine",
       "phospholipids",
-      "helper lipids"
+      "helper lipids",
+      "disteroylphosphatidylcholine"
      ]
     },
     {
@@ -3581,7 +3933,8 @@
       "poly(A) linker",
       "split poly(A) tail",
       "A30 linker A70",
-      "tail linker"
+      "tail linker",
+      "linker"
      ]
     },
     {
@@ -3600,6 +3953,27 @@
      "aliases": [
       "transmembrane anchor",
       "membrane anchor"
+     ]
+    },
+    {
+     "answer": "Nucleotides",
+     "tier": "low",
+     "aliases": [
+      "nucleosides",
+      "adenine",
+      "guanine",
+      "cytosine",
+      "adenosine",
+      "guanosine",
+      "cytidine",
+      "ribose"
+     ]
+    },
+    {
+     "answer": "Furin cleavage site",
+     "tier": "low",
+     "aliases": [
+      "furin site"
      ]
     }
    ],
@@ -3828,7 +4202,8 @@
       "furnaces",
       "furnacelike",
       "furnaceman",
-      "furnacer"
+      "furnacer",
+      "furnacing"
      ]
     },
     {
@@ -4335,7 +4710,9 @@
      "answer": "Supernatant",
      "tier": "off",
      "aliases": [
-      "supernatants"
+      "supernatants",
+      "supernate",
+      "supernates"
      ]
     },
     {
@@ -4503,7 +4880,9 @@
      "answer": "Bearnaise",
      "tier": "low",
      "aliases": [
-      "bearnaise sauce"
+      "bearnaise sauce",
+      "bernaise",
+      "bernaise sauce"
      ]
     },
     {
@@ -4513,6 +4892,43 @@
       "St. Bernard",
       "Bernard"
      ]
+    },
+    {
+     "answer": "Lernaean",
+     "tier": "low"
+    },
+    {
+     "answer": "Dharna",
+     "tier": "low",
+     "aliases": [
+      "dharnas"
+     ]
+    },
+    {
+     "answer": "Turnaway",
+     "tier": "low",
+     "aliases": [
+      "turnaways"
+     ]
+    },
+    {
+     "answer": "Hypernatremia",
+     "tier": "low",
+     "aliases": [
+      "hypernatraemia",
+      "hypernatremic"
+     ]
+    },
+    {
+     "answer": "Hypernasal",
+     "tier": "low",
+     "aliases": [
+      "hypernasality"
+     ]
+    },
+    {
+     "answer": "Sternalgia",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -4567,7 +4983,9 @@
      "aliases": [
       "T7",
       "T7 RNAP",
-      "T7 polymerase"
+      "T7 polymerase",
+      "Hi-T7",
+      "Hi-T7 RNA polymerase"
      ]
     },
     {
@@ -4608,7 +5026,10 @@
       "PRIM1",
       "DNA primase",
       "RNA primase",
-      "primases"
+      "primases",
+      "Pol alpha primase",
+      "primase Pol alpha",
+      "polymerase alpha-primase"
      ]
     },
     {
@@ -4618,7 +5039,9 @@
       "PAP",
       "PAPOLA",
       "polyadenylate polymerase",
-      "PcnB"
+      "PcnB",
+      "TENT",
+      "terminal nucleotidyltransferase"
      ]
     },
     {
@@ -4633,7 +5056,8 @@
       "viral RNA polymerase",
       "RNA dependent RNA pol",
       "RNA-directed RNA polymerase",
-      "RDR"
+      "RDR",
+      "reovirus polymerase"
      ]
     },
     {
@@ -4655,7 +5079,8 @@
       "DNA-dependent RNA polymerase",
       "DdRp",
       "RNAP holoenzyme",
-      "core RNA polymerase"
+      "core RNA polymerase",
+      "transcriptase"
      ]
     },
     {
@@ -4723,7 +5148,8 @@
       "SARS-CoV-2 RNA polymerase",
       "coronavirus replicase",
       "COVID RdRp",
-      "COVID replicase"
+      "COVID replicase",
+      "remdesivir target"
      ]
     },
     {
@@ -4754,7 +5180,8 @@
       "3Dpol",
       "3D polymerase",
       "poliovirus polymerase",
-      "picornavirus 3D polymerase"
+      "picornavirus 3D polymerase",
+      "poliovirus 3D"
      ]
     },
     {
@@ -4791,7 +5218,8 @@
       "poly(U) polymerase",
       "TUT1",
       "ZCCHC11",
-      "PUP"
+      "PUP",
+      "Cid1"
      ]
     },
     {
@@ -4830,7 +5258,8 @@
       "SGS2",
       "RDR3",
       "RDR4",
-      "RDR5"
+      "RDR5",
+      "RDRP1"
      ]
     },
     {
@@ -4854,7 +5283,8 @@
      "aliases": [
       "PEP",
       "chloroplast RNA polymerase",
-      "plastid RNA polymerase"
+      "plastid RNA polymerase",
+      "chloroplast polymerase"
      ]
     },
     {
@@ -4925,7 +5355,8 @@
      "answer": "Syn5 RNA polymerase",
      "tier": "low",
      "aliases": [
-      "Syn5"
+      "Syn5",
+      "Syn5 polymerase"
      ]
     },
     {
@@ -4939,6 +5370,22 @@
       "phi6 polymerase",
       "phi6 P2",
       "phi6"
+     ]
+    },
+    {
+     "answer": "RNA polymerase ribozyme",
+     "tier": "low",
+     "aliases": [
+      "ribozyme polymerase",
+      "polymerase ribozyme"
+     ]
+    },
+    {
+     "answer": "K1F RNA polymerase",
+     "tier": "low",
+     "aliases": [
+      "K1F",
+      "K1F polymerase"
      ]
     }
    ],
@@ -4985,7 +5432,9 @@
       "pancreatic ribonuclease",
       "RNase 1",
       "RNase",
-      "ribonuclease"
+      "ribonuclease",
+      "RNase S",
+      "ribonuclease S"
      ]
     },
     {
@@ -5537,7 +5986,8 @@
       "5' to 3' exonuclease",
       "3' exonuclease",
       "5' exonuclease",
-      "exonuclease RNA"
+      "exonuclease RNA",
+      "DEDD exonuclease"
      ]
     },
     {
@@ -5689,6 +6139,45 @@
      "aliases": [
       "ECP"
      ]
+    },
+    {
+     "answer": "Zucchini",
+     "tier": "low",
+     "aliases": [
+      "PLD6",
+      "Zuc"
+     ]
+    },
+    {
+     "answer": "10-23 DNAzyme",
+     "tier": "low",
+     "aliases": [
+      "DNAzyme",
+      "DNAzyme 10-23",
+      "deoxyribozyme"
+     ]
+    },
+    {
+     "answer": "APE1",
+     "tier": "low",
+     "aliases": [
+      "APEX1"
+     ]
+    },
+    {
+     "answer": "PA-X",
+     "tier": "low",
+     "aliases": [
+      "influenza PA-X"
+     ]
+    },
+    {
+     "answer": "YbeY",
+     "tier": "low"
+    },
+    {
+     "answer": "Swt1",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -8305,7 +8794,9 @@
      "tier": "high",
      "aliases": [
       "Fire",
-      "Andy Fire"
+      "Andy Fire",
+      "Fire and Mello",
+      "Mello and Fire"
      ]
     },
     {
@@ -8480,6 +8971,28 @@
       "Rice",
       "Charlie Rice",
       "Charles M. Rice"
+     ]
+    },
+    {
+     "answer": "Harvey Alter",
+     "tier": "low",
+     "aliases": [
+      "Alter",
+      "Harvey J. Alter"
+     ]
+    },
+    {
+     "answer": "Michael Houghton",
+     "tier": "low",
+     "aliases": [
+      "Houghton"
+     ]
+    },
+    {
+     "answer": "Aaron Klug",
+     "tier": "low",
+     "aliases": [
+      "Klug"
      ]
     }
    ],
@@ -8807,7 +9320,8 @@
       "SMA",
       "SMN deficiency",
       "spinal muscular atrophy type 1",
-      "SMA type 1"
+      "SMA type 1",
+      "SMA disease"
      ]
     },
     {
@@ -8832,7 +9346,8 @@
       "motor neuron disease",
       "C9ALS",
       "motor neurone disease",
-      "Lou Gehrig disease"
+      "Lou Gehrig disease",
+      "C9orf72"
      ]
     },
     {
@@ -9279,7 +9794,8 @@
      "tier": "low",
      "aliases": [
       "PERK deficiency",
-      "WRS"
+      "WRS",
+      "Wolcott Rallison"
      ]
     },
     {
@@ -9319,7 +9835,8 @@
       "CLL",
       "AML",
       "chronic lymphocytic leukemia",
-      "breast cancer"
+      "breast cancer",
+      "uveal melanoma"
      ]
     },
     {
@@ -9328,6 +9845,110 @@
      "aliases": [
       "NF1",
       "neurofibromatosis type 1"
+     ]
+    },
+    {
+     "answer": "Becker muscular dystrophy",
+     "tier": "low",
+     "aliases": [
+      "Becker",
+      "BMD"
+     ]
+    },
+    {
+     "answer": "Frasier syndrome",
+     "tier": "low",
+     "aliases": [
+      "Frasier"
+     ]
+    },
+    {
+     "answer": "Lowry-Wood syndrome",
+     "tier": "low",
+     "aliases": [
+      "Lowry Wood"
+     ]
+    },
+    {
+     "answer": "Ataxia telangiectasia",
+     "tier": "low",
+     "aliases": [
+      "ataxia telangiectasia",
+      "A-T"
+     ]
+    },
+    {
+     "answer": "Pompe disease",
+     "tier": "low",
+     "aliases": [
+      "Pompe",
+      "late-onset Pompe disease"
+     ]
+    },
+    {
+     "answer": "Batten disease",
+     "tier": "low",
+     "aliases": [
+      "CLN7",
+      "CLN7 disease"
+     ]
+    },
+    {
+     "answer": "Huntington disease",
+     "tier": "low",
+     "aliases": [
+      "Huntington's disease",
+      "Huntingtons"
+     ]
+    },
+    {
+     "answer": "Hypertrophic cardiomyopathy",
+     "tier": "low",
+     "aliases": [
+      "HCM"
+     ]
+    },
+    {
+     "answer": "Congenital myasthenic syndrome",
+     "tier": "low",
+     "aliases": [
+      "CMS"
+     ]
+    },
+    {
+     "answer": "TDP-43 proteinopathy",
+     "tier": "low",
+     "aliases": [
+      "LATE"
+     ]
+    },
+    {
+     "answer": "Menkes disease",
+     "tier": "low",
+     "aliases": [
+      "Menkes"
+     ]
+    },
+    {
+     "answer": "Marfan syndrome",
+     "tier": "low",
+     "aliases": [
+      "Marfan"
+     ]
+    },
+    {
+     "answer": "Familial hypercholesterolemia",
+     "tier": "low",
+     "aliases": [
+      "FH",
+      "familial hypercholesterolaemia"
+     ]
+    },
+    {
+     "answer": "Mitochondrial disease",
+     "tier": "low",
+     "aliases": [
+      "mitochondrial disorder"
      ]
     }
    ],
@@ -10168,6 +10789,181 @@
     {
      "answer": "Function",
      "tier": "low"
+    },
+    {
+     "answer": "Iron",
+     "tier": "low"
+    },
+    {
+     "answer": "Stolon",
+     "tier": "low",
+     "aliases": [
+      "stolons"
+     ]
+    },
+    {
+     "answer": "Talon",
+     "tier": "low",
+     "aliases": [
+      "talons"
+     ]
+    },
+    {
+     "answer": "Cocoon",
+     "tier": "low",
+     "aliases": [
+      "cocoons"
+     ]
+    },
+    {
+     "answer": "Lesion",
+     "tier": "low",
+     "aliases": [
+      "lesions"
+     ]
+    },
+    {
+     "answer": "Scion",
+     "tier": "low",
+     "aliases": [
+      "scions"
+     ]
+    },
+    {
+     "answer": "Chaperon",
+     "tier": "low",
+     "aliases": [
+      "chaperons"
+     ]
+    },
+    {
+     "answer": "Zwitterion",
+     "tier": "low",
+     "aliases": [
+      "zwitterions"
+     ]
+    },
+    {
+     "answer": "Boron",
+     "tier": "low"
+    },
+    {
+     "answer": "Cytoskeleton",
+     "tier": "low",
+     "aliases": [
+      "cytoskeletons"
+     ]
+    },
+    {
+     "answer": "Neuston",
+     "tier": "low"
+    },
+    {
+     "answer": "Nekton",
+     "tier": "low"
+    },
+    {
+     "answer": "Telson",
+     "tier": "low",
+     "aliases": [
+      "telsons"
+     ]
+    },
+    {
+     "answer": "Siphon",
+     "tier": "low",
+     "aliases": [
+      "siphons"
+     ]
+    },
+    {
+     "answer": "Metabolon",
+     "tier": "low",
+     "aliases": [
+      "metabolons"
+     ]
+    },
+    {
+     "answer": "Mesenteron",
+     "tier": "low"
+    },
+    {
+     "answer": "Interposon",
+     "tier": "low",
+     "aliases": [
+      "interposons"
+     ]
+    },
+    {
+     "answer": "Pseudopodion",
+     "tier": "low"
+    },
+    {
+     "answer": "Vision",
+     "tier": "low"
+    },
+    {
+     "answer": "Scorpion",
+     "tier": "low",
+     "aliases": [
+      "scorpions"
+     ]
+    },
+    {
+     "answer": "Lion",
+     "tier": "low",
+     "aliases": [
+      "lions"
+     ]
+    },
+    {
+     "answer": "Triton",
+     "tier": "low",
+     "aliases": [
+      "tritons"
+     ]
+    },
+    {
+     "answer": "Capon",
+     "tier": "low"
+    },
+    {
+     "answer": "Pinion",
+     "tier": "low",
+     "aliases": [
+      "pinions"
+     ]
+    },
+    {
+     "answer": "Fission",
+     "tier": "low",
+     "aliases": [
+      "binary fission"
+     ]
+    },
+    {
+     "answer": "Excision",
+     "tier": "low"
+    },
+    {
+     "answer": "Cohesion",
+     "tier": "low"
+    },
+    {
+     "answer": "Adhesion",
+     "tier": "low"
+    },
+    {
+     "answer": "Electroporation",
+     "tier": "low"
+    },
+    {
+     "answer": "Lipofection",
+     "tier": "low"
+    },
+    {
+     "answer": "Sensation",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -11005,7 +11801,10 @@
     },
     {
      "answer": "Pax6",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "eyeless"
+     ]
     },
     {
      "answer": "Gata1",
@@ -11566,6 +12365,111 @@
      "aliases": [
       "SNAI2"
      ]
+    },
+    {
+     "answer": "Yamanaka factors",
+     "tier": "low",
+     "aliases": [
+      "OSKM",
+      "Yamanaka cocktail"
+     ]
+    },
+    {
+     "answer": "ROR gamma t",
+     "tier": "low",
+     "aliases": [
+      "RORgt",
+      "RORC"
+     ]
+    },
+    {
+     "answer": "Bcl-6",
+     "tier": "low"
+    },
+    {
+     "answer": "Pax5",
+     "tier": "low"
+    },
+    {
+     "answer": "EBF1",
+     "tier": "low",
+     "aliases": [
+      "Ebf"
+     ]
+    },
+    {
+     "answer": "FoxL2",
+     "tier": "low"
+    },
+    {
+     "answer": "SRY",
+     "tier": "low"
+    },
+    {
+     "answer": "Brachyury",
+     "tier": "low",
+     "aliases": [
+      "TBXT"
+     ]
+    },
+    {
+     "answer": "Glial cells missing",
+     "tier": "low",
+     "aliases": [
+      "Gcm",
+      "Gcm1"
+     ]
+    },
+    {
+     "answer": "Nrl",
+     "tier": "low"
+    },
+    {
+     "answer": "Rax",
+     "tier": "low",
+     "aliases": [
+      "Rx"
+     ]
+    },
+    {
+     "answer": "Six3",
+     "tier": "low"
+    },
+    {
+     "answer": "FOSB",
+     "tier": "low"
+    },
+    {
+     "answer": "Mrf4",
+     "tier": "low",
+     "aliases": [
+      "MYF6"
+     ]
+    },
+    {
+     "answer": "Leafy",
+     "tier": "low",
+     "aliases": [
+      "LFY"
+     ]
+    },
+    {
+     "answer": "Wuschel",
+     "tier": "low",
+     "aliases": [
+      "WUS"
+     ]
+    },
+    {
+     "answer": "Zfp423",
+     "tier": "low",
+     "aliases": [
+      "ZNF423"
+     ]
+    },
+    {
+     "answer": "Ebf2",
+     "tier": "low"
     }
    ],
    "reject": [

@@ -87,7 +87,8 @@
      "tier": "high",
      "aliases": [
       "lysosomes",
-      "lysosomal membrane"
+      "lysosomal membrane",
+      "lysozome"
      ]
     },
     {
@@ -1186,6 +1187,34 @@
      "answer": "Matrix protein",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Trichocyst",
+     "tier": "low",
+     "aliases": [
+      "trichocysts"
+     ]
+    },
+    {
+     "answer": "Kinetoplast",
+     "tier": "low",
+     "aliases": [
+      "kinetoplasts"
+     ]
+    },
+    {
+     "answer": "Magnetosome",
+     "tier": "low",
+     "aliases": [
+      "magnetosomes"
+     ]
+    },
+    {
+     "answer": "Carboxysome",
+     "tier": "low",
+     "aliases": [
+      "carboxysomes"
+     ]
     }
    ]
   },
@@ -1320,7 +1349,9 @@
      "tier": "mid",
      "aliases": [
       "ribosomal RNA",
-      "ribosomal RNAs"
+      "ribosomal RNAs",
+      "5S rRNA",
+      "16S rRNA"
      ]
     },
     {
@@ -1329,7 +1360,8 @@
      "aliases": [
       "nucleotides",
       "nucleoside",
-      "nucleosides"
+      "nucleosides",
+      "dinucleotide"
      ]
     },
     {
@@ -2176,11 +2208,6 @@
      ]
     },
     {
-     "answer": "Superoxide dismutase",
-     "tier": "low",
-     "aliases": []
-    },
-    {
      "answer": "Electron carrier",
      "tier": "low",
      "aliases": [
@@ -2195,6 +2222,27 @@
       "MSG",
       "monosodium glutamate",
       "umami"
+     ]
+    },
+    {
+     "answer": "Sugar phosphate",
+     "tier": "low",
+     "aliases": [
+      "sugar phosphates"
+     ]
+    },
+    {
+     "answer": "Carbon dioxide",
+     "tier": "low",
+     "aliases": [
+      "CO2"
+     ]
+    },
+    {
+     "answer": "Ribozyme",
+     "tier": "low",
+     "aliases": [
+      "ribozymes"
      ]
     }
    ],
@@ -3228,7 +3276,8 @@
       "ability to replicate on its own",
       "ability to divide",
       "ability to replicate alone",
-      "replicate on its own"
+      "replicate on its own",
+      "ability to reproduce on its own"
      ]
     },
     {
@@ -3335,7 +3384,10 @@
      "answer": "rRNA",
      "tier": "mid",
      "aliases": [
-      "ribosomal RNA"
+      "ribosomal RNA",
+      "16S rRNA",
+      "16S",
+      "18S rRNA"
      ]
     },
     {
@@ -3391,7 +3443,9 @@
      "tier": "mid",
      "aliases": [
       "DNA and RNA",
-      "DNA and RNA together"
+      "DNA and RNA together",
+      "DNA and RNA both",
+      "both nucleic acids"
      ]
     },
     {
@@ -3481,7 +3535,8 @@
      "answer": "Glycolysis",
      "tier": "low",
      "aliases": [
-      "glucose metabolism"
+      "glucose metabolism",
+      "sugar metabolism"
      ]
     },
     {
@@ -3964,6 +4019,13 @@
       "need for nutrients",
       "glucose uptake"
      ]
+    },
+    {
+     "answer": "Amino acid synthesis",
+     "tier": "low",
+     "aliases": [
+      "making amino acids"
+     ]
     }
    ],
    "reject": [
@@ -4019,7 +4081,9 @@
       "photosynthesize",
       "photosynthesizing",
       "using sunlight",
-      "converting sunlight"
+      "converting sunlight",
+      "photoferrotrophy",
+      "anoxygenic photosynthesis"
      ]
     },
     {
@@ -4049,7 +4113,9 @@
       "energy from the sun",
       "sun rays",
       "absorbing sunlight",
-      "absorbing light"
+      "absorbing light",
+      "eating light",
+      "eating sunlight"
      ]
     },
     {
@@ -4156,7 +4222,9 @@
       "eating grass",
       "grass",
       "herbivore",
-      "eat plants"
+      "eat plants",
+      "folivory",
+      "eating leaves"
      ]
     },
     {
@@ -4184,7 +4252,11 @@
       "drink",
       "drinking juice",
       "juice",
-      "drinks"
+      "drinks",
+      "drinking coffee",
+      "Red Bull",
+      "Soylent",
+      "Huel"
      ]
     },
     {
@@ -4193,7 +4265,9 @@
      "aliases": [
       "chemosynthetic",
       "chemical energy",
-      "chemicals"
+      "chemicals",
+      "chemoautotrophy",
+      "chemoautotroph"
      ]
     },
     {
@@ -4332,7 +4406,10 @@
      "aliases": [
       "mutualism",
       "symbiotic relationship",
-      "endosymbiosis"
+      "endosymbiosis",
+      "zooxanthellae",
+      "mycorrhizae",
+      "mycorrhiza"
      ]
     },
     {
@@ -4356,7 +4433,10 @@
       "decomposer",
       "detritivore",
       "eating dead matter",
-      "rotting"
+      "rotting",
+      "saprotrophy",
+      "saprotroph",
+      "detritivory"
      ]
     },
     {
@@ -4434,7 +4514,8 @@
       "honey",
       "eating honey",
       "sipping nectar",
-      "pollination"
+      "pollination",
+      "nectarivory"
      ]
     },
     {
@@ -4463,7 +4544,8 @@
      "tier": "low",
      "aliases": [
       "fruit",
-      "fruits"
+      "fruits",
+      "frugivory"
      ]
     },
     {
@@ -4548,7 +4630,10 @@
       "lithotroph",
       "oxidizing iron",
       "iron oxidation",
-      "iron"
+      "iron",
+      "manganese oxidation",
+      "arsenic oxidation",
+      "metal oxidation"
      ]
     },
     {
@@ -4726,7 +4811,10 @@
      "answer": "Bacteriorhodopsin",
      "tier": "low",
      "aliases": [
-      "light driven proton pump"
+      "light driven proton pump",
+      "rhodopsin",
+      "proteorhodopsin",
+      "microbial rhodopsin"
      ]
     },
     {
@@ -4736,7 +4824,8 @@
       "fish",
       "eating fish",
       "seafood",
-      "fishes"
+      "fishes",
+      "piscivory"
      ]
     },
     {
@@ -4762,7 +4851,10 @@
      "tier": "low",
      "aliases": [
       "electrons",
-      "eating electrons"
+      "eating electrons",
+      "electrotrophy",
+      "eating electricity",
+      "cable bacteria"
      ]
     },
     {
@@ -4780,7 +4872,9 @@
      "tier": "low",
      "aliases": [
       "groceries",
-      "shopping"
+      "shopping",
+      "DoorDash",
+      "ordering takeout"
      ]
     },
     {
@@ -4793,7 +4887,9 @@
       "blood sucking",
       "bloodsucking",
       "hematophagy",
-      "vampirism"
+      "vampirism",
+      "blood feeding",
+      "sanguivory"
      ]
     },
     {
@@ -4888,6 +4984,72 @@
      "aliases": [
       "geothermal"
      ]
+    },
+    {
+     "answer": "Anammox",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulfate reduction",
+     "tier": "low",
+     "aliases": [
+      "sulfur reduction",
+      "reducing sulfate"
+     ]
+    },
+    {
+     "answer": "Denitrification",
+     "tier": "low",
+     "aliases": [
+      "nitrate reduction",
+      "nitrate respiration"
+     ]
+    },
+    {
+     "answer": "Iron reduction",
+     "tier": "low",
+     "aliases": [
+      "metal respiration",
+      "breathing metal"
+     ]
+    },
+    {
+     "answer": "Acetogenesis",
+     "tier": "low"
+    },
+    {
+     "answer": "Radiosynthesis",
+     "tier": "low",
+     "aliases": [
+      "radiotrophy",
+      "radiotrophic fungi",
+      "eating radiation"
+     ]
+    },
+    {
+     "answer": "Kleptoplasty",
+     "tier": "low",
+     "aliases": [
+      "stealing chloroplasts",
+      "chloroplast theft",
+      "photosynthetic sea slug",
+      "Elysia chlorotica",
+      "solar powered sea slug"
+     ]
+    },
+    {
+     "answer": "Mixotrophy",
+     "tier": "low",
+     "aliases": [
+      "mixotroph"
+     ]
+    },
+    {
+     "answer": "Photoheterotrophy",
+     "tier": "low",
+     "aliases": [
+      "photoheterotroph"
+     ]
     }
    ]
   },
@@ -4925,7 +5087,9 @@
      "answer": "Enzyme",
      "tier": "well",
      "aliases": [
-      "enzymes"
+      "enzymes",
+      "Beano",
+      "alpha galactosidase"
      ]
     },
     {
@@ -4945,7 +5109,10 @@
      "aliases": [
       "antibodies",
       "immunoglobulin",
-      "IgG"
+      "IgG",
+      "antivenom",
+      "snake antivenom",
+      "CGRP antibody"
      ]
     },
     {
@@ -4955,13 +5122,20 @@
       "beef",
       "red meat",
       "animal meat",
-      "meats"
+      "meats",
+      "lunch meat",
+      "deli meat",
+      "jerky",
+      "beef jerky"
      ]
     },
     {
      "answer": "Collagen",
      "tier": "high",
-     "aliases": []
+     "aliases": [
+      "Vital Proteins",
+      "collagen peptides"
+     ]
     },
     {
      "answer": "Hemoglobin",
@@ -5050,7 +5224,9 @@
       "sheep wool",
       "alpaca",
       "merino",
-      "sweaters"
+      "sweaters",
+      "vicuna",
+      "qiviut"
      ]
     },
     {
@@ -5080,7 +5256,15 @@
       "protein bar",
       "whey protein",
       "whey",
-      "quest bar"
+      "quest bar",
+      "Premier Protein",
+      "Ensure",
+      "Orgain",
+      "Core Power",
+      "RXBAR",
+      "Clif bar",
+      "Barebells",
+      "David bar"
      ]
     },
     {
@@ -5095,7 +5279,9 @@
      "tier": "mid",
      "aliases": [
       "receptors",
-      "GPCR"
+      "GPCR",
+      "CAR",
+      "chimeric antigen receptor"
      ]
     },
     {
@@ -5125,7 +5311,8 @@
      "answer": "Cheese",
      "tier": "mid",
      "aliases": [
-      "cheeses"
+      "cheeses",
+      "paneer"
      ]
     },
     {
@@ -5143,7 +5330,8 @@
       "jell-o",
       "gelatine",
       "gummy bear",
-      "gummies"
+      "gummies",
+      "Haribo"
      ]
     },
     {
@@ -5156,7 +5344,9 @@
     {
      "answer": "Milk",
      "tier": "mid",
-     "aliases": []
+     "aliases": [
+      "Fairlife"
+     ]
     },
     {
      "answer": "Tofu",
@@ -5215,7 +5405,9 @@
      "answer": "Fish",
      "tier": "mid",
      "aliases": [
-      "fishes"
+      "fishes",
+      "surimi",
+      "imitation crab"
      ]
     },
     {
@@ -5224,7 +5416,8 @@
      "aliases": [
       "beans",
       "lentil",
-      "lentils"
+      "lentils",
+      "natto"
      ]
     },
     {
@@ -5253,7 +5446,9 @@
      "answer": "Leather",
      "tier": "low",
      "aliases": [
-      "leather jacket"
+      "leather jacket",
+      "parchment",
+      "vellum"
      ]
     },
     {
@@ -5261,7 +5456,8 @@
      "tier": "low",
      "aliases": [
       "beaks",
-      "bill"
+      "bill",
+      "squid beak"
      ]
     },
     {
@@ -5418,7 +5614,10 @@
     {
      "answer": "Lactase",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "Lactaid",
+      "Lactaid pill"
+     ]
     },
     {
      "answer": "Amylase",
@@ -5485,7 +5684,8 @@
       "virus",
       "capsids",
       "virus shell",
-      "viruses"
+      "viruses",
+      "virus capsid"
      ]
     },
     {
@@ -5538,7 +5738,12 @@
       "antibody drug",
       "monoclonal antibodies",
       "keytruda",
-      "humira"
+      "humira",
+      "adalimumab",
+      "Herceptin",
+      "trastuzumab",
+      "Dupixent",
+      "dupilumab"
      ]
     },
     {
@@ -5569,7 +5774,11 @@
      "tier": "low",
      "aliases": [
       "GLP-1",
-      "semaglutide"
+      "semaglutide",
+      "Wegovy",
+      "Mounjaro",
+      "Zepbound",
+      "tirzepatide"
      ]
     },
     {
@@ -5650,7 +5859,8 @@
       "gut string",
       "violin string",
       "suture",
-      "sutures"
+      "sutures",
+      "surgical suture"
      ]
     },
     {
@@ -5707,7 +5917,10 @@
      "tier": "low",
      "aliases": [
       "greek yogurt",
-      "yoghurt"
+      "yoghurt",
+      "Chobani",
+      "Oikos",
+      "skyr"
      ]
     },
     {
@@ -5715,7 +5928,8 @@
      "tier": "low",
      "aliases": [
       "bacon",
-      "ham"
+      "ham",
+      "spam"
      ]
     },
     {
@@ -5809,7 +6023,9 @@
      "answer": "Laundry detergent enzyme",
      "tier": "low",
      "aliases": [
-      "detergent"
+      "detergent",
+      "biological detergent",
+      "biological washing powder"
      ]
     },
     {
@@ -5870,7 +6086,9 @@
      "answer": "Byssus",
      "tier": "low",
      "aliases": [
-      "mussel thread"
+      "mussel thread",
+      "mussel byssus",
+      "sea silk"
      ]
     },
     {
@@ -5958,7 +6176,9 @@
      "tier": "low",
      "aliases": [
       "mucin",
-      "snot"
+      "snot",
+      "boogers",
+      "booger"
      ]
     },
     {
@@ -6236,6 +6456,61 @@
      "answer": "Sperm tail",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Fusion protein",
+     "tier": "low",
+     "aliases": [
+      "Enbrel",
+      "etanercept"
+     ]
+    },
+    {
+     "answer": "Luciferase",
+     "tier": "low"
+    },
+    {
+     "answer": "Papain",
+     "tier": "low",
+     "aliases": [
+      "bromelain",
+      "meat tenderizer"
+     ]
+    },
+    {
+     "answer": "Isinglass",
+     "tier": "low"
+    },
+    {
+     "answer": "Mycoprotein",
+     "tier": "low",
+     "aliases": [
+      "Quorn"
+     ]
+    },
+    {
+     "answer": "Resilin",
+     "tier": "low"
+    },
+    {
+     "answer": "Abductin",
+     "tier": "low"
+    },
+    {
+     "answer": "Suckerin",
+     "tier": "low",
+     "aliases": [
+      "squid sucker teeth"
+     ]
+    },
+    {
+     "answer": "Sweet protein",
+     "tier": "low",
+     "aliases": [
+      "brazzein",
+      "thaumatin",
+      "monellin"
+     ]
     }
    ]
   },
@@ -6307,7 +6582,8 @@
       "increase rate of reaction",
       "increases reaction rate",
       "increase reaction rates",
-      "make reactions happen"
+      "make reactions happen",
+      "makes things happen faster"
      ]
     },
     {
@@ -6396,7 +6672,9 @@
       "breaks down molecules",
       "break down stuff",
       "break down nutrients",
-      "break down chemicals"
+      "break down chemicals",
+      "depolymerization",
+      "depolymerize"
      ]
     },
     {
@@ -6540,7 +6818,9 @@
       "stick things together",
       "combine molecules",
       "put things together",
-      "seal DNA"
+      "seal DNA",
+      "conjugation",
+      "conjugate"
      ]
     },
     {
@@ -6552,7 +6832,8 @@
       "restriction digest",
       "edit DNA",
       "edit genes",
-      "CRISPR"
+      "CRISPR",
+      "base editing"
      ]
     },
     {
@@ -6581,7 +6862,10 @@
      "aliases": [
       "oxidation",
       "oxidize things",
-      "oxidizes"
+      "oxidizes",
+      "redox",
+      "dehydrogenation",
+      "dehydrogenate"
      ]
     },
     {
@@ -6756,7 +7040,9 @@
       "transfer a functional group",
       "transfer electrons",
       "move groups",
-      "group transfer"
+      "group transfer",
+      "transamination",
+      "transaminate"
      ]
     },
     {
@@ -6767,7 +7053,10 @@
       "modify",
       "modification",
       "PTM",
-      "modify molecules"
+      "modify molecules",
+      "PARylation",
+      "ADP-ribosylation",
+      "sumoylation"
      ]
     },
     {
@@ -6995,7 +7284,8 @@
       "glow",
       "bioluminescence",
       "light up",
-      "produce light"
+      "produce light",
+      "light production"
      ]
     },
     {
@@ -7008,7 +7298,8 @@
       "lyse bacteria",
       "kill germs",
       "lyse cells",
-      "lysis"
+      "lysis",
+      "lyses cell walls"
      ]
     },
     {
@@ -7212,7 +7503,9 @@
       "move ions",
       "transport ions",
       "transport",
-      "move things"
+      "move things",
+      "pumps protons",
+      "pump protons"
      ]
     },
     {
@@ -7296,7 +7589,8 @@
       "clean clothes",
       "wash clothes",
       "stain remover",
-      "removes stains"
+      "removes stains",
+      "clean stains"
      ]
     },
     {
@@ -7489,6 +7783,14 @@
      "tier": "low",
      "aliases": [
       "digest gluten"
+     ]
+    },
+    {
+     "answer": "Edit RNA",
+     "tier": "low",
+     "aliases": [
+      "editing RNA",
+      "RNA editing"
      ]
     }
    ]
@@ -8769,7 +9071,8 @@
      "answer": "Phagocytosis",
      "tier": "mid",
      "aliases": [
-      "engulfing"
+      "engulfing",
+      "efferocytosis"
      ]
     },
     {
@@ -8779,7 +9082,8 @@
       "mismatch repair",
       "base excision repair",
       "DNA damage repair",
-      "repair"
+      "repair",
+      "DNA damage response"
      ]
     },
     {
@@ -9816,7 +10120,9 @@
      "tier": "low",
      "aliases": [
       "walking",
-      "walking kinesin"
+      "walking kinesin",
+      "motor transport",
+      "molecular walking"
      ]
     },
     {
@@ -9842,6 +10148,29 @@
      "aliases": [
       "polarity"
      ]
+    },
+    {
+     "answer": "Cuproptosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Quiescence",
+     "tier": "low"
+    },
+    {
+     "answer": "Lysis",
+     "tier": "low",
+     "aliases": [
+      "cell lysis"
+     ]
+    },
+    {
+     "answer": "Trogocytosis",
+     "tier": "low"
+    },
+    {
+     "answer": "NETosis",
+     "tier": "low"
     }
    ]
   },
@@ -9859,7 +10188,10 @@
      "answer": "Water",
      "tier": "well",
      "aliases": [
-      "H2O"
+      "H2O",
+      "heavy water",
+      "D2O",
+      "deuterium oxide"
      ]
     },
     {
@@ -9925,7 +10257,9 @@
      "tier": "high",
      "aliases": [
       "proteins",
-      "GFP"
+      "GFP",
+      "antibodies",
+      "antibody"
      ]
     },
     {
@@ -9945,7 +10279,30 @@
       "small molecule",
       "small molecules",
       "medication",
-      "small molecule drug"
+      "small molecule drug",
+      "ivermectin",
+      "Benadryl",
+      "diphenhydramine",
+      "Zyrtec",
+      "Xanax",
+      "Ambien",
+      "zolpidem",
+      "kava",
+      "kratom",
+      "ayahuasca",
+      "Paxlovid",
+      "remdesivir",
+      "Tamiflu",
+      "AZT",
+      "colchicine",
+      "cytochalasin",
+      "brefeldin",
+      "MG132",
+      "cycloheximide",
+      "actinomycin D",
+      "verapamil",
+      "digoxin",
+      "valinomycin"
      ]
     },
     {
@@ -9997,7 +10354,9 @@
      "answer": "Amino acid",
      "tier": "mid",
      "aliases": [
-      "amino acids"
+      "amino acids",
+      "theanine",
+      "taurine"
      ]
     },
     {
@@ -10165,7 +10524,9 @@
     {
      "answer": "Nitric oxide",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "NO"
+     ]
     },
     {
      "answer": "Carbon monoxide",
@@ -10282,7 +10643,10 @@
     {
      "answer": "Glycerol",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "glycerin",
+      "propylene glycol"
+     ]
     },
     {
      "answer": "Cortisol",
@@ -10381,13 +10745,16 @@
      "answer": "Caffeine",
      "tier": "low",
      "aliases": [
-      "coffee"
+      "coffee",
+      "matcha"
      ]
     },
     {
      "answer": "Nicotine",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "Zyn"
+     ]
     },
     {
      "answer": "Aspirin",
@@ -10715,7 +11082,9 @@
       "stain",
       "DAPI",
       "hoechst",
-      "trypan blue"
+      "trypan blue",
+      "rhodamine",
+      "fluorophore"
      ]
     },
     {
@@ -11098,7 +11467,10 @@
      "answer": "Amphetamine",
      "tier": "low",
      "aliases": [
-      "adderall"
+      "adderall",
+      "MDMA",
+      "molly",
+      "ecstasy"
      ]
     },
     {
@@ -11456,13 +11828,6 @@
      "aliases": [
       "oligo",
       "morpholino"
-     ]
-    },
-    {
-     "answer": "G protein",
-     "tier": "low",
-     "aliases": [
-      "G proteins"
      ]
     }
    ]
@@ -12533,7 +12898,21 @@
       "use a microscope",
       "looking through a microscope",
       "microscope app",
-      "scopes"
+      "scopes",
+      "Zeiss",
+      "Leica",
+      "Nikon",
+      "Olympus",
+      "EVOS",
+      "Keyence",
+      "Olympus microscope",
+      "Leica microscope",
+      "Keyence microscope",
+      "Echo Revolve",
+      "ImageXpress",
+      "Opera Phenix",
+      "CellVoyager",
+      "Incucyte"
      ]
     },
     {
@@ -12580,7 +12959,9 @@
       "cryo electron microscopy",
       "cryoEM",
       "cryogenic electron microscopy",
-      "cryo"
+      "cryo",
+      "Titan Krios",
+      "Krios"
      ]
     },
     {
@@ -12601,7 +12982,10 @@
      "tier": "high",
      "aliases": [
       "confocal",
-      "confocal microscope"
+      "confocal microscope",
+      "Zeiss confocal",
+      "confocal laser scanning",
+      "Airyscan"
      ]
     },
     {
@@ -12652,7 +13036,8 @@
      "aliases": [
       "nuclear magnetic resonance",
       "NMR spectroscopy",
-      "protein NMR"
+      "protein NMR",
+      "MRI microscopy"
      ]
     },
     {
@@ -12660,7 +13045,9 @@
      "tier": "high",
      "aliases": [
       "x-rays",
-      "xray"
+      "xray",
+      "X-ray tomography",
+      "X-ray microscopy"
      ]
     },
     {
@@ -12720,7 +13107,12 @@
       "staining it",
       "H&E",
       "gram stain",
-      "DAPI"
+      "DAPI",
+      "DAPI stain",
+      "histology",
+      "Coomassie",
+      "silver stain",
+      "ethidium bromide"
      ]
     },
     {
@@ -12736,7 +13128,8 @@
       "fluorophore",
       "fluorescent label",
       "make it glow",
-      "fluorescent probe"
+      "fluorescent probe",
+      "GFP tagging"
      ]
     },
     {
@@ -12779,7 +13172,10 @@
       "mass spectrometer",
       "MALDI",
       "LCMS",
-      "LC-MS"
+      "LC-MS",
+      "imaging mass cytometry",
+      "MALDI imaging",
+      "NanoSIMS"
      ]
     },
     {
@@ -12828,7 +13224,8 @@
      "tier": "low",
      "aliases": [
       "SIM",
-      "structured illumination microscopy"
+      "structured illumination microscopy",
+      "3D-SIM"
      ]
     },
     {
@@ -12871,7 +13268,9 @@
      "aliases": [
       "in situ hybridization",
       "fluorescence in situ hybridization",
-      "RNA FISH"
+      "RNA FISH",
+      "MERFISH",
+      "seqFISH"
      ]
     },
     {
@@ -12950,7 +13349,8 @@
       "use your phone",
       "macro mode",
       "macro photography",
-      "phones"
+      "phones",
+      "phone camera with a lens"
      ]
     },
     {
@@ -12983,7 +13383,11 @@
       "spectrophotometer",
       "UV-vis",
       "nanodrop",
-      "spectrophotometry"
+      "spectrophotometry",
+      "CD spectroscopy",
+      "circular dichroism",
+      "EPR",
+      "analytical ultracentrifugation"
      ]
     },
     {
@@ -12992,7 +13396,11 @@
      "aliases": [
       "raman",
       "raman spectroscopy",
-      "raman imaging"
+      "raman imaging",
+      "stimulated Raman",
+      "stimulated Raman scattering",
+      "SRS",
+      "CARS"
      ]
     },
     {
@@ -13132,7 +13540,9 @@
      "aliases": [
       "focused ion beam",
       "volume EM",
-      "serial section EM"
+      "serial section EM",
+      "cryo FIB",
+      "FIB milling"
      ]
     },
     {
@@ -13158,7 +13568,9 @@
      "aliases": [
       "interferometer",
       "iSCAT",
-      "mass photometry"
+      "mass photometry",
+      "mass photometer",
+      "Refeyn"
      ]
     },
     {
@@ -13189,7 +13601,8 @@
      "answer": "Scanning probe microscopy",
      "tier": "low",
      "aliases": [
-      "scanning probe"
+      "scanning probe",
+      "scanning ion conductance"
      ]
     },
     {
@@ -13222,6 +13635,67 @@
       "super microscope",
       "high power microscope",
       "powerful microscope"
+     ]
+    },
+    {
+     "answer": "Flow cytometry",
+     "tier": "low",
+     "aliases": [
+      "FACS",
+      "cytometry",
+      "CytoTOF",
+      "Aurora flow cytometer"
+     ]
+    },
+    {
+     "answer": "Gel electrophoresis",
+     "tier": "low",
+     "aliases": [
+      "run a gel",
+      "gel doc",
+      "Western blot",
+      "Western",
+      "Southern blot",
+      "Typhoon",
+      "ChemiDoc"
+     ]
+    },
+    {
+     "answer": "Dynamic light scattering",
+     "tier": "low",
+     "aliases": [
+      "DLS",
+      "SEC-MALS"
+     ]
+    },
+    {
+     "answer": "Second harmonic generation",
+     "tier": "low",
+     "aliases": [
+      "SHG"
+     ]
+    },
+    {
+     "answer": "Optical coherence tomography",
+     "tier": "low",
+     "aliases": [
+      "OCT"
+     ]
+    },
+    {
+     "answer": "Acoustic microscopy",
+     "tier": "low",
+     "aliases": [
+      "photoacoustic microscopy",
+      "photoacoustic"
+     ]
+    },
+    {
+     "answer": "Hemocytometer",
+     "tier": "low",
+     "aliases": [
+      "cell counter",
+      "Countess"
      ]
     }
    ]
@@ -13395,7 +13869,8 @@
       "heart muscle cell",
       "heart tissue",
       "beating heart",
-      "hearts"
+      "hearts",
+      "beating heart cells"
      ]
     },
     {
@@ -13532,7 +14007,8 @@
       "crypt cell",
       "ISC",
       "LGR5",
-      "intestinal stem cells"
+      "intestinal stem cells",
+      "crypt stem cell"
      ]
     },
     {
@@ -14098,7 +14574,9 @@
       "organism",
       "babies",
       "humans",
-      "clones"
+      "clones",
+      "embryoid body",
+      "blastoid"
      ]
     },
     {
@@ -14292,7 +14770,8 @@
       "specialized cell",
       "body cell",
       "specialised cell",
-      "differentiated cells"
+      "differentiated cells",
+      "any cell"
      ]
     },
     {
@@ -14478,6 +14957,13 @@
       "engineered stem cell",
       "CRISPR stem cell"
      ]
+    },
+    {
+     "answer": "Thymus cell",
+     "tier": "low",
+     "aliases": [
+      "thymus"
+     ]
     }
    ]
   },
@@ -14631,7 +15117,8 @@
       "eating",
       "food",
       "eat food",
-      "eats"
+      "eats",
+      "heterotrophy"
      ]
     },
     {
@@ -14939,7 +15426,8 @@
      "tier": "low",
      "aliases": [
       "immunity",
-      "immune response"
+      "immune response",
+      "adaptive immunity"
      ]
     },
     {
@@ -15078,7 +15566,8 @@
       "single jaw bone",
       "mandible",
       "one lower jaw bone",
-      "dentary"
+      "dentary",
+      "single lower jaw bone"
      ]
     },
     {
@@ -15160,15 +15649,6 @@
       "sight",
       "vision",
       "look"
-     ]
-    },
-    {
-     "answer": "Smell",
-     "tier": "low",
-     "aliases": [
-      "sense of smell",
-      "smelling",
-      "olfaction"
      ]
     },
     {
@@ -15401,7 +15881,9 @@
     {
      "answer": "Cellular respiration",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "Krebs cycle"
+     ]
     },
     {
      "answer": "Embryo",
@@ -15938,7 +16420,9 @@
       "funghi",
       "funguses",
       "mycota",
-      "fungis"
+      "fungis",
+      "Fungi kingdom",
+      "kingdom fungi"
      ]
     },
     {
@@ -17967,6 +18451,14 @@
     {
      "answer": "Kinetoplastea",
      "tier": "low"
+    },
+    {
+     "answer": "TACK",
+     "tier": "low"
+    },
+    {
+     "answer": "DPANN",
+     "tier": "low"
     }
    ]
   },
@@ -18024,7 +18516,10 @@
       "unsalted butter",
       "irish butter",
       "kerrygold",
-      "salted butter"
+      "salted butter",
+      "Land O Lakes",
+      "Plugra",
+      "Vital Farms"
      ]
     },
     {
@@ -18032,7 +18527,9 @@
      "tier": "high",
      "aliases": [
       "EVOO",
-      "extra virgin olive oil"
+      "extra virgin olive oil",
+      "Bertolli",
+      "Graza"
      ]
     },
     {
@@ -18094,7 +18591,9 @@
      "tier": "high",
      "aliases": [
       "oils",
-      "cooking oil"
+      "cooking oil",
+      "PAM",
+      "cooking spray"
      ]
     },
     {
@@ -18107,7 +18606,11 @@
      "tier": "high",
      "aliases": [
       "pork fat",
-      "pig fat"
+      "pig fat",
+      "fatback",
+      "lardo",
+      "guanciale",
+      "pancetta"
      ]
     },
     {
@@ -18183,7 +18686,14 @@
      "aliases": [
       "country crock",
       "oleo",
-      "oleomargarine"
+      "oleomargarine",
+      "I Can't Believe It's Not Butter",
+      "Earth Balance",
+      "Miyoko's",
+      "Smart Balance",
+      "Benecol",
+      "Flora",
+      "Violife"
      ]
     },
     {
@@ -18199,7 +18709,15 @@
      "aliases": [
       "veg oil",
       "plant oil",
-      "plant fat"
+      "plant fat",
+      "Wesson",
+      "mustard oil",
+      "chia oil",
+      "hemp oil",
+      "black seed oil",
+      "evening primrose oil",
+      "babassu",
+      "tung oil"
      ]
     },
     {
@@ -18236,7 +18754,8 @@
       "beef fat",
       "suet",
       "beef dripping",
-      "beef drippings"
+      "beef drippings",
+      "Fatworks"
      ]
     },
     {
@@ -18300,7 +18819,9 @@
       "dairy",
       "milk",
       "whole fat",
-      "whole milk fat"
+      "whole milk fat",
+      "cream cheese",
+      "cheese"
      ]
     },
     {
@@ -18457,7 +18978,9 @@
       "MCT",
       "MCT oil",
       "medium chain",
-      "medium chain fatty acid"
+      "medium chain fatty acid",
+      "Bulletproof",
+      "Brain Octane"
      ]
     },
     {
@@ -18563,7 +19086,8 @@
      "tier": "low",
      "aliases": [
       "chicken fat",
-      "chicken skin"
+      "chicken skin",
+      "schmalz"
      ]
     },
     {
@@ -18600,7 +19124,8 @@
      "answer": "Corn oil",
      "tier": "low",
      "aliases": [
-      "corn"
+      "corn",
+      "Mazola"
      ]
     },
     {
@@ -18674,14 +19199,18 @@
      "answer": "Shea butter",
      "tier": "low",
      "aliases": [
-      "shea"
+      "shea",
+      "mango butter"
      ]
     },
     {
      "answer": "Lamb fat",
      "tier": "low",
      "aliases": [
-      "mutton fat"
+      "mutton fat",
+      "tail fat",
+      "mutton",
+      "mutton tallow"
      ]
     },
     {
@@ -18791,7 +19320,8 @@
      "aliases": [
       "fake fat",
       "artificial fat",
-      "fat substitute"
+      "fat substitute",
+      "EPG"
      ]
     },
     {
@@ -18864,7 +19394,8 @@
      "answer": "Algae oil",
      "tier": "low",
      "aliases": [
-      "algal oil"
+      "algal oil",
+      "Algae Cooking Club"
      ]
     },
     {
@@ -18930,6 +19461,41 @@
      "answer": "Phosphatidic acid",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Avocado oil",
+     "tier": "low",
+     "aliases": [
+      "avocado",
+      "avocado fat"
+     ]
+    },
+    {
+     "answer": "Marbling",
+     "tier": "low",
+     "aliases": [
+      "intramuscular fat",
+      "Wagyu"
+     ]
+    },
+    {
+     "answer": "Sebum",
+     "tier": "low",
+     "aliases": [
+      "skin oil"
+     ]
+    },
+    {
+     "answer": "Spermaceti",
+     "tier": "low"
+    },
+    {
+     "answer": "Ambergris",
+     "tier": "low"
+    },
+    {
+     "answer": "Interesterified fat",
+     "tier": "low"
     }
    ]
   },
@@ -18972,7 +19538,8 @@
       "granulated sugar",
       "saccharose",
       "regular sugar",
-      "sugarcane juice"
+      "sugarcane juice",
+      "Domino sugar"
      ]
     },
     {
@@ -19121,7 +19688,8 @@
      "tier": "mid",
      "aliases": [
       "honeycomb",
-      "honey bee sugar"
+      "honey bee sugar",
+      "manuka honey"
      ]
     },
     {
@@ -19130,7 +19698,8 @@
      "aliases": [
       "HFCS",
       "corn syrup",
-      "high fructose"
+      "high fructose",
+      "Karo"
      ]
     },
     {
@@ -19199,7 +19768,9 @@
      "aliases": [
       "syrup",
       "maple sugar",
-      "pancake syrup"
+      "pancake syrup",
+      "Log Cabin",
+      "birch syrup"
      ]
     },
     {
@@ -19212,7 +19783,8 @@
       "soba",
       "pho",
       "ramen noodles",
-      "rice noodles"
+      "rice noodles",
+      "Shin Ramyun"
      ]
     },
     {
@@ -19259,7 +19831,10 @@
      "answer": "Oligosaccharide",
      "tier": "mid",
      "aliases": [
-      "oligosaccharides"
+      "oligosaccharides",
+      "GOS",
+      "galactooligosaccharide",
+      "isomaltooligosaccharide"
      ]
     },
     {
@@ -19308,7 +19883,14 @@
       "gummy bears",
       "rock candy",
       "lollipop",
-      "jelly beans"
+      "jelly beans",
+      "Sugar Daddy",
+      "Trolli",
+      "Airheads",
+      "Twizzlers",
+      "Laffy Taffy",
+      "Sour Patch",
+      "Nerds Gummy Clusters"
      ]
     },
     {
@@ -19398,7 +19980,8 @@
      "tier": "low",
      "aliases": [
       "dextrans",
-      "dextrin"
+      "dextrin",
+      "cluster dextrin"
      ]
     },
     {
@@ -19449,7 +20032,8 @@
      "answer": "Isomaltose",
      "tier": "low",
      "aliases": [
-      "isomaltulose"
+      "isomaltulose",
+      "palatinose"
      ]
     },
     {
@@ -19590,7 +20174,10 @@
      "tier": "low",
      "aliases": [
       "sugar alcohol",
-      "sugar alcohols"
+      "sugar alcohols",
+      "maltitol",
+      "isomalt",
+      "lactitol"
      ]
     },
     {
@@ -19748,7 +20335,10 @@
      "aliases": [
       "palm sugar",
       "date sugar",
-      "jaggery"
+      "jaggery",
+      "panela",
+      "piloncillo",
+      "date syrup"
      ]
     },
     {
@@ -19756,7 +20346,8 @@
      "tier": "low",
      "aliases": [
       "muscovado",
-      "muscovado sugar"
+      "muscovado sugar",
+      "demerara"
      ]
     },
     {
@@ -19772,7 +20363,9 @@
      "tier": "low",
      "aliases": [
       "treacle",
-      "golden syrup"
+      "golden syrup",
+      "sorghum",
+      "sorghum syrup"
      ]
     },
     {
@@ -19816,7 +20409,9 @@
      "aliases": [
       "cakes",
       "cupcake",
-      "pastry"
+      "pastry",
+      "Twinkie",
+      "baklava"
      ]
     },
     {
@@ -19824,7 +20419,8 @@
      "tier": "low",
      "aliases": [
       "cookies",
-      "biscuit"
+      "biscuit",
+      "Oreo"
      ]
     },
     {
@@ -19833,7 +20429,8 @@
      "aliases": [
       "donuts",
       "doughnut",
-      "doughnuts"
+      "doughnuts",
+      "churro"
      ]
     },
     {
@@ -19852,7 +20449,8 @@
       "sprite",
       "pepsi",
       "pop",
-      "sodas"
+      "sodas",
+      "Mountain Dew"
      ]
     },
     {
@@ -19861,7 +20459,9 @@
      "aliases": [
       "orange juice",
       "apple juice",
-      "juices"
+      "juices",
+      "Welch's",
+      "Capri Sun"
      ]
     },
     {
@@ -19879,7 +20479,9 @@
       "fries",
       "chips",
       "potato chips",
-      "potato chip"
+      "potato chip",
+      "Takis",
+      "Doritos"
      ]
     },
     {
@@ -19888,7 +20490,9 @@
      "aliases": [
       "crackers",
       "pretzel",
-      "pretzels"
+      "pretzels",
+      "Goldfish",
+      "Cheez-It"
      ]
     },
     {
@@ -20089,7 +20693,8 @@
      "tier": "low",
      "aliases": [
       "levan",
-      "fructooligosaccharide"
+      "fructooligosaccharide",
+      "FOS"
      ]
     },
     {
@@ -20224,7 +20829,9 @@
      "aliases": [
       "sports drink",
       "red bull",
-      "energy drink"
+      "energy drink",
+      "Gu",
+      "Maurten"
      ]
     },
     {
@@ -20612,6 +21219,25 @@
      "aliases": [
       "brown sugar syrup"
      ]
+    },
+    {
+     "answer": "Sucralose",
+     "tier": "low",
+     "aliases": [
+      "Splenda"
+     ]
+    },
+    {
+     "answer": "Ice cream",
+     "tier": "low"
+    },
+    {
+     "answer": "Milk",
+     "tier": "low"
+    },
+    {
+     "answer": "Yogurt",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -20672,7 +21298,11 @@
       "cell line",
       "cell lines",
       "mammalian cells",
-      "cultured cells"
+      "cultured cells",
+      "cells from a patient",
+      "patient cells",
+      "mammoth cells",
+      "woolly mammoth cells"
      ]
     },
     {
@@ -20720,7 +21350,10 @@
       "ESCs",
       "mouse embryonic stem cells",
       "mESC",
-      "mESCs"
+      "mESCs",
+      "ES cells",
+      "H9",
+      "H1"
      ]
     },
     {
@@ -20729,7 +21362,9 @@
      "aliases": [
       "organoids",
       "mini organs",
-      "mini organ"
+      "mini organ",
+      "assembloids",
+      "assembloid"
      ]
     },
     {
@@ -20773,7 +21408,8 @@
       "HEK 293",
       "293 cells",
       "293s",
-      "hek 293 cells"
+      "hek 293 cells",
+      "Expi293"
      ]
     },
     {
@@ -20815,7 +21451,11 @@
       "nerve cells",
       "brain cells",
       "brain cell",
-      "nerve cell"
+      "nerve cell",
+      "primary neurons",
+      "cortical neurons",
+      "DishBrain",
+      "Pong neurons"
      ]
     },
     {
@@ -20877,7 +21517,11 @@
       "MEF",
       "MEFs",
       "3T3",
-      "NIH 3T3"
+      "NIH 3T3",
+      "BJ fibroblasts",
+      "IMR90",
+      "WI-38",
+      "L929"
      ]
     },
     {
@@ -20956,7 +21600,12 @@
       "lab meat",
       "lab grown burger",
       "meats",
-      "steaks"
+      "steaks",
+      "cultivated meat",
+      "foie gras",
+      "Upside chicken",
+      "cultivated salmon",
+      "Wildtype"
      ]
     },
     {
@@ -20992,7 +21641,8 @@
       "spheroids",
       "tumoroid",
       "tumor organoid",
-      "cancer organoids"
+      "cancer organoids",
+      "tumor spheroid"
      ]
     },
     {
@@ -21018,7 +21668,8 @@
      "aliases": [
       "CHO",
       "chinese hamster ovary cells",
-      "hamster cells"
+      "hamster cells",
+      "ExpiCHO"
      ]
     },
     {
@@ -21052,7 +21703,8 @@
       "hepatocytes",
       "liver cell",
       "HepG2",
-      "hepatocyte"
+      "hepatocyte",
+      "Huh7"
      ]
     },
     {
@@ -21230,7 +21882,9 @@
       "sf9",
       "sf9 cells",
       "insect cell",
-      "high five cells"
+      "high five cells",
+      "Sf21",
+      "Hi5"
      ]
     },
     {
@@ -21299,7 +21953,8 @@
       "COS7",
       "MDCK",
       "COS cells",
-      "COS"
+      "COS",
+      "CV-1"
      ]
     },
     {
@@ -21386,7 +22041,8 @@
       "THP-1",
       "BMDM",
       "BMDMs",
-      "dendritic cells"
+      "dendritic cells",
+      "RAW264.7"
      ]
     },
     {
@@ -21420,7 +22076,9 @@
      "tier": "low",
      "aliases": [
       "chondrocytes",
-      "human ears"
+      "human ears",
+      "ears",
+      "ear"
      ]
     },
     {
@@ -21439,7 +22097,8 @@
      "aliases": [
       "epithelial cell",
       "epithelium",
-      "cheek cells"
+      "cheek cells",
+      "MCF10A"
      ]
     },
     {
@@ -21475,7 +22134,8 @@
      "aliases": [
       "islets",
       "pancreatic cells",
-      "islet"
+      "islet",
+      "pancreatic islets"
      ]
     },
     {
@@ -21561,7 +22221,8 @@
      "tier": "low",
      "aliases": [
       "tobacco cells",
-      "nicotiana"
+      "nicotiana",
+      "BY-2"
      ]
     },
     {
@@ -21577,7 +22238,9 @@
      "aliases": [
       "mushrooms",
       "mycelium",
-      "mycelia"
+      "mycelia",
+      "shiitake",
+      "oyster mushroom"
      ]
     },
     {
@@ -21671,7 +22334,8 @@
       "bacteria from hands",
       "skin bacteria",
       "mouth bacteria",
-      "handprint"
+      "handprint",
+      "belly button bacteria"
      ]
     },
     {
@@ -21923,7 +22587,8 @@
      "answer": "Colon cancer cells",
      "tier": "low",
      "aliases": [
-      "SW480"
+      "SW480",
+      "HT29"
      ]
     },
     {
@@ -22170,6 +22835,30 @@
       "chia pet",
       "chia seeds"
      ]
+    },
+    {
+     "answer": "Teeth",
+     "tier": "low",
+     "aliases": [
+      "tooth",
+      "lab grown teeth"
+     ]
+    },
+    {
+     "answer": "Leather",
+     "tier": "low",
+     "aliases": [
+      "lab grown leather"
+     ]
+    },
+    {
+     "answer": "Cultured chocolate",
+     "tier": "low",
+     "aliases": [
+      "cacao cells",
+      "coffee cells",
+      "cultured coffee"
+     ]
     }
    ]
   },
@@ -22195,7 +22884,10 @@
       "adipose tissue",
       "fat tissue",
       "free fat",
-      "fat reserves"
+      "fat reserves",
+      "liver fat",
+      "intramuscular fat",
+      "ectopic fat"
      ]
     },
     {
@@ -22208,7 +22900,8 @@
       "glycogen stores",
       "glycogen reserves",
       "sugar stores",
-      "glucogen"
+      "glucogen",
+      "glycogen granules"
      ]
     },
     {
@@ -22219,7 +22912,11 @@
       "foods",
       "last meal",
       "meals",
-      "what you ate"
+      "what you ate",
+      "snacks",
+      "pizza",
+      "dessert",
+      "midnight snack"
      ]
     },
     {
@@ -22408,7 +23105,8 @@
       "fat cells",
       "fat cell",
       "lipid droplets",
-      "lipid droplet"
+      "lipid droplet",
+      "LD"
      ]
     },
     {
@@ -22419,7 +23117,8 @@
       "waste",
       "waste products",
       "brain waste",
-      "metabolic waste"
+      "metabolic waste",
+      "brain toxins"
      ]
     },
     {
@@ -22456,7 +23155,15 @@
       "drug",
       "medicine",
       "medication",
-      "medsmedications"
+      "medsmedications",
+      "NyQuil",
+      "Wegovy",
+      "Ambien",
+      "Benadryl",
+      "ZzzQuil",
+      "Z-Quil",
+      "Unisom",
+      "meds"
      ]
     },
     {
@@ -22592,7 +23299,8 @@
       "bones",
       "bone tissue",
       "bone mass",
-      "bone matrix"
+      "bone matrix",
+      "bone resorption"
      ]
     },
     {
@@ -22743,7 +23451,8 @@
      "tier": "low",
      "aliases": [
       "period protein",
-      "PER"
+      "PER",
+      "TIM"
      ]
     },
     {
@@ -23015,13 +23724,6 @@
      ]
     },
     {
-     "answer": "Water",
-     "tier": "low",
-     "aliases": [
-      "H2O"
-     ]
-    },
-    {
      "answer": "Reactive oxygen species",
      "tier": "low",
      "aliases": [
@@ -23256,14 +23958,6 @@
      ]
     },
     {
-     "answer": "Electrolytes",
-     "tier": "low",
-     "aliases": [
-      "salt",
-      "sodium"
-     ]
-    },
-    {
      "answer": "Antibiotics",
      "tier": "low",
      "aliases": [
@@ -23301,6 +23995,10 @@
      "answer": "Mitochondrial DNA",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Ferritin",
+     "tier": "low"
     }
    ]
   },
@@ -23333,14 +24031,19 @@
      "tier": "well",
      "aliases": [
       "leaves",
-      "leafs"
+      "leafs",
+      "phyllode",
+      "stipule",
+      "ligule"
      ]
     },
     {
      "answer": "Gills",
      "tier": "well",
      "aliases": [
-      "gill"
+      "gill",
+      "gill rakers",
+      "ctenidia"
      ]
     },
     {
@@ -23364,7 +24067,8 @@
      "aliases": [
       "stems",
       "stalk",
-      "stalks"
+      "stalks",
+      "cladode"
      ]
     },
     {
@@ -23392,7 +24096,8 @@
      "aliases": [
       "horn",
       "bull horns",
-      "ram horns"
+      "ram horns",
+      "horn core"
      ]
     },
     {
@@ -23495,7 +24200,9 @@
       "paw",
       "paw pad",
       "toe beans",
-      "paw pads"
+      "paw pads",
+      "foot pad",
+      "foot pads"
      ]
     },
     {
@@ -23513,7 +24220,8 @@
      "tier": "mid",
      "aliases": [
       "snouts",
-      "muzzle"
+      "muzzle",
+      "rostrum"
      ]
     },
     {
@@ -23822,7 +24530,8 @@
      "answer": "Mesophyll",
      "tier": "low",
      "aliases": [
-      "palisade"
+      "palisade",
+      "spongy mesophyll"
      ]
     },
     {
@@ -23859,7 +24568,9 @@
      "aliases": [
       "resin",
       "tree rings",
-      "rings"
+      "rings",
+      "laticifer",
+      "resin duct"
      ]
     },
     {
@@ -23958,7 +24669,8 @@
      "tier": "low",
      "aliases": [
       "compound eyes",
-      "ocelli"
+      "ocelli",
+      "ommatidia"
      ]
     },
     {
@@ -24411,7 +25123,8 @@
       "gular pouch",
       "vocal sac",
       "bill pouch",
-      "air pouch"
+      "air pouch",
+      "gular sac"
      ]
     },
     {
@@ -24643,7 +25356,9 @@
      "aliases": [
       "shoots",
       "sprout",
-      "sprouts"
+      "sprouts",
+      "hypocotyl",
+      "coleoptile"
      ]
     },
     {
@@ -24653,7 +25368,10 @@
       "aerial roots",
       "buttress root",
       "buttress roots",
-      "root system"
+      "root system",
+      "pneumatophores",
+      "pneumatophore",
+      "buttress"
      ]
     },
     {
@@ -24700,7 +25418,11 @@
      "answer": "Bract",
      "tier": "low",
      "aliases": [
-      "bracts"
+      "bracts",
+      "glume",
+      "awn",
+      "spathe",
+      "hypanthium"
      ]
     },
     {
@@ -24718,7 +25440,8 @@
      "tier": "low",
      "aliases": [
       "catkins",
-      "inflorescence"
+      "inflorescence",
+      "spadix"
      ]
     },
     {
@@ -24786,7 +25509,8 @@
       "oil gland",
       "musk",
       "musk sac",
-      "castor sac"
+      "castor sac",
+      "uropygium"
      ]
     },
     {
@@ -24966,6 +25690,95 @@
       "regenerating limbs",
       "regrowing limbs"
      ]
+    },
+    {
+     "answer": "Third eye",
+     "tier": "low",
+     "aliases": [
+      "parietal eye",
+      "pineal eye"
+     ]
+    },
+    {
+     "answer": "Green gland",
+     "tier": "low",
+     "aliases": [
+      "antennal gland"
+     ]
+    },
+    {
+     "answer": "Rectal gland",
+     "tier": "low"
+    },
+    {
+     "answer": "Salt gland",
+     "tier": "low",
+     "aliases": [
+      "salt glands"
+     ]
+    },
+    {
+     "answer": "Melon",
+     "tier": "low",
+     "aliases": [
+      "dolphin melon"
+     ]
+    },
+    {
+     "answer": "Haustorium",
+     "tier": "low",
+     "aliases": [
+      "haustoria"
+     ]
+    },
+    {
+     "answer": "Weberian apparatus",
+     "tier": "low"
+    },
+    {
+     "answer": "Osphradium",
+     "tier": "low"
+    },
+    {
+     "answer": "Typhlosole",
+     "tier": "low"
+    },
+    {
+     "answer": "Aril",
+     "tier": "low",
+     "aliases": [
+      "arils"
+     ]
+    },
+    {
+     "answer": "Hydathode",
+     "tier": "low",
+     "aliases": [
+      "hydathodes"
+     ]
+    },
+    {
+     "answer": "Elaiosome",
+     "tier": "low"
+    },
+    {
+     "answer": "Aerenchyma",
+     "tier": "low"
+    },
+    {
+     "answer": "Toe pads",
+     "tier": "low",
+     "aliases": [
+      "gecko toe pads",
+      "sticky toe pads"
+     ]
+    },
+    {
+     "answer": "Love dart",
+     "tier": "low",
+     "aliases": [
+      "love darts"
+     ]
     }
    ],
    "reject": [
@@ -25003,7 +25816,8 @@
       "lab notebook",
       "notepad",
       "waterproof notebook",
-      "rite in the rain notebook"
+      "rite in the rain notebook",
+      "Rite in the Rain"
      ]
     },
     {
@@ -25012,7 +25826,9 @@
      "aliases": [
       "binocular",
       "binos",
-      "field glasses"
+      "field glasses",
+      "Vortex binoculars",
+      "Swarovski"
      ]
     },
     {
@@ -25033,7 +25849,9 @@
       "cameras",
       "DSLR",
       "go pro",
-      "gopro"
+      "gopro",
+      "Canon",
+      "Sony"
      ]
     },
     {
@@ -25043,7 +25861,8 @@
       "hand lens",
       "loupe",
       "magnifier",
-      "magnifying lens"
+      "magnifying lens",
+      "Belomo"
      ]
     },
     {
@@ -25057,7 +25876,8 @@
       "hydroflask",
       "drinking water",
       "water jug",
-      "waters"
+      "waters",
+      "CamelBak"
      ]
     },
     {
@@ -25070,7 +25890,10 @@
       "bug net",
       "fishing net",
       "sweep net",
-      "dip net"
+      "dip net",
+      "beating sheet",
+      "seine",
+      "seine net"
      ]
     },
     {
@@ -25100,7 +25923,9 @@
       "mosquito spray",
       "tick spray",
       "bug repellant",
-      "insect repellant"
+      "insect repellant",
+      "Off",
+      "permethrin"
      ]
     },
     {
@@ -25120,7 +25945,9 @@
       "boot",
       "hiking shoes",
       "rain boots",
-      "rubber boots"
+      "rubber boots",
+      "Blundstones",
+      "Merrells"
      ]
     },
     {
@@ -25132,7 +25959,9 @@
       "rucksack",
       "knapsack",
       "bags",
-      "daypack"
+      "daypack",
+      "fanny pack",
+      "Osprey"
      ]
     },
     {
@@ -25198,7 +26027,8 @@
       "epi tube",
       "eppies",
       "epi tubes",
-      "epis"
+      "epis",
+      "Vacutainer"
      ]
     },
     {
@@ -25213,7 +26043,8 @@
       "specimen jars",
       "container",
       "containers",
-      "specimen container"
+      "specimen container",
+      "collecting jar"
      ]
     },
     {
@@ -25241,7 +26072,10 @@
       "guide book",
       "bird book",
       "field guides",
-      "plant guide"
+      "plant guide",
+      "Sibley guide",
+      "Sibley",
+      "Peterson guide"
      ]
     },
     {
@@ -25338,7 +26172,8 @@
       "lunch box",
       "lunchbox",
       "bagels",
-      "meals"
+      "meals",
+      "Uncrustables"
      ]
     },
     {
@@ -25394,7 +26229,8 @@
       "ice packs",
       "ice bucket",
       "thermal bag",
-      "ice cubes"
+      "ice cubes",
+      "Yeti"
      ]
     },
     {
@@ -25458,7 +26294,8 @@
       "coat",
       "raincoats",
       "windbreaker",
-      "coats"
+      "coats",
+      "Patagonia"
      ]
     },
     {
@@ -25589,7 +26426,9 @@
       "walkie talkies",
       "two way radio",
       "satellite phone",
-      "whistle"
+      "whistle",
+      "Starlink",
+      "Garmin inReach"
      ]
     },
     {
@@ -25697,7 +26536,8 @@
       "long sleeves",
       "vest",
       "shirt",
-      "field vest"
+      "field vest",
+      "Carhartt"
      ]
     },
     {
@@ -25816,7 +26656,9 @@
       "cage",
       "cages",
       "rat trap",
-      "pit trap"
+      "pit trap",
+      "Malaise trap",
+      "Winkler sack"
      ]
     },
     {
@@ -25836,7 +26678,8 @@
      "aliases": [
       "UV light",
       "black light",
-      "blacklight"
+      "blacklight",
+      "UV flashlight"
      ]
     },
     {
@@ -25901,7 +26744,8 @@
       "bird bands",
       "bird band",
       "leg bands",
-      "tracking tag"
+      "tracking tag",
+      "PIT tag"
      ]
     },
     {
@@ -25922,7 +26766,8 @@
       "spring scale",
       "balance",
       "portable scale",
-      "scales"
+      "scales",
+      "pesola"
      ]
     },
     {
@@ -25954,7 +26799,8 @@
       "refractometer",
       "secchi disk",
       "conductivity meter",
-      "test kit"
+      "test kit",
+      "water quality kit"
      ]
     },
     {
@@ -26023,7 +26869,8 @@
       "water filter",
       "syringe filter",
       "lifestraw",
-      "water purifier"
+      "water purifier",
+      "Sawyer"
      ]
     },
     {
@@ -26057,7 +26904,9 @@
       "sequencer",
       "portable sequencer",
       "portable PCR",
-      "thermocycler"
+      "thermocycler",
+      "nanopore sequencer",
+      "eDNA kit"
      ]
     },
     {
@@ -26319,7 +27168,12 @@
       "merlin app",
       "seek",
       "ebird",
-      "apps"
+      "apps",
+      "PictureThis",
+      "iNat",
+      "Merlin Bird ID",
+      "Gaia GPS",
+      "AllTrails"
      ]
     },
     {
@@ -26417,7 +27271,9 @@
       "paper bag",
       "seed envelope",
       "envelopes",
-      "paper bags"
+      "paper bags",
+      "silica gel",
+      "glassine envelope"
      ]
     },
     {
@@ -26998,7 +27854,8 @@
      "tier": "low",
      "aliases": [
       "anemometer",
-      "barometer"
+      "barometer",
+      "Kestrel"
      ]
     },
     {
@@ -27034,7 +27891,8 @@
      "aliases": [
       "dissecting kit",
       "probe",
-      "dissecting scissors"
+      "dissecting scissors",
+      "biopsy punch"
      ]
     },
     {
@@ -27051,7 +27909,8 @@
      "aliases": [
       "PBS",
       "trizol",
-      "lysis buffer"
+      "lysis buffer",
+      "DNA shield"
      ]
     },
     {
@@ -27136,6 +27995,44 @@
      "tier": "low",
      "aliases": [
       "portable toilet"
+     ]
+    },
+    {
+     "answer": "Aquarium",
+     "tier": "low",
+     "aliases": [
+      "fish tank"
+     ]
+    },
+    {
+     "answer": "Berlese funnel",
+     "tier": "low"
+    },
+    {
+     "answer": "Paint brush",
+     "tier": "low",
+     "aliases": [
+      "paint brush"
+     ]
+    },
+    {
+     "answer": "Electrofisher",
+     "tier": "low"
+    },
+    {
+     "answer": "Munsell color chart",
+     "tier": "low",
+     "aliases": [
+      "Munsell chart",
+      "color chart"
+     ]
+    },
+    {
+     "answer": "Tally counter",
+     "tier": "low",
+     "aliases": [
+      "clicker",
+      "hand counter"
      ]
     }
    ]

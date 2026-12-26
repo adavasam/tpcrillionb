@@ -26,7 +26,11 @@
       "His",
       "6His",
       "histidine tag",
-      "Histidine"
+      "Histidine",
+      "hexahistidine",
+      "8xHis",
+      "10xHis",
+      "hisx6"
      ]
     },
     {
@@ -63,7 +67,9 @@
      "aliases": [
       "Strep",
       "StrepII",
-      "Twin-Strep"
+      "Twin-Strep",
+      "Strep-tag II",
+      "strept tag"
      ]
     },
     {
@@ -102,7 +108,8 @@
      "aliases": [
       "Trx",
       "TrxA",
-      "thioredoxin tag"
+      "thioredoxin tag",
+      "Trx tag"
      ]
     },
     {
@@ -185,7 +192,8 @@
       "Avi-tag",
       "Avi tag",
       "Avi",
-      "Biotin tag"
+      "Biotin tag",
+      "BAP tag"
      ]
     },
     {
@@ -262,7 +270,9 @@
     {
      "answer": "GFP",
      "tier": "mid",
-     "aliases": []
+     "aliases": [
+      "GFP tag"
+     ]
     },
     {
      "answer": "SNAP-tag",
@@ -307,6 +317,20 @@
      "tier": "low",
      "aliases": [
       "Cellulose binding"
+     ]
+    },
+    {
+     "answer": "E tag",
+     "tier": "low",
+     "aliases": [
+      "GAPVPYPDPLEPR"
+     ]
+    },
+    {
+     "answer": "Spot tag",
+     "tier": "low",
+     "aliases": [
+      "PDRVRAVSHWSS"
      ]
     }
    ]
@@ -465,7 +489,11 @@
       "M13",
       "bacteriophage",
       "filamentous phage",
-      "phage display"
+      "phage display",
+      "M13 phage",
+      "pIII",
+      "pVIII",
+      "coat protein"
      ]
     },
     {
@@ -477,7 +505,10 @@
       "S. cerevisiae",
       "yeast display",
       "yeast surface display",
-      "Saccharomyces"
+      "Saccharomyces",
+      "yeast cells",
+      "Aga2",
+      "Aga2p"
      ]
     },
     {
@@ -487,7 +518,9 @@
       "bacterial surface",
       "Escherichia coli",
       "E. coli",
-      "bacterial display"
+      "bacterial display",
+      "E. coli surface",
+      "autodisplay"
      ]
     },
     {
@@ -515,7 +548,8 @@
       "HEK293",
       "mammalian cell surface",
       "mammalian cell",
-      "mammalian display"
+      "mammalian display",
+      "mammalian cell display"
      ]
     },
     {
@@ -558,7 +592,8 @@
      "aliases": [
       "bacterial spores",
       "Bacillus spores",
-      "spore"
+      "spore",
+      "spore display"
      ]
     },
     {
@@ -568,14 +603,16 @@
       "baculovirus display",
       "Sf9 cells",
       "insect cell",
-      "insect cells"
+      "insect cells",
+      "insect cell display"
      ]
     },
     {
      "answer": "T7 phage",
      "tier": "low",
      "aliases": [
-      "T7 bacteriophage"
+      "T7 bacteriophage",
+      "T7 display"
      ]
     },
     {
@@ -619,7 +656,8 @@
       "cell",
       "cells",
       "surface display",
-      "cell surface display"
+      "cell surface display",
+      "cell display"
      ]
     },
     {
@@ -650,7 +688,8 @@
      "aliases": [
       "chip",
       "microarray",
-      "protein chip"
+      "protein chip",
+      "protein array"
      ]
     },
     {
@@ -658,6 +697,14 @@
      "tier": "low",
      "aliases": [
       "Pichia pastoris"
+     ]
+    },
+    {
+     "answer": "AAV",
+     "tier": "low",
+     "aliases": [
+      "adeno-associated virus",
+      "AAV capsid"
      ]
     }
    ]
@@ -680,7 +727,11 @@
      "aliases": [
       "thermal stability",
       "stability at high temperature",
-      "heat tolerance"
+      "heat tolerance",
+      "heat resistance",
+      "Tm",
+      "melting temperature",
+      "melting point"
      ]
     },
     {
@@ -696,7 +747,8 @@
       "turnover number",
       "efficiency",
       "catalytic efficiency",
-      "speed"
+      "speed",
+      "reaction rate"
      ]
     },
     {
@@ -755,7 +807,8 @@
      "aliases": [
       "organic solvent tolerance",
       "stability in solvent",
-      "solvent stability"
+      "solvent stability",
+      "organic solvent stability"
      ]
     },
     {
@@ -856,7 +909,8 @@
      "tier": "low",
      "aliases": [
       "stability on the shelf",
-      "storage"
+      "storage",
+      "storage stability"
      ]
     },
     {
@@ -864,7 +918,8 @@
      "tier": "low",
      "aliases": [
       "substrate affinity",
-      "Michaelis constant"
+      "Michaelis constant",
+      "substrate binding"
      ]
     },
     {
@@ -874,7 +929,9 @@
       "protein stability",
       "stable",
       "robustness",
-      "stability in detergent"
+      "stability in detergent",
+      "operational stability",
+      "durability"
      ]
     },
     {
@@ -882,7 +939,8 @@
      "tier": "low",
      "aliases": [
       "cofactor use",
-      "cofactor"
+      "cofactor",
+      "cofactor dependence"
      ]
     },
     {
@@ -935,6 +993,14 @@
      "aliases": [
       "folding"
      ]
+    },
+    {
+     "answer": "Reusability",
+     "tier": "low",
+     "aliases": [
+      "reuse",
+      "recyclability"
+     ]
     }
    ]
   },
@@ -963,7 +1029,9 @@
       "grow at 18C",
       "16C",
       "room temperature",
-      "lower induction temperature"
+      "lower induction temperature",
+      "cold shock",
+      "low temperature"
      ]
     },
     {
@@ -985,7 +1053,11 @@
       "Trx",
       "NusA",
       "GB1",
-      "Fc fusion"
+      "Fc fusion",
+      "fusion tag",
+      "MBP fusion",
+      "different tag",
+      "fusion partner"
      ]
     },
     {
@@ -998,7 +1070,8 @@
       "GroES",
       "DnaK",
       "chaperone",
-      "Hsp"
+      "Hsp",
+      "GroEL/ES"
      ]
     },
     {
@@ -1010,7 +1083,8 @@
       "lower induction",
       "less IPTG",
       "lower IPTG",
-      "lower inducer"
+      "lower inducer",
+      "reduce IPTG"
      ]
     },
     {
@@ -1026,7 +1100,9 @@
       "refold",
       "guanidine",
       "inclusion bodies",
-      "solubilize inclusion bodies"
+      "solubilize inclusion bodies",
+      "slow dialysis",
+      "on-column refolding"
      ]
     },
     {
@@ -1037,7 +1113,8 @@
       "different strain",
       "Origami",
       "SHuffle",
-      "Rosetta"
+      "Rosetta",
+      "BL21"
      ]
     },
     {
@@ -1059,7 +1136,11 @@
       "change organism",
       "different cell line",
       "express in insect cells",
-      "yeast"
+      "yeast",
+      "insect cells",
+      "mammalian cells",
+      "Pichia",
+      "change expression host"
      ]
     },
     {
@@ -1082,7 +1163,10 @@
       "detergent",
       "Tween",
       "Triton",
-      "CHAPS"
+      "CHAPS",
+      "detergent screen",
+      "Triton X-100",
+      "N-lauroylsarcosine"
      ]
     },
     {
@@ -1096,7 +1180,9 @@
       "truncate",
       "truncation",
       "remove flexible region",
-      "different construct"
+      "different construct",
+      "domain boundaries",
+      "construct redesign"
      ]
     },
     {
@@ -1131,7 +1217,8 @@
       "add ligand",
       "substrate",
       "zinc",
-      "metal ion"
+      "metal ion",
+      "add cofactor"
      ]
     },
     {
@@ -1151,7 +1238,10 @@
       "betaine",
       "osmolytes",
       "sucrose",
-      "trehalose"
+      "trehalose",
+      "cosolvents",
+      "glycine",
+      "proline"
      ]
     },
     {
@@ -1160,7 +1250,8 @@
      "aliases": [
       "weaker origin",
       "low-copy plasmid",
-      "fewer plasmid copies"
+      "fewer plasmid copies",
+      "lower copy plasmid"
      ]
     },
     {
@@ -1195,7 +1286,8 @@
      "aliases": [
       "salt",
       "more salt",
-      "NaCl"
+      "NaCl",
+      "increase salt"
      ]
     },
     {
@@ -1205,7 +1297,12 @@
       "change pH",
       "change buffer",
       "different buffer",
-      "additives"
+      "additives",
+      "pH",
+      "buffer screen",
+      "thermal shift",
+      "DSF",
+      "thermofluor"
      ]
     },
     {
@@ -1214,7 +1311,8 @@
      "aliases": [
       "DTT",
       "TCEP",
-      "reducing agent"
+      "reducing agent",
+      "BME"
      ]
     },
     {
@@ -1223,7 +1321,10 @@
      "aliases": [
       "mutate",
       "point mutation",
-      "surface mutation"
+      "surface mutation",
+      "mutations",
+      "stabilizing mutations",
+      "consensus design"
      ]
     },
     {
@@ -1278,7 +1379,13 @@
       "chlorotrityl",
       "TentaGel",
       "ChemMatrix",
-      "polystyrene"
+      "polystyrene",
+      "Rink amide resin",
+      "trityl resin",
+      "PEG resin",
+      "solid support",
+      "Sieber",
+      "Sieber resin"
      ]
     },
     {
@@ -1294,7 +1401,9 @@
      "tier": "high",
      "aliases": [
       "solvent",
-      "NMP"
+      "NMP",
+      "dimethylformamide",
+      "N-methylpyrrolidone"
      ]
     },
     {
@@ -1361,7 +1470,9 @@
       "wash the resin",
       "solvent washes",
       "rinse the resin",
-      "washes"
+      "washes",
+      "methanol",
+      "isopropanol"
      ]
     },
     {
@@ -1401,7 +1512,9 @@
       "EDT",
       "phenol",
       "thioanisole",
-      "DTT"
+      "DTT",
+      "TIPS",
+      "scavengers"
      ]
     },
     {
@@ -1427,7 +1540,8 @@
      "aliases": [
       "microwave synthesiser",
       "microwave-assisted synthesis",
-      "microwave"
+      "microwave",
+      "microwave synthesizer"
      ]
     },
     {
@@ -1439,7 +1553,8 @@
       "gas agitation",
       "stirring with nitrogen",
       "nitrogen",
-      "N2"
+      "N2",
+      "bubbler"
      ]
     },
     {
@@ -1481,7 +1596,11 @@
      "answer": "Peptide synthesizer",
      "tier": "mid",
      "aliases": [
-      "synthesizer"
+      "synthesizer",
+      "Liberty Blue",
+      "Prelude",
+      "CEM",
+      "Biotage"
      ]
     },
     {
@@ -1492,7 +1611,9 @@
       "fritted syringe",
       "syringe",
       "filter",
-      "glassware"
+      "glassware",
+      "frit",
+      "vessel"
      ]
     },
     {
@@ -1508,13 +1629,16 @@
       "Pbf",
       "Trt",
       "tBu",
-      "side chain protecting groups"
+      "side chain protecting groups",
+      "Boc protecting group"
      ]
     },
     {
      "answer": "Fmoc deprotection",
      "tier": "mid",
-     "aliases": []
+     "aliases": [
+      "deprotection"
+     ]
     },
     {
      "answer": "Linker",
@@ -1528,6 +1652,14 @@
      "answer": "Vacuum",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Resin swelling",
+     "tier": "low",
+     "aliases": [
+      "swelling",
+      "swell the resin"
+     ]
     }
    ]
   },
@@ -1555,7 +1687,17 @@
       "Pseudomonas",
       "Streptomyces",
       "Corynebacterium",
-      "Lactococcus"
+      "Lactococcus",
+      "BL21(DE3)",
+      "Arctic Express",
+      "Tuner",
+      "Rosetta-gami",
+      "Origami",
+      "Rosetta",
+      "SHuffle",
+      "Lemo21",
+      "C41",
+      "C43"
      ]
     },
     {
@@ -1564,7 +1706,8 @@
      "aliases": [
       "Saccharomyces cerevisiae",
       "S. cerevisiae",
-      "baker's yeast"
+      "baker's yeast",
+      "Saccharomyces"
      ]
     },
     {
@@ -1573,7 +1716,8 @@
      "aliases": [
       "CHO",
       "Chinese hamster ovary",
-      "ExpiCHO"
+      "ExpiCHO",
+      "hamster cells"
      ]
     },
     {
@@ -1603,7 +1747,8 @@
       "S2 cells",
       "Schneider",
       "Tni",
-      "ExpiSf"
+      "ExpiSf",
+      "Trichoplusia ni"
      ]
     },
     {
@@ -1629,7 +1774,9 @@
      "aliases": [
       "coupled transcription translation",
       "cell-free",
-      "rabbit reticulocyte"
+      "rabbit reticulocyte",
+      "PURE system",
+      "E. coli lysate"
      ]
     },
     {
@@ -1653,7 +1800,9 @@
       "moss",
       "Physcomitrella",
       "rice",
-      "corn"
+      "corn",
+      "transgenic plants",
+      "maize"
      ]
     },
     {
@@ -1717,7 +1866,9 @@
      "tier": "low",
      "aliases": [
       "transgenic livestock",
-      "milk of transgenic animals"
+      "milk of transgenic animals",
+      "milk",
+      "chicken eggs"
      ]
     },
     {
@@ -1729,7 +1880,8 @@
       "COS",
       "COS-7",
       "BHK",
-      "Vero"
+      "Vero",
+      "mouse cells"
      ]
     },
     {
@@ -1745,7 +1897,8 @@
      "aliases": [
       "Kluyveromyces",
       "Yarrowia",
-      "Hansenula"
+      "Hansenula",
+      "Ogataea"
      ]
     },
     {
@@ -1761,6 +1914,29 @@
       "goat's milk",
       "ATryn goat",
       "transgenic goat"
+     ]
+    },
+    {
+     "answer": "Pseudomonas fluorescens",
+     "tier": "low",
+     "aliases": [
+      "P. fluorescens",
+      "Pfenex"
+     ]
+    },
+    {
+     "answer": "Vibrio natriegens",
+     "tier": "low",
+     "aliases": [
+      "V. natriegens"
+     ]
+    },
+    {
+     "answer": "NS0 cells",
+     "tier": "low",
+     "aliases": [
+      "NS0",
+      "mouse myeloma cells"
      ]
     }
    ]
@@ -1799,7 +1975,8 @@
       "degradation",
       "cleavage",
       "trace protease",
-      "proteinase"
+      "proteinase",
+      "proteolytic cleavage"
      ]
     },
     {
@@ -1810,7 +1987,11 @@
       "disulfide scrambling",
       "oxygen",
       "air",
-      "oxidized cysteines"
+      "oxidized cysteines",
+      "cysteine oxidation",
+      "peroxide",
+      "ROS",
+      "radicals"
      ]
     },
     {
@@ -1828,7 +2009,11 @@
       "dirty tube",
       "dirty tips",
       "detergent",
-      "organic solvent"
+      "organic solvent",
+      "contaminated buffer",
+      "old buffer",
+      "unsterile",
+      "fungal growth"
      ]
     },
     {
@@ -1874,7 +2059,8 @@
      "aliases": [
       "concentration too low",
       "low concentration",
-      "dilute"
+      "dilute",
+      "dilution"
      ]
     },
     {
@@ -1887,7 +2073,10 @@
       "heat",
       "warm",
       "room temperature",
-      "cold"
+      "cold",
+      "temperature",
+      "fridge failure",
+      "left out"
      ]
     },
     {
@@ -1897,7 +2086,9 @@
       "buffer pH shift",
       "Tris pH changing with temperature",
       "wrong pH",
-      "pH change"
+      "pH change",
+      "pH",
+      "low pH"
      ]
     },
     {
@@ -1916,7 +2107,9 @@
       "loss of DTT",
       "TCEP used up",
       "no reductant left",
-      "DTT"
+      "DTT",
+      "no reducing agent",
+      "DTT oxidizing"
      ]
     },
     {
@@ -1925,7 +2118,8 @@
      "aliases": [
       "freezing damage",
       "slow freezing",
-      "ice formation"
+      "ice formation",
+      "partially frozen"
      ]
     },
     {
@@ -1935,7 +2129,9 @@
       "photodamage",
       "UV exposure",
       "light",
-      "UV"
+      "UV",
+      "light exposure",
+      "sunlight"
      ]
     },
     {
@@ -1945,7 +2141,9 @@
       "foaming",
       "shaking at the interface",
       "surface denaturation",
-      "bubbles"
+      "bubbles",
+      "air bubbles",
+      "vortexing"
      ]
     },
     {
@@ -1954,7 +2152,8 @@
      "aliases": [
       "leftover elution buffer",
       "high imidazole",
-      "elution buffer not exchanged"
+      "elution buffer not exchanged",
+      "imidazole"
      ]
     },
     {
@@ -1963,7 +2162,9 @@
      "aliases": [
       "nickel leached from the column",
       "free metal ions",
-      "leached metal"
+      "leached metal",
+      "nickel",
+      "nickel leaching"
      ]
     },
     {
@@ -1986,7 +2187,8 @@
      "tier": "low",
      "aliases": [
       "metal ions",
-      "heavy metals"
+      "heavy metals",
+      "trace metals"
      ]
     },
     {
@@ -2016,7 +2218,8 @@
      "aliases": [
       "sodium azide",
       "lack of azide",
-      "no azide"
+      "no azide",
+      "no preservative"
      ]
     },
     {
@@ -2291,7 +2494,8 @@
       "plate reader",
       "fluorescence assay",
       "activity assay",
-      "colony picking"
+      "colony picking",
+      "microplate assay"
      ]
     },
     {
@@ -2304,7 +2508,10 @@
       "selection",
       "survival",
       "growth complementation",
-      "genetic selection"
+      "genetic selection",
+      "survival selection",
+      "growth coupled selection",
+      "growth assay"
      ]
     },
     {
@@ -2312,7 +2519,8 @@
      "tier": "high",
      "aliases": [
       "panning",
-      "biopanning"
+      "biopanning",
+      "phage display"
      ]
     },
     {
@@ -2333,7 +2541,8 @@
       "droplet screening",
       "droplet sorting",
       "microfluidics",
-      "droplet"
+      "droplet",
+      "FADS"
      ]
     },
     {
@@ -2361,7 +2570,9 @@
      "aliases": [
       "MACS",
       "magnetic separation",
-      "magnetic beads"
+      "magnetic beads",
+      "bead sorting",
+      "magnetic sorting"
      ]
     },
     {
@@ -2369,7 +2580,8 @@
      "tier": "mid",
      "aliases": [
       "fluorescent substrate",
-      "fluorogenic assay"
+      "fluorogenic assay",
+      "fluorescence screening"
      ]
     },
     {
@@ -2389,7 +2601,9 @@
       "NGS",
       "sequencing",
       "deep mutational scanning",
-      "DMS"
+      "DMS",
+      "next generation sequencing",
+      "enrichment ratio"
      ]
     },
     {
@@ -2400,7 +2614,9 @@
       "IVC",
       "water-in-oil emulsion screening",
       "emulsion selection",
-      "in vitro compartmentalization"
+      "in vitro compartmentalization",
+      "compartmentalization",
+      "emulsion"
      ]
     },
     {
@@ -2411,7 +2627,8 @@
       "RNA switch reporter",
       "genetically encoded sensor",
       "FRET",
-      "reporter assay"
+      "reporter assay",
+      "biosensor"
      ]
     },
     {
@@ -2425,7 +2642,9 @@
       "MS",
       "HPLC",
       "GC",
-      "LC-MS"
+      "LC-MS",
+      "mass spectrometry",
+      "MS screening"
      ]
     },
     {
@@ -2486,7 +2705,10 @@
      "aliases": [
       "screening",
       "screen",
-      "HTS"
+      "HTS",
+      "robot",
+      "automation",
+      "liquid handling"
      ]
     },
     {
@@ -2501,7 +2723,8 @@
      "tier": "low",
      "aliases": [
       "SPR",
-      "BLI"
+      "BLI",
+      "biolayer interferometry"
      ]
     },
     {
@@ -2511,13 +2734,21 @@
       "thermal shift",
       "DSF",
       "differential scanning fluorimetry",
-      "TSA"
+      "TSA",
+      "stability assay"
      ]
     },
     {
      "answer": "Machine learning",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "ML",
+      "ESM",
+      "protein language model",
+      "MLDE",
+      "active learning",
+      "Bayesian optimization"
+     ]
     },
     {
      "answer": "Computational prediction",
@@ -2536,7 +2767,8 @@
      "tier": "off",
      "aliases": [
       "phage-assisted continuous evolution",
-      "continuous evolution"
+      "continuous evolution",
+      "OrthoRep"
      ]
     },
     {
@@ -2553,6 +2785,22 @@
      "answer": "Affinity selection",
      "tier": "mid",
      "aliases": []
+    },
+    {
+     "answer": "Ribosome display",
+     "tier": "low",
+     "aliases": [
+      "ribosome display selection"
+     ]
+    },
+    {
+     "answer": "Chromatography screening",
+     "tier": "low",
+     "aliases": [
+      "HPLC screening",
+      "GC screening",
+      "LC-MS screening"
+     ]
     }
    ]
   },
@@ -2825,7 +3073,11 @@
      "tier": "well",
      "aliases": [
       "TEV",
-      "tobacco etch virus protease"
+      "tobacco etch virus protease",
+      "TEV cleavage",
+      "rTEV",
+      "His-TEV",
+      "S219V"
      ]
     },
     {
@@ -2833,7 +3085,8 @@
      "tier": "well",
      "aliases": [
       "alpha-thrombin",
-      "bovine thrombin"
+      "bovine thrombin",
+      "thrombin cleavage"
      ]
     },
     {
@@ -2847,21 +3100,25 @@
       "rhinovirus 3C",
       "human rhinovirus 3C",
       "Rhinovirus protease",
-      "3C"
+      "3C",
+      "precision protease",
+      "Precision"
      ]
     },
     {
      "answer": "Factor Xa",
      "tier": "high",
      "aliases": [
-      "FXa"
+      "FXa",
+      "Xa"
      ]
     },
     {
      "answer": "Enterokinase",
      "tier": "mid",
      "aliases": [
-      "enteropeptidase"
+      "enteropeptidase",
+      "enterokinase light chain"
      ]
     },
     {
@@ -2871,7 +3128,11 @@
       "Ulp1",
       "Ulp",
       "Smt3",
-      "SUMO"
+      "SUMO",
+      "SenP",
+      "SenP2",
+      "Ulp1 protease",
+      "SUMO cleavage"
      ]
     },
     {
@@ -2882,7 +3143,8 @@
       "intein",
       "DTT",
       "reducing agent",
-      "pH shift"
+      "pH shift",
+      "intein cleavage"
      ]
     },
     {
@@ -2943,7 +3205,8 @@
       "dipeptidyl aminopeptidase",
       "TAGZyme",
       "dipeptidyl peptidase I",
-      "cathepsin C"
+      "cathepsin C",
+      "dipeptidyl peptidase"
      ]
     },
     {
@@ -2960,7 +3223,8 @@
      "tier": "mid",
      "aliases": [
       "proteases",
-      "endopeptidase"
+      "endopeptidase",
+      "endoprotease"
      ]
     },
     {
@@ -3968,14 +4232,21 @@
       "lipases",
       "CALB",
       "Candida antarctica lipase B",
-      "Novozyme 435"
+      "Novozyme 435",
+      "Novozym 435"
      ]
     },
     {
      "answer": "Protease",
      "tier": "well",
      "aliases": [
-      "proteases"
+      "proteases",
+      "subtilisin",
+      "trypsin",
+      "thermolysin",
+      "papain",
+      "bromelain",
+      "pepsin"
      ]
     },
     {
@@ -4001,7 +4272,8 @@
      "aliases": [
       "P450",
       "CYP",
-      "cytochrome"
+      "cytochrome",
+      "P450 monooxygenase"
      ]
     },
     {
@@ -4097,7 +4369,8 @@
      "answer": "Unspecific peroxygenase",
      "tier": "low",
      "aliases": [
-      "peroxygenase"
+      "peroxygenase",
+      "UPO"
      ]
     },
     {
@@ -4106,7 +4379,8 @@
      "aliases": [
       "dehalogenase",
       "HHDH",
-      "halohydrin dehalogenases"
+      "halohydrin dehalogenases",
+      "haloalkane dehalogenase"
      ]
     },
     {
@@ -4144,7 +4418,13 @@
     {
      "answer": "Lyase",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "benzaldehyde lyase",
+      "hydroxynitrile lyase",
+      "phenylalanine ammonia lyase",
+      "PAL",
+      "ammonia lyase"
+     ]
     },
     {
      "answer": "Dehydrogenase",
@@ -4154,12 +4434,20 @@
     {
      "answer": "Oxidase",
      "tier": "mid",
-     "aliases": []
+     "aliases": [
+      "amine oxidase",
+      "monoamine oxidase",
+      "MAO",
+      "glucose oxidase"
+     ]
     },
     {
      "answer": "Monooxygenase",
      "tier": "mid",
-     "aliases": []
+     "aliases": [
+      "hydroxylase",
+      "oxygenase"
+     ]
     },
     {
      "answer": "Dioxygenase",
@@ -4169,7 +4457,10 @@
     {
      "answer": "Hydrolase",
      "tier": "mid",
-     "aliases": []
+     "aliases": [
+      "glycosidase",
+      "glycoside hydrolase"
+     ]
     },
     {
      "answer": "Amylase",
@@ -4221,7 +4512,9 @@
     {
      "answer": "Oxidoreductase",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "reductase"
+     ]
     },
     {
      "answer": "Transferase",
@@ -4236,7 +4529,9 @@
     {
      "answer": "Decarboxylase",
      "tier": "low",
-     "aliases": []
+     "aliases": [
+      "pyruvate decarboxylase"
+     ]
     },
     {
      "answer": "Transketolase",
@@ -4252,6 +4547,51 @@
      "answer": "Peroxidase",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Xylanase",
+     "tier": "low"
+    },
+    {
+     "answer": "Pectinase",
+     "tier": "low"
+    },
+    {
+     "answer": "Invertase",
+     "tier": "low",
+     "aliases": [
+      "sucrase"
+     ]
+    },
+    {
+     "answer": "Lactase",
+     "tier": "low",
+     "aliases": [
+      "beta-galactosidase"
+     ]
+    },
+    {
+     "answer": "Catalase",
+     "tier": "low"
+    },
+    {
+     "answer": "Carbonic anhydrase",
+     "tier": "low"
+    },
+    {
+     "answer": "Carbene transferase",
+     "tier": "low",
+     "aliases": [
+      "engineered myoglobin",
+      "artificial metalloenzyme"
+     ]
+    },
+    {
+     "answer": "Tryptophan synthase",
+     "tier": "low",
+     "aliases": [
+      "TrpB"
+     ]
     }
    ]
   },
@@ -4478,7 +4818,15 @@
       "His-Select",
       "Ni column",
       "Ni-charged resin",
-      "HisPur Ni-NTA"
+      "HisPur Ni-NTA",
+      "nickel beads",
+      "Ni-NTA agarose",
+      "HisTrap HP",
+      "immobilized metal",
+      "His-Mag",
+      "Ni-charged",
+      "Ni-NTA Superflow",
+      "Qiagen Ni-NTA"
      ]
     },
     {
@@ -4488,7 +4836,9 @@
       "reduced glutathione",
       "glutathione sepharose",
       "glutathione resin",
-      "GST resin"
+      "GST resin",
+      "glutathione agarose",
+      "GSTrap"
      ]
     },
     {
@@ -4498,7 +4848,11 @@
       "cobalt ions",
       "TALON",
       "Co resin",
-      "Talon resin"
+      "Talon resin",
+      "cobalt resin",
+      "cobalt beads",
+      "Co-NTA",
+      "TALON superflow"
      ]
     },
     {
@@ -4509,7 +4863,10 @@
       "Strep-Tactin",
       "Strep-Tactin resin",
       "StrepTrap",
-      "neutravidin"
+      "neutravidin",
+      "Strep-Tactin XT",
+      "Strep beads",
+      "monomeric avidin"
      ]
     },
     {
@@ -4518,7 +4875,9 @@
      "aliases": [
       "amylose resin",
       "amylose agarose",
-      "starch"
+      "starch",
+      "MBPTrap",
+      "amylose beads"
      ]
     },
     {
@@ -4622,7 +4981,9 @@
      "aliases": [
       "HaloTag ligand",
       "chloroalkane ligand",
-      "haloalkane linker"
+      "haloalkane linker",
+      "HaloLink",
+      "Halo resin"
      ]
     },
     {
@@ -4661,14 +5022,20 @@
       "agarose beads",
       "magnetic beads",
       "sepharose",
-      "Dynabeads"
+      "Dynabeads",
+      "affinity column",
+      "affinity matrix"
      ]
     },
     {
      "answer": "Antibody",
      "tier": "mid",
      "aliases": [
-      "antibodies"
+      "antibodies",
+      "antibody resin",
+      "immobilized antibody",
+      "anti-His",
+      "anti-His antibody"
      ]
     },
     {
@@ -4686,6 +5053,15 @@
      "tier": "low",
      "aliases": [
       "anti-Myc"
+     ]
+    },
+    {
+     "answer": "Benzylguanine",
+     "tier": "low",
+     "aliases": [
+      "SNAP resin",
+      "BG-agarose",
+      "SNAP-tag ligand"
      ]
     }
    ]
@@ -4711,7 +5087,11 @@
       "pegylation",
       "PEG",
       "pegylate",
-      "PEG chains"
+      "PEG chains",
+      "pegfilgrastim",
+      "Neulasta",
+      "PEG conjugation",
+      "pegylated"
      ]
     },
     {
@@ -4724,7 +5104,11 @@
       "Fc",
       "IgG fusion",
       "antibody fusion",
-      "Fc region"
+      "Fc region",
+      "antibody",
+      "IgG",
+      "Fc domain",
+      "immunoglobulin fusion"
      ]
     },
     {
@@ -4736,7 +5120,9 @@
       "HSA fusion",
       "albumin",
       "HSA",
-      "human serum albumin"
+      "human serum albumin",
+      "serum albumin",
+      "Albumin conjugation"
      ]
     },
     {
@@ -4751,7 +5137,11 @@
       "bigger",
       "larger",
       "molecular weight",
-      "hydrodynamic radius"
+      "hydrodynamic radius",
+      "size increase",
+      "dimerize",
+      "increase hydrodynamic radius",
+      "hydrodynamic size"
      ]
     },
     {
@@ -4766,7 +5156,10 @@
       "acylation",
       "fatty acid conjugation",
       "lipid conjugation",
-      "cholesterol"
+      "cholesterol",
+      "semaglutide",
+      "insulin degludec",
+      "insulin detemir"
      ]
     },
     {
@@ -4777,7 +5170,8 @@
       "binds albumin",
       "albumin binder",
       "ABD",
-      "albumin binding"
+      "albumin binding",
+      "albumin tag"
      ]
     },
     {
@@ -4798,7 +5192,8 @@
       "head-to-tail cyclisation",
       "cyclic peptide",
       "cyclization",
-      "cyclic"
+      "cyclic",
+      "macrocyclization"
      ]
     },
     {
@@ -4809,7 +5204,14 @@
       "add N-glycans",
       "glycoengineering",
       "sialylation",
-      "add sugars"
+      "add sugars",
+      "glycan",
+      "extra glycans",
+      "N-glycan",
+      "N-glycosylation sites",
+      "darbepoetin",
+      "Aranesp",
+      "engineered glycosylation"
      ]
     },
     {
@@ -4828,7 +5230,9 @@
       "N-terminal acetylation",
       "C-terminal amidation",
       "block the ends",
-      "terminal capping"
+      "terminal capping",
+      "terminal amidation",
+      "acetylation"
      ]
     },
     {
@@ -4842,7 +5246,8 @@
       "FcRn",
       "FcRn binding",
       "YTE",
-      "LS mutation"
+      "LS mutation",
+      "Fc engineering"
      ]
     },
     {
@@ -4852,7 +5257,8 @@
       "XTENylation",
       "XTEN polypeptide",
       "unstructured polypeptide fusion",
-      "XTEN"
+      "XTEN",
+      "unstructured polypeptide"
      ]
     },
     {
@@ -4925,7 +5331,8 @@
      "aliases": [
       "protease resistance",
       "stabilize",
-      "mutate protease sites"
+      "mutate protease sites",
+      "protease-resistant"
      ]
     },
     {
@@ -4939,7 +5346,13 @@
       "formulation",
       "microspheres",
       "PLGA",
-      "hydrogel"
+      "hydrogel",
+      "long acting formulation",
+      "extended release",
+      "zinc crystals",
+      "zinc insulin",
+      "protamine",
+      "NPH"
      ]
     },
     {
@@ -4948,7 +5361,8 @@
      "aliases": [
       "nanoparticle",
       "liposome",
-      "encapsulation"
+      "encapsulation",
+      "encapsulate"
      ]
     },
     {
@@ -4967,14 +5381,16 @@
      "aliases": [
       "deimmunization",
       "immunogenicity reduction",
-      "removing epitopes"
+      "removing epitopes",
+      "humanization"
      ]
     },
     {
      "answer": "Peptide stapling",
      "tier": "low",
      "aliases": [
-      "stapled peptide"
+      "stapled peptide",
+      "stapling"
      ]
     }
    ]

@@ -47,7 +47,18 @@
       "KOD",
       "thermostable polymerase",
       "high-fidelity polymerase",
-      "hot start Taq"
+      "hot start Taq",
+      "KAPA HiFi polymerase",
+      "KAPA HiFi",
+      "PrimeSTAR",
+      "OneTaq",
+      "DreamTaq",
+      "Platinum Taq",
+      "Herculase",
+      "LongAmp",
+      "Ex Taq",
+      "GoTaq",
+      "hot start polymerase"
      ]
     },
     {
@@ -103,7 +114,9 @@
       "RNase-free water",
       "distilled water",
       "deionized water",
-      "PCR grade water"
+      "PCR grade water",
+      "MQ water",
+      "MQ"
      ]
     },
     {
@@ -143,7 +156,12 @@
       "Taq master mix",
       "PCR mix",
       "2x master mix",
-      "supermix"
+      "supermix",
+      "2x mix",
+      "GoTaq Green",
+      "DreamTaq Green",
+      "repliQa",
+      "repliQa ToughMix"
      ]
     },
     {
@@ -364,7 +382,9 @@
       "oil",
       "paraffin oil",
       "wax",
-      "paraffin"
+      "paraffin",
+      "Wax bead",
+      "wax beads"
      ]
     },
     {
@@ -451,7 +471,8 @@
       "gp32",
       "gene 32 protein",
       "single strand binding protein",
-      "ET SSB"
+      "ET SSB",
+      "single stranded binding protein"
      ]
     },
     {
@@ -518,6 +539,16 @@
      "aliases": [
       "propylene glycol"
      ]
+    },
+    {
+     "answer": "Blocking oligo",
+     "tier": "low",
+     "aliases": [
+      "blocking primer",
+      "PNA clamp",
+      "PNA blocker",
+      "blocker oligo"
+     ]
     }
    ]
   },
@@ -551,7 +582,13 @@
       "WB blot",
       "WB blotting",
       "WB blots",
-      "protein"
+      "protein",
+      "Phospho",
+      "phospho blot",
+      "phospho western",
+      "wester",
+      "westen",
+      "in gel western"
      ]
     },
     {
@@ -562,7 +599,8 @@
       "Southern blot",
       "Southern blotting",
       "Southern blots",
-      "DNA"
+      "DNA",
+      "DNA gel blot"
      ]
     },
     {
@@ -573,7 +611,11 @@
       "Northern blot",
       "Northern blotting",
       "Northern blots",
-      "RNA"
+      "RNA",
+      "Multiple tissue northern",
+      "MTN",
+      "MTN blot",
+      "RNA gel blot"
      ]
     },
     {
@@ -789,7 +831,9 @@
       "receptor overlay blots",
       "ligand overlay blot",
       "ligand overlay blotting",
-      "ligand overlay blots"
+      "ligand overlay blots",
+      "Overlay",
+      "overlay blot"
      ]
     },
     {
@@ -967,7 +1011,9 @@
       "tissue printing blots",
       "tissue imprint blot",
       "tissue imprint blotting",
-      "tissue imprint blots"
+      "tissue imprint blots",
+      "Squash",
+      "squash blot"
      ]
     },
     {
@@ -977,6 +1023,28 @@
       "Virtual northern blot",
       "Virtual northern blotting",
       "Virtual northern blots"
+     ]
+    },
+    {
+     "answer": "Phos-tag",
+     "tier": "low",
+     "aliases": [
+      "Phos-tag blot"
+     ]
+    },
+    {
+     "answer": "In cell western",
+     "tier": "low",
+     "aliases": [
+      "in cell western",
+      "on-cell western"
+     ]
+    },
+    {
+     "answer": "Streptavidin",
+     "tier": "low",
+     "aliases": [
+      "streptavidin blot"
      ]
     }
    ]
@@ -1047,7 +1115,10 @@
       "ampicillin",
       "antibiotic marker",
       "antibiotic selection marker",
-      "resistance"
+      "resistance",
+      "PuroR",
+      "puromycin resistance",
+      "neomycin resistance"
      ]
     },
     {
@@ -1065,7 +1136,10 @@
       "SP6 promoter",
       "T3 promoter",
       "U6 promoter",
-      "EF1a promoter"
+      "EF1a promoter",
+      "U6",
+      "TRE promoter",
+      "TRE"
      ]
     },
     {
@@ -1097,7 +1171,8 @@
       "EcoRI site",
       "restriction enzymes",
       "restriction enzyme",
-      "enzyme site"
+      "enzyme site",
+      "Unique cut sites"
      ]
     },
     {
@@ -1275,7 +1350,11 @@
       "length",
       "total size",
       "number of base pairs",
-      "kb"
+      "kb",
+      "Size in bp",
+      "bp numbers",
+      "base pair numbers",
+      "bp count"
      ]
     },
     {
@@ -1370,7 +1449,8 @@
      "tier": "low",
      "aliases": [
       "woodchuck hepatitis virus posttranscriptional regulatory element",
-      "woodchuck element"
+      "woodchuck element",
+      "Woodchuck"
      ]
     },
     {
@@ -1533,7 +1613,9 @@
      "aliases": [
       "psi",
       "packaging site",
-      "psi signal"
+      "psi signal",
+      "Psi packaging signal",
+      "psi packaging sequence"
      ]
     },
     {
@@ -1629,6 +1711,55 @@
      "answer": "lac operon",
      "tier": "low",
      "aliases": []
+    },
+    {
+     "answer": "Feature arrows",
+     "tier": "low",
+     "aliases": [
+      "arrows",
+      "arrow",
+      "features",
+      "annotations"
+     ]
+    },
+    {
+     "answer": "The circle",
+     "tier": "low",
+     "aliases": [
+      "the circle"
+     ]
+    },
+    {
+     "answer": "CAP binding site",
+     "tier": "low",
+     "aliases": [
+      "CAP site",
+      "catabolite activator protein binding site"
+     ]
+    },
+    {
+     "answer": "Gag",
+     "tier": "low",
+     "aliases": [
+      "gag",
+      "gag gene"
+     ]
+    },
+    {
+     "answer": "tetR",
+     "tier": "low",
+     "aliases": [
+      "tet repressor"
+     ]
+    },
+    {
+     "answer": "Cos site",
+     "tier": "low",
+     "aliases": [
+      "cos site",
+      "cos",
+      "cos sites"
+     ]
     }
    ]
   },
@@ -2403,7 +2534,9 @@
       "cell pellet",
       "pellet",
       "culture",
-      "colony"
+      "colony",
+      "DH5a cells",
+      "DH5a"
      ]
     },
     {
@@ -2420,7 +2553,11 @@
       "filter column",
       "silica spin column",
       "silica gel",
-      "spin columns"
+      "spin columns",
+      "EconoSpin column",
+      "EconoSpin",
+      "Epoch column",
+      "Epoch Life Science column"
      ]
     },
     {
@@ -2431,7 +2568,9 @@
       "microfuge",
       "tabletop centrifuge",
       "benchtop centrifuge",
-      "minifuge"
+      "minifuge",
+      "Rotor",
+      "centrifuge rotor"
      ]
     },
     {
@@ -2498,7 +2637,10 @@
       "alkaline lysis buffer",
       "solution II",
       "buffer A2",
-      "solution 2"
+      "solution 2",
+      "Alkaline lysis",
+      "TENS buffer",
+      "TENS"
      ]
     },
     {
@@ -2661,7 +2803,18 @@
       "Zymo kit",
       "Promega kit",
       "Wizard kit",
-      "Plasmid miniprep kit"
+      "Plasmid miniprep kit",
+      "Monarch miniprep kit",
+      "Monarch",
+      "GeneJET",
+      "Wizard",
+      "Wizard SV",
+      "PureLink",
+      "NucleoSpin",
+      "Macherey Nagel",
+      "Omega kit",
+      "E.Z.N.A.",
+      "ZymoPURE"
      ]
     },
     {
@@ -2793,7 +2946,10 @@
      "aliases": [
       "heating block",
       "water bath",
-      "thermomixer"
+      "thermomixer",
+      "Boiling water bath",
+      "boiling",
+      "boiling water"
      ]
     },
     {
@@ -2868,7 +3024,8 @@
      "tier": "low",
      "aliases": [
       "Triton",
-      "STET buffer"
+      "STET buffer",
+      "STET"
      ]
     },
     {
@@ -2940,6 +3097,21 @@
      "aliases": [
       "tooth pick",
       "wooden toothpick"
+     ]
+    },
+    {
+     "answer": "Plasmid",
+     "tier": "low",
+     "aliases": [
+      "plasmid DNA"
+     ]
+    },
+    {
+     "answer": "Timer",
+     "tier": "low",
+     "aliases": [
+      "lab timer",
+      "stopwatch"
      ]
     }
    ]
@@ -3024,7 +3196,8 @@
       "skin flakes",
       "epithelial cells",
       "dead skin",
-      "flesh"
+      "flesh",
+      "Shed skin"
      ]
     },
     {
@@ -3176,7 +3349,8 @@
       "bra",
       "shoe",
       "shoes",
-      "shoelace"
+      "shoelace",
+      "labcoat"
      ]
     },
     {
@@ -3231,7 +3405,9 @@
       "nasal swab",
       "phlegm",
       "sputum",
-      "nose swab"
+      "nose swab",
+      "Sneeze",
+      "sneeze droplets"
      ]
     },
     {
@@ -3335,7 +3511,9 @@
       "bitten apple",
       "half-eaten food",
       "pizza crust",
-      "food"
+      "food",
+      "Apple core",
+      "half-eaten apple"
      ]
     },
     {
@@ -3409,7 +3587,9 @@
       "utensil",
       "cutlery",
       "silverware",
-      "chopsticks"
+      "chopsticks",
+      "Popsicle stick",
+      "lollipop stick"
      ]
     },
     {
@@ -3746,6 +3926,16 @@
       "bike",
       "handlebars",
       "handlebar"
+     ]
+    },
+    {
+     "answer": "Bodily fluids",
+     "tier": "low",
+     "aliases": [
+      "body fluids",
+      "fluids",
+      "bodily fluid",
+      "body fluid"
      ]
     }
    ]
@@ -8316,6 +8506,21 @@
      "aliases": [
       "AbaS1"
      ]
+    },
+    {
+     "answer": "CviAII",
+     "tier": "low",
+     "aliases": [
+      "CviA2"
+     ]
+    },
+    {
+     "answer": "I SceI",
+     "tier": "low"
+    },
+    {
+     "answer": "I CeuI",
+     "tier": "low"
     }
    ]
   },
@@ -8414,7 +8619,8 @@
       "TD",
       "Touchdown PCR",
       "TD PCR",
-      "step down"
+      "step down",
+      "stepdown PCR"
      ]
     },
     {
@@ -8450,7 +8656,11 @@
       "SOEing PCR",
       "splicing by overlap extension PCR",
       "fusion PCR",
-      "overlap PCR"
+      "overlap PCR",
+      "Stitching PCR",
+      "stitching",
+      "recombinant PCR",
+      "recombinant"
      ]
     },
     {
@@ -8460,7 +8670,10 @@
       "iPCR",
       "inverted",
       "Inverse PCR",
-      "inverted PCR"
+      "inverted PCR",
+      "whole plasmid PCR",
+      "whole plasmid",
+      "around the plasmid PCR"
      ]
     },
     {
@@ -8707,7 +8920,9 @@
      "aliases": [
       "thermal asymmetric interlaced",
       "TAIL-PCR",
-      "thermal asymmetric interlaced PCR"
+      "thermal asymmetric interlaced PCR",
+      "Interlaced PCR",
+      "interlaced"
      ]
     },
     {
@@ -9234,6 +9449,41 @@
      "aliases": [
       "drop-off digital"
      ]
+    },
+    {
+     "answer": "Diagnostic PCR",
+     "tier": "low",
+     "aliases": [
+      "diagnostic"
+     ]
+    },
+    {
+     "answer": "slow-down PCR",
+     "tier": "low",
+     "aliases": [
+      "slowdown"
+     ]
+    },
+    {
+     "answer": "Reconditioning PCR",
+     "tier": "low",
+     "aliases": [
+      "reconditioning"
+     ]
+    },
+    {
+     "answer": "MLPA",
+     "tier": "low",
+     "aliases": [
+      "multiplex ligation-dependent probe amplification"
+     ]
+    },
+    {
+     "answer": "ARDRA",
+     "tier": "low",
+     "aliases": [
+      "amplified ribosomal DNA restriction analysis"
+     ]
     }
    ]
   },
@@ -9283,7 +9533,10 @@
       "classic cloning",
       "conventional cloning",
       "digest ligate",
-      "cut and ligate"
+      "cut and ligate",
+      "Sticky ends",
+      "sticky end",
+      "Quick ligation"
      ]
     },
     {
@@ -9370,7 +9623,9 @@
      "aliases": [
       "LIC",
       "ligase-independent cloning",
-      "LIC cloning"
+      "LIC cloning",
+      "ligase free cloning",
+      "ligation free cloning"
      ]
     },
     {
@@ -9513,7 +9768,11 @@
       "synthesized gene",
       "gene fragments",
       "Twist Bioscience",
-      "synthetic DNA"
+      "synthetic DNA",
+      "Order it",
+      "order it from a company",
+      "Twist clonal genes",
+      "have Genewiz do it"
      ]
     },
     {
@@ -9567,7 +9826,10 @@
      "aliases": [
       "RF cloning",
       "megaprimer cloning",
-      "restriction free"
+      "restriction free",
+      "Megaprimer",
+      "EMP cloning",
+      "exponential megapriming PCR"
      ]
     },
     {
@@ -9612,7 +9874,9 @@
      "aliases": [
       "Tn7 transposition",
       "Tn7 transposition cloning",
-      "bacmid transposition"
+      "bacmid transposition",
+      "Tn7",
+      "Tn7 cloning"
      ]
     },
     {
@@ -9643,7 +9907,9 @@
      "tier": "low",
      "aliases": [
       "T5 exonuclease DNA assembly",
-      "T5 exonuclease-dependent assembly"
+      "T5 exonuclease-dependent assembly",
+      "T5 exonuclease",
+      "T5 exo"
      ]
     },
     {
@@ -9816,6 +10082,45 @@
       "commercial kit",
       "kit"
      ]
+    },
+    {
+     "answer": "SENAX",
+     "tier": "low",
+     "aliases": [
+      "SENAX assembly"
+     ]
+    },
+    {
+     "answer": "DATEL",
+     "tier": "low",
+     "aliases": [
+      "DATEL assembly"
+     ]
+    },
+    {
+     "answer": "Transposon insertion",
+     "tier": "low",
+     "aliases": [
+      "transposon",
+      "transposition",
+      "transposon cloning"
+     ]
+    },
+    {
+     "answer": "Serine integrase assembly",
+     "tier": "low",
+     "aliases": [
+      "SIRA",
+      "integrase cloning"
+     ]
+    },
+    {
+     "answer": "Electra",
+     "tier": "low",
+     "aliases": [
+      "Electra cloning",
+      "ATUM Electra"
+     ]
     }
    ]
   },
@@ -9856,7 +10161,8 @@
      "tier": "high",
      "aliases": [
       "One Shot TOP10",
-      "One Shot"
+      "One Shot",
+      "TOP10F"
      ]
     },
     {
@@ -9888,7 +10194,8 @@
      "tier": "high",
      "aliases": [
       "ElectroMAX DH10B",
-      "DH10β"
+      "DH10β",
+      "ElectroMAX"
      ]
     },
     {
@@ -10442,7 +10749,11 @@
      "tier": "low",
      "aliases": [
       "EC100",
-      "EC100D pir"
+      "EC100D pir",
+      "EC100D",
+      "pir116",
+      "EC100D pir116",
+      "TransforMax EC100D"
      ]
     },
     {
@@ -10467,10 +10778,6 @@
     },
     {
      "answer": "BB4",
-     "tier": "low"
-    },
-    {
-     "answer": "Vmax",
      "tier": "low"
     },
     {
@@ -10627,6 +10934,34 @@
     {
      "answer": "BNN93",
      "tier": "low"
+    },
+    {
+     "answer": "SIG-10",
+     "tier": "low"
+    },
+    {
+     "answer": "EPI400",
+     "tier": "low",
+     "aliases": [
+      "CopyCutter",
+      "CopyCutter EPI400"
+     ]
+    },
+    {
+     "answer": "Crooks",
+     "tier": "low",
+     "aliases": [
+      "Crooks strain",
+      "E. coli Crooks",
+      "ATCC 8739"
+     ]
+    },
+    {
+     "answer": "ATCC 25922",
+     "tier": "low",
+     "aliases": [
+      "E. coli 25922"
+     ]
     }
    ]
   },
@@ -10675,7 +11010,9 @@
       "lac operon",
       "lac promoter",
       "Plac promoter",
-      "lac operon promoter"
+      "lac operon promoter",
+      "IPTG-inducible promoter",
+      "IPTG inducible"
      ]
     },
     {
@@ -10888,7 +11225,10 @@
       "pTight promoter",
       "Tet-off promoter",
       "tetracycline inducible",
-      "tet-inducible"
+      "tet-inducible",
+      "Doxycycline-inducible promoter",
+      "doxycycline inducible",
+      "dox inducible"
      ]
     },
     {
@@ -11153,7 +11493,8 @@
       "MMLV promoter",
       "HIV LTR promoter",
       "5' LTR promoter",
-      "MLV promoter"
+      "MLV promoter",
+      "MMLV LTR"
      ]
     },
     {
@@ -12031,6 +12372,96 @@
     {
      "answer": "Foxg1",
      "tier": "low"
+    },
+    {
+     "answer": "recA promoter",
+     "tier": "low",
+     "aliases": [
+      "recA"
+     ]
+    },
+    {
+     "answer": "nisA promoter",
+     "tier": "low",
+     "aliases": [
+      "nisA",
+      "PnisA",
+      "nisin promoter"
+     ]
+    },
+    {
+     "answer": "Nanos promoter",
+     "tier": "low",
+     "aliases": [
+      "nanos promoter",
+      "nanos"
+     ]
+    },
+    {
+     "answer": "Vasa promoter",
+     "tier": "low",
+     "aliases": [
+      "vasa promoter",
+      "vasa"
+     ]
+    },
+    {
+     "answer": "Elav promoter",
+     "tier": "low",
+     "aliases": [
+      "elav promoter",
+      "elav"
+     ]
+    },
+    {
+     "answer": "unc-119 promoter",
+     "tier": "low",
+     "aliases": [
+      "unc-119"
+     ]
+    },
+    {
+     "answer": "rpl-28 promoter",
+     "tier": "low",
+     "aliases": [
+      "rpl-28"
+     ]
+    },
+    {
+     "answer": "Sox2 promoter",
+     "tier": "low",
+     "aliases": [
+      "Sox2"
+     ]
+    },
+    {
+     "answer": "U3 promoter",
+     "tier": "low",
+     "aliases": [
+      "U3",
+      "OsU3"
+     ]
+    },
+    {
+     "answer": "U7 promoter",
+     "tier": "low",
+     "aliases": [
+      "U7"
+     ]
+    },
+    {
+     "answer": "EM7 promoter",
+     "tier": "low",
+     "aliases": [
+      "EM7"
+     ]
+    },
+    {
+     "answer": "KanR promoter",
+     "tier": "low",
+     "aliases": [
+      "kan promoter"
+     ]
     }
    ]
   },
@@ -13086,7 +13517,9 @@
       "NotI",
       "XhoI",
       "NdeI",
-      "restriction"
+      "restriction",
+      "FokI",
+      "Fok1"
      ]
     },
     {
@@ -13156,6 +13589,41 @@
      "aliases": [
       "kinases"
      ]
+    },
+    {
+     "answer": "Methyltransferase",
+     "tier": "low",
+     "aliases": [
+      "methylase",
+      "DNA methyltransferase"
+     ]
+    },
+    {
+     "answer": "Pyrophosphatase",
+     "tier": "low",
+     "aliases": [
+      "inorganic pyrophosphatase",
+      "PPase"
+     ]
+    },
+    {
+     "answer": "Zinc finger nuclease",
+     "tier": "low",
+     "aliases": [
+      "ZFN",
+      "zinc-finger nucleases"
+     ]
+    },
+    {
+     "answer": "TALEN",
+     "tier": "low",
+     "aliases": [
+      "TALENs"
+     ]
+    },
+    {
+     "answer": "Lysozyme",
+     "tier": "low"
     }
    ]
   },
@@ -13198,7 +13666,8 @@
       "TUBA1A",
       "TUBA1B",
       "TUBA1C",
-      "a-tubulin"
+      "a-tubulin",
+      "TUB1"
      ]
     },
     {
@@ -13888,7 +14357,9 @@
      "tier": "low",
      "aliases": [
       "SNORD48",
-      "U48"
+      "U48",
+      "SNORD",
+      "snoRNA"
      ]
     },
     {
@@ -14196,6 +14667,60 @@
       "ribosomal RNA",
       "rRNA"
      ]
+    },
+    {
+     "answer": "EF-Tu",
+     "tier": "low",
+     "aliases": [
+      "elongation factor Tu",
+      "tufA"
+     ]
+    },
+    {
+     "answer": "Albumin",
+     "tier": "low",
+     "aliases": [
+      "serum albumin",
+      "ALB"
+     ]
+    },
+    {
+     "answer": "Pyruvate dehydrogenase",
+     "tier": "low",
+     "aliases": [
+      "PDH"
+     ]
+    },
+    {
+     "answer": "Caveolin",
+     "tier": "low",
+     "aliases": [
+      "caveolin-1",
+      "CAV1"
+     ]
+    },
+    {
+     "answer": "Flotillin",
+     "tier": "low",
+     "aliases": [
+      "flotillin-1",
+      "FLOT1"
+     ]
+    },
+    {
+     "answer": "LAMP1",
+     "tier": "low"
+    },
+    {
+     "answer": "GM130",
+     "tier": "low",
+     "aliases": [
+      "GOLGA2"
+     ]
+    },
+    {
+     "answer": "MALAT1",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -14262,7 +14787,8 @@
      "aliases": [
       "Qubit fluorometer",
       "Qubit assay",
-      "Quant-iT"
+      "Quant-iT",
+      "Qubit Flex"
      ]
     },
     {
@@ -14282,7 +14808,9 @@
       "absorbance",
       "UV-vis spectrophotometer",
       "UV-Vis spectrophotometry",
-      "ultraviolet spectroscopy"
+      "ultraviolet spectroscopy",
+      "Cuvette reading",
+      "cuvette"
      ]
     },
     {
@@ -14291,7 +14819,9 @@
      "aliases": [
       "A280",
       "280 nm",
-      "OD280"
+      "OD280",
+      "Warburg-Christian method",
+      "Warburg Christian"
      ]
     },
     {
@@ -14301,7 +14831,9 @@
       "quantitative PCR",
       "real-time PCR",
       "RT-qPCR",
-      "RT-PCR"
+      "RT-PCR",
+      "NEBNext library quant",
+      "NEBNext Library Quant Kit"
      ]
     },
     {
@@ -14373,7 +14905,11 @@
      "answer": "Plate reader",
      "tier": "mid",
      "aliases": [
-      "microplate reader"
+      "microplate reader",
+      "GloMax",
+      "NanoQuant plate",
+      "NanoQuant",
+      "Tecan NanoQuant"
      ]
     },
     {
@@ -14384,7 +14920,9 @@
       "fluorescence assay",
       "fluorometry",
       "spectrofluorometer",
-      "fluorescence"
+      "fluorescence",
+      "Quantus",
+      "Promega Quantus"
      ]
     },
     {
@@ -14413,14 +14951,17 @@
      "tier": "mid",
      "aliases": [
       "EtBr",
-      "ethidium"
+      "ethidium",
+      "Ethidium dot quantitation",
+      "ethidium dot"
      ]
     },
     {
      "answer": "RiboGreen",
      "tier": "low",
      "aliases": [
-      "Quant-iT RiboGreen"
+      "Quant-iT RiboGreen",
+      "RiboGreen assay"
      ]
     },
     {
@@ -14582,7 +15123,8 @@
      "tier": "low",
      "aliases": [
       "Implen NanoPhotometer",
-      "Implen"
+      "Implen",
+      "Nanophotometry"
      ]
     },
     {
@@ -14614,7 +15156,8 @@
      "aliases": [
       "BLI",
       "Octet",
-      "ForteBio"
+      "ForteBio",
+      "Protein A biosensor"
      ]
     },
     {
@@ -14738,7 +15281,8 @@
      "aliases": [
       "Direct Detect",
       "FTIR",
-      "IR"
+      "IR",
+      "Infrared"
      ]
     },
     {
@@ -14830,7 +15374,9 @@
       "dry weight",
       "weighing",
       "gravimetric",
-      "microbalance"
+      "microbalance",
+      "Weigh it",
+      "weighing it"
      ]
     },
     {
@@ -14975,6 +15521,23 @@
       "qNMR",
       "quantitative NMR"
      ]
+    },
+    {
+     "answer": "Lunatic",
+     "tier": "low",
+     "aliases": [
+      "Little Lunatic",
+      "Stunner",
+      "Unchained Lunatic",
+      "Unchained Labs"
+     ]
+    },
+    {
+     "answer": "Solo VPE",
+     "tier": "low",
+     "aliases": [
+      "SlopeSpectroscopy"
+     ]
     }
    ]
   },
@@ -15100,7 +15663,9 @@
       "massively parallel",
       "second generation",
       "short-read",
-      "short reads"
+      "short reads",
+      "nextgen",
+      "next gen sequencing"
      ]
     },
     {
@@ -15201,7 +15766,9 @@
       "DNBSEQ-G400",
       "BGISEQ-500",
       "MGISEQ-2000",
-      "DNA nanoball"
+      "DNA nanoball",
+      "nanoball",
+      "nanoball sequencing"
      ]
     },
     {
@@ -15418,7 +15985,8 @@
      "tier": "low",
      "aliases": [
       "capillary electrophoresis sequencing",
-      "capillary electrophoresis"
+      "capillary electrophoresis",
+      "Capillary"
      ]
     },
     {
@@ -15479,7 +16047,8 @@
      "answer": "Salus Pro",
      "tier": "low",
      "aliases": [
-      "Salus BioMed"
+      "Salus BioMed",
+      "Salus"
      ]
     },
     {
@@ -15684,6 +16253,40 @@
      "aliases": [
       "Quintara Biosciences"
      ]
+    },
+    {
+     "answer": "Psomagen",
+     "tier": "low"
+    },
+    {
+     "answer": "Elim Biopharm",
+     "tier": "low",
+     "aliases": [
+      "Elim Bio",
+      "Elim"
+     ]
+    },
+    {
+     "answer": "Sikun",
+     "tier": "low",
+     "aliases": [
+      "Sikun 2000"
+     ]
+    },
+    {
+     "answer": "ChIPseq",
+     "tier": "low"
+    },
+    {
+     "answer": "ATACseq",
+     "tier": "low"
+    },
+    {
+     "answer": "Universal Sequencing",
+     "tier": "low",
+     "aliases": [
+      "TELL-seq"
+     ]
     }
    ]
   },
@@ -15829,7 +16432,8 @@
       "chelator",
       "chelating agent",
       "chelators",
-      "EGTA"
+      "EGTA",
+      "Too much EDTA"
      ]
     },
     {
@@ -15973,7 +16577,10 @@
       "nucleases",
       "DNases",
       "DNase contamination",
-      "nuclease contamination"
+      "nuclease contamination",
+      "RNase",
+      "RNases",
+      "RNase contamination"
      ]
     },
     {
@@ -16161,7 +16768,9 @@
       "FFPE",
       "fixative",
       "paraffin",
-      "paraffin-embedded tissue"
+      "paraffin-embedded tissue",
+      "Crosslinks",
+      "crosslinked DNA"
      ]
     },
     {
@@ -16391,7 +17000,8 @@
       "powdered gloves",
       "powder from gloves",
       "talc",
-      "talcum powder"
+      "talcum powder",
+      "Gloves"
      ]
     },
     {
@@ -16527,7 +17137,11 @@
       "contaminated tips",
       "dirty bench",
       "pipette tips",
-      "contaminated"
+      "contaminated",
+      "Amplicon carryover",
+      "your own skin",
+      "dirty water",
+      "bacteria"
      ]
     },
     {
@@ -16546,7 +17160,12 @@
       "primer design",
       "faulty primers",
       "mismatched primers",
-      "primer secondary structure"
+      "primer secondary structure",
+      "Primer mismatch",
+      "mismatch",
+      "SNP in primer site",
+      "Tm mismatch",
+      "mismatched Tm"
      ]
     },
     {
@@ -16563,7 +17182,11 @@
       "wrong program",
       "temperature",
       "wrong cycling program",
-      "bad annealing temperature"
+      "bad annealing temperature",
+      "Wrong denaturation temperature",
+      "denaturation temperature",
+      "melting temp",
+      "melting temperature"
      ]
     },
     {
@@ -16596,7 +17219,12 @@
       "forgot a reagent",
       "forgotten reagent",
       "mistake",
-      "user error"
+      "user error",
+      "Forgot the dNTPs",
+      "forgot dNTPs",
+      "forgetting to spin down",
+      "wrong tube",
+      "yourself"
      ]
     },
     {
@@ -16614,7 +17242,9 @@
       "poor quality DNA",
       "bad DNA",
       "low quality DNA",
-      "sheared DNA"
+      "sheared DNA",
+      "UV damage",
+      "UV damaged template"
      ]
     },
     {
@@ -16696,7 +17326,9 @@
       "GC content",
       "template secondary structure",
       "hairpin",
-      "high GC content"
+      "high GC content",
+      "Low complexity",
+      "low complexity sequence"
      ]
     },
     {
@@ -16710,7 +17342,10 @@
       "nonspecific",
       "mispriming products",
       "extra bands",
-      "nonspecific priming"
+      "nonspecific priming",
+      "Nonspecific binding",
+      "smear",
+      "smearing"
      ]
     },
     {
@@ -16729,7 +17364,11 @@
       "broken machine",
       "broken PCR machine",
       "power cut",
-      "thermal cycler failure"
+      "thermal cycler failure",
+      "Lid not heated",
+      "condensation",
+      "thermocycler broken",
+      "heated lid off"
      ]
     },
     {
@@ -16752,6 +17391,37 @@
       "buffer",
       "buffer problem",
       "wrong salt"
+     ]
+    },
+    {
+     "answer": "Air bubbles",
+     "tier": "low",
+     "aliases": [
+      "bubbles",
+      "air bubble"
+     ]
+    },
+    {
+     "answer": "Too few cycles",
+     "tier": "low",
+     "aliases": [
+      "not enough cycles"
+     ]
+    },
+    {
+     "answer": "Wrong extension time",
+     "tier": "low",
+     "aliases": [
+      "extension time too short",
+      "short extension time"
+     ]
+    },
+    {
+     "answer": "Amplicon too long",
+     "tier": "low",
+     "aliases": [
+      "long amplicon",
+      "long product"
      ]
     }
    ]
@@ -16805,7 +17475,8 @@
       "bis-tris",
       "bis-tris PAGE",
       "reducing",
-      "reducing SDS-PAGE"
+      "reducing SDS-PAGE",
+      "Laemmli"
      ]
     },
     {
@@ -16819,7 +17490,8 @@
       "PAGE electrophoresis",
       "PAGE gel electrophoresis",
       "PAGE gel",
-      "polyacrylamide electrophoresis"
+      "polyacrylamide electrophoresis",
+      "Acrylamide"
      ]
     },
     {
@@ -16828,7 +17500,8 @@
      "aliases": [
       "gel",
       "slab gel",
-      "slab gel electrophoresis"
+      "slab gel electrophoresis",
+      "Slab"
      ]
     },
     {
@@ -16921,7 +17594,8 @@
       "isoelectric focussing gel",
       "electrofocusing electrophoresis",
       "electrofocusing gel electrophoresis",
-      "electrofocusing gel"
+      "electrofocusing gel",
+      "Isoelectric"
      ]
     },
     {
@@ -17144,7 +17818,8 @@
       "serum gel",
       "UPEP electrophoresis",
       "UPEP gel electrophoresis",
-      "UPEP gel"
+      "UPEP gel",
+      "Serum protein"
      ]
     },
     {
@@ -17292,7 +17967,9 @@
       "cIEF gel",
       "capillary IEF electrophoresis",
       "capillary IEF gel electrophoresis",
-      "capillary IEF gel"
+      "capillary IEF gel",
+      "iCIEF",
+      "imaged cIEF"
      ]
     },
     {
@@ -17321,7 +17998,9 @@
       "affinity",
       "affinity capillary electrophoresis",
       "affinity gel electrophoresis",
-      "affinity gel"
+      "affinity gel",
+      "Affinity coelectrophoresis",
+      "ACE"
      ]
     },
     {
@@ -17332,7 +18011,8 @@
       "electroimmunoassay",
       "rocket electrophoresis",
       "rocket gel electrophoresis",
-      "rocket gel"
+      "rocket gel",
+      "Fused rocket"
      ]
     },
     {
@@ -17350,7 +18030,8 @@
      "answer": "Crossed immunoelectrophoresis",
      "tier": "low",
      "aliases": [
-      "2D immunoelectrophoresis"
+      "2D immunoelectrophoresis",
+      "Crossed"
      ]
     },
     {
@@ -17446,7 +18127,8 @@
       "Disc gel",
       "disk electrophoresis",
       "disk gel electrophoresis",
-      "disk gel"
+      "disk gel",
+      "Discontinuous"
      ]
     },
     {
@@ -17558,7 +18240,8 @@
       "ELS gel",
       "phase analysis light scattering electrophoresis",
       "phase analysis light scattering gel electrophoresis",
-      "phase analysis light scattering gel"
+      "phase analysis light scattering gel",
+      "Laser Doppler"
      ]
     },
     {
@@ -17709,11 +18392,17 @@
     },
     {
      "answer": "High-voltage",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "high voltage paper"
+     ]
     },
     {
      "answer": "Thin-layer",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "TLE"
+     ]
     },
     {
      "answer": "Glyoxal agarose gel",

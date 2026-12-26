@@ -270,7 +270,11 @@
       "chemdraw online",
       "Chemdraw",
       "CambridgeSoft ChemDraw",
-      "ChemBioDraw"
+      "ChemBioDraw",
+      "ChemDraw Direct",
+      "Signals ChemDraw",
+      "ChemDrawPro",
+      "ChemDraw for iPad"
      ]
     },
     {
@@ -318,14 +322,6 @@
       "Accelrys Draw",
       "Symyx Draw",
       "Biovia"
-     ]
-    },
-    {
-     "answer": "ISIS/Draw",
-     "tier": "mid",
-     "aliases": [
-      "ISIS",
-      "ISIS Draw"
      ]
     },
     {
@@ -398,7 +394,8 @@
      "tier": "low",
      "aliases": [
       "LaTeX",
-      "mychemfig"
+      "mychemfig",
+      "mol2chemfig"
      ]
     },
     {
@@ -575,6 +572,39 @@
       "Paint 3D",
       "mspaint"
      ]
+    },
+    {
+     "answer": "Indigo",
+     "tier": "low",
+     "aliases": [
+      "EPAM Indigo",
+      "Indigo Toolkit"
+     ]
+    },
+    {
+     "answer": "Chirys Draw",
+     "tier": "low",
+     "aliases": [
+      "Chirys"
+     ]
+    },
+    {
+     "answer": "In Draw",
+     "tier": "low",
+     "aliases": [
+      "Integle InDraw"
+     ]
+    },
+    {
+     "answer": "Edraw Max",
+     "tier": "low",
+     "aliases": [
+      "Edraw"
+     ]
+    },
+    {
+     "answer": "WebMolKit",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1051,7 +1081,9 @@
       "CompTox Chemicals Dashboard",
       "EPA CompTox",
       "DSSTox",
-      "EPA"
+      "EPA",
+      "ToxCast",
+      "CompTox Dashboard"
      ]
     },
     {
@@ -1324,10 +1356,6 @@
      ]
     },
     {
-     "answer": "ChemIDplus",
-     "tier": "low"
-    },
-    {
      "answer": "Pharos",
      "tier": "low"
     },
@@ -1504,6 +1532,48 @@
     {
      "answer": "MolView",
      "tier": "low"
+    },
+    {
+     "answer": "Look chem",
+     "tier": "low",
+     "aliases": [
+      "look chem"
+     ]
+    },
+    {
+     "answer": "UniChem",
+     "tier": "low"
+    },
+    {
+     "answer": "Mz cloud",
+     "tier": "low",
+     "aliases": [
+      "mz cloud"
+     ]
+    },
+    {
+     "answer": "AlphaFold Database",
+     "tier": "mid",
+     "aliases": [
+      "AlphaFold DB",
+      "AFDB",
+      "AlphaFold"
+     ]
+    },
+    {
+     "answer": "Chem space",
+     "tier": "low",
+     "aliases": [
+      "chem space"
+     ]
+    },
+    {
+     "answer": "PDBsum",
+     "tier": "low"
+    },
+    {
+     "answer": "MarinLit",
+     "tier": "low"
     }
    ]
   },
@@ -1606,7 +1676,9 @@
      "aliases": [
       "Tripos mol2",
       "sybyl mol2",
-      "ml2"
+      "ml2",
+      "Sybyl",
+      "sybyl format"
      ]
     },
     {
@@ -1889,7 +1961,8 @@
      "aliases": [
       "cdjson",
       "pcjson",
-      "ChemDoodle JSON"
+      "ChemDoodle JSON",
+      "mmJSON"
      ]
     },
     {
@@ -2020,6 +2093,82 @@
       "xlsx",
       "xls",
       "excel file"
+     ]
+    },
+    {
+     "answer": "SELFIES",
+     "tier": "mid",
+     "aliases": [
+      "selfies string"
+     ]
+    },
+    {
+     "answer": "DSSP",
+     "tier": "low",
+     "aliases": [
+      "dssp file"
+     ]
+    },
+    {
+     "answer": "DMS",
+     "tier": "low",
+     "aliases": [
+      "DOCK molecular surface",
+      "Desmond DMS"
+     ]
+    },
+    {
+     "answer": "HKL reflection file",
+     "tier": "low",
+     "aliases": [
+      "hkl",
+      "sca",
+      "scalepack"
+     ]
+    },
+    {
+     "answer": "glTF",
+     "tier": "low",
+     "aliases": [
+      "GLB",
+      "gltf file"
+     ]
+    },
+    {
+     "answer": "OBJ",
+     "tier": "low",
+     "aliases": [
+      "obj file",
+      "Wavefront OBJ"
+     ]
+    },
+    {
+     "answer": "WLN",
+     "tier": "low",
+     "aliases": [
+      "Wiswesser line notation",
+      "Wiswesser"
+     ]
+    },
+    {
+     "answer": "HELM",
+     "tier": "low",
+     "aliases": [
+      "HELM notation"
+     ]
+    },
+    {
+     "answer": "SLN",
+     "tier": "low",
+     "aliases": [
+      "Sybyl line notation"
+     ]
+    },
+    {
+     "answer": "PDBML",
+     "tier": "low",
+     "aliases": [
+      "PDBx XML"
      ]
     }
    ],
@@ -2257,13 +2406,6 @@
      ]
     },
     {
-     "answer": "MDL Chime",
-     "tier": "low",
-     "aliases": [
-      "Chime"
-     ]
-    },
-    {
      "answer": "CCP4mg",
      "tier": "low",
      "aliases": [
@@ -2322,7 +2464,10 @@
     },
     {
      "answer": "Proteopedia",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Protopedia"
+     ]
     },
     {
      "answer": "FirstGlance in Jmol",
@@ -2374,13 +2519,6 @@
       "Molecular Nodes",
       "MolecularNodes",
       "Blender Molecular Nodes"
-     ]
-    },
-    {
-     "answer": "Insight II",
-     "tier": "low",
-     "aliases": [
-      "InsightII"
      ]
     },
     {
@@ -2561,6 +2699,25 @@
     {
      "answer": "Sketchfab",
      "tier": "low"
+    },
+    {
+     "answer": "UniProt",
+     "tier": "low",
+     "aliases": [
+      "UniProtKB",
+      "Uniprot structure viewer"
+     ]
+    },
+    {
+     "answer": "Unity Mol",
+     "tier": "low"
+    },
+    {
+     "answer": "Illustrate",
+     "tier": "low",
+     "aliases": [
+      "Goodsell Illustrate"
+     ]
     }
    ]
   },
@@ -2586,7 +2743,18 @@
       "new cartoon ribbon",
       "ribbon cartoon",
       "cartoon loop",
-      "cartoon tube"
+      "cartoon tube",
+      "Loop",
+      "Cartoon helices and sheets",
+      "cylindrical helices",
+      "fancy helices",
+      "flat sheets",
+      "cylinders",
+      "Cartoon shapes",
+      "oval",
+      "rectangle",
+      "arrow",
+      "dumbbell"
      ]
     },
     {
@@ -2614,7 +2782,8 @@
       "solvent surface",
       "molecular surface view",
       "solvent-accessible surface",
-      "SAS"
+      "SAS",
+      "iso surface"
      ]
     },
     {
@@ -2670,7 +2839,9 @@
       "ball-and-stick",
       "CPK",
       "ball and sticks",
-      "balls and sticks"
+      "balls and sticks",
+      "Ball and stick (stick_ball)",
+      "stick ball"
      ]
     },
     {
@@ -2821,6 +2992,31 @@
       "pockets",
       "cavity surface",
       "cavity"
+     ]
+    },
+    {
+     "answer": "CGO",
+     "tier": "low",
+     "aliases": [
+      "compiled graphics object",
+      "cgo object"
+     ]
+    },
+    {
+     "answer": "Goodsell style",
+     "tier": "low",
+     "aliases": [
+      "Goodsell"
+     ]
+    },
+    {
+     "answer": "Outline",
+     "tier": "low",
+     "aliases": [
+      "toon",
+      "cel shading",
+      "cartoon outline",
+      "ray_trace_mode"
      ]
     }
    ]
@@ -3664,7 +3860,8 @@
      "answer": "Sulfur dioxide",
      "tier": "low",
      "aliases": [
-      "SO2"
+      "SO2",
+      "O=S=O"
      ]
     },
     {
@@ -3693,7 +3890,8 @@
      "answer": "Nitrogen dioxide",
      "tier": "low",
      "aliases": [
-      "NO2"
+      "NO2",
+      "O=N=O"
      ]
     },
     {
@@ -3701,7 +3899,8 @@
      "tier": "low",
      "aliases": [
       "D2O",
-      "deuterium oxide"
+      "deuterium oxide",
+      "[2H]O[2H]"
      ]
     },
     {
@@ -3741,6 +3940,80 @@
     {
      "answer": "Cyclopropene",
      "tier": "low"
+    },
+    {
+     "answer": "Diazene",
+     "tier": "low",
+     "aliases": [
+      "diimide",
+      "diimine"
+     ]
+    },
+    {
+     "answer": "Methanimine",
+     "tier": "low",
+     "aliases": [
+      "methylenimine",
+      "formaldimine"
+     ]
+    },
+    {
+     "answer": "Thioformaldehyde",
+     "tier": "low",
+     "aliases": [
+      "methanethial"
+     ]
+    },
+    {
+     "answer": "Nitroxyl",
+     "tier": "low",
+     "aliases": [
+      "HNO",
+      "azanone"
+     ]
+    },
+    {
+     "answer": "Sulfur monoxide",
+     "tier": "low"
+    },
+    {
+     "answer": "Disulfur",
+     "tier": "low",
+     "aliases": [
+      "S2"
+     ]
+    },
+    {
+     "answer": "Phosphaethene",
+     "tier": "low",
+     "aliases": [
+      "methylidenephosphane"
+     ]
+    },
+    {
+     "answer": "Phosphaethyne",
+     "tier": "low",
+     "aliases": [
+      "HCP",
+      "methylidynephosphane"
+     ]
+    },
+    {
+     "answer": "Phosphorus mononitride",
+     "tier": "low",
+     "aliases": [
+      "P#N",
+      "N#P",
+      "phosphorus nitride"
+     ]
+    },
+    {
+     "answer": "Aminophosphine",
+     "tier": "low",
+     "aliases": [
+      "phosphanamine",
+      "phosphinous amide"
+     ]
     }
    ],
    "reject": [
@@ -3775,7 +4048,9 @@
       "size",
       "500 Da",
       "molecular size",
-      "under 500 daltons"
+      "under 500 daltons",
+      "Weight under 500",
+      "MW under 500"
      ]
     },
     {
@@ -3789,7 +4064,8 @@
       "hydrophobicity",
       "octanol-water partition coefficient",
       "ALogP",
-      "AlogP"
+      "AlogP",
+      "Greasiness"
      ]
     },
     {
@@ -3870,7 +4146,11 @@
       "alerts",
       "toxicophores",
       "number of structural alerts",
-      "unwanted functional groups"
+      "unwanted functional groups",
+      "Brenk alerts",
+      "Brenk",
+      "Brenk filter",
+      "reactive groups"
      ]
     },
     {
@@ -3925,7 +4205,12 @@
       "membrane permeability",
       "Caco-2",
       "PAMPA",
-      "Caco2"
+      "Caco2",
+      "BBB penetration",
+      "blood brain barrier penetration",
+      "BBB permeability",
+      "efflux",
+      "P-gp substrate"
      ]
     },
     {
@@ -3955,7 +4240,10 @@
       "tox",
       "predicted toxicity",
       "hERG",
-      "hERG inhibition"
+      "hERG inhibition",
+      "Mutagenicity",
+      "Ames test",
+      "Ames"
      ]
     },
     {
@@ -3968,7 +4256,8 @@
       "microsomal stability",
       "CYP inhibition",
       "CYP metabolism",
-      "liver microsomes"
+      "liver microsomes",
+      "Stability"
      ]
     },
     {
@@ -4016,7 +4305,8 @@
       "LE",
       "LLE",
       "lipophilic ligand efficiency",
-      "LipE"
+      "LipE",
+      "Lipophilic efficiency"
      ]
     },
     {
@@ -4054,6 +4344,81 @@
      "aliases": [
       "ring count",
       "ring number"
+     ]
+    },
+    {
+     "answer": "Ghose filter",
+     "tier": "low",
+     "aliases": [
+      "Ghose",
+      "Ghose rules"
+     ]
+    },
+    {
+     "answer": "Egan filter",
+     "tier": "low",
+     "aliases": [
+      "Egan",
+      "Egan rules",
+      "Egan egg"
+     ]
+    },
+    {
+     "answer": "Muegge filter",
+     "tier": "low",
+     "aliases": [
+      "Muegge",
+      "Muegge rules"
+     ]
+    },
+    {
+     "answer": "Plasma protein binding",
+     "tier": "low",
+     "aliases": [
+      "protein binding",
+      "PPB"
+     ]
+    },
+    {
+     "answer": "Pfizer 3/75 rule",
+     "tier": "low",
+     "aliases": [
+      "Pfizer 3/75",
+      "3/75 rule",
+      "Pfizer rule"
+     ]
+    },
+    {
+     "answer": "CNS MPO score",
+     "tier": "low",
+     "aliases": [
+      "CNS MPO",
+      "MPO score",
+      "multiparameter optimization"
+     ]
+    },
+    {
+     "answer": "Stereocenters",
+     "tier": "low",
+     "aliases": [
+      "chirality",
+      "chiral centers",
+      "number of stereocenters"
+     ]
+    },
+    {
+     "answer": "Melting point",
+     "tier": "low",
+     "aliases": [
+      "mp"
+     ]
+    },
+    {
+     "answer": "Aggregation",
+     "tier": "low",
+     "aliases": [
+      "colloidal aggregation",
+      "aggregators"
      ]
     }
    ]
@@ -5232,7 +5597,8 @@
      "aliases": [
       "Chai",
       "Chai1",
-      "Chai Discovery"
+      "Chai Discovery",
+      "Chai 2"
      ]
     },
     {
@@ -5468,7 +5834,11 @@
     },
     {
      "answer": "EMBER3D",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "EMBER2",
+      "EMBER"
+     ]
     },
     {
      "answer": "EquiFold",
@@ -5517,6 +5887,36 @@
     {
      "answer": "ESyPred3D",
      "tier": "low"
+    },
+    {
+     "answer": "Deep Fold",
+     "tier": "low"
+    },
+    {
+     "answer": "AlphaLink",
+     "tier": "low",
+     "aliases": [
+      "AlphaLink2"
+     ]
+    },
+    {
+     "answer": "Iso DDE",
+     "tier": "low",
+     "aliases": [
+      "Isomorphic Labs",
+      "Isomorphic"
+     ]
+    },
+    {
+     "answer": "Dragon Fold",
+     "tier": "low"
+    },
+    {
+     "answer": "PEPFOLD",
+     "tier": "low",
+     "aliases": [
+      "PEP-FOLD3"
+     ]
     }
    ],
    "reject": [
@@ -5994,7 +6394,10 @@
     },
     {
      "answer": "Kabsch",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Wolfgang Kabsch"
+     ]
     },
     {
      "answer": "Waterman",
@@ -6227,7 +6630,10 @@
     },
     {
      "answer": "Franck",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Franck-Condon"
+     ]
     },
     {
      "answer": "Condon",
@@ -6292,7 +6698,10 @@
     },
     {
      "answer": "Teller",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Jahn-Teller"
+     ]
     },
     {
      "answer": "Levenberg",
@@ -6798,6 +7207,160 @@
      "tier": "low",
      "aliases": [
       "Michael Polanyi"
+     ]
+    },
+    {
+     "answer": "Truhlar",
+     "tier": "low",
+     "aliases": [
+      "Donald Truhlar"
+     ]
+    },
+    {
+     "answer": "Hoffmann",
+     "tier": "low",
+     "aliases": [
+      "Roald Hoffmann",
+      "Woodward-Hoffmann"
+     ]
+    },
+    {
+     "answer": "Woodward",
+     "tier": "low",
+     "aliases": [
+      "Robert Woodward"
+     ]
+    },
+    {
+     "answer": "Warshel",
+     "tier": "low",
+     "aliases": [
+      "Arieh Warshel",
+      "Warshel-Levitt"
+     ]
+    },
+    {
+     "answer": "Levitt",
+     "tier": "low",
+     "aliases": [
+      "Michael Levitt"
+     ]
+    },
+    {
+     "answer": "Hubbard",
+     "tier": "low",
+     "aliases": [
+      "Hubbard model",
+      "Hubbard U"
+     ]
+    },
+    {
+     "answer": "Heitler",
+     "tier": "low",
+     "aliases": [
+      "Heitler-London",
+      "Walter Heitler"
+     ]
+    },
+    {
+     "answer": "Coulson",
+     "tier": "low",
+     "aliases": [
+      "Charles Coulson",
+      "Coulson-Fischer"
+     ]
+    },
+    {
+     "answer": "Gross",
+     "tier": "low",
+     "aliases": [
+      "Runge-Gross",
+      "E.K.U. Gross"
+     ]
+    },
+    {
+     "answer": "Trotter",
+     "tier": "low",
+     "aliases": [
+      "Suzuki-Trotter",
+      "Trotter-Suzuki"
+     ]
+    },
+    {
+     "answer": "Zerner",
+     "tier": "low",
+     "aliases": [
+      "Michael Zerner",
+      "Zerner's INDO"
+     ]
+    },
+    {
+     "answer": "Head Gordon",
+     "tier": "low",
+     "aliases": [
+      "Martin Head-Gordon"
+     ]
+    },
+    {
+     "answer": "Werner",
+     "tier": "low",
+     "aliases": [
+      "Werner-Knowles",
+      "Hans-Joachim Werner"
+     ]
+    },
+    {
+     "answer": "Knowles",
+     "tier": "low",
+     "aliases": [
+      "Knowles-Handy",
+      "Peter Knowles"
+     ]
+    },
+    {
+     "answer": "Handy",
+     "tier": "low",
+     "aliases": [
+      "Nicholas Handy"
+     ]
+    },
+    {
+     "answer": "Kendall",
+     "tier": "low",
+     "aliases": [
+      "Kendall tau",
+      "Kendall's tau"
+     ]
+    },
+    {
+     "answer": "Topliss",
+     "tier": "low",
+     "aliases": [
+      "Topliss tree",
+      "Topliss scheme"
+     ]
+    },
+    {
+     "answer": "Tomasi",
+     "tier": "low",
+     "aliases": [
+      "Jacopo Tomasi"
+     ]
+    },
+    {
+     "answer": "Cramer",
+     "tier": "low",
+     "aliases": [
+      "Christopher Cramer",
+      "Cramer-Truhlar"
+     ]
+    },
+    {
+     "answer": "Widom",
+     "tier": "low",
+     "aliases": [
+      "Widom insertion",
+      "Benjamin Widom"
      ]
     }
    ],
@@ -7348,7 +7911,9 @@
       "transformers",
       "attention",
       "self-attention",
-      "attention network"
+      "attention network",
+      "Vision transformer",
+      "ViT"
      ]
     },
     {
@@ -7558,7 +8123,8 @@
      "tier": "mid",
      "aliases": [
       "generative AI",
-      "generative models"
+      "generative models",
+      "Generative"
      ]
     },
     {
@@ -7697,7 +8263,8 @@
      "answer": "Self-supervised learning",
      "tier": "low",
      "aliases": [
-      "masked language modeling"
+      "masked language modeling",
+      "selfsupervised"
      ]
     },
     {
@@ -7866,6 +8433,65 @@
       "deep nets",
       "deep model"
      ]
+    },
+    {
+     "answer": "Physics informed neural network",
+     "tier": "low",
+     "aliases": [
+      "physics informed neural network",
+      "PINN",
+      "PINNs"
+     ]
+    },
+    {
+     "answer": "Neural ODE",
+     "tier": "low",
+     "aliases": [
+      "neural ordinary differential equation"
+     ]
+    },
+    {
+     "answer": "Kolmogorov-Arnold network",
+     "tier": "low",
+     "aliases": [
+      "KAN",
+      "KANs"
+     ]
+    },
+    {
+     "answer": "Hopfield network",
+     "tier": "low",
+     "aliases": [
+      "Hopfield",
+      "Hopfield net"
+     ]
+    },
+    {
+     "answer": "Discriminative model",
+     "tier": "low",
+     "aliases": [
+      "discriminative"
+     ]
+    },
+    {
+     "answer": "Neural operator",
+     "tier": "low",
+     "aliases": [
+      "Fourier neural operator",
+      "FNO"
+     ]
+    },
+    {
+     "answer": "Gaussian mixture model",
+     "tier": "low",
+     "aliases": [
+      "GMM",
+      "mixture model"
+     ]
+    },
+    {
+     "answer": "Isolation forest",
+     "tier": "low"
     }
    ]
   },
@@ -7914,7 +8540,8 @@
       "Clustal Omega server",
       "Clustal W",
       "Clustal Omega online",
-      "EBI Clustal"
+      "EBI Clustal",
+      "clustalo"
      ]
     },
     {
@@ -7957,7 +8584,8 @@
      "aliases": [
       "TCoffee",
       "Expresso",
-      "M-Coffee"
+      "M-Coffee",
+      "3DCoffee"
      ]
     },
     {
@@ -8042,7 +8670,8 @@
       "EMBOSS",
       "EMBOSS Water",
       "stretcher",
-      "EMBOSS matcher"
+      "EMBOSS matcher",
+      "water"
      ]
     },
     {
@@ -8149,7 +8778,9 @@
      "aliases": [
       "Lasergene",
       "DNASTAR",
-      "MegAlign Pro"
+      "MegAlign Pro",
+      "SeqMan",
+      "SeqMan Pro"
      ]
     },
     {
@@ -8235,7 +8866,9 @@
      "tier": "low",
      "aliases": [
       "CLC Main Workbench",
-      "CLC Sequence Viewer"
+      "CLC Sequence Viewer",
+      "CLC Workbench",
+      "CLC Genomics Workbench"
      ]
     },
     {
@@ -8416,10 +9049,39 @@
      ]
     },
     {
-     "answer": "Vector NTI",
+     "answer": "Fold seek",
      "tier": "low",
      "aliases": [
-      "VectorNTI"
+      "fold seek"
+     ]
+    },
+    {
+     "answer": "Serial Cloner",
+     "tier": "low"
+    },
+    {
+     "answer": "Mac Vector",
+     "tier": "low"
+    },
+    {
+     "answer": "SIM",
+     "tier": "low",
+     "aliases": [
+      "Expasy SIM"
+     ]
+    },
+    {
+     "answer": "Wfmash",
+     "tier": "low",
+     "aliases": [
+      "wfmash"
+     ]
+    },
+    {
+     "answer": "Edlib",
+     "tier": "low",
+     "aliases": [
+      "edlib"
      ]
     }
    ],
@@ -9591,6 +10253,149 @@
      "aliases": [
       "spade"
      ]
+    },
+    {
+     "answer": "DIAMOND",
+     "tier": "mid"
+    },
+    {
+     "answer": "Phaser",
+     "tier": "low"
+    },
+    {
+     "answer": "Buccaneer",
+     "tier": "low"
+    },
+    {
+     "answer": "Aimless",
+     "tier": "low"
+    },
+    {
+     "answer": "Pointless",
+     "tier": "low"
+    },
+    {
+     "answer": "Augustus",
+     "tier": "low"
+    },
+    {
+     "answer": "Maker",
+     "tier": "low",
+     "aliases": [
+      "MAKER2"
+     ]
+    },
+    {
+     "answer": "Exonerate",
+     "tier": "low"
+    },
+    {
+     "answer": "Bracken",
+     "tier": "low"
+    },
+    {
+     "answer": "Poky",
+     "tier": "low"
+    },
+    {
+     "answer": "Platon",
+     "tier": "low"
+    },
+    {
+     "answer": "Igor",
+     "tier": "low",
+     "aliases": [
+      "Igor Pro"
+     ]
+    },
+    {
+     "answer": "Sander",
+     "tier": "low"
+    },
+    {
+     "answer": "LEaP",
+     "tier": "low",
+     "aliases": [
+      "tleap"
+     ]
+    },
+    {
+     "answer": "Antechamber",
+     "tier": "low"
+    },
+    {
+     "answer": "EON",
+     "tier": "low"
+    },
+    {
+     "answer": "Szybki",
+     "tier": "low"
+    },
+    {
+     "answer": "Ruby",
+     "tier": "low"
+    },
+    {
+     "answer": "Pandas",
+     "tier": "low"
+    },
+    {
+     "answer": "Anaconda",
+     "tier": "low"
+    },
+    {
+     "answer": "Indigo",
+     "tier": "low"
+    },
+    {
+     "answer": "Emma",
+     "tier": "low",
+     "aliases": [
+      "PyEMMA"
+     ]
+    },
+    {
+     "answer": "Dorado",
+     "tier": "low"
+    },
+    {
+     "answer": "Bonito",
+     "tier": "low"
+    },
+    {
+     "answer": "Medaka",
+     "tier": "low"
+    },
+    {
+     "answer": "miRanda",
+     "tier": "low"
+    },
+    {
+     "answer": "Manta",
+     "tier": "low"
+    },
+    {
+     "answer": "Strelka",
+     "tier": "low",
+     "aliases": [
+      "Strelka2"
+     ]
+    },
+    {
+     "answer": "Lumpy",
+     "tier": "low"
+    },
+    {
+     "answer": "Arriba",
+     "tier": "low"
+    },
+    {
+     "answer": "Mash",
+     "tier": "low"
+    },
+    {
+     "answer": "Scipion",
+     "tier": "low"
     }
    ]
   },

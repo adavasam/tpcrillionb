@@ -20,7 +20,8 @@
       "Ca",
       "calcium ion",
       "calcium ions",
-      "calcium(II)"
+      "calcium(II)",
+      "calcuim"
      ]
     },
     {
@@ -50,7 +51,8 @@
      "tier": "high",
      "aliases": [
       "NO",
-      "nitrogen monoxide"
+      "nitrogen monoxide",
+      "gasotransmitter"
      ]
     },
     {
@@ -217,7 +219,9 @@
       "cyclic adenosine monophosphate",
       "3',5'-cyclic AMP",
       "cyclic adenosine 3',5'-monophosphate",
-      "adenosine 3',5'-cyclic monophosphate"
+      "adenosine 3',5'-cyclic monophosphate",
+      "cyclic nucleotide",
+      "cyclic nucleotides"
      ]
     },
     {
@@ -263,7 +267,8 @@
      "tier": "low",
      "aliases": [
       "guanosine tetraphosphate",
-      "alarmone"
+      "alarmone",
+      "magic spot"
      ]
     },
     {
@@ -271,6 +276,57 @@
      "tier": "low",
      "aliases": [
       "c-di-AMP"
+     ]
+    },
+    {
+     "answer": "pppGpp",
+     "tier": "low",
+     "aliases": [
+      "guanosine pentaphosphate"
+     ]
+    },
+    {
+     "answer": "Ap4A",
+     "tier": "low",
+     "aliases": [
+      "diadenosine tetraphosphate"
+     ]
+    },
+    {
+     "answer": "cCMP",
+     "tier": "low",
+     "aliases": [
+      "cyclic CMP"
+     ]
+    },
+    {
+     "answer": "cUMP",
+     "tier": "low",
+     "aliases": [
+      "cyclic UMP"
+     ]
+    },
+    {
+     "answer": "Cyclic oligoadenylate",
+     "tier": "low",
+     "aliases": [
+      "cOA",
+      "cyclic oligoadenylates"
+     ]
+    },
+    {
+     "answer": "ADP-ribose",
+     "tier": "low",
+     "aliases": [
+      "ADPR"
+     ]
+    },
+    {
+     "answer": "IP6",
+     "tier": "low",
+     "aliases": [
+      "inositol hexakisphosphate",
+      "InsP6"
      ]
     }
    ],
@@ -330,7 +386,8 @@
       "insulin-like growth factor",
       "somatomedin C",
       "insulin-like",
-      "mechano growth factor"
+      "mechano growth factor",
+      "somatomedin"
      ]
     },
     {
@@ -370,7 +427,9 @@
       "PDGF-B",
       "PDGF-BB",
       "platelet-derived growth factor",
-      "platelet derived"
+      "platelet derived",
+      "becaplermin",
+      "Regranex"
      ]
     },
     {
@@ -427,7 +486,8 @@
       "KGF",
       "keratinocyte growth factor",
       "fibroblast growth factor 7",
-      "keratinocyte"
+      "keratinocyte",
+      "palifermin"
      ]
     },
     {
@@ -911,6 +971,47 @@
     {
      "answer": "Pleiotrophin",
      "tier": "low"
+    },
+    {
+     "answer": "Nodal",
+     "tier": "low"
+    },
+    {
+     "answer": "Sonic hedgehog",
+     "tier": "low",
+     "aliases": [
+      "Shh",
+      "hedgehog"
+     ]
+    },
+    {
+     "answer": "R-spondin",
+     "tier": "low",
+     "aliases": [
+      "R-spondin 1",
+      "RSPO1"
+     ]
+    },
+    {
+     "answer": "Flt-3 ligand",
+     "tier": "low",
+     "aliases": [
+      "FLT3L"
+     ]
+    },
+    {
+     "answer": "Gas6",
+     "tier": "low",
+     "aliases": [
+      "growth arrest-specific 6"
+     ]
+    },
+    {
+     "answer": "Progranulin",
+     "tier": "low",
+     "aliases": [
+      "granulin"
+     ]
     }
    ],
    "reject": [
@@ -956,7 +1057,20 @@
       "c-Jun N-terminal kinase",
       "SAPK",
       "p38 MAPK",
-      "p38 pathway"
+      "p38 pathway",
+      "MAPK pathway",
+      "MAPK signalling",
+      "MAPK signaling pathway",
+      "MAP kinase signaling",
+      "MAP kinase signalling",
+      "MAP kinase signaling pathway",
+      "ERK signaling",
+      "ERK signalling",
+      "ERK signaling pathway",
+      "MAPK/ERK pathway",
+      "MAPK/ERK signaling",
+      "MAPK/ERK signalling",
+      "MAPK/ERK signaling pathway"
      ]
     },
     {
@@ -966,7 +1080,23 @@
       "PI3K",
       "AKT",
       "PI3K/AKT/mTOR",
-      "PKB"
+      "PKB",
+      "PI3K pathway",
+      "PI3K signaling",
+      "PI3K signalling",
+      "PI3K signaling pathway",
+      "PI3K-Akt pathway",
+      "PI3K-Akt signaling",
+      "PI3K-Akt signalling",
+      "PI3K-Akt signaling pathway",
+      "PI3K/AKT/mTOR pathway",
+      "PI3K/AKT/mTOR signaling",
+      "PI3K/AKT/mTOR signalling",
+      "PI3K/AKT/mTOR signaling pathway",
+      "AKT pathway",
+      "AKT signaling",
+      "AKT signalling",
+      "AKT signaling pathway"
      ]
     },
     {
@@ -976,12 +1106,22 @@
       "Wnt/beta-catenin",
       "beta-catenin",
       "canonical Wnt",
-      "wingless"
+      "wingless",
+      "Wnt pathway",
+      "Wnt signaling",
+      "Wnt signalling",
+      "Wnt signaling pathway"
      ]
     },
     {
      "answer": "Notch",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Notch pathway",
+      "Notch signaling",
+      "Notch signalling",
+      "Notch signaling pathway"
+     ]
     },
     {
      "answer": "Hedgehog",
@@ -989,7 +1129,16 @@
      "aliases": [
       "sonic hedgehog",
       "Shh",
-      "Hh"
+      "Hh",
+      "Smoothened",
+      "Hedgehog pathway",
+      "Hedgehog signaling",
+      "Hedgehog signalling",
+      "Hedgehog signaling pathway",
+      "Sonic hedgehog pathway",
+      "Sonic hedgehog signaling",
+      "Sonic hedgehog signalling",
+      "Sonic hedgehog signaling pathway"
      ]
     },
     {
@@ -998,7 +1147,11 @@
      "aliases": [
       "mTORC1",
       "TOR",
-      "mTORC2"
+      "mTORC2",
+      "mTOR pathway",
+      "mTOR signaling",
+      "mTOR signalling",
+      "mTOR signaling pathway"
      ]
     },
     {
@@ -1007,7 +1160,11 @@
      "aliases": [
       "JAK",
       "STAT",
-      "JAK/STAT3"
+      "JAK/STAT3",
+      "JAK/STAT pathway",
+      "JAK/STAT signaling",
+      "JAK/STAT signalling",
+      "JAK/STAT signaling pathway"
      ]
     },
     {
@@ -1015,7 +1172,15 @@
      "tier": "high",
      "aliases": [
       "NF-kB",
-      "IKK"
+      "IKK",
+      "NF-kB pathway",
+      "NF-kB signaling",
+      "NF-kB signalling",
+      "NF-kB signaling pathway",
+      "NF-kappa B pathway",
+      "NF-kappa B signaling",
+      "NF-kappa B signalling",
+      "NF-kappa B signaling pathway"
      ]
     },
     {
@@ -1027,7 +1192,19 @@
       "SMAD",
       "BMP",
       "TGF-beta/SMAD",
-      "bone morphogenetic protein"
+      "bone morphogenetic protein",
+      "TGF-beta pathway",
+      "TGF-beta signaling",
+      "TGF-beta signalling",
+      "TGF-beta signaling pathway",
+      "SMAD pathway",
+      "SMAD signaling",
+      "SMAD signalling",
+      "SMAD signaling pathway",
+      "BMP pathway",
+      "BMP signaling",
+      "BMP signalling",
+      "BMP signaling pathway"
      ]
     },
     {
@@ -1037,12 +1214,19 @@
       "insulin signaling",
       "insulin signalling",
       "insulin pathway",
-      "insulin receptor"
+      "insulin receptor",
+      "Insulin signaling pathway"
      ]
     },
     {
      "answer": "Ras",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Ras pathway",
+      "Ras signaling",
+      "Ras signalling",
+      "Ras signaling pathway"
+     ]
     },
     {
      "answer": "Hippo",
@@ -1050,7 +1234,11 @@
      "aliases": [
       "YAP",
       "YAP/TAZ",
-      "Hippo-YAP"
+      "Hippo-YAP",
+      "Hippo pathway",
+      "Hippo signaling",
+      "Hippo signalling",
+      "Hippo signaling pathway"
      ]
     },
     {
@@ -1059,14 +1247,26 @@
      "aliases": [
       "PKA",
       "cAMP-PKA",
-      "cyclic AMP"
+      "cyclic AMP",
+      "cAMP pathway",
+      "cAMP signaling",
+      "cAMP signalling",
+      "cAMP signaling pathway",
+      "PKA pathway",
+      "PKA signaling",
+      "PKA signalling",
+      "PKA signaling pathway"
      ]
     },
     {
      "answer": "p53",
      "tier": "mid",
      "aliases": [
-      "TP53"
+      "TP53",
+      "p53 pathway",
+      "p53 signaling",
+      "p53 signalling",
+      "p53 signaling pathway"
      ]
     },
     {
@@ -1076,14 +1276,26 @@
       "EGFR",
       "HER2",
       "EGF",
-      "ErbB/HER"
+      "ErbB/HER",
+      "ErbB pathway",
+      "ErbB signaling",
+      "ErbB signalling",
+      "ErbB signaling pathway",
+      "EGFR pathway",
+      "EGFR signaling",
+      "EGFR signalling",
+      "EGFR signaling pathway"
      ]
     },
     {
      "answer": "VEGF",
      "tier": "mid",
      "aliases": [
-      "VEGFR"
+      "VEGFR",
+      "VEGF pathway",
+      "VEGF signaling",
+      "VEGF signalling",
+      "VEGF signaling pathway"
      ]
     },
     {
@@ -1094,18 +1306,30 @@
       "calcium signalling",
       "calcium signaling",
       "calcium pathway",
-      "Ca2+ signaling"
+      "Ca2+ signaling",
+      "Calcium signaling pathway"
      ]
     },
     {
      "answer": "AMPK",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "LKB1",
+      "AMPK pathway",
+      "AMPK signaling",
+      "AMPK signalling",
+      "AMPK signaling pathway"
+     ]
     },
     {
      "answer": "T cell receptor",
      "tier": "mid",
      "aliases": [
-      "TCR"
+      "TCR",
+      "TCR pathway",
+      "TCR signaling",
+      "TCR signalling",
+      "TCR signaling pathway"
      ]
     },
     {
@@ -1114,7 +1338,20 @@
      "aliases": [
       "TLR",
       "Toll",
-      "toll-like receptors"
+      "toll-like receptors",
+      "MyD88",
+      "Toll-like receptor pathway",
+      "Toll-like receptor signaling",
+      "Toll-like receptor signalling",
+      "Toll-like receptor signaling pathway",
+      "Toll pathway",
+      "Toll signaling",
+      "Toll signalling",
+      "Toll signaling pathway",
+      "TLR pathway",
+      "TLR signaling",
+      "TLR signalling",
+      "TLR signaling pathway"
      ]
     },
     {
@@ -1123,14 +1360,22 @@
      "aliases": [
       "TNF-alpha",
       "TNFR",
-      "tumor necrosis factor"
+      "tumor necrosis factor",
+      "TNF pathway",
+      "TNF signaling",
+      "TNF signalling",
+      "TNF signaling pathway"
      ]
     },
     {
      "answer": "B cell receptor",
      "tier": "mid",
      "aliases": [
-      "BCR"
+      "BCR",
+      "BCR pathway",
+      "BCR signaling",
+      "BCR signalling",
+      "BCR signaling pathway"
      ]
     },
     {
@@ -1139,7 +1384,11 @@
      "aliases": [
       "HIF",
       "hypoxia",
-      "HIF-1alpha"
+      "HIF-1alpha",
+      "HIF-1 pathway",
+      "HIF-1 signaling",
+      "HIF-1 signalling",
+      "HIF-1 signaling pathway"
      ]
     },
     {
@@ -1162,7 +1411,13 @@
     },
     {
      "answer": "Integrin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Integrin pathway",
+      "Integrin signaling",
+      "Integrin signalling",
+      "Integrin signaling pathway"
+     ]
     },
     {
      "answer": "Chemokine",
@@ -1231,7 +1486,8 @@
      "tier": "low",
      "aliases": [
       "RIG-I",
-      "RLR"
+      "RLR",
+      "MAVS"
      ]
     },
     {
@@ -1386,7 +1642,9 @@
       "G protein-coupled receptor",
       "G protein signaling",
       "G-protein coupled receptor signaling",
-      "GPCR pathway"
+      "GPCR pathway",
+      "GPCR signalling",
+      "GPCR signaling pathway"
      ]
     },
     {
@@ -1395,7 +1653,10 @@
      "aliases": [
       "RTK",
       "RTK signaling",
-      "receptor tyrosine kinase"
+      "receptor tyrosine kinase",
+      "RTK pathway",
+      "RTK signalling",
+      "RTK signaling pathway"
      ]
     },
     {
@@ -1405,7 +1666,10 @@
       "apoptotic pathway",
       "caspase cascade",
       "cell death pathway",
-      "apoptosis signaling"
+      "apoptosis signaling",
+      "Apoptosis pathway",
+      "Apoptosis signalling",
+      "Apoptosis signaling pathway"
      ]
     },
     {
@@ -1413,14 +1677,26 @@
      "tier": "low",
      "aliases": [
       "STING",
-      "cGAS"
+      "cGAS",
+      "cGAS-STING pathway",
+      "cGAS-STING signaling",
+      "cGAS-STING signalling",
+      "cGAS-STING signaling pathway",
+      "STING pathway",
+      "STING signaling",
+      "STING signalling",
+      "STING signaling pathway"
      ]
     },
     {
      "answer": "NFAT",
      "tier": "low",
      "aliases": [
-      "calcineurin-NFAT"
+      "calcineurin-NFAT",
+      "NFAT pathway",
+      "NFAT signaling",
+      "NFAT signalling",
+      "NFAT signaling pathway"
      ]
     },
     {
@@ -1443,7 +1719,10 @@
      "tier": "low",
      "aliases": [
       "interferon signaling",
-      "type I interferon"
+      "type I interferon",
+      "Interferon pathway",
+      "Interferon signalling",
+      "Interferon signaling pathway"
      ]
     },
     {
@@ -1460,7 +1739,12 @@
      "aliases": [
       "Rho pathway",
       "RhoA",
-      "Rho GTPase signaling"
+      "Rho GTPase signaling",
+      "Rho/ROCK",
+      "ROCK",
+      "Rho signaling",
+      "Rho signalling",
+      "Rho signaling pathway"
      ]
     },
     {
@@ -1484,14 +1768,22 @@
      "tier": "low",
      "aliases": [
       "FGFR",
-      "fibroblast growth factor"
+      "fibroblast growth factor",
+      "FGF pathway",
+      "FGF signaling",
+      "FGF signalling",
+      "FGF signaling pathway"
      ]
     },
     {
      "answer": "PDGF",
      "tier": "low",
      "aliases": [
-      "PDGFR"
+      "PDGFR",
+      "PDGF pathway",
+      "PDGF signaling",
+      "PDGF signalling",
+      "PDGF signaling pathway"
      ]
     },
     {
@@ -1565,6 +1857,86 @@
      "aliases": [
       "plant hormone"
      ]
+    },
+    {
+     "answer": "Nrf2",
+     "tier": "low",
+     "aliases": [
+      "Keap1-Nrf2",
+      "Keap1"
+     ]
+    },
+    {
+     "answer": "Autophagy",
+     "tier": "low"
+    },
+    {
+     "answer": "Necroptosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Pyroptosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Ferroptosis",
+     "tier": "low"
+    },
+    {
+     "answer": "Retinoic acid",
+     "tier": "low",
+     "aliases": [
+      "retinoid signaling"
+     ]
+    },
+    {
+     "answer": "Nuclear receptor",
+     "tier": "low",
+     "aliases": [
+      "nuclear hormone receptor"
+     ]
+    },
+    {
+     "answer": "Interleukin signaling",
+     "tier": "low",
+     "aliases": [
+      "IL-6",
+      "interleukin",
+      "IL-2"
+     ]
+    },
+    {
+     "answer": "Heat shock response",
+     "tier": "low"
+    },
+    {
+     "answer": "Reelin",
+     "tier": "low"
+    },
+    {
+     "answer": "Imd",
+     "tier": "low",
+     "aliases": [
+      "immune deficiency pathway"
+     ]
+    },
+    {
+     "answer": "PD-1",
+     "tier": "low",
+     "aliases": [
+      "PD-1/PD-L1"
+     ]
+    },
+    {
+     "answer": "Mechanotransduction",
+     "tier": "low",
+     "aliases": [
+      "mechanosignaling"
+     ]
+    },
+    {
+     "answer": "SREBP",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1588,7 +1960,9 @@
       "phosphatase",
       "phosphatases",
       "removing phosphates",
-      "remove phosphate"
+      "remove phosphate",
+      "DUSP",
+      "PP2A"
      ]
     },
     {
@@ -1603,7 +1977,9 @@
       "receptor downregulation",
       "downregulation",
       "downregulate receptors",
-      "fewer receptors"
+      "fewer receptors",
+      "RTK endocytosis",
+      "clathrin"
      ]
     },
     {
@@ -1619,7 +1995,9 @@
       "receptor degradation",
       "lysosomal degradation",
       "lysosome",
-      "autophagy"
+      "autophagy",
+      "MVB sorting",
+      "ESCRT"
      ]
     },
     {
@@ -1642,7 +2020,8 @@
       "G protein inactivation",
       "GAP",
       "GTPase-activating protein",
-      "GAPs"
+      "GAPs",
+      "turning off G protein"
      ]
     },
     {
@@ -1661,7 +2040,10 @@
       "receptor desensitization",
       "adaptation",
       "tachyphylaxis",
-      "tolerance"
+      "tolerance",
+      "habituation",
+      "uncoupling",
+      "downmodulation"
      ]
     },
     {
@@ -1674,7 +2056,8 @@
       "cAMP degradation",
       "cGMP breakdown",
       "phosphodiesterases",
-      "second messenger degradation"
+      "second messenger degradation",
+      "breaking down cAMP"
      ]
     },
     {
@@ -1697,7 +2080,9 @@
       "degrade neurotransmitter",
       "ligand removal",
       "ligand clearance",
-      "ligand destruction"
+      "ligand destruction",
+      "enzymatic breakdown of ligand",
+      "removing the ligand"
      ]
     },
     {
@@ -1734,7 +2119,9 @@
       "calcium efflux",
       "sequester calcium",
       "PMCA",
-      "calcium buffering"
+      "calcium buffering",
+      "calcium pumping",
+      "pumping calcium out"
      ]
     },
     {
@@ -1743,7 +2130,8 @@
      "aliases": [
       "GRK",
       "inhibitory phosphorylation",
-      "phosphorylation"
+      "phosphorylation",
+      "GRK phosphorylation"
      ]
     },
     {
@@ -1761,7 +2149,10 @@
       "allosteric inhibition",
       "block the receptor",
       "kinase inhibitor",
-      "kinase inhibitors"
+      "kinase inhibitors",
+      "IkB",
+      "SMAD7",
+      "negative regulators"
      ]
     },
     {
@@ -1811,7 +2202,9 @@
       "sequester",
       "scaffold sequestration",
       "compartmentalization",
-      "nuclear export"
+      "nuclear export",
+      "buffering",
+      "chelation"
      ]
     },
     {
@@ -1887,7 +2280,8 @@
       "antagonist",
       "inverse agonist",
       "endogenous antagonist",
-      "competing ligand"
+      "competing ligand",
+      "competitive inhibitor"
      ]
     },
     {
@@ -1896,7 +2290,8 @@
      "aliases": [
       "cleavage",
       "protease",
-      "protease cleavage"
+      "protease cleavage",
+      "caspase cleavage"
      ]
     },
     {
@@ -1904,8 +2299,27 @@
      "tier": "low",
      "aliases": [
       "dilution",
-      "diffusion away"
+      "diffusion away",
+      "diffusion"
      ]
+    },
+    {
+     "answer": "Incoherent feed-forward loop",
+     "tier": "low",
+     "aliases": [
+      "incoherent feed-forward loop"
+     ]
+    },
+    {
+     "answer": "Inhibitory cross-talk",
+     "tier": "low",
+     "aliases": [
+      "inhibitory cross-talk"
+     ]
+    },
+    {
+     "answer": "auto-inhibition",
+     "tier": "low"
     }
    ]
   },
@@ -1943,7 +2357,10 @@
     },
     {
      "answer": "Growth",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "growth factor"
+     ]
     },
     {
      "answer": "Factor",
@@ -1954,7 +2371,8 @@
      "tier": "high",
      "aliases": [
       "mitogen-activated",
-      "mitogens"
+      "mitogens",
+      "mitogen activated protein kinase"
      ]
     },
     {
@@ -2049,7 +2467,8 @@
      "tier": "low",
      "aliases": [
       "phosphoinositides",
-      "phosphoinositol"
+      "phosphoinositol",
+      "phosphoinositide 3-kinase"
      ]
     },
     {
@@ -2084,7 +2503,8 @@
       "B",
       "cells",
       "cell",
-      "B cell"
+      "B cell",
+      "activated B cells"
      ]
     },
     {
@@ -2141,7 +2561,9 @@
       "heart rate goes up",
       "elevated heart rate",
       "heart racing",
-      "heartbeat faster"
+      "heartbeat faster",
+      "heartbeat",
+      "heart goes brrr"
      ]
     },
     {
@@ -2217,7 +2639,8 @@
       "hyperglycemia",
       "blood glucose",
       "raises blood sugar",
-      "glucose"
+      "glucose",
+      "releases glucose"
      ]
     },
     {
@@ -2246,7 +2669,10 @@
       "sharper senses",
       "better vision",
       "sharper vision",
-      "hypervigilance"
+      "hypervigilance",
+      "sharper focus",
+      "wakes you up",
+      "can't sleep"
      ]
     },
     {
@@ -2268,7 +2694,9 @@
       "blood vessel dilation",
       "muscle blood flow",
       "blood flow",
-      "increased blood flow"
+      "increased blood flow",
+      "blood to muscles",
+      "redirects blood flow"
      ]
     },
     {
@@ -2282,7 +2710,8 @@
       "digestion stops",
       "less gut motility",
       "loss of appetite",
-      "decreased appetite"
+      "decreased appetite",
+      "stops digestion"
      ]
     },
     {
@@ -2299,7 +2728,8 @@
       "run faster",
       "running faster",
       "speed",
-      "superhuman strength"
+      "superhuman strength",
+      "super strength"
      ]
     },
     {
@@ -2311,7 +2741,9 @@
       "tremors",
       "shakiness",
       "jitters",
-      "shaky hands"
+      "shaky hands",
+      "voice shakes",
+      "knees go weak"
      ]
     },
     {
@@ -2323,7 +2755,8 @@
       "analgesia",
       "numbs pain",
       "pain tolerance",
-      "decreased pain"
+      "decreased pain",
+      "pain suppression"
      ]
     },
     {
@@ -2360,7 +2793,8 @@
       "stronger heartbeat",
       "heart pounding",
       "heart pounds",
-      "heart palpitations"
+      "heart palpitations",
+      "increases cardiac output"
      ]
     },
     {
@@ -2370,7 +2804,8 @@
       "lipolysis",
       "breaks down fat",
       "fatty acid release",
-      "fat burning"
+      "fat burning",
+      "burns fat"
      ]
     },
     {
@@ -2381,7 +2816,8 @@
       "hair stands on end",
       "hair standing up",
       "goose bumps",
-      "goose pimples"
+      "goose pimples",
+      "hair stands up"
      ]
     },
     {
@@ -2410,7 +2846,8 @@
       "urinary retention",
       "bladder relaxation",
       "bladder",
-      "less urination"
+      "less urination",
+      "relaxes bladder"
      ]
     },
     {
@@ -2560,7 +2997,8 @@
      "aliases": [
       "butterflies",
       "stomach butterflies",
-      "nervous stomach"
+      "nervous stomach",
+      "stomach drops"
      ]
     },
     {
@@ -2572,7 +3010,8 @@
       "euphoria",
       "a high",
       "exhilaration",
-      "feeling alive"
+      "feeling alive",
+      "get hyped"
      ]
     },
     {
@@ -2612,6 +3051,13 @@
       "exhaustion",
       "tiredness",
       "adrenaline crash"
+     ]
+    },
+    {
+     "answer": "Auditory exclusion",
+     "tier": "low",
+     "aliases": [
+      "tunnel hearing"
      ]
     }
    ],
@@ -4555,6 +5001,14 @@
      "aliases": [
       "IMP"
      ]
+    },
+    {
+     "answer": "Rap1",
+     "tier": "low",
+     "aliases": [
+      "RAP1A",
+      "RAP1B"
+     ]
     }
    ],
    "reject": [
@@ -4752,7 +5206,8 @@
      "answer": "Serrate",
      "tier": "mid",
      "aliases": [
-      "Ser"
+      "Ser",
+      "Jagged"
      ]
     },
     {
@@ -5506,6 +5961,55 @@
      "aliases": [
       "Dock"
      ]
+    },
+    {
+     "answer": "Torpedo",
+     "tier": "low"
+    },
+    {
+     "answer": "Spred",
+     "tier": "low",
+     "aliases": [
+      "SPRED1"
+     ]
+    },
+    {
+     "answer": "Dsor1",
+     "tier": "low",
+     "aliases": [
+      "downstream of raf1",
+      "downstream of raf"
+     ]
+    },
+    {
+     "answer": "Gigas",
+     "tier": "low"
+    },
+    {
+     "answer": "Hid",
+     "tier": "low",
+     "aliases": [
+      "head involution defective"
+     ]
+    },
+    {
+     "answer": "Grim",
+     "tier": "low"
+    },
+    {
+     "answer": "Shaker",
+     "tier": "low",
+     "aliases": [
+      "Shaker channel"
+     ]
+    },
+    {
+     "answer": "Kekkon",
+     "tier": "low",
+     "aliases": [
+      "Kek",
+      "Kek1"
+     ]
     }
    ],
    "reject": [
@@ -5835,7 +6339,8 @@
      "answer": "p54",
      "tier": "low",
      "aliases": [
-      "p54 JNK"
+      "p54 JNK",
+      "p54nrb"
      ]
     },
     {
@@ -6020,7 +6525,10 @@
     },
     {
      "answer": "p31",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "p31 comet"
+     ]
     },
     {
      "answer": "p37",
@@ -6352,6 +6860,21 @@
      "tier": "low",
      "aliases": [
       "NUPR1"
+     ]
+    },
+    {
+     "answer": "p1",
+     "tier": "low",
+     "aliases": [
+      "P1 adhesin"
+     ]
+    },
+    {
+     "answer": "p2",
+     "tier": "low",
+     "aliases": [
+      "myelin P2",
+      "P2 protein"
      ]
     }
    ],
@@ -8094,7 +8617,8 @@
      "tier": "well",
      "aliases": [
       "ethene",
-      "C2H4"
+      "C2H4",
+      "ET"
      ]
     },
     {
@@ -8108,7 +8632,8 @@
       "gibberellin A1",
       "giberellin",
       "giberelin",
-      "giberellins"
+      "giberellins",
+      "gibberlin"
      ]
     },
     {
@@ -8116,7 +8641,8 @@
      "tier": "high",
      "aliases": [
       "cytokinins",
-      "kinins"
+      "kinins",
+      "CK"
      ]
     },
     {
@@ -8124,7 +8650,10 @@
      "tier": "high",
      "aliases": [
       "ABA",
-      "abscisate"
+      "abscisate",
+      "dormin",
+      "abscisin",
+      "absisic acid"
      ]
     },
     {
@@ -8158,7 +8687,8 @@
      "aliases": [
       "brassinosteroids",
       "BR",
-      "BRs"
+      "BRs",
+      "brassins"
      ]
     },
     {
@@ -8276,7 +8806,9 @@
       "CLE peptide",
       "peptide",
       "peptide hormones",
-      "CLE peptides"
+      "CLE peptides",
+      "PEP",
+      "plant elicitor peptide"
      ]
     },
     {
@@ -8331,6 +8863,20 @@
      "aliases": [
       "karrikins",
       "smoke-derived butenolide"
+     ]
+    },
+    {
+     "answer": "Serotonin",
+     "tier": "low",
+     "aliases": [
+      "phytoserotonin"
+     ]
+    },
+    {
+     "answer": "N-hydroxypipecolic acid",
+     "tier": "low",
+     "aliases": [
+      "NHP"
      ]
     }
    ],
@@ -9111,7 +9657,8 @@
       "p50",
       "RelB",
       "c-Rel",
-      "p52"
+      "p52",
+      "Relish"
      ]
     },
     {
@@ -9128,7 +9675,8 @@
      "tier": "high",
      "aliases": [
       "CTNNB1",
-      "catenin"
+      "catenin",
+      "armadillo"
      ]
     },
     {
@@ -9159,7 +9707,8 @@
      "aliases": [
       "YAP1",
       "YAP/TAZ",
-      "yes-associated protein"
+      "yes-associated protein",
+      "Yorkie"
      ]
     },
     {
@@ -9275,7 +9824,9 @@
      "aliases": [
       "GLI1",
       "GLI2",
-      "GLI3"
+      "GLI3",
+      "Cubitus interruptus",
+      "Ci"
      ]
     },
     {
@@ -9462,7 +10013,10 @@
     },
     {
      "answer": "Crz1",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "CrzA"
+     ]
     },
     {
      "answer": "Estrogen receptor",
@@ -9489,6 +10043,13 @@
      "tier": "low",
      "aliases": [
       "TP53"
+     ]
+    },
+    {
+     "answer": "PXR",
+     "tier": "low",
+     "aliases": [
+      "pregnane X receptor"
      ]
     }
    ],

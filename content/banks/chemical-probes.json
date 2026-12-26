@@ -24,7 +24,17 @@
       "C",
       "Cysteine residue",
       "catalytic cysteine",
-      "cysteine thiol"
+      "cysteine thiol",
+      "G12C cysteine",
+      "G12C",
+      "Cys12",
+      "Cys797",
+      "C797",
+      "Cys481",
+      "C481",
+      "K-Ras G12C cysteine",
+      "cystein",
+      "cystiene"
      ]
     },
     {
@@ -32,7 +42,12 @@
      "tier": "well",
      "aliases": [
       "Ser",
-      "S"
+      "S",
+      "Catalytic serine",
+      "active site serine",
+      "Ser530",
+      "G12S serine",
+      "G12S"
      ]
     },
     {
@@ -40,7 +55,8 @@
      "tier": "high",
      "aliases": [
       "Lys",
-      "K"
+      "K",
+      "lysin"
      ]
     },
     {
@@ -48,7 +64,10 @@
      "tier": "mid",
      "aliases": [
       "Thr",
-      "T"
+      "T",
+      "Catalytic threonine",
+      "active site threonine",
+      "N-terminal threonine"
      ]
     },
     {
@@ -56,7 +75,8 @@
      "tier": "mid",
      "aliases": [
       "Tyr",
-      "Y"
+      "Y",
+      "tyrosene"
      ]
     },
     {
@@ -73,7 +93,9 @@
      "aliases": [
       "Aspartic acid",
       "Asp",
-      "D"
+      "D",
+      "G12D aspartate",
+      "Asp12"
      ]
     },
     {
@@ -125,6 +147,15 @@
       "Pro",
       "P",
       "N-terminal proline"
+     ]
+    },
+    {
+     "answer": "Valine",
+     "tier": "low",
+     "aliases": [
+      "Val",
+      "V",
+      "N-terminal valine"
      ]
     }
    ],
@@ -271,7 +302,10 @@
      "aliases": [
       "NSCLC",
       "non-small cell lung cancer",
-      "non-small-cell lung carcinoma"
+      "non-small-cell lung carcinoma",
+      "KRAS lung cancer",
+      "KRAS G12C lung cancer",
+      "EGFR lung cancer"
      ]
     },
     {
@@ -347,7 +381,10 @@
       "acute myeloid leukemia",
       "blood cancer",
       "acute promyelocytic leukemia",
-      "APL"
+      "APL",
+      "CML",
+      "chronic myeloid leukemia",
+      "chronic myelogenous leukemia"
      ]
     },
     {
@@ -574,7 +611,8 @@
      "aliases": [
       "African trypanosomiasis",
       "human African trypanosomiasis",
-      "trypanosomiasis"
+      "trypanosomiasis",
+      "African sleeping sickness"
      ]
     },
     {
@@ -784,6 +822,16 @@
     {
      "answer": "Melanoma",
      "tier": "low"
+    },
+    {
+     "answer": "Fungal nail infection",
+     "tier": "low",
+     "aliases": [
+      "onychomycosis",
+      "fungal infection",
+      "toenail fungus",
+      "nail fungus"
+     ]
     }
    ],
    "reject": [
@@ -817,7 +865,10 @@
       "good selectivity",
       "clean off-target profile",
       "clean profile",
-      "selective over related proteins"
+      "selective over related proteins",
+      "30-fold selectivity",
+      "low promiscuity",
+      "high selectivity score"
      ]
     },
     {
@@ -846,7 +897,13 @@
       "low nanomolar",
       "sub-micromolar potency",
       "nM potency",
-      "low IC50 value"
+      "low IC50 value",
+      "IC50 under 100 nM",
+      "used at low concentration",
+      "sub micromolar cell activity",
+      "kinact/KI",
+      "high kinact/KI",
+      "ligand efficiency"
      ]
     },
     {
@@ -865,7 +922,8 @@
       "bioavailability in cells",
       "gets into the cell",
       "enters cells",
-      "cell uptake"
+      "cell uptake",
+      "permeable"
      ]
     },
     {
@@ -898,7 +956,11 @@
       "proof of target engagement",
       "cellular thermal shift assay",
       "on-target activity",
-      "on-target"
+      "on-target",
+      "CETSA shift",
+      "thermal shift",
+      "biomarker",
+      "target engagement biomarker"
      ]
     },
     {
@@ -911,7 +973,9 @@
       "two probes",
       "different chemotype",
       "structurally unrelated probe",
-      "a second chemotype"
+      "a second chemotype",
+      "two chemotypes",
+      "two distinct chemotypes"
      ]
     },
     {
@@ -925,7 +989,8 @@
       "low cytotoxicity",
       "not cytotoxic",
       "safety",
-      "biocompatibility"
+      "biocompatibility",
+      "tox free"
      ]
     },
     {
@@ -982,7 +1047,8 @@
       "no nuisance behavior",
       "low reactivity",
       "not PAINS",
-      "not a PAINS compound"
+      "not a PAINS compound",
+      "not reactive"
      ]
     },
     {
@@ -1000,7 +1066,8 @@
       "counterscreen",
       "counter-screen",
       "counterscreening",
-      "kinome profiling"
+      "kinome profiling",
+      "clean kinome scan"
      ]
     },
     {
@@ -1028,7 +1095,9 @@
       "rescue experiment",
       "drug-resistant allele",
       "binding-site mutant",
-      "rescue with resistant mutant"
+      "rescue with resistant mutant",
+      "rescue",
+      "drug resistant mutant"
      ]
     },
     {
@@ -1046,7 +1115,11 @@
       "phenocopies knockdown",
       "knockout cells",
       "CRISPR",
-      "knockout control"
+      "knockout control",
+      "phenotype matches knockout",
+      "matches genetic knockdown",
+      "CRISPR validation",
+      "matches knockout"
      ]
     },
     {
@@ -1079,7 +1152,9 @@
       "known binding site",
       "cryo-EM structure",
       "structural data",
-      "known structure"
+      "known structure",
+      "known binding mode",
+      "structure known"
      ]
     },
     {
@@ -1166,6 +1241,17 @@
       "well characterized",
       "well-characterized",
       "literature validation"
+     ]
+    },
+    {
+     "answer": "Expert endorsement",
+     "tier": "low",
+     "aliases": [
+      "SGC approved",
+      "Chemical Probes Portal",
+      "four stars",
+      "high Chemical Probes Portal rating",
+      "recommended on the Chemical Probes Portal"
      ]
     }
    ]
@@ -1695,7 +1781,8 @@
       "A-232",
       "A-230",
       "Novichok agents",
-      "novichuk"
+      "novichuk",
+      "Novichok A-234"
      ]
     },
     {
@@ -1767,7 +1854,8 @@
      "tier": "mid",
      "aliases": [
       "Mestinon",
-      "pyridostigmine bromide"
+      "pyridostigmine bromide",
+      "Regonol"
      ]
     },
     {
@@ -1840,7 +1928,8 @@
      "tier": "low",
      "aliases": [
       "Russian VX",
-      "R-33"
+      "R-33",
+      "Agent VR"
      ]
     },
     {
@@ -2113,7 +2202,10 @@
      "tier": "well",
      "aliases": [
       "Aricept",
-      "Aricept ODT"
+      "Aricept ODT",
+      "Adlarity",
+      "Namzaric",
+      "donepezil patch"
      ]
     },
     {
@@ -2133,7 +2225,9 @@
      "aliases": [
       "Razadyne",
       "Reminyl",
-      "galanthamine"
+      "galanthamine",
+      "Zunveyl",
+      "benzgalantamine"
      ]
     },
     {
@@ -2190,6 +2284,27 @@
     },
     {
      "answer": "Demecarium",
+     "tier": "low"
+    },
+    {
+     "answer": "Anatoxin a(s)",
+     "tier": "low",
+     "aliases": [
+      "anatoxin a(s)",
+      "guanitoxin"
+     ]
+    },
+    {
+     "answer": "Fasciculin",
+     "tier": "low",
+     "aliases": [
+      "fasciculins",
+      "fasciculin 2",
+      "green mamba toxin"
+     ]
+    },
+    {
+     "answer": "Onchidal",
      "tier": "low"
     }
    ],
@@ -2249,7 +2364,8 @@
      "aliases": [
       "free cysteine",
       "Cys",
-      "L-cysteine"
+      "L-cysteine",
+      "cysteine in media"
      ]
     },
     {
@@ -2307,7 +2423,12 @@
       "cellular proteins",
       "sulfhydryl",
       "sulfhydryls",
-      "proteome"
+      "proteome",
+      "KEAP1",
+      "GAPDH",
+      "zinc fingers",
+      "tubulin",
+      "Cys-containing peptides"
      ]
     },
     {
@@ -2381,7 +2502,8 @@
      "tier": "low",
      "aliases": [
       "hydroxide",
-      "H2O"
+      "H2O",
+      "hydrolysis"
      ]
     },
     {
@@ -2493,7 +2615,11 @@
       "reductant",
       "reductants",
       "reducing reagent",
-      "thiol reducing agent"
+      "thiol reducing agent",
+      "THPP",
+      "tris(hydroxypropyl)phosphine",
+      "dithionite",
+      "sodium dithionite"
      ]
     },
     {
@@ -2514,7 +2640,8 @@
       "nucleophile",
       "other nucleophiles",
       "amines",
-      "nucleophilic reagent"
+      "nucleophilic reagent",
+      "imidazole"
      ]
     },
     {
@@ -2530,6 +2657,22 @@
      "tier": "low",
      "aliases": [
       "histidines"
+     ]
+    },
+    {
+     "answer": "Ergothioneine",
+     "tier": "low"
+    },
+    {
+     "answer": "Metabolic enzymes",
+     "tier": "low",
+     "aliases": [
+      "metabolism",
+      "CYP450",
+      "cytochrome P450",
+      "P450s",
+      "esterases",
+      "amidases"
      ]
     }
    ],
@@ -2559,7 +2702,9 @@
       "GSK",
       "GSK-J4",
       "Glaxo",
-      "GR"
+      "GR",
+      "GW",
+      "Glaxo Wellcome"
      ]
     },
     {
@@ -2864,7 +3009,8 @@
      "aliases": [
       "SKF",
       "SK&F",
-      "Smith Kline and French"
+      "Smith Kline and French",
+      "Smith Kline"
      ]
     },
     {
@@ -2929,7 +3075,8 @@
      "aliases": [
       "KW",
       "Kyowa Kirin",
-      "Kyowa Hakko Kirin"
+      "Kyowa Hakko Kirin",
+      "Kyowa"
      ]
     },
     {
@@ -3428,7 +3575,77 @@
      "answer": "C4 Therapeutics",
      "tier": "low",
      "aliases": [
-      "CFT"
+      "CFT",
+      "C4"
+     ]
+    },
+    {
+     "answer": "Warner Lambert",
+     "tier": "low",
+     "aliases": [
+      "CI"
+     ]
+    },
+    {
+     "answer": "Astex",
+     "tier": "low",
+     "aliases": [
+      "AT",
+      "Astex Therapeutics",
+      "Astex Pharmaceuticals"
+     ]
+    },
+    {
+     "answer": "Rhone Poulenc",
+     "tier": "low",
+     "aliases": [
+      "RP",
+      "Rhone-Poulenc Rorer"
+     ]
+    },
+    {
+     "answer": "Marion Merrell Dow",
+     "tier": "low",
+     "aliases": [
+      "MDL",
+      "Merrell Dow"
+     ]
+    },
+    {
+     "answer": "Icagen",
+     "tier": "low",
+     "aliases": [
+      "ICA"
+     ]
+    },
+    {
+     "answer": "OncoEthix",
+     "tier": "low",
+     "aliases": [
+      "OTX"
+     ]
+    },
+    {
+     "answer": "Laboratory for Drug Discovery in Neurodegeneration",
+     "tier": "low",
+     "aliases": [
+      "LDN"
+     ]
+    },
+    {
+     "answer": "Allergan",
+     "tier": "low",
+     "aliases": [
+      "AGN"
+     ]
+    },
+    {
+     "answer": "Japan Tobacco",
+     "tier": "low",
+     "aliases": [
+      "JT",
+      "JTE",
+      "JTK"
      ]
     }
    ]
@@ -3479,7 +3696,14 @@
       "fluorescent probe",
       "fluorescent handle",
       "fluor",
-      "fluorescent"
+      "fluorescent",
+      "Janelia Fluor",
+      "JF549",
+      "JF646",
+      "Janelia Fluor dye",
+      "reporter",
+      "reporter group",
+      "reporter tag"
      ]
     },
     {
@@ -3514,7 +3738,9 @@
       "14C",
       "radioisotope",
       "radioactive label",
-      "radioactivity"
+      "radioactivity",
+      "iodine",
+      "radioiodine"
      ]
     },
     {
@@ -3663,7 +3889,8 @@
       "TMT",
       "isotope-coded affinity tag",
       "ICAT",
-      "13C"
+      "13C",
+      "isotope label"
      ]
     },
     {
@@ -3886,7 +4113,8 @@
       "covalent warhead",
       "electrophile",
       "electrophilic warhead",
-      "reactive warhead"
+      "reactive warhead",
+      "sulfonyl fluoride"
      ]
     },
     {
@@ -3918,6 +4146,63 @@
     {
      "answer": "DIBO",
      "tier": "low"
+    },
+    {
+     "answer": "CLIP-tag substrate",
+     "tier": "low",
+     "aliases": [
+      "CLIP-tag",
+      "benzylcytosine"
+     ]
+    },
+    {
+     "answer": "E3 ligase ligand",
+     "tier": "low",
+     "aliases": [
+      "degron",
+      "PROTAC",
+      "E3 recruiter",
+      "thalidomide",
+      "lenalidomide",
+      "pomalidomide",
+      "VHL ligand",
+      "degradation tag"
+     ]
+    },
+    {
+     "answer": "dTAG ligand",
+     "tier": "low",
+     "aliases": [
+      "dTAG",
+      "FKBP12F36V",
+      "FKBP12F36V ligand",
+      "AP1867"
+     ]
+    },
+    {
+     "answer": "TMP-tag ligand",
+     "tier": "low",
+     "aliases": [
+      "TMP",
+      "TMP-tag",
+      "trimethoprim"
+     ]
+    },
+    {
+     "answer": "Alkene handle",
+     "tier": "low",
+     "aliases": [
+      "alkene"
+     ]
+    },
+    {
+     "answer": "Staudinger phosphine",
+     "tier": "low",
+     "aliases": [
+      "phosphine",
+      "triarylphosphine",
+      "Staudinger ligation"
+     ]
     }
    ],
    "reject": [
@@ -5003,7 +5288,8 @@
      "answer": "Acrylamide",
      "tier": "well",
      "aliases": [
-      "acrylamides"
+      "acrylamides",
+      "acrylimide"
      ]
     },
     {
@@ -5012,7 +5298,9 @@
      "aliases": [
       "NEM",
       "N-ethylmaleimide",
-      "maleimides"
+      "maleimides",
+      "malemide",
+      "maleimid"
      ]
     },
     {
@@ -5099,7 +5387,9 @@
       "2-pyridyl disulfide",
       "activated disulfide",
       "dithiopyridine",
-      "thiol-disulfide exchange"
+      "thiol-disulfide exchange",
+      "disulfiram",
+      "Antabuse"
      ]
     },
     {
@@ -5168,7 +5458,9 @@
       "TLCK",
       "haloketone",
       "alpha-haloketone",
-      "alpha-haloketones"
+      "alpha-haloketones",
+      "alpha-chloroketone",
+      "chloroketone"
      ]
     },
     {
@@ -5213,7 +5505,9 @@
       "2-chloropyridine",
       "nitroaryl halide",
       "halopyridine",
-      "fluoroarene"
+      "fluoroarene",
+      "chloro-s-triazine",
+      "chlorotriazine"
      ]
     },
     {
@@ -5244,7 +5538,9 @@
       "methyl methanethiosulfonate",
       "MTSET",
       "MTSL",
-      "thiosulfonate"
+      "thiosulfonate",
+      "MTS reagent",
+      "MTS reagents"
      ]
     },
     {
@@ -5371,7 +5667,8 @@
       "2-sulfonylpyridine",
       "sulfonylpyridine",
       "heteroaryl sulfone",
-      "heteroaromatic sulfone"
+      "heteroaromatic sulfone",
+      "methylsulfonylpyrimidine"
      ]
     },
     {
@@ -5396,7 +5693,8 @@
      "tier": "low",
      "aliases": [
       "selenazole",
-      "benzisoselenazolone"
+      "benzisoselenazolone",
+      "isoselenazole"
      ]
     },
     {
@@ -5627,6 +5925,22 @@
       "vinyl group",
       "vinyl"
      ]
+    },
+    {
+     "answer": "Nitroso compound",
+     "tier": "low",
+     "aliases": [
+      "nitroso",
+      "nitrosobenzene",
+      "nitrosoarene"
+     ]
+    },
+    {
+     "answer": "Thiirane",
+     "tier": "low",
+     "aliases": [
+      "episulfide"
+     ]
     }
    ],
    "reject": [
@@ -5669,7 +5983,9 @@
       "drug affinity chromatography",
       "affinity enrichment",
       "affinity beads",
-      "immobilized compound"
+      "immobilized compound",
+      "immunoprecipitation",
+      "co-immunoprecipitation"
      ]
     },
     {
@@ -5678,7 +5994,11 @@
      "aliases": [
       "cellular thermal shift assay",
       "thermal shift",
-      "thermal shift assay"
+      "thermal shift assay",
+      "DSF",
+      "TSA",
+      "nanoDSF",
+      "differential scanning fluorimetry"
      ]
     },
     {
@@ -5706,7 +6026,9 @@
       "chemogenomic screen",
       "genome-wide CRISPR screen",
       "CRISPR knockout screen",
-      "chemical genetic screen"
+      "chemical genetic screen",
+      "CRISPRi",
+      "CRISPRa"
      ]
     },
     {
@@ -5736,7 +6058,8 @@
       "proteome-wide CETSA",
       "2D-TPP",
       "MS-CETSA",
-      "CETSA-MS"
+      "CETSA-MS",
+      "stability proteomics"
      ]
     },
     {
@@ -5763,7 +6086,9 @@
       "quantitative proteomics",
       "LC-MS/MS",
       "MS",
-      "chemoproteomic mass spec"
+      "chemoproteomic mass spec",
+      "native MS",
+      "native mass spectrometry"
      ]
     },
     {
@@ -5847,7 +6172,12 @@
       "computational modeling",
       "modeling",
       "Glide",
-      "AutoDock"
+      "AutoDock",
+      "AlphaFold 3",
+      "SEA",
+      "similarity ensemble approach",
+      "Boltz",
+      "Boltz-2"
      ]
     },
     {
@@ -5979,7 +6309,8 @@
       "NCI60",
       "cell line panel",
       "cell line profiling",
-      "DepMap"
+      "DepMap",
+      "cancer dependency map"
      ]
     },
     {
@@ -5991,7 +6322,9 @@
       "tritiated compound",
       "radioligand",
       "radioligand assay",
-      "radioactive labeling"
+      "radioactive labeling",
+      "competition binding",
+      "competition binding assay"
      ]
     },
     {
@@ -6088,7 +6421,8 @@
       "co-crystal structure",
       "cocrystal",
       "co-crystallography",
-      "structural biology"
+      "structural biology",
+      "cocrystallization"
      ]
     },
     {
@@ -6153,7 +6487,9 @@
       "HSQC",
       "ligand-observed NMR",
       "chemical shift perturbation",
-      "NMR screening"
+      "NMR screening",
+      "STD NMR",
+      "saturation transfer difference"
      ]
     },
     {
@@ -6195,7 +6531,39 @@
       "CRISPR knockout",
       "gene knockout",
       "KO cells",
-      "knock-out"
+      "knock-out",
+      "genetic knockdown"
+     ]
+    },
+    {
+     "answer": "bio-layer interferometry",
+     "tier": "low",
+     "aliases": [
+      "BLI",
+      "Octet"
+     ]
+    },
+    {
+     "answer": "Microscale thermophoresis",
+     "tier": "low",
+     "aliases": [
+      "MST"
+     ]
+    },
+    {
+     "answer": "FRET",
+     "tier": "low",
+     "aliases": [
+      "TR-FRET"
+     ]
+    },
+    {
+     "answer": "Degradation proteomics",
+     "tier": "low",
+     "aliases": [
+      "PROTAC proteomics",
+      "target ID by degradation",
+      "degrader proteomics"
      ]
     }
    ]
@@ -7000,7 +7368,8 @@
       "aggregators",
       "compound aggregation",
       "aggregate formation",
-      "aggregates in the assay"
+      "aggregates in the assay",
+      "colloidal aggregates"
      ]
     },
     {
@@ -7038,7 +7407,8 @@
       "nonspecific covalent binding",
       "protein reactivity",
       "being reactive",
-      "cysteine reactivity"
+      "cysteine reactivity",
+      "reactive compounds"
      ]
     },
     {
@@ -7056,7 +7426,9 @@
       "killing cells",
       "cell lysis",
       "cell stress",
-      "killing cells nonspecifically"
+      "killing cells nonspecifically",
+      "proliferation effect",
+      "antiproliferative effect"
      ]
     },
     {
@@ -7123,7 +7495,9 @@
       "interferes with coupled enzyme",
       "luciferase interference",
       "reporter gene interference",
-      "inhibits the reporter enzyme"
+      "inhibits the reporter enzyme",
+      "stabilizing luciferase",
+      "firefly luciferase stabilization"
      ]
     },
     {
@@ -7136,7 +7510,8 @@
       "destabilizes protein",
       "denaturation",
       "denatures protein",
-      "denaturing the target"
+      "denaturing the target",
+      "protein precipitation"
      ]
     },
     {
@@ -7166,7 +7541,11 @@
       "zinc contamination",
       "impure sample",
       "trace metals",
-      "contaminant"
+      "contaminant",
+      "TFA",
+      "salt form",
+      "TFA salt",
+      "counterion"
      ]
     },
     {
@@ -7185,7 +7564,9 @@
       "off-target effect",
       "off target",
       "off targets",
-      "lack of selectivity"
+      "lack of selectivity",
+      "polypharmacology",
+      "tubulin binding"
      ]
     },
     {
@@ -7219,7 +7600,8 @@
       "decomposition",
       "compound instability",
       "compound degradation",
-      "unstable in solution"
+      "unstable in solution",
+      "DMSO stock degradation"
      ]
     },
     {
@@ -7325,7 +7707,8 @@
       "edge effect",
       "plate effects",
       "human error",
-      "dispensing error"
+      "dispensing error",
+      "evaporation"
      ]
     },
     {
@@ -7345,7 +7728,8 @@
       "lysosomotropism",
       "cationic amphiphilic drug",
       "lysosomal accumulation",
-      "cationic amphiphilic"
+      "cationic amphiphilic",
+      "cationic amphiphile"
      ]
     },
     {
@@ -7358,7 +7742,21 @@
       "pan assay interference",
       "PAINS compound",
       "PAINS compounds",
-      "promiscuous compound"
+      "promiscuous compound",
+      "frequent hitter",
+      "frequent hitters",
+      "rhodanine",
+      "rhodanines",
+      "curcumin",
+      "quercetin",
+      "toxoflavin",
+      "catechol",
+      "catechols",
+      "quinone",
+      "quinones",
+      "resveratrol",
+      "EGCG",
+      "assay interference"
      ]
     },
     {
@@ -7390,6 +7788,33 @@
       "wrong molecule",
       "mislabeled tube",
       "mix-up"
+     ]
+    },
+    {
+     "answer": "Binding the assay tag",
+     "tier": "low",
+     "aliases": [
+      "binding the tag",
+      "biotin mimic",
+      "biotin mimetic"
+     ]
+    },
+    {
+     "answer": "Mitochondrial disruption",
+     "tier": "low",
+     "aliases": [
+      "mitochondrial uncoupling",
+      "mitochondrial toxicity",
+      "uncoupler"
+     ]
+    },
+    {
+     "answer": "Sticking to plastic",
+     "tier": "low",
+     "aliases": [
+      "adsorption",
+      "sticks to plastic",
+      "adsorbs to plate"
      ]
     }
    ]

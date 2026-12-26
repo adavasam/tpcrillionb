@@ -32,7 +32,9 @@
       "procaine benzylpenicillin",
       "penicilin",
       "penecillin",
-      "pen"
+      "pen",
+      "bicillin L-A",
+      "pfizerpen"
      ]
     },
     {
@@ -45,7 +47,13 @@
       "amoxicilin",
       "amoxicillan",
       "Augmentin",
-      "amoxicillin clavulanate"
+      "amoxicillin clavulanate",
+      "amoxacillin",
+      "amoxycilin",
+      "amoxcillin",
+      "amoxillin",
+      "co-amoxiclav",
+      "amox-clav"
      ]
     },
     {
@@ -55,7 +63,8 @@
       "amp",
       "ampicilin",
       "ampicillan",
-      "Unasyn"
+      "Unasyn",
+      "ampicillin sulbactam"
      ]
     },
     {
@@ -73,12 +82,16 @@
       "Zosyn",
       "pip-tazo",
       "piperacillin tazobactam",
-      "Tazocin"
+      "Tazocin",
+      "piptaz"
      ]
     },
     {
      "answer": "Oxacillin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "oxacilin"
+     ]
     },
     {
      "answer": "Carbenicillin",
@@ -101,11 +114,17 @@
     },
     {
      "answer": "Nafcillin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "unipen"
+     ]
     },
     {
      "answer": "Dicloxacillin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "dynapen"
+     ]
     },
     {
      "answer": "Cloxacillin",
@@ -1842,7 +1861,8 @@
       "sore throat",
       "pharyngitis",
       "strep infection",
-      "streptococcus"
+      "streptococcus",
+      "bacterial tonsillitis"
      ]
     },
     {
@@ -1854,7 +1874,11 @@
       "walking pneumonia",
       "mycoplasma pneumonia",
       "lung infection",
-      "pneumococcus"
+      "pneumococcus",
+      "ventilator associated pneumonia",
+      "aspiration pneumonia",
+      "chest infection",
+      "VAP"
      ]
     },
     {
@@ -1941,7 +1965,9 @@
       "bacteremia",
       "septic shock",
       "bloodstream infection",
-      "neonatal sepsis"
+      "neonatal sepsis",
+      "CLABSI",
+      "line infection"
      ]
     },
     {
@@ -2132,7 +2158,8 @@
      "answer": "Osteomyelitis",
      "tier": "low",
      "aliases": [
-      "bone infection"
+      "bone infection",
+      "discitis"
      ]
     },
     {
@@ -2207,7 +2234,8 @@
       "gum disease",
       "periodontal disease",
       "gingivitis",
-      "gum infection"
+      "gum infection",
+      "trench mouth"
      ]
     },
     {
@@ -2492,7 +2520,10 @@
       "surgical site infection",
       "infected wound",
       "burn infection",
-      "bite infection"
+      "bite infection",
+      "dog bite",
+      "infected cut",
+      "infected piercing"
      ]
     },
     {
@@ -2547,7 +2578,10 @@
     },
     {
      "answer": "Chorioamnionitis",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "chorio"
+     ]
     },
     {
      "answer": "Trench fever",
@@ -2589,7 +2623,11 @@
      "aliases": [
       "boil",
       "boils",
-      "skin abscess"
+      "skin abscess",
+      "brain abscess",
+      "lung abscess",
+      "liver abscess",
+      "epidural abscess"
      ]
     },
     {
@@ -2665,6 +2703,62 @@
     {
      "answer": "Malaria",
      "tier": "mid"
+    },
+    {
+     "answer": "Diabetic foot infection",
+     "tier": "low",
+     "aliases": [
+      "diabetic foot",
+      "diabetic foot ulcer"
+     ]
+    },
+    {
+     "answer": "Paronychia",
+     "tier": "low",
+     "aliases": [
+      "ingrown toenail infection"
+     ]
+    },
+    {
+     "answer": "Epididymitis",
+     "tier": "low",
+     "aliases": [
+      "orchitis",
+      "epididymo-orchitis"
+     ]
+    },
+    {
+     "answer": "Mastoiditis",
+     "tier": "low"
+    },
+    {
+     "answer": "Empyema",
+     "tier": "low"
+    },
+    {
+     "answer": "Endometritis",
+     "tier": "low"
+    },
+    {
+     "answer": "Sialadenitis",
+     "tier": "low",
+     "aliases": [
+      "salivary gland infection"
+     ]
+    },
+    {
+     "answer": "Dacryocystitis",
+     "tier": "low",
+     "aliases": [
+      "tear duct infection"
+     ]
+    },
+    {
+     "answer": "Omphalitis",
+     "tier": "low",
+     "aliases": [
+      "umbilical cord infection"
+     ]
     }
    ],
    "reject": [
@@ -2708,7 +2802,8 @@
       "penams",
       "ureidopenicillins",
       "carboxypenicillins",
-      "natural penicillins"
+      "natural penicillins",
+      "-cillins"
      ]
     },
     {
@@ -2724,7 +2819,8 @@
      "answer": "Tetracyclines",
      "tier": "well",
      "aliases": [
-      "tetracycline"
+      "tetracycline",
+      "cyclines"
      ]
     },
     {
@@ -2749,7 +2845,9 @@
      "aliases": [
       "quinolones",
       "quinolone",
-      "fluoroquinolone"
+      "fluoroquinolone",
+      "FQs",
+      "floxacins"
      ]
     },
     {
@@ -2930,7 +3028,10 @@
       "peptides",
       "cyclic peptides",
       "antimicrobial peptides",
-      "polypeptide"
+      "polypeptide",
+      "cationic peptides",
+      "depsipeptides",
+      "depsipeptide"
      ]
     },
     {
@@ -2945,7 +3046,8 @@
      "tier": "low",
      "aliases": [
       "fusidane",
-      "steroid antibiotics"
+      "steroid antibiotics",
+      "fusidic acid"
      ]
     },
     {
@@ -2978,7 +3080,9 @@
      "tier": "low",
      "aliases": [
       "nitroimidazole-oxazines",
-      "nitroimidazooxazine"
+      "nitroimidazooxazine",
+      "nitroimidazopyrans",
+      "nitroimidazopyran"
      ]
     },
     {
@@ -3010,7 +3114,9 @@
      "answer": "Aminocoumarins",
      "tier": "low",
      "aliases": [
-      "aminocoumarin"
+      "aminocoumarin",
+      "coumarins",
+      "coumarin"
      ]
     },
     {
@@ -3214,7 +3320,10 @@
       "antifolates",
       "antifolate",
       "folate inhibitors",
-      "folic acid synthesis inhibitors"
+      "folic acid synthesis inhibitors",
+      "folate antagonists",
+      "DHFR inhibitors",
+      "dihydrofolate reductase inhibitors"
      ]
     },
     {
@@ -3251,6 +3360,20 @@
      "tier": "low",
      "aliases": [
       "bacteriostatic antibiotics"
+     ]
+    },
+    {
+     "answer": "Arylomycins",
+     "tier": "low",
+     "aliases": [
+      "arylomycin"
+     ]
+    },
+    {
+     "answer": "Odilorhabdins",
+     "tier": "low",
+     "aliases": [
+      "odilorhabdin"
      ]
     }
    ],
@@ -3299,7 +3422,8 @@
       "urticaria",
       "swelling",
       "swollen face",
-      "throat swelling"
+      "throat swelling",
+      "shortness of breath"
      ]
     },
     {
@@ -3313,7 +3437,12 @@
       "stomach pain",
       "abdominal pain",
       "gastrointestinal upset",
-      "throwing up"
+      "throwing up",
+      "tummy ache",
+      "feeling sick",
+      "heartburn",
+      "acid reflux",
+      "stomach upset"
      ]
     },
     {
@@ -3442,7 +3571,8 @@
       "gut flora loss",
       "gut flora",
       "gut bacteria loss",
-      "killing good bacteria"
+      "killing good bacteria",
+      "gut damage"
      ]
     },
     {
@@ -3455,7 +3585,8 @@
       "hepatitis",
       "liver failure",
       "jaundice",
-      "DILI"
+      "DILI",
+      "yellow eyes"
      ]
     },
     {
@@ -3498,7 +3629,8 @@
       "orange pee and tears",
       "orange tears and urine",
       "pee turns orange",
-      "red pee"
+      "red pee",
+      "dark urine"
      ]
     },
     {
@@ -3538,7 +3670,9 @@
       "TEN",
       "DRESS",
       "DRESS syndrome",
-      "blistering rash"
+      "blistering rash",
+      "blisters",
+      "blistering"
      ]
     },
     {
@@ -3560,7 +3694,9 @@
       "bone marrow suppression",
       "myelosuppression",
       "aplastic anaemia",
-      "bone marrow toxicity"
+      "bone marrow toxicity",
+      "low blood counts",
+      "low blood cell counts"
      ]
     },
     {
@@ -3707,7 +3843,8 @@
       "encephalopathy",
       "hallucinations",
       "neuropsychiatric effects",
-      "depression"
+      "depression",
+      "brain fog"
      ]
     },
     {
@@ -3745,7 +3882,8 @@
      "aliases": [
       "hypoglycemia",
       "hypoglycaemia",
-      "dysglycemia"
+      "dysglycemia",
+      "blood sugar changes"
      ]
     },
     {
@@ -3975,6 +4113,21 @@
     {
      "answer": "Dehydration",
      "tier": "low"
+    },
+    {
+     "answer": "Anxiety",
+     "tier": "low",
+     "aliases": [
+      "mood changes"
+     ]
+    },
+    {
+     "answer": "Weight gain",
+     "tier": "low"
+    },
+    {
+     "answer": "Dry mouth",
+     "tier": "low"
     }
    ]
   },
@@ -4003,7 +4156,14 @@
       "oral tablet",
       "caplet",
       "swallow",
-      "swallowing"
+      "swallowing",
+      "orally",
+      "dispersible tablet",
+      "dissolvable tablet",
+      "effervescent tablet",
+      "effervescent",
+      "orally disintegrating tablet",
+      "z-pack"
      ]
     },
     {
@@ -4020,7 +4180,14 @@
       "injection into a vein",
       "IV injection",
       "parenteral",
-      "intravenously"
+      "intravenously",
+      "PICC line",
+      "PICC",
+      "central line",
+      "IV push",
+      "port",
+      "pump",
+      "elastomeric ball"
      ]
     },
     {
@@ -4028,7 +4195,8 @@
      "tier": "well",
      "aliases": [
       "capsules",
-      "caps"
+      "caps",
+      "soft gel"
      ]
     },
     {
@@ -4047,7 +4215,9 @@
       "topical ointment",
       "salve",
       "antibiotic ointment",
-      "ointments"
+      "ointments",
+      "paste",
+      "antibiotic paste"
      ]
     },
     {
@@ -4060,7 +4230,10 @@
       "syrup",
       "liquid suspension",
       "oral solution",
-      "solution"
+      "solution",
+      "elixir",
+      "liquid medicine",
+      "drink"
      ]
     },
     {
@@ -4247,7 +4420,9 @@
       "PMMA beads",
       "antibiotic spacer",
       "cement",
-      "beads"
+      "beads",
+      "impregnated beads",
+      "implant"
      ]
     },
     {
@@ -4309,7 +4484,8 @@
      "tier": "low",
      "aliases": [
       "buccal",
-      "buccal film"
+      "buccal film",
+      "film"
      ]
     },
     {
@@ -4332,7 +4508,8 @@
       "oral rinse",
       "swish and swallow",
       "mouth rinse",
-      "swish and spit"
+      "swish and spit",
+      "rinse"
      ]
     },
     {
@@ -4358,7 +4535,8 @@
       "gauze",
       "collagen sponge",
       "band-aid",
-      "bandages"
+      "bandages",
+      "sponge"
      ]
     },
     {
@@ -4369,7 +4547,9 @@
       "bladder irrigation",
       "wound irrigation",
       "wash",
-      "surgical wash"
+      "surgical wash",
+      "instillation",
+      "intravesical"
      ]
     },
     {
@@ -4393,7 +4573,8 @@
       "dental fiber",
       "periodontal microspheres",
       "periodontal",
-      "dental gel"
+      "dental gel",
+      "dental strip"
      ]
     },
     {
@@ -4457,6 +4638,15 @@
       "nasogastric tube",
       "NG tube",
       "G-tube"
+     ]
+    },
+    {
+     "answer": "Mixed into food or drink",
+     "tier": "low",
+     "aliases": [
+      "in food",
+      "in water",
+      "crushed in applesauce"
      ]
     }
    ],
@@ -4522,7 +4712,8 @@
       "Lotrimin",
       "Canesten",
       "Mycelex",
-      "Gyne-Lotrimin"
+      "Gyne-Lotrimin",
+      "clotrimazol"
      ]
     },
     {
@@ -4967,7 +5158,9 @@
      "answer": "Azoles",
      "tier": "low",
      "aliases": [
-      "azole"
+      "azole",
+      "triazole",
+      "triazoles"
      ]
     },
     {
@@ -5003,6 +5196,20 @@
      "tier": "low",
      "aliases": [
       "allylamine"
+     ]
+    },
+    {
+     "answer": "Enilconazole",
+     "tier": "low",
+     "aliases": [
+      "imazalil"
+     ]
+    },
+    {
+     "answer": "Miltefosine",
+     "tier": "low",
+     "aliases": [
+      "Impavido"
      ]
     }
    ],
@@ -5054,7 +5261,11 @@
       "kanamycin A",
       "kanamycin sulfate",
       "kanR",
-      "kan resistance"
+      "kan resistance",
+      "Kn",
+      "kanamicin",
+      "neo/kan",
+      "sulfate kanamycin"
      ]
     },
     {
@@ -5063,7 +5274,8 @@
      "aliases": [
       "chlor",
       "cam",
-      "chloro"
+      "chloro",
+      "Cm"
      ]
     },
     {
@@ -5094,7 +5306,8 @@
      "aliases": [
       "hygromycin B",
       "hygro",
-      "hygromicin"
+      "hygromicin",
+      "Hyg"
      ]
     },
     {
@@ -5111,7 +5324,8 @@
      "tier": "high",
      "aliases": [
       "strep",
-      "streptomycin sulfate"
+      "streptomycin sulfate",
+      "Sm"
      ]
     },
     {
@@ -5125,7 +5339,8 @@
      "answer": "Carbenicillin",
      "tier": "off",
      "aliases": [
-      "carb"
+      "carb",
+      "Crb"
      ]
     },
     {
@@ -5174,7 +5389,8 @@
       "clonNAT",
       "NTC",
       "NAT",
-      "streptothricin"
+      "streptothricin",
+      "clonat"
      ]
     },
     {
@@ -5280,6 +5496,70 @@
     {
      "answer": "Lincomycin",
      "tier": "low"
+    },
+    {
+     "answer": "Mupirocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Clindamycin",
+     "tier": "low",
+     "aliases": [
+      "clinda"
+     ]
+    },
+    {
+     "answer": "Doxycycline",
+     "tier": "low",
+     "aliases": [
+      "doxy"
+     ]
+    },
+    {
+     "answer": "Penicillin",
+     "tier": "low",
+     "aliases": [
+      "penicillin G",
+      "pen G"
+     ]
+    },
+    {
+     "answer": "Amoxicillin",
+     "tier": "low",
+     "aliases": [
+      "amox"
+     ]
+    },
+    {
+     "answer": "Ticarcillin",
+     "tier": "low",
+     "aliases": [
+      "Timentin"
+     ]
+    },
+    {
+     "answer": "Colistin",
+     "tier": "low",
+     "aliases": [
+      "polymyxin B",
+      "polymyxin E",
+      "polymyxin"
+     ]
+    },
+    {
+     "answer": "Bacitracin",
+     "tier": "low"
+    },
+    {
+     "answer": "Tobramycin",
+     "tier": "low",
+     "aliases": [
+      "tobra"
+     ]
+    },
+    {
+     "answer": "Fosfomycin",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5312,7 +5592,8 @@
       "multidrug transporters",
       "pumps",
       "pumping it out",
-      "pump"
+      "pump",
+      "AcrAB-TolC"
      ]
     },
     {
@@ -5339,7 +5620,12 @@
       "inactivation",
       "chewing up the drug",
       "enzymes",
-      "enzyme"
+      "enzyme",
+      "destroy the drug",
+      "NDM-1",
+      "carbapenemase",
+      "eating the antibiotic",
+      "subsisting on the antibiotic"
      ]
     },
     {
@@ -5364,7 +5650,9 @@
       "evolve",
       "evolution",
       "evolving",
-      "natural selection"
+      "natural selection",
+      "altered PBP",
+      "altered penicillin-binding protein"
      ]
     },
     {
@@ -5374,7 +5662,8 @@
       "biofilms",
       "biofilm formation",
       "slime",
-      "living in a biofilm"
+      "living in a biofilm",
+      "form a shield"
      ]
     },
     {
@@ -5405,7 +5694,8 @@
       "sharing plasmids",
       "plasmid transfer",
       "gene sharing",
-      "sharing genes"
+      "sharing genes",
+      "share genes"
      ]
     },
     {
@@ -5443,7 +5733,9 @@
       "modification of the antibiotic",
       "nucleotidylation",
       "antibiotic modification",
-      "adding a chemical group to the drug"
+      "adding a chemical group to the drug",
+      "modify the drug",
+      "glycosylation"
      ]
     },
     {
@@ -5465,7 +5757,13 @@
       "play dead",
       "going dormant",
       "sleeping",
-      "hibernation"
+      "hibernation",
+      "stringent response",
+      "toxin-antitoxin",
+      "toxin-antitoxin systems",
+      "go to sleep",
+      "VBNC",
+      "viable but nonculturable"
      ]
     },
     {
@@ -5509,7 +5807,8 @@
       "23S methylation",
       "16S rRNA methylation",
       "methylation",
-      "target methylation"
+      "target methylation",
+      "methylation of rRNA"
      ]
     },
     {
@@ -5522,7 +5821,9 @@
       "TetM",
       "ribosomal protection proteins",
       "Qnr",
-      "target protection proteins"
+      "target protection proteins",
+      "shielding",
+      "immunity proteins"
      ]
     },
     {
@@ -5548,7 +5849,8 @@
       "changing peptidoglycan",
       "VanA",
       "peptidoglycan modification",
-      "cell wall changes"
+      "cell wall changes",
+      "change cell wall precursor"
      ]
     },
     {
@@ -5566,7 +5868,9 @@
       "outer membrane modification",
       "membrane change",
       "membrane changes",
-      "changing the membrane"
+      "changing the membrane",
+      "charge modification",
+      "membrane lipid changes"
      ]
     },
     {
@@ -5619,7 +5923,8 @@
       "small colony variants",
       "hide in macrophages",
       "hiding",
-      "hide"
+      "hide",
+      "hide inside cells"
      ]
     },
     {
@@ -5653,7 +5958,8 @@
       "sequester the drug",
       "decoy targets",
       "decoys",
-      "drug binding"
+      "drug binding",
+      "titration"
      ]
     },
     {
@@ -5685,7 +5991,8 @@
       "removing the cell wall",
       "dropping the cell wall",
       "taking off the cell wall",
-      "lose cell wall"
+      "lose cell wall",
+      "shed cell wall"
      ]
     },
     {
@@ -5700,7 +6007,9 @@
       "satellite colonies",
       "cooperative resistance",
       "public goods",
-      "quorum sensing"
+      "quorum sensing",
+      "social cheating",
+      "indole signaling"
      ]
     },
     {
@@ -5718,6 +6027,18 @@
       "making a capsule",
       "slime layer"
      ]
+    },
+    {
+     "answer": "Changing shape",
+     "tier": "low",
+     "aliases": [
+      "change shape",
+      "filamentation"
+     ]
+    },
+    {
+     "answer": "Phase variation",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6671,7 +6992,8 @@
       "isonicotinic acid hydrazide",
       "isoniazide",
       "H",
-      "isonyazid"
+      "isonyazid",
+      "high dose isoniazid"
      ]
     },
     {
@@ -6685,7 +7007,11 @@
       "Rifater",
       "Rifamate",
       "rifampicine",
-      "R"
+      "R",
+      "rifampacin",
+      "ryfampin",
+      "rifamycin",
+      "high dose rifampin"
      ]
     },
     {
@@ -6721,14 +7047,16 @@
      "aliases": [
       "Sirturo",
       "TMC207",
-      "bedaquilin"
+      "bedaquilin",
+      "R207910"
      ]
     },
     {
      "answer": "Linezolid",
      "tier": "mid",
      "aliases": [
-      "Zyvox"
+      "Zyvox",
+      "linezolide"
      ]
     },
     {
@@ -6743,7 +7071,8 @@
      "answer": "Pretomanid",
      "tier": "mid",
      "aliases": [
-      "PA-824"
+      "PA-824",
+      "Dovprela"
      ]
     },
     {
@@ -6792,7 +7121,10 @@
     },
     {
      "answer": "Amikacin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "aminoglycoside"
+     ]
     },
     {
      "answer": "Kanamycin",
@@ -7017,7 +7349,8 @@
      "aliases": [
       "RIPE",
       "HRZE",
-      "RHZE"
+      "RHZE",
+      "HRZ"
      ]
     },
     {
@@ -7025,6 +7358,60 @@
      "tier": "low",
      "aliases": [
       "BPaLM"
+     ]
+    },
+    {
+     "answer": "3HP",
+     "tier": "low",
+     "aliases": [
+      "1HP",
+      "4HPMZ"
+     ]
+    },
+    {
+     "answer": "TBAJ-876",
+     "tier": "low"
+    },
+    {
+     "answer": "TBA-7371",
+     "tier": "low"
+    },
+    {
+     "answer": "BTZ043",
+     "tier": "low"
+    },
+    {
+     "answer": "Sanfetrinem",
+     "tier": "low"
+    },
+    {
+     "answer": "Sudapyridine",
+     "tier": "low",
+     "aliases": [
+      "WX-081"
+     ]
+    },
+    {
+     "answer": "Alpibectir",
+     "tier": "low",
+     "aliases": [
+      "BVL-GSK098"
+     ]
+    },
+    {
+     "answer": "Pyrifazimine",
+     "tier": "low",
+     "aliases": [
+      "TBI-166"
+     ]
+    },
+    {
+     "answer": "Dexamethasone",
+     "tier": "low",
+     "aliases": [
+      "steroids",
+      "prednisolone",
+      "corticosteroids"
      ]
     }
    ],
@@ -7058,7 +7445,9 @@
       "vanco",
       "Vancocin",
       "vancomicin",
-      "vancomycin hydrochloride"
+      "vancomycin hydrochloride",
+      "glycopeptide",
+      "vanco IV"
      ]
     },
     {
@@ -7066,14 +7455,18 @@
      "tier": "well",
      "aliases": [
       "dapto",
-      "Cubicin"
+      "Cubicin",
+      "lipopeptide",
+      "cubicin RF"
      ]
     },
     {
      "answer": "Linezolid",
      "tier": "well",
      "aliases": [
-      "Zyvox"
+      "Zyvox",
+      "linezolide",
+      "oxazolidinone"
      ]
     },
     {
@@ -7087,7 +7480,10 @@
       "sulfamethoxazole",
       "trimethoprim",
       "trimethoprim sulfa",
-      "SMX-TMP"
+      "SMX-TMP",
+      "bactrim DS",
+      "bactrim forte",
+      "sulfa"
      ]
     },
     {
@@ -7111,7 +7507,8 @@
      "tier": "high",
      "aliases": [
       "Teflaro",
-      "ceftaroline fosamil"
+      "ceftaroline fosamil",
+      "fifth generation cephalosporin"
      ]
     },
     {
@@ -7246,7 +7643,8 @@
      "answer": "Lefamulin",
      "tier": "low",
      "aliases": [
-      "Xenleta"
+      "Xenleta",
+      "pleuromutilin"
      ]
     },
     {
@@ -7309,6 +7707,70 @@
     {
      "answer": "Cresomycin",
      "tier": "low"
+    },
+    {
+     "answer": "Ozenoxacin",
+     "tier": "low",
+     "aliases": [
+      "Xepi"
+     ]
+    },
+    {
+     "answer": "Afabicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Halicin",
+     "tier": "low"
+    },
+    {
+     "answer": "Lugdunin",
+     "tier": "low"
+    },
+    {
+     "answer": "Ramoplanin",
+     "tier": "low"
+    },
+    {
+     "answer": "Gepotidacin",
+     "tier": "low",
+     "aliases": [
+      "Blujepa"
+     ]
+    },
+    {
+     "answer": "Bacitracin",
+     "tier": "low"
+    },
+    {
+     "answer": "TXA709",
+     "tier": "low"
+    },
+    {
+     "answer": "Brilacidin",
+     "tier": "low"
+    },
+    {
+     "answer": "Exeporfinium chloride",
+     "tier": "low",
+     "aliases": [
+      "XF-73"
+     ]
+    },
+    {
+     "answer": "Nemonoxacin",
+     "tier": "low"
+    },
+    {
+     "answer": "Sitafloxacin",
+     "tier": "low"
+    },
+    {
+     "answer": "Besifloxacin",
+     "tier": "low",
+     "aliases": [
+      "Besivance"
+     ]
     }
    ],
    "reject": [
@@ -8154,14 +8616,22 @@
      "tier": "well",
      "aliases": [
       "augmentin xr",
-      "augmentin es"
+      "augmentin es",
+      "Amoxiclav",
+      "Amoksiklav",
+      "Curam",
+      "Clavamox"
      ]
     },
     {
      "answer": "Cipro",
      "tier": "well",
      "aliases": [
-      "Cipro XR"
+      "Cipro XR",
+      "Ciproxin",
+      "Ciproxine",
+      "Ciplox",
+      "Ciflox"
      ]
     },
     {
@@ -8178,24 +8648,47 @@
       "Z-pak",
       "zpack",
       "Zmax",
-      "zithromycin"
+      "zithromycin",
+      "Zithro",
+      "Azee",
+      "Sumamed",
+      "Azithral",
+      "Azithrocin",
+      "Zitromax",
+      "Azyth"
      ]
     },
     {
      "answer": "Amoxil",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Clamoxyl",
+      "Novamox",
+      "Mox"
+     ]
     },
     {
      "answer": "Keflex",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Ceporex",
+      "Ospexin"
+     ]
     },
     {
      "answer": "Zosyn",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Tazocin"
+     ]
     },
     {
      "answer": "Levaquin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Tavanic",
+      "Cravit"
+     ]
     },
     {
      "answer": "Neosporin",
@@ -8222,7 +8715,10 @@
     },
     {
      "answer": "Rocephin",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "Monocef"
+     ]
     },
     {
      "answer": "Septra",
@@ -8230,13 +8726,19 @@
     },
     {
      "answer": "Biaxin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Klacid",
+      "Klaricid"
+     ]
     },
     {
      "answer": "Cleocin",
      "tier": "mid",
      "aliases": [
-      "Cleocin T"
+      "Cleocin T",
+      "Dalacin",
+      "Dalacin C"
      ]
     },
     {
@@ -8253,7 +8755,10 @@
     },
     {
      "answer": "Merrem",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Meronem"
+     ]
     },
     {
      "answer": "Polysporin",
@@ -8312,7 +8817,10 @@
     },
     {
      "answer": "Ceftin",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "Zinnat"
+     ]
     },
     {
      "answer": "Zerbaxa",
@@ -8486,7 +8994,6 @@
      "answer": "Voquezna Triple Pak",
      "tier": "low",
      "aliases": [
-      "Voquezna",
       "Voquezna Dual Pak",
       "Voquezna Pak"
      ]
@@ -8623,7 +9130,11 @@
     },
     {
      "answer": "Ceclor",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Distaclor",
+      "Keflor"
+     ]
     },
     {
      "answer": "Cefzil",
@@ -8635,7 +9146,10 @@
     },
     {
      "answer": "Claforan",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Taxim"
+     ]
     },
     {
      "answer": "Fortaz",
@@ -8659,7 +9173,10 @@
     },
     {
      "answer": "Vantin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Orelox"
+     ]
     },
     {
      "answer": "Cedax",
@@ -8849,7 +9366,10 @@
     },
     {
      "answer": "Floxin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Oflox"
+     ]
     },
     {
      "answer": "Ocuflox",
@@ -8925,7 +9445,10 @@
     },
     {
      "answer": "NegGram",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Negram"
+     ]
     },
     {
      "answer": "Xtoro",
@@ -8957,7 +9480,10 @@
     },
     {
      "answer": "Oracea",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Efracea"
+     ]
     },
     {
      "answer": "Periostat",
@@ -9064,7 +9590,10 @@
     },
     {
      "answer": "Chloromycetin",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "Chlorsig"
+     ]
     },
     {
      "answer": "Coly-Mycin M",
@@ -9252,6 +9781,32 @@
     },
     {
      "answer": "Blephamide",
+     "tier": "low"
+    },
+    {
+     "answer": "Rulide",
+     "tier": "low",
+     "aliases": [
+      "Rulid"
+     ]
+    },
+    {
+     "answer": "Targocid",
+     "tier": "low"
+    },
+    {
+     "answer": "Fucidin",
+     "tier": "low",
+     "aliases": [
+      "Fucithalmic"
+     ]
+    },
+    {
+     "answer": "Flagystatin",
+     "tier": "low"
+    },
+    {
+     "answer": "Sulperazon",
      "tier": "low"
     }
    ],
@@ -9773,7 +10328,8 @@
       "staph aureus",
       "methicillin-resistant Staphylococcus aureus",
       "Staphylococcus",
-      "VRSA"
+      "VRSA",
+      "VISA"
      ]
     },
     {
@@ -9807,7 +10363,9 @@
       "MDR-TB",
       "XDR TB",
       "MDR TB",
-      "XDR-TB"
+      "XDR-TB",
+      "TDR-TB",
+      "totally drug resistant TB"
      ]
     },
     {
@@ -9815,7 +10373,9 @@
      "tier": "well",
      "aliases": [
       "P. aeruginosa",
-      "pseudomonas"
+      "pseudomonas",
+      "CRPA",
+      "MDR pseudomonas"
      ]
     },
     {
@@ -9824,7 +10384,9 @@
      "aliases": [
       "acinetobacter",
       "A. baumannii",
-      "CRAB"
+      "CRAB",
+      "Iraqibacter",
+      "MRAB"
      ]
     },
     {
@@ -9836,7 +10398,10 @@
       "carbapenem-resistant Enterobacteriaceae",
       "ESBL",
       "ESBL-producing Enterobacteriaceae",
-      "enterobacteria"
+      "enterobacteria",
+      "NDM-1 bacteria",
+      "KPC",
+      "nightmare bacteria"
      ]
     },
     {
@@ -9851,7 +10416,8 @@
      "answer": "Escherichia coli",
      "tier": "well",
      "aliases": [
-      "E. coli"
+      "E. coli",
+      "ESBL E. coli"
      ]
     },
     {
@@ -9888,7 +10454,9 @@
       "pneumococcus",
       "strep pneumo",
       "streptococcus",
-      "strep"
+      "strep",
+      "PRSP",
+      "DRSP"
      ]
     },
     {
@@ -9906,7 +10474,8 @@
      "aliases": [
       "typhoid",
       "S. Typhi",
-      "typhoidal Salmonella"
+      "typhoidal Salmonella",
+      "XDR typhoid"
      ]
     },
     {
@@ -10194,6 +10763,28 @@
       "staph epi",
       "MRSE"
      ]
+    },
+    {
+     "answer": "ESKAPE pathogens",
+     "tier": "low",
+     "aliases": [
+      "ESKAPE"
+     ]
+    },
+    {
+     "answer": "Achromobacter",
+     "tier": "low"
+    },
+    {
+     "answer": "Elizabethkingia",
+     "tier": "low"
+    },
+    {
+     "answer": "Corynebacterium jeikeium",
+     "tier": "low",
+     "aliases": [
+      "C. jeikeium"
+     ]
     }
    ],
    "reject": [
@@ -10309,7 +10900,8 @@
      "answer": "Kim Lewis",
      "tier": "mid",
      "aliases": [
-      "Lewis"
+      "Lewis",
+      "Lewis Kim"
      ]
     },
     {
@@ -10835,6 +11427,86 @@
      "tier": "low",
      "aliases": [
       "Knoll"
+     ]
+    },
+    {
+     "answer": "Bartolomeo Gosio",
+     "tier": "low",
+     "aliases": [
+      "Gosio"
+     ]
+    },
+    {
+     "answer": "Rudolf Emmerich",
+     "tier": "low",
+     "aliases": [
+      "Emmerich"
+     ]
+    },
+    {
+     "answer": "William Campbell",
+     "tier": "low",
+     "aliases": [
+      "William C. Campbell"
+     ]
+    },
+    {
+     "answer": "Losee Ling",
+     "tier": "low",
+     "aliases": [
+      "Ling"
+     ]
+    },
+    {
+     "answer": "Eric Brown",
+     "tier": "low",
+     "aliases": [
+      "Eric D. Brown"
+     ]
+    },
+    {
+     "answer": "Charles Fletcher",
+     "tier": "low"
+    },
+    {
+     "answer": "Arthur Gardner",
+     "tier": "low"
+    },
+    {
+     "answer": "Malcolm McCormick",
+     "tier": "low",
+     "aliases": [
+      "McCormick"
+     ]
+    },
+    {
+     "answer": "James McGuire",
+     "tier": "low",
+     "aliases": [
+      "J.M. McGuire",
+      "McGuire"
+     ]
+    },
+    {
+     "answer": "Kenneth Rinehart",
+     "tier": "low",
+     "aliases": [
+      "Rinehart"
+     ]
+    },
+    {
+     "answer": "Zinaida Ermolyeva",
+     "tier": "low",
+     "aliases": [
+      "Ermolyeva",
+      "Yermolyeva"
+     ]
+    },
+    {
+     "answer": "Michael Fischbach",
+     "tier": "low",
+     "aliases": [
+      "Fischbach"
      ]
     }
    ],
@@ -11490,10 +12162,104 @@
     {
      "answer": "Minocycline",
      "tier": "low"
+    },
+    {
+     "answer": "Imipenem",
+     "tier": "low"
+    },
+    {
+     "answer": "Meropenem",
+     "tier": "low"
+    },
+    {
+     "answer": "Aztreonam",
+     "tier": "low"
+    },
+    {
+     "answer": "Mupirocin",
+     "tier": "low"
+    },
+    {
+     "answer": "Tigecycline",
+     "tier": "low"
+    },
+    {
+     "answer": "Telavancin",
+     "tier": "low"
+    },
+    {
+     "answer": "Dalbavancin",
+     "tier": "low"
+    },
+    {
+     "answer": "Ramoplanin",
+     "tier": "low"
+    },
+    {
+     "answer": "Ristocetin",
+     "tier": "low",
+     "aliases": [
+      "ristomycin"
+     ]
+    },
+    {
+     "answer": "Tyrocidine",
+     "tier": "low"
+    },
+    {
+     "answer": "Ivermectin",
+     "tier": "low"
+    },
+    {
+     "answer": "Avermectin",
+     "tier": "low",
+     "aliases": [
+      "avermectins"
+     ]
+    },
+    {
+     "answer": "Lysobactin",
+     "tier": "low"
+    },
+    {
+     "answer": "Myxopyronin",
+     "tier": "low"
+    },
+    {
+     "answer": "Corallopyronin",
+     "tier": "low",
+     "aliases": [
+      "corallopyronin A"
+     ]
+    },
+    {
+     "answer": "Darobactin",
+     "tier": "low"
+    },
+    {
+     "answer": "Kirromycin",
+     "tier": "low",
+     "aliases": [
+      "mocimycin"
+     ]
+    },
+    {
+     "answer": "Pactamycin",
+     "tier": "low"
+    },
+    {
+     "answer": "Geneticin",
+     "tier": "low",
+     "aliases": [
+      "G418"
+     ]
+    },
+    {
+     "answer": "Sisomicin",
+     "tier": "low"
     }
    ],
    "reject": [
-    "mupirocin",
     "penicillin",
     "streptolysin",
     "streptokinase",

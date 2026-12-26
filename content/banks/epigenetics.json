@@ -62,7 +62,9 @@
       "H2A.Z.2",
       "H2A.V",
       "H2AV",
-      "H2AFZ"
+      "H2AFZ",
+      "HTZ1",
+      "Htz1p"
      ]
     },
     {
@@ -93,7 +95,11 @@
       "centromeric H3",
       "cenH3",
       "Cse4",
-      "centromeric histone"
+      "centromeric histone",
+      "CID",
+      "Cnp1",
+      "HTR12",
+      "Drosophila CENP-A"
      ]
     },
     {
@@ -300,7 +306,10 @@
      "answer": "Histone H5",
      "tier": "off",
      "aliases": [
-      "H5"
+      "H5",
+      "Avian H5",
+      "H5 avian",
+      "erythrocyte histone H5"
      ]
     },
     {
@@ -309,7 +318,9 @@
      "aliases": [
       "core histones",
       "canonical histone",
-      "replication-dependent histone"
+      "replication-dependent histone",
+      "Nucleosomal histone",
+      "nucleosome histone"
      ]
     },
     {
@@ -322,7 +333,67 @@
       "replacement histone",
       "testis-specific histone",
       "sperm histone",
-      "embryonic histone"
+      "embryonic histone",
+      "Replication-independent histone",
+      "replication-independent"
+     ]
+    },
+    {
+     "answer": "Oncohistone",
+     "tier": "low",
+     "aliases": [
+      "oncohistones",
+      "H3 K27M",
+      "H3.3K27M",
+      "mutant histone"
+     ]
+    },
+    {
+     "answer": "Archaeal histone",
+     "tier": "low",
+     "aliases": [
+      "archaeal histones",
+      "HMfB",
+      "HMfA"
+     ]
+    },
+    {
+     "answer": "Viral histone",
+     "tier": "low",
+     "aliases": [
+      "viral histones",
+      "histone doublet",
+      "giant virus histone"
+     ]
+    },
+    {
+     "answer": "H2AW",
+     "tier": "low"
+    },
+    {
+     "answer": "H2AL",
+     "tier": "low",
+     "aliases": [
+      "H2A.L.2"
+     ]
+    },
+    {
+     "answer": "H3X",
+     "tier": "low"
+    },
+    {
+     "answer": "H4G",
+     "tier": "low",
+     "aliases": [
+      "H4C7",
+      "histone H4G"
+     ]
+    },
+    {
+     "answer": "H2BZ",
+     "tier": "low",
+     "aliases": [
+      "H2Bv"
      ]
     }
    ],
@@ -382,7 +453,10 @@
       "H3K4me1",
       "H3K36me3",
       "H3K79me2",
-      "methyl marks"
+      "methyl marks",
+      "H3K27 methylation",
+      "H3K4 methylation",
+      "H3K9 methylation"
      ]
     },
     {
@@ -514,7 +588,9 @@
      "aliases": [
       "hib",
       "Khib",
-      "2-hydroxyisobutyryl"
+      "2-hydroxyisobutyryl",
+      "Hydroxyisobutyrylation",
+      "lysine hydroxyisobutyrylation"
      ]
     },
     {
@@ -613,7 +689,10 @@
       "tail clipping",
       "proteolysis",
       "cleavage",
-      "histone clipping"
+      "histone clipping",
+      "Tail cleavage",
+      "histone tail cleavage",
+      "tail cut"
      ]
     },
     {
@@ -664,7 +743,8 @@
      "tier": "low",
      "aliases": [
       "allysine",
-      "oxidative deamination"
+      "oxidative deamination",
+      "Deamination"
      ]
     },
     {
@@ -686,6 +766,58 @@
       "PTM",
       "PTMs",
       "post translational modification"
+     ]
+    },
+    {
+     "answer": "S-Nitrosylation",
+     "tier": "low",
+     "aliases": [
+      "nitrosylation",
+      "S-nitrosation"
+     ]
+    },
+    {
+     "answer": "Nitration",
+     "tier": "low",
+     "aliases": [
+      "tyrosine nitration",
+      "nitrotyrosine"
+     ]
+    },
+    {
+     "answer": "Sulfation",
+     "tier": "low",
+     "aliases": [
+      "tyrosine sulfation",
+      "sulphation"
+     ]
+    },
+    {
+     "answer": "Itaconylation",
+     "tier": "low",
+     "aliases": [
+      "itaconyl"
+     ]
+    },
+    {
+     "answer": "Homocysteinylation",
+     "tier": "low",
+     "aliases": [
+      "homocysteinyl"
+     ]
+    },
+    {
+     "answer": "Isobutyrylation",
+     "tier": "low",
+     "aliases": [
+      "isobutyryl"
+     ]
+    },
+    {
+     "answer": "Acetoacetylation",
+     "tier": "low",
+     "aliases": [
+      "acetoacetyl"
      ]
     }
    ]
@@ -1100,7 +1232,8 @@
      "aliases": [
       "flatworm",
       "Schmidtea mediterranea",
-      "planaria"
+      "planaria",
+      "Schmidtea"
      ]
     },
     {
@@ -1179,7 +1312,10 @@
      "answer": "Killifish",
      "tier": "low",
      "aliases": [
-      "Nothobranchius furzeri"
+      "Nothobranchius furzeri",
+      "Mangrove killifish",
+      "mangrove rivulus",
+      "Kryptolebias marmoratus"
      ]
     },
     {
@@ -1228,7 +1364,8 @@
      "tier": "low",
      "aliases": [
       "Linaria vulgaris",
-      "peloric toadflax"
+      "peloric toadflax",
+      "Linaria"
      ]
     },
     {
@@ -1476,6 +1613,197 @@
     {
      "answer": "Bonobo",
      "tier": "low"
+    },
+    {
+     "answer": "Amazon molly",
+     "tier": "low",
+     "aliases": [
+      "clonal fish",
+      "Poecilia formosa"
+     ]
+    },
+    {
+     "answer": "Pea",
+     "tier": "low",
+     "aliases": [
+      "peas",
+      "pea plant",
+      "Pisum sativum"
+     ]
+    },
+    {
+     "answer": "Slime mold",
+     "tier": "low",
+     "aliases": [
+      "slime mould",
+      "Physarum",
+      "Physarum polycephalum",
+      "Dictyostelium",
+      "Dictyostelium discoideum"
+     ]
+    },
+    {
+     "answer": "Liger",
+     "tier": "low",
+     "aliases": [
+      "tigon",
+      "ligers"
+     ]
+    },
+    {
+     "answer": "Fungus gnat",
+     "tier": "low",
+     "aliases": [
+      "Sciara",
+      "Sciara coprophila",
+      "Bradysia"
+     ]
+    },
+    {
+     "answer": "Oyster",
+     "tier": "low",
+     "aliases": [
+      "oysters",
+      "Pacific oyster",
+      "Crassostrea gigas"
+     ]
+    },
+    {
+     "answer": "Sea anemone",
+     "tier": "low",
+     "aliases": [
+      "Nematostella",
+      "Nematostella vectensis",
+      "starlet sea anemone"
+     ]
+    },
+    {
+     "answer": "Green algae",
+     "tier": "low",
+     "aliases": [
+      "algae",
+      "Chlamydomonas",
+      "Chlamydomonas reinhardtii",
+      "chlamy",
+      "Volvox"
+     ]
+    },
+    {
+     "answer": "Poplar",
+     "tier": "low",
+     "aliases": [
+      "Populus",
+      "poplar tree"
+     ]
+    },
+    {
+     "answer": "Organoids",
+     "tier": "low",
+     "aliases": [
+      "organoid"
+     ]
+    },
+    {
+     "answer": "Baboon",
+     "tier": "low",
+     "aliases": [
+      "baboons"
+     ]
+    },
+    {
+     "answer": "Silkworm",
+     "tier": "low",
+     "aliases": [
+      "Bombyx mori",
+      "silk moth"
+     ]
+    },
+    {
+     "answer": "Cricket",
+     "tier": "low",
+     "aliases": [
+      "crickets"
+     ]
+    },
+    {
+     "answer": "Beetle",
+     "tier": "low",
+     "aliases": [
+      "Tribolium",
+      "flour beetle",
+      "Tribolium castaneum"
+     ]
+    },
+    {
+     "answer": "Termite",
+     "tier": "low",
+     "aliases": [
+      "termites"
+     ]
+    },
+    {
+     "answer": "Cave fish",
+     "tier": "low",
+     "aliases": [
+      "cave fish",
+      "Astyanax"
+     ]
+    },
+    {
+     "answer": "Rotifer",
+     "tier": "low",
+     "aliases": [
+      "rotifers",
+      "bdelloid rotifer"
+     ]
+    },
+    {
+     "answer": "Fungi",
+     "tier": "low",
+     "aliases": [
+      "fungus",
+      "Ascobolus",
+      "Ascobolus immersus",
+      "Coprinus",
+      "Aspergillus"
+     ]
+    },
+    {
+     "answer": "Hypotrich ciliate",
+     "tier": "low",
+     "aliases": [
+      "Euplotes",
+      "Stylonychia"
+     ]
+    },
+    {
+     "answer": "Soybean",
+     "tier": "low",
+     "aliases": [
+      "soy",
+      "Glycine max"
+     ]
+    },
+    {
+     "answer": "Barley",
+     "tier": "low",
+     "aliases": [
+      "Hordeum vulgare"
+     ]
+    },
+    {
+     "answer": "Strawberry",
+     "tier": "low",
+     "aliases": [
+      "strawberries"
+     ]
+    },
+    {
+     "answer": "Quail",
+     "tier": "low",
+     "aliases": [
+      "Japanese quail"
+     ]
     }
    ]
   },
@@ -1526,7 +1854,12 @@
       "fast food",
       "red meat",
       "vegetarian diet",
-      "junk food"
+      "junk food",
+      "Vegan diet",
+      "keto",
+      "keto diet",
+      "ultra-processed food",
+      "energy drinks"
      ]
     },
     {
@@ -1537,7 +1870,12 @@
       "psychological stress",
       "anxiety",
       "maternal stress",
-      "prenatal stress"
+      "prenatal stress",
+      "Grad school",
+      "doing a PhD",
+      "being a PhD student",
+      "exams",
+      "exam stress"
      ]
     },
     {
@@ -1573,7 +1911,10 @@
       "swimming",
       "marathon",
       "weight training",
-      "running"
+      "running",
+      "Resistance training",
+      "weightlifting",
+      "marathon running"
      ]
     },
     {
@@ -1603,7 +1944,10 @@
       "nitrogen dioxide",
       "smog",
       "diesel exhaust",
-      "traffic exhaust"
+      "traffic exhaust",
+      "Wood smoke",
+      "cooking with wood",
+      "indoor smoke"
      ]
     },
     {
@@ -1627,7 +1971,9 @@
      "answer": "Arsenic",
      "tier": "mid",
      "aliases": [
-      "arsenic in water"
+      "arsenic in water",
+      "Arsenic exposure",
+      "arsenic poisoning"
      ]
     },
     {
@@ -1658,7 +2004,9 @@
       "poor sleep",
       "lack of sleep",
       "sleep",
-      "insomnia"
+      "insomnia",
+      "all nighters",
+      "pulling an all-nighter"
      ]
     },
     {
@@ -1706,7 +2054,12 @@
       "folate",
       "vitamins",
       "folic acid supplements",
-      "vitamin B12"
+      "vitamin B12",
+      "Folate supplements",
+      "taking B12",
+      "B12 intake",
+      "supplements",
+      "taking supplements"
      ]
     },
     {
@@ -1985,7 +2338,10 @@
       "heat waves",
       "hot weather",
       "cold",
-      "temperature"
+      "temperature",
+      "Cold exposure",
+      "sauna",
+      "cold plunge"
      ]
     },
     {
@@ -2059,7 +2415,11 @@
       "antidepressants",
       "SSRIs",
       "metformin",
-      "aspirin"
+      "aspirin",
+      "Valproate",
+      "valproic acid",
+      "ketamine",
+      "psychedelics"
      ]
     },
     {
@@ -2117,6 +2477,45 @@
      "aliases": [
       "environment",
       "environmental exposure"
+     ]
+    },
+    {
+     "answer": "Vaccination",
+     "tier": "low",
+     "aliases": [
+      "vaccines",
+      "BCG vaccine",
+      "getting vaccinated"
+     ]
+    },
+    {
+     "answer": "Bullying",
+     "tier": "low",
+     "aliases": [
+      "being bullied"
+     ]
+    },
+    {
+     "answer": "Incarceration",
+     "tier": "low",
+     "aliases": [
+      "prison",
+      "imprisonment"
+     ]
+    },
+    {
+     "answer": "Weight loss",
+     "tier": "low",
+     "aliases": [
+      "losing weight"
+     ]
+    },
+    {
+     "answer": "Psychotherapy",
+     "tier": "low",
+     "aliases": [
+      "therapy",
+      "cognitive behavioral therapy"
      ]
     }
    ]
@@ -2386,7 +2785,11 @@
       "loops",
       "loop domain",
       "cohesin loop",
-      "chromatin loops"
+      "chromatin loops",
+      "Loop extrusion",
+      "loop rosettes",
+      "rosette",
+      "rosettes"
      ]
     },
     {
@@ -2608,7 +3011,9 @@
       "matrix attachment region",
       "scaffold attachment region",
       "MAR",
-      "SAR"
+      "SAR",
+      "Nuclear scaffold attachment",
+      "scaffold"
      ]
     },
     {
@@ -2652,7 +3057,9 @@
      "tier": "mid",
      "aliases": [
       "folded",
-      "folds"
+      "folds",
+      "Hierarchical folding",
+      "hierarchical packaging"
      ]
     },
     {
@@ -2683,7 +3090,38 @@
       "genome organization",
       "nuclear architecture",
       "chromatin structure",
-      "higher-order structure"
+      "higher-order structure",
+      "Genome architecture",
+      "chromatin organization",
+      "chromatin organisation",
+      "chromatin architecture"
+     ]
+    },
+    {
+     "answer": "Fractal globule",
+     "tier": "low",
+     "aliases": [
+      "crumpled globule",
+      "globule"
+     ]
+    },
+    {
+     "answer": "Chromonema",
+     "tier": "low",
+     "aliases": [
+      "chromonema fiber",
+      "chromonemata"
+     ]
+    },
+    {
+     "answer": "Phase separation",
+     "tier": "low",
+     "aliases": [
+      "condensates",
+      "chromatin condensates",
+      "liquid droplets",
+      "liquid-liquid phase separation",
+      "LLPS"
      ]
     }
    ],
@@ -4448,7 +4886,8 @@
      "aliases": [
       "ChIP",
       "chromatin immunoprecipitation",
-      "chromatin immunoprecipitation sequencing"
+      "chromatin immunoprecipitation sequencing",
+      "ChIPmentation"
      ]
     },
     {
@@ -4456,7 +4895,10 @@
      "tier": "well",
      "aliases": [
       "ATAC",
-      "assay for transposase-accessible chromatin"
+      "assay for transposase-accessible chromatin",
+      "Spatial ATAC-seq",
+      "spatial ATAC",
+      "ATAC-see"
      ]
     },
     {
@@ -4489,7 +4931,9 @@
      "aliases": [
       "cut and run",
       "cutrun",
-      "ChIC"
+      "ChIC",
+      "CUT and RUN sequencing",
+      "scChIC-seq"
      ]
     },
     {
@@ -4497,7 +4941,10 @@
      "tier": "high",
      "aliases": [
       "cut and tag",
-      "cutntag"
+      "cutntag",
+      "Spatial CUT&Tag",
+      "scCUT&Tag",
+      "single-cell CUT&Tag"
      ]
     },
     {
@@ -4518,7 +4965,8 @@
       "DNase footprinting",
       "DNase hypersensitivity",
       "DNase",
-      "DHS"
+      "DHS",
+      "DNase-chip"
      ]
     },
     {
@@ -4595,7 +5043,9 @@
       "Illumina methylation array",
       "450k",
       "850k",
-      "Illumina array"
+      "Illumina array",
+      "Methylation EPIC",
+      "EPICv2"
      ]
     },
     {
@@ -4635,7 +5085,11 @@
      "tier": "mid",
      "aliases": [
       "FISH",
-      "fluorescence in situ hybridization"
+      "fluorescence in situ hybridization",
+      "MERFISH",
+      "multiplexed FISH",
+      "Oligopaint",
+      "Oligopaints"
      ]
     },
     {
@@ -4647,7 +5101,10 @@
       "single cell ATAC",
       "snATAC",
       "sci-ATAC",
-      "snATAC-seq"
+      "snATAC-seq",
+      "Multiome",
+      "10x multiome",
+      "SHARE-seq"
      ]
     },
     {
@@ -4695,7 +5152,10 @@
      "answer": "NOMe-seq",
      "tier": "low",
      "aliases": [
-      "NOMe"
+      "NOMe",
+      "nanoNOMe",
+      "nanoNOMe-seq",
+      "GpC methyltransferase footprinting"
      ]
     },
     {
@@ -4704,7 +5164,9 @@
      "aliases": [
       "SMRT sequencing",
       "PacBio",
-      "HiFi sequencing"
+      "HiFi sequencing",
+      "SMRT",
+      "SMRT-seq"
      ]
     },
     {
@@ -4742,7 +5204,8 @@
       "HpaII",
       "restriction digest",
       "HELP assay",
-      "methylation-sensitive restriction enzyme"
+      "methylation-sensitive restriction enzyme",
+      "MRE-seq"
      ]
     },
     {
@@ -4886,7 +5349,9 @@
      "tier": "low",
      "aliases": [
       "scBS-seq",
-      "single-cell methylation"
+      "single-cell methylation",
+      "snmC-seq",
+      "sci-MET"
      ]
     },
     {
@@ -4921,6 +5386,55 @@
      "aliases": [
       "qPCR"
      ]
+    },
+    {
+     "answer": "Single molecule footprinting",
+     "tier": "low",
+     "aliases": [
+      "single molecule footprinting",
+      "SMF",
+      "MeSMLR",
+      "MeSMLR-seq"
+     ]
+    },
+    {
+     "answer": "ChIL-seq",
+     "tier": "low",
+     "aliases": [
+      "ChIL"
+     ]
+    },
+    {
+     "answer": "TSA seq",
+     "tier": "low"
+    },
+    {
+     "answer": "CoBATCH",
+     "tier": "low"
+    },
+    {
+     "answer": "Paired-Tag",
+     "tier": "low"
+    },
+    {
+     "answer": "PoreC",
+     "tier": "low"
+    },
+    {
+     "answer": "TrAC looping",
+     "tier": "low"
+    },
+    {
+     "answer": "DipC",
+     "tier": "low"
+    },
+    {
+     "answer": "NicE-seq",
+     "tier": "low"
+    },
+    {
+     "answer": "ACE-seq",
+     "tier": "low"
     }
    ]
   },
@@ -5292,14 +5806,6 @@
      ]
     },
     {
-     "answer": "S-Adenosylhomocysteine",
-     "tier": "mid",
-     "aliases": [
-      "SAH",
-      "AdoHcy"
-     ]
-    },
-    {
      "answer": "Choline",
      "tier": "mid"
     },
@@ -5340,7 +5846,9 @@
       "BHB",
       "ketone bodies",
       "3-hydroxybutyrate",
-      "beta-hydroxybutyric acid"
+      "beta-hydroxybutyric acid",
+      "Ketones",
+      "ketone"
      ]
     },
     {
@@ -5376,7 +5884,8 @@
      "answer": "Riboflavin",
      "tier": "low",
      "aliases": [
-      "vitamin B2"
+      "vitamin B2",
+      "B2"
      ]
     },
     {
@@ -5385,7 +5894,8 @@
      "aliases": [
       "pyridoxine",
       "PLP",
-      "pyridoxal phosphate"
+      "pyridoxal phosphate",
+      "B6"
      ]
     },
     {
@@ -5425,7 +5935,9 @@
      "aliases": [
       "CoA",
       "pantothenate",
-      "vitamin B5"
+      "vitamin B5",
+      "B5",
+      "pantothenic acid"
      ]
     },
     {

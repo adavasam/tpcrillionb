@@ -33,7 +33,9 @@
       "electrical stimulus",
       "electric shock",
       "electric current",
-      "current"
+      "current",
+      "hyperpolarisation",
+      "voltage sensor"
      ]
     },
     {
@@ -101,7 +103,9 @@
       "illumination",
       "photon",
       "photons",
-      "laser"
+      "laser",
+      "infrared",
+      "infrared light"
      ]
     },
     {
@@ -187,7 +191,8 @@
       "G beta gamma",
       "Gβγ",
       "G protein beta gamma",
-      "GPCR"
+      "GPCR",
+      "Gbg"
      ]
     },
     {
@@ -225,7 +230,16 @@
       "antagonist",
       "small molecule",
       "pharmacological agent",
-      "channel opener"
+      "channel opener",
+      "amlodipine",
+      "verapamil",
+      "memantine",
+      "muscimol",
+      "4-AP",
+      "TEA",
+      "tetraethylammonium",
+      "4-aminopyridine",
+      "Kv blocker"
      ]
     },
     {
@@ -235,7 +249,15 @@
       "toxins",
       "venom",
       "tetrodotoxin",
-      "TTX"
+      "TTX",
+      "saxitoxin",
+      "conotoxin",
+      "dendrotoxin",
+      "batrachotoxin",
+      "strychnine",
+      "picrotoxin",
+      "bicuculline",
+      "STX"
      ]
     },
     {
@@ -296,7 +318,8 @@
       "volume change",
       "osmolarity",
       "hypotonicity",
-      "osmotic stress"
+      "osmotic stress",
+      "volume"
      ]
     },
     {
@@ -373,7 +396,10 @@
       "general anesthetic",
       "local anesthetic",
       "lidocaine",
-      "propofol"
+      "propofol",
+      "novocaine",
+      "procaine",
+      "Novocain"
      ]
     },
     {
@@ -542,7 +568,9 @@
       "benzodiazepines",
       "Valium",
       "diazepam",
-      "Xanax"
+      "Xanax",
+      "benzos",
+      "benzo"
      ]
     },
     {
@@ -574,6 +602,31 @@
     },
     {
      "answer": "Dopamine",
+     "tier": "low"
+    },
+    {
+     "answer": "Barbiturate",
+     "tier": "low",
+     "aliases": [
+      "barbiturates",
+      "phenobarbital",
+      "pentobarbital"
+     ]
+    },
+    {
+     "answer": "Insecticide",
+     "tier": "low",
+     "aliases": [
+      "insecticides",
+      "DDT",
+      "pyrethroid",
+      "pyrethroids",
+      "fipronil",
+      "permethrin"
+     ]
+    },
+    {
+     "answer": "Ryanodine",
      "tier": "low"
     }
    ]
@@ -1120,7 +1173,12 @@
       "hot chili",
       "jalapeno pepper",
       "chilli pepper",
-      "chiles"
+      "chiles",
+      "Scotch bonnet",
+      "Thai chili",
+      "bird's eye chili",
+      "shishito",
+      "gochujang"
      ]
     },
     {
@@ -1156,7 +1214,10 @@
     },
     {
      "answer": "Garlic",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "allicin"
+     ]
     },
     {
      "answer": "Black pepper",
@@ -1165,19 +1226,26 @@
       "pepper",
       "peppercorn",
       "white pepper",
-      "black peppercorn"
+      "black peppercorn",
+      "piperine"
      ]
     },
     {
      "answer": "Cinnamon",
      "tier": "high",
      "aliases": [
-      "cassia"
+      "cassia",
+      "cinnamaldehyde"
      ]
     },
     {
      "answer": "Ginger",
-     "tier": "high"
+     "tier": "high",
+     "aliases": [
+      "gingerol",
+      "zingerone",
+      "shogaol"
+     ]
     },
     {
      "answer": "Onion",
@@ -1201,12 +1269,16 @@
      "answer": "Clove",
      "tier": "mid",
      "aliases": [
-      "cloves"
+      "cloves",
+      "eugenol"
      ]
     },
     {
      "answer": "Eucalyptus",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "eucalyptol"
+     ]
     },
     {
      "answer": "Camphor tree",
@@ -1221,7 +1293,8 @@
      "tier": "mid",
      "aliases": [
       "curry powder",
-      "curry"
+      "curry",
+      "curcumin"
      ]
     },
     {
@@ -1250,7 +1323,8 @@
       "olive",
       "extra virgin olive oil",
       "olives",
-      "EVOO"
+      "EVOO",
+      "oleocanthal"
      ]
     },
     {
@@ -1262,7 +1336,10 @@
     },
     {
      "answer": "Oregano",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "carvacrol"
+     ]
     },
     {
      "answer": "Radish",
@@ -1276,7 +1353,8 @@
      "answer": "Vanilla",
      "tier": "mid",
      "aliases": [
-      "vanilla bean"
+      "vanilla bean",
+      "vanillin"
      ]
     },
     {
@@ -1513,7 +1591,9 @@
      "tier": "low",
      "aliases": [
       "Euphorbia resinifera",
-      "euphorbia"
+      "euphorbia",
+      "resiniferatoxin",
+      "RTX"
      ]
     },
     {
@@ -1577,12 +1657,35 @@
       "nettle",
       "nettles",
       "gympie-gympie",
-      "stinging tree"
+      "stinging tree",
+      "Dendrocnide"
      ]
     },
     {
      "answer": "Citronella",
      "tier": "low"
+    },
+    {
+     "answer": "Arugula",
+     "tier": "low",
+     "aliases": [
+      "rocket",
+      "rucola"
+     ]
+    },
+    {
+     "answer": "Toothache plant",
+     "tier": "low",
+     "aliases": [
+      "jambu",
+      "spilanthol",
+      "Acmella",
+      "Acmella oleracea",
+      "buzz button",
+      "buzz buttons",
+      "Szechuan button",
+      "electric daisy"
+     ]
     }
    ],
    "reject": [
@@ -1679,7 +1782,8 @@
      "tier": "mid",
      "aliases": [
       "skates",
-      "electric skate"
+      "electric skate",
+      "little skate"
      ]
     },
     {
@@ -1719,7 +1823,9 @@
       "Eigenmannia",
       "gymnotiform",
       "black ghost",
-      "electric knifefish"
+      "electric knifefish",
+      "brown ghost",
+      "brown ghost knifefish"
      ]
     },
     {
@@ -1828,7 +1934,8 @@
      "aliases": [
       "weakly electric fish",
       "electric fishes",
-      "fish"
+      "fish",
+      "electric organ fish"
      ]
     },
     {
@@ -1862,6 +1969,23 @@
      "aliases": [
       "yabby",
       "crawfish"
+     ]
+    },
+    {
+     "answer": "Cockroach",
+     "tier": "low",
+     "aliases": [
+      "cockroaches"
+     ]
+    },
+    {
+     "answer": "Fruit fly",
+     "tier": "low",
+     "aliases": [
+      "fruit flies",
+      "fly",
+      "flies",
+      "Drosophila"
      ]
     }
    ],
@@ -1948,7 +2072,8 @@
      "aliases": [
       "sweat gland",
       "sweat duct",
-      "sweat ducts"
+      "sweat ducts",
+      "sweat"
      ]
     },
     {
@@ -2068,7 +2193,9 @@
       "toes",
       "clubbed fingers",
       "fingertip",
-      "hands"
+      "hands",
+      "finger clubbing",
+      "clubbing"
      ]
     },
     {
@@ -2120,7 +2247,8 @@
      "answer": "Teeth",
      "tier": "low",
      "aliases": [
-      "tooth enamel"
+      "tooth enamel",
+      "enamel"
      ]
     },
     {
@@ -2159,6 +2287,18 @@
       "mucous membrane",
       "mucus membranes"
      ]
+    },
+    {
+     "answer": "Exocrine glands",
+     "tier": "low",
+     "aliases": [
+      "exocrine gland",
+      "exocrine system"
+     ]
+    },
+    {
+     "answer": "Immune system",
+     "tier": "low"
     }
    ]
   },
@@ -2197,7 +2337,9 @@
       "nerves",
       "vagus nerve",
       "sciatic nerve",
-      "optic nerve"
+      "optic nerve",
+      "von Economo neuron",
+      "spindle neuron"
      ]
     },
     {
@@ -2397,7 +2539,8 @@
       "lactotroph",
       "somatotroph",
       "corticotroph",
-      "pituitary cells"
+      "pituitary cells",
+      "gonadotroph"
      ]
     },
     {
@@ -2425,7 +2568,10 @@
       "taste receptor cell",
       "taste bud",
       "taste bud cell",
-      "taste cells"
+      "taste cells",
+      "type III taste cell",
+      "type II taste receptor cell",
+      "type II taste cell"
      ]
     },
     {
@@ -2576,10 +2722,6 @@
      ]
     },
     {
-     "answer": "Spinal cord",
-     "tier": "low"
-    },
-    {
      "answer": "Diatom",
      "tier": "low",
      "aliases": [
@@ -2690,6 +2832,45 @@
       "bacterial cell",
       "Bacillus subtilis"
      ]
+    },
+    {
+     "answer": "Delta cell",
+     "tier": "low",
+     "aliases": [
+      "pancreatic delta cell",
+      "delta cells"
+     ]
+    },
+    {
+     "answer": "Mauthner cell",
+     "tier": "low",
+     "aliases": [
+      "Mauthner neuron"
+     ]
+    },
+    {
+     "answer": "Enteroendocrine cell",
+     "tier": "low",
+     "aliases": [
+      "L cell",
+      "L cells",
+      "enteroendocrine cells"
+     ]
+    },
+    {
+     "answer": "Retinal bipolar cell",
+     "tier": "low",
+     "aliases": [
+      "bipolar cell"
+     ]
+    },
+    {
+     "answer": "Thyroid C cell",
+     "tier": "low",
+     "aliases": [
+      "C cell",
+      "parafollicular cell"
+     ]
     }
    ],
    "reject": [
@@ -2725,7 +2906,8 @@
      "answer": "Membrane",
      "tier": "well",
      "aliases": [
-      "transmembrane"
+      "transmembrane",
+      "mitochondrial membrane"
      ]
     },
     {
@@ -2771,7 +2953,9 @@
      "aliases": [
       "electrical",
       "bioelectric",
-      "bioelectrical"
+      "bioelectrical",
+      "biological",
+      "bio"
      ]
     },
     {
@@ -2792,7 +2976,10 @@
     },
     {
      "answer": "Receptor",
-     "tier": "mid"
+     "tier": "mid",
+     "aliases": [
+      "sensory"
+     ]
     },
     {
      "answer": "Postsynaptic",
@@ -2873,7 +3060,8 @@
      "aliases": [
       "visual evoked",
       "auditory evoked",
-      "somatosensory evoked"
+      "somatosensory evoked",
+      "motor evoked"
      ]
     },
     {
@@ -3039,7 +3227,11 @@
     },
     {
      "answer": "Readiness",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "bereitschafts",
+      "bereitschaft"
+     ]
     },
     {
      "answer": "Endocochlear",
@@ -3149,6 +3341,66 @@
     {
      "answer": "Nerve",
      "tier": "low"
+    },
+    {
+     "answer": "Goldman",
+     "tier": "low",
+     "aliases": [
+      "Goldman-Hodgkin-Katz",
+      "GHK"
+     ]
+    },
+    {
+     "answer": "Gibbs",
+     "tier": "low"
+    },
+    {
+     "answer": "Activation",
+     "tier": "low"
+    },
+    {
+     "answer": "Growth",
+     "tier": "low"
+    },
+    {
+     "answer": "Metastatic",
+     "tier": "low",
+     "aliases": [
+      "invasive"
+     ]
+    },
+    {
+     "answer": "Proliferative",
+     "tier": "low"
+    },
+    {
+     "answer": "Pathogenic",
+     "tier": "low",
+     "aliases": [
+      "pathogenicity"
+     ]
+    },
+    {
+     "answer": "Pandemic",
+     "tier": "low",
+     "aliases": [
+      "zoonotic"
+     ]
+    },
+    {
+     "answer": "Breakdown",
+     "tier": "low"
+    },
+    {
+     "answer": "Contact",
+     "tier": "low"
+    },
+    {
+     "answer": "pre-",
+     "tier": "low",
+     "aliases": [
+      "prepotential"
+     ]
     }
    ]
   },
@@ -3317,7 +3569,8 @@
      "aliases": [
       "downstroke",
       "fall",
-      "phase 3"
+      "phase 3",
+      "rapid repolarization"
      ]
     },
     {
@@ -3425,7 +3678,8 @@
      "aliases": [
       "phase 4",
       "diastolic depolarization",
-      "spontaneous depolarization"
+      "spontaneous depolarization",
+      "funny current"
      ]
     },
     {
@@ -3476,14 +3730,6 @@
      ]
     },
     {
-     "answer": "Rheobase",
-     "tier": "low"
-    },
-    {
-     "answer": "Chronaxie",
-     "tier": "low"
-    },
-    {
      "answer": "Accommodation",
      "tier": "low"
     },
@@ -3495,6 +3741,35 @@
       "local currents",
       "current spread",
       "electrotonic spread"
+     ]
+    },
+    {
+     "answer": "de-inactivation",
+     "tier": "low",
+     "aliases": [
+      "recovery from inactivation"
+     ]
+    },
+    {
+     "answer": "Deactivation",
+     "tier": "low",
+     "aliases": [
+      "channel deactivation",
+      "channel closing"
+     ]
+    },
+    {
+     "answer": "Latent period",
+     "tier": "low",
+     "aliases": [
+      "latency"
+     ]
+    },
+    {
+     "answer": "Foot",
+     "tier": "low",
+     "aliases": [
+      "foot of the action potential"
      ]
     }
    ]
@@ -4001,7 +4276,10 @@
       "calcium channel blockers",
       "calcium blocker",
       "calcium antagonist",
-      "calcium channel antagonist"
+      "calcium channel antagonist",
+      "dihydropyridines",
+      "dihydropyridine",
+      "DHP"
      ]
     },
     {
@@ -4058,6 +4336,20 @@
      "tier": "low",
      "aliases": [
       "Dilantin"
+     ]
+    },
+    {
+     "answer": "Pilsicainide",
+     "tier": "low",
+     "aliases": [
+      "Sunrythm"
+     ]
+    },
+    {
+     "answer": "Cibenzoline",
+     "tier": "low",
+     "aliases": [
+      "cifenline"
      ]
     }
    ],
@@ -4133,7 +4425,9 @@
       "Becker disease",
       "myotonia",
       "fainting goat syndrome",
-      "fainting goats"
+      "fainting goats",
+      "Becker myotonia",
+      "Becker's myotonia"
      ]
     },
     {
@@ -4429,7 +4723,8 @@
      "answer": "Sick sinus syndrome",
      "tier": "low",
      "aliases": [
-      "familial sinus bradycardia"
+      "familial sinus bradycardia",
+      "sick sinus"
      ]
     },
     {
@@ -4445,7 +4740,8 @@
      "tier": "low",
      "aliases": [
       "arthrogryposis",
-      "Gordon syndrome"
+      "Gordon syndrome",
+      "Gordon"
      ]
     },
     {
@@ -4694,6 +4990,14 @@
     {
      "answer": "Nephrotic syndrome",
      "tier": "low"
+    },
+    {
+     "answer": "Small fiber neuropathy",
+     "tier": "low",
+     "aliases": [
+      "small fibre neuropathy",
+      "SFN"
+     ]
     }
    ],
    "reject": [
@@ -5008,7 +5312,8 @@
       "espresso",
       "latte",
       "cup of coffee",
-      "joe"
+      "joe",
+      "cold brew"
      ]
     },
     {
@@ -5021,7 +5326,11 @@
       "Monster",
       "cola",
       "soda",
-      "caffeinated drinks"
+      "caffeinated drinks",
+      "Coke",
+      "Diet Coke",
+      "Celsius",
+      "guarana"
      ]
     },
     {
@@ -5033,7 +5342,9 @@
       "herbal tea",
       "iced tea",
       "chai",
-      "matcha"
+      "matcha",
+      "oolong",
+      "kombucha"
      ]
     },
     {
@@ -5047,7 +5358,12 @@
       "vodka",
       "whiskey",
       "champagne",
-      "cocktail"
+      "cocktail",
+      "tequila",
+      "gin",
+      "margarita",
+      "cider",
+      "hard cider"
      ]
     },
     {
@@ -5237,6 +5553,29 @@
       "beets",
       "beetroot"
      ]
+    },
+    {
+     "answer": "Pamabrom",
+     "tier": "low",
+     "aliases": [
+      "Diurex",
+      "Midol"
+     ]
+    },
+    {
+     "answer": "Uva ursi",
+     "tier": "low",
+     "aliases": [
+      "bearberry"
+     ]
+    },
+    {
+     "answer": "Corn silk",
+     "tier": "low"
+    },
+    {
+     "answer": "Ammonium chloride",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6393,7 +6732,11 @@
       "pancreatin",
       "enzyme replacement",
       "enzyme replacement therapy",
-      "PERT"
+      "PERT",
+      "Pertzye",
+      "Viokace",
+      "relizorb",
+      "Relizorb cartridge"
      ]
     },
     {
@@ -6427,14 +6770,17 @@
       "saline",
       "salt water",
       "inhaled saline",
-      "nebulized saline"
+      "nebulized saline",
+      "HyperSal"
      ]
     },
     {
      "answer": "Tobramycin",
      "tier": "mid",
      "aliases": [
-      "TOBI"
+      "TOBI",
+      "Kitabis",
+      "Bethkis"
      ]
     },
     {
@@ -6466,7 +6812,8 @@
       "HFCWO",
       "chest vest",
       "percussion vest",
-      "shaky vest"
+      "shaky vest",
+      "SmartVest"
      ]
     },
     {
@@ -6479,7 +6826,9 @@
       "vitamin K",
       "fat-soluble vitamins",
       "ADEK",
-      "multivitamin"
+      "multivitamin",
+      "vitamins ADEK",
+      "ADEK vitamins"
      ]
     },
     {
@@ -6591,7 +6940,11 @@
     },
     {
      "answer": "Exercise",
-     "tier": "low"
+     "tier": "low",
+     "aliases": [
+      "pulmonary rehab",
+      "pulmonary rehabilitation"
+     ]
     },
     {
      "answer": "Flutter valve",
@@ -6602,7 +6955,8 @@
       "positive expiratory pressure",
       "PEP mask",
       "flutter",
-      "oscillating PEP"
+      "oscillating PEP",
+      "Aerobika"
      ]
     },
     {

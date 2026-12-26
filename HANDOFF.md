@@ -11,6 +11,13 @@ Read `README.md` first, then `content/AUTHORING.md`.
 - **Spare:** 16 approved prompts are not scheduled.
 - **Measured error rate, December 16:** fresh reviewers rechecked 1,600 random accepted answers and flagged 62. About 38
   (2.4%) were really wrong, mostly answers that were too generous. Those were fixed; the rest of the 155,000 were not rechecked.
+- **Measured error rate, December 25:** 2.3% of accepted answers are wrong (37 of a fresh random 1,600, judged by
+  reviewers who had not seen them before). Of those 37, only 7 are wrong answers; the other 30 are spellings filed
+  under a near-miss answer, so the player still scores but is shown the wrong label. 29 of the 30 predate the
+  December 25 work. Earlier measurements: 2.4% on December 16, 2.6% after the first accuracy pass.
+- **Why it is stuck at about 2.3%:** fixing the mislabelled spellings means judging the 392,717 spellings that are not
+  simply a near-spelling of their own answer, which is roughly 1,100 agent runs. It was not done. A player never gets
+  refused by this, so it is cosmetic; `tools/view.mjs <topic> --answers` shows the grouping.
 - **Missing answers, December 25:** testers typed 91,879 unusual answers (brands, specific examples, slang) across all
   1,190 questions from December 27 on. 12,334 right ones were refused, so about 21,000 answers and spellings were added
   and 241 wrong or stale ones removed. December 16 to 26 had the same treatment on December 16.

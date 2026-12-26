@@ -902,8 +902,7 @@
       "used at low concentration",
       "sub micromolar cell activity",
       "kinact/KI",
-      "high kinact/KI",
-      "ligand efficiency"
+      "high kinact/KI"
      ]
     },
     {
@@ -958,7 +957,6 @@
       "on-target activity",
       "on-target",
       "CETSA shift",
-      "thermal shift",
       "biomarker",
       "target engagement biomarker"
      ]
@@ -1253,6 +1251,14 @@
       "high Chemical Probes Portal rating",
       "recommended on the Chemical Probes Portal"
      ]
+    },
+    {
+     "answer": "Ligand efficiency",
+     "tier": "well"
+    },
+    {
+     "answer": "Thermal shift",
+     "tier": "high"
     }
    ]
   },
@@ -2702,9 +2708,7 @@
       "GSK",
       "GSK-J4",
       "Glaxo",
-      "GR",
-      "GW",
-      "Glaxo Wellcome"
+      "GR"
      ]
     },
     {
@@ -3648,6 +3652,14 @@
       "JTE",
       "JTK"
      ]
+    },
+    {
+     "answer": "GW",
+     "tier": "well"
+    },
+    {
+     "answer": "Glaxo Wellcome",
+     "tier": "well"
     }
    ]
   },
@@ -3701,10 +3713,7 @@
       "Janelia Fluor",
       "JF549",
       "JF646",
-      "Janelia Fluor dye",
-      "reporter",
-      "reporter group",
-      "reporter tag"
+      "Janelia Fluor dye"
      ]
     },
     {
@@ -4204,6 +4213,18 @@
       "triarylphosphine",
       "Staudinger ligation"
      ]
+    },
+    {
+     "answer": "Reporter",
+     "tier": "well"
+    },
+    {
+     "answer": "Reporter group",
+     "tier": "well"
+    },
+    {
+     "answer": "Reporter tag",
+     "tier": "well"
     }
    ],
    "reject": [
@@ -5457,8 +5478,6 @@
       "chloromethylketone",
       "TPCK",
       "TLCK",
-      "haloketone",
-      "alpha-haloketone",
       "alpha-haloketones",
       "alpha-chloroketone",
       "chloroketone"
@@ -5694,8 +5713,7 @@
      "tier": "low",
      "aliases": [
       "selenazole",
-      "benzisoselenazolone",
-      "isoselenazole"
+      "benzisoselenazolone"
      ]
     },
     {
@@ -5942,6 +5960,18 @@
      "aliases": [
       "episulfide"
      ]
+    },
+    {
+     "answer": "Haloketone",
+     "tier": "mid"
+    },
+    {
+     "answer": "Alpha-haloketone",
+     "tier": "mid"
+    },
+    {
+     "answer": "Isoselenazole",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5995,11 +6025,7 @@
      "aliases": [
       "cellular thermal shift assay",
       "thermal shift",
-      "thermal shift assay",
-      "DSF",
-      "TSA",
-      "nanoDSF",
-      "differential scanning fluorimetry"
+      "thermal shift assay"
      ]
     },
     {
@@ -6173,12 +6199,7 @@
       "computational modeling",
       "modeling",
       "Glide",
-      "AutoDock",
-      "AlphaFold 3",
-      "SEA",
-      "similarity ensemble approach",
-      "Boltz",
-      "Boltz-2"
+      "AutoDock"
      ]
     },
     {
@@ -6309,9 +6330,7 @@
       "PRISM",
       "NCI60",
       "cell line panel",
-      "cell line profiling",
-      "DepMap",
-      "cancer dependency map"
+      "cell line profiling"
      ]
     },
     {
@@ -6323,9 +6342,7 @@
       "tritiated compound",
       "radioligand",
       "radioligand assay",
-      "radioactive labeling",
-      "competition binding",
-      "competition binding assay"
+      "radioactive labeling"
      ]
     },
     {
@@ -6532,8 +6549,7 @@
       "CRISPR knockout",
       "gene knockout",
       "KO cells",
-      "knock-out",
-      "genetic knockdown"
+      "knock-out"
      ]
     },
     {
@@ -6566,6 +6582,62 @@
       "target ID by degradation",
       "degrader proteomics"
      ]
+    },
+    {
+     "answer": "DSF",
+     "tier": "well"
+    },
+    {
+     "answer": "TSA",
+     "tier": "well"
+    },
+    {
+     "answer": "NanoDSF",
+     "tier": "well"
+    },
+    {
+     "answer": "Differential scanning fluorimetry",
+     "tier": "well"
+    },
+    {
+     "answer": "AlphaFold 3",
+     "tier": "high"
+    },
+    {
+     "answer": "SEA",
+     "tier": "high"
+    },
+    {
+     "answer": "Similarity ensemble approach",
+     "tier": "high"
+    },
+    {
+     "answer": "Boltz",
+     "tier": "high"
+    },
+    {
+     "answer": "Boltz-2",
+     "tier": "high"
+    },
+    {
+     "answer": "Competition binding",
+     "tier": "low"
+    },
+    {
+     "answer": "Competition binding assay",
+     "tier": "low"
+    },
+    {
+     "answer": "DepMap",
+     "tier": "low"
+    },
+    {
+     "answer": "Cancer dependency map",
+     "tier": "low"
+    },
+    {
+     "answer": "Genetic knockdown",
+     "tier": "mid"
     }
    ]
   },
@@ -7544,7 +7616,6 @@
       "trace metals",
       "contaminant",
       "TFA",
-      "salt form",
       "TFA salt",
       "counterion"
      ]
@@ -7566,8 +7637,7 @@
       "off target",
       "off targets",
       "lack of selectivity",
-      "polypharmacology",
-      "tubulin binding"
+      "polypharmacology"
      ]
     },
     {
@@ -7708,8 +7778,7 @@
       "edge effect",
       "plate effects",
       "human error",
-      "dispensing error",
-      "evaporation"
+      "dispensing error"
      ]
     },
     {
@@ -7756,8 +7825,7 @@
       "quinone",
       "quinones",
       "resveratrol",
-      "EGCG",
-      "assay interference"
+      "EGCG"
      ]
     },
     {
@@ -7817,6 +7885,22 @@
       "sticks to plastic",
       "adsorbs to plate"
      ]
+    },
+    {
+     "answer": "Assay interference",
+     "tier": "high"
+    },
+    {
+     "answer": "Evaporation",
+     "tier": "low"
+    },
+    {
+     "answer": "Tubulin binding",
+     "tier": "mid"
+    },
+    {
+     "answer": "Salt form",
+     "tier": "mid"
     }
    ]
   },

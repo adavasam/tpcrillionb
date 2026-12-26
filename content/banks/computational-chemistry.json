@@ -394,8 +394,7 @@
      "tier": "low",
      "aliases": [
       "LaTeX",
-      "mychemfig",
-      "mol2chemfig"
+      "mychemfig"
      ]
     },
     {
@@ -597,6 +596,10 @@
     },
     {
      "answer": "WebMolKit",
+     "tier": "low"
+    },
+    {
+     "answer": "Mol2chemfig",
      "tier": "low"
     }
    ],
@@ -1075,7 +1078,6 @@
       "EPA CompTox",
       "DSSTox",
       "EPA",
-      "ToxCast",
       "CompTox Dashboard"
      ]
     },
@@ -1559,6 +1561,10 @@
     },
     {
      "answer": "MarinLit",
+     "tier": "low"
+    },
+    {
+     "answer": "ToxCast",
      "tier": "low"
     }
    ]
@@ -2760,8 +2766,7 @@
       "solvent surface",
       "molecular surface view",
       "solvent-accessible surface",
-      "SAS",
-      "iso surface"
+      "SAS"
      ]
     },
     {
@@ -2985,6 +2990,10 @@
       "cartoon outline",
       "ray_trace_mode"
      ]
+    },
+    {
+     "answer": "Iso surface",
+     "tier": "well"
     }
    ]
   },
@@ -4175,9 +4184,7 @@
       "Caco2",
       "BBB penetration",
       "blood brain barrier penetration",
-      "BBB permeability",
-      "efflux",
-      "P-gp substrate"
+      "BBB permeability"
      ]
     },
     {
@@ -4272,8 +4279,7 @@
       "LE",
       "LLE",
       "lipophilic ligand efficiency",
-      "LipE",
-      "Lipophilic efficiency"
+      "LipE"
      ]
     },
     {
@@ -4387,6 +4393,18 @@
       "colloidal aggregation",
       "aggregators"
      ]
+    },
+    {
+     "answer": "Efflux",
+     "tier": "mid"
+    },
+    {
+     "answer": "P-gp substrate",
+     "tier": "mid"
+    },
+    {
+     "answer": "Lipophilic efficiency",
+     "tier": "low"
     }
    ]
   },
@@ -5564,8 +5582,7 @@
      "aliases": [
       "Chai",
       "Chai1",
-      "Chai Discovery",
-      "Chai 2"
+      "Chai Discovery"
      ]
     },
     {
@@ -5803,7 +5820,6 @@
      "answer": "EMBER3D",
      "tier": "low",
      "aliases": [
-      "EMBER2",
       "EMBER"
      ]
     },
@@ -5884,6 +5900,14 @@
      "aliases": [
       "PEP-FOLD3"
      ]
+    },
+    {
+     "answer": "Chai 2",
+     "tier": "mid"
+    },
+    {
+     "answer": "EMBER2",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -8635,10 +8659,8 @@
      "aliases": [
       "needle",
       "EMBOSS",
-      "EMBOSS Water",
       "stretcher",
-      "EMBOSS matcher",
-      "water"
+      "EMBOSS matcher"
      ]
     },
     {
@@ -8745,9 +8767,7 @@
      "aliases": [
       "Lasergene",
       "DNASTAR",
-      "MegAlign Pro",
-      "SeqMan",
-      "SeqMan Pro"
+      "MegAlign Pro"
      ]
     },
     {
@@ -9050,6 +9070,22 @@
      "aliases": [
       "edlib"
      ]
+    },
+    {
+     "answer": "EMBOSS Water",
+     "tier": "mid"
+    },
+    {
+     "answer": "Water",
+     "tier": "mid"
+    },
+    {
+     "answer": "SeqMan",
+     "tier": "low"
+    },
+    {
+     "answer": "SeqMan Pro",
+     "tier": "low"
     }
    ],
    "reject": [

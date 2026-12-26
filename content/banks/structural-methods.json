@@ -1241,9 +1241,7 @@
       "methyl alcohol",
       "MeOH-d4",
       "CD3OD",
-      "CD3OH",
-      "MeOD",
-      "methanol-d"
+      "CD3OH"
      ]
     },
     {
@@ -1899,6 +1897,14 @@
       "MSM",
       "methylsulfonylmethane"
      ]
+    },
+    {
+     "answer": "MeOD",
+     "tier": "high"
+    },
+    {
+     "answer": "Methanol-d",
+     "tier": "high"
     }
    ],
    "reject": [
@@ -6187,8 +6193,7 @@
       "heterogeneous refinement",
       "3D classes",
       "3D variability analysis",
-      "hetero refinement",
-      "3D variability"
+      "hetero refinement"
      ]
     },
     {
@@ -6493,6 +6498,10 @@
      "aliases": [
       "STA"
      ]
+    },
+    {
+     "answer": "3D variability",
+     "tier": "mid"
     }
    ]
   },
@@ -7060,8 +7069,7 @@
       "single molecule imaging",
       "single-molecule imaging",
       "single-molecule fluorescence microscopy",
-      "single molecule",
-      "Fluorescence"
+      "single molecule"
      ]
     },
     {
@@ -7330,8 +7338,6 @@
       "single-molecule localization microscopy",
       "super-resolution microscopy",
       "super resolution",
-      "STED",
-      "STED microscopy",
       "single molecule localization"
      ]
     },
@@ -7380,6 +7386,18 @@
       "MD",
       "molecular dynamics"
      ]
+    },
+    {
+     "answer": "STED",
+     "tier": "mid"
+    },
+    {
+     "answer": "STED microscopy",
+     "tier": "mid"
+    },
+    {
+     "answer": "Fluorescence",
+     "tier": "high"
     }
    ]
   },
@@ -7533,7 +7551,6 @@
       "bacterial flagellum",
       "flagellar motors",
       "bacterial flagella",
-      "Flagellin",
       "MotAB",
       "MotA",
       "MotB"
@@ -7564,10 +7581,7 @@
       "portal motor",
       "viral DNA packaging motor",
       "packaging motor",
-      "portal motor protein",
-      "Terminase",
-      "T4 motor",
-      "T4 packaging motor"
+      "portal motor protein"
      ]
     },
     {
@@ -7607,9 +7621,7 @@
      "answer": "Cohesin",
      "tier": "low",
      "aliases": [
-      "SMC complex",
-      "SMC",
-      "SMC protein"
+      "SMC complex"
      ]
     },
     {
@@ -7634,9 +7646,7 @@
      "tier": "low",
      "aliases": [
       "CMG helicase",
-      "CMG",
-      "MCM",
-      "MCM helicase"
+      "CMG"
      ]
     },
     {
@@ -7849,8 +7859,7 @@
      "aliases": [
       "Sec61",
       "translocon",
-      "SecYEG",
-      "Translocase"
+      "SecYEG"
      ]
     },
     {
@@ -7996,7 +8005,6 @@
       "nanomachine",
       "ATPase",
       "AAA+ ATPase",
-      "Rotor",
       "walking protein"
      ]
     },
@@ -8122,6 +8130,46 @@
     },
     {
      "answer": "Spastin",
+     "tier": "low"
+    },
+    {
+     "answer": "Flagellin",
+     "tier": "low"
+    },
+    {
+     "answer": "Translocase",
+     "tier": "low"
+    },
+    {
+     "answer": "SMC",
+     "tier": "low"
+    },
+    {
+     "answer": "SMC protein",
+     "tier": "low"
+    },
+    {
+     "answer": "Terminase",
+     "tier": "mid"
+    },
+    {
+     "answer": "T4 motor",
+     "tier": "mid"
+    },
+    {
+     "answer": "T4 packaging motor",
+     "tier": "mid"
+    },
+    {
+     "answer": "Rotor",
+     "tier": "high"
+    },
+    {
+     "answer": "MCM",
+     "tier": "low"
+    },
+    {
+     "answer": "MCM helicase",
      "tier": "low"
     }
    ]
@@ -8779,7 +8827,6 @@
       "Octet",
       "ForteBio",
       "Gator",
-      "interferometry",
       "Gator Bio"
      ]
     },
@@ -8853,10 +8900,7 @@
      "answer": "ELISA",
      "tier": "mid",
      "aliases": [
-      "enzyme-linked immunosorbent assay",
-      "MSD",
-      "Meso Scale Discovery",
-      "MSD-SET"
+      "enzyme-linked immunosorbent assay"
      ]
     },
     {
@@ -9243,6 +9287,22 @@
       "split luciferase",
       "NanoBiT"
      ]
+    },
+    {
+     "answer": "MSD",
+     "tier": "mid"
+    },
+    {
+     "answer": "Meso Scale Discovery",
+     "tier": "mid"
+    },
+    {
+     "answer": "MSD-SET",
+     "tier": "mid"
+    },
+    {
+     "answer": "Interferometry",
+     "tier": "high"
     }
    ],
    "reject": [

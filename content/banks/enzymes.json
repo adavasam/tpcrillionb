@@ -1050,8 +1050,7 @@
      "tier": "low",
      "aliases": [
       "DNA gyrase",
-      "gyrases",
-      "reverse gyrase"
+      "gyrases"
      ]
     },
     {
@@ -1613,6 +1612,10 @@
      "aliases": [
       "deglutamylases"
      ]
+    },
+    {
+     "answer": "Reverse gyrase",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1877,8 +1880,7 @@
      "tier": "mid",
      "aliases": [
       "beta-glucosidase",
-      "alpha-glucosidase",
-      "amyloglucosidase"
+      "alpha-glucosidase"
      ]
     },
     {
@@ -1929,8 +1931,7 @@
      "tier": "mid",
      "aliases": [
       "tyrosinases",
-      "phenolase",
-      "polyphenol oxidase"
+      "phenolase"
      ]
     },
     {
@@ -2973,6 +2974,14 @@
     {
      "answer": "Polyesterase",
      "tier": "low"
+    },
+    {
+     "answer": "Polyphenol oxidase",
+     "tier": "mid"
+    },
+    {
+     "answer": "Amyloglucosidase",
+     "tier": "mid"
     }
    ],
    "reject": [
@@ -5079,8 +5088,7 @@
      "aliases": [
       "serum lipase",
       "pancreatic lipase",
-      "lipases",
-      "pancreatic enzymes"
+      "lipases"
      ]
     },
     {
@@ -5693,6 +5701,10 @@
      "aliases": [
       "palmitoyl protein thioesterase"
      ]
+    },
+    {
+     "answer": "Pancreatic enzymes",
+     "tier": "high"
     }
    ],
    "reject": [
@@ -5797,7 +5809,6 @@
       "grill",
       "sous vide",
       "UHT",
-      "change temperature",
       "ohmic heating",
       "air fry"
      ]
@@ -5923,9 +5934,7 @@
       "add protease",
       "proteolysis",
       "pepsin",
-      "proteasomal degradation",
-      "ubiquitination",
-      "PROTAC"
+      "proteasomal degradation"
      ]
     },
     {
@@ -6077,9 +6086,7 @@
       "vortexed",
       "vortex mixer",
       "vigorous mixing",
-      "shaking vigorously",
-      "air-water interface",
-      "mechanical force"
+      "shaking vigorously"
      ]
     },
     {
@@ -6144,9 +6151,6 @@
       "irradiation",
       "light",
       "UV irradiation",
-      "laser",
-      "gamma rays",
-      "electron beam",
       "ultraviolet C"
      ]
     },
@@ -6176,8 +6180,7 @@
       "crosslinker",
       "fixative",
       "fixation",
-      "fix it",
-      "crosslinking"
+      "fix it"
      ]
     },
     {
@@ -6199,8 +6202,7 @@
       "iodoacetic acid",
       "alkylate it",
       "acrylamide",
-      "maleimide",
-      "alkylation"
+      "maleimide"
      ]
     },
     {
@@ -6220,8 +6222,7 @@
      "aliases": [
       "pressure",
       "hydrostatic pressure",
-      "pascalization",
-      "supercritical CO2"
+      "pascalization"
      ]
     },
     {
@@ -6269,6 +6270,50 @@
       "pulsed electric field",
       "PEF"
      ]
+    },
+    {
+     "answer": "Change temperature",
+     "tier": "well"
+    },
+    {
+     "answer": "Crosslinking",
+     "tier": "low"
+    },
+    {
+     "answer": "Supercritical CO2",
+     "tier": "low"
+    },
+    {
+     "answer": "Alkylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Air-water interface",
+     "tier": "low"
+    },
+    {
+     "answer": "Mechanical force",
+     "tier": "low"
+    },
+    {
+     "answer": "Ubiquitination",
+     "tier": "mid"
+    },
+    {
+     "answer": "PROTAC",
+     "tier": "mid"
+    },
+    {
+     "answer": "Laser",
+     "tier": "low"
+    },
+    {
+     "answer": "Gamma rays",
+     "tier": "low"
+    },
+    {
+     "answer": "Electron beam",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6467,8 +6512,7 @@
       "competitive inhibitors",
       "uncompetitive inhibition",
       "mixed inhibition",
-      "small molecule inhibitors",
-      "uncompetitive"
+      "small molecule inhibitors"
      ]
     },
     {
@@ -6651,9 +6695,6 @@
       "mRNA localization",
       "m6A",
       "RNA modification",
-      "nonsense-mediated decay",
-      "NMD",
-      "mRNA decay",
       "protein synthesis"
      ]
     },
@@ -6972,6 +7013,22 @@
       "gene amplification",
       "gene duplication"
      ]
+    },
+    {
+     "answer": "Uncompetitive",
+     "tier": "mid"
+    },
+    {
+     "answer": "Nonsense-mediated decay",
+     "tier": "low"
+    },
+    {
+     "answer": "NMD",
+     "tier": "low"
+    },
+    {
+     "answer": "mRNA decay",
+     "tier": "low"
     }
    ],
    "reject": [

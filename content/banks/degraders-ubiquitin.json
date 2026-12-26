@@ -206,7 +206,6 @@
       "RNF114",
       "TRIP12",
       "UBR5",
-      "E4 ligase",
       "UBE4",
       "RING ligase",
       "HECT ligase",
@@ -638,6 +637,10 @@
     {
      "answer": "Lenalidomide",
      "tier": "low"
+    },
+    {
+     "answer": "E4 ligase",
+     "tier": "well"
     }
    ]
   },
@@ -776,10 +779,6 @@
       "receptor turnover",
       "EGFR",
       "EGFR degradation",
-      "Lysosomal sorting",
-      "lysosome",
-      "sorting to the lysosome",
-      "GPCRs",
       "GPCR downregulation"
      ]
     },
@@ -913,8 +912,7 @@
       "H2A ubiquitination",
       "H2B ubiquitination",
       "chromatin",
-      "chromatin remodeling",
-      "Heterochromatin"
+      "chromatin remodeling"
      ]
     },
     {
@@ -948,8 +946,7 @@
       "translesion synthesis",
       "replication licensing",
       "PCNA ubiquitination",
-      "DNA damage tolerance",
-      "PCNA"
+      "DNA damage tolerance"
      ]
     },
     {
@@ -998,9 +995,7 @@
       "translation",
       "RQC",
       "protein synthesis",
-      "translation quality control",
-      "Ribosome",
-      "ribosomes"
+      "translation quality control"
      ]
     },
     {
@@ -1030,8 +1025,7 @@
       "learning and memory",
       "synaptic transmission",
       "neurodevelopment",
-      "axon guidance",
-      "Memory"
+      "axon guidance"
      ]
     },
     {
@@ -1118,8 +1112,7 @@
       "differentiation",
       "embryonic development",
       "cell differentiation",
-      "stem cell differentiation",
-      "Stem cells"
+      "stem cell differentiation"
      ]
     },
     {
@@ -1130,8 +1123,7 @@
       "Alzheimer's disease",
       "neurodegenerative disease",
       "aging",
-      "ageing",
-      "Tau"
+      "ageing"
      ]
     },
     {
@@ -1151,8 +1143,7 @@
       "centrosome",
       "centrosomes",
       "kinetochore",
-      "cytokinesis",
-      "Centromere"
+      "cytokinesis"
      ]
     },
     {
@@ -1179,6 +1170,54 @@
       "cilia",
       "ciliogenesis"
      ]
+    },
+    {
+     "answer": "Lysosomal sorting",
+     "tier": "high"
+    },
+    {
+     "answer": "Lysosome",
+     "tier": "high"
+    },
+    {
+     "answer": "Sorting to the lysosome",
+     "tier": "high"
+    },
+    {
+     "answer": "PCNA",
+     "tier": "low"
+    },
+    {
+     "answer": "Ribosome",
+     "tier": "low"
+    },
+    {
+     "answer": "Ribosomes",
+     "tier": "low"
+    },
+    {
+     "answer": "Memory",
+     "tier": "low"
+    },
+    {
+     "answer": "GPCRs",
+     "tier": "high"
+    },
+    {
+     "answer": "Stem cells",
+     "tier": "low"
+    },
+    {
+     "answer": "Heterochromatin",
+     "tier": "mid"
+    },
+    {
+     "answer": "Tau",
+     "tier": "low"
+    },
+    {
+     "answer": "Centromere",
+     "tier": "low"
     }
    ]
   },
@@ -1924,13 +1963,7 @@
      "tier": "mid",
      "aliases": [
       "lysosome-targeting chimera",
-      "LYTACs",
-      "AbTAC",
-      "MoDE",
-      "MoDE-A",
-      "ATAC",
-      "KineTAC",
-      "TransTAC"
+      "LYTACs"
      ]
     },
     {
@@ -1991,10 +2024,7 @@
       "nanobody-based degrader",
       "bioPROTAC",
       "AdPROM",
-      "nanobody",
-      "Intrabody",
-      "uAb",
-      "ubiquibody"
+      "nanobody"
      ]
     },
     {
@@ -2050,13 +2080,7 @@
       "ligand-induced degradation",
       "ecDHFR",
       "DHFR degron",
-      "Destabilizing sequence",
-      "PEST sequence",
-      "N-end rule",
-      "N-degron",
-      "ubiquitin fusion degron",
-      "ssrA tag",
-      "ClpXP"
+      "Destabilizing sequence"
      ]
     },
     {
@@ -2140,11 +2164,7 @@
      "tier": "low",
      "aliases": [
       "CRISPR off",
-      "epigenetic silencing",
-      "Epigenetic silencing by methylation",
-      "promoter silencing",
-      "DNA methylation",
-      "epigenetic editing"
+      "epigenetic silencing"
      ]
     },
     {
@@ -2167,9 +2187,6 @@
       "chemical degrader",
       "degrader drug",
       "proteolysis targeting",
-      "Proteasomal degradation",
-      "autophagy",
-      "ubiquitination",
       "CHAMP"
      ]
     },
@@ -2225,6 +2242,94 @@
      "aliases": [
       "aptazyme"
      ]
+    },
+    {
+     "answer": "AbTAC",
+     "tier": "mid"
+    },
+    {
+     "answer": "MoDE",
+     "tier": "mid"
+    },
+    {
+     "answer": "MoDE-A",
+     "tier": "mid"
+    },
+    {
+     "answer": "ATAC",
+     "tier": "mid"
+    },
+    {
+     "answer": "KineTAC",
+     "tier": "mid"
+    },
+    {
+     "answer": "TransTAC",
+     "tier": "mid"
+    },
+    {
+     "answer": "Intrabody",
+     "tier": "low"
+    },
+    {
+     "answer": "uAb",
+     "tier": "low"
+    },
+    {
+     "answer": "Ubiquibody",
+     "tier": "low"
+    },
+    {
+     "answer": "Epigenetic silencing by methylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Promoter silencing",
+     "tier": "low"
+    },
+    {
+     "answer": "DNA methylation",
+     "tier": "low"
+    },
+    {
+     "answer": "Epigenetic editing",
+     "tier": "low"
+    },
+    {
+     "answer": "Proteasomal degradation",
+     "tier": "mid"
+    },
+    {
+     "answer": "Autophagy",
+     "tier": "mid"
+    },
+    {
+     "answer": "Ubiquitination",
+     "tier": "mid"
+    },
+    {
+     "answer": "PEST sequence",
+     "tier": "low"
+    },
+    {
+     "answer": "N-end rule",
+     "tier": "low"
+    },
+    {
+     "answer": "N-degron",
+     "tier": "low"
+    },
+    {
+     "answer": "Ubiquitin fusion degron",
+     "tier": "low"
+    },
+    {
+     "answer": "SsrA tag",
+     "tier": "low"
+    },
+    {
+     "answer": "ClpXP",
+     "tier": "low"
     }
    ],
    "reject": [

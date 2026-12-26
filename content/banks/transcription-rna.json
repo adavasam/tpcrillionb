@@ -1066,7 +1066,6 @@
       "pseudouridylated",
       "chemical modification",
       "N6 methylation",
-      "ac4C acetylation",
       "2'-O-methylation"
      ]
     },
@@ -1168,7 +1167,6 @@
       "stored",
       "P-bodies",
       "stress granules",
-      "phase separation",
       "condensation into granules"
      ]
     },
@@ -1332,6 +1330,14 @@
      "aliases": [
       "readthrough"
      ]
+    },
+    {
+     "answer": "Ac4C acetylation",
+     "tier": "mid"
+    },
+    {
+     "answer": "Phase separation",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1626,7 +1632,6 @@
       "hairpin",
       "secondary structure",
       "pseudoknot",
-      "attenuator",
       "TAR",
       "TAR element",
       "RRE",
@@ -1886,6 +1891,10 @@
      "aliases": [
       "stop codon readthrough element"
      ]
+    },
+    {
+     "answer": "Attenuator",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -2574,8 +2583,7 @@
      "aliases": [
       "nuclei",
       "cell nucleus",
-      "nucleoplasm",
-      "nucleomorph"
+      "nucleoplasm"
      ]
     },
     {
@@ -2704,9 +2712,7 @@
       "gene",
       "genome",
       "X chromosome",
-      "chromatid",
-      "perichromosomal layer",
-      "transcription bubble"
+      "chromatid"
      ]
     },
     {
@@ -2786,8 +2792,7 @@
      "answer": "Lysosome",
      "tier": "low",
      "aliases": [
-      "lysosomes",
-      "autophagosome"
+      "lysosomes"
      ]
     },
     {
@@ -2938,8 +2943,7 @@
       "plastids",
       "chloroplast stroma",
       "thylakoid",
-      "stroma",
-      "apicoplast"
+      "stroma"
      ]
     },
     {
@@ -2975,8 +2979,7 @@
       "virus particle",
       "viral particle",
       "viral factory",
-      "viral replication organelle",
-      "replication organelle"
+      "viral replication organelle"
      ]
     },
     {
@@ -3016,6 +3019,30 @@
       "vegetal pole",
       "posterior pole"
      ]
+    },
+    {
+     "answer": "Apicoplast",
+     "tier": "mid"
+    },
+    {
+     "answer": "Nucleomorph",
+     "tier": "well"
+    },
+    {
+     "answer": "Perichromosomal layer",
+     "tier": "mid"
+    },
+    {
+     "answer": "Transcription bubble",
+     "tier": "mid"
+    },
+    {
+     "answer": "Replication organelle",
+     "tier": "low"
+    },
+    {
+     "answer": "Autophagosome",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -5039,9 +5066,7 @@
       "PAP",
       "PAPOLA",
       "polyadenylate polymerase",
-      "PcnB",
-      "TENT",
-      "terminal nucleotidyltransferase"
+      "PcnB"
      ]
     },
     {
@@ -5387,6 +5412,14 @@
       "K1F",
       "K1F polymerase"
      ]
+    },
+    {
+     "answer": "TENT",
+     "tier": "high"
+    },
+    {
+     "answer": "Terminal nucleotidyltransferase",
+     "tier": "high"
     }
    ],
    "reject": [

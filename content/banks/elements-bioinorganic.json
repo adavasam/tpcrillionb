@@ -1552,7 +1552,6 @@
      "answer": "Lymphoscintigraphy",
      "tier": "low",
      "aliases": [
-      "Lymphangiography",
       "Sentinel node imaging"
      ]
     },
@@ -1715,6 +1714,10 @@
     {
      "answer": "Microwave imaging",
      "tier": "low"
+    },
+    {
+     "answer": "Lymphangiography",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -1732,7 +1735,7 @@
    "text": "Name an animal whose blood is not red",
    "difficulty": "easy",
    "family": "animal-blood",
-   "note": "Antarctic icefish are the only known vertebrates that live as adults without hemoglobin, so their blood is nearly clear.",
+   "note": "Antarctic icefish live as adults with no hemoglobin or red blood cells, so their blood is nearly clear.",
    "sources": [
     "Wikipedia, Hemocyanin, https://en.wikipedia.org/wiki/Hemocyanin",
     "Wikipedia, Blood, https://en.wikipedia.org/wiki/Blood",
@@ -2093,10 +2096,8 @@
      "answer": "Green-blooded skink",
      "tier": "low",
      "aliases": [
-      "Skink",
       "Prasinohaema",
       "Green-blooded lizard",
-      "Skinks",
       "New Guinea skink",
       "Prasinohaema virens"
      ]
@@ -2162,8 +2163,7 @@
      "tier": "low",
      "aliases": [
       "Bedbug",
-      "Bed bugs",
-      "Stink bug"
+      "Bed bugs"
      ]
     },
     {
@@ -2413,6 +2413,10 @@
      "aliases": [
       "salps"
      ]
+    },
+    {
+     "answer": "Stink bug",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -6125,11 +6129,7 @@
     },
     {
      "answer": "Ionomycin",
-     "tier": "low",
-     "aliases": [
-      "A23187",
-      "calcimycin"
-     ]
+     "tier": "low"
     },
     {
      "answer": "Monensin",
@@ -6261,6 +6261,17 @@
     {
      "answer": "Hinokitiol",
      "tier": "low"
+    },
+    {
+     "answer": "A23187",
+     "tier": "low"
+    },
+    {
+     "answer": "Calcimycin",
+     "tier": "low",
+     "aliases": [
+      "calcimycin"
+     ]
     }
    ],
    "reject": [
@@ -7932,9 +7943,10 @@
      ]
     },
     {
-     "answer": "Nuclear submarine",
+     "answer": "Nuclear-powered ship or submarine",
      "tier": "low",
      "aliases": [
+      "Nuclear submarine",
       "Submarine",
       "Nuclear ship",
       "Aircraft carrier"

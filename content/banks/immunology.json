@@ -4532,9 +4532,10 @@
      "tier": "low"
     },
     {
-     "answer": "Cardiac arrest",
+     "answer": "Heart attack or cardiac arrest",
      "tier": "low",
      "aliases": [
+      "Cardiac arrest",
       "heart attack",
       "Kounis syndrome"
      ]
@@ -5164,7 +5165,6 @@
      "answer": "Inflammasome",
      "tier": "low",
      "aliases": [
-      "cGAS-STING",
       "inflammasomes"
      ]
     },
@@ -5371,6 +5371,10 @@
      "aliases": [
       "dura mater"
      ]
+    },
+    {
+     "answer": "cGAS-STING",
+     "tier": "low"
     }
    ],
    "reject": [
@@ -10826,9 +10830,10 @@
      ]
     },
     {
-     "answer": "Fc receptor binding site",
+     "answer": "Fc receptor or C1q binding site",
      "tier": "low",
      "aliases": [
+      "Fc receptor binding site",
       "FcRn binding site",
       "C1q binding site",
       "lower hinge"
@@ -11602,8 +11607,7 @@
      "answer": "Immunopeptidomics",
      "tier": "low",
      "aliases": [
-      "immunoaffinity mass spectrometry",
-      "SISCAPA"
+      "immunoaffinity mass spectrometry"
      ]
     },
     {
@@ -11675,7 +11679,6 @@
       "RPR",
       "RPR test",
       "syphilis test",
-      "treponemal test",
       "FTA-ABS",
       "VDRL"
      ]
@@ -11841,6 +11844,17 @@
     {
      "answer": "Tumor marker test",
      "tier": "low"
+    },
+    {
+     "answer": "SISCAPA",
+     "tier": "low"
+    },
+    {
+     "answer": "Treponemal test",
+     "tier": "low",
+     "aliases": [
+      "treponemal test"
+     ]
     }
    ],
    "reject": [
@@ -13108,10 +13122,10 @@
      ]
     },
     {
-     "answer": "Flonase",
+     "answer": "Fluticasone",
      "tier": "off",
      "aliases": [
-      "Fluticasone",
+      "Flonase",
       "Flovent",
       "fluticasone propionate"
      ]

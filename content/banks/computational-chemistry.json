@@ -525,13 +525,6 @@
      ]
     },
     {
-     "answer": "Chemix",
-     "tier": "low",
-     "aliases": [
-      "Chemix Lab Editor"
-     ]
-    },
-    {
      "answer": "BioRender",
      "tier": "low",
      "aliases": [
@@ -1126,9 +1119,10 @@
      ]
     },
     {
-     "answer": "PharmGKB",
+     "answer": "ClinPGx (PharmGKB)",
      "tier": "low",
      "aliases": [
+      "PharmGKB",
       "ClinPGx"
      ]
     },
@@ -1334,14 +1328,6 @@
      "tier": "low",
      "aliases": [
       "SuperDRUG"
-     ]
-    },
-    {
-     "answer": "Binding MOAD",
-     "tier": "low",
-     "aliases": [
-      "BindingMOAD",
-      "MOAD"
      ]
     },
     {
@@ -2017,10 +2003,6 @@
      ]
     },
     {
-     "answer": "MDP",
-     "tier": "low"
-    },
-    {
      "answer": "BGF",
      "tier": "low"
     },
@@ -2039,10 +2021,6 @@
      "aliases": [
       "HyperChem"
      ]
-    },
-    {
-     "answer": "EDR",
-     "tier": "low"
     },
     {
      "answer": "CAR",
@@ -2952,17 +2930,6 @@
      ]
     },
     {
-     "answer": "Twister",
-     "tier": "low"
-    },
-    {
-     "answer": "PaperChain",
-     "tier": "low",
-     "aliases": [
-      "paper chain"
-     ]
-    },
-    {
      "answer": "Polyhedra",
      "tier": "low",
      "aliases": [
@@ -3026,7 +2993,7 @@
    "text": "Name a molecule you can write in SMILES with three letters or fewer",
    "difficulty": "medium",
    "family": "short-smiles",
-   "note": "Chloromethane in SMILES is CCl: three letters but only two atoms, because the hydrogens are left for the software to fill in.",
+   "note": "Chloromethane in SMILES is CCl: three letters but only two written atoms, because the hydrogens are left for the software to fill in.",
    "sources": [
     "OpenSMILES specification (organic subset, implicit hydrogens), http://opensmiles.org/opensmiles.html"
    ],
@@ -6523,10 +6490,10 @@
      "tier": "low"
     },
     {
-     "answer": "Newton-Raphson",
+     "answer": "Raphson",
      "tier": "low",
      "aliases": [
-      "Raphson"
+      "Newton-Raphson"
      ]
     },
     {

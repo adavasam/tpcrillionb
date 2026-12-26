@@ -27,8 +27,10 @@ Read `README.md` first, then `content/AUTHORING.md`.
 0. **Stale aliases.** 60 flags from the December 25 pass were left alone because the wrong part was an alias, not
    the displayed answer (for example `Moped` keeps a `Revel` alias, and `nyc-living-47` keeps `Rite Aid`). They make the
    game generous rather than refusing anyone, so they are low priority. The full list is in the commit of that date.
-1. **Another accuracy pass** to get under 2%. Start with the newest topics and the days coming up soonest, then
-   run `node tools/refresh.mjs`, which updates answers without moving any question.
+1. **Another accuracy pass.** The owner decided on December 25 to stop at 2.3% rather than spend hours on the
+   mislabelled spellings, so this is only worth starting if the error rate matters more later. Begin with the newest
+   topics and the days coming up soonest, then run `node tools/refresh.mjs`, which updates answers without moving any
+   question.
 2. Read the "should count?" issues players open and fix missing answers.
 3. New York facts go stale (closed restaurants, rosters, office holders). Recheck those prompts every couple of months.
 4. Add more days before June 14, 2027.
@@ -36,6 +38,8 @@ Read `README.md` first, then `content/AUTHORING.md`.
 
 ## Decisions by the project owner
 
+- **2.3% is good enough** (December 25). Answer work stops here; the remaining errors are mostly right answers shown
+  under a near-miss label, which never refuses a player.
 - Original gel look, not a copy of Krillion's site. Pixel font, pace and play style are similar on purpose.
 - The day is chosen in the browser at midnight New York time. No scheduled job.
 - Broad questions students can answer; no specialist ones. Five science prompts a day, one New York, one TPCB,
